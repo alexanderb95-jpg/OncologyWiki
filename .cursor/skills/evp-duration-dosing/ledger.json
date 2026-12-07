@@ -1,19 +1,23 @@
 {
   "topic": "EV+P duration and dosing in la/mUC",
   "smartphrase": ".evpdose",
-  "last_refresh": "2026-09-01",
-  "next_due": "2027-03-01",
+  "last_refresh": "2026-12-07",
+  "next_due": "2027-06-07",
   "calendar_event_id": "fqla3tcr22rk0mm25cm24ehb20",
   "calendar_event_summary": "Refresh EV+P mUC duration/dosing evidence (.evpdose)",
   "calendar_html": "https://www.google.com/calendar/event?eid=ZnFsYTN0Y3IyMnJrMG1tMjVjbTI0ZWhiMjBfMjAyNzAzMDEgYWxleGFuZGVyYjk1QG0",
   "secondary_pointer": "https://www.guoncologynow.com/post/ev-p-demonstrates-sustained-efficacy-through-3-5-years-in-treatment-naive-la-muc",
   "tracked_pmids": [
     "38446675",
+    "40460988",
     "42618453",
     "42155320",
     "42466532",
     "42612175",
-    "42521985"
+    "42521985",
+    "42727307",
+    "42717277",
+    "42782889"
   ],
   "congress_ids": [
     "JCO.2026.44.16_suppl.4507",
@@ -21,5 +25,5 @@
     "JCO.2026.44.16_suppl.4565",
     "JCO.2026.44.7_suppl.696"
   ],
-  "notes": "No randomized 3-vs-6-cycle EV+P trial in mUC as of 2026-09-01."
+  "notes": "No randomized 3-vs-6-cycle EV+P trial in mUC as of 2026-12-07. DISCUS (platinum then avelumab) is not an EV+P duration trial. New since 2026-09-01: PMID 40460988 (EV-302 2.5-y Ann Oncol), 42727307 (Flatiron rwToT), 42717277 (EV+P exposure-response), 42782889 (Alberta start-dose RWE)."
 }
