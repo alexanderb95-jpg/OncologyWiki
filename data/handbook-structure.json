@@ -1,0 +1,297 @@
+{
+  "version": 1,
+  "diseases": [
+    {
+      "id": "gu/prostate",
+      "title": "Prostate cancer",
+      "groups": [
+        {
+          "id": "localized",
+          "title": "Localized disease",
+          "chapters": [
+            "gu/prostate/localized-low-intermediate-risk",
+            "gu/prostate/localized-high-risk"
+          ]
+        },
+        {
+          "id": "post-treatment",
+          "title": "Postoperative management and recurrence",
+          "chapters": [
+            "gu/prostate/adjuvant-radiotherapy-post-prostatectomy",
+            "gu/prostate/persistent-psa-pn1",
+            "gu/prostate/biochemical-recurrence",
+            "gu/prostate/salvage-radiotherapy-post-prostatectomy",
+            "gu/prostate/oligorecurrent"
+          ]
+        },
+        {
+          "id": "nonmetastatic-resistant",
+          "title": "Nonmetastatic castration-resistant disease",
+          "chapters": [
+            "gu/prostate/nmCRPC"
+          ]
+        },
+        {
+          "id": "metastatic",
+          "title": "Metastatic disease",
+          "chapters": [
+            "gu/prostate/mHSPC",
+            "gu/prostate/mCRPC"
+          ]
+        },
+        {
+          "id": "neuroendocrine",
+          "title": "Neuroendocrine and small-cell disease",
+          "chapters": [
+            "gu/prostate/neuroendocrine-small-cell"
+          ]
+        },
+        {
+          "id": "testing",
+          "title": "Cross-setting testing reference",
+          "chapters": [
+            "gu/prostate/commercial-tests"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gu/bladder",
+      "title": "Bladder / urothelial cancer",
+      "groups": [
+        {
+          "id": "non-muscle-invasive",
+          "title": "Non-muscle-invasive disease",
+          "chapters": [
+            "gu/bladder/nmibc"
+          ]
+        },
+        {
+          "id": "muscle-invasive",
+          "title": "Muscle-invasive and perioperative disease",
+          "chapters": [
+            "gu/bladder/neoadjuvant-mibc",
+            "gu/bladder/bladder-preservation",
+            "gu/bladder/adjuvant-urothelial"
+          ]
+        },
+        {
+          "id": "recurrent-metastatic",
+          "title": "Recurrent and metastatic disease",
+          "chapters": [
+            "gu/bladder/mUC",
+            "gu/bladder/relapse-after-perioperative-therapy",
+            "gu/bladder/post-ev-pembrolizumab"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gu/variant-bladder",
+      "title": "Variant bladder histology",
+      "groups": [
+        {
+          "id": "perioperative",
+          "title": "Perioperative disease",
+          "chapters": [
+            "gu/variant-bladder/perioperative"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gu/utuc",
+      "title": "Upper tract urothelial cancer",
+      "groups": [
+        {
+          "id": "localized",
+          "title": "Localized disease",
+          "chapters": [
+            "gu/utuc/localized-risk-adapted"
+          ]
+        },
+        {
+          "id": "neoadjuvant",
+          "title": "Neoadjuvant and node-positive disease",
+          "chapters": [
+            "gu/utuc/neoadjuvant-node-positive"
+          ]
+        },
+        {
+          "id": "postoperative",
+          "title": "Postoperative treatment",
+          "chapters": [
+            "gu/utuc/adjuvant-post-nephroureterectomy"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gu/kidney",
+      "title": "Kidney cancer",
+      "groups": [
+        {
+          "id": "localized-adjuvant",
+          "title": "Localized, locally advanced and adjuvant management",
+          "chapters": [
+            "gu/kidney/adjuvant-ccrcc",
+            "gu/kidney/oligometastatic-locally-advanced"
+          ]
+        },
+        {
+          "id": "advanced",
+          "title": "Advanced and metastatic disease",
+          "chapters": [
+            "gu/kidney/mRCC",
+            "gu/kidney/non-clear-cell",
+            "gu/kidney/post-adjuvant-io-relapse"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gu/testis",
+      "title": "Testicular / germ-cell tumors",
+      "groups": [
+        {
+          "id": "early-stage",
+          "title": "Early-stage disease",
+          "chapters": [
+            "gu/testis/stage-I-gct",
+            "gu/testis/stage-is-ii"
+          ]
+        },
+        {
+          "id": "metastatic",
+          "title": "Metastatic disease",
+          "chapters": [
+            "gu/testis/metastatic-gct"
+          ]
+        },
+        {
+          "id": "residual",
+          "title": "Postchemotherapy residual disease",
+          "chapters": [
+            "gu/testis/residual-mass"
+          ]
+        },
+        {
+          "id": "relapsed",
+          "title": "Relapsed and refractory disease",
+          "chapters": [
+            "gu/testis/relapsed-refractory"
+          ]
+        },
+        {
+          "id": "survivorship",
+          "title": "Surveillance and survivorship",
+          "chapters": [
+            "gu/testis/survivorship"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gu/penile",
+      "title": "Penile cancer",
+      "groups": [
+        {
+          "id": "advanced",
+          "title": "Regionally advanced and metastatic disease",
+          "chapters": [
+            "gu/penile/advanced"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gu/urethra",
+      "title": "Primary urethral cancer",
+      "groups": [
+        {
+          "id": "advanced",
+          "title": "Locally advanced and metastatic disease",
+          "chapters": [
+            "gu/urethra/advanced"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gu/supportive",
+      "title": "Supportive care and biomarkers",
+      "groups": [
+        {
+          "id": "reference",
+          "title": "Shared clinical references",
+          "chapters": [
+            "gu/supportive/biomarker-testing",
+            "gu/supportive/bone-cardiometabolic-health",
+            "gu/supportive/treatment-toxicity"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sarcoma/soft-tissue",
+      "title": "Soft-tissue sarcoma",
+      "scaffold": true,
+      "groups": [
+        {
+          "id": "localized",
+          "title": "Localized disease",
+          "chapters": []
+        },
+        {
+          "id": "advanced",
+          "title": "Unresectable and metastatic disease",
+          "chapters": []
+        },
+        {
+          "id": "histology",
+          "title": "Histology-specific chapters",
+          "chapters": []
+        }
+      ]
+    },
+    {
+      "id": "sarcoma/gist",
+      "title": "Gastrointestinal stromal tumors (GIST)",
+      "scaffold": true,
+      "groups": [
+        {
+          "id": "localized",
+          "title": "Localized and adjuvant management",
+          "chapters": []
+        },
+        {
+          "id": "advanced",
+          "title": "Advanced disease",
+          "chapters": []
+        }
+      ]
+    },
+    {
+      "id": "sarcoma/bone",
+      "title": "Bone sarcomas",
+      "scaffold": true,
+      "groups": [
+        {
+          "id": "osteosarcoma",
+          "title": "Osteosarcoma",
+          "chapters": []
+        },
+        {
+          "id": "ewing",
+          "title": "Ewing sarcoma",
+          "chapters": []
+        },
+        {
+          "id": "chondrosarcoma",
+          "title": "Chondrosarcoma",
+          "chapters": []
+        }
+      ]
+    }
+  ]
+}

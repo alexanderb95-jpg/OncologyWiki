@@ -1,0 +1,13 @@
+# .GUBLADDERPRESERVATION
+- Counseling: We discussed maximal TURBT followed by concurrent chemotherapy/radiation, versus cystectomy-based treatment. Suitability: stage ***, CIS ***, hydronephrosis ***, baseline bladder function ***, TURBT completeness ***.[^1]
+- Counseling: In BC2001, 2-year freedom from local/regional disease was 67% with fluorouracil/mitomycin plus radiation versus 54% with radiation alone. The trial did not compare bladder preservation with cystectomy, and did not demonstrate a statistically significant OS benefit.[^3]
+- Counseling: Acute grade 3–4 events were 36.0% with chemoradiation versus 27.5% with radiation alone. Discussed urinary/bowel irritation, marrow effects and possible lasting functional changes.[^1][^3]
+- Counseling: Reviewed the newer 2026 pembrolizumab/gemcitabine/radiation phase II report: 2-year bladder-intact DFS 60%, MFS 81%, OS 83%, and grade ≥3 TRAEs 25% (single-arm; no randomized comparator; 48 efficacy patients of 54 enrolled). This does not establish benefit from adding pembrolizumab or equivalence to standard TMT/cystectomy. S1806 and KEYNOTE-992 randomized outcomes remain awaited in the sources checked.[^5][^6][^7]
+- Decision: Radiation oncology and urology review ***; radiosensitizer/protocol ***; maximal TURBT ***; response assessment ***.
+- Monitoring: Report fever, inability to urinate, substantial hematuria, severe diarrhea or dehydration promptly; CBC/renal monitoring per protocol ***.[^1][^3]
+- Follow-up: Cystoscopy every 3 months for 2 years, every 6 months to year 5, then annually; cytology and chest/abdominal/pelvic imaging every 6–12 months for 3–5 years. Recurrent muscle invasion prompts salvage cystectomy assessment.[^2]
+
+- Treatment-duration counseling: The planned radiosensitizing course ends with RT (BC2001: 4 or 6.5 weeks depending on fractionation), followed by surveillance. Investigational pembrolizumab/gemcitabine/RT used four total pembrolizumab doses, not indefinite maintenance. See cited landmark rows.[^9][^10]
+
+- Workup / prescribing review: stage ***, risk ***, renal/hepatic function ***, prior drugs/last dose ***, selected regimen and planned total duration ***. Reviewed chapter-specific dose, stop rules and monitoring; discussed fertility/contraception when applicable. [^11][^12]
+- Counseling: reviewed fluorouracil pump during RT fractions1–5 and 16–20, one mitomycin dose, and finite RT course. Call urgently for fever, chest pain, severe diarrhea/mouth sores, retention or inability to drink. Continuing cystoscopic follow-up and potential salvage cystectomy were discussed. [^11][^12]

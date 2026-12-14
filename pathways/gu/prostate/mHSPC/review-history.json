@@ -1,0 +1,305 @@
+[
+  {
+    "reviews": [
+      {
+        "role": "disease-specialist",
+        "reviewer_id": "/root/prostate_specialist_review",
+        "status": "approved",
+        "content_hash": "49fac2979bc9e6d7562f4ef5a043a98fa8e7e26d42f37556b6a2b49607d63e37",
+        "reviewed_at": "2026-10-21T18:52:12.964073+00:00",
+        "scope": "Independent AI review of final diagnosis, staging/risk, workup, commercial-test context, practical prescribing/monitoring additions, paired phrase and source ledger. Checked applicable 2026 EAU primary passages and current US labels in portable primary-source extraction bundle; selected consequential legacy issues also reviewed. Not a new recertification of every unchanged legacy outcome/toxicity percentage/conference report or inaccessible NCCN recommendation. Existing claim-level access limitations remain. AI reviewer role, not human credentials.",
+        "checks": [
+          "EAU2026 Table4.3 and relevant diagnosis/risk/workup/CRPC/follow-up passages; conventional versus molecular imaging and trial-eligibility distinctions.",
+          "Current ADT, ARPI, PARP, radioligand and taxane/platinum label passages as applicable: indication/biomarker/prior therapy, doses/routes/component schedules, planned duration versus exposure, organ restrictions/interactions, monitoring and hold/restart thresholds.",
+          "Commercial-test model/specimen/setting applicability; prognosis versus interaction versus demonstrated test-guided utility; no unvalidated treatment-omission rule.",
+          "Final evidence/paired phrase/ledger corrections read; source adjacency/access boundaries retained; exact final content hash calculated.",
+          "Checked AKEEGA BRCA2mCSPC versus BRCA1/2mCRPC/prednisone differences; TRUQAP PTEN indication/glucose calendar; PLUVICTO mAPMN/S indication/6-dose cap; current ARPI/taxane labels."
+        ],
+        "findings": [
+          {
+            "id": "mHSPC-monitoring-safety",
+            "severity": "major",
+            "status": "resolved",
+            "resolution": "EAU7.4.6 follow-up at least3–6months with regular imaging/uncertain optimum replaces fixed imaging interval; paired phrase matches. ENZAMET memory impairment13%vs4% is grade1–3; AKEEGA hematologic units corrected."
+          }
+        ]
+      }
+    ],
+    "author_ids": [
+      "/root/prostate_author",
+      "/root"
+    ]
+  },
+  {
+    "reviews": [
+      {
+        "role": "disease-specialist",
+        "reviewer_id": "/root/prostate_specialist_review",
+        "status": "approved",
+        "content_hash": "49fac2979bc9e6d7562f4ef5a043a98fa8e7e26d42f37556b6a2b49607d63e37",
+        "reviewed_at": "2026-10-21T18:52:12.964073+00:00",
+        "scope": "Independent AI review of final diagnosis, staging/risk, workup, commercial-test context, practical prescribing/monitoring additions, paired phrase and source ledger. Checked applicable 2026 EAU primary passages and current US labels in portable primary-source extraction bundle; selected consequential legacy issues also reviewed. Not a new recertification of every unchanged legacy outcome/toxicity percentage/conference report or inaccessible NCCN recommendation. Existing claim-level access limitations remain. AI reviewer role, not human credentials.",
+        "checks": [
+          "EAU2026 Table4.3 and relevant diagnosis/risk/workup/CRPC/follow-up passages; conventional versus molecular imaging and trial-eligibility distinctions.",
+          "Current ADT, ARPI, PARP, radioligand and taxane/platinum label passages as applicable: indication/biomarker/prior therapy, doses/routes/component schedules, planned duration versus exposure, organ restrictions/interactions, monitoring and hold/restart thresholds.",
+          "Commercial-test model/specimen/setting applicability; prognosis versus interaction versus demonstrated test-guided utility; no unvalidated treatment-omission rule.",
+          "Final evidence/paired phrase/ledger corrections read; source adjacency/access boundaries retained; exact final content hash calculated.",
+          "Checked AKEEGA BRCA2mCSPC versus BRCA1/2mCRPC/prednisone differences; TRUQAP PTEN indication/glucose calendar; PLUVICTO mAPMN/S indication/6-dose cap; current ARPI/taxane labels."
+        ],
+        "findings": [
+          {
+            "id": "mHSPC-monitoring-safety",
+            "severity": "major",
+            "status": "resolved",
+            "resolution": "EAU7.4.6 follow-up at least3–6months with regular imaging/uncertain optimum replaces fixed imaging interval; paired phrase matches. ENZAMET memory impairment13%vs4% is grade1–3; AKEEGA hematologic units corrected."
+          }
+        ]
+      },
+      {
+        "role": "journal-editor",
+        "reviewer_id": "/root/prostate_editor_review",
+        "status": "approved",
+        "content_hash": "2cb92f4e3b5326b4281ff300c12f16cf6b1a7975a90dd321bc007850215de273",
+        "reviewed_at": "2026-10-21T19:03:43.692503+00:00",
+        "scope": "Independent journal-editor AI read of complete clinical chapter body and paired clinic phrase, including final coordinator revisions. Checked specialist-reference organization, setting relevance, repetition, preservation of decision-changing qualifications, numeric/comparator/duration meaning and source-access disclosures. Reviewed revision-ledger entries and citation targets. This is editorial approval, not an independent re-extraction of all legacy clinical outcomes, labels or inaccessible guideline text; disease-specialist approval must independently match this final hash. AI role, not human credentials.",
+        "checks": [
+          "Read all disease-state, risk/workup/testing, treatment/regimen, monitoring, surveillance, evidence and paired-phrase content for concise specialist utility.",
+          "Requested corrections to duplicated prose, incorrect setting spillover, stale review text and ambiguous outcome wording; reread the resulting passages.",
+          "Confirmed shortening retained doses/units/component schedules, planned duration versus DOR, named comparison arms, trial applicability, assay-utility limitations and clinically actionable monitoring.",
+          "Confirmed every numbered evidence/phrase citation marker resolves to a numbered Sources entry; source-status/corrigendum and legacy-access limits remain explicit.",
+          "Calculated hash of final evidence.md, dotphrase.md and source-audit.json; preserved independent specialist record and review history."
+        ],
+        "findings": [
+          {
+            "id": "editor-setting-concision",
+            "severity": "major",
+            "status": "resolved",
+            "resolution": "Removed duplicated treatment-selection table and definition; replaced unsupported median-OS wording with OS benefit and retained the named ARASENS comparator/HR. Removed irrelevant RT-duration caveat and obsolete unspecified-ADT-product text. Interruption evidence, trial rules, confidence levels and uncertainty remain."
+          }
+        ]
+      }
+    ],
+    "author_ids": [
+      "/root/prostate_author",
+      "/root"
+    ]
+  },
+  {
+    "reviews": [
+      {
+        "role": "disease-specialist",
+        "reviewer_id": "/root/prostate_specialist_review",
+        "status": "approved",
+        "content_hash": "2cb92f4e3b5326b4281ff300c12f16cf6b1a7975a90dd321bc007850215de273",
+        "reviewed_at": "2026-10-21T19:07:09.614371+00:00",
+        "scope": "Independent AI review of final diagnosis, staging/risk, workup, commercial-test context, practical prescribing/monitoring additions, paired phrase and source ledger. Checked applicable 2026 EAU primary passages and current US labels in portable primary-source extraction bundle; selected consequential legacy issues also reviewed. Not a new recertification of every unchanged legacy outcome/toxicity percentage/conference report or inaccessible NCCN recommendation. Existing claim-level access limitations remain. AI reviewer role, not human credentials. Final editorial/root revision independently rechecked on 2026-10-21; original source and legacy-review scope unchanged.",
+        "checks": [
+          "EAU2026 Table4.3 and relevant diagnosis/risk/workup/CRPC/follow-up passages; conventional versus molecular imaging and trial-eligibility distinctions.",
+          "Current ADT, ARPI, PARP, radioligand and taxane/platinum label passages as applicable: indication/biomarker/prior therapy, doses/routes/component schedules, planned duration versus exposure, organ restrictions/interactions, monitoring and hold/restart thresholds.",
+          "Commercial-test model/specimen/setting applicability; prognosis versus interaction versus demonstrated test-guided utility; no unvalidated treatment-omission rule.",
+          "Final evidence/paired phrase/ledger corrections read; source adjacency/access boundaries retained; exact final content hash calculated.",
+          "Checked AKEEGA BRCA2mCSPC versus BRCA1/2mCRPC/prednisone differences; TRUQAP PTEN indication/glucose calendar; PLUVICTO mAPMN/S indication/6-dose cap; current ARPI/taxane labels.",
+          "Final editorial revision reread: inspected previous/replacement ledger passages and actual final chapter/phrase context. Removed repetitions and irrelevant disease-setting text without losing eligibility, dose/duration/monitoring, assay uncertainty or source limitations. ARASENS phrase now correctly reports OS benefit without asserting a median; treatment/sequence qualifiers remain. No new consequential unsupported claim introduced."
+        ],
+        "findings": [
+          {
+            "id": "mHSPC-monitoring-safety",
+            "severity": "major",
+            "status": "resolved",
+            "resolution": "EAU7.4.6 follow-up at least3–6months with regular imaging/uncertain optimum replaces fixed imaging interval; paired phrase matches. ENZAMET memory impairment13%vs4% is grade1–3; AKEEGA hematologic units corrected."
+          }
+        ]
+      },
+      {
+        "role": "journal-editor",
+        "reviewer_id": "/root/prostate_editor_review",
+        "status": "approved",
+        "content_hash": "2cb92f4e3b5326b4281ff300c12f16cf6b1a7975a90dd321bc007850215de273",
+        "reviewed_at": "2026-10-21T19:03:43.692503+00:00",
+        "scope": "Independent journal-editor AI read of complete clinical chapter body and paired clinic phrase, including final coordinator revisions. Checked specialist-reference organization, setting relevance, repetition, preservation of decision-changing qualifications, numeric/comparator/duration meaning and source-access disclosures. Reviewed revision-ledger entries and citation targets. This is editorial approval, not an independent re-extraction of all legacy clinical outcomes, labels or inaccessible guideline text; disease-specialist approval must independently match this final hash. AI role, not human credentials.",
+        "checks": [
+          "Read all disease-state, risk/workup/testing, treatment/regimen, monitoring, surveillance, evidence and paired-phrase content for concise specialist utility.",
+          "Requested corrections to duplicated prose, incorrect setting spillover, stale review text and ambiguous outcome wording; reread the resulting passages.",
+          "Confirmed shortening retained doses/units/component schedules, planned duration versus DOR, named comparison arms, trial applicability, assay-utility limitations and clinically actionable monitoring.",
+          "Confirmed every numbered evidence/phrase citation marker resolves to a numbered Sources entry; source-status/corrigendum and legacy-access limits remain explicit.",
+          "Calculated hash of final evidence.md, dotphrase.md and source-audit.json; preserved independent specialist record and review history."
+        ],
+        "findings": [
+          {
+            "id": "editor-setting-concision",
+            "severity": "major",
+            "status": "resolved",
+            "resolution": "Removed duplicated treatment-selection table and definition; replaced unsupported median-OS wording with OS benefit and retained the named ARASENS comparator/HR. Removed irrelevant RT-duration caveat and obsolete unspecified-ADT-product text. Interruption evidence, trial rules, confidence levels and uncertainty remain."
+          }
+        ]
+      }
+    ],
+    "author_ids": [
+      "/root/prostate_author",
+      "/root"
+    ]
+  },
+  {
+    "reviews": [
+      {
+        "role": "disease-specialist",
+        "reviewer_id": "/root/specialist_oct26",
+        "status": "approved",
+        "content_hash": "d8d0740bd8d4404d786af5dac5ad293e6397b6fdafa0d24356ed736e6724644e",
+        "reviewed_at": "2026-10-26T12:22:15.567460+00:00",
+        "preferences_revision": "2026-10-26.1",
+        "preferences_sha256": "cfb18da18532ca57537216bfdcd6054b4f745f8c45ebd3669f5981660c57addb",
+        "scope": "2026-10-26 generated-figure removal only. Reviewed evidence, paired phrase and audit diffs against baseline. Unchanged clinical claims not recertified.",
+        "checks": [
+          "EP-011 removal preserves numerical outcomes and clinical source citations in text/tables",
+          "Compared all three hashed files against baseline; only figure/caption removals, figure-only ledger removal and changelog changes",
+          "Clinical review dates and paired counseling unchanged"
+        ],
+        "findings": []
+      },
+      {
+        "role": "journal-editor",
+        "reviewer_id": "/root/editor_oct26",
+        "status": "approved",
+        "content_hash": "d8d0740bd8d4404d786af5dac5ad293e6397b6fdafa0d24356ed736e6724644e",
+        "reviewed_at": "2026-10-26T12:23:10.571480+00:00",
+        "preferences_revision": "2026-10-26.1",
+        "preferences_sha256": "cfb18da18532ca57537216bfdcd6054b4f745f8c45ebd3669f5981660c57addb",
+        "scope": "Independent editorial review of 2026-10-26 figure removal against archived prior source state. Evidence, phrase and audit diffs read. Unchanged legacy clinical claims are not recertified.",
+        "checks": [
+          "EP-001 and EP-002 concise specialist presentation and restrained emphasis",
+          "EP-004, EP-005 and EP-011 numerical outcomes, comparator qualifications and citations retained after removal of generated figures",
+          "Clinical review dates unchanged for presentation-only edit",
+          "Paired phrase unchanged; figure-only audit removals limited to presentation descriptions",
+          "KEYNOTE subsection heading may remain as legacy anchor without a figure"
+        ],
+        "findings": []
+      }
+    ],
+    "author_ids": [
+      "/root",
+      "/root/duration_author_oct26",
+      "/root/mcrpc_author_oct26",
+      "/root/pet_author_oct26",
+      "/root/prostate_author"
+    ]
+  },
+  {
+    "reviews": [
+      {
+        "role": "disease-specialist",
+        "reviewer_id": "/root/takeaway_specialist",
+        "status": "approved",
+        "content_hash": "84947cdb8798958acebe75eb26ac5e9a7fa36ba3ce1d1739f6f226f41ecf7d90",
+        "reviewed_at": "2026-10-26T15:17:43.974182+00:00",
+        "preferences_revision": "2026-10-26.3",
+        "preferences_sha256": "a19bf8d926bb6f141246c312095afce5af48350d4053b54e5f5005fcddb214e9",
+        "scope": "Scoped landmark takeaway reorganization. Reviewed final evidence against pre-edit baseline and verified preservation of paired phrase and noninterpretation table cells. Existing cited outcomes and clinical selection text support the condensed interpretations. No new source extraction or blanket legacy claim recertification. NCCN completeness not certified.",
+        "checks": [
+          "EP-001, EP-004, EP-005, EP-006, EP-009, EP-012 and EP-013 applied within scope",
+          "Population, comparator, numerical endpoints, duration, DOR and source-access boundaries retained",
+          "Final presentation mappings match actual changed table rows",
+          "Clinical dates unchanged and paired counseling retained"
+        ],
+        "findings": []
+      },
+      {
+        "role": "journal-editor",
+        "reviewer_id": "/root/takeaway_editor",
+        "status": "approved",
+        "content_hash": "84947cdb8798958acebe75eb26ac5e9a7fa36ba3ce1d1739f6f226f41ecf7d90",
+        "reviewed_at": "2026-10-26T15:17:26.218933+00:00",
+        "scope": "Scoped editorial review of landmark/key evidence table headings and cited takeaway reorganization against archived prior source state. Read changed row interpretations with surrounding clinical context, preserved paired phrases, and corrected exact original-to-final presentation mappings. Does not recertify legacy clinical claims or NCCN reference completeness.",
+        "checks": [
+          "EP-001 concise specialist utility",
+          "EP-002 restrained emphasis",
+          "EP-004 adjacent citations and mapped provenance",
+          "EP-005 named comparator and applicability boundaries preserved",
+          "EP-006 duration and DOR retained",
+          "EP-009 noninferiority, phase-II and subgroup limitations retained",
+          "EP-012 actionable cited interpretation columns",
+          "EP-013 no implied guideline completeness",
+          "Final changed rows map exactly to baseline and final text"
+        ],
+        "findings": [
+          {
+            "id": "editor-prostate-audit-mappings",
+            "severity": "major",
+            "status": "resolved",
+            "resolution": "Replaced duplicate-first-cell false mappings with actual changed unique landmark rows, verified exact baseline and current text."
+          }
+        ],
+        "preferences_revision": "2026-10-26.3",
+        "preferences_sha256": "a19bf8d926bb6f141246c312095afce5af48350d4053b54e5f5005fcddb214e9"
+      }
+    ],
+    "author_ids": [
+      "/root",
+      "/root/duration_author_oct26",
+      "/root/mcrpc_author_oct26",
+      "/root/pet_author_oct26",
+      "/root/prostate_author",
+      "/root/takeaways_nonprostate"
+    ]
+  },
+  {
+    "author_ids": [
+      "/root",
+      "/root/duration_author_oct26",
+      "/root/esmo_bladder_expansion",
+      "/root/esmo_kidney_expansion",
+      "/root/esmo_prostate_expansion",
+      "/root/mcrpc_author_oct26",
+      "/root/pet_author_oct26",
+      "/root/prostate_author",
+      "/root/takeaways_nonprostate"
+    ],
+    "reviews": [
+      {
+        "role": "disease-specialist",
+        "reviewer_id": "/root/esmo_specialist_review",
+        "status": "approved",
+        "content_hash": "a7135ca88d0d633e8df54d8b06cd6ed286a81573a419fe20f479525b79208926",
+        "reviewed_at": "2026-10-27T20:49:13.683861+00:00",
+        "scope": "CAPItello-281 updated OS and long-term PEACE-1 new evidence/counseling/ledger plus interaction correction to earlier OS wording. Independently verified LBA56,2215O and PMID42918424. Descriptive OS analysis not crossing alpha threshold, PTEN IHC population and docetaxel subgroup comparator retained. Existing approval and prescribing content not recertified. Unchanged legacy clinical content excluded.",
+        "checks": [
+          "EP-004 independent retrieval and reading of primary abstract Methods, Results and tables; journal abstract access limits retained",
+          "EP-005 named comparators, population, evaluability denominators and endpoint definitions verified",
+          "EP-006 planned cycles, duration and caps distinguished from observed exposure and response duration; absent data not invented",
+          "EP-009 negative superiority results not treated as equivalence; exploratory signals not treated as established benefit",
+          "EP-010 separate specialist execution independent of authors; paired counseling checked",
+          "EP-012 treatment takeaway and consequential uncertainty preserved",
+          "EP-014 meeting/year, conference versus journal status and selected coverage boundaries verified"
+        ],
+        "findings": [
+          {
+            "id": "CAPITELLO-OLD-OS-WORDING",
+            "severity": "minor",
+            "status": "resolved",
+            "resolution": "Earlier OS immaturity statement time-qualified to primary analysis, updated counseling records missed statistical threshold."
+          }
+        ],
+        "preferences_revision": "2026-10-27.2",
+        "preferences_sha256": "bf6b06fe4f00cfc502135a6266062a4b23cdf0f2229506beb9c3231a85125970"
+      },
+      {
+        "role": "journal-editor",
+        "reviewer_id": "/root/conference_ui",
+        "status": "approved",
+        "content_hash": "a7135ca88d0d633e8df54d8b06cd6ed286a81573a419fe20f479525b79208926",
+        "reviewed_at": "2026-10-27T20:48:58.419560+00:00",
+        "preferences_revision": "2026-10-27.2",
+        "preferences_sha256": "bf6b06fe4f00cfc502135a6266062a4b23cdf0f2229506beb9c3231a85125970",
+        "scope": "CAPItello-281 updated OS and PEACE-1 long-term survival additions, corresponding paired counseling and source-ledger entries. All unchanged legacy claims excluded from recertification.",
+        "checks": [
+          "Read editorial preference revision 2026-10-27.2 and review workflow.",
+          "Reviewed concise specialist wording, explicit population and comparator, treatment-duration/DOR reporting and consequential uncertainty without unnecessary emphasis.",
+          "Read new clinical rows and paired counseling against their ledger entries and cached original congress abstract Methods/Results/Conclusions for editorial applicability. Independent specialist review remains responsible for full clinical verification.",
+          "Checked new citation numbers resolve, source-adjacent citations and source-access limitations are retained, and no conference result is promoted to a new regulatory indication.",
+          "Checked negative results, subgroup analyses, phase I/II signals and journal companions are clearly distinguished from confirmatory practice evidence."
+        ],
+        "findings": []
+      }
+    ]
+  }
+]

@@ -1,0 +1,343 @@
+[
+  {
+    "author_ids": [
+      "/root",
+      "/root/urothelial_author"
+    ],
+    "reviews": [
+      {
+        "role": "disease-specialist",
+        "reviewer_id": "/root/urothelial_specialist_review",
+        "status": "approved",
+        "content_hash": "27ce33b6aac27c18fb3a0ac8c9b87428a355515accdbd2e169596e9203d7da81",
+        "reviewed_at": "2026-10-21T18:55:44.863967+00:00",
+        "scope": "Independent AI disease-and-indication review of the 2026-10-21 diagnosis/staging, workup, commercial testing, operational prescribing and monitoring additions, paired phrase and claim ledger; final corrective passages re-read. Primary label/guideline/protocol text checked against doses, durations, eligibility, assay applicability and safety actions. Existing landmark efficacy/readouts were checked for internal consistency and retained limitations, not exhaustively recertified against every original publication. This is an AI review, not human specialist certification.",
+        "checks": [
+          "Read clinical chapter, paired phrase and source-audit records; verified linked source identifiers and additions against retrieved primary passages.",
+          "Checked current US indication boundaries separately from guideline-supported off-label protocols and investigational use.",
+          "Checked component doses, routes, schedules, caps, renal restrictions and key hold/restart/permanent-stop thresholds.",
+          "Checked disease definitions, TNM/risk classification and commercial-test setting applicability, prognosis/prediction/utility boundaries.",
+          "Preserved planned treatment duration versus observed exposure and DOR versus nonresponse endpoints; retained access-limited legacy readouts.",
+          "Re-read coordinator corrections and confirmed essential counseling and source-specific limitations."
+        ],
+        "findings": [
+          {
+            "id": "anktiva-citation",
+            "severity": "minor",
+            "status": "resolved",
+            "resolution": "Expanded papillary-only indication now cites the 2026-10-14 FDA notice adjacent to the regimen and in the ledger; older CIS-only DailyMed limitations are retained."
+          },
+          {
+            "id": "agent-specific-pneumonitis",
+            "severity": "major",
+            "status": "resolved",
+            "resolution": "Removed blanket recurrent-grade-2 permanent-stop instruction. Pembrolizumab-specific recurrence rule is named and separately cited where applicable; other agents use their own restart/discontinuation tables."
+          }
+        ],
+        "source_context": {
+          "retrieved_source_cache": "/Users/Alex/Documents/ChatGPT/Clinical/work/urothelial-handbook-20261021",
+          "primary_sources": [
+            "EAU 2026 NMIBC full guideline",
+            "AUA/SUO NMIBC guideline amended2024",
+            "TICE BCG US prescribing information",
+            "KEYTRUDA US prescribing information, July2026",
+            "IMFINZI US prescribing information, May2026 bladder indications",
+            "ADSTILADRIN US prescribing information, March2026",
+            "INLEXZO US prescribing information, September2025",
+            "Signatera CDx FDA technical document, P260004",
+            "TECENTRIQ US prescribing information, current2026 label",
+            "ANKTIVA US prescribing information, available CIS label",
+            "ZUSDURI US prescribing information, June2025",
+            "eviQ4320 intravesical gemcitabine/docetaxel"
+          ],
+          "access_boundaries": "EA8141 original dosing supplement unavailable; eviQ schedule explicitly identified as an operational example. ANKTIVA older DailyMed indication is separated from the independently opened October 14 FDA expansion. No hidden full-text access is assumed."
+        }
+      },
+      {
+        "role": "journal-editor",
+        "reviewer_id": "/root/urothelial_editor_review",
+        "status": "approved",
+        "content_hash": "fff0d3229e8ebb113738e4ace3657c5cc301ca853527248b6d9e15ba1108b4b8",
+        "reviewed_at": "2026-10-21T19:07:46.889589+00:00",
+        "scope": "Independent AI journal-editor review of complete evidence chapter and paired clinic phrase, source-adjacent citations, source-list and audit scope/access metadata. Reviewed diagnosis, staging, workup, testing, prescribing, monitoring, sequencing, duration/DOR and research boundaries for concise specialist utility and internal consistency; re-read coordinator corrections. This editorial review does not independently recertify unchanged legacy quantitative outcomes or replace the disease-specialist primary-source review.",
+        "checks": [
+          "Read complete evidence and paired phrase; checked setting relevance and repetition.",
+          "Preserved named comparator, dose, duration, serious toxicity, monitoring cadence and uncertainty in proposed shortening.",
+          "Checked numbered citation targets and separation of FDA, guideline, protocol and investigational statements.",
+          "Re-read final corrected passages and audit revision history; author/coordinator made edits, reviewer did not author clinical content."
+        ],
+        "findings": [
+          {
+            "id": "salvage-duplication",
+            "severity": "minor",
+            "status": "resolved",
+            "resolution": "Removed repeated gemcitabine/docetaxel summary; detailed off-label doses and research boundaries retained."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "author_ids": [
+      "/root",
+      "/root/urothelial_author"
+    ],
+    "reviews": [
+      {
+        "role": "disease-specialist",
+        "reviewer_id": "/root/urothelial_specialist_review",
+        "status": "approved",
+        "content_hash": "27ce33b6aac27c18fb3a0ac8c9b87428a355515accdbd2e169596e9203d7da81",
+        "reviewed_at": "2026-10-21T18:55:44.863967+00:00",
+        "scope": "Independent AI disease-and-indication review of the 2026-10-21 diagnosis/staging, workup, commercial testing, operational prescribing and monitoring additions, paired phrase and claim ledger; final corrective passages re-read. Primary label/guideline/protocol text checked against doses, durations, eligibility, assay applicability and safety actions. Existing landmark efficacy/readouts were checked for internal consistency and retained limitations, not exhaustively recertified against every original publication. This is an AI review, not human specialist certification.",
+        "checks": [
+          "Read clinical chapter, paired phrase and source-audit records; verified linked source identifiers and additions against retrieved primary passages.",
+          "Checked current US indication boundaries separately from guideline-supported off-label protocols and investigational use.",
+          "Checked component doses, routes, schedules, caps, renal restrictions and key hold/restart/permanent-stop thresholds.",
+          "Checked disease definitions, TNM/risk classification and commercial-test setting applicability, prognosis/prediction/utility boundaries.",
+          "Preserved planned treatment duration versus observed exposure and DOR versus nonresponse endpoints; retained access-limited legacy readouts.",
+          "Re-read coordinator corrections and confirmed essential counseling and source-specific limitations."
+        ],
+        "findings": [
+          {
+            "id": "anktiva-citation",
+            "severity": "minor",
+            "status": "resolved",
+            "resolution": "Expanded papillary-only indication now cites the 2026-10-14 FDA notice adjacent to the regimen and in the ledger; older CIS-only DailyMed limitations are retained."
+          },
+          {
+            "id": "agent-specific-pneumonitis",
+            "severity": "major",
+            "status": "resolved",
+            "resolution": "Removed blanket recurrent-grade-2 permanent-stop instruction. Pembrolizumab-specific recurrence rule is named and separately cited where applicable; other agents use their own restart/discontinuation tables."
+          }
+        ],
+        "source_context": {
+          "retrieved_source_cache": "/Users/Alex/Documents/ChatGPT/Clinical/work/urothelial-handbook-20261021",
+          "primary_sources": [
+            "EAU 2026 NMIBC full guideline",
+            "AUA/SUO NMIBC guideline amended2024",
+            "TICE BCG US prescribing information",
+            "KEYTRUDA US prescribing information, July2026",
+            "IMFINZI US prescribing information, May2026 bladder indications",
+            "ADSTILADRIN US prescribing information, March2026",
+            "INLEXZO US prescribing information, September2025",
+            "Signatera CDx FDA technical document, P260004",
+            "TECENTRIQ US prescribing information, current2026 label",
+            "ANKTIVA US prescribing information, available CIS label",
+            "ZUSDURI US prescribing information, June2025",
+            "eviQ4320 intravesical gemcitabine/docetaxel"
+          ],
+          "access_boundaries": "EA8141 original dosing supplement unavailable; eviQ schedule explicitly identified as an operational example. ANKTIVA older DailyMed indication is separated from the independently opened October 14 FDA expansion. No hidden full-text access is assumed."
+        }
+      },
+      {
+        "role": "journal-editor",
+        "reviewer_id": "/root/urothelial_editor_review",
+        "status": "approved",
+        "content_hash": "fff0d3229e8ebb113738e4ace3657c5cc301ca853527248b6d9e15ba1108b4b8",
+        "reviewed_at": "2026-10-21T19:07:46.889589+00:00",
+        "scope": "Independent AI journal-editor review of complete evidence chapter and paired clinic phrase, source-adjacent citations, source-list and audit scope/access metadata. Reviewed diagnosis, staging, workup, testing, prescribing, monitoring, sequencing, duration/DOR and research boundaries for concise specialist utility and internal consistency; re-read coordinator corrections. This editorial review does not independently recertify unchanged legacy quantitative outcomes or replace the disease-specialist primary-source review.",
+        "checks": [
+          "Read complete evidence and paired phrase; checked setting relevance and repetition.",
+          "Preserved named comparator, dose, duration, serious toxicity, monitoring cadence and uncertainty in proposed shortening.",
+          "Checked numbered citation targets and separation of FDA, guideline, protocol and investigational statements.",
+          "Re-read final corrected passages and audit revision history; author/coordinator made edits, reviewer did not author clinical content."
+        ],
+        "findings": [
+          {
+            "id": "salvage-duplication",
+            "severity": "minor",
+            "status": "resolved",
+            "resolution": "Removed repeated gemcitabine/docetaxel summary; detailed off-label doses and research boundaries retained."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "author_ids": [
+      "/root",
+      "/root/urothelial_author"
+    ],
+    "reviews": [
+      {
+        "role": "disease-specialist",
+        "reviewer_id": "/root/urothelial_specialist_review",
+        "status": "approved",
+        "content_hash": "fff0d3229e8ebb113738e4ace3657c5cc301ca853527248b6d9e15ba1108b4b8",
+        "reviewed_at": "2026-10-21T19:12:11.370703+00:00",
+        "scope": "Independent AI disease-and-indication review of the 2026-10-21 diagnosis/staging, workup, commercial testing, operational prescribing and monitoring additions, paired phrase and claim ledger; final corrective passages re-read. Primary label/guideline/protocol text checked against doses, durations, eligibility, assay applicability and safety actions. Existing landmark efficacy/readouts were checked for internal consistency and retained limitations, not exhaustively recertified against every original publication. This is an AI review, not human specialist certification. Final post-editor review: independently reread audit revision history and the affected final clinical/paired-phrase passages; accepted editorial shortening only where clinical meaning and limitations remain. This is not a hash-only renewal.",
+        "checks": [
+          "Read clinical chapter, paired phrase and source-audit records; verified linked source identifiers and additions against retrieved primary passages.",
+          "Checked current US indication boundaries separately from guideline-supported off-label protocols and investigational use.",
+          "Checked component doses, routes, schedules, caps, renal restrictions and key hold/restart/permanent-stop thresholds.",
+          "Checked disease definitions, TNM/risk classification and commercial-test setting applicability, prognosis/prediction/utility boundaries.",
+          "Preserved planned treatment duration versus observed exposure and DOR versus nonresponse endpoints; retained access-limited legacy readouts.",
+          "Re-read coordinator corrections and confirmed essential counseling and source-specific limitations.",
+          "Reread gemcitabine/docetaxel consolidation; full sequential intravesical doses, dwell, induction, maintenance and urinary precautions remain. Approved versus investigational distinctions and no cross-trial CR ranking remain."
+        ],
+        "findings": [
+          {
+            "id": "anktiva-citation",
+            "severity": "minor",
+            "status": "resolved",
+            "resolution": "Expanded papillary-only indication now cites the 2026-10-14 FDA notice adjacent to the regimen and in the ledger; older CIS-only DailyMed limitations are retained."
+          },
+          {
+            "id": "agent-specific-pneumonitis",
+            "severity": "major",
+            "status": "resolved",
+            "resolution": "Removed blanket recurrent-grade-2 permanent-stop instruction. Pembrolizumab-specific recurrence rule is named and separately cited where applicable; other agents use their own restart/discontinuation tables."
+          }
+        ],
+        "source_context": {
+          "retrieved_source_cache": "/Users/Alex/Documents/ChatGPT/Clinical/work/urothelial-handbook-20261021",
+          "primary_sources": [
+            "EAU 2026 NMIBC full guideline",
+            "AUA/SUO NMIBC guideline amended2024",
+            "TICE BCG US prescribing information",
+            "KEYTRUDA US prescribing information, July2026",
+            "IMFINZI US prescribing information, May2026 bladder indications",
+            "ADSTILADRIN US prescribing information, March2026",
+            "INLEXZO US prescribing information, September2025",
+            "Signatera CDx FDA technical document, P260004",
+            "TECENTRIQ US prescribing information, current2026 label",
+            "ANKTIVA US prescribing information, available CIS label",
+            "ZUSDURI US prescribing information, June2025",
+            "eviQ4320 intravesical gemcitabine/docetaxel"
+          ],
+          "access_boundaries": "EA8141 original dosing supplement unavailable; eviQ schedule explicitly identified as an operational example. ANKTIVA older DailyMed indication is separated from the independently opened October 14 FDA expansion. No hidden full-text access is assumed.",
+          "final_editorial_rereview": "Reread gemcitabine/docetaxel consolidation; full sequential intravesical doses, dwell, induction, maintenance and urinary precautions remain. Approved versus investigational distinctions and no cross-trial CR ranking remain."
+        }
+      },
+      {
+        "role": "journal-editor",
+        "reviewer_id": "/root/urothelial_editor_review",
+        "status": "approved",
+        "content_hash": "fff0d3229e8ebb113738e4ace3657c5cc301ca853527248b6d9e15ba1108b4b8",
+        "reviewed_at": "2026-10-21T19:07:46.889589+00:00",
+        "scope": "Independent AI journal-editor review of complete evidence chapter and paired clinic phrase, source-adjacent citations, source-list and audit scope/access metadata. Reviewed diagnosis, staging, workup, testing, prescribing, monitoring, sequencing, duration/DOR and research boundaries for concise specialist utility and internal consistency; re-read coordinator corrections. This editorial review does not independently recertify unchanged legacy quantitative outcomes or replace the disease-specialist primary-source review.",
+        "checks": [
+          "Read complete evidence and paired phrase; checked setting relevance and repetition.",
+          "Preserved named comparator, dose, duration, serious toxicity, monitoring cadence and uncertainty in proposed shortening.",
+          "Checked numbered citation targets and separation of FDA, guideline, protocol and investigational statements.",
+          "Re-read final corrected passages and audit revision history; author/coordinator made edits, reviewer did not author clinical content."
+        ],
+        "findings": [
+          {
+            "id": "salvage-duplication",
+            "severity": "minor",
+            "status": "resolved",
+            "resolution": "Removed repeated gemcitabine/docetaxel summary; detailed off-label doses and research boundaries retained."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "reviews": [
+      {
+        "role": "disease-specialist",
+        "reviewer_id": "/root/takeaway_specialist",
+        "status": "approved",
+        "content_hash": "460ce6d17055e9216485f44623f5973c2e70d3cb2632ff992cd7e15f0d65ca42",
+        "reviewed_at": "2026-10-26T15:15:52.966858+00:00",
+        "preferences_revision": "2026-10-26.3",
+        "preferences_sha256": "a19bf8d926bb6f141246c312095afce5af48350d4053b54e5f5005fcddb214e9",
+        "scope": "Scoped landmark takeaway reorganization. Independently compared new summaries with baseline numerical rows, treatment selection and prescribing passages and source-audit mappings. No new source retrieval or blanket legacy claim recertification. NCCN bibliography completeness remains outside this approval.",
+        "checks": [
+          "EP-001, EP-004, EP-005, EP-006, EP-009, EP-012, EP-013 applied within scope",
+          "Summaries preserve comparator, population, endpoint, uncertainty, approved-versus-trial boundaries",
+          "Existing numerical outcomes, duration, DOR and paired counseling retained",
+          "Re-read final editorial refinements and audited provenance; no complete NCCN audit claimed"
+        ],
+        "findings": []
+      },
+      {
+        "role": "journal-editor",
+        "reviewer_id": "/root/takeaway_editor",
+        "status": "approved",
+        "content_hash": "460ce6d17055e9216485f44623f5973c2e70d3cb2632ff992cd7e15f0d65ca42",
+        "reviewed_at": "2026-10-26T15:15:38.658654+00:00",
+        "scope": "Scoped editorial review of landmark/key evidence table headings and cited takeaway reorganization against /tmp/handbook-takeaway-baseline. Checked current table text, retained outcome/duration/comparator cells, paired phrase preservation and presentation provenance mappings where added. Does not recertify legacy claims or NCCN bibliography completeness.",
+        "checks": [
+          "EP-001 concise specialist utility",
+          "EP-002 restrained emphasis",
+          "EP-004 source-adjacent citation preservation",
+          "EP-005 comparator and applicability limits retained",
+          "EP-006 planned duration and DOR unchanged",
+          "EP-009 interpretation does not imply equivalence or causality",
+          "EP-012 explicit takeaway/interpretation table content",
+          "EP-013 no claim of completed NCCN audit",
+          "Inspected changed row structure and interpretation in context; no new malformed landmark row found"
+        ],
+        "findings": [],
+        "preferences_revision": "2026-10-26.3",
+        "preferences_sha256": "a19bf8d926bb6f141246c312095afce5af48350d4053b54e5f5005fcddb214e9"
+      }
+    ],
+    "author_ids": [
+      "/root",
+      "/root/takeaways_nonprostate",
+      "/root/urothelial_author"
+    ]
+  },
+  {
+    "author_ids": [
+      "/root",
+      "/root/esmo_bladder_expansion",
+      "/root/esmo_kidney_expansion",
+      "/root/esmo_prostate_expansion",
+      "/root/takeaways_nonprostate",
+      "/root/urothelial_author"
+    ],
+    "reviews": [
+      {
+        "role": "disease-specialist",
+        "reviewer_id": "/root/esmo_specialist_review",
+        "status": "approved",
+        "content_hash": "5713ddb9768d135770ff7cbedfc54c99f1ea4b5ff6128340ac724cad77bd0579",
+        "reviewed_at": "2026-10-27T20:49:13.682683+00:00",
+        "scope": "POTOMAC papillary-only post hoc subgroup table, counseling and ledger. Independently verified 4737RO and parent trial PMID41115436 abstract for treatment schedule. Cystectomy-free composite distinguished from cystectomy alone; no MFS/OS benefit claimed. Unchanged legacy clinical content excluded.",
+        "checks": [
+          "EP-004 independent retrieval and reading of primary abstract Methods, Results and tables; journal abstract access limits retained",
+          "EP-005 named comparators, population, evaluability denominators and endpoint definitions verified",
+          "EP-006 planned cycles, duration and caps distinguished from observed exposure and response duration; absent data not invented",
+          "EP-009 negative superiority results not treated as equivalence; exploratory signals not treated as established benefit",
+          "EP-010 separate specialist execution independent of authors; paired counseling checked",
+          "EP-012 treatment takeaway and consequential uncertainty preserved",
+          "EP-014 meeting/year, conference versus journal status and selected coverage boundaries verified"
+        ],
+        "findings": [
+          {
+            "id": "POTOMAC-SOURCE-IDENTITY",
+            "severity": "major",
+            "status": "resolved",
+            "resolution": "PMID41115436 correctly identified as2025 parent trial schedule source, not primary publication of2026 papillary-only subgroup."
+          }
+        ],
+        "preferences_revision": "2026-10-27.2",
+        "preferences_sha256": "bf6b06fe4f00cfc502135a6266062a4b23cdf0f2229506beb9c3231a85125970"
+      },
+      {
+        "role": "journal-editor",
+        "reviewer_id": "/root/conference_ui",
+        "status": "approved",
+        "content_hash": "5713ddb9768d135770ff7cbedfc54c99f1ea4b5ff6128340ac724cad77bd0579",
+        "reviewed_at": "2026-10-27T20:48:58.420364+00:00",
+        "preferences_revision": "2026-10-27.2",
+        "preferences_sha256": "bf6b06fe4f00cfc502135a6266062a4b23cdf0f2229506beb9c3231a85125970",
+        "scope": "POTOMAC papillary-only exploratory subgroup addition, parent-trial schedule source distinction, paired counseling and source ledger. All unchanged legacy claims excluded from recertification.",
+        "checks": [
+          "Read editorial preference revision 2026-10-27.2 and review workflow.",
+          "Reviewed concise specialist wording, explicit population and comparator, treatment-duration/DOR reporting and consequential uncertainty without unnecessary emphasis.",
+          "Read new clinical rows and paired counseling against their ledger entries and cached original congress abstract Methods/Results/Conclusions for editorial applicability. Independent specialist review remains responsible for full clinical verification.",
+          "Checked new citation numbers resolve, source-adjacent citations and source-access limitations are retained, and no conference result is promoted to a new regulatory indication.",
+          "Checked negative results, subgroup analyses, phase I/II signals and journal companions are clearly distinguished from confirmatory practice evidence."
+        ],
+        "findings": []
+      }
+    ]
+  }
+]

@@ -1,0 +1,182 @@
+{
+  "author_ids": [
+    "a3d2e4efb12faa7c9",
+    "ad1f21eb14aeeb7bf",
+    "claude-author-lung-status-pass-20261214",
+    "claude-author-nsclc-cns-oligo-20261214"
+  ],
+  "reviews": [
+    {
+      "role": "disease-specialist",
+      "reviewer_id": "a1a096fea752122dc",
+      "status": "approved",
+      "content_hash": "8ba4f2bac4cb4b3577b83c66d309569e8bc7d21a80894d09bb4c6b9f36ae6e2f",
+      "reviewed_at": "2026-12-14T23:20:00-05:00",
+      "preferences_revision": "2026-12-13.1",
+      "preferences_sha256": "d35e3f021225b9e4c92eb49e3b6bb616de53e3855047b3f8a5d08efe983f2022",
+      "scope": "Status-only delta review (3 rounds) of the status-line and residual-status-wording passes against the pre-pass snapshot of the clinically approved content; unchanged clinical content not re-reviewed; NCCN not used. Delta re-review of status pass 3 across 20 lung chapters. I recomputed all 20 hashes, ran diff -r against after-pass2 and against the original pre-pass snapshot, and ran a structured JSON diff of every source-audit.json against after-pass2. I did word-level diffs of the two changed SCLC evidence files, a claim-text vs source-line check for all chapters, and a site/ link check for the two SCLC pages. I spot-checked the author's grep3_after.txt (286 lines; all non-changelog hits classified) and ran my own grep for chapter or review status wording outside changelogs in evidence, dotphrase and aud",
+      "checks": [
+        "review.json unchanged; snapshot hash == both review.json content_hash: 20/20",
+        "22 files changed vs pass 2: 20 source-audit.json + limited-stage and extensive-stage evidence.md",
+        "source-audit changes vs pass 2 limited to: publication_status held-pending-independent-review -> approved-ai-review (20), new publication_status_note (20), review_scope append with prior text kept (20), limited-stage limitations[6] and claims[2]/[25]/[49], extensive-stage claims[4]/[61]",
+        "evidence changes limited to the relapse-handoff links (limited 14, 56, 103; extensive 16, 114) and the matching changelog bullets; word diff shows only '(pending)' removed and link markup added; clinical meaning unchanged",
+        "claim texts match their lines verbatim in both SCLC chapters; the only claim/line mismatches anywhere are the met (17) and subsequent-therapy (5) offsets, which predate the pass",
+        "links resolve: pathways/lung/sclc/relapsed-refractory/evidence.md exists; site/lung/sclc/relapsed-refractory.html exists; built limited-stage page has 3 and extensive-stage page 2 relative links to it; the only remaining '(pending)' in the limited-stage site page is inside the changelog quote",
+        "limited-stage limitations[6] and changelog now match the chapter text",
+        "grep3_after spot-check: no live text describes a lung chapter's or review's status as draft or pending. The remaining hits are clinical (trial results pending, drug not approved, NGS pending, planned dose), NCCN reconciliation pending licensed review (accurate), historical changelog entries, or historical review_scope appends",
+        "cns: review.json still lists jlgk-margin-provenance as open (must be recorded as resolved)"
+      ],
+      "findings": [
+        {
+          "id": "SP2-CNS-OPEN-STATE-CONDITIONAL",
+          "severity": "minor",
+          "status": "resolved",
+          "location": "review.json; evidence.md line 7",
+          "issue": "Still open. review.json lists jlgk-margin-provenance as 'open', while line 7 and the audit say 'no findings remain open'. I confirmed the margin in pass 1 (PMID 24621620 abstract Methods). The finding must be recorded as resolved when the new approvals are written.",
+          "source": "review.json",
+          "proposed_fix": "Set jlgk-margin-provenance to resolved, citing the abstract Methods sentence.",
+          "resolution": "Resolved: jlgk-margin-provenance recorded as resolved in this review record (abstract Methods quote confirmed by both reviewers)."
+        }
+      ]
+    },
+    {
+      "role": "journal-editor",
+      "reviewer_id": "a8ea477067f33c943",
+      "status": "approved",
+      "content_hash": "8ba4f2bac4cb4b3577b83c66d309569e8bc7d21a80894d09bb4c6b9f36ae6e2f",
+      "reviewed_at": "2026-12-14T23:25:00-05:00",
+      "preferences_revision": "2026-12-13.1",
+      "preferences_sha256": "d35e3f021225b9e4c92eb49e3b6bb616de53e3855047b3f8a5d08efe983f2022",
+      "scope": "Status-only editorial delta review (3 rounds) of the status-line passes; rendered pages checked; unchanged clinical content not re-reviewed; NCCN not used. Read-only delta re-review of the third status pass across 20 lung chapters. I compared the current pathways/lung against the state I approved in round 2 (after-pass2) using my own diff -r and a field-level classifier. I checked the publication_status edits, the limited-stage and extensive-stage relapse-handoff links, the claims sync, the limitations[6] wording, the changelog bullets and review_scope appends, and the links on the rebuilt site pages (read only). I did not re-review unchanged clinical content. I did not open NCCN or docs/lung-reviews/rounds/. Outputs are under /Volumes/EXTERNAL_U",
+      "checks": [
+        "Hashes: I recomputed all 20 new hashes. The after-pass2 copy equals the hash I approved in round 2 in 20/20. review.json content_hash still equals the pre-pass snapshot in 20/20, so the new records must be written at the new hashes.",
+        "Changes: 22 files, matching the coordinator's count. In 20 source-audit.json files, publication_status changed from held-pending-independent-review to approved-ai-review, a publication_status_note was added (accurate, and it names AI agents) and review_scope was appended. Two evidence.md files changed (limited-stage lines 14, 56, 103 and 192; extensive-stage lines 16, 114 and 242). Their audit claims[].text values match the evidence lines word for word (limited-stage claims 2, 25 and 49; extensive-stage claims 4 and 61). limited-stage limitations[6] now names the linked lines accurately. No other field and no dotphrase changed.",
+        "Clinical meaning: the edits remove '(pending)' and add links to the same chapter the text already named. No number, regimen, criterion or recommendation changed. 'No clinical content changed' is accurate.",
+        "Links: 3 in limited-stage and 2 in extensive-stage. All resolve on the rebuilt pages to site/lung/sclc/relapsed-refractory.html and read naturally ('hands off to the relapsed SCLC chapter'). '(pending)' now appears only inside the limited-stage changelog bullet that describes this fix.",
+        "Broader sweep: a regex for any parenthesised or prefixed pending, planned, draft, forthcoming or not-yet chapter pointer, run over all 40 lung evidence and dotphrase files above their Changelog sections, found no hits. 'Author draft held' appears nowhere in pathways/lung or site/lung.",
+        "Line 7 status was unchanged in this pass and remains verified from round 2.",
+        "Recorded follow-up, not blocking: the per-claim verification value 'author-source-checked-review-pending' is a fixed schema value from the author brief. It records the author's own check, not the publication status.",
+        "Coordinator: when recording reviews at the new hashes, carry forward the still-open minor findings from the prior records (14 chapters). Record jlgk-margin-provenance as resolved, as you stated. Add the status-pass author IDs to author_ids.",
+        "Integrity ledger: in round 2 I approved limited-stage limitations[6] and reported no stale status wording while the '(pending)' relapse handoffs remained in limited-stage and extensive-stage. The specialist caught it; my review did not. I logged it as INC-833 (RC7, serious). Round 3 used a broader regex to confirm the fix."
+      ],
+      "findings": [
+        {
+          "id": "jlgk-margin-provenance",
+          "severity": "minor",
+          "status": "resolved",
+          "resolution": "Audit location ev-line-149 now quotes PMID 24621620 abstract Methods ('upper 95% CI for a hazard ratio (HR) of 1\u00b730'); confirmed by both status-pass reviewers."
+        }
+      ]
+    }
+  ],
+  "prior_reviews": [
+    {
+      "superseded_at": "2026-12-14T23:30:00-05:00",
+      "reviews": [
+        {
+          "role": "disease-specialist",
+          "reviewer_id": "aba706ba57290d4f4",
+          "status": "approved",
+          "content_hash": "59bb8c8072029d2a864657d9b2e867b0e0d6b24fe2e6aa35f9247ceea48728e6",
+          "reviewed_at": "2026-12-14T19:15:00-05:00",
+          "preferences_revision": "2026-12-13.1",
+          "preferences_sha256": "d35e3f021225b9e4c92eb49e3b6bb616de53e3855047b3f8a5d08efe983f2022",
+          "scope": "Round 1 source-first review (CURB PMC10880046, SINDAS PMC10248839 with EoC/Correction, QUARTZ PMC5082599, Levin PMC2908725, Goldberg PMC7380514, N0574 PMC5313044, CC001, Gomez PMC5143183, NRG-LU002, Aizer JAMA 2026 abstract, pCSI, STARLET, Arbour, Vecht; registries NCT03075072, NCT04343573, NRG-LU002). Rounds 2-3 mechanical diffs vs private copies; every SINDAS carrier checked; N107C PMC5568757 and Mahajan PMC5560102 retrieved for alpha/follow-up. CURB Suppl Fig S3 not viewed. NCCN not used (license). Reviewer miss at 003dd0c5 (SINDAS arm order) self-logged INC-822.",
+          "checks": [
+            "hash recomputed",
+            "CURB OS",
+            "SINDAS endpoint and arm order",
+            "QUARTZ non-inferiority and age interaction",
+            "NRG-LU002 consolidation framing",
+            "pCSI applicability",
+            "alpha and follow-up",
+            "EP-001",
+            "EP-002",
+            "EP-004",
+            "EP-005",
+            "EP-006",
+            "EP-009",
+            "EP-010",
+            "EP-012",
+            "EP-015"
+          ],
+          "findings": [
+            {
+              "id": "cns-spec-r1-majors",
+              "severity": "major",
+              "status": "resolved",
+              "resolution": "CURB OS, Aizer JAMA 2026 publication, SINDAS 6-month primary not met, QUARTZ non-inferiority not shown, NRG-LU002 consolidation framing (INC-765 to 779)."
+            },
+            {
+              "id": "cns-oligo-quartz-fitter",
+              "severity": "minor",
+              "status": "resolved",
+              "resolution": "Takeaway limited to significant age interaction; KPS P=0.096 not significant (INC-821)."
+            },
+            {
+              "id": "cns-oligo-audit-history-overwritten",
+              "severity": "minor",
+              "status": "resolved",
+              "resolution": "prior_draft_corrections restored as append-only list."
+            }
+          ]
+        },
+        {
+          "role": "journal-editor",
+          "reviewer_id": "a98ecd0fee3281458",
+          "status": "approved",
+          "content_hash": "59bb8c8072029d2a864657d9b2e867b0e0d6b24fe2e6aa35f9247ceea48728e6",
+          "reviewed_at": "2026-12-14T19:20:00-05:00",
+          "preferences_revision": "2026-12-13.1",
+          "preferences_sha256": "d35e3f021225b9e4c92eb49e3b6bb616de53e3855047b3f8a5d08efe983f2022",
+          "scope": "Round 1 full read with about 60 numbers across 30 sources checked against own retrieval (PubMed abstracts, PMC full texts incl. SINDAS, QUARTZ, CC001, CURB, Gomez, Goldberg, Weickhardt, Levin; dexamethasone and memantine SPLs). Round 2 full diff vs private copy; 13 of 14 new alpha/follow-up values verified; JLGK0901 margin unverified (open minor). NCCN not used.",
+          "checks": [
+            "hash recomputed",
+            "SINDAS arm order all carriers",
+            "dotphrase counseling EP-010",
+            "qualifier adjacency",
+            "disease-state separation",
+            "off-label labeling",
+            "integrity notice visibility",
+            "abbreviations",
+            "EP-001",
+            "EP-002",
+            "EP-004",
+            "EP-005",
+            "EP-006",
+            "EP-009",
+            "EP-010",
+            "EP-012",
+            "EP-015"
+          ],
+          "findings": [
+            {
+              "id": "sindas-6mo-pfs-arm-order",
+              "severity": "major",
+              "status": "resolved",
+              "resolution": "Arms named explicitly in every carrier (INC-812, INC-813)."
+            },
+            {
+              "id": "dotphrase-missing-quartz-lmd-counseling",
+              "severity": "major",
+              "status": "resolved",
+              "resolution": "QUARTZ and pCSI counseling lines added with qualifiers (INC-814)."
+            },
+            {
+              "id": "cns-editor-minors",
+              "severity": "minor",
+              "status": "resolved",
+              "resolution": "Nine minor items applied (INC-815 to 820)."
+            },
+            {
+              "id": "jlgk-margin-provenance",
+              "severity": "minor",
+              "status": "open",
+              "resolution": "JLGK0901 'margin upper 95% CI of HR 1.30' has no recorded source (abstract-only). Coordinator: must be sourced or replaced with 'margin value not stated in abstract' in the status-line pass before any deployment."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

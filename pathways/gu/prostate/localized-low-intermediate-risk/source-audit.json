@@ -1,0 +1,1667 @@
+{
+  "schema_version": 1,
+  "setting_id": "gu/prostate/localized-low-intermediate-risk",
+  "searched_at": "2026-10-26",
+  "review_scope": "2026-10-21 practical clinical chapter additions; independent review pending. Preserve earlier scoped claims and access limitations. Added 2026-10-26 definitive-RT MARCAP interpretation only.",
+  "queries": [
+    {
+      "query": "Fifteen-Year Outcomes after Monitoring Surgery Radiotherapy Prostate Cancer",
+      "source": "PubMed via Life Science Research / Life Sciences Databases ncbi-entrez skill",
+      "date": "2026-10-19",
+      "status": "review/commentary results; identified primary PMID36912538 and fetched directly"
+    },
+    {
+      "query": "Dose Escalated Radiotherapy Alone With Short Term Androgen Deprivation Intermediate Risk RTOG0815",
+      "source": "PubMed via Life Science Research / Life Sciences Databases ncbi-entrez skill",
+      "date": "2026-10-19",
+      "status": "no results; resolved using primary-source web search"
+    },
+    {
+      "query": "site:pubmed.ncbi.nlm.nih.gov 0815 Krauss Dose-Escalated",
+      "source": "Web search primary PubMed",
+      "date": "2026-10-19",
+      "status": "success"
+    },
+    {
+      "query": "NRG-GU010",
+      "source": "ClinicalTrials.gov Life Science Research skill",
+      "date": "2026-10-19",
+      "status": "success"
+    },
+    {
+      "query": "EAU2026 risk classificationTable4.3; treatment andfollow-up",
+      "source": "Official EAU full text",
+      "date": "2026-10-19",
+      "status": "success"
+    }
+  ],
+  "sources": [
+    {
+      "id": "local-1",
+      "citation_number": 1,
+      "title": "EAU Prostate Cancer Guidelines 2026 Classification",
+      "url": "https://uroweb.org/guidelines/prostate-cancer/chapter/classification-and-staging-systems",
+      "access": "guideline-full-text",
+      "retrieved_at": "2026-10-19",
+      "location": "Table 4.3; DRE staging versus MRI findings",
+      "local_cache": "/Users/Alex/Documents/ChatGPT/Clinical/work/prostate-expansion-20261019/eau-classification.html",
+      "local_cache_sha256": "54bc698478ca6489a16bb7ff5813e5b82f98ab34fcc75af039ebb1c5bde1c562"
+    },
+    {
+      "id": "local-2",
+      "citation_number": 2,
+      "title": "EAU Prostate Cancer Guidelines 2026: treatment",
+      "url": "https://uroweb.org/guidelines/prostate-cancer/chapter/treatment",
+      "access": "guideline-full-text",
+      "retrieved_at": "2026-10-19",
+      "location": "Treatment §§6.2.1 AS criteria, recommendations and monitoring; 6.2.4 focal therapy; 6.3.1–2 risk-specific management",
+      "local_cache": "/Users/Alex/Documents/ChatGPT/Clinical/work/prostate-expansion-20261019/eau-treatment.txt",
+      "local_cache_sha256": "3f00c0c041cc9d7a64e3e36d91e3c058011392ac97f68371036100a516cac2bc"
+    },
+    {
+      "id": "local-3",
+      "citation_number": 3,
+      "title": "Fifteen-Year Outcomes after Monitoring, Surgery, or Radiotherapy for Prostate Cancer.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/36912538/",
+      "pmid": "36912538",
+      "doi": "10.1056/NEJMoa2214122",
+      "access": "abstract-only",
+      "retrieved_at": "2026-10-19",
+      "location": "Abstract Methods/Results: randomized N=1643; observed event proportions, median 15-year follow-up",
+      "support_notes": "",
+      "local_cache": "/Users/Alex/Documents/ChatGPT/Clinical/work/prostate-expansion-20261019/localized-abstracts.xml",
+      "full_text_attempted": "PubMed record checked; no PMCID supplied",
+      "local_cache_sha256": "5e8799b7c9ce18154122a456debb6c887d674a51bf2f5cbf247d3580871f218d"
+    },
+    {
+      "id": "local-4",
+      "citation_number": 4,
+      "title": "Dose-Escalated Radiotherapy Alone or in Combination With Short-Term Androgen Deprivation for Intermediate-Risk Prostate Cancer: Results of a Phase III Multi-Institutional Trial.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37104748/",
+      "pmid": "37104748",
+      "doi": "10.1200/JCO.22.02390",
+      "access": "abstract-only",
+      "retrieved_at": "2026-10-19",
+      "location": "Abstract Methods/Results: primary OS; toxicity, 1492 randomized",
+      "support_notes": "PMC BioC response unparseable; PMC web returned browser-check page.",
+      "local_cache": "/Users/Alex/Documents/ChatGPT/Clinical/work/prostate-expansion-20261019/localized-abstracts.xml",
+      "pmcid": "PMC10489479",
+      "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10489479/",
+      "full_text_attempted": true,
+      "local_cache_sha256": "5e8799b7c9ce18154122a456debb6c887d674a51bf2f5cbf247d3580871f218d"
+    },
+    {
+      "id": "local-5",
+      "citation_number": 5,
+      "title": "Dose-Escalated Radiation Alone or in Combination With Short-Term Total Androgen Suppression for Intermediate-Risk Prostate Cancer: Patient-Reported Outcomes From NRG/Radiation Therapy Oncology Group 0815 Randomized Trial.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37104723/",
+      "pmid": "37104723",
+      "doi": "10.1200/JCO.22.02389",
+      "access": "abstract-only",
+      "retrieved_at": "2026-10-19",
+      "location": "Abstract Results: EPIC hormonal/sexual changes and recovery of between-arm differences",
+      "support_notes": "PMC BioC response not usable.",
+      "local_cache": "/Users/Alex/Documents/ChatGPT/Clinical/work/prostate-expansion-20261019/localized-abstracts.xml",
+      "pmcid": "PMC10256387",
+      "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10256387/",
+      "full_text_attempted": true,
+      "local_cache_sha256": "5e8799b7c9ce18154122a456debb6c887d674a51bf2f5cbf247d3580871f218d"
+    },
+    {
+      "id": "local-6",
+      "citation_number": 6,
+      "title": "EAU Prostate Cancer Guidelines 2026: follow-up",
+      "url": "https://uroweb.org/guidelines/prostate-cancer/chapter/followup",
+      "access": "guideline-full-text",
+      "retrieved_at": "2026-10-19",
+      "location": "Follow-up §§7.3 post-definitive and 7.4 hormonal monitoring",
+      "local_cache": "/Users/Alex/Documents/ChatGPT/Clinical/work/prostate-expansion-20261019/eau-followup.txt",
+      "local_cache_sha256": "211e99c2373139f8797d3159ea8f115958b4810929f1df40fb98e9d8289ac843"
+    },
+    {
+      "id": "local-7",
+      "citation_number": 7,
+      "title": "ASTRO 2026 abstract 106: RTOG 0815 long-term results",
+      "url": "https://amportal.astro.org/sessions/ss-02-22885/long-term-follow-up-results-for-nrg-rtog-0815-a-phase-iii-prospective-randomized-trial-of-dos-112045",
+      "access": "conference-abstract",
+      "retrieved_at": "2026-10-19",
+      "location": "Results/Conclusion, presented 2026-09-27",
+      "local_cache": "/Users/Alex/Documents/ChatGPT/Clinical/work/prostate-expansion-20261019/astro0815-2026.html",
+      "local_cache_sha256": "f2903f6ac087bafefa4ce71d0915a6c88faa026922fd4eb5472ec35f745e6fac"
+    },
+    {
+      "id": "local-8",
+      "citation_number": 8,
+      "title": "NCT05050084 registry",
+      "url": "https://clinicaltrials.gov/study/NCT05050084",
+      "access": "registry-full-text",
+      "retrieved_at": "2026-10-19",
+      "location": "protocolSection: identificationModule, statusModule, armsInterventionsModule, eligibilityModule",
+      "support_notes": "NRG-GU010 active not recruiting; genomic-risk-directed randomized ADT de-escalation and darolutamide intensification",
+      "local_cache": "/Users/Alex/Documents/ChatGPT/Clinical/work/prostate-expansion-20261019/localized-trials.json",
+      "local_cache_sha256": "af6fe678cd0461d1f808489f46c71c4bdd5b4e586c529ef1a893e581abe72051"
+    },
+    {
+      "id": "eau-tests",
+      "title": "EAU Prostate Cancer 2026 — diagnostic evaluation",
+      "url": "https://uroweb.org/guidelines/prostate-cancer/chapter/diagnostic-evaluation",
+      "source_year": 2026,
+      "access": "primary-web-full-text",
+      "location": "§§5.3.3 tissue prognostic tests and 5.3.4 HRR tissue/plasma limitations",
+      "retrieved_at": "2026-10-19",
+      "citation_number": 9
+    },
+    {
+      "id": "gps-pass",
+      "title": "17-Gene Genomic Prostate Score Test Results in the Canary Prostate Active Surveillance Study (PASS) Cohort.",
+      "pmid": "32130059",
+      "doi": "10.1200/jco.19.02267",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/32130059/",
+      "source_year": 2020,
+      "access": "abstract-only; PMC full-text attempt unsuccessful",
+      "location": "Abstract Methods/Results: PASS, GPS adjusted for PSAD and grade, biopsy upgrading",
+      "retrieved_at": "2026-10-19",
+      "citation_number": 10
+    },
+    {
+      "id": "prolaris-as",
+      "title": "Active surveillance selection and 3-year durability in intermediate-risk prostate cancer following genomic testing.",
+      "pmid": "39237680",
+      "doi": "10.1038/s41391-024-00888-y",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/39237680/",
+      "source_year": 2025,
+      "access": "full-text",
+      "location": "Results AS selection/durability; Discussion limitations; online 2024, journal issue 2025",
+      "retrieved_at": "2026-10-19",
+      "citation_number": 11
+    },
+    {
+      "id": "decipher-ir",
+      "title": "Genomic Classifier Performance in Intermediate-Risk Prostate Cancer: Results From NRG Oncology/RTOG 0126 Randomized Phase 3 Trial.",
+      "pmid": "37137444",
+      "doi": "10.1016/j.ijrobp.2023.04.010",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37137444/",
+      "source_year": 2023,
+      "access": "abstract-only; PMC/Europe PMC full-text attempts unsuccessful",
+      "location": "Abstract Methods/Results: 215 quality-controlled samples; RT dose randomization without ADT",
+      "retrieved_at": "2026-10-19",
+      "citation_number": 12
+    },
+    {
+      "id": "artera-short",
+      "title": "Artificial Intelligence Predictive Model for Hormone Therapy Use in Prostate Cancer.",
+      "pmid": "38320143",
+      "doi": "10.1056/evidoa2300023",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38320143/",
+      "source_year": 2023,
+      "access": "full-text",
+      "location": "Methods; Results Short-term ADT predictive model; Figure 2; Discussion limitations",
+      "retrieved_at": "2026-10-19",
+      "citation_number": 13
+    },
+    {
+      "id": "astute",
+      "title": "Artificial Intelligence impact on decision-making regarding short-term ADT with prostate radiotherapy: ASTuTE clinical trial interim results.",
+      "pmid": "42662786",
+      "doi": "10.1016/j.ctro.2026.101257",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42662786/",
+      "source_year": 2026,
+      "access": "full-text",
+      "location": "Results; Study endpoints and assessments; Discussion; online 10 August 2026, November issue date",
+      "retrieved_at": "2026-10-19",
+      "citation_number": 14
+    },
+    {
+      "id": "prolaris-product",
+      "title": "Myriad Prolaris + AI report — current product information",
+      "url": "https://myriad.com/urology/understanding-the-prolaris-report/",
+      "source_year": null,
+      "access": "manufacturer report information; not efficacy evidence",
+      "location": "Molecular CCP score, combined CCR risk and separate AI pathology component",
+      "retrieved_at": "2026-10-19",
+      "citation_number": 15
+    },
+    {
+      "id": "durations-eau-definitions",
+      "title": "EAU Prostate Cancer Guidelines 2026",
+      "url": "https://d56bochluxqnz.cloudfront.net/documents/full-guideline/EAU-EANM-ESTRO-ESUR-ISUP-SIOG-Guidelines-on-Prostate-Cancer-2026_2026-03-12-221052_zxex.pdf",
+      "location": "Table 4.3 p21; §§6.3.6.a p98, 6.4.2 p101, 6.6 pp120–129, 6.7.1/6.7.4 pp130–131, 6.7.9 p140 (printed pages)",
+      "access": "official full guideline PDF; chapter webpage unavailable",
+      "retrieved_at": "2026-10-21",
+      "citation_number": 16
+    },
+    {
+      "id": "durations-protect-methods",
+      "title": "Hamdy et al. (2016). Ten-year ProtecT outcomes. NEJM. DOI 10.1056/NEJMoa1606220",
+      "url": "https://www.nejm.org/doi/full/10.1056/NEJMoa1606220",
+      "location": "Methods intervention protocol: monitoring, RP, 74 Gy/37 fractions with 3–6 months neoadjuvant/concurrent ADT",
+      "access": "publisher-indexed primary Methods text",
+      "retrieved_at": "2026-10-21",
+      "citation_number": 17
+    },
+    {
+      "id": "durations-pmid-37104748",
+      "title": "Krauss DJ et al. RTOG 0815 primary report. JCO 2023. [PMID 37104748](https://pubmed.ncbi.nlm.nih.gov/37104748/); [DOI 10.1200/JCO.22.02390](https://doi.org/10.1200/JCO.22.02390). Abstract Methods/Results; PMC10489479 retrieval did not return usable full text and browser access showed a check page; abstract-only access 2026-10-19.",
+      "pmid": "37104748",
+      "doi": "10.1200/JCO.22.02390",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37104748/",
+      "citation_number": 4,
+      "access": "primary abstract only; no usable PMC manuscript retrieved",
+      "location": "Methods/Procedures or abstract Methods for treatment schedule; Results/main-text response endpoints for DOR availability. Only newly added duration claims checked.",
+      "retrieved_at": "2026-10-21"
+    },
+    {
+      "id": "durations-pmid-37104723",
+      "title": "Movsas B et al. RTOG 0815 patient-reported outcomes. JCO 2023. [PMID 37104723](https://pubmed.ncbi.nlm.nih.gov/37104723/); [DOI 10.1200/JCO.22.02389](https://doi.org/10.1200/JCO.22.02389). Abstract Results; PMC retrieval attempted without usable full text, 2026-10-19.",
+      "pmid": "37104723",
+      "doi": "10.1200/JCO.22.02389",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37104723/",
+      "citation_number": 5,
+      "access": "primary abstract only; no usable PMC manuscript retrieved",
+      "location": "Methods/Procedures or abstract Methods for treatment schedule; Results/main-text response endpoints for DOR availability. Only newly added duration claims checked.",
+      "retrieved_at": "2026-10-21"
+    },
+    {
+      "id": "durations-pmid-32130059",
+      "title": "[17-Gene Genomic Prostate Score Test Results in the Canary Prostate Active Surveillance Study (PASS) Cohort. (2020). PMID 32130059](https://pubmed.ncbi.nlm.nih.gov/32130059/); [DOI 10.1200/jco.19.02267](https://doi.org/10.1200/jco.19.02267); [PMC full text](https://pmc.ncbi.nlm.nih.gov/articles/PMC7213589/). Abstract Methods/Results: PASS, GPS adjusted for PSAD and grade, biopsy upgrading; abstract-only; PMC full-text attempt unsuccessful, retrieved 2026-10-19.",
+      "pmid": "32130059",
+      "doi": "10.1200/JCO.19.02267",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7213589/",
+      "citation_number": 10,
+      "access": "primary full text (PMC/BioC/efetch/Europe PMC)",
+      "location": "Methods/Procedures or abstract Methods for treatment schedule; Results/main-text response endpoints for DOR availability. Only newly added duration claims checked.",
+      "retrieved_at": "2026-10-21"
+    },
+    {
+      "id": "durations-pmid-39237680",
+      "title": "[Active surveillance selection and 3-year durability in intermediate-risk prostate cancer following genomic testing. (2025). PMID 39237680](https://pubmed.ncbi.nlm.nih.gov/39237680/); [DOI 10.1038/s41391-024-00888-y](https://doi.org/10.1038/s41391-024-00888-y); [PMC full text](https://pmc.ncbi.nlm.nih.gov/articles/PMC12106071/). Results AS selection/durability; Discussion limitations; online 2024, journal issue 2025; full-text, retrieved 2026-10-19.",
+      "pmid": "39237680",
+      "doi": "10.1038/s41391-024-00888-y",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12106071/",
+      "citation_number": 11,
+      "access": "primary full text (PMC/BioC/efetch/Europe PMC)",
+      "location": "Methods/Procedures or abstract Methods for treatment schedule; Results/main-text response endpoints for DOR availability. Only newly added duration claims checked.",
+      "retrieved_at": "2026-10-21"
+    },
+    {
+      "id": "durations-pmid-38320143",
+      "title": "[Artificial Intelligence Predictive Model for Hormone Therapy Use in Prostate Cancer. (2023). PMID 38320143](https://pubmed.ncbi.nlm.nih.gov/38320143/); [DOI 10.1056/evidoa2300023](https://doi.org/10.1056/evidoa2300023); [PMC full text](https://pmc.ncbi.nlm.nih.gov/articles/PMC11195914/). Methods; Results Short-term ADT predictive model; Figure 2; Discussion limitations; full-text, retrieved 2026-10-19.",
+      "pmid": "38320143",
+      "doi": "10.1056/EVIDoa2300023",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11195914/",
+      "citation_number": 13,
+      "access": "primary full text (PMC/BioC/efetch/Europe PMC)",
+      "location": "Methods/Procedures or abstract Methods for treatment schedule; Results/main-text response endpoints for DOR availability. Only newly added duration claims checked.",
+      "retrieved_at": "2026-10-21"
+    },
+    {
+      "id": "durations-pmid-42662786",
+      "title": "[Artificial Intelligence impact on decision-making regarding short-term ADT with prostate radiotherapy: ASTuTE clinical trial interim results. (2026). PMID 42662786](https://pubmed.ncbi.nlm.nih.gov/42662786/); [DOI 10.1016/j.ctro.2026.101257](https://doi.org/10.1016/j.ctro.2026.101257); [PMC full text](https://pmc.ncbi.nlm.nih.gov/articles/PMC13520630/). Results; Study endpoints and assessments; Discussion; online 10 August 2026, November issue date; full-text, retrieved 2026-10-19.",
+      "pmid": "42662786",
+      "doi": "10.1016/j.ctro.2026.101257",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13520630/",
+      "citation_number": 14,
+      "access": "primary full text (PMC/BioC/efetch/Europe PMC)",
+      "location": "Methods/Procedures or abstract Methods for treatment schedule; Results/main-text response endpoints for DOR availability. Only newly added duration claims checked.",
+      "retrieved_at": "2026-10-21"
+    },
+    {
+      "id": "handbook-eau-clinical",
+      "title": "EAU Prostate Cancer Guidelines 2026",
+      "url": "https://d56bochluxqnz.cloudfront.net/documents/full-guideline/EAU-EANM-ESTRO-ESUR-ISUP-SIOG-Guidelines-on-Prostate-Cancer-2026_2026-03-12-221052_zxex.pdf",
+      "location": "Table 4.3; §§5.3.3–5.3.4, 5.8.5, 6.3, 6.4.2–6.4.7, 6.6, 6.7.1–6.7.9, 7.4.3–7.4.5; exact setting-specific passages read from full PDF",
+      "access": "primary full text",
+      "retrieved_at": "2026-10-21",
+      "citation_number": 18
+    },
+    {
+      "id": "handbook-orgovyx",
+      "title": "ORGOVYX US prescribing information",
+      "url": "https://www.orgovyx.com/content/pdfs/orgovyx-prescribing-information.pdf",
+      "location": "§§1–2, 5, 7, 12.3; oral ADT dosing, interruption, interactions and QT monitoring",
+      "access": "US regulatory prescribing information, full text",
+      "retrieved_at": "2026-10-21",
+      "citation_number": 19
+    },
+    {
+      "id": "handbook-lupron",
+      "title": "LUPRON DEPOT US prescribing information",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=cbc8f94e-7330-4465-05ad-16d64493a5dd",
+      "location": "§§1, 2.2, 5.1–5.4; advanced prostate indication, 22.5-mg IM 12-week formulation, flare and metabolic/QT precautions",
+      "citation_number": 20,
+      "access": "US regulatory prescribing information, full text",
+      "retrieved_at": "2026-10-21"
+    },
+    {
+      "id": "handbook-firmagon",
+      "title": "FIRMAGON US prescribing information",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=ab11dd8a-0fd9-4013-89ab-e114557c7e4b",
+      "location": "§§1–2, 5, 8.6–8.7; 240-mg loading/80-mg maintenance SC, QT and renal/hepatic cautions",
+      "citation_number": 21,
+      "access": "US regulatory prescribing information, full text",
+      "retrieved_at": "2026-10-21"
+    },
+    {
+      "id": "marcap-definitive-2022",
+      "pmid": "35051385",
+      "doi": "10.1016/S1470-2045(21)00705-1",
+      "source_year": 2022,
+      "title": "Kishan et al. ADT use and duration with definitive radiotherapy. Lancet Oncology",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/35051385/",
+      "citation_number": 22,
+      "location": "Abstract Methods, Findings and Interpretation",
+      "retrieved_at": "2026-10-26",
+      "access": "primary PubMed abstract only. No PMCID in PubMed metadata. Publisher DOI full-text attempt inaccessible.",
+      "access_limitation": "Current primary PubMed abstract used. Linked correction PMID 35772463 identified; correction full text was inaccessible. No inaccessible corrected table or subgroup estimates inferred."
+    }
+  ],
+  "readouts": [
+    {
+      "id": "protect-15year",
+      "trial": "ProtecT",
+      "population": "PSA-detected localized disease, age 50–69; mixed baseline risk",
+      "design": "Randomized three-arm",
+      "n": 1643,
+      "intervention": "Active monitoring n=545; prostatectomy n=553; RT n=545",
+      "comparator": "Three randomized strategies",
+      "analysis": "Median 15-year follow-up",
+      "endpoint": "Prostate-cancer death",
+      "result": "Observed PC deaths 3.1% monitoring vs 2.2% surgery vs 2.9% RT; overall P=.53. Metastases 9.4% vs 4.7% vs 5.0%. These are observed event proportions, not fabricated Kaplan–Meier landmarks.",
+      "source_ids": [
+        "local-3"
+      ],
+      "location": "Abstract Results"
+    },
+    {
+      "id": "rtog0815-primary",
+      "trial": "NRG/RTOG 0815",
+      "population": "Intermediate-risk localized prostate cancer",
+      "design": "Phase III randomized",
+      "n": 1492,
+      "intervention": "Dose-escalated RT + 6 months ADT/antiandrogen",
+      "comparator": "Dose-escalated RT alone",
+      "analysis": "2023 primary report; median follow-up 6.3 years",
+      "endpoint": "Overall survival",
+      "result": "5-year OS 91% vs 90%; HR 0.85 (95% CI 0.65–1.11), P=.22. Distant metastasis HR 0.25; acute grade ≥3 AEs 12% vs 2%; late grade ≥3 AEs 15% vs 14%.",
+      "source_ids": [
+        "local-4"
+      ],
+      "location": "Abstract Results"
+    },
+    {
+      "id": "rtog0815-2026",
+      "trial": "NRG/RTOG 0815",
+      "population": "Updated eligible population 1493 as conference-reported",
+      "design": "Randomized trial long-term update",
+      "n": 1493,
+      "intervention": "Dose-escalated RT + 6 months ADT",
+      "comparator": "Dose-escalated RT alone",
+      "analysis": "ASTRO 2026 conference-only; median follow-up 9.4 years",
+      "endpoint": "Overall survival",
+      "result": "14-year OS 58% vs 53%; HR 0.87 (95% CI 0.72–1.04), P=.13. MFS 57% vs 50%; HR 0.83, P=.042. Separate from peer-reviewed primary analysis.",
+      "source_ids": [
+        "local-7"
+      ],
+      "location": "Conference Results"
+    },
+    {
+      "id": "marcap-definitive-2022",
+      "trial": "MARCAP definitive RT",
+      "source_year": 2022,
+      "n": 10853,
+      "design": "Individual patient data meta-analysis of 12 RCTs",
+      "intervention": "RT plus finite ADT or longer neoadjuvant course",
+      "comparator": "RT alone or shorter neoadjuvant course",
+      "endpoint": "MFS",
+      "result": "Addition HR 0.83 (0.77–0.89). Neoadjuvant extension 3–4 to 6–9 months HR 0.95 (0.83–1.09).",
+      "source_ids": [
+        "marcap-definitive-2022"
+      ],
+      "location": "Abstract Methods, Findings and Interpretation"
+    }
+  ],
+  "regimens": [
+    {
+      "id": "intermediate-rt-adt",
+      "name": "Definitive RT + short-course ADT",
+      "population": "Unfavorable intermediate-risk localized disease; individual risk/RT technique discussion",
+      "dose": "EAU examples: IMRT/VMAT 76–78 Gy or 60 Gy/20 fractions or 70 Gy/28 fractions; GnRH agent per selected protocol",
+      "schedule": "Radiation-specific schedule plus finite hormonal therapy",
+      "duration": "4–6 months ADT; RTOG 0815 studied 6 months",
+      "monitoring": "PSA/testosterone, metabolic/renal/liver review every 3–6 months on ADT; baseline DEXA; urinary/bowel function review",
+      "holds": "Agent-specific and radiation-plan hold thresholds not fully extracted; use selected regimen protocol",
+      "source_ids": [
+        "local-2",
+        "local-4",
+        "local-6"
+      ],
+      "location": "EAU §6.3.2 recommendations; RTOG 0815 Methods; EAU follow-up §7.4"
+    },
+    {
+      "id": "handbook-regimen-4",
+      "name": "Relugolix (oral ADT example)",
+      "population": "FDA advanced-prostate indication; use as the castration backbone when ADT is indicated in this chapter. It does not independently establish a finite RT-associated duration.[^19]",
+      "dose": "360 mg PO day 1, then 120 mg PO daily, with or without food. If interrupted >7 days, repeat loading dose. Avoid oral P-gp inhibitors; if unavoidable, give relugolix first and separate ≥6 hours. Avoid combined P-gp/strong CYP3A inducers; if unavoidable, increase relugolix to 240 mg/day while coadministered.[^19]",
+      "duration": "Duration follows the disease-setting plan below. Check adherence before interpreting testosterone escape; ESRD/dialysis and severe hepatic impairment lack established pharmacokinetic data.[^18][^19]",
+      "monitoring": "See chapter Counseling, toxicity, and monitoring",
+      "source_ids": [
+        "handbook-orgovyx",
+        "handbook-eau-clinical"
+      ],
+      "location": "Exact label/trial/guideline sections in linked source records"
+    },
+    {
+      "id": "handbook-regimen-5",
+      "name": "Leuprolide depot — injectable ADT",
+      "population": "FDA advanced-prostate indication; select the formulation and disease-specific ADT course.[^20][^18]",
+      "dose": "LUPRON DEPOT 22.5 mg IM every 12 weeks (one specified formulation); other depot strengths have different intervals and are not interchangeable by splitting doses.[^20]",
+      "duration": "Finite duration with local RT when selected; continuous castration in metastatic/CRPC care. Initial agonist flare can worsen pain, urinary obstruction or spinal disease; consider an antagonist when rapid suppression is needed and monitor closely.[^20][^18]",
+      "monitoring": "See chapter Counseling, toxicity, and monitoring",
+      "source_ids": [
+        "handbook-lupron",
+        "handbook-eau-clinical"
+      ],
+      "location": "Exact label/trial/guideline sections in linked source records"
+    },
+    {
+      "id": "handbook-regimen-6",
+      "name": "Degarelix — injectable ADT",
+      "population": "FDA advanced-prostate indication; GnRH antagonist option when ADT is indicated.[^21]",
+      "dose": "240 mg SC as two 120-mg abdominal injections initially, then 80 mg SC every 28 days, beginning day 28.[^21]",
+      "duration": "Follow the selected disease-state duration. Injection-site reactions and QT risk need counseling; caution if CrCl <50 mL/min. In hepatic impairment, monitor testosterone monthly until castration, then consider every other month.[^21]",
+      "monitoring": "See chapter Counseling, toxicity, and monitoring",
+      "source_ids": [
+        "handbook-firmagon"
+      ],
+      "location": "Exact label/trial/guideline sections in linked source records"
+    }
+  ],
+  "limitations": [
+    "EAU 2026 risk definitions explicitly labeled; NCCN/AUA risk systems not assumed interchangeable.",
+    "Primary ProtecT and RTOG 0815 outcome/PRO texts abstract-access; PMC attempted where available.",
+    "RTOG 0815 2026 long-term findings conference-only; no significant OS benefit.",
+    "ProtecT active monitoring not modern MRI/biopsy-based AS.",
+    "No complete Kaplan–Meier reconstruction or invented intermediate data.",
+    "Licensed NCCN text not retrieved.",
+    "MARCAP definitive-RT source has a linked correction PMID 35772463. Current primary abstract was verified; correction full text was inaccessible. Claims are restricted to the retrieved abstract."
+  ],
+  "claims": [
+    {
+      "id": "evidence-line-11",
+      "text": "Use an explicitly named risk system before selecting treatment. EAU 2026 Table 4.3 uses the categories below; its definitions are not identical to every NCCN/AUA framework. Clinical T stage in this table is based on DRE, with MRI findings recorded separately.[^1]",
+      "source_ids": [
+        "local-1"
+      ],
+      "location": "local-1: Table 4.3; DRE staging versus MRI findings",
+      "verification": "verified",
+      "limitations": [
+        "Access/maturity limits in supporting source records; clinical interpretation distinguished in text."
+      ],
+      "chapter_location": "evidence.md:11",
+      "section": "Who this applies to"
+    },
+    {
+      "id": "evidence-line-15",
+      "text": "| Low risk | Grade group (GG) 1 and PSA <10 ng/mL[^1] | Active surveillance (AS) is standard for suitable men with >10-year life expectancy.[^2] |",
+      "source_ids": [
+        "local-1",
+        "local-2"
+      ],
+      "location": "local-1: Table 4.3; DRE staging versus MRI findings; local-2: Treatment §§6.2.1 AS criteria, recommendations and monitoring; 6.2.4 focal therapy; 6.3.1–2 risk-specific management",
+      "verification": "verified",
+      "limitations": [
+        "Access/maturity limits in supporting source records; clinical interpretation distinguished in text."
+      ],
+      "chapter_location": "evidence.md:15",
+      "section": "Who this applies to"
+    },
+    {
+      "id": "evidence-line-16",
+      "text": "| Favorable intermediate | GG2 and PSA <10, or GG1 and PSA 10–20 ng/mL[^1] | Consider AS only for selected low-volume disease; otherwise discuss surgery or RT.[^2] |",
+      "source_ids": [
+        "local-1",
+        "local-2"
+      ],
+      "location": "local-1: Table 4.3; DRE staging versus MRI findings; local-2: Treatment §§6.2.1 AS criteria, recommendations and monitoring; 6.2.4 focal therapy; 6.3.1–2 risk-specific management",
+      "verification": "verified",
+      "limitations": [
+        "Access/maturity limits in supporting source records; clinical interpretation distinguished in text."
+      ],
+      "chapter_location": "evidence.md:16",
+      "section": "Who this applies to"
+    },
+    {
+      "id": "evidence-line-17",
+      "text": "| Unfavorable intermediate | GG2 and PSA 10–20 ng/mL, or GG3[^1] | Definitive local treatment is generally the discussion for fit men with >10-year life expectancy; GG3 should be excluded from AS protocols.[^2] |",
+      "source_ids": [
+        "local-1",
+        "local-2"
+      ],
+      "location": "local-1: Table 4.3; DRE staging versus MRI findings; local-2: Treatment §§6.2.1 AS criteria, recommendations and monitoring; 6.2.4 focal therapy; 6.3.1–2 risk-specific management",
+      "verification": "verified",
+      "limitations": [
+        "Access/maturity limits in supporting source records; clinical interpretation distinguished in text."
+      ],
+      "chapter_location": "evidence.md:17",
+      "section": "Who this applies to"
+    },
+    {
+      "id": "evidence-line-19",
+      "text": "GG4–5, PSA >20, cT3–4, nodal or metastatic disease require the corresponding higher-risk pathway. Review pattern 4 percentage, cribriform/intraductal histology, systematic versus targeted biopsy extent, MRI extent, urinary/sexual function, comorbidity and life expectancy before applying a risk label.[^1][^2]",
+      "source_ids": [
+        "local-1",
+        "local-2"
+      ],
+      "location": "local-1: Table 4.3; DRE staging versus MRI findings; local-2: Treatment §§6.2.1 AS criteria, recommendations and monitoring; 6.2.4 focal therapy; 6.3.1–2 risk-specific management",
+      "verification": "verified",
+      "limitations": [
+        "Access/maturity limits in supporting source records; clinical interpretation distinguished in text."
+      ],
+      "chapter_location": "evidence.md:19",
+      "section": "Who this applies to"
+    },
+    {
+      "id": "evidence-line-25",
+      "text": "| Low risk, >10-year life expectancy | AS with a defined biopsy/MRI/PSA plan.[^2] | Treatment can be deferred while curability is retained; do not substitute unstructured PSA checks for surveillance.[^2] |",
+      "source_ids": [
+        "local-2"
+      ],
+      "location": "local-2: Treatment §§6.2.1 AS criteria, recommendations and monitoring; 6.2.4 focal therapy; 6.3.1–2 risk-specific management",
+      "verification": "verified",
+      "limitations": [
+        "Access/maturity limits in supporting source records; clinical interpretation distinguished in text."
+      ],
+      "chapter_location": "evidence.md:25",
+      "section": "Standard options"
+    },
+    {
+      "id": "evidence-line-26",
+      "text": "| Asymptomatic disease, <10-year life expectancy | Watchful waiting (WW), directed toward symptoms rather than repeated curative-intent surveillance procedures.[^2] | AS and WW have different purposes; reassess the plan as health status changes.[^2] |",
+      "source_ids": [
+        "local-2"
+      ],
+      "location": "local-2: Treatment §§6.2.1 AS criteria, recommendations and monitoring; 6.2.4 focal therapy; 6.3.1–2 risk-specific management",
+      "verification": "verified",
+      "limitations": [
+        "Access/maturity limits in supporting source records; clinical interpretation distinguished in text."
+      ],
+      "chapter_location": "evidence.md:26",
+      "section": "Standard options"
+    },
+    {
+      "id": "evidence-line-27",
+      "text": "| Selected favorable intermediate / low-volume GG2 | AS or definitive treatment after counseling.[^2] | EAU AS example: <10% pattern 4, PSA <10, ≤cT2a, low MRI extent, ≤3 GG2-positive systematic cores and ≤50% involvement/core. Exclude cribriform/intraductal histology; targeted-core counts need separate interpretation.[^2] |",
+      "source_ids": [
+        "local-2"
+      ],
+      "location": "local-2: Treatment §§6.2.1 AS criteria, recommendations and monitoring; 6.2.4 focal therapy; 6.3.1–2 risk-specific management",
+      "verification": "verified",
+      "limitations": [
+        "Access/maturity limits in supporting source records; clinical interpretation distinguished in text."
+      ],
+      "chapter_location": "evidence.md:27",
+      "section": "Standard options"
+    },
+    {
+      "id": "evidence-line-28",
+      "text": "| Intermediate risk, fit for definitive therapy | RP or definitive RT; urinary, sexual and bowel tradeoffs guide selection.[^2] | RT approaches include moderate hypofractionation (60 Gy/20 fractions or 70 Gy/28 fractions) or appropriate brachytherapy/SBRT. Pelvic dose/technique belongs in radiation-oncology planning.[^2] |",
+      "source_ids": [
+        "local-2"
+      ],
+      "location": "local-2: Treatment §§6.2.1 AS criteria, recommendations and monitoring; 6.2.4 focal therapy; 6.3.1–2 risk-specific management",
+      "verification": "verified",
+      "limitations": [
+        "Access/maturity limits in supporting source records; clinical interpretation distinguished in text."
+      ],
+      "chapter_location": "evidence.md:28",
+      "section": "Standard options"
+    },
+    {
+      "id": "evidence-line-29",
+      "text": "| Favorable intermediate receiving RT | Discuss RT alone in appropriately selected patients; low-dose-rate brachytherapy monotherapy is an option with good urinary function. EAU permits specified SBRT schedules in favorable intermediate disease without ADT in GG2.[^2] | Avoid automatically adding ADT to all favorable intermediate patients; explain the risk/RT-technique context.[^2] |",
+      "source_ids": [
+        "local-2"
+      ],
+      "location": "local-2: Treatment §§6.2.1 AS criteria, recommendations and monitoring; 6.2.4 focal therapy; 6.3.1–2 risk-specific management",
+      "verification": "verified",
+      "limitations": [
+        "Access/maturity limits in supporting source records; clinical interpretation distinguished in text."
+      ],
+      "chapter_location": "evidence.md:29",
+      "section": "Standard options"
+    },
+    {
+      "id": "evidence-line-30",
+      "text": "| Unfavorable intermediate receiving RT | RT plus 4–6 months ADT; selected patients with good urinary function may consider a brachytherapy boost.[^2] | RTOG 0815 tested 6 months hormonal suppression with dose-escalated RT; disease-control benefits must be weighed against added toxicity, with no demonstrated OS benefit in the primary report.[^4] |",
+      "source_ids": [
+        "local-2",
+        "local-4"
+      ],
+      "location": "local-2: Treatment §§6.2.1 AS criteria, recommendations and monitoring; 6.2.4 focal therapy; 6.3.1–2 risk-specific management; local-4: Abstract Methods/Results: primary OS; toxicity, 1492 randomized",
+      "verification": "verified",
+      "limitations": [
+        "Access/maturity limits in supporting source records; clinical interpretation distinguished in text."
+      ],
+      "chapter_location": "evidence.md:30",
+      "section": "Standard options"
+    },
+    {
+      "id": "evidence-line-31",
+      "text": "| Focal/whole-gland ablation | Trial or registry rather than an established equivalent to RP/RT.[^2] | Long-term comparative oncologic evidence is insufficient.[^2] |",
+      "source_ids": [
+        "local-2"
+      ],
+      "location": "local-2: Treatment §§6.2.1 AS criteria, recommendations and monitoring; 6.2.4 focal therapy; 6.3.1–2 risk-specific management",
+      "verification": "verified",
+      "limitations": [
+        "Access/maturity limits in supporting source records; clinical interpretation distinguished in text."
+      ],
+      "chapter_location": "evidence.md:31",
+      "section": "Standard options"
+    },
+    {
+      "id": "evidence-line-33",
+      "text": "ADT monotherapy is not standard curative treatment for asymptomatic low/intermediate-risk localized disease.[^2]",
+      "source_ids": [
+        "local-2"
+      ],
+      "location": "local-2: Treatment §§6.2.1 AS criteria, recommendations and monitoring; 6.2.4 focal therapy; 6.3.1–2 risk-specific management",
+      "verification": "verified",
+      "limitations": [
+        "Access/maturity limits in supporting source records; clinical interpretation distinguished in text."
+      ],
+      "chapter_location": "evidence.md:33",
+      "section": "Standard options"
+    },
+    {
+      "id": "evidence-line-39",
+      "text": "| AS with a new PSA/MRI concern | Repeat MRI/biopsy as appropriate before changing treatment; PSA kinetics or MRI progression alone should not automatically trigger definitive treatment.[^2] |",
+      "source_ids": [
+        "local-2"
+      ],
+      "location": "local-2: Treatment §§6.2.1 AS criteria, recommendations and monitoring; 6.2.4 focal therapy; 6.3.1–2 risk-specific management",
+      "verification": "verified",
+      "limitations": [
+        "Access/maturity limits in supporting source records; clinical interpretation distinguished in text."
+      ],
+      "chapter_location": "evidence.md:39",
+      "section": "Therapy sequencing"
+    },
+    {
+      "id": "evidence-line-40",
+      "text": "| RP selected | Review postoperative pathology and PSA; persistent PSA, pN1 or later BCR moves to the dedicated postoperative pathway.[^2][^6] |",
+      "source_ids": [
+        "local-2",
+        "local-6"
+      ],
+      "location": "local-2: Treatment §§6.2.1 AS criteria, recommendations and monitoring; 6.2.4 focal therapy; 6.3.1–2 risk-specific management; local-6: Follow-up §§7.3 post-definitive and 7.4 hormonal monitoring",
+      "verification": "verified",
+      "limitations": [
+        "Access/maturity limits in supporting source records; clinical interpretation distinguished in text."
+      ],
+      "chapter_location": "evidence.md:40",
+      "section": "Therapy sequencing"
+    },
+    {
+      "id": "evidence-line-41",
+      "text": "| RT + finite ADT selected | Set ADT start/end dates, bone/metabolic baseline and post-treatment PSA/testosterone follow-up before treatment.[^2][^6] |",
+      "source_ids": [
+        "local-2",
+        "local-6"
+      ],
+      "location": "local-2: Treatment §§6.2.1 AS criteria, recommendations and monitoring; 6.2.4 focal therapy; 6.3.1–2 risk-specific management; local-6: Follow-up §§7.3 post-definitive and 7.4 hormonal monitoring",
+      "verification": "verified",
+      "limitations": [
+        "Access/maturity limits in supporting source records; clinical interpretation distinguished in text."
+      ],
+      "chapter_location": "evidence.md:41",
+      "section": "Therapy sequencing"
+    },
+    {
+      "id": "evidence-line-47",
+      "text": "| AS | PSA at least every 6 months, DRE, repeat biopsy ± MRI every 2–3 years while life expectancy remains ≥10 years. Serial DRE is generally yearly; MRI can modify the examination strategy.[^2] | PSA-DT <3 years → MRI and repeat biopsy. Base treatment change on biopsy progression; GG3 or cribriform/intraductal disease argues against continued AS.[^2] |",
+      "source_ids": [
+        "local-2"
+      ],
+      "location": "local-2: Treatment §§6.2.1 AS criteria, recommendations and monitoring; 6.2.4 focal therapy; 6.3.1–2 risk-specific management",
+      "verification": "verified",
+      "limitations": [
+        "Access/maturity limits in supporting source records; clinical interpretation distinguished in text."
+      ],
+      "chapter_location": "evidence.md:47",
+      "section": "Surveillance and treatment de-escalation"
+    },
+    {
+      "id": "evidence-line-48",
+      "text": "| Selected stable low-risk AS | EAU permits omitting repeat biopsy in selected patients with stable MRI (PRECISE 3) and stable PSA density <0.15 when MRI is repeated before the planned biopsy; weak recommendation.[^2] | This is a defined exception, not permission to stop all surveillance or apply the rule to unfavorable intermediate disease.[^2] |",
+      "source_ids": [
+        "local-2"
+      ],
+      "location": "local-2: Treatment §§6.2.1 AS criteria, recommendations and monitoring; 6.2.4 focal therapy; 6.3.1–2 risk-specific management",
+      "verification": "verified",
+      "limitations": [
+        "Access/maturity limits in supporting source records; clinical interpretation distinguished in text."
+      ],
+      "chapter_location": "evidence.md:48",
+      "section": "Surveillance and treatment de-escalation"
+    },
+    {
+      "id": "evidence-line-49",
+      "text": "| After RP/RT | Disease-specific history and PSA every 6 months for 3 years, then annually in routine follow-up; image when the result changes management.[^6] | A new detectable/rising postoperative PSA or RT biochemical recurrence prompts the BCR pathway. Shorten review for clinical concerns.[^2][^6] |",
+      "source_ids": [
+        "local-2",
+        "local-6"
+      ],
+      "location": "local-2: Treatment §§6.2.1 AS criteria, recommendations and monitoring; 6.2.4 focal therapy; 6.3.1–2 risk-specific management; local-6: Follow-up §§7.3 post-definitive and 7.4 hormonal monitoring",
+      "verification": "verified",
+      "limitations": [
+        "Access/maturity limits in supporting source records; clinical interpretation distinguished in text."
+      ],
+      "chapter_location": "evidence.md:49",
+      "section": "Surveillance and treatment de-escalation"
+    },
+    {
+      "id": "evidence-line-50",
+      "text": "| On ADT | Review every 3–6 months; PSA/testosterone, creatinine, liver and metabolic tests; baseline bone density.[^6] | Complete the planned finite course unless toxicity/progression changes the plan; assess testosterone recovery rather than assuming immediate recovery.[^6] |",
+      "source_ids": [
+        "local-6"
+      ],
+      "location": "local-6: Follow-up §§7.3 post-definitive and 7.4 hormonal monitoring",
+      "verification": "verified",
+      "limitations": [
+        "Access/maturity limits in supporting source records; clinical interpretation distinguished in text."
+      ],
+      "chapter_location": "evidence.md:50",
+      "section": "Surveillance and treatment de-escalation"
+    },
+    {
+      "id": "evidence-line-54",
+      "text": "ProtecT's PSA-led active monitoring differs from contemporary MRI/biopsy-based AS. RTOG 0815 addresses adding short ADT to dose-escalated RT, not surgery versus RT.[^2][^3][^4]",
+      "source_ids": [
+        "local-2",
+        "local-3",
+        "local-4"
+      ],
+      "location": "local-2: Treatment §§6.2.1 AS criteria, recommendations and monitoring; 6.2.4 focal therapy; 6.3.1–2 risk-specific management; local-3: Abstract Methods/Results: randomized N=1643; observed event proportions, median 15-year follow-up; local-4: Abstract Methods/Results: primary OS; toxicity, 1492 randomized",
+      "verification": "verified",
+      "limitations": [
+        "Access/maturity limits in supporting source records; clinical interpretation distinguished in text."
+      ],
+      "chapter_location": "evidence.md:54",
+      "section": "Landmark evidence"
+    },
+    {
+      "id": "evidence-line-59",
+      "text": "| ProtecT, N=1,643[^3] | PSA-detected localized disease, age 50–69; more than one third intermediate/high risk on reassessment[^3] | Active monitoring (n=545), RP (n=553), RT (n=545)[^3] | Three randomized strategies[^3] | Prostate-cancer death[^3] | At median 15 years, PC deaths 3.1% monitoring, 2.2% RP, 2.9% RT; overall P=0.53. Metastases occurred in 9.4%, 4.7% and 5.0%, respectively.[^3] | Observed event proportions over long follow-up; monitoring was not modern AS and these are not low-risk-only subgroup estimates.[^2][^3] |",
+      "source_ids": [
+        "local-2",
+        "local-3"
+      ],
+      "location": "local-2: Treatment §§6.2.1 AS criteria, recommendations and monitoring; 6.2.4 focal therapy; 6.3.1–2 risk-specific management; local-3: Abstract Methods/Results: randomized N=1643; observed event proportions, median 15-year follow-up",
+      "verification": "verified",
+      "limitations": [
+        "Access/maturity limits in supporting source records; clinical interpretation distinguished in text."
+      ],
+      "chapter_location": "evidence.md:59",
+      "section": "Landmark evidence"
+    },
+    {
+      "id": "evidence-line-60",
+      "text": "| NRG/RTOG 0815, N=1,492 in primary report[^4] | Intermediate risk: T2b–c, Gleason 7 or PSA >10–20[^4] | Dose-escalated RT + 6 months ADT/antiandrogen[^4] | Dose-escalated RT alone[^4] | OS[^4] | Median follow-up 6.3 years: 5-year OS 91% vs 90%; HR 0.85 (95% CI 0.65–1.11), P=0.22. Distant-metastasis HR 0.25 and PSA-failure HR 0.52 favor added ADT.[^4] | Overall OS result negative; subgroup/biomarker decisions require their own evidence. Acute grade ≥3 harm increased.[^4] |",
+      "source_ids": [
+        "local-4"
+      ],
+      "location": "local-4: Abstract Methods/Results: primary OS; toxicity, 1492 randomized",
+      "verification": "verified",
+      "limitations": [
+        "Access/maturity limits in supporting source records; clinical interpretation distinguished in text."
+      ],
+      "chapter_location": "evidence.md:60",
+      "section": "Landmark evidence"
+    },
+    {
+      "id": "evidence-line-61",
+      "text": "| RTOG 0815 long-term update, 2026 congress[^7] | Updated eligible analysis n=1,493, as reported in conference abstract[^7] | RT + 6 months ADT[^7] | RT alone[^7] | OS[^7] | Median follow-up 9.4 years: 14-year OS 58% vs 53%; HR 0.87 (95% CI 0.72–1.04), P=0.13. MFS 57% vs 50%; HR 0.83, P=0.042.[^7] | Conference-only update; retain separately from the peer-reviewed 2023 report. No significant OS benefit established.[^7] |",
+      "source_ids": [
+        "local-7"
+      ],
+      "location": "local-7: Results/Conclusion, presented 2026-09-27",
+      "verification": "verified",
+      "limitations": [
+        "Access/maturity limits in supporting source records; clinical interpretation distinguished in text."
+      ],
+      "chapter_location": "evidence.md:61",
+      "section": "Landmark evidence"
+    },
+    {
+      "id": "evidence-line-67",
+      "text": "| GG, pattern 4, cribriform/intraductal morphology | Determine risk and AS suitability[^1][^2] | — | GG3 or cribriform/intraductal disease excludes AS; low-volume GG2 may qualify[^2] | MRI-targeted and systematic biopsy core counts are not equivalent tumor-volume measures.[^2] |",
+      "source_ids": [
+        "local-1",
+        "local-2"
+      ],
+      "location": "local-1: Table 4.3; DRE staging versus MRI findings; local-2: Treatment §§6.2.1 AS criteria, recommendations and monitoring; 6.2.4 focal therapy; 6.3.1–2 risk-specific management",
+      "verification": "verified",
+      "limitations": [
+        "Access/maturity limits in supporting source records; clinical interpretation distinguished in text."
+      ],
+      "chapter_location": "evidence.md:67",
+      "section": "Biomarkers"
+    },
+    {
+      "id": "evidence-line-68",
+      "text": "| PSA density / MRI / repeat biopsy | Refine AS entry and follow-up[^2] | Further biopsy de-escalation[^2] | Stable MRI + low stable density can support a selected biopsy exception[^2] | MRI or PSA change alone does not replace histologic reassessment for treatment escalation.[^2] |",
+      "source_ids": [
+        "local-2"
+      ],
+      "location": "local-2: Treatment §§6.2.1 AS criteria, recommendations and monitoring; 6.2.4 focal therapy; 6.3.1–2 risk-specific management",
+      "verification": "verified",
+      "limitations": [
+        "Access/maturity limits in supporting source records; clinical interpretation distinguished in text."
+      ],
+      "chapter_location": "evidence.md:68",
+      "section": "Biomarkers"
+    },
+    {
+      "id": "evidence-line-69",
+      "text": "| Genomic classifier | Risk refinement is being tested for treatment selection[^8] | NRG-GU010 tests genomic-risk-directed ADT omission/intensification[^8] | Trial eligibility / shared discussion[^8] | A registry design does not establish that a low score safely permits ADT omission.[^8] |",
+      "source_ids": [
+        "local-8"
+      ],
+      "location": "local-8: protocolSection: identificationModule, statusModule, armsInterventionsModule, eligibilityModule",
+      "verification": "verified",
+      "limitations": [
+        "Access/maturity limits in supporting source records; clinical interpretation distinguished in text."
+      ],
+      "chapter_location": "evidence.md:69",
+      "section": "Biomarkers"
+    },
+    {
+      "id": "evidence-line-73",
+      "text": "NRG-GU010 / GUIDANCE ([NCT05050084](https://clinicaltrials.gov/study/NCT05050084)) uses genomic risk in unfavorable intermediate disease to test RT alone versus RT + 6 months ADT in the lower-score cohort, and RT + ADT with versus without 6 months darolutamide in the higher-score cohort. Status was active, not recruiting on 2026-10-19. The 2026 RTOG 0815 update above is available as a conference abstract and awaits a full report for detailed subgroup and safety appraisal.[^7][^8]",
+      "source_ids": [
+        "local-7",
+        "local-8"
+      ],
+      "location": "local-7: Results/Conclusion, presented 2026-09-27; local-8: protocolSection: identificationModule, statusModule, armsInterventionsModule, eligibilityModule",
+      "verification": "verified",
+      "limitations": [
+        "Access/maturity limits in supporting source records; clinical interpretation distinguished in text."
+      ],
+      "chapter_location": "evidence.md:73",
+      "section": "Upcoming research"
+    },
+    {
+      "id": "evidence-line-79",
+      "text": "| RP or RT | The retrieved ProtecT 15-year abstract does not provide a comparable grade ≥3 toxicity table. EAU describes different urinary, sexual and bowel consequences of surgery and RT.[^2][^3] | Discuss baseline continence, erections and bowel function; durable function can matter more to the individual than small uncertain survival differences.[^2] |",
+      "source_ids": [
+        "local-2",
+        "local-3"
+      ],
+      "location": "local-2: Treatment §§6.2.1 AS criteria, recommendations and monitoring; 6.2.4 focal therapy; 6.3.1–2 risk-specific management; local-3: Abstract Methods/Results: randomized N=1643; observed event proportions, median 15-year follow-up",
+      "verification": "verified",
+      "limitations": [
+        "Access/maturity limits in supporting source records; clinical interpretation distinguished in text."
+      ],
+      "chapter_location": "evidence.md:79",
+      "section": "Toxicity"
+    },
+    {
+      "id": "evidence-line-80",
+      "text": "| RT + 6 months ADT versus RT alone | RTOG 0815 acute grade ≥3 adverse events 12% vs 2%; late grade ≥3 events 15% vs 14%.[^4] | Added hormonal treatment increases acute burden; toxicity and comorbidity belong in the decision.[^4] |",
+      "source_ids": [
+        "local-4"
+      ],
+      "location": "local-4: Abstract Methods/Results: primary OS; toxicity, 1492 randomized",
+      "verification": "verified",
+      "limitations": [
+        "Access/maturity limits in supporting source records; clinical interpretation distinguished in text."
+      ],
+      "chapter_location": "evidence.md:80",
+      "section": "Toxicity"
+    },
+    {
+      "id": "evidence-line-81",
+      "text": "| Patient-reported effects of ADT addition | RTOG 0815 PRO analysis found clinically meaningful hormonal/sexual declines with ADT versus RT alone; no clinically meaningful between-arm differences remained by 1 year.[^5] | A group-average recovery does not guarantee individual sexual or testosterone recovery.[^5][^6] |",
+      "source_ids": [
+        "local-5",
+        "local-6"
+      ],
+      "location": "local-5: Abstract Results: EPIC hormonal/sexual changes and recovery of between-arm differences; local-6: Follow-up §§7.3 post-definitive and 7.4 hormonal monitoring",
+      "verification": "verified",
+      "limitations": [
+        "Access/maturity limits in supporting source records; clinical interpretation distinguished in text."
+      ],
+      "chapter_location": "evidence.md:81",
+      "section": "Toxicity"
+    },
+    {
+      "id": "evidence-line-87",
+      "text": "| AS: surveillance adherence and biopsy findings | Confirm next PSA, MRI/biopsy dates; discuss distress and complications after biopsy. A missed surveillance schedule changes the feasibility of AS.[^2] |",
+      "source_ids": [
+        "local-2"
+      ],
+      "location": "local-2: Treatment §§6.2.1 AS criteria, recommendations and monitoring; 6.2.4 focal therapy; 6.3.1–2 risk-specific management",
+      "verification": "verified",
+      "limitations": [
+        "Access/maturity limits in supporting source records; clinical interpretation distinguished in text."
+      ],
+      "chapter_location": "evidence.md:87",
+      "section": "Toxicity"
+    },
+    {
+      "id": "evidence-line-88",
+      "text": "| RP/RT: urinary, bowel and sexual function | Document baseline and reassess after treatment; escalating bleeding, retention, severe bowel symptoms or infection warrant clinical assessment. A comparable modality-specific severe-event percentage was not verified in this source set.[^2][^6] |",
+      "source_ids": [
+        "local-2",
+        "local-6"
+      ],
+      "location": "local-2: Treatment §§6.2.1 AS criteria, recommendations and monitoring; 6.2.4 focal therapy; 6.3.1–2 risk-specific management; local-6: Follow-up §§7.3 post-definitive and 7.4 hormonal monitoring",
+      "verification": "verified",
+      "limitations": [
+        "Access/maturity limits in supporting source records; clinical interpretation distinguished in text."
+      ],
+      "chapter_location": "evidence.md:88",
+      "section": "Toxicity"
+    },
+    {
+      "id": "evidence-line-89",
+      "text": "| ADT: metabolic and skeletal harm | BP/cardiovascular, glucose/HbA1c/lipid and bone-density review; laboratories/testosterone every 3–6 months. Address exercise and bone health; evaluate new fracture or cardiovascular symptoms promptly.[^6] |",
+      "source_ids": [
+        "local-6"
+      ],
+      "location": "local-6: Follow-up §§7.3 post-definitive and 7.4 hormonal monitoring",
+      "verification": "verified",
+      "limitations": [
+        "Access/maturity limits in supporting source records; clinical interpretation distinguished in text."
+      ],
+      "chapter_location": "evidence.md:89",
+      "section": "Toxicity"
+    },
+    {
+      "id": "evidence-line-93",
+      "text": "EAU 2026 classification Table 4.3, treatment §§6.2.1 and 6.3.1–2, and follow-up §§7.3–4 were retrieved. This page labels its EAU risk definitions explicitly; the licensed NCCN text and its categories were not retrieved.[^1][^2][^6]",
+      "source_ids": [
+        "local-1",
+        "local-2",
+        "local-6"
+      ],
+      "location": "local-1: Table 4.3; DRE staging versus MRI findings; local-2: Treatment §§6.2.1 AS criteria, recommendations and monitoring; 6.2.4 focal therapy; 6.3.1–2 risk-specific management; local-6: Follow-up §§7.3 post-definitive and 7.4 hormonal monitoring",
+      "verification": "verified",
+      "limitations": [
+        "Access/maturity limits in supporting source records; clinical interpretation distinguished in text."
+      ],
+      "chapter_location": "evidence.md:93",
+      "section": "Guideline references"
+    },
+    {
+      "id": "dotphrase-line-3",
+      "text": "- Counseling: Risk system ***, category ***, PSA ***, DRE stage ***, MRI ***, GG/pattern 4 ***, cribriform/intraductal features ***, systematic/targeted biopsy extent ***, estimated life expectancy ***. We reviewed urinary, sexual and bowel priorities.[^1][^2]",
+      "source_ids": [
+        "local-1",
+        "local-2"
+      ],
+      "location": "local-1: Table 4.3; DRE staging versus MRI findings; local-2: Treatment §§6.2.1 AS criteria, recommendations and monitoring; 6.2.4 focal therapy; 6.3.1–2 risk-specific management",
+      "verification": "verified",
+      "limitations": [
+        "Access/maturity limits in supporting source records; clinical interpretation distinguished in text."
+      ],
+      "chapter_location": "dotphrase.md:3",
+      "section": "Header"
+    },
+    {
+      "id": "dotphrase-line-4",
+      "text": "- Counseling: For appropriate low-risk disease, active surveillance preserves the option of later curative treatment. Selected low-volume GG2 may qualify; GG3 or cribriform/intraductal disease does not fit the cited AS pathway. Watchful waiting has a different symptom-directed goal.[^2]",
+      "source_ids": [
+        "local-2"
+      ],
+      "location": "local-2: Treatment §§6.2.1 AS criteria, recommendations and monitoring; 6.2.4 focal therapy; 6.3.1–2 risk-specific management",
+      "verification": "verified",
+      "limitations": [
+        "Access/maturity limits in supporting source records; clinical interpretation distinguished in text."
+      ],
+      "chapter_location": "dotphrase.md:4",
+      "section": "Header"
+    },
+    {
+      "id": "dotphrase-line-5",
+      "text": "- Counseling: In ProtecT, prostate-cancer death over median 15-year follow-up was 3.1% with active monitoring versus 2.2% with surgery and 2.9% with RT (overall P=0.53); metastases occurred in 9.4%, 4.7% and 5.0%, respectively. The trial's monitoring was not modern MRI/biopsy-based AS and results were not confined to low-risk patients.[^2][^3]",
+      "source_ids": [
+        "local-2",
+        "local-3"
+      ],
+      "location": "local-2: Treatment §§6.2.1 AS criteria, recommendations and monitoring; 6.2.4 focal therapy; 6.3.1–2 risk-specific management; local-3: Abstract Methods/Results: randomized N=1643; observed event proportions, median 15-year follow-up",
+      "verification": "verified",
+      "limitations": [
+        "Access/maturity limits in supporting source records; clinical interpretation distinguished in text."
+      ],
+      "chapter_location": "dotphrase.md:5",
+      "section": "Header"
+    },
+    {
+      "id": "dotphrase-line-6",
+      "text": "- Counseling: RTOG 0815 showed 5-year OS 91% with RT + 6 months ADT versus 90% with RT alone, without significant OS benefit. ADT reduced distant metastases but increased acute grade ≥3 adverse events to 12% versus 2% with RT alone. Sexual/hormonal quality-of-life effects were greater initially; individual recovery varies.[^4][^5][^6]",
+      "source_ids": [
+        "local-4",
+        "local-5",
+        "local-6"
+      ],
+      "location": "local-4: Abstract Methods/Results: primary OS; toxicity, 1492 randomized; local-5: Abstract Results: EPIC hormonal/sexual changes and recovery of between-arm differences; local-6: Follow-up §§7.3 post-definitive and 7.4 hormonal monitoring",
+      "verification": "verified",
+      "limitations": [
+        "Access/maturity limits in supporting source records; clinical interpretation distinguished in text."
+      ],
+      "chapter_location": "dotphrase.md:6",
+      "section": "Header"
+    },
+    {
+      "id": "dotphrase-line-7",
+      "text": "- Decision: *** (AS / watchful waiting / RP / RT with or without finite ADT). ADT indication and planned duration if selected: ***.[^2]",
+      "source_ids": [
+        "local-2"
+      ],
+      "location": "local-2: Treatment §§6.2.1 AS criteria, recommendations and monitoring; 6.2.4 focal therapy; 6.3.1–2 risk-specific management",
+      "verification": "verified",
+      "limitations": [
+        "Access/maturity limits in supporting source records; clinical interpretation distinguished in text."
+      ],
+      "chapter_location": "dotphrase.md:7",
+      "section": "Header"
+    },
+    {
+      "id": "dotphrase-line-8",
+      "text": "- Surveillance: If AS, PSA at least every 6 months, DRE and biopsy ± MRI every 2–3 years; rising PSA with PSADT <3 years prompts MRI/biopsy. Treatment escalation depends on biopsy progression, not PSA or MRI alone.[^2]",
+      "source_ids": [
+        "local-2"
+      ],
+      "location": "local-2: Treatment §§6.2.1 AS criteria, recommendations and monitoring; 6.2.4 focal therapy; 6.3.1–2 risk-specific management",
+      "verification": "verified",
+      "limitations": [
+        "Access/maturity limits in supporting source records; clinical interpretation distinguished in text."
+      ],
+      "chapter_location": "dotphrase.md:8",
+      "section": "Header"
+    },
+    {
+      "id": "dotphrase-line-9",
+      "text": "- Follow-up: After definitive therapy, routine PSA/history every 6 months for 3 years then annually, individualized for concerns. On ADT, PSA/testosterone and renal/liver/metabolic review every 3–6 months; baseline bone assessment ***. Next visit/PSA/MRI/biopsy ***.[^6]",
+      "source_ids": [
+        "local-6"
+      ],
+      "location": "local-6: Follow-up §§7.3 post-definitive and 7.4 hormonal monitoring",
+      "verification": "verified",
+      "limitations": [
+        "Access/maturity limits in supporting source records; clinical interpretation distinguished in text."
+      ],
+      "chapter_location": "dotphrase.md:9",
+      "section": "Header"
+    },
+    {
+      "id": "commercial-evidence.md-75",
+      "text": "For a patient considering AS, first reconcile grade, MRI, tumor extent and the planned surveillance protocol. If uncertainty remains and the result would change the decision, discuss Decipher, Prolaris or GPS as selective risk refinement. GPS PASS data were negative for incremental prediction beyond PSA density/grade; Prolaris selection/retention cohorts do not establish long-term oncologic safety.[^9][^10][^11]",
+      "source_ids": [
+        "eau-tests",
+        "gps-pass",
+        "prolaris-as"
+      ],
+      "location": "§§5.3.3 tissue prognostic tests and 5.3.4 HRR tissue/plasma limitations; Abstract Methods/Results: PASS, GPS adjusted for PSAD and grade, biopsy upgrading; Results AS selection/durability; Discussion limitations; online 2024, journal issue 2025",
+      "verification": "verified",
+      "chapter_location": "evidence.md:75",
+      "section": "Biomarkers",
+      "limitations": [
+        "Scoped clinical interpretation; preserve the source-specific access and study-design limitations."
+      ]
+    },
+    {
+      "id": "commercial-evidence.md-77",
+      "text": "For unfavorable-intermediate disease choosing RT, distinguish a prognostic Decipher score from Artera's short-ADT predictive output. RTOG 0126 had no ADT in either randomized arm; it cannot directly establish safe ADT omission. Artera's locked RTOG 9408 validation directly evaluated four months ADT versus none, but in an older RT/staging setting. A negative result supports a discussion of uncertainty and competing harms, not an automatic omission instruction.[^12][^13]",
+      "source_ids": [
+        "decipher-ir",
+        "artera-short"
+      ],
+      "location": "Abstract Methods/Results: 215 quality-controlled samples; RT dose randomization without ADT; Methods; Results Short-term ADT predictive model; Figure 2; Discussion limitations",
+      "verification": "verified",
+      "chapter_location": "evidence.md:77",
+      "section": "Biomarkers",
+      "limitations": [
+        "Scoped clinical interpretation; preserve the source-specific access and study-design limitations."
+      ]
+    },
+    {
+      "id": "commercial-evidence.md-79",
+      "text": "Recent update: ASTuTE (2026) changed final ADT decisions in 27.5% of 200 patients; its endpoint was decision change, not demonstrated preservation of MFS/OS. Current Prolaris + AI adds an undergrading output to the older CCR platform; check which component the cited evidence evaluates.[^14][^15]",
+      "source_ids": [
+        "astute",
+        "prolaris-product"
+      ],
+      "location": "Results; Study endpoints and assessments; Discussion; online 10 August 2026, November issue date; Molecular CCP score, combined CCR risk and separate AI pathology component",
+      "verification": "verified",
+      "chapter_location": "evidence.md:79",
+      "section": "Biomarkers",
+      "limitations": [
+        "Scoped clinical interpretation; preserve the source-specific access and study-design limitations."
+      ]
+    },
+    {
+      "id": "commercial-dotphrase.md-10",
+      "text": "- Commercial testing: The assay is being considered to resolve AS versus treatment or RT ± ADT; the exact decision and relevant output were documented. A risk score alone does not authorize stopping surveillance or omitting indicated ADT.[^9][^13]",
+      "source_ids": [
+        "eau-tests",
+        "artera-short"
+      ],
+      "location": "§§5.3.3 tissue prognostic tests and 5.3.4 HRR tissue/plasma limitations; Methods; Results Short-term ADT predictive model; Figure 2; Discussion limitations",
+      "verification": "verified",
+      "chapter_location": "dotphrase.md:10",
+      "section": "Header",
+      "limitations": [
+        "Scoped clinical interpretation; preserve the source-specific access and study-design limitations."
+      ]
+    },
+    {
+      "id": "duration-20261021-protect",
+      "text": "RP is a single procedure; RT 74 Gy/37 fractions with 3–6 months neoadjuvant/concurrent ADT; monitoring has no fixed completion date.[^17] Same three strategies and durations.[^17]",
+      "source_ids": [
+        "durations-protect-methods"
+      ],
+      "section": "Landmark evidence",
+      "chapter_location": "evidence.md: Landmark evidence row ProtecT,",
+      "location": "Source-specific Methods/Procedures, regulatory label Clinical Studies, or named registry Results outcome; see source records",
+      "verification": "verified",
+      "limitations": [
+        "Only added duration/DOR content was checked; preexisting table outcomes are outside this scoped audit.",
+        "No DOR value is inferred from PFS or time on treatment."
+      ]
+    },
+    {
+      "id": "duration-20261021-nrg-rtog-0815",
+      "text": "Total ADT 6 months; RT 79.2 Gy EBRT or 45 Gy EBRT plus brachytherapy boost.[^4] Same finite RT options without ADT.[^4]",
+      "source_ids": [
+        "local-4",
+        "durations-pmid-37104748"
+      ],
+      "section": "Landmark evidence",
+      "chapter_location": "evidence.md: Landmark evidence row NRG/RTOG 0815,",
+      "location": "Source-specific Methods/Procedures, regulatory label Clinical Studies, or named registry Results outcome; see source records",
+      "verification": "verified",
+      "limitations": [
+        "Only added duration/DOR content was checked; preexisting table outcomes are outside this scoped audit.",
+        "No DOR value is inferred from PFS or time on treatment."
+      ]
+    },
+    {
+      "id": "duration-20261021-rtog-0815-long-term",
+      "text": "Same protocol: total ADT 6 months plus finite dose-escalated RT.[^4][^7] Same RT without ADT.[^4][^7]",
+      "source_ids": [
+        "local-4",
+        "local-7",
+        "durations-pmid-37104748"
+      ],
+      "section": "Landmark evidence",
+      "chapter_location": "evidence.md: Landmark evidence row RTOG 0815 long-term",
+      "location": "Source-specific Methods/Procedures, regulatory label Clinical Studies, or named registry Results outcome; see source records",
+      "verification": "verified",
+      "limitations": [
+        "Only added duration/DOR content was checked; preexisting table outcomes are outside this scoped audit.",
+        "No DOR value is inferred from PFS or time on treatment."
+      ]
+    },
+    {
+      "id": "definition-20261021",
+      "text": "Newly diagnosed cT1–2 N0 M0 prostate cancer within the EAU low/favorable-intermediate/unfavorable-intermediate categories in the table below. This is a pretreatment risk classification, not castration resistance.",
+      "source_ids": [
+        "durations-eau-definitions"
+      ],
+      "section": "Who this applies to",
+      "chapter_location": "evidence.md: Disease-state definition/reference scope",
+      "location": "EAU 2026 sections specified in source record",
+      "verification": "verified",
+      "limitations": [
+        "Risk/eligibility classifications are not interchangeable across trials."
+      ]
+    },
+    {
+      "id": "duration-counseling-20261021",
+      "text": "- Treatment duration: If RT plus short ADT is chosen, discuss the full 6-month hormonal course used in RTOG 0815; RT alone contains no planned ADT. The finite treatment course and long-term surveillance are separate.[^4]",
+      "source_ids": [
+        "local-4",
+        "durations-pmid-37104748"
+      ],
+      "section": "Paired counseling",
+      "chapter_location": "dotphrase.md: Treatment duration/Duration interpretation",
+      "location": "Same trial Methods and source limitations as the evidence-page duration review",
+      "verification": "verified",
+      "limitations": [
+        "No duration-of-response estimate is used as a mandatory stopping date."
+      ]
+    },
+    {
+      "id": "handbook-final-0",
+      "text": "| Low risk | Grade group (GG) 1 and PSA <10 ng/mL[^1] | Active surveillance (AS) is standard for suitable men with >10-year life expectancy.[^2] |",
+      "source_ids": [
+        "local-1",
+        "local-2"
+      ],
+      "location": "Table 4.3; DRE staging versus MRI findings; Treatment §§6.2.1 AS criteria, recommendations and monitoring; 6.2.4 focal therapy; 6.3.1–2 risk-specific management",
+      "chapter_location": "evidence.md:23",
+      "section": "Staging and risk classification",
+      "verification": "source-scope-retained",
+      "limitations": [
+        "Preserve source-specific access and prior audit scope; mixed clinical interpretation is not an independent review approval."
+      ]
+    },
+    {
+      "id": "handbook-final-1",
+      "text": "| Favorable intermediate | GG2 and PSA <10, or GG1 and PSA 10–20 ng/mL[^1] | Consider AS only for selected low-volume disease; otherwise discuss surgery or RT.[^2] |",
+      "source_ids": [
+        "local-1",
+        "local-2"
+      ],
+      "location": "Table 4.3; DRE staging versus MRI findings; Treatment §§6.2.1 AS criteria, recommendations and monitoring; 6.2.4 focal therapy; 6.3.1–2 risk-specific management",
+      "chapter_location": "evidence.md:24",
+      "section": "Staging and risk classification",
+      "verification": "source-scope-retained",
+      "limitations": [
+        "Preserve source-specific access and prior audit scope; mixed clinical interpretation is not an independent review approval."
+      ]
+    },
+    {
+      "id": "handbook-final-2",
+      "text": "| Unfavorable intermediate | GG2 and PSA 10–20 ng/mL, or GG3[^1] | Definitive local treatment is generally the discussion for fit men with >10-year life expectancy; GG3 should be excluded from AS protocols.[^2] |",
+      "source_ids": [
+        "local-1",
+        "local-2"
+      ],
+      "location": "Table 4.3; DRE staging versus MRI findings; Treatment §§6.2.1 AS criteria, recommendations and monitoring; 6.2.4 focal therapy; 6.3.1–2 risk-specific management",
+      "chapter_location": "evidence.md:25",
+      "section": "Staging and risk classification",
+      "verification": "source-scope-retained",
+      "limitations": [
+        "Preserve source-specific access and prior audit scope; mixed clinical interpretation is not an independent review approval."
+      ]
+    },
+    {
+      "id": "handbook-final-3",
+      "text": "GG4–5, PSA >20, cT3–4, nodal or metastatic disease require the corresponding higher-risk pathway. Review pattern 4 percentage, cribriform/intraductal histology, systematic versus targeted biopsy extent, MRI extent, urinary/sexual function, comorbidity and life expectancy before applying a risk label.[^1][^2]",
+      "source_ids": [
+        "local-1",
+        "local-2"
+      ],
+      "location": "Table 4.3; DRE staging versus MRI findings; Treatment §§6.2.1 AS criteria, recommendations and monitoring; 6.2.4 focal therapy; 6.3.1–2 risk-specific management",
+      "chapter_location": "evidence.md:27",
+      "section": "Staging and risk classification",
+      "verification": "source-scope-retained",
+      "limitations": [
+        "Preserve source-specific access and prior audit scope; mixed clinical interpretation is not an independent review approval."
+      ]
+    },
+    {
+      "id": "handbook-final-5",
+      "text": "| Biopsy and MRI[^18] | Confirm grade group, pattern 4, cribriform/intraductal features and local extent before selecting surveillance or definitive therapy.[^18] | Risk classification and surveillance suitability; targeted-core counts need separate interpretation from systematic cores.[^18] |",
+      "source_ids": [
+        "handbook-eau-clinical"
+      ],
+      "location": "Table 4.3; §§5.3.3–5.3.4, 5.8.5, 6.3, 6.4.2–6.4.7, 6.6, 6.7.1–6.7.9, 7.4.3–7.4.5; exact setting-specific passages read from full PDF",
+      "chapter_location": "evidence.md:35",
+      "section": "Workup",
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "handbook-final-6",
+      "text": "| Metastatic staging[^18] | No additional staging imaging for low/favorable-intermediate disease; for unfavorable-intermediate or high-risk/locally advanced disease, PSMA PET/CT if available, otherwise abdominopelvic CT/MRI plus bone scan.[^18] | Document imaging method; PET stage migration does not automatically recreate a conventional-imaging trial population.[^18] |",
+      "source_ids": [
+        "handbook-eau-clinical"
+      ],
+      "location": "Table 4.3; §§5.3.3–5.3.4, 5.8.5, 6.3, 6.4.2–6.4.7, 6.6, 6.7.1–6.7.9, 7.4.3–7.4.5; exact setting-specific passages read from full PDF",
+      "chapter_location": "evidence.md:36",
+      "section": "Workup",
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "handbook-final-7",
+      "text": "Before ADT, assess cardiovascular/metabolic health, medications, fracture risk/DXA, sexual function and fertility priorities. Obtain PSA/testosterone, creatinine, liver tests, glucose/HbA1c and lipids; ECG before ADT, cardiology assessment for established cardiovascular disease.[^18]",
+      "source_ids": [
+        "handbook-eau-clinical"
+      ],
+      "location": "Table 4.3; §§5.3.3–5.3.4, 5.8.5, 6.3, 6.4.2–6.4.7, 6.6, 6.7.1–6.7.9, 7.4.3–7.4.5; exact setting-specific passages read from full PDF",
+      "chapter_location": "evidence.md:38",
+      "section": "Workup",
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "handbook-final-8",
+      "text": "| Decipher biopsy (22-gene) | Pretreatment prostate tissue; selective prognostic refinement when it can change the discussion.[^18] | Adds risk information to grade/PSA/MRI; routine testing is not recommended. Prognosis does not itself prove benefit from omitting ADT.[^18] |",
+      "source_ids": [
+        "handbook-eau-clinical"
+      ],
+      "location": "Table 4.3; §§5.3.3–5.3.4, 5.8.5, 6.3, 6.4.2–6.4.7, 6.6, 6.7.1–6.7.9, 7.4.3–7.4.5; exact setting-specific passages read from full PDF",
+      "chapter_location": "evidence.md:44",
+      "section": "Commercial tests",
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "handbook-final-9",
+      "text": "| Artera short-ADT predictive model | Pretreatment digital pathology + clinical variables; locked RTOG 9408 validation compared RT ±4 months ADT.[^13] | Use the specific output and validated population; ASTuTE tested decision change, not preserved survival after omission.[^14] |",
+      "source_ids": [
+        "durations-pmid-38320143",
+        "durations-pmid-42662786"
+      ],
+      "location": "Methods/Procedures or abstract Methods for treatment schedule; Results/main-text response endpoints for DOR availability. Only newly added duration claims checked.; Methods/Procedures or abstract Methods for treatment schedule; Results/main-text response endpoints for DOR availability. Only newly added duration claims checked.",
+      "chapter_location": "evidence.md:45",
+      "section": "Commercial tests",
+      "verification": "source-scope-retained",
+      "limitations": [
+        "Preserve source-specific access and prior audit scope; mixed clinical interpretation is not an independent review approval."
+      ]
+    },
+    {
+      "id": "handbook-final-10",
+      "text": "| GPS / Prolaris | Diagnostic tissue risk refinement; GPS PASS and Prolaris cohorts address surveillance selection.[^10][^11] | GPS did not add prediction beyond PSA density/grade in PASS; observational selection is not proof of safe long-term de-escalation.[^10][^11] |",
+      "source_ids": [
+        "durations-pmid-32130059",
+        "durations-pmid-39237680"
+      ],
+      "location": "Methods/Procedures or abstract Methods for treatment schedule; Results/main-text response endpoints for DOR availability. Only newly added duration claims checked.; Methods/Procedures or abstract Methods for treatment schedule; Results/main-text response endpoints for DOR availability. Only newly added duration claims checked.",
+      "chapter_location": "evidence.md:46",
+      "section": "Commercial tests",
+      "verification": "source-scope-retained",
+      "limitations": [
+        "Preserve source-specific access and prior audit scope; mixed clinical interpretation is not an independent review approval."
+      ]
+    },
+    {
+      "id": "handbook-final-11",
+      "text": "For a patient considering AS, first reconcile grade, MRI, tumor extent and the planned surveillance protocol. If uncertainty remains and the result would change the decision, discuss Decipher, Prolaris or GPS as selective risk refinement. GPS PASS data were negative for incremental prediction beyond PSA density/grade; Prolaris selection/retention cohorts do not establish long-term oncologic safety.[^9][^10][^11]",
+      "source_ids": [
+        "eau-tests",
+        "durations-pmid-32130059",
+        "durations-pmid-39237680"
+      ],
+      "location": "§§5.3.3 tissue prognostic tests and 5.3.4 HRR tissue/plasma limitations; Methods/Procedures or abstract Methods for treatment schedule; Results/main-text response endpoints for DOR availability. Only newly added duration claims checked.; Methods/Procedures or abstract Methods for treatment schedule; Results/main-text response endpoints for DOR availability. Only newly added duration claims checked.",
+      "chapter_location": "evidence.md:52",
+      "section": "Commercial tests",
+      "verification": "source-scope-retained",
+      "limitations": [
+        "Preserve source-specific access and prior audit scope; mixed clinical interpretation is not an independent review approval."
+      ]
+    },
+    {
+      "id": "handbook-final-12",
+      "text": "For unfavorable-intermediate disease choosing RT, distinguish a prognostic Decipher score from Artera's short-ADT predictive output. RTOG 0126 had no ADT in either randomized arm; it cannot directly establish safe ADT omission. Artera's locked RTOG 9408 validation directly evaluated four months ADT versus none, but in an older RT/staging setting. A negative result supports a discussion of uncertainty and competing harms, not an automatic omission instruction.[^12][^13]",
+      "source_ids": [
+        "decipher-ir",
+        "durations-pmid-38320143"
+      ],
+      "location": "Abstract Methods/Results: 215 quality-controlled samples; RT dose randomization without ADT; Methods/Procedures or abstract Methods for treatment schedule; Results/main-text response endpoints for DOR availability. Only newly added duration claims checked.",
+      "chapter_location": "evidence.md:54",
+      "section": "Commercial tests",
+      "verification": "source-scope-retained",
+      "limitations": [
+        "Preserve source-specific access and prior audit scope; mixed clinical interpretation is not an independent review approval."
+      ]
+    },
+    {
+      "id": "handbook-final-13",
+      "text": "Recent update: ASTuTE (2026) changed final ADT decisions in 27.5% of 200 patients; its endpoint was decision change, not demonstrated preservation of MFS/OS. Current Prolaris + AI adds an undergrading output to the older CCR platform; check which component the cited evidence evaluates.[^14][^15]",
+      "source_ids": [
+        "durations-pmid-42662786",
+        "prolaris-product"
+      ],
+      "location": "Methods/Procedures or abstract Methods for treatment schedule; Results/main-text response endpoints for DOR availability. Only newly added duration claims checked.; Molecular CCP score, combined CCR risk and separate AI pathology component",
+      "chapter_location": "evidence.md:56",
+      "section": "Commercial tests",
+      "verification": "source-scope-retained",
+      "limitations": [
+        "Preserve source-specific access and prior audit scope; mixed clinical interpretation is not an independent review approval."
+      ]
+    },
+    {
+      "id": "handbook-final-14",
+      "text": "| Relugolix (oral ADT example) | FDA advanced-prostate indication; use as the castration backbone when ADT is indicated in this chapter. It does not independently establish a finite RT-associated duration.[^19] | 360 mg PO day 1, then 120 mg PO daily, with or without food. If interrupted >7 days, repeat loading dose. Avoid oral P-gp inhibitors; if unavoidable, give relugolix first and separate ≥6 hours. Avoid combined P-gp/strong CYP3A inducers; if unavoidable, increase relugolix to 240 mg/day while coadministered.[^19] | Duration follows the disease-setting plan below. Check adherence before interpreting testosterone escape; ESRD/dialysis and severe hepatic impairment lack established pharmacokinetic data.[^18][^19] |",
+      "source_ids": [
+        "handbook-orgovyx",
+        "handbook-eau-clinical"
+      ],
+      "location": "§§1–2, 5, 7, 12.3; oral ADT dosing, interruption, interactions and QT monitoring; Table 4.3; §§5.3.3–5.3.4, 5.8.5, 6.3, 6.4.2–6.4.7, 6.6, 6.7.1–6.7.9, 7.4.3–7.4.5; exact setting-specific passages read from full PDF",
+      "chapter_location": "evidence.md:86",
+      "section": "Approved drugs and regimens",
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "handbook-final-15",
+      "text": "| Leuprolide depot — injectable ADT | FDA advanced-prostate indication; select the formulation and disease-specific ADT course.[^20][^18] | LUPRON DEPOT 22.5 mg IM every 12 weeks (one specified formulation); other depot strengths have different intervals and are not interchangeable by splitting doses.[^20] | Finite duration with local RT when selected; continuous castration in metastatic/CRPC care. Initial agonist flare can worsen pain, urinary obstruction or spinal disease; consider an antagonist when rapid suppression is needed and monitor closely.[^20][^18] |",
+      "source_ids": [
+        "handbook-lupron",
+        "handbook-eau-clinical"
+      ],
+      "location": "§§1, 2.2, 5.1–5.4; advanced prostate indication, 22.5-mg IM 12-week formulation, flare and metabolic/QT precautions; Table 4.3; §§5.3.3–5.3.4, 5.8.5, 6.3, 6.4.2–6.4.7, 6.6, 6.7.1–6.7.9, 7.4.3–7.4.5; exact setting-specific passages read from full PDF",
+      "chapter_location": "evidence.md:87",
+      "section": "Approved drugs and regimens",
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "handbook-final-16",
+      "text": "| Degarelix — injectable ADT | FDA advanced-prostate indication; GnRH antagonist option when ADT is indicated.[^21] | 240 mg SC as two 120-mg abdominal injections initially, then 80 mg SC every 28 days, beginning day 28.[^21] | Follow the selected disease-state duration. Injection-site reactions and QT risk need counseling; caution if CrCl <50 mL/min. In hepatic impairment, monitor testosterone monthly until castration, then consider every other month.[^21] |",
+      "source_ids": [
+        "handbook-firmagon"
+      ],
+      "location": "§§1–2, 5, 8.6–8.7; 240-mg loading/80-mg maintenance SC, QT and renal/hepatic cautions",
+      "chapter_location": "evidence.md:88",
+      "section": "Approved drugs and regimens",
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "handbook-final-17",
+      "text": "No routine systemic anticancer regimen is indicated for low-risk surveillance or favorable-intermediate disease managed without ADT. For unfavorable-intermediate disease receiving RT, guideline-based ADT is typically 4–6 months; define an end date. This is a combined-modality guideline use, not a claim that the oral ADT label separately approves each RT risk category.[^18]",
+      "source_ids": [
+        "handbook-eau-clinical"
+      ],
+      "location": "Table 4.3; §§5.3.3–5.3.4, 5.8.5, 6.3, 6.4.2–6.4.7, 6.6, 6.7.1–6.7.9, 7.4.3–7.4.5; exact setting-specific passages read from full PDF",
+      "chapter_location": "evidence.md:92",
+      "section": "Approved drugs and regimens",
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "handbook-final-18",
+      "text": "| ADT[^18] | PSA/testosterone, creatinine, liver/metabolic tests every 3–6 months; baseline glucose/HbA1c, lipids, ECG and DXA. Review cardiovascular disease, falls, mood, fatigue and sexual function. DXA at least every 2 years if no bone-protective drug.[^18] | Explain hot flushes, sexual dysfunction, bone/muscle loss and delayed testosterone recovery after finite therapy. Correct electrolytes; consider ECG/electrolyte monitoring with QT risk. New weakness, sensory loss or urinary retention requires urgent assessment; do not wait for PSA review.[^18][^19] |",
+      "source_ids": [
+        "handbook-eau-clinical",
+        "handbook-orgovyx"
+      ],
+      "location": "Table 4.3; §§5.3.3–5.3.4, 5.8.5, 6.3, 6.4.2–6.4.7, 6.6, 6.7.1–6.7.9, 7.4.3–7.4.5; exact setting-specific passages read from full PDF; §§1–2, 5, 7, 12.3; oral ADT dosing, interruption, interactions and QT monitoring",
+      "chapter_location": "evidence.md:98",
+      "section": "Counseling, toxicity, and monitoring",
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "handbook-final-19",
+      "text": "| RP or RT | The retrieved ProtecT 15-year abstract does not provide a comparable grade ≥3 toxicity table. EAU describes different urinary, sexual and bowel consequences of surgery and RT.[^2][^3] | Discuss baseline continence, erections and bowel function; durable function can matter more to the individual than small uncertain survival differences.[^2] |",
+      "source_ids": [
+        "local-2",
+        "local-3"
+      ],
+      "location": "Treatment §§6.2.1 AS criteria, recommendations and monitoring; 6.2.4 focal therapy; 6.3.1–2 risk-specific management; Abstract Methods/Results: randomized N=1643; observed event proportions, median 15-year follow-up",
+      "chapter_location": "evidence.md:103",
+      "section": "Counseling, toxicity, and monitoring",
+      "verification": "source-scope-retained",
+      "limitations": [
+        "Preserve source-specific access and prior audit scope; mixed clinical interpretation is not an independent review approval."
+      ]
+    },
+    {
+      "id": "handbook-final-20",
+      "text": "| RT + 6 months ADT versus RT alone | RTOG 0815 acute grade ≥3 adverse events 12% vs 2%; late grade ≥3 events 15% vs 14%.[^4] | Added hormonal treatment increases acute burden; toxicity and comorbidity belong in the decision.[^4] |",
+      "source_ids": [
+        "durations-pmid-37104748"
+      ],
+      "location": "Methods/Procedures or abstract Methods for treatment schedule; Results/main-text response endpoints for DOR availability. Only newly added duration claims checked.",
+      "chapter_location": "evidence.md:104",
+      "section": "Counseling, toxicity, and monitoring",
+      "verification": "source-scope-retained",
+      "limitations": [
+        "Preserve source-specific access and prior audit scope; mixed clinical interpretation is not an independent review approval."
+      ]
+    },
+    {
+      "id": "handbook-final-21",
+      "text": "| Patient-reported effects of ADT addition | RTOG 0815 PRO analysis found clinically meaningful hormonal/sexual declines with ADT versus RT alone; no clinically meaningful between-arm differences remained by 1 year.[^5] | A group-average recovery does not guarantee individual sexual or testosterone recovery.[^5][^6] |",
+      "source_ids": [
+        "durations-pmid-37104723",
+        "local-6"
+      ],
+      "location": "Methods/Procedures or abstract Methods for treatment schedule; Results/main-text response endpoints for DOR availability. Only newly added duration claims checked.; Follow-up §§7.3 post-definitive and 7.4 hormonal monitoring",
+      "chapter_location": "evidence.md:105",
+      "section": "Counseling, toxicity, and monitoring",
+      "verification": "source-scope-retained",
+      "limitations": [
+        "Preserve source-specific access and prior audit scope; mixed clinical interpretation is not an independent review approval."
+      ]
+    },
+    {
+      "id": "handbook-final-22",
+      "text": "| AS: surveillance adherence and biopsy findings | Confirm next PSA, MRI/biopsy dates; discuss distress and complications after biopsy. A missed surveillance schedule changes the feasibility of AS.[^2] |",
+      "source_ids": [
+        "local-2"
+      ],
+      "location": "Treatment §§6.2.1 AS criteria, recommendations and monitoring; 6.2.4 focal therapy; 6.3.1–2 risk-specific management",
+      "chapter_location": "evidence.md:111",
+      "section": "Counseling, toxicity, and monitoring",
+      "verification": "source-scope-retained",
+      "limitations": [
+        "Preserve source-specific access and prior audit scope; mixed clinical interpretation is not an independent review approval."
+      ]
+    },
+    {
+      "id": "handbook-final-23",
+      "text": "| RP/RT: urinary, bowel and sexual function | Document baseline and reassess after treatment; escalating bleeding, retention, severe bowel symptoms or infection warrant clinical assessment. A comparable modality-specific severe-event percentage was not verified in this source set.[^2][^6] |",
+      "source_ids": [
+        "local-2",
+        "local-6"
+      ],
+      "location": "Treatment §§6.2.1 AS criteria, recommendations and monitoring; 6.2.4 focal therapy; 6.3.1–2 risk-specific management; Follow-up §§7.3 post-definitive and 7.4 hormonal monitoring",
+      "chapter_location": "evidence.md:112",
+      "section": "Counseling, toxicity, and monitoring",
+      "verification": "source-scope-retained",
+      "limitations": [
+        "Preserve source-specific access and prior audit scope; mixed clinical interpretation is not an independent review approval."
+      ]
+    },
+    {
+      "id": "handbook-final-24",
+      "text": "| ADT: metabolic and skeletal harm | BP/cardiovascular, glucose/HbA1c/lipid and bone-density review; laboratories/testosterone every 3–6 months. Address exercise and bone health; evaluate new fracture or cardiovascular symptoms promptly.[^6] |",
+      "source_ids": [
+        "local-6"
+      ],
+      "location": "Follow-up §§7.3 post-definitive and 7.4 hormonal monitoring",
+      "chapter_location": "evidence.md:113",
+      "section": "Counseling, toxicity, and monitoring",
+      "verification": "source-scope-retained",
+      "limitations": [
+        "Preserve source-specific access and prior audit scope; mixed clinical interpretation is not an independent review approval."
+      ]
+    },
+    {
+      "id": "reviewer-fix-1-1-0",
+      "text": "- Prescribing/monitoring: selected regimen ***, regulatory status ***, component dose/schedule ***, planned stop date/rule ***, baseline safety checks ***, next monitoring ***.[^18]",
+      "source_ids": [
+        "handbook-eau-clinical"
+      ],
+      "location": "Table 4.3; §§5.3.3–5.3.4, 5.8.5, 6.3, 6.4.2–6.4.7, 6.6, 6.7.1–6.7.9, 7.4.3–7.4.5; exact setting-specific passages read from full PDF",
+      "chapter_location": "dotphrase.md",
+      "verification": "reviewed-source-supported",
+      "limitations": [
+        "Independent review revision; source-specific access boundaries retained."
+      ]
+    },
+    {
+      "id": "oct26-marcap-evidence.md",
+      "text": "### What MARCAP adds to the intermediate-risk decision\n\nThe definitive-RT MARCAP IPD meta-analysis included 10,853 patients from 12 randomized trials. Adding ADT improved MFS versus RT alone, HR 0.83 (95% CI 0.77–0.89). Extending neoadjuvant total duration from 3–4 to 6–9 months did not improve MFS, HR 0.95 (0.83–1.09). These pooled results do not establish routine ADT for favorable-intermediate disease or a long-course regimen for every intermediate-risk patient. Apply the setting-specific indication above and RTOG 0815 below. The high-risk duration comparisons are detailed in [Localized high-risk disease](../localized-high-risk/evidence.md#choosing-adt-duration-with-definitive-radiotherapy).[^22][^18][^4]",
+      "source_ids": [
+        "marcap-definitive-2022",
+        "handbook-eau-clinical",
+        "durations-pmid-37104748"
+      ],
+      "location": "Abstract Methods, Findings and Interpretation | Table 4.3; §§5.3.3–5.3.4, 5.8.5, 6.3, 6.4.2–6.4.7, 6.6, 6.7.1–6.7.9, 7.4.3–7.4.5; exact setting-specific passages read from full PDF | Methods/Procedures or abstract Methods for treatment schedule; Results/main-text response endpoints for DOR availability. Only newly added duration claims checked.",
+      "chapter_location": "evidence.md",
+      "verification": "verified-primary-abstract",
+      "limitations": [
+        "primary PubMed abstract only. No PMCID in PubMed metadata. Publisher DOI full-text attempt inaccessible.",
+        "Risk-specific application preserves existing EAU and RTOG 0815 guidance."
+      ]
+    },
+    {
+      "id": "oct26-marcap-dotphrase.md",
+      "text": "- ADT evidence. MARCAP supports ADT addition when indicated but did not show MFS benefit from extending neoadjuvant treatment from 3–4 to 6–9 months. The agreed risk-specific indication and total duration are ***. Pooled results do not make long-course ADT routine for intermediate-risk disease.[^22][^18]",
+      "source_ids": [
+        "marcap-definitive-2022",
+        "handbook-eau-clinical"
+      ],
+      "location": "Abstract Methods, Findings and Interpretation | Table 4.3; §§5.3.3–5.3.4, 5.8.5, 6.3, 6.4.2–6.4.7, 6.6, 6.7.1–6.7.9, 7.4.3–7.4.5; exact setting-specific passages read from full PDF",
+      "chapter_location": "dotphrase.md",
+      "verification": "verified-primary-abstract",
+      "limitations": [
+        "primary PubMed abstract only. No PMCID in PubMed metadata. Publisher DOI full-text attempt inaccessible.",
+        "Risk-specific application preserves existing EAU and RTOG 0815 guidance."
+      ]
+    }
+  ],
+  "revision_history": [
+    {
+      "date": "2026-10-21",
+      "reason": "Independent journal-editor review consolidated repeated prose and paired counseling while retaining setting-specific guidance, source limits and prescribing details.",
+      "changes": [
+        {
+          "file": "evidence.md",
+          "previous_lines": [
+            "Review scope: 2026-10-21 new diagnosis/staging/workup organization, commercial-test decision context, prescribing and monitoring additions; prior clinical text retained with its existing source-specific limitations. Independent review pending; no blanket recertification of legacy outcomes.",
+            "Use EAU 2026 Table 4.3 for the categories above; report DRE-based cT and MRI findings separately. cN1 is regional disease, not M1. Treatment-trial eligibility is narrower than a general high-risk label.[^18]"
+          ],
+          "replacement_lines": [
+            "Review scope: 2026-10-21 new diagnosis/staging/workup organization, commercial-test decision context, prescribing and monitoring additions; prior clinical text retained with its existing source-specific limitations. Independent review status is recorded separately; no blanket recertification of legacy outcomes."
+          ]
+        },
+        {
+          "file": "dotphrase.md",
+          "previous_lines": [
+            "- Disease-state review: diagnosis ***, stage/imaging ***, risk group ***, workup completed ***, and commercial-test question/result ***; testing interpreted within the validated setting.[^18]",
+            "- Prescribing/monitoring: selected regimen ***, regulatory status ***, component dose/schedule ***, planned stop date/rule ***, baseline safety checks ***, next monitoring ***. Discussed common burdens, urgent toxicity symptoms and persistent functional effects using the chapter’s regimen-specific counseling.[^18]"
+          ],
+          "replacement_lines": [
+            "- Prescribing/monitoring: selected regimen ***, regulatory status ***, component dose/schedule ***, planned stop date/rule ***, baseline safety checks ***, next monitoring ***.[^18]"
+          ]
+        }
+      ]
+    }
+  ],
+  "historical_claims": [
+    {
+      "id": "handbook-final-4",
+      "text": "Use EAU 2026 Table 4.3 for the categories above; report DRE-based cT and MRI findings separately. cN1 is regional disease, not M1. Treatment-trial eligibility is narrower than a general high-risk label.[^18]",
+      "source_ids": [
+        "handbook-eau-clinical"
+      ],
+      "location": "Table 4.3; §§5.3.3–5.3.4, 5.8.5, 6.3, 6.4.2–6.4.7, 6.6, 6.7.1–6.7.9, 7.4.3–7.4.5; exact setting-specific passages read from full PDF",
+      "chapter_location": "evidence.md:29",
+      "section": "Staging and risk classification",
+      "verification": "verified",
+      "limitations": [],
+      "current_status": "superseded-by-independent-review",
+      "archived_at": "2026-10-21"
+    }
+  ],
+  "presentation_revisions": [
+    {
+      "date": "2026-10-26",
+      "scope": "Landmark table takeaways condensed from existing cited outcomes/clinical selection text. Original source-verification scope retained; not a new re-extraction of legacy evidence.",
+      "row_mappings": []
+    }
+  ]
+}

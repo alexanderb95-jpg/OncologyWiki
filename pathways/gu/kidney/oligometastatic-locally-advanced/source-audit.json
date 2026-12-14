@@ -1,0 +1,1304 @@
+{
+  "schema_version": 1,
+  "setting_id": "gu/kidney/oligometastatic-locally-advanced",
+  "searched_at": "2026-10-21",
+  "review_scope": "2026-10-21 diagnostic/staging/workup, testing and practical-prescribing additions; prior audited trial readouts retained. Independent specialist/editor review pending.",
+  "queries": [
+    {
+      "query": "PAPMET",
+      "source": "PubMed Entrez; Life Sciences Databases ncbi-entrez script",
+      "date": "2026-10-19",
+      "status": "retrieved"
+    },
+    {
+      "query": "KEYNOTE B61 pembrolizumab lenvatinib",
+      "source": "PubMed Entrez; Life Sciences Databases ncbi-entrez script",
+      "date": "2026-10-19",
+      "status": "retrieved"
+    },
+    {
+      "query": "SUNNIFORECAST",
+      "source": "PubMed Entrez; Life Sciences Databases ncbi-entrez script",
+      "date": "2026-10-19",
+      "status": "retrieved"
+    },
+    {
+      "query": "CONTACT-03[Title]",
+      "source": "PubMed Entrez; Life Sciences Databases ncbi-entrez script",
+      "date": "2026-10-19",
+      "status": "retrieved"
+    },
+    {
+      "query": "TiNivo-2[Title]",
+      "source": "PubMed Entrez; Life Sciences Databases ncbi-entrez script",
+      "date": "2026-10-19",
+      "status": "retrieved"
+    },
+    {
+      "query": "\"germ cell\" AND paclitaxel AND ifosfamide AND salvage AND (long-term OR second-line)",
+      "source": "PubMed Entrez; Life Sciences Databases ncbi-entrez script",
+      "date": "2026-10-19",
+      "status": "retrieved"
+    },
+    {
+      "query": "\"TIGER\" AND \"germ cell\"",
+      "source": "PubMed Entrez; Life Sciences Databases ncbi-entrez script",
+      "date": "2026-10-19",
+      "status": "retrieved"
+    },
+    {
+      "query": "\"Surgery in Early Metastatic Seminoma\"",
+      "source": "PubMed Entrez; Life Sciences Databases ncbi-entrez script",
+      "date": "2026-10-19",
+      "status": "retrieved"
+    },
+    {
+      "query": "\"TRISST\" AND randomized",
+      "source": "PubMed Entrez; Life Sciences Databases ncbi-entrez script",
+      "date": "2026-10-19",
+      "status": "retrieved"
+    },
+    {
+      "query": "testicular cancer survivorship cardiovascular ototoxicity follow-up guideline",
+      "source": "PubMed Entrez; Life Sciences Databases ncbi-entrez script",
+      "date": "2026-10-19",
+      "status": "empty"
+    },
+    {
+      "query": "paclitaxel ifosfamide cisplatin salvage germ cell long term",
+      "source": "PubMed Entrez; Life Sciences Databases ncbi-entrez script",
+      "date": "2026-10-19",
+      "status": "failed HTTP429, narrower query succeeded"
+    },
+    {
+      "query": "EAU 2026 RCC/testicular disease-management and follow-up chapters",
+      "source": "EAU official full-text guideline",
+      "date": "2026-10-19",
+      "status": "retrieved"
+    },
+    {
+      "query": "FDA renal cell carcinoma approvals2026; eviQ BEP/TIP",
+      "source": "Web search, source text and current manufacturer label",
+      "date": "2026-10-19",
+      "status": "retrieved"
+    },
+    {
+      "query": "EAU 2026 diagnostic/staging/genetics; current official prescribing information and eviQ setting-specific protocols",
+      "source": "Official full-text guidance and prescribing documents",
+      "date": "2026-10-21",
+      "status": "passages retrieved and read; no new trial efficacy estimates inferred"
+    },
+    {
+      "date": "2026-10-27",
+      "query": "PE-PE ESMO 2026 PubMed primary abstract",
+      "scope": "Conference readout and publication status, not a complete guideline re-review"
+    }
+  ],
+  "sources": [
+    {
+      "id": "local-1",
+      "citation_number": 1,
+      "title": "EAU RCC 2026 disease management",
+      "url": "https://uroweb.org/guidelines/renal-cell-carcinoma/chapter/disease-management",
+      "location": "§§ 7.3 locally advanced, 7.4 cytoreductive nephrectomy/oligometastases, 7.6 local recurrence",
+      "access": "guideline-full-text",
+      "retrieved_at": "2026-10-19"
+    },
+    {
+      "id": "local-2",
+      "citation_number": 2,
+      "title": "Méjean et al. CARMENA, NEJM 2018",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/29860937/",
+      "location": "Abstract: Methods and Results",
+      "access": "abstract-only",
+      "retrieved_at": "2026-10-19",
+      "pmid": "29860937",
+      "doi": "10.1056/NEJMoa1803675",
+      "retrieval_history": [
+        {
+          "date": "2026-10-21",
+          "location": "NEJM Methods Treatment; Exposure and Safety",
+          "access": "full-text author article copy"
+        }
+      ]
+    },
+    {
+      "id": "local-3",
+      "citation_number": 3,
+      "title": "Tang et al. Oligometastatic RCC radiotherapy, Lancet Oncology 2021",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/34717797/",
+      "location": "Abstract: Methods and Results",
+      "access": "abstract-only",
+      "retrieved_at": "2026-10-19",
+      "pmid": "34717797",
+      "doi": "10.1016/S1470-2045(21)00528-3",
+      "retrieval_history": [
+        {
+          "date": "2026-10-21",
+          "location": "PMC11975425 Methods Procedures; Results; radiation table",
+          "access": "full-text efetch"
+        }
+      ]
+    },
+    {
+      "id": "local-4",
+      "citation_number": 4,
+      "title": "Rini et al. Active surveillance in metastatic RCC, Lancet Oncology 2016",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/27498080/",
+      "location": "Methods/Findings; imaging schedule",
+      "access": "abstract-only",
+      "retrieved_at": "2026-10-19",
+      "pmid": "27498080",
+      "doi": "10.1016/S1470-2045(16)30196-6",
+      "retrieval_history": [
+        {
+          "date": "2026-10-21",
+          "location": "PMC9199453 Methods Procedures; Abstract/Results",
+          "access": "full-text BioC"
+        }
+      ]
+    },
+    {
+      "id": "local-5",
+      "citation_number": 5,
+      "title": "FDA current belzutifan/pembrolizumab adjuvant approval",
+      "url": "https://www.fda.gov/drugs/resources-information-approved-drugs/fda-approves-belzutifan-pembrolizumab-adjuvant-treatment-renal-cell-carcinoma",
+      "location": "Efficacy and Safety; Dosage",
+      "access": "full-text",
+      "retrieved_at": "2026-10-19"
+    },
+    {
+      "id": "local-6",
+      "citation_number": 6,
+      "title": "CARMENA NCT00930033",
+      "url": "https://clinicaltrials.gov/study/NCT00930033",
+      "location": "DescriptionModule detailed description stopping rules",
+      "access": "registry API",
+      "retrieved_at": "2026-10-21",
+      "retrieval_history": [
+        {
+          "date": "2026-10-21",
+          "location": "DescriptionModule detailed description stopping rules",
+          "access": "registry API"
+        }
+      ]
+    },
+    {
+      "id": "local-7",
+      "citation_number": 7,
+      "title": "Méjean et al. CARMENA 2018 primary article, DOI 10.1056/NEJMoa1803675",
+      "url": "https://www.amedeolucente.it/public/Sunitinib%20Alone%20or%20after%20Nephrectomy%20in%20Metastatic%20Renal-Cell%20Carcinoma.pdf",
+      "location": "NEJM Methods Treatment; Exposure and Safety",
+      "access": "full-text author article copy",
+      "retrieved_at": "2026-10-21",
+      "retrieval_history": [
+        {
+          "date": "2026-10-21",
+          "location": "NEJM Methods Treatment; Exposure and Safety",
+          "access": "full-text author article copy"
+        }
+      ]
+    },
+    {
+      "id": "handbook-rcc-8",
+      "citation_number": 8,
+      "title": "EAU Renal Cell Carcinoma Guidelines 2026",
+      "url": "https://d56bochluxqnz.cloudfront.net/documents/full-guideline/EAU-Guidelines-on-Renal-Cell-Carcinoma-2026.pdf",
+      "access": "full-text",
+      "retrieved_at": "2026-10-21",
+      "reviewed_at": "2026-10-21",
+      "location": "Chapters 4–6: TNM, diagnostic evaluation, genetic assessment, molecular markers and Table 6.3 prognostic models; Chapter 7 treatment"
+    },
+    {
+      "id": "handbook-pembro-9",
+      "citation_number": 9,
+      "title": "KEYTRUDA US prescribing information, current October 2026",
+      "url": "https://www.merck.com/product/usa/pi_circulars/k/keytruda/keytruda_pi.pdf",
+      "access": "full-text",
+      "retrieved_at": "2026-10-21",
+      "reviewed_at": "2026-10-21",
+      "location": "§§1.16,2.2–2.3,5.1: RCC indications, dose/duration and immune-toxicity management"
+    },
+    {
+      "id": "handbook-nivo-10",
+      "citation_number": 10,
+      "title": "OPDIVO US prescribing information",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=f570b9c4-6846-4de2-abfa-4d0a4ae4e394",
+      "access": "full-text",
+      "retrieved_at": "2026-10-19",
+      "reviewed_at": "2026-10-21",
+      "location": "§§1 RCC,2.2–2.3,5.1: indication, dosing, component stopping and immune-toxicity management"
+    },
+    {
+      "id": "handbook-cabo-11",
+      "citation_number": 11,
+      "title": "CABOMETYX US prescribing information",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=3850cce2-6137-42e5-a792-d318c4a4b3b5",
+      "access": "full-text",
+      "retrieved_at": "2026-10-19",
+      "reviewed_at": "2026-10-21",
+      "location": "§§1.1,2.1–2.6/Tables1–4,5: RCC dosing, food/interactions, organ function and toxicity modifications"
+    },
+    {
+      "id": "handbook-len-12",
+      "citation_number": 12,
+      "title": "LENVIMA US prescribing information, September 2026",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=f4bedd21-efde-44c6-9d9c-b48b78d7ed1e",
+      "access": "full-text",
+      "retrieved_at": "2026-10-19",
+      "reviewed_at": "2026-10-21",
+      "location": "§§1.2,2.3–2.6/Tables1–3,5.1–5.14: dosing, BP/liver/thyroid monitoring, proteinuria, cardiac and organ-function precautions"
+    },
+    {
+      "id": "handbook-bel-13",
+      "citation_number": 13,
+      "title": "WELIREG US prescribing information, September 2026",
+      "url": "https://www.merck.com/product/usa/pi_circulars/w/welireg/welireg_pi.pdf",
+      "access": "full-text",
+      "retrieved_at": "2026-10-19",
+      "reviewed_at": "2026-10-21",
+      "location": "§§1.2,2.1–2.2/Table2,5.1–5.4,7: indication, duration, setting-specific anemia thresholds, hypoxia and interactions"
+    },
+    {
+      "id": "handbook-axi-14",
+      "citation_number": 14,
+      "title": "INLYTA US prescribing information",
+      "url": "https://labeling.pfizer.com/ShowLabeling.aspx?id=759",
+      "access": "full-text",
+      "retrieved_at": "2026-10-21",
+      "reviewed_at": "2026-10-21",
+      "location": "§§1,2.1–2.4/Tables1–3,5,7: RCC eligibility, dose/schedule, combination liver-toxicity and BP rules"
+    },
+    {
+      "title": "Iacovelli et al. (2026). Perioperative pembrolizumab plus metastasis-directed therapy versus MDT alone in oligometastatic RCC. ESMO LBA88.",
+      "url": "https://s3.eu-central-1.amazonaws.com/m-anage.com.storage.esmo/static/esmo2026_abstracts/LBA88.html.pdf",
+      "access": "conference-abstract",
+      "location": "LBA88 PDF page 1 Methods and Results.",
+      "id": "pe-pe-esmo2026-lba88",
+      "citation_number": 15,
+      "retrieved_at": "2026-10-27",
+      "read_at": "2026-10-27",
+      "limitations": [
+        "Conference-abstract only. Full peer-reviewed results not found in the focused PubMed search.",
+        "Small phase II study, short follow-up and two deaths. No established OS advantage.",
+        "Abstract does not specify a common SABR fractionation course or surgery schedule. Do not infer a uniform MDT duration."
+      ]
+    }
+  ],
+  "claims": [
+    {
+      "id": "claim-001",
+      "text": "- Separate resectable M0 locally advanced disease (including venous tumor thrombus), unresectable M0 disease, isolated local recurrence, low-volume metastatic disease, and widespread metastases with the primary kidney tumor in place. Document performance status, IMDC risk when metastatic, symptoms, disease-free interval and whether all visible disease can be treated.[^1]",
+      "source_ids": [
+        "local-1"
+      ],
+      "location": "§§ 7.3 locally advanced, 7.4 cytoreductive nephrectomy/oligometastases, 7.6 local recurrence",
+      "chapter_section": "Who this applies to",
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "claim-002",
+      "text": "| Resectable locally advanced M0 ± venous thrombus | Experienced urologic multidisciplinary assessment for nephrectomy and thrombus management; postoperative risk/histology determines adjuvant discussion.[^1] | Neoadjuvant systemic treatment is not routine outside a clinical trial.[^1] |",
+      "source_ids": [
+        "local-1"
+      ],
+      "location": "§§ 7.3 locally advanced, 7.4 cytoreductive nephrectomy/oligometastases, 7.6 local recurrence",
+      "chapter_section": "Standard options",
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "claim-003",
+      "text": "| Unresectable locally advanced disease | Biopsy and systemic treatment discussion; reassess resectability after response where appropriate.[^1] | There is no standard induction regimen proven to convert all such tumors to curable disease.[^1] |",
+      "source_ids": [
+        "local-1"
+      ],
+      "location": "§§ 7.3 locally advanced, 7.4 cytoreductive nephrectomy/oligometastases, 7.6 local recurrence",
+      "chapter_section": "Standard options",
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "claim-004",
+      "text": "| Synchronous metastases, primary in place, systemic treatment required | Start appropriate systemic therapy; consider deferred cytoreductive nephrectomy in selected responders.[^1][^2] | Do not routinely operate first in poor-risk disease; CARMENA tested sunitinib-era intermediate/poor-risk patients, not every low-volume modern-ICI presentation.[^1][^2] |",
+      "source_ids": [
+        "local-1",
+        "local-2"
+      ],
+      "location": "§§ 7.3 locally advanced, 7.4 cytoreductive nephrectomy/oligometastases, 7.6 local recurrence; Abstract: Methods and Results",
+      "chapter_section": "Standard options",
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "claim-005",
+      "text": "| Fit patient with completely resectable oligometastases | Discuss complete metastasectomy, SBRT or selected observation with repeat staging.[^1] | No randomized survival advantage of local therapy versus modern systemic therapy is established by the sources here.[^1][^3] |",
+      "source_ids": [
+        "local-1",
+        "local-3"
+      ],
+      "location": "§§ 7.3 locally advanced, 7.4 cytoreductive nephrectomy/oligometastases, 7.6 local recurrence; Abstract: Methods and Results",
+      "chapter_section": "Standard options",
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "claim-006",
+      "text": "| Isolated local recurrence after nephrectomy/ablation | Evaluate complete local treatment in an experienced team; integrate systemic options if concomitant distant disease.[^1] | Surgical series are selected observational cohorts, not causal proof that surgery improves survival in every patient.[^1] |",
+      "source_ids": [
+        "local-1"
+      ],
+      "location": "§§ 7.3 locally advanced, 7.4 cytoreductive nephrectomy/oligometastases, 7.6 local recurrence",
+      "chapter_section": "Standard options",
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "claim-007",
+      "text": "| Symptomatic unresectable primary or metastasis | Palliative radiation or renal embolization for appropriate symptoms, with systemic/supportive care.[^1] | Palliation does not substitute for disease-wide treatment when required.[^1] |",
+      "source_ids": [
+        "local-1"
+      ],
+      "location": "§§ 7.3 locally advanced, 7.4 cytoreductive nephrectomy/oligometastases, 7.6 local recurrence",
+      "chapter_section": "Standard options",
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "claim-008",
+      "text": "| Systemic treatment needed at presentation | Systemic therapy → response/tempo reassessment → selective delayed nephrectomy.[^1][^2] | Modern ICI-era randomized nephrectomy data remain incomplete.[^1] |",
+      "source_ids": [
+        "local-1",
+        "local-2"
+      ],
+      "location": "§§ 7.3 locally advanced, 7.4 cytoreductive nephrectomy/oligometastases, 7.6 local recurrence; Abstract: Methods and Results",
+      "chapter_section": "Therapy sequencing",
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "claim-009",
+      "text": "| Complete metastasectomy to M1 NED | Reassess histology, timing and adjuvant eligibility separately; discuss current clear-cell adjuvant options.[^1][^5] | KEYNOTE-564's M1 NED subgroup was small; do not equate SBRT-induced NED with the surgical trial population.[^1] |",
+      "source_ids": [
+        "local-1",
+        "local-5"
+      ],
+      "location": "§§ 7.3 locally advanced, 7.4 cytoreductive nephrectomy/oligometastases, 7.6 local recurrence; Efficacy and Safety; Dosage",
+      "chapter_section": "Therapy sequencing",
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "claim-010",
+      "text": "| Oligoprogression on otherwise effective therapy | Multidisciplinary local ablation and continuation discussion.[^1] | No universal number of lesions or treatment-break duration is validated.[^1] |",
+      "source_ids": [
+        "local-1"
+      ],
+      "location": "§§ 7.3 locally advanced, 7.4 cytoreductive nephrectomy/oligometastases, 7.6 local recurrence",
+      "chapter_section": "Therapy sequencing",
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "claim-011",
+      "text": "| Selected asymptomatic metastatic surveillance | Prospective phase II surveillance trial used CT chest/abdomen/pelvis every 3 months in year 1, every 4 months in year 2, then every 6 months.[^4] | Start systemic treatment for symptoms, clinically important progression or patient preference; the trial's median treatment-free time is not a guaranteed safe duration.[^4] |",
+      "source_ids": [
+        "local-4"
+      ],
+      "location": "Methods/Findings; imaging schedule",
+      "chapter_section": "Surveillance and treatment de-escalation",
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "claim-012",
+      "text": "| Before metastasectomy | Confirm disease distribution with repeat imaging to exclude rapidly progressive systemic disease.[^1] | New widespread disease usually shifts the decision toward systemic treatment.[^1] |",
+      "source_ids": [
+        "local-1"
+      ],
+      "location": "§§ 7.3 locally advanced, 7.4 cytoreductive nephrectomy/oligometastases, 7.6 local recurrence",
+      "chapter_section": "Surveillance and treatment de-escalation",
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "claim-013",
+      "text": "| After definitive treatment of M0 high-risk RCC | Use postoperative risk-specific chest/abdomen surveillance and renal/cardiovascular follow-up.[^1] | New recurrence is restaged before local versus systemic selection.[^1] |",
+      "source_ids": [
+        "local-1"
+      ],
+      "location": "§§ 7.3 locally advanced, 7.4 cytoreductive nephrectomy/oligometastases, 7.6 local recurrence",
+      "chapter_section": "Surveillance and treatment de-escalation",
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "claim-014",
+      "text": "| After MDT | Record treated sites, untreated disease, imaging modality and next reassessment; coordinate with radiation/urology teams.[^1][^3] | Progression outside safely treatable sites or symptomatic disease prompts systemic treatment.[^1][^3] |",
+      "source_ids": [
+        "local-1",
+        "local-3"
+      ],
+      "location": "§§ 7.3 locally advanced, 7.4 cytoreductive nephrectomy/oligometastases, 7.6 local recurrence; Abstract: Methods and Results",
+      "chapter_section": "Surveillance and treatment de-escalation",
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "claim-015",
+      "text": "| CARMENA; N = 450 | Synchronous metastatic clear-cell RCC; nephrectomy candidates, MSKCC intermediate/poor risk.[^2] | Sunitinib alone.[^2] | Immediate nephrectomy followed by sunitinib.[^2] | OS noninferiority.[^2] | Median OS 18.4 vs 13.9 months; HR 0.89 (95% CI 0.71–1.10); noninferiority margin upper 95% CI ≤ 1.20 met.[^2] | Sunitinib era; excludes favorable-risk and does not answer every complete-resection/low-volume scenario.[^2] |",
+      "source_ids": [
+        "local-2"
+      ],
+      "location": "Abstract: Methods and Results",
+      "chapter_section": "Landmark evidence",
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "claim-016",
+      "text": "| Tang et al.; N = 30 | ≤ 5 metastases, ECOG 0–2, ≤ 1 previous systemic therapy; all enrolled patients had clear-cell histology and previous nephrectomy.[^3] | Radiation to all lesions; repeat radiation allowed, systemic therapy deferred.[^3] | None; single-arm feasibility phase II.[^3] | Feasibility and PFS.[^3] | Median PFS 22.7 months (95% CI 10.4–not reached); 1-year PFS 64% (48–85); no comparative OS claim.[^3] | Selected patients; cannot prove survival equivalence to immediate systemic treatment.[^3] |",
+      "source_ids": [
+        "local-3"
+      ],
+      "location": "Abstract: Methods and Results",
+      "chapter_section": "Landmark evidence",
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "claim-017",
+      "text": "| Rini et al. surveillance; N = 52 enrolled | Asymptomatic, treatment-naive metastatic RCC selected for observation.[^4] | Active surveillance.[^4] | None; single-arm phase II.[^4] | Time to systemic therapy.[^4] | Median 14.9 months (95% CI 10.6–25.0) among 48 evaluable patients.[^4] | Clinical selection and investigator discretion; not a randomized treatment-delay experiment.[^4] |",
+      "source_ids": [
+        "local-4"
+      ],
+      "location": "Methods/Findings; imaging schedule",
+      "chapter_section": "Landmark evidence",
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "claim-018",
+      "text": "| Histology, IMDC risk, tempo and disease-free interval | Inform systemic-treatment need and nephrectomy/local-treatment discussion.[^1] | Prognostic features do not prove a causal benefit from metastasectomy.[^1] |",
+      "source_ids": [
+        "local-1"
+      ],
+      "location": "§§ 7.3 locally advanced, 7.4 cytoreductive nephrectomy/oligometastases, 7.6 local recurrence",
+      "chapter_section": "Biomarkers",
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "claim-019",
+      "text": "| Complete resectability / M1 NED | Defines a distinct postoperative discussion.[^1] | Imaging NED after SBRT is not automatically equivalent to trial-defined surgically resected M1 NED.[^1] |",
+      "source_ids": [
+        "local-1"
+      ],
+      "location": "§§ 7.3 locally advanced, 7.4 cytoreductive nephrectomy/oligometastases, 7.6 local recurrence",
+      "chapter_section": "Biomarkers",
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "claim-020",
+      "text": "| ctDNA | Investigational in treatment selection.[^1] | No validated negative test permits routine omission of systemic treatment.[^1] |",
+      "source_ids": [
+        "local-1"
+      ],
+      "location": "§§ 7.3 locally advanced, 7.4 cytoreductive nephrectomy/oligometastases, 7.6 local recurrence",
+      "chapter_section": "Biomarkers",
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "claim-021",
+      "text": "| Modern ICI-era deferred-nephrectomy trials | Whether surgery adds benefit after initial immune-based systemic therapy.[^1] | Ongoing research summarized by EAU; CARMENA should not be relabeled as an ICI-era trial.[^1] |",
+      "source_ids": [
+        "local-1"
+      ],
+      "location": "§§ 7.3 locally advanced, 7.4 cytoreductive nephrectomy/oligometastases, 7.6 local recurrence",
+      "chapter_section": "Upcoming research",
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "claim-022",
+      "text": "| NCT03575611 metastasis-directed radiotherapy | Durability of sequential local treatment and deferral of systemic therapy.[^3] | Published selected single-arm cohort; no randomized equivalence conclusion.[^3] |",
+      "source_ids": [
+        "local-3"
+      ],
+      "location": "Abstract: Methods and Results",
+      "chapter_section": "Upcoming research",
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "claim-023",
+      "text": "| Nephrectomy / thrombus surgery | Surgical complexity, renal reserve and comorbidity require specialist assessment; no comparable randomized modern-ICI surgical toxicity percentage verified here.[^1] |",
+      "source_ids": [
+        "local-1"
+      ],
+      "location": "§§ 7.3 locally advanced, 7.4 cytoreductive nephrectomy/oligometastases, 7.6 local recurrence",
+      "chapter_section": "Toxicity",
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "claim-024",
+      "text": "| SBRT cohort | Severe AEs in 3/30 (10%): two grade 3 and one grade 4; single-arm study, no randomized comparator.[^3] |",
+      "source_ids": [
+        "local-3"
+      ],
+      "location": "Abstract: Methods and Results",
+      "chapter_section": "Toxicity",
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "claim-025",
+      "text": "| Systemic therapy | Use the chosen regimen's same-setting safety profile; local therapy does not remove systemic toxicity when both are used.[^1] |",
+      "source_ids": [
+        "local-1"
+      ],
+      "location": "§§ 7.3 locally advanced, 7.4 cytoreductive nephrectomy/oligometastases, 7.6 local recurrence",
+      "chapter_section": "Toxicity",
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "claim-026",
+      "text": "| Surgery | Renal function, complications and recovery; manage venous thrombus and perioperative risk with the experienced surgical team.[^1] |",
+      "source_ids": [
+        "local-1"
+      ],
+      "location": "§§ 7.3 locally advanced, 7.4 cytoreductive nephrectomy/oligometastases, 7.6 local recurrence",
+      "chapter_section": "On-treatment monitoring",
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "claim-027",
+      "text": "| SBRT | Site-specific symptoms and organ-at-risk toxicity; new neurologic deficit or significant pain requires prompt assessment.[^1][^3] |",
+      "source_ids": [
+        "local-1",
+        "local-3"
+      ],
+      "location": "§§ 7.3 locally advanced, 7.4 cytoreductive nephrectomy/oligometastases, 7.6 local recurrence; Abstract: Methods and Results",
+      "chapter_section": "On-treatment monitoring",
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "claim-028",
+      "text": "| Surveillance | At each planned scan, review symptoms and disease kinetics; observation is reassessed rather than passively continued.[^4] |",
+      "source_ids": [
+        "local-4"
+      ],
+      "location": "Methods/Findings; imaging schedule",
+      "chapter_section": "On-treatment monitoring",
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "claim-029",
+      "text": "| Systemic treatment | Regimen-specific BP, renal/liver/endocrine or anemia/hypoxia checks; retain communication between procedural and systemic teams.[^1][^5] |",
+      "source_ids": [
+        "local-1",
+        "local-5"
+      ],
+      "location": "§§ 7.3 locally advanced, 7.4 cytoreductive nephrectomy/oligometastases, 7.6 local recurrence; Efficacy and Safety; Dosage",
+      "chapter_section": "On-treatment monitoring",
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "claim-030",
+      "text": "EAU 2026 RCC §§ 7.3–7.4 and 7.6 provides the local/systemic decision framework. Current US adjuvant approval is a separate eligibility discussion after complete resection.[^1][^5]",
+      "source_ids": [
+        "local-1",
+        "local-5"
+      ],
+      "location": "§§ 7.3 locally advanced, 7.4 cytoreductive nephrectomy/oligometastases, 7.6 local recurrence; Efficacy and Safety; Dosage",
+      "chapter_section": "Guideline references",
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "duration-20261021-001",
+      "text": "| CARMENA; N=450 | Synchronous metastatic clear-cell RCC; nephrectomy candidates, MSKCC intermediate/poor risk.[^2] | Sunitinib 50 mg daily, 4 weeks on/2 weeks off, begun within 21 days of randomization; until progression, unacceptable toxicity or withdrawal, with no fixed cap.[^2][^6] | One immediate nephrectomy → sunitinib on the same 6-week schedule, starting 3–6 weeks after surgery; until progression, unacceptable toxicity or withdrawal, with no fixed cap.[^2][^6] | OS noninferiority.[^2] | Median OS18.4 vs13.9 months; HR 0.89(95%CI 0.71–1.10); noninferiority margin upper95%CI≤1.20 met. Median DOR not supplied in the retrieved primary report. Median observed sunitinib duration was 8.5 months without immediate surgery versus 6.7 months after nephrectomy; exposure is not the planned course.[^2][^7] | Sunitinib era; excludes favorable-risk and does not answer every complete-resection/low-volume scenario.[^2] |",
+      "source_ids": [
+        "local-2",
+        "local-2",
+        "local-6",
+        "local-2",
+        "local-6",
+        "local-2",
+        "local-2",
+        "local-7",
+        "local-2"
+      ],
+      "chapter_section": "Landmark evidence",
+      "verification": "verified",
+      "location": "[2] NEJM Methods Treatment; Exposure and Safety; [6] DescriptionModule detailed description stopping rules; [7] NEJM Methods Treatment; Exposure and Safety",
+      "limitations": [
+        "Scoped verification: new duration/DOR wording only; unchanged row outcomes retain prior review."
+      ]
+    },
+    {
+      "id": "duration-20261021-002",
+      "text": "| Tang et al.; N=30 | ≤5 metastases, ECOG 0–2, ≤1 previous systemic therapy; all enrolled patients had clear-cell histology and previous nephrectomy.[^3] | Radiation to all lesions: SBRT ≤5 fractions or hypofractionated IMRT 10–15 fractions when SBRT unsafe; additional courses for new limited progression permitted, without a fixed total number of courses; systemic therapy deferred.[^3] | None; single-arm feasibility phase II.[^3] | Feasibility and PFS.[^3] | Median PFS22.7 months(95%CI 10.4–not reached); 1-year PFS64%(48–85); 1-year systemic-therapy-free survival 82% (95% CI 70–98), median not reached. These are PFS/treatment-free outcomes, not DOR; no comparative OS claim.[^3] | Selected patients; cannot prove survival equivalence to immediate systemic treatment.[^3] |",
+      "source_ids": [
+        "local-3",
+        "local-3",
+        "local-3",
+        "local-3",
+        "local-3",
+        "local-3"
+      ],
+      "chapter_section": "Landmark evidence",
+      "verification": "verified",
+      "location": "[3] PMC11975425 Methods Procedures; Results; radiation table",
+      "limitations": [
+        "Scoped verification: new duration/DOR wording only; unchanged row outcomes retain prior review."
+      ]
+    },
+    {
+      "id": "duration-20261021-003",
+      "text": "| Rini et al. surveillance; N=52 enrolled | Asymptomatic, treatment-naive metastatic RCC selected for observation.[^4] | Active surveillance without a fixed end date; imaging every 3 months in year 1, every 4 months in year 2, then every 6 months; systemic treatment starts by physician/patient decision, not automatically at RECIST progression.[^4] | None; single-arm phase II.[^4] | Time to systemic therapy.[^4] | Median14.9 months(95%CI 10.6–25.0) among48 evaluable patients. DOR is inapplicable to this untreated observation strategy.[^4] | Clinical selection and investigator discretion; not a randomized treatment-delay experiment.[^4] |",
+      "source_ids": [
+        "local-4",
+        "local-4",
+        "local-4",
+        "local-4",
+        "local-4",
+        "local-4"
+      ],
+      "chapter_section": "Landmark evidence",
+      "verification": "verified",
+      "location": "[4] PMC9199453 Methods Procedures; Abstract/Results",
+      "limitations": [
+        "Scoped verification: new duration/DOR wording only; unchanged row outcomes retain prior review."
+      ]
+    },
+    {
+      "id": "handbook-20261021-4",
+      "text": "| Anatomic stage | EAU 2026 Table 4.1 uses the 2017 TNM system (AJCC eighth edition): record T category (including venous extension), nodes and M status. T4 M0 is stage IV but is not distant metastatic disease. [^8] |",
+      "source_ids": [
+        "handbook-rcc-8"
+      ],
+      "citation_numbers": [
+        8
+      ],
+      "location": "Clinical section; exact supporting source sections in source records",
+      "verification": "source-verified",
+      "limitations": []
+    },
+    {
+      "id": "handbook-20261021-5",
+      "text": "| Metastatic prognosis: IMDC | Six factors: KPS <80%; diagnosis-to-systemic-treatment interval <1 year; hemoglobin below laboratory LLN; corrected calcium, neutrophils or platelets above laboratory ULN. Favorable = 0, intermediate = 1–2, poor = 3–6. Use for prognosis and regimen eligibility, not as a molecular test. [^8] |",
+      "source_ids": [
+        "handbook-rcc-8"
+      ],
+      "citation_numbers": [
+        8
+      ],
+      "location": "Clinical section; exact supporting source sections in source records",
+      "verification": "source-verified",
+      "limitations": []
+    },
+    {
+      "id": "handbook-20261021-6",
+      "text": "| After complete resection | Use pathological stage/grade and validated recurrence models (Leibovich for clear-cell RCC); adjuvant trial eligibility is a separate decision. [^8] |",
+      "source_ids": [
+        "handbook-rcc-8"
+      ],
+      "citation_numbers": [
+        8
+      ],
+      "location": "Clinical section; exact supporting source sections in source records",
+      "verification": "source-verified",
+      "limitations": []
+    },
+    {
+      "id": "handbook-20261021-13",
+      "text": "| Pathology | Confirm RCC histology before systemic treatment when no previous pathological diagnosis exists; review atypical/non-clear-cell morphology with GU pathology. [^8] |",
+      "source_ids": [
+        "handbook-rcc-8"
+      ],
+      "citation_numbers": [
+        8
+      ],
+      "location": "Clinical section; exact supporting source sections in source records",
+      "verification": "source-verified",
+      "limitations": []
+    },
+    {
+      "id": "handbook-20261021-14",
+      "text": "| Cross-sectional staging | Contrast-enhanced multiphasic abdominal CT and chest CT; MRI when venous thrombus extent is unclear or CT contrast cannot be used. Map all sites before a local-treatment-only decision. [^8] |",
+      "source_ids": [
+        "handbook-rcc-8"
+      ],
+      "citation_numbers": [
+        8
+      ],
+      "location": "Clinical section; exact supporting source sections in source records",
+      "verification": "source-verified",
+      "limitations": []
+    },
+    {
+      "id": "handbook-20261021-15",
+      "text": "| Brain / skeletal assessment | Offer brain CT/MRI when considering systemic treatment or cytoreductive nephrectomy in metastatic disease. Investigate focal bone or neurologic symptoms; routine bone scan/FDG-PET is not standard primary staging. [^8] |",
+      "source_ids": [
+        "handbook-rcc-8"
+      ],
+      "citation_numbers": [
+        8
+      ],
+      "location": "Clinical section; exact supporting source sections in source records",
+      "verification": "source-verified",
+      "limitations": []
+    },
+    {
+      "id": "handbook-20261021-16",
+      "text": "| Pretreatment baseline | Record performance status, CBC, renal function, corrected calcium and treatment history. Add drug-specific BP, urine protein, liver/thyroid tests, oxygenation and cardiac assessment as below. [^8][^9] |",
+      "source_ids": [
+        "handbook-rcc-8",
+        "handbook-pembro-9"
+      ],
+      "citation_numbers": [
+        8,
+        9
+      ],
+      "location": "Clinical section; exact supporting source sections in source records",
+      "verification": "source-verified",
+      "limitations": []
+    },
+    {
+      "id": "handbook-20261021-23",
+      "text": "| Commercial hereditary RCC multigene panel | Refer for genetic assessment at age ≤46 years, bilateral/multifocal tumors, relevant family history or suggestive histology; syndrome-directed germline testing can change surveillance and family counseling. Use the laboratory's validated panel/version and record genes and specimen. [^8] | A tumor-only alteration is not proof of a germline variant; genetic counseling and appropriate germline confirmation are separate steps. [^8] |",
+      "source_ids": [
+        "handbook-rcc-8"
+      ],
+      "citation_numbers": [
+        8
+      ],
+      "location": "Clinical section; exact supporting source sections in source records",
+      "verification": "source-verified",
+      "limitations": []
+    },
+    {
+      "id": "handbook-20261021-24",
+      "text": "| Tumor molecular profiling / expression signatures | Histology-directed testing can clarify a molecularly defined tumor and support trial matching. [^8] | EAU does not recommend routine molecular-marker testing for RCC prognosis or selection among usual metastatic regimens; an exploratory signature should not choose an IO/TKI doublet or replace clinical risk assessment. [^8] |",
+      "source_ids": [
+        "handbook-rcc-8"
+      ],
+      "citation_numbers": [
+        8
+      ],
+      "location": "Clinical section; exact supporting source sections in source records",
+      "verification": "source-verified",
+      "limitations": []
+    },
+    {
+      "id": "handbook-20261021-25",
+      "text": "| PD-L1 assay | The RCC regimens below do not require a positive PD-L1 companion test. [^9][^10] | Do not apply positivity cutoffs from another cancer to RCC treatment selection. [^9][^10] |",
+      "source_ids": [
+        "handbook-pembro-9",
+        "handbook-nivo-10"
+      ],
+      "citation_numbers": [
+        9,
+        10
+      ],
+      "location": "Clinical section; exact supporting source sections in source records",
+      "verification": "source-verified",
+      "limitations": []
+    },
+    {
+      "id": "handbook-20261021-30",
+      "text": "Local treatment and surveillance have no drug-maintenance requirement by default. When unresectable/active metastatic disease needs systemic treatment, use the regimen-specific metastatic pathway; after complete qualifying resection, use the adjuvant pathway. [^8]",
+      "source_ids": [
+        "handbook-rcc-8"
+      ],
+      "citation_numbers": [
+        8
+      ],
+      "location": "Clinical section; exact supporting source sections in source records",
+      "verification": "source-verified",
+      "limitations": []
+    },
+    {
+      "id": "handbook-20261021-34",
+      "text": "| Active advanced disease, first-line IO/TKI selected | Nivolumab 240 mg IV every 2 weeks or 480 mg every 4 weeks (maximum 2 years) + cabozantinib 40 mg orally daily until progression/toxicity. [^11][^10] | This is an advanced-RCC regimen, not a proven routine neoadjuvant conversion program. [^8] |",
+      "source_ids": [
+        "handbook-cabo-11",
+        "handbook-nivo-10",
+        "handbook-rcc-8"
+      ],
+      "citation_numbers": [
+        11,
+        10,
+        8
+      ],
+      "location": "Clinical section; exact supporting source sections in source records",
+      "verification": "source-verified",
+      "limitations": []
+    },
+    {
+      "id": "handbook-20261021-35",
+      "text": "| Qualifying resected clear-cell M1 NED | Pembrolizumab 200 mg IV every 3 weeks or 400 mg every 6 weeks, up to 12 months; FDA also labels addition of belzutifan 120 mg daily up to 54 weeks in eligible clear-cell disease. [^9][^13] | Metastasectomy trial eligibility is not automatically met after SBRT alone. [^8] |",
+      "source_ids": [
+        "handbook-pembro-9",
+        "handbook-bel-13",
+        "handbook-rcc-8"
+      ],
+      "citation_numbers": [
+        9,
+        13,
+        8
+      ],
+      "location": "Clinical section; exact supporting source sections in source records",
+      "verification": "source-verified",
+      "limitations": []
+    },
+    {
+      "id": "handbook-20261021-37",
+      "text": "See [metastatic RCC](../mRCC/evidence.md#approved-drugs-and-regimens) and [adjuvant RCC](../adjuvant-ccrcc/evidence.md#approved-drugs-and-regimens) for complete setting-specific choices. [^8]",
+      "source_ids": [
+        "handbook-rcc-8"
+      ],
+      "citation_numbers": [
+        8
+      ],
+      "location": "Clinical section; exact supporting source sections in source records",
+      "verification": "source-verified",
+      "limitations": []
+    },
+    {
+      "id": "handbook-20261021-47",
+      "text": "| Cabozantinib | BP, liver tests, urine protein, thyroid function and diarrhea/skin assessment; liver tests need particular attention with nivolumab. [^11] | Hold for intolerable grade 2 or grade 3–4 toxicity, restart after recovery at the next dose level (60→40→20 mg monotherapy; 40→20→20 mg every other day with nivolumab). Grade 2–4 diarrhea requires a hold until ≤grade 1. Permanently stop for nephrotic syndrome or hypertensive crisis. Hold ≥3 weeks before elective surgery and ≥2 weeks after major surgery until healed. [^11] |",
+      "source_ids": [
+        "handbook-cabo-11"
+      ],
+      "citation_numbers": [
+        11
+      ],
+      "location": "Clinical section; exact supporting source sections in source records",
+      "verification": "source-verified",
+      "limitations": []
+    },
+    {
+      "id": "handbook-20261021-49",
+      "text": "| Belzutifan | CBC and oxygen saturation before and periodically during treatment. [^13] | Advanced-disease Hb <8 g/dL or transfusion indication: hold until Hb ≥8; adjuvant Hb <9 g/dL: hold until Hb ≥9. Resting O2 saturation <88% or urgent intervention: hold; life-threatening/recurrent symptomatic hypoxia: stop. Dose reductions 120→80→40 mg daily. Discuss anemia/hypoxia, embryo-fetal harm, reduced hormonal-contraceptive effectiveness and interactions with UGT2B17/CYP2C19 inhibitors. [^13] |",
+      "source_ids": [
+        "handbook-bel-13"
+      ],
+      "citation_numbers": [
+        13
+      ],
+      "location": "Clinical section; exact supporting source sections in source records",
+      "verification": "source-verified",
+      "limitations": []
+    },
+    {
+      "id": "handbook-20261021-54",
+      "text": "| Nephrectomy / thrombus surgery | Surgical complexity, renal reserve and comorbidity require specialist assessment; no comparable randomized modern-ICI surgical toxicity percentage verified here.[^1] |",
+      "source_ids": [
+        "local-1"
+      ],
+      "citation_numbers": [
+        1
+      ],
+      "location": "Clinical section; exact supporting source sections in source records",
+      "verification": "source-verified",
+      "limitations": []
+    },
+    {
+      "id": "handbook-20261021-55",
+      "text": "| SBRT cohort | Severe AEs in3/30(10%): two grade3 and one grade4; single-arm study, no randomized comparator.[^3] |",
+      "source_ids": [
+        "local-3"
+      ],
+      "citation_numbers": [
+        3
+      ],
+      "location": "Clinical section; exact supporting source sections in source records",
+      "verification": "source-verified",
+      "limitations": []
+    },
+    {
+      "id": "handbook-20261021-56",
+      "text": "| Systemic therapy | Use the chosen regimen's same-setting safety profile; local therapy does not remove systemic toxicity when both are used.[^1] |",
+      "source_ids": [
+        "local-1"
+      ],
+      "citation_numbers": [
+        1
+      ],
+      "location": "Clinical section; exact supporting source sections in source records",
+      "verification": "source-verified",
+      "limitations": []
+    },
+    {
+      "id": "handbook-20261021-62",
+      "text": "| Surgery | Renal function, complications and recovery; manage venous thrombus and perioperative risk with the experienced surgical team.[^1] |",
+      "source_ids": [
+        "local-1"
+      ],
+      "citation_numbers": [
+        1
+      ],
+      "location": "Clinical section; exact supporting source sections in source records",
+      "verification": "source-verified",
+      "limitations": []
+    },
+    {
+      "id": "handbook-20261021-63",
+      "text": "| SBRT | Site-specific symptoms and organ-at-risk toxicity; new neurologic deficit or significant pain requires prompt assessment.[^1][^3] |",
+      "source_ids": [
+        "local-1",
+        "local-3"
+      ],
+      "citation_numbers": [
+        1,
+        3
+      ],
+      "location": "Clinical section; exact supporting source sections in source records",
+      "verification": "source-verified",
+      "limitations": []
+    },
+    {
+      "id": "handbook-20261021-64",
+      "text": "| Surveillance | At each planned scan, review symptoms and disease kinetics; observation is reassessed rather than passively continued.[^4] |",
+      "source_ids": [
+        "local-4"
+      ],
+      "citation_numbers": [
+        4
+      ],
+      "location": "Clinical section; exact supporting source sections in source records",
+      "verification": "source-verified",
+      "limitations": []
+    },
+    {
+      "id": "handbook-20261021-65",
+      "text": "| Systemic treatment | Regimen-specific BP, renal/liver/endocrine or anemia/hypoxia checks; retain communication between procedural and systemic teams.[^1][^5] |",
+      "source_ids": [
+        "local-1",
+        "local-5"
+      ],
+      "citation_numbers": [
+        1,
+        5
+      ],
+      "location": "Clinical section; exact supporting source sections in source records",
+      "verification": "source-verified",
+      "limitations": []
+    },
+    {
+      "id": "reviewer-fix-1-0-0",
+      "text": "| Pembrolizumab or nivolumab | Liver enzymes, creatinine and thyroid function at baseline and periodically; symptom review throughout treatment and after stopping. [^9][^10] | No dose reduction for the ICI. Withhold for grade 2 pneumonitis; permanently stop for grade 3–4 pneumonitis. Other organ events use their own label thresholds; severe/recurrent immune events can require permanent cessation and corticosteroids. Report new dyspnea, persistent diarrhea, jaundice, severe rash or marked fatigue promptly; endocrine replacement may be lifelong. [^9][^10] |",
+      "source_ids": [
+        "handbook-pembro-9",
+        "handbook-nivo-10",
+        "handbook-pembro-9",
+        "handbook-nivo-10"
+      ],
+      "location": "§§1.16,2.2–2.3,5.1: RCC indications, dose/duration and immune-toxicity management; §§1 RCC,2.2–2.3,5.1: indication, dosing, component stopping and immune-toxicity management; §§1.16,2.2–2.3,5.1: RCC indications, dose/duration and immune-toxicity management; §§1 RCC,2.2–2.3,5.1: indication, dosing, component stopping and immune-toxicity management",
+      "chapter_location": "evidence.md",
+      "verification": "reviewed-source-supported",
+      "limitations": [
+        "Independent review revision; source-specific access boundaries retained."
+      ]
+    },
+    {
+      "id": "pe-pe-esmo2026-lba88-0",
+      "text": "| PE-PE (ESMO 2026), randomized phase II, N=85[^15] | Prior nephrectomy, ≤3 metastases within 5 years of nephrectomy or previous metastasectomy, all suitable for surgery/SABR.[^15] | Pembrolizumab 400 mg q6wk ×9 (1 year), starting before MDT to all sites.[^15] | MDT alone.[^15] | Relapse-free survival.[^15] | Median follow-up 17.5 months. Median RFS 25.4 versus 11.0 months, HR 0.47 (95% CI 0.24–0.92). Grade 3 AEs 7% versus 3%. DOR inapplicable.[^15] | Conference abstract. Supports a relapse-delay signal after MDT, mostly SABR, but only two deaths occurred. Does not establish an OS benefit or equivalence to treatment for widespread metastatic disease. This is not interchangeable with surgically resected M1 NED eligibility.[^15] |",
+      "source_ids": [
+        "pe-pe-esmo2026-lba88"
+      ],
+      "citation_numbers": [
+        15
+      ],
+      "location": "LBA88 PDF page 1 Methods and Results.",
+      "chapter_location": "evidence.md#pe-pe-esmo-2026",
+      "verification": "source-verified",
+      "limitations": [
+        "Conference-abstract only. Full peer-reviewed results not found in the focused PubMed search.",
+        "Small phase II study, short follow-up and two deaths. No established OS advantage.",
+        "Abstract does not specify a common SABR fractionation course or surgery schedule. Do not infer a uniform MDT duration."
+      ]
+    },
+    {
+      "id": "pe-pe-esmo2026-lba88-1",
+      "text": "- Emerging evidence discussion, if relevant. PE-PE (ESMO 2026) tested one year of pembrolizumab around complete MDT. Median relapse-free survival was 25.4 versus 11.0 months with MDT alone. Grade 3 events occurred in 7% versus 3%. This small conference-reported trial has not established an overall survival benefit. [^15]",
+      "source_ids": [
+        "pe-pe-esmo2026-lba88"
+      ],
+      "citation_numbers": [
+        15
+      ],
+      "location": "LBA88 PDF page 1 Methods and Results.",
+      "chapter_location": "dotphrase.md",
+      "verification": "source-verified",
+      "limitations": [
+        "Conference-abstract only. Full peer-reviewed results not found in the focused PubMed search.",
+        "Small phase II study, short follow-up and two deaths. No established OS advantage.",
+        "Abstract does not specify a common SABR fractionation course or surgery schedule. Do not infer a uniform MDT duration."
+      ]
+    }
+  ],
+  "readouts": [
+    {
+      "id": "carmena-primary",
+      "trial": "CARMENA",
+      "population": "Synchronous metastatic ccRCC; MSKCC intermediate/poor risk",
+      "design": "Randomized phase III noninferiority",
+      "n": 450,
+      "intervention": "Sunitinib alone",
+      "comparator": "Nephrectomy then sunitinib",
+      "analysis": "Primary planned interim analysis; median follow-up 50.9 months",
+      "endpoint": "OS",
+      "result": "18.4 vs 13.9 months; HR 0.89, 95% CI 0.71–1.10; noninferiority upper bound 1.20",
+      "source_ids": [
+        "local-2"
+      ],
+      "location": "Abstract Results"
+    },
+    {
+      "id": "mdt-rcc-phase2",
+      "trial": "NCT03575611",
+      "population": "≤ 5 metastases; ECOG 0–2; all enrolled patients had clear-cell histology and prior nephrectomy",
+      "design": "Single-arm phase II",
+      "n": 30,
+      "intervention": "Definitive radiation to all lesions; repeat radiation allowed",
+      "comparator": "None",
+      "analysis": "Median follow-up 17.5 months",
+      "endpoint": "PFS/feasibility",
+      "result": "Median PFS 22.7 months, 95% CI 10.4–not reached; 1-year PFS 64%, 95% CI 48–85; no comparative OS",
+      "source_ids": [
+        "local-3"
+      ],
+      "location": "Abstract: Methods/Findings"
+    },
+    {
+      "id": "rini-surveillance",
+      "trial": "Prospective metastatic RCC surveillance",
+      "population": "Selected asymptomatic, treatment-naive mRCC",
+      "design": "Single-arm phase II",
+      "n": 52,
+      "intervention": "Active surveillance",
+      "comparator": "None",
+      "analysis": "48 evaluable; median follow-up 38.1 months",
+      "endpoint": "Time to systemic therapy",
+      "result": "Median 14.9 months, 95% CI 10.6–25.0",
+      "source_ids": [
+        "local-4"
+      ],
+      "location": "Abstract: Methods/Findings"
+    }
+  ],
+  "limitations": [
+    "No complete KM reconstruction was created from unavailable primary curve data; exact reported outcomes are retained without invented intermediate survival points.",
+    "Current randomized ICI-era nephrectomy outcome was not established by retrieved sources."
+  ],
+  "scoped_updates": [
+    {
+      "date": "2026-10-21",
+      "scope": "Landmark planned intervention/comparator duration, DOR applicability/results, and disease-state definition",
+      "note": "Added local-treatment course and surveillance duration, clarified DOR applicability, and exposed unresolved CARMENA duration/response reporting limits.",
+      "retrieval_log": "duration-ledger.json (chapter-local); supporting retrieval artifacts in Clinical/work/gu-durations-other-20261021",
+      "claims": [
+        {
+          "id": "duration-20261021-001",
+          "text": "| CARMENA; N=450 | Synchronous metastatic clear-cell RCC; nephrectomy candidates, MSKCC intermediate/poor risk.[^2] | Sunitinib 50 mg daily, 4 weeks on/2 weeks off, begun within 21 days of randomization; until progression, unacceptable toxicity or withdrawal, with no fixed cap.[^2][^6] | One immediate nephrectomy → sunitinib on the same 6-week schedule, starting 3–6 weeks after surgery; until progression, unacceptable toxicity or withdrawal, with no fixed cap.[^2][^6] | OS noninferiority.[^2] | Median OS18.4 vs13.9 months; HR 0.89(95%CI 0.71–1.10); noninferiority margin upper95%CI≤1.20 met. Median DOR not supplied in the retrieved primary report. Median observed sunitinib duration was 8.5 months without immediate surgery versus 6.7 months after nephrectomy; exposure is not the planned course.[^2][^7] | Sunitinib era; excludes favorable-risk and does not answer every complete-resection/low-volume scenario.[^2] |",
+          "source_ids": [
+            "local-2",
+            "local-2",
+            "local-6",
+            "local-2",
+            "local-6",
+            "local-2",
+            "local-2",
+            "local-7",
+            "local-2"
+          ],
+          "chapter_section": "Landmark evidence",
+          "verification": "verified",
+          "location": "[2] NEJM Methods Treatment; Exposure and Safety; [6] DescriptionModule detailed description stopping rules; [7] NEJM Methods Treatment; Exposure and Safety",
+          "limitations": [
+            "Scoped verification: new duration/DOR wording only; unchanged row outcomes retain prior review."
+          ]
+        },
+        {
+          "id": "duration-20261021-002",
+          "text": "| Tang et al.; N=30 | ≤5 metastases, ECOG 0–2, ≤1 previous systemic therapy; all enrolled patients had clear-cell histology and previous nephrectomy.[^3] | Radiation to all lesions: SBRT ≤5 fractions or hypofractionated IMRT 10–15 fractions when SBRT unsafe; additional courses for new limited progression permitted, without a fixed total number of courses; systemic therapy deferred.[^3] | None; single-arm feasibility phase II.[^3] | Feasibility and PFS.[^3] | Median PFS22.7 months(95%CI 10.4–not reached); 1-year PFS64%(48–85); 1-year systemic-therapy-free survival 82% (95% CI 70–98), median not reached. These are PFS/treatment-free outcomes, not DOR; no comparative OS claim.[^3] | Selected patients; cannot prove survival equivalence to immediate systemic treatment.[^3] |",
+          "source_ids": [
+            "local-3",
+            "local-3",
+            "local-3",
+            "local-3",
+            "local-3",
+            "local-3"
+          ],
+          "chapter_section": "Landmark evidence",
+          "verification": "verified",
+          "location": "[3] PMC11975425 Methods Procedures; Results; radiation table",
+          "limitations": [
+            "Scoped verification: new duration/DOR wording only; unchanged row outcomes retain prior review."
+          ]
+        },
+        {
+          "id": "duration-20261021-003",
+          "text": "| Rini et al. surveillance; N=52 enrolled | Asymptomatic, treatment-naive metastatic RCC selected for observation.[^4] | Active surveillance without a fixed end date; imaging every 3 months in year 1, every 4 months in year 2, then every 6 months; systemic treatment starts by physician/patient decision, not automatically at RECIST progression.[^4] | None; single-arm phase II.[^4] | Time to systemic therapy.[^4] | Median14.9 months(95%CI 10.6–25.0) among48 evaluable patients. DOR is inapplicable to this untreated observation strategy.[^4] | Clinical selection and investigator discretion; not a randomized treatment-delay experiment.[^4] |",
+          "source_ids": [
+            "local-4",
+            "local-4",
+            "local-4",
+            "local-4",
+            "local-4",
+            "local-4"
+          ],
+          "chapter_section": "Landmark evidence",
+          "verification": "verified",
+          "location": "[4] PMC9199453 Methods Procedures; Abstract/Results",
+          "limitations": [
+            "Scoped verification: new duration/DOR wording only; unchanged row outcomes retain prior review."
+          ]
+        }
+      ],
+      "limitations": [
+        "Durations are planned protocol courses; approximate weeks include cycle recovery and are not observed time on treatment.",
+        "Absent DOR values are labeled by the actual retrieved source boundary; unreached estimates are distinguished from unavailable results.",
+        "Unchanged sections were not recertified."
+      ],
+      "source_locations": {
+        "2": {
+          "location": "NEJM Methods Treatment; Exposure and Safety",
+          "access": "full-text author article copy"
+        },
+        "3": {
+          "location": "PMC11975425 Methods Procedures; Results; radiation table",
+          "access": "full-text efetch"
+        },
+        "4": {
+          "location": "PMC9199453 Methods Procedures; Abstract/Results",
+          "access": "full-text BioC"
+        },
+        "6": {
+          "location": "DescriptionModule detailed description stopping rules",
+          "access": "registry API"
+        },
+        "7": {
+          "location": "NEJM Methods Treatment; Exposure and Safety",
+          "access": "full-text author article copy"
+        }
+      }
+    },
+    {
+      "date": "2026-10-27",
+      "author_id": "/root/gu_conference_author",
+      "scope": "PE-PE ESMO 2026 evidence table and counseling only",
+      "sources": [
+        "pe-pe-esmo2026-lba88"
+      ],
+      "access_limitations": [
+        "Conference-abstract only. Full peer-reviewed results not found in the focused PubMed search.",
+        "Small phase II study, short follow-up and two deaths. No established OS advantage.",
+        "Abstract does not specify a common SABR fractionation course or surgery schedule. Do not infer a uniform MDT duration."
+      ]
+    }
+  ],
+  "prior_review_scopes": [
+    "Review scope: Landmark treatment/response duration and explicit disease-state definition; unchanged sections retain their prior review."
+  ],
+  "regimens": [
+    {
+      "id": "handbook-prescribing-5",
+      "name": "Active advanced disease, first-line IO/TKI selected",
+      "population": "oligometastatic-locally-advanced",
+      "dose": "Nivolumab 240 mg IV every 2 weeks or 480 mg every 4 weeks (maximum 2 years) + cabozantinib 40 mg orally daily until progression/toxicity. [^11][^10]",
+      "schedule": "Nivolumab 240 mg IV every 2 weeks or 480 mg every 4 weeks (maximum 2 years) + cabozantinib 40 mg orally daily until progression/toxicity. [^11][^10]",
+      "duration": "Nivolumab 240 mg IV every 2 weeks or 480 mg every 4 weeks (maximum 2 years) + cabozantinib 40 mg orally daily until progression/toxicity. [^11][^10]",
+      "monitoring": "This is an advanced-RCC regimen, not a proven routine neoadjuvant conversion program. [^8]",
+      "holds": "Component-specific actions in Counseling, toxicity, and monitoring; follow cited full protocol/label.",
+      "source_ids": [
+        "handbook-cabo-11",
+        "handbook-nivo-10",
+        "handbook-rcc-8"
+      ],
+      "location": "Approved drugs and regimens",
+      "verified_at": "2026-10-21"
+    },
+    {
+      "id": "handbook-prescribing-6",
+      "name": "Qualifying resected clear-cell M1 NED",
+      "population": "oligometastatic-locally-advanced",
+      "dose": "Pembrolizumab 200 mg IV every 3 weeks or 400 mg every 6 weeks, up to 12 months; FDA also labels addition of belzutifan 120 mg daily up to 54 weeks in eligible clear-cell disease. [^9][^13]",
+      "schedule": "Pembrolizumab 200 mg IV every 3 weeks or 400 mg every 6 weeks, up to 12 months; FDA also labels addition of belzutifan 120 mg daily up to 54 weeks in eligible clear-cell disease. [^9][^13]",
+      "duration": "Pembrolizumab 200 mg IV every 3 weeks or 400 mg every 6 weeks, up to 12 months; FDA also labels addition of belzutifan 120 mg daily up to 54 weeks in eligible clear-cell disease. [^9][^13]",
+      "monitoring": "Metastasectomy trial eligibility is not automatically met after SBRT alone. [^8]",
+      "holds": "Component-specific actions in Counseling, toxicity, and monitoring; follow cited full protocol/label.",
+      "source_ids": [
+        "handbook-pembro-9",
+        "handbook-bel-13",
+        "handbook-rcc-8"
+      ],
+      "location": "Approved drugs and regimens",
+      "verified_at": "2026-10-21"
+    }
+  ],
+  "revision_history": [
+    {
+      "date": "2026-10-21",
+      "reason": "Independent specialist review restricted the monitoring table to regimens discussed for this clinical setting.",
+      "changes": [
+        {
+          "file": "evidence.md",
+          "previous_lines": [
+            "| Pembrolizumab or nivolumab (± ipilimumab) | Liver enzymes, creatinine and thyroid function at baseline and periodically; symptom review throughout treatment and after stopping. [^9][^10] | No dose reduction for the ICI. Withhold for grade 2 pneumonitis; permanently stop for grade 3–4 pneumonitis. Other organ events use their own label thresholds; severe/recurrent immune events can require permanent cessation and corticosteroids. Report new dyspnea, persistent diarrhea, jaundice, severe rash or marked fatigue promptly; endocrine replacement may be lifelong. [^9][^10] |",
+            "| Lenvatinib | Control BP first; check after 1 week, every 2 weeks for the first 2 months, then at least monthly. Liver tests before therapy, every 2 weeks for 2 months, then monthly; thyroid tests at least monthly; urine protein, renal function and electrolytes periodically. Consider baseline LVEF and reassess with heart-failure symptoms. [^12] | Hold for grade 3 hypertension despite optimal therapy or proteinuria ≥2 g/24 h; resume reduced after recovery. Stop for grade 4 hypertension/nephrotic syndrome. RCC reductions 20→14→10→8 mg daily. New edema, dyspnea, severe headache, chest pain, bleeding or dehydration needs prompt assessment. Hold ≥1 week before elective surgery and ≥2 weeks after major surgery until healed. [^12] |"
+          ],
+          "replacement_lines": [
+            "| Pembrolizumab or nivolumab | Liver enzymes, creatinine and thyroid function at baseline and periodically; symptom review throughout treatment and after stopping. [^9][^10] | No dose reduction for the ICI. Withhold for grade 2 pneumonitis; permanently stop for grade 3–4 pneumonitis. Other organ events use their own label thresholds; severe/recurrent immune events can require permanent cessation and corticosteroids. Report new dyspnea, persistent diarrhea, jaundice, severe rash or marked fatigue promptly; endocrine replacement may be lifelong. [^9][^10] |"
+          ]
+        }
+      ]
+    }
+  ],
+  "historical_claims": [
+    {
+      "id": "handbook-20261021-46",
+      "text": "| Pembrolizumab or nivolumab (± ipilimumab) | Liver enzymes, creatinine and thyroid function at baseline and periodically; symptom review throughout treatment and after stopping. [^9][^10] | No dose reduction for the ICI. Withhold for grade 2 pneumonitis; permanently stop for grade 3–4 pneumonitis. Other organ events use their own label thresholds; severe/recurrent immune events can require permanent cessation and corticosteroids. Report new dyspnea, persistent diarrhea, jaundice, severe rash or marked fatigue promptly; endocrine replacement may be lifelong. [^9][^10] |",
+      "source_ids": [
+        "handbook-pembro-9",
+        "handbook-nivo-10"
+      ],
+      "citation_numbers": [
+        9,
+        10
+      ],
+      "location": "Clinical section; exact supporting source sections in source records",
+      "verification": "source-verified",
+      "limitations": [],
+      "current_status": "superseded-by-independent-review",
+      "archived_at": "2026-10-21"
+    },
+    {
+      "id": "handbook-20261021-48",
+      "text": "| Lenvatinib | Control BP first; check after 1 week, every 2 weeks for the first 2 months, then at least monthly. Liver tests before therapy, every 2 weeks for 2 months, then monthly; thyroid tests at least monthly; urine protein, renal function and electrolytes periodically. Consider baseline LVEF and reassess with heart-failure symptoms. [^12] | Hold for grade 3 hypertension despite optimal therapy or proteinuria ≥2 g/24 h; resume reduced after recovery. Stop for grade 4 hypertension/nephrotic syndrome. RCC reductions 20→14→10→8 mg daily. New edema, dyspnea, severe headache, chest pain, bleeding or dehydration needs prompt assessment. Hold ≥1 week before elective surgery and ≥2 weeks after major surgery until healed. [^12] |",
+      "source_ids": [
+        "handbook-len-12"
+      ],
+      "citation_numbers": [
+        12
+      ],
+      "location": "Clinical section; exact supporting source sections in source records",
+      "verification": "source-verified",
+      "limitations": [],
+      "current_status": "superseded-by-independent-review",
+      "archived_at": "2026-10-21"
+    }
+  ]
+}

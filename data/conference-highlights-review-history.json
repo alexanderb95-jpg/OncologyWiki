@@ -1,0 +1,246 @@
+[
+  {
+    "author_ids": [
+      "/root"
+    ],
+    "reviews": [
+      {
+        "role": "disease-specialist",
+        "reviewer_id": "/root/esmo_specialist_review",
+        "status": "approved",
+        "content_hash": "95239ea9239043244828c9c6dc55ba481b2cc22d74f9e9773d50976371abc623",
+        "reviewed_at": "2026-10-27T20:32:41.614056+00:00",
+        "scope": "All three ESMO 2026 newsletter items and their source ledger. Independently read original LBA4/LBA2/LBA88 abstracts and PMID42929692 abstract. Checked trial identities, populations, regimens/durations, comparators, endpoints, numerical results, toxicity attribution and explicit interpretation limits. UroToday is related coverage only and was not treated as a verified source. This approval is content review, not deployment or exhaustive congress completeness.",
+        "checks": [
+          "EP-004 primary text retrieved and read independently, source locations and access boundaries checked",
+          "EP-005 named arms, endpoint, population and effect estimate directions verified",
+          "EP-006 planned duration distinguished from exposure; DOR correctly inapplicable",
+          "EP-009 no OS benefit inferred from MFS/RFS and no untested head-to-head equivalence",
+          "EP-010 separate reviewer execution independent of all clinical authors",
+          "EP-012 trial takeaways and applicability limits retained",
+          "EP-014 ESMO meeting/year and conference versus journal maturity explicit",
+          "No new FDA approval claimed; existing prescribing sections not recertified"
+        ],
+        "findings": [
+          {
+            "id": "CONFERENCE-LOCATORS",
+            "severity": "minor",
+            "status": "resolved",
+            "resolution": "Ledger now identifies item-specific abstract pages/sections and access limitations instead of a shared mixed-source locator."
+          },
+          {
+            "id": "VOLGA-SAFETY-ATTRIBUTION",
+            "severity": "minor",
+            "status": "resolved",
+            "resolution": "Newsletter explicitly states grade \u22653 adverse events of any cause, distinguishing these rates from TRAEs."
+          }
+        ],
+        "preferences_revision": "2026-10-27.1",
+        "preferences_sha256": "b8b60fdee2f81ceae0b9c96e84c19d08922d0fb1154538ced376a806321f7658"
+      },
+      {
+        "role": "journal-editor",
+        "reviewer_id": "/root/conference_ui",
+        "status": "approved",
+        "content_hash": "95239ea9239043244828c9c6dc55ba481b2cc22d74f9e9773d50976371abc623",
+        "reviewed_at": "2026-10-27T20:32:40.340965+00:00",
+        "preferences_revision": "2026-10-27.1",
+        "preferences_sha256": "b8b60fdee2f81ceae0b9c96e84c19d08922d0fb1154538ced376a806321f7658",
+        "scope": "All three initial ESMO 2026 newsletter briefs and the complete conference audit. Checked concise original synthesis, study/comparator and outcome boundaries, conference-year and evidence-maturity labels, access limits, relevant chapter links and source reference mapping. This is a selected first issue, not comprehensive congress coverage.",
+        "checks": [
+          "Read EP-001/002/004/005/006/009/010/012/014 in preference revision 2026-10-27.1.",
+          "Checked concise specialist framing, named comparator, planned treatment duration, endpoint names, toxicity and uncertainty preservation.",
+          "Checked conference-only versus concurrent journal publication labeling and no unsupported approval or guideline promotion.",
+          "Checked source adjacency, claim-to-source ledger locations/access limitations and mirrored new clinic counseling.",
+          "Reread relevant ESMO primary abstract text for editorial applicability boundaries (DASL LBA4, VOLGA LBA2 and PE-PE LBA88); quantitative clinical verification remains the independent specialist scope.",
+          "Reread final VOLGA any-cause AE clarification in chapter/phrase/ledger or newsletter and expanded overall-survival wording; qualifiers preserve meaning without adding unsupported attribution."
+        ],
+        "findings": [
+          {
+            "id": "editor-esmo-audit-locations",
+            "severity": "minor",
+            "status": "resolved",
+            "resolution": "Coordinator replaced shared three-trial audit boilerplate with item-specific source locations and access limitations; reread final audit."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "author_ids": [
+      "/root",
+      "/root/esmo_bladder_expansion",
+      "/root/esmo_kidney_expansion",
+      "/root/esmo_prostate_expansion"
+    ],
+    "reviews": [
+      {
+        "role": "disease-specialist",
+        "reviewer_id": "/root/esmo_specialist_review",
+        "status": "approved",
+        "content_hash": "d7deefdbaaa137e45850548fcc883da4ad88623a064f23dc5483b1aafe658e2e",
+        "reviewed_at": "2026-10-27T20:49:40.730395+00:00",
+        "scope": "All21 selected newsletter items and item-specific audit. Independently read20 primary congress abstracts plus ENZARAD primary journal abstract and relevant concurrent journal abstracts. Reviewed final summaries, applicability, numerical endpoints, denominator choice, interpretation, source labels, safety attribution and chapter links. Eighteen new items and interactions with original DASL-HiCaP, VOLGA and PE-PE verified. This does not certify every conference presentation or unchanged chapter content. Full journal text and UroToday access limitations retained.",
+        "checks": [
+          "EP-004 independent retrieval and reading of primary abstract Methods, Results and tables; journal abstract access limits retained",
+          "EP-005 named comparators, population, evaluability denominators and endpoint definitions verified",
+          "EP-006 planned cycles, duration and caps distinguished from observed exposure and response duration; absent data not invented",
+          "EP-009 negative superiority results not treated as equivalence; exploratory signals not treated as established benefit",
+          "EP-010 separate specialist execution independent of authors; paired counseling checked",
+          "EP-012 treatment takeaway and consequential uncertainty preserved",
+          "EP-014 meeting/year, conference versus journal status and selected coverage boundaries verified"
+        ],
+        "findings": [
+          {
+            "id": "NEWSLETTER-APPLICABILITY-COMPARATORS",
+            "severity": "major",
+            "status": "resolved",
+            "resolution": "Final KEYNOTE866,ENERGIZE,POTOMAC cards name comparators and setting; TROPHY identifies untreated population; PROTEUS identifies M0 high-risk population; CAPItello identifies placebo/same backbone; ixotatug identifies mixed tumor sites; KEYNOTE365 supplies10/36 versus4/27 measurable disease denominators."
+          },
+          {
+            "id": "NEWSLETTER-SOURCE-STATUS",
+            "severity": "major",
+            "status": "resolved",
+            "resolution": "POTOMAC2025 parent trial label corrected, PEACE1 correctly conference-only, ENZARAD explicitly journal companion. Unsupported SG-withdrawal clause removed from conference-only TROPHY card, while sourced chapter context retained."
+          }
+        ],
+        "preferences_revision": "2026-10-27.2",
+        "preferences_sha256": "bf6b06fe4f00cfc502135a6266062a4b23cdf0f2229506beb9c3231a85125970"
+      },
+      {
+        "role": "journal-editor",
+        "reviewer_id": "/root/conference_ui",
+        "status": "approved",
+        "content_hash": "d7deefdbaaa137e45850548fcc883da4ad88623a064f23dc5483b1aafe658e2e",
+        "reviewed_at": "2026-10-27T20:49:45.123571+00:00",
+        "preferences_revision": "2026-10-27.2",
+        "preferences_sha256": "bf6b06fe4f00cfc502135a6266062a4b23cdf0f2229506beb9c3231a85125970",
+        "scope": "All 21 selected newsletter briefs and their audit entries, emphasizing the 18-item expansion, cross-chapter consistency and conference/journal maturity labels. Curated issue, not exhaustive congress coverage. No recertification of unchanged legacy chapter claims.",
+        "checks": [
+          "Read editorial preference revision 2026-10-27.2 and review workflow.",
+          "Reviewed concise specialist wording, explicit population and comparator, treatment-duration/DOR reporting and consequential uncertainty without unnecessary emphasis.",
+          "Read new clinical rows and paired counseling against their ledger entries and cached original congress abstract Methods/Results/Conclusions for editorial applicability. Independent specialist review remains responsible for full clinical verification.",
+          "Checked new citation numbers resolve, source-adjacent citations and source-access limitations are retained, and no conference result is promoted to a new regulatory indication.",
+          "Checked negative results, subgroup analyses, phase I/II signals and journal companions are clearly distinguished from confirmatory practice evidence.",
+          "Reread final newsletter and complete conference audit after coordinator fixes. Verified ENZARAD October 2026 journal-companion override and PEACE-1 conference-only status.",
+          "Read final TROPHY limitation and verified exact mirror in ledger after unsupported withdrawal clause removal. Sourced chapter context remains."
+        ],
+        "findings": [
+          {
+            "id": "newsletter-comparator-context",
+            "severity": "major",
+            "status": "resolved",
+            "resolution": "Final bladder/rare-tumor summaries explicitly name setting, treatment strategy and comparator or single-arm status. Dose details moved out of limitations; meaningful caveats retained."
+          },
+          {
+            "id": "newsletter-evidence-maturity",
+            "severity": "major",
+            "status": "resolved",
+            "resolution": "PEACE-1 now explicitly conference abstract; ENZARAD explicitly October 2026 journal companion to ESMO 2025. POTOMAC parent publication is labeled schedule source rather than 2026 subgroup publication."
+          },
+          {
+            "id": "proteus-title-maturity",
+            "severity": "minor",
+            "status": "resolved",
+            "resolution": "Title now states substudy uses a surgery-alone control rather than implying the clinical question is definitively answered."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "author_ids": [
+      "/root",
+      "/root/esmo_bladder_expansion",
+      "/root/esmo_kidney_expansion",
+      "/root/esmo_prostate_expansion"
+    ],
+    "reviews": [
+      {
+        "role": "disease-specialist",
+        "reviewer_id": "/root/access_specialist_oct28",
+        "status": "approved",
+        "content_hash": "d8bd5d5aac6071334d01ee5fe09dc10cf692d3ff28b1f7a2c7862459d5a8b9f4",
+        "reviewed_at": "2026-10-28T15:39:52.902586+00:00",
+        "preferences_revision": "2026-10-27.2",
+        "preferences_sha256": "bf6b06fe4f00cfc502135a6266062a4b23cdf0f2229506beb9c3231a85125970",
+        "scope": "2026-10-28 DASL-HiCaP UroToday access-provenance correction only. Independently compared final files with synchronized Site version 21 source and read changed access records plus DASL-HiCaP clinical context and paired counseling. Successful Chrome retrieval is the coordinator\u2019s documented observation, not a claim of independent browser retrieval by this reviewer. No new clinical claims were introduced. Unchanged clinical claims retain prior reviews and are not recertified.",
+        "checks": [
+          "EP-004 and EP-014. Original ESMO LBA4 remains primary verification source. UroToday remains secondary coverage with access method and date distinguished from earlier automated HTTP 403 failures.",
+          "Verified exact diff contains only source-access label/provenance changes on this surface. Clinical outcomes, treatment duration, comparators, conference maturity and salvage-specific uncertainty remain unchanged.",
+          "EP-005 and EP-009. No exploratory UroToday outcome was substituted for primary MFS and no new prescribing indication inferred.",
+          "EP-010. Independent reviewer is not an author. Approval is limited to provenance correction and current hash, relying on preserved prior clinical reviews for unchanged content."
+        ],
+        "findings": []
+      },
+      {
+        "role": "journal-editor",
+        "reviewer_id": "/root/access_editor_oct28",
+        "status": "approved",
+        "content_hash": "d8bd5d5aac6071334d01ee5fe09dc10cf692d3ff28b1f7a2c7862459d5a8b9f4",
+        "reviewed_at": "2026-10-28T15:40:19.840306+00:00",
+        "scope": "2026-10-28 UroToday DASL-HiCaP source-access provenance correction only. Read final access wording, relevant DASL-HiCaP newsletter/chapter/paired-counseling context and exact diff against synchronized published source. Successful Chrome retrieval is the coordinator's documented observation, not an independent article retrieval by this editor. Unchanged clinical claims and prior clinical review dates are not recertified.",
+        "checks": [
+          "EP-001 and EP-002. Concise access label with no unnecessary emphasis or clinical filler.",
+          "EP-004 and EP-014. Access date, browser method and secondary coverage status are distinct from the primary ESMO abstract and historical automated HTTP 403 failures.",
+          "EP-005, EP-006 and EP-009. Exact comparison to published source confirms clinical outcomes, named comparators, duration, interpretation, limitations and paired counseling remain unchanged.",
+          "EP-010. Actual independent editorial execution read the changed content and computed final hash. No independent primary-source clinical re-review is claimed.",
+          "Clinical evidence.md and dotphrase.md bytes and clinical review dates unchanged in both affected chapters. Conference item clinical fields and citation targets unchanged."
+        ],
+        "findings": [],
+        "preferences_revision": "2026-10-27.2",
+        "preferences_sha256": "bf6b06fe4f00cfc502135a6266062a4b23cdf0f2229506beb9c3231a85125970"
+      }
+    ]
+  },
+  {
+    "author_ids": [
+      "/root",
+      "/root/esmo_bladder_expansion",
+      "/root/esmo_kidney_expansion",
+      "/root/esmo_prostate_expansion"
+    ],
+    "reviews": [
+      {
+        "role": "disease-specialist",
+        "reviewer_id": "/root/run176_specialist_review",
+        "status": "approved",
+        "content_hash": "cb80d7ee665b1e7c1ad7467431a3453473e8043fc8ca6f165ccd5d6e54a56456",
+        "reviewed_at": "2026-10-28T16:05:05Z",
+        "scope": "Final conference highlights JSON and claim audit, including merged v22 UroToday access record, JNJ-6143 2216O, stable IDs, coverage inventory, and preserved prior readouts.",
+        "checks": [
+          "EP-001 through EP-014 applied",
+          "Named comparators and setting boundaries",
+          "Planned duration/caps/stopping and DOR/nonreporting",
+          "Paired counseling and numbered citation traceability",
+          "Claim-ledger source locations and portable provenance",
+          "Regulatory, congress, and publication boundaries",
+          "Conference stable trial/readout IDs and preserved prior readouts"
+        ],
+        "findings": [],
+        "preferences_revision": "2026-10-27.2",
+        "preferences_sha256": "bf6b06fe4f00cfc502135a6266062a4b23cdf0f2229506beb9c3231a85125970"
+      },
+      {
+        "role": "journal-editor",
+        "reviewer_id": "/root/run176_editor_review",
+        "status": "approved",
+        "content_hash": "cb80d7ee665b1e7c1ad7467431a3453473e8043fc8ca6f165ccd5d6e54a56456",
+        "reviewed_at": "2026-10-28T16:05:37Z",
+        "scope": "Independent editorial review of Final conference highlights JSON and claim audit, including merged v22 UroToday access record, JNJ-6143 2216O, stable IDs, coverage inventory, and preserved prior readouts.",
+        "checks": [
+          "EP-001 through EP-014 applied",
+          "Specialist concision with decision-changing qualifications retained",
+          "Restrained emphasis",
+          "Comparator, design, duration and DOR boundaries retained",
+          "Counseling-ledger consistency",
+          "Numbered citations and portable provenance",
+          "Regulatory/congress/publication distinctions"
+        ],
+        "findings": [],
+        "preferences_revision": "2026-10-27.2",
+        "preferences_sha256": "bf6b06fe4f00cfc502135a6266062a4b23cdf0f2229506beb9c3231a85125970"
+      }
+    ]
+  }
+]

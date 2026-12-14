@@ -1,0 +1,13 @@
+#gctsalvage
+- Counseling: Relapsed/refractory GCT ***, prior regimens/doses ***, best response ***, treatment-free interval ***, current AFP/hCG ***, IPFSG group ***. Curative salvage and expert-center referral discussed.
+- Counseling: TIP long-term cohort5-year PFS66% and OS69% were nonrandomized, with favorable-risk enrichment. TI-CE5-year DFS47% and OS52% came from a different single-arm unfavorable-risk population. These figures do not establish superiority of one approach. TIGER randomized results were not posted at theOctober19,2026 check.
+- Decision: *** conventional-dose salvage / high-dose transplant-center assessment / surgery / trial. Late-relapse NSGCT warrants complete-resection review and current pathology when needed.
+- Counseling: TIP is a fixed four-cycle course every 21 days (about 12 weeks including recovery). TI-CE comprises two mobilization cycles followed by three high-dose carboplatin/etoposide cycles with stem-cell support; collection and recovery determine the calendar duration. The five-year DFS/PFS estimates are not a prescription to continue chemotherapy.
+- Medications: If TIP, selected protocol ***; do not mix schedules. G-CSF, mesna, hydration, antiemetics and infection plan ***.
+- Counseling/monitoring: Fertility preservation ***, cumulative neuropathy/hearing/renal risks ***, marrow suppression and ifosfamide confusion/cystitis reviewed. Fever, confusion, hematuria, reduced urine output, new hearing symptoms or function-limiting neuropathy require prompt contact.
+- Follow-up: Markers/labs each treatment ***; restaging *** and residual surgery review ***. Post-salvage surveillance individualized by expert center ***.
+
+- Diagnostic/risk review: histology ***, TNM/S category ***, applicable IGCCCG or salvage IPFSG ***, marker trajectory ***, imaging ***. Commercial miRNA testing does not replace markers/imaging or exclude teratoma. [^9][^8]
+- Prescribing/counseling: named protocol ***, planned cycles ***, hydration/antiemetics/growth-factor plan ***, renal/electrolyte and marrow checks ***, pulmonary assessment if bleomycin ***, hearing/neuropathy review ***. Discuss sperm banking and report fever, dyspnea, poor intake, reduced urine or hearing changes immediately. [^10]
+
+- ESMO 2026 discussion, if relevant. An early CLDN6-directed ADC study included 9 testicular, 2 ovarian and 1 extragonadal tumor and showed responses in half of 10 evaluable patients, with median response duration 4.5 months. These are original-abstract results from a small uncontrolled study. Neuropathy and neutropenia were important toxicities. Updated presentation figures require separate verification. [^13]

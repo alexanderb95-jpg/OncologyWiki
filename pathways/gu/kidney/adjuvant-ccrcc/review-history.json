@@ -1,0 +1,275 @@
+[
+  {
+    "author_ids": [
+      "/root",
+      "/root/renal_other_author"
+    ],
+    "reviews": [
+      {
+        "role": "disease-specialist",
+        "reviewer_id": "/root/renal_other_specialist_review",
+        "status": "approved",
+        "content_hash": "1a8c4d5208fd5a8655872fb773cafb9254b68524e7026fcbcec124ae5f34c190",
+        "reviewed_at": "2026-10-21T18:45:48.170310+00:00",
+        "scope": "Independent AI clinical review of this final chapter revision: new diagnosis/staging/workup, commercial-testing and practical prescribing/monitoring additions, paired clinic-phrase consistency, and relevant ledger entries. EAU RCC 2026 Chapters4–6; current manufacturer/DailyMed KEYTRUDA, OPDIVO, CABOMETYX, LENVIMA, WELIREG and INLYTA prescribing passages, including doses, indication restrictions and modification tables. Read corrected content after coordinator resolutions. Existing legacy efficacy readouts, DOR audits and figures were inspected for context but are not all freshly source-recertified by this review. Cached primary text from October19–21 used; direct EAU web refresh on October21 returned an error. Original penile TIP efficacy/full safety and some legacy trial data remain abstract/access-limited as disclosed. No human specialist credential is implied.",
+        "checks": [
+          "Read chapter, paired phrase and source-audit; assessed clinical setting and adjacent-state boundaries.",
+          "Checked applicable risk/biomarker scope, regulatory versus guideline/off-label claims and current regimen selection boundaries.",
+          "Independently read supporting primary guideline/protocol/label passages for component doses, units, schedules, total course, clinically consequential monitoring and hold/stop thresholds.",
+          "Checked paired counseling for urgent symptoms, persistent toxicities and treatment-duration boundaries.",
+          "Reread coordinator corrections and their claim/source ledger revisions; no unresolved consequential finding within the stated scope."
+        ],
+        "findings": [
+          {
+            "id": "kidney-adjuvant-ccrcc-adjuvant-setting",
+            "severity": "major",
+            "status": "resolved",
+            "resolution": "Removed metastatic-only workup and non-adjuvant ICI names; paired phrase now concerns pembrolizumab±belzutifan."
+          },
+          {
+            "id": "kidney-adjuvant-ccrcc-adjuvant-monitoring",
+            "severity": "major",
+            "status": "resolved",
+            "resolution": "Replaced unsupported infusion-linked laboratory cadence and generic immune hold statement with label baseline/periodic monitoring, grade-specific pneumonitis actions and adjuvant Hb<9 g/dL threshold. KEYTRUDA §2/§5.1; WELIREG Table2."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "archived_at": "2026-10-21T18:59:15.118334+00:00",
+    "record": {
+      "author_ids": [
+        "/root",
+        "/root/renal_other_author"
+      ],
+      "reviews": [
+        {
+          "role": "disease-specialist",
+          "reviewer_id": "/root/renal_other_specialist_review",
+          "status": "approved",
+          "content_hash": "1a8c4d5208fd5a8655872fb773cafb9254b68524e7026fcbcec124ae5f34c190",
+          "reviewed_at": "2026-10-21T18:45:48.170310+00:00",
+          "scope": "Independent AI clinical review of this final chapter revision: new diagnosis/staging/workup, commercial-testing and practical prescribing/monitoring additions, paired clinic-phrase consistency, and relevant ledger entries. EAU RCC 2026 Chapters4–6; current manufacturer/DailyMed KEYTRUDA, OPDIVO, CABOMETYX, LENVIMA, WELIREG and INLYTA prescribing passages, including doses, indication restrictions and modification tables. Read corrected content after coordinator resolutions. Existing legacy efficacy readouts, DOR audits and figures were inspected for context but are not all freshly source-recertified by this review. Cached primary text from October19–21 used; direct EAU web refresh on October21 returned an error. Original penile TIP efficacy/full safety and some legacy trial data remain abstract/access-limited as disclosed. No human specialist credential is implied.",
+          "checks": [
+            "Read chapter, paired phrase and source-audit; assessed clinical setting and adjacent-state boundaries.",
+            "Checked applicable risk/biomarker scope, regulatory versus guideline/off-label claims and current regimen selection boundaries.",
+            "Independently read supporting primary guideline/protocol/label passages for component doses, units, schedules, total course, clinically consequential monitoring and hold/stop thresholds.",
+            "Checked paired counseling for urgent symptoms, persistent toxicities and treatment-duration boundaries.",
+            "Reread coordinator corrections and their claim/source ledger revisions; no unresolved consequential finding within the stated scope."
+          ],
+          "findings": [
+            {
+              "id": "kidney-adjuvant-ccrcc-adjuvant-setting",
+              "severity": "major",
+              "status": "resolved",
+              "resolution": "Removed metastatic-only workup and non-adjuvant ICI names; paired phrase now concerns pembrolizumab±belzutifan."
+            },
+            {
+              "id": "kidney-adjuvant-ccrcc-adjuvant-monitoring",
+              "severity": "major",
+              "status": "resolved",
+              "resolution": "Replaced unsupported infusion-linked laboratory cadence and generic immune hold statement with label baseline/periodic monitoring, grade-specific pneumonitis actions and adjuvant Hb<9 g/dL threshold. KEYTRUDA §2/§5.1; WELIREG Table2."
+            }
+          ]
+        },
+        {
+          "role": "journal-editor",
+          "reviewer_id": "/root/renal_other_editor_review",
+          "status": "approved",
+          "content_hash": "d74a1c98ab37d58cbe7704d27cc7bf9e8747631af5ef3cee3a72c48fff601a1e",
+          "reviewed_at": "2026-10-21T18:56:06.211677+00:00",
+          "scope": "Independent AI journal-editor review of complete clinical narrative/tables and paired clinic phrase, followed by rereading coordinator edits and documented resolutions for this final revision. Checked concise specialist utility, setting relevance, duplication, major qualifications, comparator naming, planned duration versus DOR and preservation of safety detail. This editorial approval does not replace the required independent specialist re-review of clinical consistency corrections, freshly verify every legacy statistic or imply human credentials.",
+          "checks": [
+            "Read the complete clinical narrative and paired phrase before proposing edits.",
+            "Sent specific duplicate/setting-consistency findings to coordinator without silently editing approved clinical files.",
+            "Reread revised passages and checked retained dosing, comparator, duration, monitoring and source citations.",
+            "Confirmed major editorial findings resolved; clinical changes must receive fresh specialist approval of this same hash."
+          ],
+          "findings": [
+            {
+              "id": "adjuvant-rcc-repetition",
+              "severity": "minor",
+              "status": "resolved",
+              "resolution": "Consolidated October label summary into regimen/monitoring sections, retaining approval context, 54-week versus 12-month caps and transfusion-triggered adjuvant anemia hold."
+            },
+            {
+              "id": "adjuvant-rcc-setting-comparison",
+              "severity": "major",
+              "status": "resolved",
+              "resolution": "Removed irrelevant metastatic IO/TKI assay wording and corrected ASSURE applicability so it no longer falsely excludes PROSPER from non-clear-cell inclusion; specialist re-review required."
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "author_ids": [
+      "/root",
+      "/root/renal_other_author"
+    ],
+    "reviews": [
+      {
+        "role": "disease-specialist",
+        "reviewer_id": "/root/renal_other_specialist_review",
+        "status": "approved",
+        "content_hash": "d74a1c98ab37d58cbe7704d27cc7bf9e8747631af5ef3cee3a72c48fff601a1e",
+        "reviewed_at": "2026-10-21T18:59:15.118891+00:00",
+        "scope": "Independent AI clinical review of this final chapter revision: new diagnosis/staging/workup, commercial-testing and practical prescribing/monitoring additions, paired clinic-phrase consistency, and relevant ledger entries. EAU RCC 2026 Chapters4–6; current manufacturer/DailyMed KEYTRUDA, OPDIVO, CABOMETYX, LENVIMA, WELIREG and INLYTA prescribing passages, including doses, indication restrictions and modification tables. Read corrected content after coordinator resolutions. Existing legacy efficacy readouts, DOR audits and figures were inspected for context but are not all freshly source-recertified by this review. Cached primary text from October19–21 used; direct EAU web refresh on October21 returned an error. Original penile TIP efficacy/full safety and some legacy trial data remain abstract/access-limited as disclosed. No human specialist credential is implied. Follow-up independent review after journal-editor changes: Re-read consolidated label material; adjuvant Hb<9 g/dL OR transfusion hold, component caps, regulatory boundary and counseling remain. Narrowed assay statement matches EAU molecular-marker limitation. ASSURE no longer incorrectly claims it is the only listed trial with non-clear-cell enrollment.",
+        "checks": [
+          "Read chapter, paired phrase and source-audit; assessed clinical setting and adjacent-state boundaries.",
+          "Checked applicable risk/biomarker scope, regulatory versus guideline/off-label claims and current regimen selection boundaries.",
+          "Independently read supporting primary guideline/protocol/label passages for component doses, units, schedules, total course, clinically consequential monitoring and hold/stop thresholds.",
+          "Checked paired counseling for urgent symptoms, persistent toxicities and treatment-duration boundaries.",
+          "Reread coordinator corrections and their claim/source ledger revisions; no unresolved consequential finding within the stated scope.",
+          "Verified final editorial changes preserve clinically important meaning and applicable citations; reread revised ledger and unchanged paired phrase."
+        ],
+        "findings": [
+          {
+            "id": "kidney-adjuvant-ccrcc-adjuvant-setting",
+            "severity": "major",
+            "status": "resolved",
+            "resolution": "Removed metastatic-only workup and non-adjuvant ICI names; paired phrase now concerns pembrolizumab±belzutifan."
+          },
+          {
+            "id": "kidney-adjuvant-ccrcc-adjuvant-monitoring",
+            "severity": "major",
+            "status": "resolved",
+            "resolution": "Replaced unsupported infusion-linked laboratory cadence and generic immune hold statement with label baseline/periodic monitoring, grade-specific pneumonitis actions and adjuvant Hb<9 g/dL threshold. KEYTRUDA §2/§5.1; WELIREG Table2."
+          },
+          {
+            "id": "kidney-adjuvant-ccrcc-editor-rereview",
+            "severity": "minor",
+            "status": "resolved",
+            "resolution": "Re-read consolidated label material; adjuvant Hb<9 g/dL OR transfusion hold, component caps, regulatory boundary and counseling remain. Narrowed assay statement matches EAU molecular-marker limitation. ASSURE no longer incorrectly claims it is the only listed trial with non-clear-cell enrollment."
+          }
+        ]
+      },
+      {
+        "role": "journal-editor",
+        "reviewer_id": "/root/renal_other_editor_review",
+        "status": "approved",
+        "content_hash": "d74a1c98ab37d58cbe7704d27cc7bf9e8747631af5ef3cee3a72c48fff601a1e",
+        "reviewed_at": "2026-10-21T18:56:06.211677+00:00",
+        "scope": "Independent AI journal-editor review of complete clinical narrative/tables and paired clinic phrase, followed by rereading coordinator edits and documented resolutions for this final revision. Checked concise specialist utility, setting relevance, duplication, major qualifications, comparator naming, planned duration versus DOR and preservation of safety detail. This editorial approval does not replace the required independent specialist re-review of clinical consistency corrections, freshly verify every legacy statistic or imply human credentials.",
+        "checks": [
+          "Read the complete clinical narrative and paired phrase before proposing edits.",
+          "Sent specific duplicate/setting-consistency findings to coordinator without silently editing approved clinical files.",
+          "Reread revised passages and checked retained dosing, comparator, duration, monitoring and source citations.",
+          "Confirmed major editorial findings resolved; clinical changes must receive fresh specialist approval of this same hash."
+        ],
+        "findings": [
+          {
+            "id": "adjuvant-rcc-repetition",
+            "severity": "minor",
+            "status": "resolved",
+            "resolution": "Consolidated October label summary into regimen/monitoring sections, retaining approval context, 54-week versus 12-month caps and transfusion-triggered adjuvant anemia hold."
+          },
+          {
+            "id": "adjuvant-rcc-setting-comparison",
+            "severity": "major",
+            "status": "resolved",
+            "resolution": "Removed irrelevant metastatic IO/TKI assay wording and corrected ASSURE applicability so it no longer falsely excludes PROSPER from non-clear-cell inclusion; specialist re-review required."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "reviews": [
+      {
+        "role": "disease-specialist",
+        "reviewer_id": "/root/specialist_oct26",
+        "status": "approved",
+        "content_hash": "a43bdcd7771c11776d7c01f52c47c95a27bf0f7b2571249fbfe6b100a8651141",
+        "reviewed_at": "2026-10-26T12:22:15.568295+00:00",
+        "preferences_revision": "2026-10-26.1",
+        "preferences_sha256": "cfb18da18532ca57537216bfdcd6054b4f745f8c45ebd3669f5981660c57addb",
+        "scope": "2026-10-26 generated-figure removal only. Reviewed evidence, paired phrase and audit diffs against baseline. Unchanged clinical claims not recertified.",
+        "checks": [
+          "EP-011 removal preserves numerical outcomes and clinical source citations in text/tables",
+          "Compared all three hashed files against baseline; only figure/caption removals, figure-only ledger removal and changelog changes",
+          "Clinical review dates and paired counseling unchanged"
+        ],
+        "findings": []
+      },
+      {
+        "role": "journal-editor",
+        "reviewer_id": "/root/editor_oct26",
+        "status": "approved",
+        "content_hash": "a43bdcd7771c11776d7c01f52c47c95a27bf0f7b2571249fbfe6b100a8651141",
+        "reviewed_at": "2026-10-26T12:23:10.572609+00:00",
+        "preferences_revision": "2026-10-26.1",
+        "preferences_sha256": "cfb18da18532ca57537216bfdcd6054b4f745f8c45ebd3669f5981660c57addb",
+        "scope": "Independent editorial review of 2026-10-26 figure removal against /tmp/handbook-oct26-baseline. Evidence, phrase and audit diffs read. Unchanged legacy clinical claims are not recertified.",
+        "checks": [
+          "EP-001 and EP-002 concise specialist presentation and restrained emphasis",
+          "EP-004, EP-005 and EP-011 numerical outcomes, comparator qualifications and citations retained after removal of generated figures",
+          "Clinical review dates unchanged for presentation-only edit",
+          "Paired phrase unchanged; figure-only audit removals limited to presentation descriptions",
+          "KEYNOTE subsection heading may remain as legacy anchor without a figure"
+        ],
+        "findings": []
+      }
+    ],
+    "author_ids": [
+      "/root",
+      "/root/duration_author_oct26",
+      "/root/mcrpc_author_oct26",
+      "/root/pet_author_oct26",
+      "/root/renal_other_author"
+    ]
+  },
+  {
+    "reviews": [
+      {
+        "role": "disease-specialist",
+        "reviewer_id": "/root/takeaway_specialist",
+        "status": "approved",
+        "content_hash": "aeacab08271c5456546b268d8681a33523b6a7dca8c49a5f00253dddfb70f6c8",
+        "reviewed_at": "2026-10-26T15:11:59.460108+00:00",
+        "preferences_revision": "2026-10-26.3",
+        "preferences_sha256": "a19bf8d926bb6f141246c312095afce5af48350d4053b54e5f5005fcddb214e9",
+        "scope": "Presentation-only landmark evidence header relabeling and changelog. Compared final evidence, paired phrase and ledger against pre-edit baseline. Retained clinical content is not newly recertified; NCCN bibliography completeness is not certified.",
+        "checks": [
+          "EP-001, EP-004, EP-005, EP-006, EP-009, EP-012 and EP-013 read and applied within scope",
+          "No numerical outcome, comparator, duration, applicability qualification or source citation changed",
+          "Paired phrase and clinical ledger unchanged",
+          "Clinical review dates retained; source-access limits retained"
+        ],
+        "findings": []
+      },
+      {
+        "role": "journal-editor",
+        "reviewer_id": "/root/takeaway_editor",
+        "status": "approved",
+        "content_hash": "aeacab08271c5456546b268d8681a33523b6a7dca8c49a5f00253dddfb70f6c8",
+        "reviewed_at": "2026-10-26T15:15:38.651980+00:00",
+        "scope": "Scoped editorial review of landmark/key evidence table headings and cited takeaway reorganization against /tmp/handbook-takeaway-baseline. Checked current table text, retained outcome/duration/comparator cells, paired phrase preservation and presentation provenance mappings where added. Does not recertify legacy claims or NCCN bibliography completeness.",
+        "checks": [
+          "EP-001 concise specialist utility",
+          "EP-002 restrained emphasis",
+          "EP-004 source-adjacent citation preservation",
+          "EP-005 comparator and applicability limits retained",
+          "EP-006 planned duration and DOR unchanged",
+          "EP-009 interpretation does not imply equivalence or causality",
+          "EP-012 explicit takeaway/interpretation table content",
+          "EP-013 no claim of completed NCCN audit",
+          "Inspected changed row structure and interpretation in context; no new malformed landmark row found"
+        ],
+        "findings": [],
+        "preferences_revision": "2026-10-26.3",
+        "preferences_sha256": "a19bf8d926bb6f141246c312095afce5af48350d4053b54e5f5005fcddb214e9"
+      }
+    ],
+    "author_ids": [
+      "/root",
+      "/root/duration_author_oct26",
+      "/root/mcrpc_author_oct26",
+      "/root/pet_author_oct26",
+      "/root/renal_other_author",
+      "/root/takeaways_nonprostate"
+    ]
+  }
+]

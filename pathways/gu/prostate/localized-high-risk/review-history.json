@@ -1,0 +1,359 @@
+[
+  {
+    "reviews": [
+      {
+        "role": "disease-specialist",
+        "reviewer_id": "/root/prostate_specialist_review",
+        "status": "approved",
+        "content_hash": "16adc97d05d46caee0aaf79ac09914921e26d90e4d7379ed46c0cd21a43be21e",
+        "reviewed_at": "2026-10-21T18:52:12.961882+00:00",
+        "scope": "Independent AI review of final diagnosis, staging/risk, workup, commercial-test context, practical prescribing/monitoring additions, paired phrase and source ledger. Checked applicable 2026 EAU primary passages and current US labels in /tmp/prostate-duration-review; selected consequential legacy issues also reviewed. Not a new recertification of every unchanged legacy outcome/toxicity percentage/conference report or inaccessible NCCN recommendation. Existing claim-level access limitations remain. AI reviewer role, not human credentials.",
+        "checks": [
+          "EAU2026 Table4.3 and relevant diagnosis/risk/workup/CRPC/follow-up passages; conventional versus molecular imaging and trial-eligibility distinctions.",
+          "Current ADT, ARPI, PARP, radioligand and taxane/platinum label passages as applicable: indication/biomarker/prior therapy, doses/routes/component schedules, planned duration versus exposure, organ restrictions/interactions, monitoring and hold/restart thresholds.",
+          "Commercial-test model/specimen/setting applicability; prognosis versus interaction versus demonstrated test-guided utility; no unvalidated treatment-omission rule.",
+          "Final evidence/paired phrase/ledger corrections read; source adjacency/access boundaries retained; exact final content hash calculated.",
+          "Read STAMPEDE34953525 Methods: ADT3years, abiraterone2years with RT; continuation if RT omitted. Read pooled-high-risk Decipher full text and Artera9202/STAMPEDE AI-abiraterone primary abstracts; retrospective predictive claims do not establish universal safe omission."
+        ],
+        "findings": [
+          {
+            "id": "highrisk-sequence",
+            "severity": "major",
+            "status": "resolved",
+            "resolution": "STAMPEDE PMID34953525 supports initiating ADT/abiraterone with RT during systemic course; metastatic relapse routed by testosterone/hormone sensitivity rather than automatically mHSPC."
+          }
+        ]
+      }
+    ],
+    "author_ids": [
+      "/root/prostate_author",
+      "/root"
+    ]
+  },
+  {
+    "reviews": [
+      {
+        "role": "disease-specialist",
+        "reviewer_id": "/root/prostate_specialist_review",
+        "status": "approved",
+        "content_hash": "16adc97d05d46caee0aaf79ac09914921e26d90e4d7379ed46c0cd21a43be21e",
+        "reviewed_at": "2026-10-21T18:52:12.961882+00:00",
+        "scope": "Independent AI review of final diagnosis, staging/risk, workup, commercial-test context, practical prescribing/monitoring additions, paired phrase and source ledger. Checked applicable 2026 EAU primary passages and current US labels in /tmp/prostate-duration-review; selected consequential legacy issues also reviewed. Not a new recertification of every unchanged legacy outcome/toxicity percentage/conference report or inaccessible NCCN recommendation. Existing claim-level access limitations remain. AI reviewer role, not human credentials.",
+        "checks": [
+          "EAU2026 Table4.3 and relevant diagnosis/risk/workup/CRPC/follow-up passages; conventional versus molecular imaging and trial-eligibility distinctions.",
+          "Current ADT, ARPI, PARP, radioligand and taxane/platinum label passages as applicable: indication/biomarker/prior therapy, doses/routes/component schedules, planned duration versus exposure, organ restrictions/interactions, monitoring and hold/restart thresholds.",
+          "Commercial-test model/specimen/setting applicability; prognosis versus interaction versus demonstrated test-guided utility; no unvalidated treatment-omission rule.",
+          "Final evidence/paired phrase/ledger corrections read; source adjacency/access boundaries retained; exact final content hash calculated.",
+          "Read STAMPEDE34953525 Methods: ADT3years, abiraterone2years with RT; continuation if RT omitted. Read pooled-high-risk Decipher full text and Artera9202/STAMPEDE AI-abiraterone primary abstracts; retrospective predictive claims do not establish universal safe omission."
+        ],
+        "findings": [
+          {
+            "id": "highrisk-sequence",
+            "severity": "major",
+            "status": "resolved",
+            "resolution": "STAMPEDE PMID34953525 supports initiating ADT/abiraterone with RT during systemic course; metastatic relapse routed by testosterone/hormone sensitivity rather than automatically mHSPC."
+          }
+        ]
+      },
+      {
+        "role": "journal-editor",
+        "reviewer_id": "/root/prostate_editor_review",
+        "status": "approved",
+        "content_hash": "a36dd99bb6bb651301fbe3b182704f5defeba5fa8f5ddbdfaef949eef7f61217",
+        "reviewed_at": "2026-10-21T19:03:43.684641+00:00",
+        "scope": "Independent journal-editor AI read of complete clinical chapter body and paired clinic phrase, including final coordinator revisions. Checked specialist-reference organization, setting relevance, repetition, preservation of decision-changing qualifications, numeric/comparator/duration meaning and source-access disclosures. Reviewed revision-ledger entries and citation targets. This is editorial approval, not an independent re-extraction of all legacy clinical outcomes, labels or inaccessible guideline text; disease-specialist approval must independently match this final hash. AI role, not human credentials.",
+        "checks": [
+          "Read all disease-state, risk/workup/testing, treatment/regimen, monitoring, surveillance, evidence and paired-phrase content for concise specialist utility.",
+          "Requested corrections to duplicated prose, incorrect setting spillover, stale review text and ambiguous outcome wording; reread the resulting passages.",
+          "Confirmed shortening retained doses/units/component schedules, planned duration versus DOR, named comparison arms, trial applicability, assay-utility limitations and clinically actionable monitoring.",
+          "Confirmed every numbered evidence/phrase citation marker resolves to a numbered Sources entry; source-status/corrigendum and legacy-access limits remain explicit.",
+          "Calculated hash of final evidence.md, dotphrase.md and source-audit.json; preserved independent specialist record and review history."
+        ],
+        "findings": [
+          {
+            "id": "editor-setting-concision",
+            "severity": "major",
+            "status": "resolved",
+            "resolution": "Removed inappropriate surveillance-selection language from high-risk workup and repeated STAMPEDE efficacy in the follow-up phrase; retained definitive-treatment, trial-eligibility and off-label M0 distinctions."
+          }
+        ]
+      }
+    ],
+    "author_ids": [
+      "/root/prostate_author",
+      "/root"
+    ]
+  },
+  {
+    "reviews": [
+      {
+        "role": "disease-specialist",
+        "reviewer_id": "/root/prostate_specialist_review",
+        "status": "approved",
+        "content_hash": "a36dd99bb6bb651301fbe3b182704f5defeba5fa8f5ddbdfaef949eef7f61217",
+        "reviewed_at": "2026-10-21T19:07:09.612037+00:00",
+        "scope": "Independent AI review of final diagnosis, staging/risk, workup, commercial-test context, practical prescribing/monitoring additions, paired phrase and source ledger. Checked applicable 2026 EAU primary passages and current US labels in /tmp/prostate-duration-review; selected consequential legacy issues also reviewed. Not a new recertification of every unchanged legacy outcome/toxicity percentage/conference report or inaccessible NCCN recommendation. Existing claim-level access limitations remain. AI reviewer role, not human credentials. Final editorial/root revision independently rechecked on 2026-10-21; original source and legacy-review scope unchanged.",
+        "checks": [
+          "EAU2026 Table4.3 and relevant diagnosis/risk/workup/CRPC/follow-up passages; conventional versus molecular imaging and trial-eligibility distinctions.",
+          "Current ADT, ARPI, PARP, radioligand and taxane/platinum label passages as applicable: indication/biomarker/prior therapy, doses/routes/component schedules, planned duration versus exposure, organ restrictions/interactions, monitoring and hold/restart thresholds.",
+          "Commercial-test model/specimen/setting applicability; prognosis versus interaction versus demonstrated test-guided utility; no unvalidated treatment-omission rule.",
+          "Final evidence/paired phrase/ledger corrections read; source adjacency/access boundaries retained; exact final content hash calculated.",
+          "Read STAMPEDE34953525 Methods: ADT3years, abiraterone2years with RT; continuation if RT omitted. Read pooled-high-risk Decipher full text and Artera9202/STAMPEDE AI-abiraterone primary abstracts; retrospective predictive claims do not establish universal safe omission.",
+          "Final editorial revision reread: inspected previous/replacement ledger passages and actual final chapter/phrase context. Removed repetitions and irrelevant disease-setting text without losing eligibility, dose/duration/monitoring, assay uncertainty or source limitations. ARASENS phrase now correctly reports OS benefit without asserting a median; treatment/sequence qualifiers remain. No new consequential unsupported claim introduced."
+        ],
+        "findings": [
+          {
+            "id": "highrisk-sequence",
+            "severity": "major",
+            "status": "resolved",
+            "resolution": "STAMPEDE PMID34953525 supports initiating ADT/abiraterone with RT during systemic course; metastatic relapse routed by testosterone/hormone sensitivity rather than automatically mHSPC."
+          }
+        ]
+      },
+      {
+        "role": "journal-editor",
+        "reviewer_id": "/root/prostate_editor_review",
+        "status": "approved",
+        "content_hash": "a36dd99bb6bb651301fbe3b182704f5defeba5fa8f5ddbdfaef949eef7f61217",
+        "reviewed_at": "2026-10-21T19:03:43.684641+00:00",
+        "scope": "Independent journal-editor AI read of complete clinical chapter body and paired clinic phrase, including final coordinator revisions. Checked specialist-reference organization, setting relevance, repetition, preservation of decision-changing qualifications, numeric/comparator/duration meaning and source-access disclosures. Reviewed revision-ledger entries and citation targets. This is editorial approval, not an independent re-extraction of all legacy clinical outcomes, labels or inaccessible guideline text; disease-specialist approval must independently match this final hash. AI role, not human credentials.",
+        "checks": [
+          "Read all disease-state, risk/workup/testing, treatment/regimen, monitoring, surveillance, evidence and paired-phrase content for concise specialist utility.",
+          "Requested corrections to duplicated prose, incorrect setting spillover, stale review text and ambiguous outcome wording; reread the resulting passages.",
+          "Confirmed shortening retained doses/units/component schedules, planned duration versus DOR, named comparison arms, trial applicability, assay-utility limitations and clinically actionable monitoring.",
+          "Confirmed every numbered evidence/phrase citation marker resolves to a numbered Sources entry; source-status/corrigendum and legacy-access limits remain explicit.",
+          "Calculated hash of final evidence.md, dotphrase.md and source-audit.json; preserved independent specialist record and review history."
+        ],
+        "findings": [
+          {
+            "id": "editor-setting-concision",
+            "severity": "major",
+            "status": "resolved",
+            "resolution": "Removed inappropriate surveillance-selection language from high-risk workup and repeated STAMPEDE efficacy in the follow-up phrase; retained definitive-treatment, trial-eligibility and off-label M0 distinctions."
+          }
+        ]
+      }
+    ],
+    "author_ids": [
+      "/root/prostate_author",
+      "/root"
+    ]
+  },
+  {
+    "reviews": [
+      {
+        "role": "disease-specialist",
+        "reviewer_id": "/root/specialist_oct26",
+        "status": "approved",
+        "content_hash": "91de94a4020ab3feff6fb6d02dddf5bfa56a9860d138097f240b57411a779f93",
+        "reviewed_at": "2026-10-26T12:26:56.905914+00:00",
+        "preferences_revision": "2026-10-26.1",
+        "preferences_sha256": "cfb18da18532ca57537216bfdcd6054b4f745f8c45ebd3669f5981660c57addb",
+        "scope": "2026-10-26 localized definitive-RT duration and Roy additions, primary passages, paired phrase and source ledger only. Existing guideline and legacy claims not recertified.",
+        "checks": [
+          "EP-004/005/006/009/010 numbered citations, source ledger, comparators, population applicability, exact quantitative findings and paired counseling checked",
+          "EP-011 removal of generated figures preserves clinical tables and source citations; unchanged legacy claims not recertified",
+          "Read current primary PubMed abstracts MARCAP 35051385, PCS IV 29980331, RADAR 30579763, DART 35427469, Roy 40683825 and full RTOG9202 PMC5603177 Methods/Table2",
+          "Verified 18 versus 36 month superiority-design limit, finite ADT durations, MFS versus competing-risk DM, dose-era limitations, uncertain subgroup estimates and nonrandomized Roy comparison",
+          "Accepted narrow abstract-supported verification with explicit full-text access limits and linked unread MARCAP correction; no corrected table or inaccessible subgroup estimates inferred",
+          "Final citation-only pass verified additional source21 markers in each RTOG9202 cell without changed wording, values or clinical meaning."
+        ],
+        "findings": [
+          {
+            "id": "marcap-correction-access",
+            "severity": "minor",
+            "status": "resolved",
+            "resolution": "Linked unread correction PMID35772463 now recorded in both source and ledger limitations. Narrow primary-abstract claims explicitly accepted without inferring inaccessible correction content."
+          }
+        ]
+      },
+      {
+        "role": "journal-editor",
+        "reviewer_id": "/root/editor_oct26",
+        "status": "approved",
+        "content_hash": "91de94a4020ab3feff6fb6d02dddf5bfa56a9860d138097f240b57411a779f93",
+        "reviewed_at": "2026-10-26T12:27:10.586624+00:00",
+        "preferences_revision": "2026-10-26.1",
+        "preferences_sha256": "cfb18da18532ca57537216bfdcd6054b4f745f8c45ebd3669f5981660c57addb",
+        "scope": "Independent editorial review of definitive-RT MARCAP, PCS IV, RADAR, DART, RTOG 9202, Roy strategy comparison, source-access limitations, paired counseling and claim ledger against /tmp/handbook-oct26-baseline. Figure removal preserves STAMPEDE numerical table. Legacy claims not recertified; clinical source accuracy remains independently assessed by specialist.",
+        "checks": [
+          "EP-001 and EP-002 specialist utility, concise rationale and no scattered emphasis",
+          "EP-004 table-cell citations, claim ledger and abstract/correction access limits retained",
+          "EP-005 and EP-009 lack of superiority not equivalence, observational modality comparison not causal, named comparators retained",
+          "EP-006 total planned duration and endpoint distinctions retained",
+          "EP-008 related duration trials included without duplication of postoperative MARCAP",
+          "EP-010 essential qualifiers and selected-duration counseling mirrored in phrase",
+          "EP-011 figure removal retains cited landmark evidence"
+        ],
+        "findings": [
+          {
+            "id": "editor-duration-cell-citations",
+            "severity": "minor",
+            "status": "resolved",
+            "resolution": "Added source-adjacent references to substantive cells across new duration and Roy rows, including final RTOG 9202 row. Read final cell text and ledger."
+          }
+        ]
+      }
+    ],
+    "author_ids": [
+      "/root",
+      "/root/duration_author_oct26",
+      "/root/mcrpc_author_oct26",
+      "/root/pet_author_oct26",
+      "/root/prostate_author"
+    ]
+  },
+  {
+    "reviews": [
+      {
+        "role": "disease-specialist",
+        "reviewer_id": "/root/takeaway_specialist",
+        "status": "approved",
+        "content_hash": "25c5f6f3c951ec04feebc41dcaa03f375a6039b567dc8df5219a5bbfe820968c",
+        "reviewed_at": "2026-10-26T15:17:43.976210+00:00",
+        "preferences_revision": "2026-10-26.3",
+        "preferences_sha256": "a19bf8d926bb6f141246c312095afce5af48350d4053b54e5f5005fcddb214e9",
+        "scope": "Scoped landmark takeaway reorganization. Reviewed final evidence against pre-edit baseline and verified preservation of paired phrase and noninterpretation table cells. Existing cited outcomes and clinical selection text support the condensed interpretations. No new source extraction or blanket legacy claim recertification. NCCN completeness not certified.",
+        "checks": [
+          "EP-001, EP-004, EP-005, EP-006, EP-009, EP-012 and EP-013 applied within scope",
+          "Population, comparator, numerical endpoints, duration, DOR and source-access boundaries retained",
+          "Final presentation mappings match actual changed table rows",
+          "Clinical dates unchanged and paired counseling retained"
+        ],
+        "findings": []
+      },
+      {
+        "role": "journal-editor",
+        "reviewer_id": "/root/takeaway_editor",
+        "status": "approved",
+        "content_hash": "25c5f6f3c951ec04feebc41dcaa03f375a6039b567dc8df5219a5bbfe820968c",
+        "reviewed_at": "2026-10-26T15:17:26.221457+00:00",
+        "scope": "Scoped editorial review of landmark/key evidence table headings and cited takeaway reorganization against /tmp/handbook-takeaway-baseline. Read changed row interpretations with surrounding clinical context, preserved paired phrases, and corrected exact original-to-final presentation mappings. Does not recertify legacy clinical claims or NCCN reference completeness.",
+        "checks": [
+          "EP-001 concise specialist utility",
+          "EP-002 restrained emphasis",
+          "EP-004 adjacent citations and mapped provenance",
+          "EP-005 named comparator and applicability boundaries preserved",
+          "EP-006 duration and DOR retained",
+          "EP-009 noninferiority, phase-II and subgroup limitations retained",
+          "EP-012 actionable cited interpretation columns",
+          "EP-013 no implied guideline completeness",
+          "Final changed rows map exactly to baseline and final text"
+        ],
+        "findings": [
+          {
+            "id": "editor-prostate-audit-mappings",
+            "severity": "major",
+            "status": "resolved",
+            "resolution": "Replaced duplicate-first-cell false mappings with actual changed unique landmark rows, verified exact baseline and current text."
+          }
+        ],
+        "preferences_revision": "2026-10-26.3",
+        "preferences_sha256": "a19bf8d926bb6f141246c312095afce5af48350d4053b54e5f5005fcddb214e9"
+      }
+    ],
+    "author_ids": [
+      "/root",
+      "/root/duration_author_oct26",
+      "/root/mcrpc_author_oct26",
+      "/root/pet_author_oct26",
+      "/root/prostate_author",
+      "/root/takeaways_nonprostate"
+    ]
+  },
+  {
+    "author_ids": [
+      "/root/dasl_author"
+    ],
+    "reviews": [
+      {
+        "role": "disease-specialist",
+        "reviewer_id": "/root/esmo_specialist_review",
+        "status": "approved",
+        "content_hash": "eed6fa8ec46ec8510ec7e3017b7d85365234c5685bd6071d31255fee3da7ea2d",
+        "reviewed_at": "2026-10-27T20:32:41.612491+00:00",
+        "scope": "DASL-HiCaP (ESMO 2026) research table, source 24, matching new dotphrase and source-audit claim/readout only. Verified primary LBA4 page 1 Methods, Results and endpoint table. Unchanged legacy clinical material excluded.",
+        "checks": [
+          "EP-004 primary text retrieved and read independently, source locations and access boundaries checked",
+          "EP-005 named arms, endpoint, population and effect estimate directions verified",
+          "EP-006 planned duration distinguished from exposure; DOR correctly inapplicable",
+          "EP-009 no OS benefit inferred from MFS/RFS and no untested head-to-head equivalence",
+          "EP-010 separate reviewer execution independent of all clinical authors",
+          "EP-012 trial takeaways and applicability limits retained",
+          "EP-014 ESMO meeting/year and conference versus journal maturity explicit",
+          "No new FDA approval claimed; existing prescribing sections not recertified"
+        ],
+        "findings": [],
+        "preferences_revision": "2026-10-27.1",
+        "preferences_sha256": "b8b60fdee2f81ceae0b9c96e84c19d08922d0fb1154538ced376a806321f7658"
+      },
+      {
+        "role": "journal-editor",
+        "reviewer_id": "/root/conference_ui",
+        "status": "approved",
+        "content_hash": "eed6fa8ec46ec8510ec7e3017b7d85365234c5685bd6071d31255fee3da7ea2d",
+        "reviewed_at": "2026-10-27T20:32:25.358879+00:00",
+        "preferences_revision": "2026-10-27.1",
+        "preferences_sha256": "b8b60fdee2f81ceae0b9c96e84c19d08922d0fb1154538ced376a806321f7658",
+        "scope": "DASL-HiCaP ESMO 2026 new table, reference 24, paired conference counseling and corresponding audit additions only. Preserved combined definitive/postoperative population, 96-week components, OS uncertainty, no abiraterone comparison and non-prescribing boundary. All unchanged legacy clinical content excluded from recertification.",
+        "checks": [
+          "Read EP-001/002/004/005/006/009/010/012/014 in preference revision 2026-10-27.1.",
+          "Checked concise specialist framing, named comparator, planned treatment duration, endpoint names, toxicity and uncertainty preservation.",
+          "Checked conference-only versus concurrent journal publication labeling and no unsupported approval or guideline promotion.",
+          "Checked source adjacency, claim-to-source ledger locations/access limitations and mirrored new clinic counseling.",
+          "Reread relevant ESMO primary abstract text for editorial applicability boundaries (DASL LBA4, VOLGA LBA2 and PE-PE LBA88); quantitative clinical verification remains the independent specialist scope."
+        ],
+        "findings": []
+      }
+    ]
+  },
+  {
+    "author_ids": [
+      "/root",
+      "/root/dasl_author",
+      "/root/esmo_bladder_expansion",
+      "/root/esmo_kidney_expansion",
+      "/root/esmo_prostate_expansion"
+    ],
+    "reviews": [
+      {
+        "role": "disease-specialist",
+        "reviewer_id": "/root/esmo_specialist_review",
+        "status": "approved",
+        "content_hash": "9f284e6a2ba8250a42ffa4c0afd7a1d6a36702ba37270b47f6175e2f6e7d0e43",
+        "reviewed_at": "2026-10-27T20:49:13.684005+00:00",
+        "scope": "DASL-HiCaP, PROTEUS surgery-alone substudy and ENZARAD journal companion new tables/counseling/ledger. Independently verified LBA4,LBA53 and PMID42921729. M0 population, pooled definitive/postoperative DASL estimates, imaging-based PROTEUS MFS, ENZARAD overall negative result and exploratory subgroup limits checked. Journal companion not misrepresented as new2026 congress presentation. Unchanged legacy clinical content excluded.",
+        "checks": [
+          "EP-004 independent retrieval and reading of primary abstract Methods, Results and tables; journal abstract access limits retained",
+          "EP-005 named comparators, population, evaluability denominators and endpoint definitions verified",
+          "EP-006 planned cycles, duration and caps distinguished from observed exposure and response duration; absent data not invented",
+          "EP-009 negative superiority results not treated as equivalence; exploratory signals not treated as established benefit",
+          "EP-010 separate specialist execution independent of authors; paired counseling checked",
+          "EP-012 treatment takeaway and consequential uncertainty preserved",
+          "EP-014 meeting/year, conference versus journal status and selected coverage boundaries verified"
+        ],
+        "findings": [],
+        "preferences_revision": "2026-10-27.2",
+        "preferences_sha256": "bf6b06fe4f00cfc502135a6266062a4b23cdf0f2229506beb9c3231a85125970"
+      },
+      {
+        "role": "journal-editor",
+        "reviewer_id": "/root/conference_ui",
+        "status": "approved",
+        "content_hash": "9f284e6a2ba8250a42ffa4c0afd7a1d6a36702ba37270b47f6175e2f6e7d0e43",
+        "reviewed_at": "2026-10-27T20:48:58.418826+00:00",
+        "preferences_revision": "2026-10-27.2",
+        "preferences_sha256": "bf6b06fe4f00cfc502135a6266062a4b23cdf0f2229506beb9c3231a85125970",
+        "scope": "PROTEUS surgery-alone substudy and ENZARAD October 2026 journal companion additions, corresponding paired counseling and source-ledger entries; interaction with existing DASL intensification framing. All unchanged legacy claims excluded from recertification.",
+        "checks": [
+          "Read editorial preference revision 2026-10-27.2 and review workflow.",
+          "Reviewed concise specialist wording, explicit population and comparator, treatment-duration/DOR reporting and consequential uncertainty without unnecessary emphasis.",
+          "Read new clinical rows and paired counseling against their ledger entries and cached original congress abstract Methods/Results/Conclusions for editorial applicability. Independent specialist review remains responsible for full clinical verification.",
+          "Checked new citation numbers resolve, source-adjacent citations and source-access limitations are retained, and no conference result is promoted to a new regulatory indication.",
+          "Checked negative results, subgroup analyses, phase I/II signals and journal companions are clearly distinguished from confirmatory practice evidence."
+        ],
+        "findings": []
+      }
+    ]
+  }
+]

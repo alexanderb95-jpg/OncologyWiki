@@ -1,178 +1,99 @@
 #!/usr/bin/env python3
-"""High-yield PubMed delta → inbox/ only (never auto-promotes into evidence.md).
-
-Usage:
-  python3 scripts/inbox_refresh.py
-  python3 scripts/inbox_refresh.py --json
-  python3 scripts/inbox_refresh.py --no-build
-
-Optional: set NCBI_EMAIL in the environment (or ~/.cursor/med-onc.env).
-"""
-
+"""Paginated, deduplicated PubMed intake. Candidates never become clinical claims automatically."""
 from __future__ import annotations
-
 import argparse
+from datetime import datetime, timedelta, timezone
 import json
-import os
-import runpy
-import sys
-from datetime import datetime, timezone
 from pathlib import Path
-from urllib.error import HTTPError, URLError
+import time
 from urllib.parse import urlencode
-from urllib.request import Request, urlopen
+import requests
+import xml.etree.ElementTree as ET
 
-ROOT = Path(__file__).resolve().parent.parent
-INBOX = ROOT / "inbox"
-SCRIPTS = Path(__file__).resolve().parent
-
-TOPICS: dict[str, str] = {
-    "prostate-mhspc": (
-        "(metastatic hormone sensitive prostate cancer[Title/Abstract] OR mHSPC[Title/Abstract]) "
-        'AND (NEJM[Journal] OR Lancet[Journal] OR "Lancet Oncol"[Journal] OR '
-        '"J Clin Oncol"[Journal] OR "Eur Urol"[Journal] OR JAMA[Journal])'
-    ),
-    "prostate-mcrpc": (
-        "(metastatic castration resistant prostate cancer[Title/Abstract] OR mCRPC[Title/Abstract]) "
-        'AND (NEJM[Journal] OR Lancet[Journal] OR "Lancet Oncol"[Journal] OR '
-        '"J Clin Oncol"[Journal] OR "Eur Urol"[Journal] OR JAMA[Journal])'
-    ),
-    "bladder-muc": (
-        '(metastatic urothelial[Title/Abstract] OR "advanced urothelial"[Title/Abstract]) '
-        'AND (NEJM[Journal] OR Lancet[Journal] OR "Lancet Oncol"[Journal] OR '
-        '"J Clin Oncol"[Journal] OR "Eur Urol"[Journal] OR JAMA[Journal])'
-    ),
-    "bladder-adjuvant": (
-        "(adjuvant[Title/Abstract] AND (urothelial[Title/Abstract] OR bladder cancer[Title/Abstract])) "
-        'AND (NEJM[Journal] OR Lancet[Journal] OR "Lancet Oncol"[Journal] OR '
-        '"J Clin Oncol"[Journal] OR "Eur Urol"[Journal])'
-    ),
-    "kidney-mrcc": (
-        "(metastatic renal cell[Title/Abstract] OR mRCC[Title/Abstract]) "
-        'AND (NEJM[Journal] OR Lancet[Journal] OR "Lancet Oncol"[Journal] OR '
-        '"J Clin Oncol"[Journal] OR "Eur Urol"[Journal] OR JAMA[Journal])'
-    ),
+ROOT=Path(__file__).resolve().parents[1]
+TOPICS={
+ 'prostate':'prostatic neoplasms[MeSH Terms] OR prostate cancer[Title/Abstract]',
+ 'bladder':'urinary bladder neoplasms[MeSH Terms] OR bladder cancer[Title/Abstract] OR urothelial carcinoma[Title/Abstract]',
+ 'utuc':'upper tract urothelial[Title/Abstract] OR renal pelvis cancer[Title/Abstract] OR ureteral cancer[Title/Abstract]',
+ 'kidney':'carcinoma, renal cell[MeSH Terms] OR renal cell carcinoma[Title/Abstract]',
+ 'testis':'testicular neoplasms[MeSH Terms] OR germ cell tumor[Title/Abstract] OR germ cell tumour[Title/Abstract]',
+ 'penile':'penile neoplasms[MeSH Terms] OR penile cancer[Title/Abstract]',
+ 'urethra':'urethral neoplasms[MeSH Terms] OR urethral carcinoma[Title/Abstract]',
+ 'supportive':'(prostate OR urothelial OR renal cell OR testicular) AND (toxicity OR survivorship OR germline OR biomarker OR supportive care)'
 }
 
+def get(endpoint,params):
+    # Public documented Entrez endpoints; no journal-prestige exclusion.
+    url='https://eutils.ncbi.nlm.nih.gov/entrez/eutils/'+endpoint+'.fcgi?'+urlencode(params)
+    for attempt in range(3):
+        try:
+            time.sleep(.38)
+            response=requests.get(url,headers={'User-Agent':'Alex-MedOnc-Handbook/2.0'},timeout=40)
+            response.raise_for_status()
+            return response.content
+        except Exception:
+            if attempt==2:raise
+            time.sleep(2**attempt)
 
-def load_email() -> str:
-    if os.environ.get("NCBI_EMAIL"):
-        return os.environ["NCBI_EMAIL"].strip()
-    env_path = Path.home() / ".cursor" / "med-onc.env"
-    if env_path.exists():
-        for line in env_path.read_text(encoding="utf-8").splitlines():
-            if line.startswith("NCBI_EMAIL="):
-                return line.split("=", 1)[1].strip().strip('"').strip("'")
-    return ""
+def search(query,start,end,max_pages=20):
+    term=f'({query}) AND (("{start}"[Date - Publication] : "{end}"[Date - Publication]) OR ("{start}"[Entrez Date] : "{end}"[Entrez Date]))'
+    ids=[];count=None
+    for page in range(max_pages):
+        result=json.loads(get('esearch',{'db':'pubmed','term':term,'retmode':'json','retmax':100,'retstart':page*100,'sort':'pub_date'}))['esearchresult']
+        if 'errorlist' in result or 'ERROR' in result:raise RuntimeError(str(result.get('errorlist') or result.get('ERROR')))
+        count=int(result['count']);ids.extend(result.get('idlist',[]))
+        if len(ids)>=count or not result.get('idlist'):break
+    return {'query':term,'count':count,'ids':list(dict.fromkeys(ids)),'status':'complete' if len(ids)>=count else 'partial-page-limit'}
 
+def fetch(ids):
+    root=ET.fromstring(get('efetch',{'db':'pubmed','id':','.join(ids),'retmode':'xml'}))
+    records=[]
+    for article in root.findall('.//PubmedArticle'):
+        pmid=article.findtext('.//MedlineCitation/PMID');title=''.join(article.find('.//ArticleTitle').itertext())
+        abstract=[{'section':e.get('Label','Abstract'),'text':''.join(e.itertext())} for e in article.findall('.//AbstractText')]
+        identifiers={e.get('IdType'):e.text for e in article.findall('.//ArticleId')}
+        records.append({'id':'pubmed:'+pmid,'pmid':pmid,'title':title,'url':'https://pubmed.ncbi.nlm.nih.gov/'+pmid+'/',
+                        'doi':identifiers.get('doi'),'pmcid':identifiers.get('pmc'),'abstract':abstract,
+                        'access':'abstract-retrieved' if abstract else 'metadata-only','verification':'unreviewed-candidate',
+                        'publication_types':[e.text for e in article.findall('.//PublicationType')],
+                        'journal':article.findtext('.//Journal/Title'),'source_location':'PubMed abstract (not yet claim-checked)'})
+    return records
 
-def pubmed_search(query: str, days: int, email: str) -> list[dict[str, str]]:
-    base = "https://eutils.ncbi.nlm.nih.gov/entrez/eutils"
-    params = {
-        "db": "pubmed",
-        "term": f"{query} AND ({days}days[PDat])",
-        "retmax": "10",
-        "retmode": "json",
-        "sort": "pub_date",
-    }
-    if email:
-        params["email"] = email
-    url = f"{base}/esearch.fcgi?{urlencode(params)}"
-    try:
-        with urlopen(Request(url, headers={"User-Agent": "gu-clinic-wiki/1.0"}), timeout=30) as resp:
-            payload = json.loads(resp.read().decode())
-    except (HTTPError, URLError, TimeoutError, json.JSONDecodeError, OSError):
-        return []
-
-    ids = payload.get("esearchresult", {}).get("idlist", [])
-    if not ids:
-        return []
-
-    summary_params = {"db": "pubmed", "id": ",".join(ids), "retmode": "json"}
-    if email:
-        summary_params["email"] = email
-    url2 = f"{base}/esummary.fcgi?{urlencode(summary_params)}"
-    try:
-        with urlopen(Request(url2, headers={"User-Agent": "gu-clinic-wiki/1.0"}), timeout=30) as resp:
-            summary = json.loads(resp.read().decode())
-    except (HTTPError, URLError, TimeoutError, json.JSONDecodeError, OSError):
-        return [{"pmid": i, "title": "", "pubdate": "", "source": ""} for i in ids]
-
-    result = []
-    docs = summary.get("result", {})
+def main():
+    parser=argparse.ArgumentParser(description=__doc__);parser.add_argument('--days',type=int,default=30);parser.add_argument('--json',action='store_true');parser.add_argument('--no-build',action='store_true');parser.add_argument('--topic',choices=list(TOPICS));args=parser.parse_args()
+    stamp=datetime.now(timezone.utc);today=stamp.date().isoformat();start=(stamp-timedelta(days=args.days)).date().isoformat()
+    out=ROOT/'inbox';out.mkdir(exist_ok=True);database=out/'evidence-candidates.json'
+    old=json.loads(database.read_text()) if database.exists() else {'records':[]};records={r['id']:r for r in old['records']}
+    report={'date':today,'window_start':start,'window_end':today,'topics':{},'failures':[],'new_records':0,'status':'completed'}
+    topics={args.topic:TOPICS[args.topic]} if args.topic else TOPICS
+    id_topics={}
+    for topic,query in topics.items():
+        try:
+            result=search(query,start,today);report['topics'][topic]=result
+            if result['status']!='complete':report['status']='partial'
+            for pmid in result['ids']:id_topics.setdefault(pmid,[]).append(topic)
+        except Exception as error:
+            report['topics'][topic]={'query':query,'status':'failed','error':str(error)};report['failures'].append({'topic':topic,'error':str(error)});report['status']='partial'
+    ids=list(id_topics)
+    for offset in range(0,len(ids),50):
+        try:
+            for record in fetch(ids[offset:offset+50]):
+                previous=records.get(record['id']);record.update(topics=sorted(set(id_topics[record['pmid']]+(previous or {}).get('topics',[]))),retrieved_at=stamp.isoformat(),first_seen=(previous or {}).get('first_seen',today))
+                if not previous:report['new_records']+=1
+                records[record['id']]=record
+        except Exception as error:report['failures'].append({'fetch_batch':ids[offset:offset+50],'error':str(error)});report['status']='partial'
+    payload={'schema_version':1,'last_run':report,'records':list(records.values())};temp=database.with_suffix('.tmp');temp.write_text(json.dumps(payload,ensure_ascii=False,indent=2)+'\n');temp.replace(database)
+    lines=[f'# Evidence intake {today}','',f'Status: {report["status"]}. Window: {start} through {today}. No journal filter. Records are unreviewed candidates; source passages must be checked before clinical publication.','']
+    for topic,result in report['topics'].items():lines.extend([f'## {topic}',f'- Search status: {result["status"]}; matches: {result.get("count","unknown")}.',''])
     for pmid in ids:
-        doc = docs.get(pmid, {})
-        result.append(
-            {
-                "pmid": pmid,
-                "title": doc.get("title", ""),
-                "pubdate": doc.get("pubdate", ""),
-                "source": doc.get("source", ""),
-            }
-        )
-    return result
-
-
-def main() -> int:
-    parser = argparse.ArgumentParser(description="GU clinic wiki — inbox PubMed refresh")
-    parser.add_argument("--days", type=int, default=30)
-    parser.add_argument("--json", action="store_true")
-    parser.add_argument("--no-build", action="store_true", help="Skip regenerating site/")
-    args = parser.parse_args()
-
-    email = load_email()
-    today = datetime.now(timezone.utc).strftime("%Y-%m-%d")
-    report: dict = {"date": today, "topics": {}, "inbox_file": None}
-
-    lines = [
-        f"# Inbox delta {today}",
-        "",
-        "High-yield PubMed hits only (selected journals). **Do not** promote into evidence without review.",
-        "",
-    ]
-    total = 0
-    for slug, query in TOPICS.items():
-        hits = pubmed_search(query, args.days, email)
-        report["topics"][slug] = {"count": len(hits)}
-        lines.append(f"## {slug}")
-        lines.append("")
-        if not hits:
-            lines.append("- No hits in window (or NCBI unreachable).")
-        else:
-            for h in hits:
-                title = (h.get("title") or "").replace("\n", " ").strip()
-                src = h.get("source") or ""
-                lines.append(
-                    f"- PMID {h['pmid']} ({h.get('pubdate', '')}; {src}): {title}"
-                )
-                total += 1
-        lines.append("")
-
-    INBOX.mkdir(parents=True, exist_ok=True)
-    out = INBOX / f"{today}.md"
-    if out.exists():
-        out.write_text(
-            out.read_text(encoding="utf-8").rstrip()
-            + "\n\n---\n\n"
-            + "\n".join(lines)
-            + "\n",
-            encoding="utf-8",
-        )
-    else:
-        out.write_text("\n".join(lines) + "\n", encoding="utf-8")
-    report["inbox_file"] = str(out)
-    report["total_hits"] = total
-
+        r=records.get('pubmed:'+pmid)
+        if r:lines.append(f'- [{r["title"]}]({r["url"]}) — {r["access"]}; PMID {pmid}; topics: {", ".join(r["topics"])}.')
+    if report['failures']:lines.extend(['','## Retrieval failures',json.dumps(report['failures'],ensure_ascii=False)])
+    (out/f'evidence-intake-{today}.md').write_text('\n'.join(lines)+'\n')
+    (out/f'evidence-intake-{today}.json').write_text(json.dumps(report,indent=2)+'\n')
     if not args.no_build:
-        sys.argv = [str(SCRIPTS / "build_wiki.py")]
-        runpy.run_path(str(SCRIPTS / "build_wiki.py"), run_name="__main__")
-
-    if args.json:
-        print(json.dumps(report, indent=2))
-    else:
-        print(f"Wrote {out} ({total} hits). Promote into pathways/ after review.")
-    return 0
-
-
-if __name__ == "__main__":
-    raise SystemExit(main())
+        from build_wiki import main as build
+        build()
+    print(json.dumps(report if args.json else {'status':report['status'],'new_records':report['new_records'],'total_records':len(records),'receipt':str(out/f'evidence-intake-{today}.json')},ensure_ascii=False))
+    return 1 if report['failures'] else 0
+if __name__=='__main__':raise SystemExit(main())

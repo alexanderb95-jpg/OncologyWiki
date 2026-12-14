@@ -1,0 +1,2169 @@
+{
+  "sources": [
+    {
+      "id": "asco-genomics",
+      "title": "Germline and Somatic Genomic Testing for Metastatic Prostate Cancer: ASCO Guideline.",
+      "pmid": "39787437",
+      "doi": "10.1200/jco-24-02608",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/39787437/",
+      "source_year": 2025,
+      "access": "guideline-abstract; publisher full text unavailable",
+      "location": "Abstract Recommendations: both germline and somatic panels; repeat testing and prognostic-only boundary",
+      "retrieved_at": "2026-10-19",
+      "citation_number": 30
+    },
+    {
+      "id": "fda-cdx",
+      "title": "FDA authorized companion diagnostic devices, 2026",
+      "url": "https://www.fda.gov/medical-devices/in-vitro-diagnostics/list-fda-authorized-companion-diagnostic-devices-in-vitro-and-imaging-tools",
+      "source_year": 2026,
+      "access": "regulatory device table",
+      "location": "Prostate rows: FoundationOne CDx/Liquid CDx, BRACAnalysis CDx and VENTANA PTEN SP218; exact drug/specimen/gene mapping",
+      "retrieved_at": "2026-10-19",
+      "citation_number": 31
+    },
+    {
+      "id": "decipher-stampede",
+      "title": "Tumor transcriptome-wide expression classifiers predict treatment sensitivity in advanced prostate cancers.",
+      "pmid": "40865526",
+      "doi": "10.1016/j.cell.2025.07.042",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40865526/",
+      "source_year": 2025,
+      "access": "abstract-only; publisher full text unavailable",
+      "location": "Abstract: prespecified Decipher/docetaxel interaction in metastatic STAMPEDE samples",
+      "retrieved_at": "2026-10-19",
+      "citation_number": 32
+    },
+    {
+      "id": "artera-m-product",
+      "title": "Artera mHSPC commercial availability, 4 June 2026",
+      "url": "https://artera.ai/news/artera-expands-its-validated-multimodal-ai-platform-to-metastatic-hormone-sensitive-prostate-cancer-mhspc",
+      "source_year": 2026,
+      "access": "manufacturer announcement; product scope only",
+      "location": "Five-year PCSM estimate on ADT+ARPI; clinical availability",
+      "retrieved_at": "2026-10-19",
+      "citation_number": 33
+    },
+    {
+      "id": "artera-mhspc",
+      "title": "External validation of a digital pathology-based multimodal artificial intelligence-derived prognostic model in patients with advanced prostate cancer starting long-term androgen deprivation therapy: a post-hoc ancillary biomarker study of four phase 3 randomised controlled trials of the STAMPEDE platform protocol.",
+      "pmid": "40467357",
+      "doi": "10.1016/j.landig.2025.100885",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40467357/",
+      "source_year": 2025,
+      "access": "abstract-only; publisher full text unavailable",
+      "location": "Abstract Methods/Findings: mixed M0/M1 STAMPEDE prognostic validation",
+      "retrieved_at": "2026-10-19",
+      "citation_number": 34
+    },
+    {
+      "id": "chai",
+      "title": "Development and Validation of a Computational Histology Artificial Intelligence-Powered Biomarker in Metastatic Hormone-Sensitive Prostate Cancer on Randomized Phase III Trials.",
+      "pmid": "42418739",
+      "doi": "10.1200/po-26-00321",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42418739/",
+      "source_year": 2026,
+      "access": "full-text",
+      "location": "Methods nonrandomized docetaxel allocation; Results; Discussion limitations",
+      "retrieved_at": "2026-10-19",
+      "citation_number": 35
+    },
+    {
+      "id": "durations-eau-definitions",
+      "title": "EAU Prostate Cancer Guidelines 2026",
+      "url": "https://d56bochluxqnz.cloudfront.net/documents/full-guideline/EAU-EANM-ESTRO-ESUR-ISUP-SIOG-Guidelines-on-Prostate-Cancer-2026_2026-03-12-221052_zxex.pdf",
+      "location": "Table 4.3 p21; §§6.3.6.a p98, 6.4.2 p101, 6.6 pp120–129, 6.7.1/6.7.4 pp130–131, 6.7.9 p140 (printed pages)",
+      "access": "official full guideline PDF; chapter webpage unavailable",
+      "retrieved_at": "2026-10-21",
+      "citation_number": 36
+    },
+    {
+      "id": "durations-NCT01957436",
+      "title": "ClinicalTrials.gov NCT01957436",
+      "url": "https://clinicaltrials.gov/study/NCT01957436?tab=results",
+      "location": "Arms/interventions: docetaxel six 3-week cycles; prostate RT 74 Gy/37 fractions",
+      "access": "primary trial registry, retrieved through API",
+      "retrieved_at": "2026-10-21",
+      "citation_number": 37
+    },
+    {
+      "id": "durations-NCT02446405",
+      "title": "ClinicalTrials.gov NCT02446405",
+      "url": "https://clinicaltrials.gov/study/NCT02446405?tab=results",
+      "location": "ClinicalTrials.gov NCT02446405 arms/interventions: enzalutamide or conventional NSAA until clinical progression/prohibitive toxicity, with background castration.",
+      "access": "primary trial registry, retrieved through API",
+      "retrieved_at": "2026-10-21",
+      "citation_number": 38
+    },
+    {
+      "id": "durations-NCT01715285",
+      "title": "ClinicalTrials.gov NCT01715285",
+      "url": "https://clinicaltrials.gov/study/NCT01715285?tab=results",
+      "location": "Arms/interventions: daily abiraterone/prednisone or matching placebos until progression/toxicity/withdrawal",
+      "access": "primary trial registry, retrieved through API",
+      "retrieved_at": "2026-10-21",
+      "citation_number": 39
+    },
+    {
+      "id": "durations-ERLEADA",
+      "title": "ERLEADA US prescribing information",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=d1cda4f7-cb33-46ea-b9ac-431f6452b1a5",
+      "location": "Clinical Studies TITAN: apalutamide/placebo until progression or unacceptable toxicity with ongoing ADT",
+      "access": "regulatory label full text",
+      "retrieved_at": "2026-10-21",
+      "citation_number": 40
+    },
+    {
+      "id": "durations-AKEEGA",
+      "title": "AKEEGA US prescribing information",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=8245a990-3268-4613-b5c5-9537858a1eb9",
+      "location": "§§2 and 14.1 AMPLITUDE: daily combination duration, ongoing GnRH or prior orchiectomy",
+      "access": "regulatory label full text",
+      "retrieved_at": "2026-10-21",
+      "citation_number": 41
+    },
+    {
+      "id": "durations-NCT04720157",
+      "title": "ClinicalTrials.gov NCT04720157",
+      "url": "https://clinicaltrials.gov/study/NCT04720157?tab=results",
+      "location": "Arms/interventions: six 6-week radioligand cycles; ARDT continuous per label, ADT per physician",
+      "access": "primary trial registry, retrieved through API",
+      "retrieved_at": "2026-10-21",
+      "citation_number": 42
+    },
+    {
+      "id": "durations-TRUQAP",
+      "title": "TRUQAP US prescribing information",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=d698c106-2322-401e-b738-cbd83c843ecf",
+      "location": "§14.2 CAPItello-281: correct NCT04493853, both arms until progression/death/withdrawal/toxicity",
+      "access": "regulatory label full text",
+      "retrieved_at": "2026-10-21",
+      "citation_number": 43
+    },
+    {
+      "id": "durations-pmid-35179323",
+      "title": "[Smith et al. (2022). ARASENS. *New England Journal of Medicine*. PMID: 35179323](https://pubmed.ncbi.nlm.nih.gov/35179323/)",
+      "pmid": "35179323",
+      "doi": "10.1056/NEJMoa2119115",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9844551/",
+      "citation_number": 1,
+      "access": "primary full text (PMC/BioC/efetch/Europe PMC)",
+      "location": "Methods/Procedures or abstract Methods for treatment schedule; Results/main-text response endpoints for DOR availability. Only newly added duration claims checked.",
+      "retrieved_at": "2026-10-21"
+    },
+    {
+      "id": "durations-pmid-35405085",
+      "title": "[Fizazi et al. (2022). PEACE-1. *Lancet*. PMID: 35405085](https://pubmed.ncbi.nlm.nih.gov/35405085/)",
+      "pmid": "35405085",
+      "doi": null,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/35405085/",
+      "citation_number": 2,
+      "access": "primary abstract only; no usable PMC manuscript retrieved",
+      "location": "Methods/Procedures or abstract Methods for treatment schedule; Results/main-text response endpoints for DOR availability. Only newly added duration claims checked.",
+      "retrieved_at": "2026-10-21"
+    },
+    {
+      "id": "durations-pmid-41057655",
+      "title": "[Attard et al. (2025). AMPLITUDE. *Nature Medicine*. PMID: 41057655](https://pubmed.ncbi.nlm.nih.gov/41057655/)",
+      "pmid": "41057655",
+      "doi": "10.1038/s41591-025-03961-8",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12705445/",
+      "citation_number": 4,
+      "access": "primary full text (PMC/BioC/efetch/Europe PMC)",
+      "location": "Methods/Procedures or abstract Methods for treatment schedule; Results/main-text response endpoints for DOR availability. Only newly added duration claims checked.",
+      "retrieved_at": "2026-10-21"
+    },
+    {
+      "id": "durations-pmid-39279580",
+      "title": "[Saad et al. (2024). ARANOTE. *Journal of Clinical Oncology*. PMID: 39279580](https://pubmed.ncbi.nlm.nih.gov/39279580/)",
+      "pmid": "39279580",
+      "doi": "10.1200/JCO-24-01798",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11654448/",
+      "citation_number": 5,
+      "access": "primary full text (PMC/BioC/efetch/Europe PMC)",
+      "location": "Methods/Procedures or abstract Methods for treatment schedule; Results/main-text response endpoints for DOR availability. Only newly added duration claims checked.",
+      "retrieved_at": "2026-10-21"
+    },
+    {
+      "id": "durations-pmid-31150574",
+      "title": "[Chi et al. (2019). TITAN. *New England Journal of Medicine*. PMID: 31150574](https://pubmed.ncbi.nlm.nih.gov/31150574/)",
+      "pmid": "31150574",
+      "doi": null,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/31150574/",
+      "citation_number": 6,
+      "access": "primary abstract only; no usable PMC manuscript retrieved",
+      "location": "Methods/Procedures or abstract Methods for treatment schedule; Results/main-text response endpoints for DOR availability. Only newly added duration claims checked.",
+      "retrieved_at": "2026-10-21"
+    },
+    {
+      "id": "durations-pmid-28578607",
+      "title": "[Fizazi et al. (2017). LATITUDE. *New England Journal of Medicine*. PMID: 28578607](https://pubmed.ncbi.nlm.nih.gov/28578607/)",
+      "pmid": "28578607",
+      "doi": null,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/28578607/",
+      "citation_number": 7,
+      "access": "primary abstract only; no usable PMC manuscript retrieved",
+      "location": "Methods/Procedures or abstract Methods for treatment schedule; Results/main-text response endpoints for DOR availability. Only newly added duration claims checked.",
+      "retrieved_at": "2026-10-21"
+    },
+    {
+      "id": "durations-pmid-31329516",
+      "title": "[Armstrong et al. (2019). ARCHES. *Journal of Clinical Oncology*. PMID: 31329516](https://pubmed.ncbi.nlm.nih.gov/31329516/)",
+      "pmid": "31329516",
+      "doi": "10.1200/JCO.19.00799",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6839905/",
+      "citation_number": 8,
+      "access": "primary full text (PMC/BioC/efetch/Europe PMC)",
+      "location": "Methods/Procedures or abstract Methods for treatment schedule; Results/main-text response endpoints for DOR availability. Only newly added duration claims checked.",
+      "retrieved_at": "2026-10-21"
+    },
+    {
+      "id": "durations-pmid-31157964",
+      "title": "[Davis et al. (2019). ENZAMET. *New England Journal of Medicine*. PMID: 31157964](https://pubmed.ncbi.nlm.nih.gov/31157964/)",
+      "pmid": "31157964",
+      "doi": null,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/31157964/",
+      "citation_number": 9,
+      "access": "primary abstract only; no usable PMC manuscript retrieved",
+      "location": "Methods/Procedures or abstract Methods for treatment schedule; Results/main-text response endpoints for DOR availability. Only newly added duration claims checked.",
+      "retrieved_at": "2026-10-21"
+    },
+    {
+      "id": "durations-pmid-26244877",
+      "title": "[Sweeney et al. (2015). CHAARTED. *New England Journal of Medicine*. PMID: 26244877](https://pubmed.ncbi.nlm.nih.gov/26244877/)",
+      "pmid": "26244877",
+      "doi": "10.1056/NEJMoa1503747",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4562797/",
+      "citation_number": 10,
+      "access": "primary full text (PMC/BioC/efetch/Europe PMC)",
+      "location": "Methods/Procedures or abstract Methods for treatment schedule; Results/main-text response endpoints for DOR availability. Only newly added duration claims checked.",
+      "retrieved_at": "2026-10-21"
+    },
+    {
+      "id": "durations-pmid-28578639",
+      "title": "[James et al. (2017). STAMPEDE abiraterone. *New England Journal of Medicine*. PMID: 28578639](https://pubmed.ncbi.nlm.nih.gov/28578639/)",
+      "pmid": "28578639",
+      "doi": "10.1056/NEJMoa1702900",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5533216/",
+      "citation_number": 11,
+      "access": "primary full text (PMC/BioC/efetch/Europe PMC)",
+      "location": "Methods/Procedures or abstract Methods for treatment schedule; Results/main-text response endpoints for DOR availability. Only newly added duration claims checked.",
+      "retrieved_at": "2026-10-21"
+    },
+    {
+      "id": "durations-pmid-23550669",
+      "title": "[Hussain et al. (2013). SWOG 9346. *NEJM*. DOI: 10.1056/NEJMoa1212299; PMID: 23550669. PMC3682658 full text retrieved through NCBI BioC; Methods: Treatment Plan/Statistical Analysis; Results: Patients, Survival and Quality of Life; Figures 2–3 and Table 2.](https://pmc.ncbi.nlm.nih.gov/articles/PMC3682658/)",
+      "pmid": "23550669",
+      "doi": "10.1056/NEJMoa1212299",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3682658/",
+      "citation_number": 16,
+      "access": "primary full text (PMC/BioC/efetch/Europe PMC)",
+      "location": "Methods/Procedures or abstract Methods for treatment schedule; Results/main-text response endpoints for DOR availability. Only newly added duration claims checked.",
+      "retrieved_at": "2026-10-21"
+    },
+    {
+      "id": "durations-pmid-22931259",
+      "title": "[Crook et al. (2012). PR.7. *NEJM*. DOI: 10.1056/NEJMoa1201546; PMID: 22931259. PMC3521033 full text retrieved through NCBI BioC; Methods: Eligibility Criteria/Treatment Schema; Results: Overall Survival.](https://pmc.ncbi.nlm.nih.gov/articles/PMC3521033/)",
+      "pmid": "22931259",
+      "doi": "10.1056/NEJMoa1201546",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3521033/",
+      "citation_number": 18,
+      "access": "primary full text (PMC/BioC/efetch/Europe PMC)",
+      "location": "Methods/Procedures or abstract Methods for treatment schedule; Results/main-text response endpoints for DOR availability. Only newly added duration claims checked.",
+      "retrieved_at": "2026-10-21"
+    },
+    {
+      "id": "durations-pmid-42418739",
+      "title": "[Development and Validation of a Computational Histology Artificial Intelligence-Powered Biomarker in Metastatic Hormone-Sensitive Prostate Cancer on Randomized Phase III Trials. (2026). PMID 42418739](https://pubmed.ncbi.nlm.nih.gov/42418739/); [DOI 10.1200/po-26-00321](https://doi.org/10.1200/po-26-00321); [PMC full text](https://pmc.ncbi.nlm.nih.gov/articles/PMC13374649/). Methods nonrandomized docetaxel allocation; Results; Discussion limitations; full-text, retrieved 2026-10-19.",
+      "pmid": "42418739",
+      "doi": "10.1200/PO-26-00321",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13374649/",
+      "citation_number": 35,
+      "access": "primary full text (PMC/BioC/efetch/Europe PMC)",
+      "location": "Methods/Procedures or abstract Methods for treatment schedule; Results/main-text response endpoints for DOR availability. Only newly added duration claims checked.",
+      "retrieved_at": "2026-10-21"
+    },
+    {
+      "id": "durations-adream-registry",
+      "title": "durations-adream-registry",
+      "citation_number": 21,
+      "url": "https://clinicaltrials.gov/study/NCT05241860",
+      "location": "Eligibility 540–750 days ADT and ≥360 days ARPI; arms/restart criteria",
+      "access": "primary registry API",
+      "retrieved_at": "2026-10-21"
+    },
+    {
+      "id": "durations-extend-intermittent",
+      "title": "durations-extend-intermittent",
+      "citation_number": 23,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37022702/",
+      "location": "Abstract Interventions: planned hormone break 6 months after enrollment, withheld until progression",
+      "access": "primary abstract; PMC webpage, BioC, efetch and Europe PMC attempted unsuccessfully",
+      "retrieved_at": "2026-10-21"
+    },
+    {
+      "id": "handbook-eau-clinical",
+      "title": "EAU Prostate Cancer Guidelines 2026",
+      "url": "https://d56bochluxqnz.cloudfront.net/documents/full-guideline/EAU-EANM-ESTRO-ESUR-ISUP-SIOG-Guidelines-on-Prostate-Cancer-2026_2026-03-12-221052_zxex.pdf",
+      "location": "EAU2026 §§7.4.5–7.4.6: M1 follow-up at least every3–6months and regular imaging; optimal imaging interval unclear. Full PDF official EAU 2026 PDF text extraction, §§7.4.5–7.4.6 (printed pages retained in cited location); earlier EAU setting locations retained.",
+      "access": "primary full text",
+      "retrieved_at": "2026-10-21",
+      "citation_number": 44
+    },
+    {
+      "id": "handbook-akeega",
+      "title": "AKEEGA US prescribing information",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=8245a990-3268-4613-b5c5-9537858a1eb9",
+      "location": "§§1–2, 5.1–5.6, 7–8; BRCA2 mCSPC versus BRCA mCRPC, prednisone dose and CBC/BP/LFT schedule",
+      "access": "US regulatory prescribing information, full text",
+      "retrieved_at": "2026-10-21",
+      "citation_number": 45
+    },
+    {
+      "id": "handbook-truqap",
+      "title": "TRUQAP US prescribing information",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=d698c106-2322-401e-b738-cbd83c843ecf",
+      "location": "§§1.2, 2.1–2.6, 5.1–5.3, 7–8, 14.2; PTEN-deficient prostate indication, schedule, glucose monitoring and holds",
+      "access": "US regulatory prescribing information, full text",
+      "retrieved_at": "2026-10-21",
+      "citation_number": 46
+    },
+    {
+      "id": "handbook-orgovyx",
+      "title": "ORGOVYX US prescribing information",
+      "url": "https://www.orgovyx.com/content/pdfs/orgovyx-prescribing-information.pdf",
+      "location": "§§1–2, 5, 7, 12.3; oral ADT dosing, interruption, interactions and QT monitoring",
+      "access": "US regulatory prescribing information, full text",
+      "retrieved_at": "2026-10-21",
+      "citation_number": 47
+    },
+    {
+      "id": "handbook-xtandi",
+      "title": "XTANDI US prescribing information",
+      "url": "https://www.astellas.us/docs/us/12A005-ENZ-WPI.pdf",
+      "location": "§§1–2, 5, 7–8; CRPC/mCSPC/BCR dose, interactions, organ function and safety",
+      "access": "US regulatory prescribing information, full text",
+      "retrieved_at": "2026-10-21",
+      "citation_number": 48
+    },
+    {
+      "id": "handbook-erleada",
+      "title": "ERLEADA US prescribing information",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=d1cda4f7-cb33-46ea-b9ac-431f6452b1a5",
+      "location": "§§1–2, 5, 7–8; 2026 severe-hepatic dose, rash/ILD/seizure holds",
+      "access": "US regulatory prescribing information, full text",
+      "retrieved_at": "2026-10-21",
+      "citation_number": 49
+    },
+    {
+      "id": "handbook-nubeqa",
+      "title": "NUBEQA US prescribing information",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=1a7cb212-56e4-4b9d-a73d-bfee7fe4735e",
+      "location": "§§1–2, 5, 7–8; nmCRPC/mCSPC with or without docetaxel, organ adjustments/interactions",
+      "access": "US regulatory prescribing information, full text",
+      "retrieved_at": "2026-10-21",
+      "citation_number": 50
+    },
+    {
+      "id": "handbook-zytiga",
+      "title": "ZYTIGA US prescribing information",
+      "url": "https://www.janssenlabels.com/package-insert/product-monograph/prescribing-information/ZYTIGA-pi.pdf",
+      "location": "§§1–2, 5.1–5.4, 7–8; indication-specific prednisone, fasting, liver modifications and monitoring",
+      "access": "US regulatory prescribing information, full text",
+      "retrieved_at": "2026-10-21",
+      "citation_number": 51
+    },
+    {
+      "id": "handbook-docetaxel",
+      "title": "TAXOTERE US prescribing information",
+      "url": "https://products.sanofi.us/taxotere/taxotere.html",
+      "location": "§§1.3, 2.3, 2.6–2.7, 5.1–5.5, 7; CRPC dose, premedication, liver/count restrictions",
+      "access": "US regulatory prescribing information, full text",
+      "retrieved_at": "2026-10-21",
+      "citation_number": 52
+    },
+    {
+      "id": "handbook-pluvicto",
+      "title": "PLUVICTO US prescribing information",
+      "url": "https://www.novartis.com/us-en/sites/novartis_us/files/pluvicto.pdf",
+      "location": "§§1–2, 5, 8, 17; 2026 mAPMN/S and mAPMR indications, PSMA selection, six doses and marrow/renal holds",
+      "access": "US regulatory prescribing information, full text",
+      "retrieved_at": "2026-10-21",
+      "citation_number": 53
+    },
+    {
+      "id": "handbook-lupron",
+      "title": "LUPRON DEPOT US prescribing information",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=cbc8f94e-7330-4465-05ad-16d64493a5dd",
+      "location": "§§1, 2.2, 5.1–5.4; advanced prostate indication, 22.5-mg IM 12-week formulation, flare and metabolic/QT precautions",
+      "citation_number": 54,
+      "access": "US regulatory prescribing information, full text",
+      "retrieved_at": "2026-10-21"
+    },
+    {
+      "id": "handbook-firmagon",
+      "title": "FIRMAGON US prescribing information",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=ab11dd8a-0fd9-4013-89ab-e114557c7e4b",
+      "location": "§§1–2, 5, 8.6–8.7; 240-mg loading/80-mg maintenance SC, QT and renal/hepatic cautions",
+      "citation_number": 55,
+      "access": "US regulatory prescribing information, full text",
+      "retrieved_at": "2026-10-21"
+    },
+    {
+      "id": "legacy-3",
+      "citation_number": 3,
+      "title": "[Tagawa et al. (2026). PSMAddition. *Lancet*. PMID: 42561994](https://pubmed.ncbi.nlm.nih.gov/42561994/)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42561994/",
+      "access": "legacy citation retained; not newly recertified",
+      "location": "Original chapter source record",
+      "retrieved_at": null
+    },
+    {
+      "id": "legacy-12",
+      "citation_number": 12,
+      "title": "CAPItello-281; FDA approval of capivasertib with abiraterone for PTEN-deficient mAPMN/S (12 Jun 2026).",
+      "url": "",
+      "access": "legacy citation retained; not newly recertified",
+      "location": "Original chapter source record",
+      "retrieved_at": null
+    },
+    {
+      "id": "legacy-13",
+      "citation_number": 13,
+      "title": "[NCCN Prostate Cancer](https://www.nccn.org/guidelines/guidelines-detail?category=1&id=1459)",
+      "url": "https://www.nccn.org/guidelines/guidelines-detail?category=1&id=1459",
+      "access": "legacy citation retained; not newly recertified",
+      "location": "Original chapter source record",
+      "retrieved_at": null
+    },
+    {
+      "id": "legacy-14",
+      "citation_number": 14,
+      "title": "[EAU Prostate Cancer guideline, 2026. Full treatment chapter retrieved 2026-10-05; §§6.6.4.b and 6.6.5 support the intermittent-ADT and continuous-combination statements.](https://uroweb.org/guidelines/prostate-cancer/chapter/treatment)",
+      "url": "https://uroweb.org/guidelines/prostate-cancer/chapter/treatment",
+      "access": "legacy citation retained; not newly recertified",
+      "location": "Original chapter source record",
+      "retrieved_at": null
+    },
+    {
+      "id": "legacy-15",
+      "citation_number": 15,
+      "title": "[ASCO guideline portal](https://www.asco.org/practice-patients/guidelines)",
+      "url": "https://www.asco.org/practice-patients/guidelines",
+      "access": "legacy citation retained; not newly recertified",
+      "location": "Original chapter source record",
+      "retrieved_at": null
+    },
+    {
+      "id": "legacy-17",
+      "citation_number": 17,
+      "title": "[Virgo et al. (2021). Initial management of noncastrate advanced, recurrent, or metastatic prostate cancer: ASCO guideline update. *JCO*. DOI: 10.1200/JCO.20.03256; PMID: 33497248. Historical guideline; PubMed abstract Recommendations and publisher-indexed intermittent-ADT discussion retrieved, not a newly verified complete guideline.](https://ascopubs.org/doi/10.1200/JCO.20.03256)",
+      "url": "https://ascopubs.org/doi/10.1200/JCO.20.03256",
+      "access": "legacy citation retained; not newly recertified",
+      "location": "Original chapter source record",
+      "retrieved_at": null
+    },
+    {
+      "id": "legacy-19",
+      "citation_number": 19,
+      "title": "[Magnan et al. (2015). Intermittent versus continuous ADT: systematic review and meta-analysis. *JAMA Oncology*. DOI: 10.1001/jamaoncol.2015.2895; PMID: 26378418. PubMed abstract only: Data Synthesis, Results and Conclusions; full manuscript not retrieved.](https://pubmed.ncbi.nlm.nih.gov/26378418/)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/26378418/",
+      "access": "legacy citation retained; not newly recertified",
+      "location": "Original chapter source record",
+      "retrieved_at": null
+    },
+    {
+      "id": "legacy-20",
+      "citation_number": 20,
+      "title": "[Choudhury et al. (2026). A-DREAM / Alliance A032101. *JCO* 44(suppl), abstract 5004. DOI: 10.1200/JCO.2026.44.16_suppl.5004. Conference abstract, not a full efficacy manuscript; abstract cutoff 2026-05-12. Methods, Results and Conclusions retrieved from publisher-indexed PDF text; direct publisher/PDF access returned 403.](https://ascopubs.org/doi/10.1200/JCO.2026.44.16_suppl.5004)",
+      "url": "https://ascopubs.org/doi/10.1200/JCO.2026.44.16_suppl.5004",
+      "access": "legacy citation retained; not newly recertified",
+      "location": "Original chapter source record",
+      "retrieved_at": null
+    },
+    {
+      "id": "legacy-22",
+      "citation_number": 22,
+      "title": "[Alliance A032101 protocol/SAP, update 3, 2025-08-19. Full public registry protocol retrieved: schema p5; §3.2 eligibility; §5 calendar pp19–20; §7 restart and §11.1 imaging. Printed page numbers.](https://cdn.clinicaltrials.gov/large-docs/60/NCT05241860/Prot_SAP_000.pdf)",
+      "url": "https://cdn.clinicaltrials.gov/large-docs/60/NCT05241860/Prot_SAP_000.pdf",
+      "access": "legacy citation retained; not newly recertified",
+      "location": "Original chapter source record",
+      "retrieved_at": null
+    },
+    {
+      "id": "legacy-24",
+      "citation_number": 24,
+      "title": "[LIBERTAS — NCT05884398. ClinicalTrials.gov: arms, endpoints and status; last updated 2026-09-25. Retrieved via API 2026-10-05.](https://clinicaltrials.gov/study/NCT05884398)",
+      "url": "https://clinicaltrials.gov/study/NCT05884398",
+      "access": "legacy citation retained; not newly recertified",
+      "location": "Original chapter source record",
+      "retrieved_at": null
+    },
+    {
+      "id": "legacy-25",
+      "citation_number": 25,
+      "title": "[EORTC 2238 DE-ESCALATE — NCT05974774. ClinicalTrials.gov: arms, eligibility, endpoints and status; latest update 2025-09-19. Retrieved via API 2026-10-05.](https://clinicaltrials.gov/study/NCT05974774)",
+      "url": "https://clinicaltrials.gov/study/NCT05974774",
+      "access": "legacy citation retained; not newly recertified",
+      "location": "Original chapter source record",
+      "retrieved_at": null
+    },
+    {
+      "id": "legacy-26",
+      "citation_number": 26,
+      "title": "[Gomes et al. (2026). LIBERTAS Latin American subgroup induction PSA responses. *JCO* 44(suppl), abstract 5021. DOI: 10.1200/JCO.2026.44.16_suppl.5021. Publisher-indexed conference abstract Methods/Results; induction outcomes rather than randomized interruption efficacy. Full efficacy manuscript not retrieved.](https://ascopubs.org/doi/10.1200/JCO.2026.44.16_suppl.5021)",
+      "url": "https://ascopubs.org/doi/10.1200/JCO.2026.44.16_suppl.5021",
+      "access": "legacy citation retained; not newly recertified",
+      "location": "Original chapter source record",
+      "retrieved_at": null
+    },
+    {
+      "id": "legacy-27",
+      "citation_number": 27,
+      "title": "[Azad et al. (2026). LIBERTAS initial-treatment hot flashes and sleep metrics. ASCO GU poster, Figure 1 and footnote c: study design and ADT restart rules. Sponsor-hosted conference material.](https://www.jnjmedicalconnect.com/media/attestation/congresses/oncology/2026/asco-gu/impact-of-baseline-hot-flashes-on-sleep-metrics-during-initial-treatment-in-libe.pdf)",
+      "url": "https://www.jnjmedicalconnect.com/media/attestation/congresses/oncology/2026/asco-gu/impact-of-baseline-hot-flashes-on-sleep-metrics-during-initial-treatment-in-libe.pdf",
+      "access": "legacy citation retained; not newly recertified",
+      "location": "Original chapter source record",
+      "retrieved_at": null
+    },
+    {
+      "id": "legacy-28",
+      "citation_number": 28,
+      "title": "[Scarpato et al. (2026). AUA/SUO Advanced Prostate Cancer Guideline Amendment, Part I. *Journal of Urology*. DOI: 10.1097/JU.0000000000005220; PMID: 42462144. PubMed identity/abstract verified; publisher-indexed Therapeutic Decision-Making in mHSPC discussion retrieved. Direct publisher access returned 403; evidence-search end 2025-08-26.](https://www.auajournals.org/doi/10.1097/JU.0000000000005220)",
+      "url": "https://www.auajournals.org/doi/10.1097/JU.0000000000005220",
+      "access": "legacy citation retained; not newly recertified",
+      "location": "Original chapter source record",
+      "retrieved_at": null
+    },
+    {
+      "id": "legacy-29",
+      "citation_number": 29,
+      "title": "[Talmor et al. (2026). De-Escalation Therapy in Metastatic Prostate Cancer: A Retrospective Study on Intermittent ADT and ARPI Combination Treatment. *Clinical Genitourinary Cancer* 24, 102639. DOI: 10.1016/j.clgc.2026.102639; PMID: 42680612. PubMed abstract only: Patients, Methods and Results; publisher full text inaccessible.](https://pubmed.ncbi.nlm.nih.gov/42680612/)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42680612/",
+      "access": "legacy citation retained; not newly recertified",
+      "location": "Original chapter source record",
+      "retrieved_at": null
+    },
+    {
+      "id": "esmo2026-capitello-281-os",
+      "citation_number": 56,
+      "title": "CAPItello-281 updated survival",
+      "url": "https://s3.eu-central-1.amazonaws.com/m-anage.com.storage.esmo/static/esmo2026_abstracts/LBA56.html.pdf",
+      "access": "primary-conference-abstract-full-text",
+      "retrieved_at": "2026-10-27",
+      "location": "Abstract Methods and Results, Table LBA56 and its asterisk/dagger statistical footnotes. Journal abstract Methods and Results independently cross-checked via PubMed XML.",
+      "limitations": [
+        "[Concurrent Annals of Oncology survival update, PMID 42918424](https://pubmed.ncbi.nlm.nih.gov/42918424/), primary abstract retrieved/read via PubMed XML. Publisher full text not retrieved."
+      ]
+    },
+    {
+      "id": "esmo2026-peace-1-long-term",
+      "citation_number": 57,
+      "title": "PEACE-1 long-term survival",
+      "url": "https://s3.eu-central-1.amazonaws.com/m-anage.com.storage.esmo/static/esmo2026_abstracts/2215O.html.pdf",
+      "access": "primary-conference-abstract-full-text",
+      "retrieved_at": "2026-10-27",
+      "location": "Original abstract Background and Methods for factorial design and total N. Results for follow-up, overall comparison, docetaxel subgroup N, OS medians/rates and low-volume interaction.",
+      "limitations": [
+        "Original 2026 conference abstract read. A concurrent full long-term journal report was not located in the targeted search. Existing regimen-duration source retained."
+      ]
+    },
+    {
+      "id": "talapro3-2026-fda",
+      "citation_number": 58,
+      "title": "TALAPRO-3 primary phase III publication, FDA approval and revised US prescribing information",
+      "pmid": "42223064",
+      "doi": "10.1056/NEJMoa2604126",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42223064/",
+      "regulatory_url": "https://www.fda.gov/drugs/resources-information-approved-drugs/fda-approves-talazoparib-enzalutamide-metastatic-androgen-pathway-modulation-naive-or-sensitive",
+      "label_url": "https://labeling.pfizer.com/ShowLabeling.aspx?id=11046",
+      "access": "Primary peer-reviewed abstract, full FDA approval notice and manufacturer-hosted US prescribing information revised 10/2026",
+      "retrieved_at": "2026-10-28",
+      "location": "NEJM abstract Methods/Results; FDA notice Indication, Efficacy and Safety, Recommended Dosage and companion-diagnostic paragraph; TALZENNA US PI §§1.2, 2.1, 2.3, 2.5–2.7, 5.1–5.2 and 8.7",
+      "access_limitation": "Drugs@FDA and DailyMed lagged the 10/2026 revision at retrieval; the current Pfizer US labeling endpoint supplied the revised full PI. Confirm the current FDA-authorized device record at prescribing."
+    }
+  ],
+  "claims": [
+    {
+      "id": "commercial-evidence.md-144",
+      "text": "Prioritize germline and somatic sequencing for actionable alterations and hereditary implications. These tests are distinct from Decipher/Artera prognostic reports. For protein-defined treatment selection, VENTANA PTEN SP218 RxDx is an IHC companion diagnostic; a PTEN DNA alteration alone is not interchangeable with the specified protein-loss assay.[^30][^31]",
+      "source_ids": [
+        "asco-genomics",
+        "fda-cdx"
+      ],
+      "location": "Abstract Recommendations: both germline and somatic panels; repeat testing and prognostic-only boundary; Prostate rows: FoundationOne CDx/Liquid CDx, BRACAnalysis CDx and VENTANA PTEN SP218; exact drug/specimen/gene mapping",
+      "verification": "verified",
+      "chapter_location": "evidence.md:144",
+      "section": "Biomarkers",
+      "limitations": [
+        "Scoped clinical interpretation; preserve the source-specific access and study-design limitations."
+      ]
+    },
+    {
+      "id": "commercial-evidence.md-146",
+      "text": "Decipher has newer predictive evidence: the 2025 STAMPEDE transcriptomic report found a prespecified docetaxel–OS interaction (P=.039) in metastatic trial samples. The original comparison was docetaxel added to ADT; this does not directly determine whether to add docetaxel to every current ADT+ARPI doublet.[^32]",
+      "source_ids": [
+        "decipher-stampede"
+      ],
+      "location": "Abstract: prespecified Decipher/docetaxel interaction in metastatic STAMPEDE samples",
+      "verification": "verified",
+      "chapter_location": "evidence.md:146",
+      "section": "Biomarkers",
+      "limitations": [
+        "Scoped clinical interpretation; preserve the source-specific access and study-design limitations."
+      ]
+    },
+    {
+      "id": "commercial-evidence.md-148",
+      "text": "Artera's mHSPC report became commercially available in June 2026 and estimates five-year PCSM with ADT+ARPI. Its cited STAMPEDE evidence is prognostic. It does not validate a treatment holiday or identify a group safely treated without effective systemic therapy. A separate 2026 CHAI study is not the same commercial assay; its exploratory doublet/triplet analysis used nonrandomized docetaxel allocation.[^33][^34][^35]",
+      "source_ids": [
+        "artera-m-product",
+        "artera-mhspc",
+        "chai"
+      ],
+      "location": "Five-year PCSM estimate on ADT+ARPI; clinical availability; Abstract Methods/Findings: mixed M0/M1 STAMPEDE prognostic validation; Methods nonrandomized docetaxel allocation; Results; Discussion limitations",
+      "verification": "verified",
+      "chapter_location": "evidence.md:148",
+      "section": "Biomarkers",
+      "limitations": [
+        "Scoped clinical interpretation; preserve the source-specific access and study-design limitations."
+      ]
+    },
+    {
+      "id": "commercial-dotphrase.md-21",
+      "text": "- Commercial testing: Germline and somatic testing were reviewed separately from prognostic expression/AI reports. Newer classifier data do not establish safe intermittent ADT or directly resolve every modern doublet-versus-triplet decision.[^30][^32][^34]",
+      "source_ids": [
+        "asco-genomics",
+        "decipher-stampede",
+        "artera-mhspc"
+      ],
+      "location": "Abstract Recommendations: both germline and somatic panels; repeat testing and prognostic-only boundary; Abstract: prespecified Decipher/docetaxel interaction in metastatic STAMPEDE samples; Abstract Methods/Findings: mixed M0/M1 STAMPEDE prognostic validation",
+      "verification": "verified",
+      "chapter_location": "dotphrase.md:21",
+      "section": "Header",
+      "limitations": [
+        "Scoped clinical interpretation; preserve the source-specific access and study-design limitations."
+      ]
+    },
+    {
+      "id": "duration-20261021-swog-9346",
+      "text": "Induction 7 months; further 7-month on-cycles when restarted, with PSA-triggered off-cycles; no fixed lifetime total.[^16] Continuous hormonal treatment without planned breaks.[^16]",
+      "source_ids": [
+        "durations-pmid-23550669"
+      ],
+      "section": "Landmark evidence",
+      "chapter_location": "evidence.md: Landmark evidence row SWOG 9346",
+      "location": "Source-specific Methods/Procedures, regulatory label Clinical Studies, or named registry Results outcome; see source records",
+      "verification": "verified",
+      "limitations": [
+        "Only added duration/DOR content was checked; preexisting table outcomes are outside this scoped audit.",
+        "No DOR value is inferred from PFS or time on treatment."
+      ]
+    },
+    {
+      "id": "duration-20261021-a-dream",
+      "text": "After 18–24 months ADT and ≥12 months ARPI, stop both; restart per protocol PSA/radiographic/symptomatic progression criteria.[^21][^22] No comparator.[^20]",
+      "source_ids": [
+        "durations-adream-registry"
+      ],
+      "section": "Landmark evidence",
+      "chapter_location": "evidence.md: Landmark evidence row A-DREAM",
+      "location": "Source-specific Methods/Procedures, regulatory label Clinical Studies, or named registry Results outcome; see source records",
+      "verification": "verified",
+      "limitations": [
+        "Only added duration/DOR content was checked; preexisting table outcomes are outside this scoped audit.",
+        "No DOR value is inferred from PFS or time on treatment."
+      ]
+    },
+    {
+      "id": "duration-20261021-pr-7",
+      "text": "Repeated 8-month courses, PSA-triggered breaks/restarts; no fixed number of cycles.[^18] Continuous LHRH therapy or orchiectomy.[^18]",
+      "source_ids": [
+        "durations-pmid-22931259"
+      ],
+      "section": "Landmark evidence",
+      "chapter_location": "evidence.md: Landmark evidence row PR.7;",
+      "location": "Source-specific Methods/Procedures, regulatory label Clinical Studies, or named registry Results outcome; see source records",
+      "verification": "verified",
+      "limitations": [
+        "Only added duration/DOR content was checked; preexisting table outcomes are outside this scoped audit.",
+        "No DOR value is inferred from PFS or time on treatment."
+      ]
+    },
+    {
+      "id": "duration-20261021-extend",
+      "text": "Definitive MDT course; planned hormone stop 6 months after enrollment, then withhold until progression.[^23] Same 6-month hormone-break policy without MDT.[^23]",
+      "source_ids": [
+        "durations-extend-intermittent"
+      ],
+      "section": "Landmark evidence",
+      "chapter_location": "evidence.md: Landmark evidence row EXTEND;",
+      "location": "Source-specific Methods/Procedures, regulatory label Clinical Studies, or named registry Results outcome; see source records",
+      "verification": "verified",
+      "limitations": [
+        "Only added duration/DOR content was checked; preexisting table outcomes are outside this scoped audit.",
+        "No DOR value is inferred from PFS or time on treatment."
+      ]
+    },
+    {
+      "id": "duration-20261021-arasens",
+      "text": "Docetaxel 6 q3-week cycles; darolutamide until symptomatic progression/new therapy/toxicity/withdrawal; ADT ongoing.[^1] Same 6-cycle docetaxel and ongoing ADT; placebo follows study-drug stop rules.[^1] DOR not reported in retrieved main full text; this is not a response-selected trial.[^1]",
+      "source_ids": [
+        "durations-pmid-35179323"
+      ],
+      "section": "Landmark evidence",
+      "chapter_location": "evidence.md: Landmark evidence row ARASENS",
+      "location": "Source-specific Methods/Procedures, regulatory label Clinical Studies, or named registry Results outcome; see source records",
+      "verification": "verified-with-limitations",
+      "limitations": [
+        "Only added duration/DOR content was checked; preexisting table outcomes are outside this scoped audit.",
+        "No DOR value is inferred from PFS or time on treatment."
+      ]
+    },
+    {
+      "id": "duration-20261021-aranote",
+      "text": "Darolutamide until radiological progression/toxicity/new therapy/withdrawal; ongoing ADT; no fixed cap.[^5] Placebo under same stopping rules with ongoing ADT.[^5] DOR not supplied in retrieved full text.[^5]",
+      "source_ids": [
+        "durations-pmid-39279580"
+      ],
+      "section": "Landmark evidence",
+      "chapter_location": "evidence.md: Landmark evidence row ARANOTE",
+      "location": "Source-specific Methods/Procedures, regulatory label Clinical Studies, or named registry Results outcome; see source records",
+      "verification": "verified-with-limitations",
+      "limitations": [
+        "Only added duration/DOR content was checked; preexisting table outcomes are outside this scoped audit.",
+        "No DOR value is inferred from PFS or time on treatment."
+      ]
+    },
+    {
+      "id": "duration-20261021-peace-1",
+      "text": "Docetaxel 6 q3-week cycles; prostate RT when allocated 74 Gy/37 fractions. Exact abiraterone stopping rule not verified in accessed primary abstract/registry.[^37] Same ADT/docetaxel/RT allocations without abiraterone.[^37] DOR unavailable in retrieved primary abstract.[^2]",
+      "source_ids": [
+        "durations-NCT01957436",
+        "durations-pmid-35405085"
+      ],
+      "section": "Landmark evidence",
+      "chapter_location": "evidence.md: Landmark evidence row PEACE-1",
+      "location": "Source-specific Methods/Procedures, regulatory label Clinical Studies, or named registry Results outcome; see source records",
+      "verification": "verified-with-limitations",
+      "limitations": [
+        "Only added duration/DOR content was checked; preexisting table outcomes are outside this scoped audit.",
+        "No DOR value is inferred from PFS or time on treatment."
+      ]
+    },
+    {
+      "id": "duration-20261021-arches",
+      "text": "Enzalutamide until radiographic progression/toxicity/new therapy; ADT ongoing; no fixed course.[^8] Placebo with same stopping rule and ongoing ADT.[^8] DOR not supplied in retrieved main full text.[^8]",
+      "source_ids": [
+        "durations-pmid-31329516"
+      ],
+      "section": "Landmark evidence",
+      "chapter_location": "evidence.md: Landmark evidence row ARCHES",
+      "location": "Source-specific Methods/Procedures, regulatory label Clinical Studies, or named registry Results outcome; see source records",
+      "verification": "verified-with-limitations",
+      "limitations": [
+        "Only added duration/DOR content was checked; preexisting table outcomes are outside this scoped audit.",
+        "No DOR value is inferred from PFS or time on treatment."
+      ]
+    },
+    {
+      "id": "duration-20261021-enzamet",
+      "text": "Enzalutamide until clinical progression/prohibitive toxicity; continuous background castration.[^38] Conventional NSAA until same stopping criteria with background castration.[^38] DOR unavailable in retrieved primary abstract/registry.[^9][^38]",
+      "source_ids": [
+        "durations-NCT02446405",
+        "durations-pmid-31157964"
+      ],
+      "section": "Landmark evidence",
+      "chapter_location": "evidence.md: Landmark evidence row ENZAMET",
+      "location": "Source-specific Methods/Procedures, regulatory label Clinical Studies, or named registry Results outcome; see source records",
+      "verification": "verified-with-limitations",
+      "limitations": [
+        "Only added duration/DOR content was checked; preexisting table outcomes are outside this scoped audit.",
+        "No DOR value is inferred from PFS or time on treatment."
+      ]
+    },
+    {
+      "id": "duration-20261021-titan",
+      "text": "Apalutamide until progression/toxicity; ongoing ADT; no fixed cap.[^40] Placebo until same criteria with ongoing ADT.[^40] DOR unavailable in accessed primary abstract/US label.[^6][^40]",
+      "source_ids": [
+        "durations-ERLEADA",
+        "durations-pmid-31150574"
+      ],
+      "section": "Landmark evidence",
+      "chapter_location": "evidence.md: Landmark evidence row TITAN",
+      "location": "Source-specific Methods/Procedures, regulatory label Clinical Studies, or named registry Results outcome; see source records",
+      "verification": "verified-with-limitations",
+      "limitations": [
+        "Only added duration/DOR content was checked; preexisting table outcomes are outside this scoped audit.",
+        "No DOR value is inferred from PFS or time on treatment."
+      ]
+    },
+    {
+      "id": "duration-20261021-latitude",
+      "text": "Daily abiraterone/prednisone until progression/toxicity/withdrawal; ongoing ADT.[^39] Dual placebo under same stopping rule with ADT.[^39] DOR unavailable in retrieved primary abstract/registry.[^7][^39]",
+      "source_ids": [
+        "durations-NCT01715285",
+        "durations-pmid-28578607"
+      ],
+      "section": "Landmark evidence",
+      "chapter_location": "evidence.md: Landmark evidence row LATITUDE",
+      "location": "Source-specific Methods/Procedures, regulatory label Clinical Studies, or named registry Results outcome; see source records",
+      "verification": "verified-with-limitations",
+      "limitations": [
+        "Only added duration/DOR content was checked; preexisting table outcomes are outside this scoped audit.",
+        "No DOR value is inferred from PFS or time on treatment."
+      ]
+    },
+    {
+      "id": "duration-20261021-chaarted",
+      "text": "Docetaxel total 6 q3-week cycles (18-week cycle plan); ADT continuous.[^10] Continuous ADT alone.[^10] RECIST DOR not supplied in retrieved full text; time to progression is not DOR.[^10]",
+      "source_ids": [
+        "durations-pmid-26244877"
+      ],
+      "section": "Landmark evidence",
+      "chapter_location": "evidence.md: Landmark evidence row CHAARTED",
+      "location": "Source-specific Methods/Procedures, regulatory label Clinical Studies, or named registry Results outcome; see source records",
+      "verification": "verified-with-limitations",
+      "limitations": [
+        "Only added duration/DOR content was checked; preexisting table outcomes are outside this scoped audit.",
+        "No DOR value is inferred from PFS or time on treatment."
+      ]
+    },
+    {
+      "id": "duration-20261021-psmaddition",
+      "text": "Radioligand 6 q6-week cycles; ARPI continuous per label + ADT, not stopped at completion of radioligand.[^42] Continuous ARPI + ADT, per protocol/physician.[^42] DOR unavailable in retrieved primary abstract/registry; not inferred from rPFS.[^3][^42]",
+      "source_ids": [
+        "durations-NCT04720157"
+      ],
+      "section": "Landmark evidence",
+      "chapter_location": "evidence.md: Landmark evidence row PSMAddition",
+      "location": "Source-specific Methods/Procedures, regulatory label Clinical Studies, or named registry Results outcome; see source records",
+      "verification": "verified-with-limitations",
+      "limitations": [
+        "Only added duration/DOR content was checked; preexisting table outcomes are outside this scoped audit.",
+        "No DOR value is inferred from PFS or time on treatment."
+      ]
+    },
+    {
+      "id": "duration-20261021-amplitude",
+      "text": "Daily niraparib/AAP until progression/toxicity; ongoing ADT; no fixed finite cap.[^41] Placebo/AAP until progression/toxicity, with ADT.[^41] Responders: DOR HR 0.55 (95% CI 0.35–0.86), nominal P=.008; arm-specific medians not supplied in main text. Measurable-disease ORR 72% vs 74%.[^4]",
+      "source_ids": [
+        "durations-AKEEGA",
+        "durations-pmid-41057655"
+      ],
+      "section": "Landmark evidence",
+      "chapter_location": "evidence.md: Landmark evidence row AMPLITUDE",
+      "location": "Source-specific Methods/Procedures, regulatory label Clinical Studies, or named registry Results outcome; see source records",
+      "verification": "verified-with-limitations",
+      "limitations": [
+        "Only added duration/DOR content was checked; preexisting table outcomes are outside this scoped audit.",
+        "No DOR value is inferred from PFS or time on treatment."
+      ]
+    },
+    {
+      "id": "duration-20261021-capitello-281",
+      "text": "Capivasertib + AAP until progression/death/withdrawal/toxicity; ongoing castration; no fixed cap.[^43] Placebo + AAP with same stopping criteria and ongoing castration.[^43] DOR unavailable in retrieved primary report/label; rPFS is not a surrogate label for response duration.[^43]",
+      "source_ids": [
+        "durations-TRUQAP"
+      ],
+      "section": "Landmark evidence",
+      "chapter_location": "evidence.md: Landmark evidence row CAPItello-281",
+      "location": "Source-specific Methods/Procedures, regulatory label Clinical Studies, or named registry Results outcome; see source records",
+      "verification": "verified-with-limitations",
+      "limitations": [
+        "Only added duration/DOR content was checked; preexisting table outcomes are outside this scoped audit.",
+        "No DOR value is inferred from PFS or time on treatment."
+      ]
+    },
+    {
+      "id": "definition-20261021",
+      "text": "Distant metastatic prostate cancer that has not developed progression in the castrate state. It includes de novo and recurrent metastatic presentations; prior ADT exposure alone does not make disease castration resistant.",
+      "source_ids": [
+        "durations-eau-definitions"
+      ],
+      "section": "Who this applies to",
+      "chapter_location": "evidence.md: Disease-state definition/reference scope",
+      "location": "EAU 2026 sections specified in source record",
+      "verification": "verified",
+      "limitations": [
+        "Risk/eligibility classifications are not interchangeable across trials."
+      ]
+    },
+    {
+      "id": "duration-counseling-20261021",
+      "text": "- Treatment duration: Six q3-week docetaxel cycles end the chemotherapy component, while ADT/ARPI is generally ongoing under protocol progression/toxicity rules. A fixed radioligand course likewise does not stop the hormonal backbone. Planned duration, observed exposure, DOR and time off treatment are distinct.[^1][^8][^10]",
+      "source_ids": [
+        "durations-pmid-35179323",
+        "durations-pmid-31329516",
+        "durations-pmid-26244877"
+      ],
+      "section": "Paired counseling",
+      "chapter_location": "dotphrase.md: Treatment duration/Duration interpretation",
+      "location": "Same trial Methods and source limitations as the evidence-page duration review",
+      "verification": "verified",
+      "limitations": [
+        "No duration-of-response estimate is used as a mandatory stopping date."
+      ]
+    },
+    {
+      "id": "handbook-final-0",
+      "text": "Record M1a nonregional nodes, M1b bone and M1c other distant sites, de novo versus metachronous presentation, and imaging modality. CHAARTED high volume is visceral metastasis or ≥4 bone metastases with ≥1 outside vertebral column/pelvis. LATITUDE high risk requires ≥2 of Gleason ≥8, ≥3 bone lesions and measurable visceral disease; volume and risk are different constructs.[^10][^7][^44]",
+      "source_ids": [
+        "durations-pmid-26244877",
+        "durations-pmid-28578607",
+        "handbook-eau-clinical"
+      ],
+      "location": "Methods/Procedures or abstract Methods for treatment schedule; Results/main-text response endpoints for DOR availability. Only newly added duration claims checked.; Methods/Procedures or abstract Methods for treatment schedule; Results/main-text response endpoints for DOR availability. Only newly added duration claims checked.; Table 4.3; §§5.3.3–5.3.4, 5.8.5, 6.3, 6.4.2–6.4.7, 6.6, 6.7.1–6.7.9, 7.4.3–7.4.5; exact setting-specific passages read from full PDF",
+      "chapter_location": "evidence.md:21",
+      "section": "Staging and risk classification",
+      "verification": "source-scope-retained",
+      "limitations": [
+        "Preserve source-specific access and prior audit scope; mixed clinical interpretation is not an independent review approval."
+      ]
+    },
+    {
+      "id": "handbook-final-1",
+      "text": "| Histology and complete staging[^44] | Review biopsy, symptoms, conventional staging and PSMA PET when actionable; document ECOG/fitness, prior local/systemic therapy and metastatic distribution.[^44] | Select systemic doublet/triplet, prostate RT or lesion-directed discussion using the correct population.[^44] |",
+      "source_ids": [
+        "handbook-eau-clinical"
+      ],
+      "location": "Table 4.3; §§5.3.3–5.3.4, 5.8.5, 6.3, 6.4.2–6.4.7, 6.6, 6.7.1–6.7.9, 7.4.3–7.4.5; exact setting-specific passages read from full PDF",
+      "chapter_location": "evidence.md:27",
+      "section": "Workup",
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "handbook-final-2",
+      "text": "| Molecular / protein testing[^44] | Germline and somatic HRR/MMR testing early; BRCA2, PTEN IHC or PSMA PET selection when considering the corresponding treatment.[^44] | A generic HRR mutation, PTEN DNA alteration or prostate risk score does not substitute for the exact label biomarker.[^44] |",
+      "source_ids": [
+        "handbook-eau-clinical"
+      ],
+      "location": "Table 4.3; §§5.3.3–5.3.4, 5.8.5, 6.3, 6.4.2–6.4.7, 6.6, 6.7.1–6.7.9, 7.4.3–7.4.5; exact setting-specific passages read from full PDF",
+      "chapter_location": "evidence.md:28",
+      "section": "Workup",
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "handbook-final-3",
+      "text": "Before ADT, assess cardiovascular/metabolic health, medications, fracture risk/DXA, sexual function and fertility priorities. Obtain PSA/testosterone, creatinine, liver tests, glucose/HbA1c and lipids; ECG before ADT, cardiology assessment for established cardiovascular disease.[^44]",
+      "source_ids": [
+        "handbook-eau-clinical"
+      ],
+      "location": "Table 4.3; §§5.3.3–5.3.4, 5.8.5, 6.3, 6.4.2–6.4.7, 6.6, 6.7.1–6.7.9, 7.4.3–7.4.5; exact setting-specific passages read from full PDF",
+      "chapter_location": "evidence.md:30",
+      "section": "Workup",
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "handbook-final-4",
+      "text": "| Germline panel; tissue/plasma NGS | Use an accredited assay with alteration/specimen coverage matched to treatment. AKEEGA mCSPC requires BRCA2, not all HRR alterations.[^45][^44] | Hereditary implications require germline interpretation; tumor/plasma testing and prognostic classifiers answer different questions.[^44] |",
+      "source_ids": [
+        "handbook-akeega",
+        "handbook-eau-clinical"
+      ],
+      "location": "§§1–2, 5.1–5.6, 7–8; BRCA2 mCSPC versus BRCA mCRPC, prednisone dose and CBC/BP/LFT schedule; Table 4.3; §§5.3.3–5.3.4, 5.8.5, 6.3, 6.4.2–6.4.7, 6.6, 6.7.1–6.7.9, 7.4.3–7.4.5; exact setting-specific passages read from full PDF",
+      "chapter_location": "evidence.md:36",
+      "section": "Commercial tests",
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "handbook-final-5",
+      "text": "| VENTANA PTEN (SP218) RxDx | Tumor IHC; label-defined PTEN deficiency for capivasertib/abiraterone/prednisone.[^46] | PTEN protein loss is not interchangeable with any PTEN DNA variant; confirm the exact authorized assay/threshold.[^46] |",
+      "source_ids": [
+        "handbook-truqap"
+      ],
+      "location": "§§1.2, 2.1–2.6, 5.1–5.3, 7–8, 14.2; PTEN-deficient prostate indication, schedule, glucose monitoring and holds",
+      "chapter_location": "evidence.md:37",
+      "section": "Commercial tests",
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "handbook-final-6",
+      "text": "| Artera mHSPC / Decipher | Artera mHSPC prognostic report and Decipher metastatic-STAMPEDE docetaxel analysis have distinct evidence.[^32][^33][^34] | Neither establishes safe ADT/ARPI holidays; Decipher docetaxel evidence is not a comparison against every contemporary ARPI doublet.[^32][^34] |",
+      "source_ids": [
+        "decipher-stampede",
+        "artera-m-product",
+        "artera-mhspc"
+      ],
+      "location": "Abstract: prespecified Decipher/docetaxel interaction in metastatic STAMPEDE samples; Five-year PCSM estimate on ADT+ARPI; clinical availability; Abstract Methods/Findings: mixed M0/M1 STAMPEDE prognostic validation",
+      "chapter_location": "evidence.md:38",
+      "section": "Commercial tests",
+      "verification": "source-scope-retained",
+      "limitations": [
+        "Preserve source-specific access and prior audit scope; mixed clinical interpretation is not an independent review approval."
+      ]
+    },
+    {
+      "id": "handbook-final-7",
+      "text": "Decipher has newer predictive evidence: the 2025 STAMPEDE transcriptomic report found a prespecified docetaxel–OS interaction (P=.039) in metastatic trial samples. The original comparison was docetaxel added to ADT; this does not directly determine whether to add docetaxel to every current ADT+ARPI doublet.[^32]",
+      "source_ids": [
+        "decipher-stampede"
+      ],
+      "location": "Abstract: prespecified Decipher/docetaxel interaction in metastatic STAMPEDE samples",
+      "chapter_location": "evidence.md:44",
+      "section": "Commercial tests",
+      "verification": "source-scope-retained",
+      "limitations": [
+        "Preserve source-specific access and prior audit scope; mixed clinical interpretation is not an independent review approval."
+      ]
+    },
+    {
+      "id": "handbook-final-8",
+      "text": "Artera's mHSPC report became commercially available in June 2026 and estimates five-year PCSM with ADT+ARPI. Its cited STAMPEDE evidence is prognostic. It does not validate a treatment holiday or identify a group safely treated without effective systemic therapy. A separate 2026 CHAI study is not the same commercial assay; its exploratory doublet/triplet analysis used nonrandomized docetaxel allocation.[^33][^34][^35]",
+      "source_ids": [
+        "artera-m-product",
+        "artera-mhspc",
+        "durations-pmid-42418739"
+      ],
+      "location": "Five-year PCSM estimate on ADT+ARPI; clinical availability; Abstract Methods/Findings: mixed M0/M1 STAMPEDE prognostic validation; Methods/Procedures or abstract Methods for treatment schedule; Results/main-text response endpoints for DOR availability. Only newly added duration claims checked.",
+      "chapter_location": "evidence.md:46",
+      "section": "Commercial tests",
+      "verification": "source-scope-retained",
+      "limitations": [
+        "Preserve source-specific access and prior audit scope; mixed clinical interpretation is not an independent review approval."
+      ]
+    },
+    {
+      "id": "handbook-final-10",
+      "text": "| Enzalutamide[^48] | FDA CRPC and mCSPC; high-risk M0 BCR is a separate labeled setting.[^48] | 160 mg PO daily, with or without food. Continue GnRH therapy/prior orchiectomy in CRPC/mCSPC. Avoid strong CYP2C8 inhibitors (if unavoidable, 80 mg/day); strong CYP3A4 inducers and clinically critical CYP3A4/2C9/2C19 substrates need interaction review.[^48] | Until progression/unacceptable toxicity; BCR alone has the 36-week suspension option. No hepatic dose adjustment; severe renal impairment <30 mL/min not studied.[^48] |",
+      "source_ids": [
+        "handbook-xtandi"
+      ],
+      "location": "§§1–2, 5, 7–8; CRPC/mCSPC/BCR dose, interactions, organ function and safety",
+      "chapter_location": "evidence.md:79",
+      "section": "Approved drugs and regimens",
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "handbook-final-11",
+      "text": "| Apalutamide[^49] | FDA nmCRPC or mCSPC with ongoing ADT/prior orchiectomy.[^49] | 240 mg PO daily with/without food; severe hepatic impairment Child-Pugh C: 120 mg daily. Strong CYP3A4/CYP2C19 induction can reduce important concomitant-drug exposure.[^49] | Until progression/toxicity; no routine treatment holiday. Severe renal impairment/ESRD pharmacokinetics not established.[^49] |",
+      "source_ids": [
+        "handbook-erleada"
+      ],
+      "location": "§§1–2, 5, 7–8; 2026 severe-hepatic dose, rash/ILD/seizure holds",
+      "chapter_location": "evidence.md:80",
+      "section": "Approved drugs and regimens",
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "handbook-final-12",
+      "text": "| Darolutamide[^50] | FDA nmCRPC and mCSPC, with or without docetaxel; ongoing ADT/prior orchiectomy.[^50] | 600 mg PO twice daily with food. eGFR 15–29 (not dialysis) or Child-Pugh B: 300 mg twice daily. Avoid combined P-gp/strong or moderate CYP3A inducers; review BCRP/OATP substrates, including statins.[^50] | Until progression/toxicity. In the docetaxel triplet, start the first of six docetaxel cycles within 6 weeks; darolutamide can continue if docetaxel stops. ESRD/Child-Pugh C not established.[^50] |",
+      "source_ids": [
+        "handbook-nubeqa"
+      ],
+      "location": "§§1–2, 5, 7–8; nmCRPC/mCSPC with or without docetaxel, organ adjustments/interactions",
+      "chapter_location": "evidence.md:81",
+      "section": "Approved drugs and regimens",
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "handbook-final-13",
+      "text": "| Abiraterone + prednisone[^51] | FDA mCRPC or metastatic high-risk CSPC; selected nonmetastatic use below is off-label.[^51] | Abiraterone 1,000 mg PO daily fasting (no food 2 hours before/1 hour after) + prednisone 5 mg daily; continue ADT. Avoid strong CYP3A4 inducers and review CYP2D6-sensitive medicines.[^51] | Until progression/toxicity in metastatic use. Child-Pugh B: 250 mg/day with intensified LFT checks; do not use Child-Pugh C. No renal dose adjustment.[^51] |",
+      "source_ids": [
+        "handbook-zytiga"
+      ],
+      "location": "§§1–2, 5.1–5.4, 7–8; indication-specific prednisone, fasting, liver modifications and monitoring",
+      "chapter_location": "evidence.md:82",
+      "section": "Approved drugs and regimens",
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "handbook-final-14",
+      "text": "| Docetaxel-containing intensification | Fit mCSPC patients; darolutamide + docetaxel is a labeled combination. TAXOTERE’s own prostate indication is mCRPC; ADT/docetaxel and abiraterone triplet use follow trials/guidelines.[^1][^2][^52][^50] | Docetaxel 75 mg/m² IV every 3 weeks ×6 with ongoing ADT and the selected ARPI; premedication and CBC/LFT restrictions below.[^1][^2][^52] | 6 docetaxel cycles; ADT/ARPI continue to progression/toxicity. Distinguish fixed chemotherapy from indefinite endocrine components.[^1][^50] |",
+      "source_ids": [
+        "durations-pmid-35179323",
+        "durations-pmid-35405085",
+        "handbook-docetaxel",
+        "handbook-nubeqa"
+      ],
+      "location": "Methods/Procedures or abstract Methods for treatment schedule; Results/main-text response endpoints for DOR availability. Only newly added duration claims checked.; Methods/Procedures or abstract Methods for treatment schedule; Results/main-text response endpoints for DOR availability. Only newly added duration claims checked.; §§1.3, 2.3, 2.6–2.7, 5.1–5.5, 7; CRPC dose, premedication, liver/count restrictions; §§1–2, 5, 7–8; nmCRPC/mCSPC with or without docetaxel, organ adjustments/interactions",
+      "chapter_location": "evidence.md:83",
+      "section": "Approved drugs and regimens",
+      "verification": "source-scope-retained",
+      "limitations": [
+        "Preserve source-specific access and prior audit scope; mixed clinical interpretation is not an independent review approval."
+      ]
+    },
+    {
+      "id": "handbook-final-15",
+      "text": "| Niraparib/abiraterone (AKEEGA) + prednisone | FDA deleterious/suspected deleterious BRCA2-mutated mCSPC, selected by FDA-approved test; continue ADT.[^45] | 200 mg niraparib/1,000 mg abiraterone PO daily fasting + prednisone 5 mg daily.[^45] | Until progression/toxicity. Do not extrapolate to every HRR alteration. Avoid moderate/severe hepatic impairment; severe renal impairment data limited.[^45] |",
+      "source_ids": [
+        "handbook-akeega"
+      ],
+      "location": "§§1–2, 5.1–5.6, 7–8; BRCA2 mCSPC versus BRCA mCRPC, prednisone dose and CBC/BP/LFT schedule",
+      "chapter_location": "evidence.md:84",
+      "section": "Approved drugs and regimens",
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "handbook-final-16",
+      "text": "| Capivasertib + abiraterone/prednisone | FDA PTEN-deficient mAPMN/S prostate cancer using authorized tumor test; continue ADT.[^46] | Capivasertib 400 mg PO twice daily, 4 days on/3 off; abiraterone 1,000 mg PO daily fasting + prednisone 5 mg daily.[^46] | Until progression/toxicity. Avoid strong/moderate CYP3A inducers; strong/moderate inhibitors require label-directed reduction. Severe renal/hepatic impairment not studied.[^46] |",
+      "source_ids": [
+        "handbook-truqap"
+      ],
+      "location": "§§1.2, 2.1–2.6, 5.1–5.3, 7–8, 14.2; PTEN-deficient prostate indication, schedule, glucose monitoring and holds",
+      "chapter_location": "evidence.md:85",
+      "section": "Approved drugs and regimens",
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "handbook-final-17",
+      "text": "| Lutetium-177 vipivotide tetraxetan + ARPI | FDA PSMA-positive mAPMN/S disease selected with an approved PSMA PET product; continue ADT.[^53] | 7.4 GBq (200 mCi) IV every 6 weeks plus ARPI at its indicated dose.[^53] | 6 doses maximum or earlier progression/toxicity; ADT/ARPI are not capped at six radioligand doses. Evaluate marrow/renal reserve and radiation-safety suitability.[^53] |",
+      "source_ids": [
+        "handbook-pluvicto"
+      ],
+      "location": "§§1–2, 5, 8, 17; 2026 mAPMN/S and mAPMR indications, PSMA selection, six doses and marrow/renal holds",
+      "chapter_location": "evidence.md:86",
+      "section": "Approved drugs and regimens",
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "handbook-final-18",
+      "text": "| Leuprolide depot — injectable ADT | FDA advanced-prostate indication; select the formulation and disease-specific ADT course.[^54][^44] | LUPRON DEPOT 22.5 mg IM every 12 weeks (one specified formulation); other depot strengths have different intervals and are not interchangeable by splitting doses.[^54] | Finite duration with local RT when selected; continuous castration in metastatic/CRPC care. Initial agonist flare can worsen pain, urinary obstruction or spinal disease; consider an antagonist when rapid suppression is needed and monitor closely.[^54][^44] |",
+      "source_ids": [
+        "handbook-lupron",
+        "handbook-eau-clinical"
+      ],
+      "location": "§§1, 2.2, 5.1–5.4; advanced prostate indication, 22.5-mg IM 12-week formulation, flare and metabolic/QT precautions; Table 4.3; §§5.3.3–5.3.4, 5.8.5, 6.3, 6.4.2–6.4.7, 6.6, 6.7.1–6.7.9, 7.4.3–7.4.5; exact setting-specific passages read from full PDF",
+      "chapter_location": "evidence.md:87",
+      "section": "Approved drugs and regimens",
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "handbook-final-19",
+      "text": "| Degarelix — injectable ADT | FDA advanced-prostate indication; GnRH antagonist option when ADT is indicated.[^55] | 240 mg SC as two 120-mg abdominal injections initially, then 80 mg SC every 28 days, beginning day 28.[^55] | Follow the selected disease-state duration. Injection-site reactions and QT risk need counseling; caution if CrCl <50 mL/min. In hepatic impairment, monitor testosterone monthly until castration, then consider every other month.[^55] |",
+      "source_ids": [
+        "handbook-firmagon"
+      ],
+      "location": "§§1–2, 5, 8.6–8.7; 240-mg loading/80-mg maintenance SC, QT and renal/hepatic cautions",
+      "chapter_location": "evidence.md:88",
+      "section": "Approved drugs and regimens",
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "handbook-final-20",
+      "text": "| ADT[^44] | PSA/testosterone, creatinine, liver/metabolic tests every 3–6 months; baseline glucose/HbA1c, lipids, ECG and DXA. Review cardiovascular disease, falls, mood, fatigue and sexual function. DXA at least every 2 years if no bone-protective drug.[^44] | Explain hot flushes, sexual dysfunction, bone/muscle loss and delayed testosterone recovery after finite therapy. Correct electrolytes; consider ECG/electrolyte monitoring with QT risk. New weakness, sensory loss or urinary retention requires urgent assessment; do not wait for PSA review.[^44][^47] |",
+      "source_ids": [
+        "handbook-eau-clinical",
+        "handbook-orgovyx"
+      ],
+      "location": "Table 4.3; §§5.3.3–5.3.4, 5.8.5, 6.3, 6.4.2–6.4.7, 6.6, 6.7.1–6.7.9, 7.4.3–7.4.5; exact setting-specific passages read from full PDF; §§1–2, 5, 7, 12.3; oral ADT dosing, interruption, interactions and QT monitoring",
+      "chapter_location": "evidence.md:94",
+      "section": "Counseling, toxicity, and monitoring",
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "handbook-final-21",
+      "text": "| Enzalutamide[^48] | Assess BP/CV risk, fatigue/cognition, falls/fractures and seizure risks at visits; review concomitant medicines. No label-mandated fixed CBC schedule.[^48] | Grade ≥3/intolerable toxicity: hold ≥1 week or until ≤grade 2, then same dose or 120/80 mg. Permanently stop for seizure; stop for PRES or grade 3–4 ischemic heart disease. Report seizure, acute confusion/visual change, chest pain or swallowing difficulty promptly.[^48] |",
+      "source_ids": [
+        "handbook-xtandi"
+      ],
+      "location": "§§1–2, 5, 7–8; CRPC/mCSPC/BCR dose, interactions, organ function and safety",
+      "chapter_location": "evidence.md:100",
+      "section": "Counseling, toxicity, and monitoring",
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "handbook-final-22",
+      "text": "| Apalutamide[^49] | Assess rash, falls/fractures, cardiovascular symptoms and thyroid dysfunction. Review interacting medicines and monitor thyroid replacement requirements.[^49] | Hold grade 3–4/intolerable toxicity; resume after ≤grade 1/baseline at same dose or 180/120 mg. Permanently stop for seizure, confirmed SCAR/grade 4 skin reaction or severe/unexplained ILD. Fever with blistering/mucosal rash or new dyspnea needs immediate assessment.[^49] |",
+      "source_ids": [
+        "handbook-erleada"
+      ],
+      "location": "§§1–2, 5, 7–8; 2026 severe-hepatic dose, rash/ILD/seizure holds",
+      "chapter_location": "evidence.md:101",
+      "section": "Counseling, toxicity, and monitoring",
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "handbook-final-23",
+      "text": "| Darolutamide[^50] | Assess ischemic symptoms, fatigue, falls and interacting medicines; evaluate renal/hepatic function before choosing dose.[^50] | Grade ≥3/intolerable toxicity: hold or reduce to 300 mg twice daily until improvement; return to 600 mg twice daily at baseline. Do not reduce below 300 mg twice daily. Discontinue for grade 3–4 ischemic heart disease; consider discontinuation with seizure.[^50] |",
+      "source_ids": [
+        "handbook-nubeqa"
+      ],
+      "location": "§§1–2, 5, 7–8; nmCRPC/mCSPC with or without docetaxel, organ adjustments/interactions",
+      "chapter_location": "evidence.md:102",
+      "section": "Counseling, toxicity, and monitoring",
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "handbook-final-24",
+      "text": "| Abiraterone/prednisone[^51] | BP, potassium and edema at least monthly; AST/ALT/bilirubin baseline, every 2 weeks for 3 months, then monthly. Correct hypokalemia/control hypertension first; monitor glucose in diabetes.[^51] | Hold abiraterone for AST/ALT >5×ULN or bilirubin >3×ULN; restart per label at 750 mg, then 500 mg after recovery if needed. Permanently stop for concurrent ALT >3×ULN + bilirubin >2×ULN without another cause. Counsel on edema/palpitations, jaundice and adrenal risk if prednisone is interrupted.[^51] |",
+      "source_ids": [
+        "handbook-zytiga"
+      ],
+      "location": "§§1–2, 5.1–5.4, 7–8; indication-specific prednisone, fasting, liver modifications and monitoring",
+      "chapter_location": "evidence.md:103",
+      "section": "Counseling, toxicity, and monitoring",
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "handbook-final-25",
+      "text": "| Docetaxel[^52] | CBC and bilirubin/AST/ALT/ALP before cycles; assess neuropathy, fluid retention and infection. Avoid if bilirubin >ULN or AST/ALT >1.5×ULN with ALP >2.5×ULN; do not administer with ANC <1,500/mm³.[^52] | Dexamethasone premedication required; CRPC with prednisone uses 8 mg PO at 12, 3 and 1 hour before infusion. Other regimens use the label 3-day schedule. Febrile/prolonged severe neutropenia or significant toxicity may require reduction 75→60 mg/m²; severe neuropathy warrants discontinuation. Fever, dyspnea or infusion reaction requires prompt action.[^52] |",
+      "source_ids": [
+        "handbook-docetaxel"
+      ],
+      "location": "§§1.3, 2.3, 2.6–2.7, 5.1–5.5, 7; CRPC dose, premedication, liver/count restrictions",
+      "chapter_location": "evidence.md:104",
+      "section": "Counseling, toxicity, and monitoring",
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "handbook-final-27",
+      "text": "| PLUVICTO[^53] | CBC and kidney function before and during treatment; encourage hydration/frequent urination and give individualized radiation-safety instructions. Assess dry mouth and cumulative marrow injury.[^53] | Grade 2 cytopenia: hold to ≤grade 1/baseline; grade ≥3: recover then reduce once to 5.9 GBq. Hold confirmed CrCl <30; stop grade ≥3 renal toxicity or recurrent toxicity needing another reduction. Report bleeding, fever or reduced urine output.[^53] |",
+      "source_ids": [
+        "handbook-pluvicto"
+      ],
+      "location": "§§1–2, 5, 8, 17; 2026 mAPMN/S and mAPMR indications, PSMA selection, six doses and marrow/renal holds",
+      "chapter_location": "evidence.md:106",
+      "section": "Counseling, toxicity, and monitoring",
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "handbook-final-28",
+      "text": "| Capivasertib[^46] | Baseline fasting glucose/HbA1c; fasting glucose day 3/4 of weeks 1,2,4,6,8 then monthly; HbA1c every 3 months. Add abiraterone monitoring above.[^46] | Hold for fasting glucose 161–250 mg/dL until ≤160; higher levels require stronger reduction/stop rules. Suspected ketoacidosis: hold immediately; confirmed: permanently stop. Hold grade 2 diarrhea/rash; severe/recurrent events follow label table. Give early diarrhea/rash reporting instructions.[^46] |",
+      "source_ids": [
+        "handbook-truqap"
+      ],
+      "location": "§§1.2, 2.1–2.6, 5.1–5.3, 7–8, 14.2; PTEN-deficient prostate indication, schedule, glucose monitoring and holds",
+      "chapter_location": "evidence.md:107",
+      "section": "Counseling, toxicity, and monitoring",
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "handbook-final-29",
+      "text": "| SWOG 9346 | Erectile function and mental health favored intermittent treatment at 3 months. Table 2 also shows an erectile-function difference at 9 months; neither difference was significant at 15 months. Grade 3–4 treatment-related events: 30.4% intermittent vs 32.7% continuous, P=0.53[^16][^17]. | Selected symptoms may improve versus continuous therapy; a reduction in severe toxicity was not established[^16]. |",
+      "source_ids": [
+        "durations-pmid-23550669",
+        "legacy-17"
+      ],
+      "location": "Methods/Procedures or abstract Methods for treatment schedule; Results/main-text response endpoints for DOR availability. Only newly added duration claims checked.; Original chapter source record",
+      "chapter_location": "evidence.md:114",
+      "section": "Counseling, toxicity, and monitoring",
+      "verification": "source-scope-retained",
+      "limitations": [
+        "Preserve source-specific access and prior audit scope; mixed clinical interpretation is not an independent review approval."
+      ]
+    },
+    {
+      "id": "handbook-final-30",
+      "text": "| A-DREAM | 41% reached the combined treatment-free/testosterone-recovery endpoint; comparative quality-of-life benefit is not established by the available results[^20][^21]. | Recovery is not guaranteed; discuss benefit alongside unresolved long-term cancer-control risk[^20][^21]. |",
+      "source_ids": [
+        "legacy-20",
+        "durations-adream-registry"
+      ],
+      "location": "Original chapter source record; Eligibility 540–750 days ADT and ≥360 days ARPI; arms/restart criteria",
+      "chapter_location": "evidence.md:115",
+      "section": "Counseling, toxicity, and monitoring",
+      "verification": "source-scope-retained",
+      "limitations": [
+        "Preserve source-specific access and prior audit scope; mixed clinical interpretation is not an independent review approval."
+      ]
+    },
+    {
+      "id": "handbook-final-31",
+      "text": "| ADT plus ARPI | Use the regimen-specific label and pivotal source; cross-trial safety comparisons are not valid[^5][^6][^7][^8][^9]. | Review fatigue, falls, hypertension, hepatic/cardiac effects, and sexual/bone/metabolic effects; promptly report severe symptoms[^13]. |",
+      "source_ids": [
+        "durations-pmid-39279580",
+        "durations-pmid-31150574",
+        "durations-pmid-28578607",
+        "durations-pmid-31329516",
+        "durations-pmid-31157964",
+        "legacy-13"
+      ],
+      "location": "Methods/Procedures or abstract Methods for treatment schedule; Results/main-text response endpoints for DOR availability. Only newly added duration claims checked.; Methods/Procedures or abstract Methods for treatment schedule; Results/main-text response endpoints for DOR availability. Only newly added duration claims checked.; Methods/Procedures or abstract Methods for treatment schedule; Results/main-text response endpoints for DOR availability. Only newly added duration claims checked.; Methods/Procedures or abstract Methods for treatment schedule; Results/main-text response endpoints for DOR availability. Only newly added duration claims checked.; Methods/Procedures or abstract Methods for treatment schedule; Results/main-text response endpoints for DOR availability. Only newly added duration claims checked.; Original chapter source record",
+      "chapter_location": "evidence.md:119",
+      "section": "Counseling, toxicity, and monitoring",
+      "verification": "source-scope-retained",
+      "limitations": [
+        "Preserve source-specific access and prior audit scope; mixed clinical interpretation is not an independent review approval."
+      ]
+    },
+    {
+      "id": "handbook-final-32",
+      "text": "| ADT plus ARPI plus docetaxel | ARASENS grade 3–4 AEs 66.1% vs 63.5%; PEACE-1 docetaxel population grade ≥3 AEs 63% vs 52%[^1][^2]. | Urgent contact for fever/infection, progressive neuropathy, dehydration, or severe fatigue[^1][^2]. |",
+      "source_ids": [
+        "durations-pmid-35179323",
+        "durations-pmid-35405085"
+      ],
+      "location": "Methods/Procedures or abstract Methods for treatment schedule; Results/main-text response endpoints for DOR availability. Only newly added duration claims checked.; Methods/Procedures or abstract Methods for treatment schedule; Results/main-text response endpoints for DOR availability. Only newly added duration claims checked.",
+      "chapter_location": "evidence.md:120",
+      "section": "Counseling, toxicity, and monitoring",
+      "verification": "source-scope-retained",
+      "limitations": [
+        "Preserve source-specific access and prior audit scope; mixed clinical interpretation is not an independent review approval."
+      ]
+    },
+    {
+      "id": "handbook-final-33",
+      "text": "| 177Lu-PSMA-617 plus ADT/ARPI | PSMAddition grade ≥3 AEs 51% vs 43%; dry mouth 46% vs 4%[^3]. | Review xerostomia, cytopenic symptoms, nausea, and marrow/renal monitoring[^3]. |",
+      "source_ids": [
+        "legacy-3"
+      ],
+      "location": "Original chapter source record",
+      "chapter_location": "evidence.md:121",
+      "section": "Counseling, toxicity, and monitoring",
+      "verification": "source-scope-retained",
+      "limitations": [
+        "Preserve source-specific access and prior audit scope; mixed clinical interpretation is not an independent review approval."
+      ]
+    },
+    {
+      "id": "handbook-final-34",
+      "text": "| Niraparib plus abiraterone/prednisone plus ADT | AMPLITUDE grade 3–4 AEs 75% vs 59%; grade 3–4 anemia 29%[^4]. | Monitor counts and blood pressure; urgently assess dyspnea, chest symptoms, bleeding, or marked fatigue[^4]. |",
+      "source_ids": [
+        "durations-pmid-41057655"
+      ],
+      "location": "Methods/Procedures or abstract Methods for treatment schedule; Results/main-text response endpoints for DOR availability. Only newly added duration claims checked.",
+      "chapter_location": "evidence.md:122",
+      "section": "Counseling, toxicity, and monitoring",
+      "verification": "source-scope-retained",
+      "limitations": [
+        "Preserve source-specific access and prior audit scope; mixed clinical interpretation is not an independent review approval."
+      ]
+    },
+    {
+      "id": "handbook-final-36",
+      "text": "| Darolutamide plus ADT | ARANOTE: hypertension 8.5%, grade 3–4 4.3%; ALT increase 9.0%, grade 3–4 2.0%[^5]. | Monitor blood pressure and liver tests; sustained hypertension symptoms or jaundice needs prompt contact[^5]. |",
+      "source_ids": [
+        "durations-pmid-39279580"
+      ],
+      "location": "Methods/Procedures or abstract Methods for treatment schedule; Results/main-text response endpoints for DOR availability. Only newly added duration claims checked.",
+      "chapter_location": "evidence.md:129",
+      "section": "Counseling, toxicity, and monitoring",
+      "verification": "source-scope-retained",
+      "limitations": [
+        "Preserve source-specific access and prior audit scope; mixed clinical interpretation is not an independent review approval."
+      ]
+    },
+    {
+      "id": "handbook-final-38",
+      "text": "| Apalutamide plus ADT | TITAN: rash 27.1% vs 8.5%, grade ≥3 treatment-related rash 6.3%; hypothyroidism 6.5% vs 1.1%; ischemic heart disease 4.4% vs 1.5%[^6]. | Monitor skin, thyroid symptoms, blood pressure, and cardiovascular symptoms; a spreading/blistering rash, cold intolerance, palpitations, or chest symptoms needs prompt contact[^6]. |",
+      "source_ids": [
+        "durations-pmid-31150574"
+      ],
+      "location": "Methods/Procedures or abstract Methods for treatment schedule; Results/main-text response endpoints for DOR availability. Only newly added duration claims checked.",
+      "chapter_location": "evidence.md:131",
+      "section": "Counseling, toxicity, and monitoring",
+      "verification": "source-scope-retained",
+      "limitations": [
+        "Preserve source-specific access and prior audit scope; mixed clinical interpretation is not an independent review approval."
+      ]
+    },
+    {
+      "id": "handbook-final-39",
+      "text": "| Abiraterone/prednisone plus ADT | LATITUDE: hypertension 37%, grade 3–4 20%; hypokalemia 20%, grade 3–4 10%; ALT increase 16%, grade 3–4 5.5%[^7]. | Monitor blood pressure, potassium, liver tests, fluid retention, and corticosteroid effects; severe headache, chest symptoms, weakness, jaundice, or edema needs prompt contact[^7]. |",
+      "source_ids": [
+        "durations-pmid-28578607"
+      ],
+      "location": "Methods/Procedures or abstract Methods for treatment schedule; Results/main-text response endpoints for DOR availability. Only newly added duration claims checked.",
+      "chapter_location": "evidence.md:132",
+      "section": "Counseling, toxicity, and monitoring",
+      "verification": "source-scope-retained",
+      "limitations": [
+        "Preserve source-specific access and prior audit scope; mixed clinical interpretation is not an independent review approval."
+      ]
+    },
+    {
+      "id": "handbook-final-40",
+      "text": "| ARPI plus docetaxel plus ADT | ARASENS: grade 3–4 neutropenia 33.7% vs 34.2%, febrile neutropenia 7.8% vs 7.4%, and hypertension 6.4% vs 3.2%. PEACE-1 docetaxel population grade ≥3 AEs 63% vs 52%[^1][^2]. | Check CBC and assess infection, sensory symptoms, diarrhea/dehydration, and fatigue; fever or infection symptoms needs urgent assessment[^1][^2]. |",
+      "source_ids": [
+        "durations-pmid-35179323",
+        "durations-pmid-35405085"
+      ],
+      "location": "Methods/Procedures or abstract Methods for treatment schedule; Results/main-text response endpoints for DOR availability. Only newly added duration claims checked.; Methods/Procedures or abstract Methods for treatment schedule; Results/main-text response endpoints for DOR availability. Only newly added duration claims checked.",
+      "chapter_location": "evidence.md:133",
+      "section": "Counseling, toxicity, and monitoring",
+      "verification": "source-scope-retained",
+      "limitations": [
+        "Preserve source-specific access and prior audit scope; mixed clinical interpretation is not an independent review approval."
+      ]
+    },
+    {
+      "id": "handbook-final-41",
+      "text": "| ADT plus 177Lu-PSMA-617 plus ARPI | PSMAddition: dry mouth 46% vs 4%; cytopenias 44% vs 20%, grade ≥3 14% vs 5%; overall grade ≥3 AEs 51% vs 43%[^3]. | Monitor CBC, renal function, xerostomia, nausea, and marrow reserve; bleeding, fever, reduced urine output, or worsening fatigue needs prompt assessment[^3]. |",
+      "source_ids": [
+        "legacy-3"
+      ],
+      "location": "Original chapter source record",
+      "chapter_location": "evidence.md:134",
+      "section": "Counseling, toxicity, and monitoring",
+      "verification": "source-scope-retained",
+      "limitations": [
+        "Preserve source-specific access and prior audit scope; mixed clinical interpretation is not an independent review approval."
+      ]
+    },
+    {
+      "id": "handbook-final-42",
+      "text": "| ADT plus niraparib/abiraterone/prednisone | AMPLITUDE: anemia 51.6%, grade ≥3 29.1%; hypertension 43.8%, grade ≥3 26.5%; transfusion 25.1%[^4]. | Monitor CBC, blood pressure, potassium, and liver tests; dyspnea, chest symptoms, bleeding, or marked fatigue should prompt urgent contact[^4]. |",
+      "source_ids": [
+        "durations-pmid-41057655"
+      ],
+      "location": "Methods/Procedures or abstract Methods for treatment schedule; Results/main-text response endpoints for DOR availability. Only newly added duration claims checked.",
+      "chapter_location": "evidence.md:135",
+      "section": "Counseling, toxicity, and monitoring",
+      "verification": "source-scope-retained",
+      "limitations": [
+        "Preserve source-specific access and prior audit scope; mixed clinical interpretation is not an independent review approval."
+      ]
+    },
+    {
+      "id": "handbook-final-43",
+      "text": "| ADT plus capivasertib/abiraterone/prednisone | CAPItello-281: diarrhea 51.9%, grade ≥3 6.2%; hyperglycemia 38.0%, grade ≥3 10.3%; rash 35.4%, grade ≥3 12.3%[^12]. | Monitor glucose, diarrhea, rash, blood pressure, potassium, and liver tests; persistent diarrhea, symptomatic hyperglycemia, extensive rash, or dehydration needs prompt contact[^12]. |",
+      "source_ids": [
+        "legacy-12"
+      ],
+      "location": "Original chapter source record",
+      "chapter_location": "evidence.md:136",
+      "section": "Counseling, toxicity, and monitoring",
+      "verification": "source-scope-retained",
+      "limitations": [
+        "Preserve source-specific access and prior audit scope; mixed clinical interpretation is not an independent review approval."
+      ]
+    },
+    {
+      "id": "handbook-paired-monitoring",
+      "text": "- Selected safety calendar: Abiraterone BP/potassium/fluid review at least monthly and liver tests every 2 weeks for 3 months then monthly.[^51] AKEEGA CBC weekly in month 1, every 2 weeks in months 2–3, monthly through year 1, then every other month; BP/potassium/fluid review weekly for 2 months then monthly.[^45] Capivasertib fasting glucose on day 3/4 of weeks 1, 2, 4, 6 and 8 then monthly; HbA1c every 3 months. Report thirst/polyuria, vomiting, diarrhea or rash promptly.[^46] Docetaxel requires CBC/liver tests before cycles and dexamethasone premedication; Pluvicto requires counts/renal monitoring and radiation-safety counseling.[^52][^53] Component hold instructions and next laboratory dates: ***.",
+      "source_ids": [
+        "handbook-zytiga",
+        "handbook-akeega",
+        "handbook-truqap",
+        "handbook-docetaxel",
+        "handbook-pluvicto"
+      ],
+      "location": "§§1–2, 5.1–5.4, 7–8; indication-specific prednisone, fasting, liver modifications and monitoring; §§1–2, 5.1–5.6, 7–8; BRCA2 mCSPC versus BRCA mCRPC, prednisone dose and CBC/BP/LFT schedule; §§1.2, 2.1–2.6, 5.1–5.3, 7–8, 14.2; PTEN-deficient prostate indication, schedule, glucose monitoring and holds; §§1.3, 2.3, 2.6–2.7, 5.1–5.5, 7; CRPC dose, premedication, liver/count restrictions; §§1–2, 5, 8, 17; 2026 mAPMN/S and mAPMR indications, PSMA selection, six doses and marrow/renal holds",
+      "chapter_location": "dotphrase.md: Selected safety calendar",
+      "verification": "verified",
+      "limitations": [
+        "Summary; full component modification tables remain in chapter label references."
+      ]
+    },
+    {
+      "id": "reviewer-fix-1-0-0",
+      "text": "| AKEEGA[^45] | CBC weekly month 1, every 2 weeks months 2–3, monthly through year 1, then every other month; BP/K/fluid status at least weekly first 2 months, then monthly; LFTs baseline/every 2 weeks ×3 months, then monthly.[^45] | Hold for Hb <8 g/dL, platelets <100,000 or ANC <1,000 /µL; label restart thresholds/reductions differ by cell line. Persistent cytopenia >28 days requires discontinuation/hematology workup; stop confirmed MDS/AML. Report infection, bleeding, dyspnea, edema or jaundice; do not independently stop prednisone.[^45] |",
+      "source_ids": [
+        "handbook-akeega",
+        "handbook-akeega",
+        "handbook-akeega"
+      ],
+      "location": "§§1–2, 5.1–5.6, 7–8; BRCA2 mCSPC versus BRCA mCRPC, prednisone dose and CBC/BP/LFT schedule; §§1–2, 5.1–5.6, 7–8; BRCA2 mCSPC versus BRCA mCRPC, prednisone dose and CBC/BP/LFT schedule; §§1–2, 5.1–5.6, 7–8; BRCA2 mCSPC versus BRCA mCRPC, prednisone dose and CBC/BP/LFT schedule",
+      "chapter_location": "evidence.md",
+      "verification": "reviewed-source-supported",
+      "limitations": [
+        "Independent review revision; source-specific access boundaries retained."
+      ]
+    },
+    {
+      "id": "reviewer-fix-1-0-1",
+      "text": "| Enzalutamide plus ADT | ENZAMET: grade 3–4 fatigue 6% vs 1%, hypertension 10% vs 6%, and grade 1–3 memory impairment 13% vs 4%[^9]. | Monitor fatigue, blood pressure, falls/cognition, and seizure-like symptoms; a fall, new confusion, loss of consciousness, or chest symptoms needs prompt contact[^9]. |",
+      "source_ids": [
+        "durations-pmid-31157964",
+        "durations-pmid-31157964"
+      ],
+      "location": "Methods/Procedures or abstract Methods for treatment schedule; Results/main-text response endpoints for DOR availability. Only newly added duration claims checked.; Methods/Procedures or abstract Methods for treatment schedule; Results/main-text response endpoints for DOR availability. Only newly added duration claims checked.",
+      "chapter_location": "evidence.md",
+      "verification": "reviewed-source-supported",
+      "limitations": [
+        "Independent review revision; source-specific access boundaries retained."
+      ]
+    },
+    {
+      "id": "reviewer-fix-2-0-0",
+      "text": "| On ADT plus ARPI or triplet[^13] | EAU follow-up at least every 3–6 months, with PSA/testosterone and label-specific safety checks; use more frequent review as required by the selected drug/cycle.[^44] | Regular imaging even with stable PSA; optimal interval is uncertain. Set cadence by burden, symptoms and treatment; investigate suspected progression promptly.[^44] | Continue systemic therapy until radiographic or clinical progression or unacceptable toxicity; hold individual agents for toxicity rather than stopping ADT. Fixed-cycle components (docetaxel ×6, 177Lu-PSMA-617 up to 6 doses) complete per protocol then continue the remaining backbone[^1][^3][^13]. | Castration-resistant progression on conventional or PSMA imaging → mCRPC pathway with full prior-exposure documentation[^13]. |",
+      "source_ids": [
+        "legacy-13",
+        "handbook-eau-clinical",
+        "handbook-eau-clinical",
+        "durations-pmid-35179323",
+        "legacy-3",
+        "legacy-13",
+        "legacy-13"
+      ],
+      "location": "Original chapter source record; EAU2026 §§7.4.5–7.4.6: M1 follow-up at least every3–6months and regular imaging; optimal imaging interval unclear. Full PDF official EAU 2026 PDF text extraction, §§7.4.5–7.4.6 (printed pages retained in cited location); other clinical sections retained in prior audit.; EAU2026 §§7.4.5–7.4.6: M1 follow-up at least every3–6months and regular imaging; optimal imaging interval unclear. Full PDF official EAU 2026 PDF text extraction, §§7.4.5–7.4.6 (printed pages retained in cited location); other clinical sections retained in prior audit.; Methods/Procedures or abstract Methods for treatment schedule; Results/main-text response endpoints for DOR availability. Only newly added duration claims checked.; Original chapter source record; Original chapter source record; Original chapter source record",
+      "chapter_location": "evidence.md",
+      "verification": "reviewed-source-supported",
+      "limitations": [
+        "Independent review revision; source-specific access boundaries retained."
+      ]
+    },
+    {
+      "id": "reviewer-fix-2-0-1",
+      "text": "| After completing fixed-cycle intensification[^13] | Continue the EAU 3–6-month clinical framework plus treatment-specific marrow/renal monitoring after radioligand or taxane exposure.[^44][^53] | Continue regular risk-adapted imaging; stable PSA alone does not justify omitting imaging.[^44] | Do not stop ADT at progression to CRPC[^13]. | See Therapy sequencing for biomarker-directed and next-line options[^4][^12][^13]. |",
+      "source_ids": [
+        "legacy-13",
+        "handbook-eau-clinical",
+        "handbook-pluvicto",
+        "handbook-eau-clinical",
+        "legacy-13",
+        "durations-pmid-41057655",
+        "legacy-12",
+        "legacy-13"
+      ],
+      "location": "Original chapter source record; EAU2026 §§7.4.5–7.4.6: M1 follow-up at least every3–6months and regular imaging; optimal imaging interval unclear. Full PDF official EAU 2026 PDF text extraction, §§7.4.5–7.4.6 (printed pages retained in cited location); other clinical sections retained in prior audit.; §§1.2, 2.1–2.6, 5.1–5.3, 7–8, 14.2; PTEN-deficient prostate indication, schedule, glucose monitoring and holds; EAU2026 §§7.4.5–7.4.6: M1 follow-up at least every3–6months and regular imaging; optimal imaging interval unclear. Full PDF official EAU 2026 PDF text extraction, §§7.4.5–7.4.6 (printed pages retained in cited location); other clinical sections retained in prior audit.; Original chapter source record; Methods/Procedures or abstract Methods for treatment schedule; Results/main-text response endpoints for DOR availability. Only newly added duration claims checked.; Original chapter source record; Original chapter source record",
+      "chapter_location": "evidence.md",
+      "verification": "reviewed-source-supported",
+      "limitations": [
+        "Independent review revision; source-specific access boundaries retained."
+      ]
+    },
+    {
+      "id": "reviewer-fix-3-0-0",
+      "text": "| On ADT plus ARPI or triplet[^13] | EAU follow-up at least every 3–6 months, with PSA/testosterone and label-specific safety checks; use more frequent review as required by the selected drug/cycle.[^44] | Regular imaging even with stable PSA; optimal interval is uncertain. Set cadence by burden, symptoms and treatment; investigate suspected progression promptly.[^44] | Continue systemic therapy until radiographic or clinical progression or unacceptable toxicity; hold individual agents for toxicity rather than stopping ADT. Fixed-cycle components (docetaxel ×6, 177Lu-PSMA-617 up to 6 doses) complete per protocol then continue the remaining backbone[^1][^3][^13]. | Castration-resistant progression on conventional or PSMA imaging → mCRPC pathway with full prior-exposure documentation[^13]. |",
+      "source_ids": [
+        "legacy-13",
+        "handbook-eau-clinical",
+        "handbook-eau-clinical",
+        "durations-pmid-35179323",
+        "legacy-3",
+        "legacy-13",
+        "legacy-13"
+      ],
+      "location": "Original chapter source record; EAU2026 §§7.4.5–7.4.6: M1 follow-up at least every3–6months and regular imaging; optimal imaging interval unclear. Full PDF official EAU 2026 PDF text extraction, §§7.4.5–7.4.6 (printed pages retained in cited location); earlier EAU setting locations retained.; EAU2026 §§7.4.5–7.4.6: M1 follow-up at least every3–6months and regular imaging; optimal imaging interval unclear. Full PDF official EAU 2026 PDF text extraction, §§7.4.5–7.4.6 (printed pages retained in cited location); earlier EAU setting locations retained.; Methods/Procedures or abstract Methods for treatment schedule; Results/main-text response endpoints for DOR availability. Only newly added duration claims checked.; Original chapter source record; Original chapter source record; Original chapter source record",
+      "chapter_location": "evidence.md",
+      "verification": "reviewed-source-supported",
+      "limitations": [
+        "Independent review revision; source-specific access boundaries retained."
+      ]
+    },
+    {
+      "id": "reviewer-fix-3-0-1",
+      "text": "| After completing fixed-cycle intensification[^13] | Continue the EAU 3–6-month clinical framework plus treatment-specific marrow/renal monitoring after radioligand or taxane exposure.[^44][^53] | Continue regular risk-adapted imaging; stable PSA alone does not justify omitting imaging.[^44] | Do not stop ADT at progression to CRPC[^13]. | See Therapy sequencing for biomarker-directed and next-line options[^4][^12][^13]. |",
+      "source_ids": [
+        "legacy-13",
+        "handbook-eau-clinical",
+        "handbook-pluvicto",
+        "handbook-eau-clinical",
+        "legacy-13",
+        "durations-pmid-41057655",
+        "legacy-12",
+        "legacy-13"
+      ],
+      "location": "Original chapter source record; EAU2026 §§7.4.5–7.4.6: M1 follow-up at least every3–6months and regular imaging; optimal imaging interval unclear. Full PDF official EAU 2026 PDF text extraction, §§7.4.5–7.4.6 (printed pages retained in cited location); earlier EAU setting locations retained.; §§1–2, 5, 8, 17; 2026 mAPMN/S and mAPMR indications, PSMA selection, six doses and marrow/renal holds; EAU2026 §§7.4.5–7.4.6: M1 follow-up at least every3–6months and regular imaging; optimal imaging interval unclear. Full PDF official EAU 2026 PDF text extraction, §§7.4.5–7.4.6 (printed pages retained in cited location); earlier EAU setting locations retained.; Original chapter source record; Methods/Procedures or abstract Methods for treatment schedule; Results/main-text response endpoints for DOR availability. Only newly added duration claims checked.; Original chapter source record; Original chapter source record",
+      "chapter_location": "evidence.md",
+      "verification": "reviewed-source-supported",
+      "limitations": [
+        "Independent review revision; source-specific access boundaries retained."
+      ]
+    },
+    {
+      "id": "reviewer-fix-3-1-0",
+      "text": "- Counseling: Reviewed surveillance and de-escalation: EAU clinical follow-up at least every 3–6 months with PSA/testosterone and regular imaging; optimal imaging interval is uncertain, and drug-specific safety checks may be more frequent[^44]; complete fixed-cycle docetaxel or Pluvicto then continue ADT/ARPI backbone; hold agents for toxicity but continue ADT; castration-resistant progression → mCRPC pathway.",
+      "source_ids": [
+        "handbook-eau-clinical"
+      ],
+      "location": "EAU2026 §§7.4.5–7.4.6: M1 follow-up at least every3–6months and regular imaging; optimal imaging interval unclear. Full PDF official EAU 2026 PDF text extraction, §§7.4.5–7.4.6 (printed pages retained in cited location); earlier EAU setting locations retained.",
+      "chapter_location": "dotphrase.md",
+      "verification": "reviewed-source-supported",
+      "limitations": [
+        "Independent review revision; source-specific access boundaries retained."
+      ]
+    },
+    {
+      "id": "reviewer-fix-4-0-1",
+      "text": "| Relugolix (oral ADT example) | FDA advanced-prostate indication; use as the castration backbone when ADT is indicated in this chapter.[^47] | 360 mg PO day 1, then 120 mg PO daily, with or without food. If interrupted >7 days, repeat loading dose. Avoid oral P-gp inhibitors; if unavoidable, give relugolix first and separate ≥6 hours. Avoid combined P-gp/strong CYP3A inducers; if unavoidable, increase relugolix to 240 mg/day while coadministered.[^47] | Duration follows the disease-setting plan below. Check adherence before interpreting testosterone escape; ESRD/dialysis and severe hepatic impairment lack established pharmacokinetic data.[^44][^47] |",
+      "source_ids": [
+        "handbook-orgovyx",
+        "handbook-orgovyx",
+        "handbook-eau-clinical",
+        "handbook-orgovyx"
+      ],
+      "location": "§§1–2, 5, 7, 12.3; oral ADT dosing, interruption, interactions and QT monitoring; §§1–2, 5, 7, 12.3; oral ADT dosing, interruption, interactions and QT monitoring; EAU2026 §§7.4.5–7.4.6: M1 follow-up at least every3–6months and regular imaging; optimal imaging interval unclear. Full PDF official EAU 2026 PDF text extraction, §§7.4.5–7.4.6 (printed pages retained in cited location); earlier EAU setting locations retained.; §§1–2, 5, 7, 12.3; oral ADT dosing, interruption, interactions and QT monitoring",
+      "chapter_location": "evidence.md",
+      "verification": "reviewed-source-supported",
+      "limitations": [
+        "Independent review revision; source-specific access boundaries retained."
+      ]
+    },
+    {
+      "id": "reviewer-fix-4-1-1",
+      "text": "- Prescribing/monitoring: selected regimen ***, regulatory status ***, component dose/schedule ***, planned stop date/rule ***, baseline safety checks ***, next monitoring ***.[^44]",
+      "source_ids": [
+        "handbook-eau-clinical"
+      ],
+      "location": "EAU2026 §§7.4.5–7.4.6: M1 follow-up at least every3–6months and regular imaging; optimal imaging interval unclear. Full PDF official EAU 2026 PDF text extraction, §§7.4.5–7.4.6 (printed pages retained in cited location); earlier EAU setting locations retained.",
+      "chapter_location": "dotphrase.md",
+      "verification": "reviewed-source-supported",
+      "limitations": [
+        "Independent review revision; source-specific access boundaries retained."
+      ]
+    },
+    {
+      "id": "reviewer-fix-5-0-0",
+      "text": "| ADT backbone | ADT products differ; no single class-wide event frequency is assigned[^13]. | Monitor hot flashes, energy/mood and sexual changes, bone density, metabolic health, and cardiovascular risk; chest symptoms, syncope, or severe mood symptoms needs prompt contact[^13]. |",
+      "source_ids": [
+        "legacy-13",
+        "legacy-13"
+      ],
+      "location": "Original chapter source record; Original chapter source record",
+      "chapter_location": "evidence.md",
+      "verification": "reviewed-source-supported",
+      "limitations": [
+        "Independent review revision; source-specific access boundaries retained."
+      ]
+    },
+    {
+      "id": "esmo2026-capitello-281-os-evidence.md-57",
+      "text": "- PTEN-deficient by FDA-authorized IHC (VENTANA PTEN SP218): ADT + capivasertib 400 mg BID 4 days on / 3 off + abiraterone 1000 mg + prednisone 5 mg daily (CAPItello-281 / FDA 12 Jun 2026). Updated OS numerically favors intensification but did not meet the alpha-controlled significance threshold — shared decision[^56].",
+      "source_ids": [
+        "esmo2026-capitello-281-os"
+      ],
+      "location": "Abstract Methods and Results, Table LBA56 and its asterisk/dagger statistical footnotes. Journal abstract Methods and Results independently cross-checked via PubMed XML.",
+      "chapter_location": "evidence.md:57",
+      "section": "CAPItello-281 updated survival (ESMO 2026)",
+      "verification": "verified-primary-abstract",
+      "limitations": [
+        "Independent specialist and editor review pending."
+      ]
+    },
+    {
+      "id": "esmo2026-capitello-281-os-evidence.md-225",
+      "text": "| CAPItello-281 NCT04493853 | Newly diagnosed PTEN-deficient mAPMN/S; N=1012[^12] | Capivasertib 400 mg BID 4 on/3 off + abi + pred + ADT[^12] Capivasertib + AAP until progression/death/withdrawal/toxicity; ongoing castration; no fixed cap.[^43] | Placebo + abi + pred + ADT[^12] Placebo + AAP with same stopping criteria and ongoing castration.[^43] | Median rPFS 33.2 vs 25.7 mo; OS immature at rPFS analysis[^12] DOR unavailable in retrieved primary report/label; rPFS is not a surrogate label for response duration.[^43] | rPFS HR 0.81 (0.66–0.98). OS not mature[^12] | FDA 12 Jun 2026; companion VENTANA PTEN (SP218) RxDx[^12] | Requires the authorized PTEN-deficiency assay context. Primary-analysis OS was immature. The ESMO 2026 update is summarized below and did not meet the alpha-controlled OS threshold.[^56] |",
+      "source_ids": [
+        "esmo2026-capitello-281-os",
+        "durations-TRUQAP"
+      ],
+      "location": "Abstract Methods and Results, Table LBA56 and its asterisk/dagger statistical footnotes. Journal abstract Methods and Results independently cross-checked via PubMed XML.",
+      "chapter_location": "evidence.md:225",
+      "section": "CAPItello-281 updated survival (ESMO 2026)",
+      "verification": "verified-primary-abstract",
+      "limitations": [
+        "Independent specialist and editor review pending."
+      ]
+    },
+    {
+      "id": "esmo2026-capitello-281-os-evidence.md-237",
+      "text": "| PTEN IHC (VENTANA PTEN SP218) | Companion diagnostic for capivasertib + abiraterone in newly diagnosed PTEN-deficient disease[^12] | — | ≥90% viable malignant cells with no specific cytoplasmic staining defines deficiency for the labeled combination (FDA 12 Jun 2026); Updated OS numerically favors intensification but did not meet the alpha-controlled significance threshold — shared decision[^56]. | Do not extend to PTEN-unselected disease[^12]. |",
+      "source_ids": [
+        "esmo2026-capitello-281-os"
+      ],
+      "location": "Abstract Methods and Results, Table LBA56 and its asterisk/dagger statistical footnotes. Journal abstract Methods and Results independently cross-checked via PubMed XML.",
+      "chapter_location": "evidence.md:237",
+      "section": "CAPItello-281 updated survival (ESMO 2026)",
+      "verification": "verified-primary-abstract",
+      "limitations": [
+        "Independent specialist and editor review pending."
+      ]
+    },
+    {
+      "id": "esmo2026-capitello-281-os-evidence.md-245",
+      "text": "| CAPItello-281, N=1,012. De novo mHSPC with ≥90% PTEN-negative viable malignant cells by IHC.[^56] | Capivasertib + abiraterone/prednisone + ADT versus placebo + abiraterone/prednisone + ADT. Treatment remains progression/toxicity driven, without a fixed cap.[^56][^43] | At 41.6% OS maturity, median OS 57.4 versus 46.5 months, HR 0.82 (95% CI 0.68–0.99), P=0.044. Updated rPFS 35.5 versus 26.0 months, HR 0.83 (0.70–0.99). DOR not reported in this update.[^56] | Ad hoc descriptive analysis. OS did not meet its alpha-controlled significance threshold despite the CI excluding 1. Updated rPFS P=0.033 is nominal. Do not call this definitive OS benefit.[^56] |",
+      "source_ids": [
+        "esmo2026-capitello-281-os",
+        "durations-TRUQAP"
+      ],
+      "location": "Abstract Methods and Results, Table LBA56 and its asterisk/dagger statistical footnotes. Journal abstract Methods and Results independently cross-checked via PubMed XML.",
+      "chapter_location": "evidence.md:245",
+      "section": "CAPItello-281 updated survival (ESMO 2026)",
+      "verification": "verified-primary-abstract",
+      "limitations": [
+        "Independent specialist and editor review pending."
+      ]
+    },
+    {
+      "id": "esmo2026-capitello-281-os-dotphrase.md-30",
+      "text": "- CAPItello-281 update discussed. Survival numerically favored capivasertib + abiraterone/prednisone + ADT over placebo + the same backbone, but the updated OS analysis did not meet its statistical threshold. Continue the established glucose, diarrhea and rash monitoring plan.[^56][^46]",
+      "source_ids": [
+        "esmo2026-capitello-281-os"
+      ],
+      "location": "Abstract Methods and Results, Table LBA56 and its asterisk/dagger statistical footnotes. Journal abstract Methods and Results independently cross-checked via PubMed XML.",
+      "chapter_location": "dotphrase.md:30",
+      "section": "CAPItello-281 updated survival (ESMO 2026)",
+      "verification": "verified-primary-abstract",
+      "limitations": [
+        "Independent specialist and editor review pending."
+      ]
+    },
+    {
+      "id": "esmo2026-peace-1-long-term-evidence.md-247",
+      "text": "| PEACE-1 factorial phase III trial, N=1,173 de novo mCSPC. Median follow-up 7.7 years. ADT/docetaxel subgroup N=710.[^57] | Abiraterone/prednisone added to SOC versus SOC without abiraterone, with factorial prostate-RT allocation. Docetaxel was 6 cycles every 3 weeks. Exact abiraterone stop rule was not provided in the accessed update.[^57][^37] | Overall abiraterone comparison OS HR 0.75 (95% CI 0.65–0.87). In ADT/docetaxel recipients, triplet versus ADT/docetaxel median OS 6.2 versus 4.4 years, HR 0.68 (0.56–0.82). Eight-year OS 40.3% versus 27.1%. DOR not reported in this survival update.[^57] | Confirms durable triplet benefit against ADT/docetaxel, not against ADT/ARPI. Low-volume OS HR 0.74 (0.52–1.05) remains imprecise. No volume interaction (P=0.56) does not independently prove a low-volume survival benefit.[^57] |",
+      "source_ids": [
+        "esmo2026-peace-1-long-term",
+        "durations-NCT01957436"
+      ],
+      "location": "Original abstract Background and Methods for factorial design and total N. Results for follow-up, overall comparison, docetaxel subgroup N, OS medians/rates and low-volume interaction.",
+      "chapter_location": "evidence.md:247",
+      "section": "PEACE-1 long-term survival (ESMO 2026)",
+      "verification": "verified-primary-abstract",
+      "limitations": [
+        "Independent specialist and editor review pending."
+      ]
+    },
+    {
+      "id": "esmo2026-peace-1-long-term-dotphrase.md-32",
+      "text": "- PEACE-1 long-term survival reviewed. In de novo mCSPC patients receiving ADT/docetaxel, adding abiraterone/prednisone increased median OS from 4.4 to 6.2 years and 8-year survival from 27.1% to 40.3%. The comparison does not establish the added value of docetaxel over an ADT/ARPI doublet. Disease burden, fitness and treatment toxicity remain part of the decision.[^57]",
+      "source_ids": [
+        "esmo2026-peace-1-long-term"
+      ],
+      "location": "Original abstract Background and Methods for factorial design and total N. Results for follow-up, overall comparison, docetaxel subgroup N, OS medians/rates and low-volume interaction.",
+      "chapter_location": "dotphrase.md:32",
+      "section": "PEACE-1 long-term survival (ESMO 2026)",
+      "verification": "verified-primary-abstract",
+      "limitations": [
+        "Independent specialist and editor review pending."
+      ]
+    },
+    {
+      "id": "talapro3-2026-evidence-and-prescribing",
+      "text": "TALAPRO-3 randomized 599 HRR gene-mutated mAPMN/S patients to talazoparib plus enzalutamide plus ADT versus placebo plus enzalutamide plus ADT; median rPFS was not reached versus 45.8 months (HR 0.48), OS was immature, and grade >=3 anemia occurred in 51% with talazoparib. FDA approved the combination on 2026-10-26 for the specified HRR population detected by an FDA-authorized test. The revised 10/2026 PI supplies prostate dose reductions, renal doses, monthly CBC monitoring and toxicity hold/restart thresholds.",
+      "source_ids": ["talapro3-2026-fda"],
+      "location": "NEJM abstract Methods/Results; FDA notice Indication, Efficacy and Safety and Recommended Dosage; TALZENNA US PI §§1.2, 2.1, 2.3, 2.5–2.7, 5.1–5.2 and 8.7",
+      "chapter_location": "evidence.md: commercial tests, treatment selection, regimen/monitoring tables, landmark row and upcoming-research status",
+      "section": "TALAPRO-3 / FDA indication",
+      "verification": "verified-primary-publication-regulatory-notice-and-current-us-pi",
+      "retrieved_at": "2026-10-28",
+      "limitations": ["OS immature; no gene-level equivalence or head-to-head comparison across biomarker strategies. Confirm the current FDA-authorized device record at prescribing."]
+    },
+    {
+      "id": "talapro3-2026-dotphrase",
+      "text": "Paired counseling states comparator, rPFS effect, immature OS, serious-event and anemia burden, ongoing ADT, test boundary, monthly CBC schedule, exact hematologic hold/restart thresholds and dose-reduction sequence.",
+      "source_ids": ["talapro3-2026-fda"],
+      "location": "NEJM abstract Results; FDA notice Recommended Dosage and warnings; TALZENNA US PI §§2.3, 2.5–2.6 and 5.1–5.2",
+      "chapter_location": "dotphrase.md: TALAPRO-3 / FDA update",
+      "section": "Paired counseling",
+      "verification": "verified-primary-publication-regulatory-notice-and-current-us-pi",
+      "retrieved_at": "2026-10-28",
+      "limitations": ["Independent final-hash specialist and editor review pending."]
+    }
+  ],
+  "readouts": [
+    {
+      "id": "esmo2026-capitello-281-os",
+      "trial": "CAPItello-281 updated survival",
+      "population": "CAPItello-281, N=1,012. De novo mHSPC with ≥90% PTEN-negative viable malignant cells by IHC.[^56]",
+      "result": "Adding capivasertib to abiraterone/prednisone and ADT yielded median OS 57.4 versus 46.5 months, HR 0.82 (95% CI 0.68–0.99), in 1,012 patients with PTEN-deficient de novo mHSPC.",
+      "interpretation": "The favorable OS estimate did not cross the alpha-controlled significance threshold. This updates counseling without establishing a definitive survival advantage.",
+      "limitations": "Ad hoc descriptive analysis at 41.6% OS maturity. The PTEN IHC-defined population should not be generalized to every genomic PTEN alteration.",
+      "source_ids": [
+        "esmo2026-capitello-281-os"
+      ],
+      "location": "Abstract Methods and Results, Table LBA56 and its asterisk/dagger statistical footnotes. Journal abstract Methods and Results independently cross-checked via PubMed XML."
+    },
+    {
+      "id": "esmo2026-peace-1-long-term",
+      "trial": "PEACE-1 long-term survival",
+      "population": "PEACE-1 factorial phase III trial, N=1,173 de novo mCSPC. Median follow-up 7.7 years. ADT/docetaxel subgroup N=710.[^57]",
+      "result": "At 7.7 years of follow-up, adding abiraterone/prednisone to ADT/docetaxel yielded median OS 6.2 versus 4.4 years, HR 0.68 (95% CI 0.56–0.82), in the 710-patient docetaxel subgroup. Eight-year OS was 40.3% versus 27.1%.",
+      "interpretation": "The benefit of upfront triplet therapy against ADT/docetaxel persists well beyond early disease control.",
+      "limitations": "This is not a comparison with ADT/ARPI. Low-volume OS HR 0.74 (95% CI 0.52–1.05) remains imprecise despite no detected volume interaction. DOR is not reported in this update.",
+      "source_ids": [
+        "esmo2026-peace-1-long-term"
+      ],
+      "location": "Original abstract Background and Methods for factorial design and total N. Results for follow-up, overall comparison, docetaxel subgroup N, OS medians/rates and low-volume interaction."
+    }
+  ],
+  "limitations": [
+    "Unchanged legacy content has not been recertified in this scoped update."
+  ],
+  "review_scope": "2026-10-21 practical clinical chapter additions; independent review pending. Preserve earlier scoped claims and access limitations.",
+  "searched_at": "2026-10-21",
+  "regimens": [
+    {
+      "id": "handbook-regimen-4",
+      "name": "Relugolix (oral ADT example)",
+      "population": "FDA advanced-prostate indication; use as the castration backbone when ADT is indicated in this chapter. It does not independently establish a finite RT-associated duration.[^47]",
+      "dose": "360 mg PO day 1, then 120 mg PO daily, with or without food. If interrupted >7 days, repeat loading dose. Avoid oral P-gp inhibitors; if unavoidable, give relugolix first and separate ≥6 hours. Avoid combined P-gp/strong CYP3A inducers; if unavoidable, increase relugolix to 240 mg/day while coadministered.[^47]",
+      "duration": "Duration follows the disease-setting plan below. Check adherence before interpreting testosterone escape; ESRD/dialysis and severe hepatic impairment lack established pharmacokinetic data.[^44][^47]",
+      "monitoring": "See chapter Counseling, toxicity, and monitoring",
+      "source_ids": [
+        "handbook-orgovyx",
+        "handbook-eau-clinical"
+      ],
+      "location": "Exact label/trial/guideline sections in linked source records"
+    },
+    {
+      "id": "handbook-regimen-5",
+      "name": "Enzalutamide[^48]",
+      "population": "FDA CRPC and mCSPC; high-risk M0 BCR is a separate labeled setting.[^48]",
+      "dose": "160 mg PO daily, with or without food. Continue GnRH therapy/prior orchiectomy in CRPC/mCSPC. Avoid strong CYP2C8 inhibitors (if unavoidable, 80 mg/day); strong CYP3A4 inducers and clinically critical CYP3A4/2C9/2C19 substrates need interaction review.[^48]",
+      "duration": "Until progression/unacceptable toxicity; BCR alone has the 36-week suspension option. No hepatic dose adjustment; severe renal impairment <30 mL/min not studied.[^48]",
+      "monitoring": "See chapter Counseling, toxicity, and monitoring",
+      "source_ids": [
+        "handbook-xtandi"
+      ],
+      "location": "Exact label/trial/guideline sections in linked source records"
+    },
+    {
+      "id": "handbook-regimen-6",
+      "name": "Apalutamide[^49]",
+      "population": "FDA nmCRPC or mCSPC with ongoing ADT/prior orchiectomy.[^49]",
+      "dose": "240 mg PO daily with/without food; severe hepatic impairment Child-Pugh C: 120 mg daily. Strong CYP3A4/CYP2C19 induction can reduce important concomitant-drug exposure.[^49]",
+      "duration": "Until progression/toxicity; no routine treatment holiday. Severe renal impairment/ESRD pharmacokinetics not established.[^49]",
+      "monitoring": "See chapter Counseling, toxicity, and monitoring",
+      "source_ids": [
+        "handbook-erleada"
+      ],
+      "location": "Exact label/trial/guideline sections in linked source records"
+    },
+    {
+      "id": "handbook-regimen-7",
+      "name": "Darolutamide[^50]",
+      "population": "FDA nmCRPC and mCSPC, with or without docetaxel; ongoing ADT/prior orchiectomy.[^50]",
+      "dose": "600 mg PO twice daily with food. eGFR 15–29 (not dialysis) or Child-Pugh B: 300 mg twice daily. Avoid combined P-gp/strong or moderate CYP3A inducers; review BCRP/OATP substrates, including statins.[^50]",
+      "duration": "Until progression/toxicity. In the docetaxel triplet, start the first of six docetaxel cycles within 6 weeks; darolutamide can continue if docetaxel stops. ESRD/Child-Pugh C not established.[^50]",
+      "monitoring": "See chapter Counseling, toxicity, and monitoring",
+      "source_ids": [
+        "handbook-nubeqa"
+      ],
+      "location": "Exact label/trial/guideline sections in linked source records"
+    },
+    {
+      "id": "handbook-regimen-8",
+      "name": "Abiraterone + prednisone[^51]",
+      "population": "FDA mCRPC or metastatic high-risk CSPC; selected nonmetastatic use below is off-label.[^51]",
+      "dose": "Abiraterone 1,000 mg PO daily fasting (no food 2 hours before/1 hour after) + prednisone 5 mg daily; continue ADT. Avoid strong CYP3A4 inducers and review CYP2D6-sensitive medicines.[^51]",
+      "duration": "Until progression/toxicity in metastatic use. Child-Pugh B: 250 mg/day with intensified LFT checks; do not use Child-Pugh C. No renal dose adjustment.[^51]",
+      "monitoring": "See chapter Counseling, toxicity, and monitoring",
+      "source_ids": [
+        "handbook-zytiga"
+      ],
+      "location": "Exact label/trial/guideline sections in linked source records"
+    },
+    {
+      "id": "handbook-regimen-9",
+      "name": "Docetaxel-containing intensification",
+      "population": "Fit mCSPC patients; darolutamide + docetaxel is a labeled combination. TAXOTERE’s own prostate indication is mCRPC; ADT/docetaxel and abiraterone triplet use follow trials/guidelines.[^1][^2][^52][^50]",
+      "dose": "Docetaxel 75 mg/m² IV every 3 weeks ×6 with ongoing ADT and the selected ARPI; premedication and CBC/LFT restrictions below.[^1][^2][^52]",
+      "duration": "6 docetaxel cycles; ADT/ARPI continue to progression/toxicity. Distinguish fixed chemotherapy from indefinite endocrine components.[^1][^50]",
+      "monitoring": "See chapter Counseling, toxicity, and monitoring",
+      "source_ids": [
+        "durations-pmid-35179323",
+        "durations-pmid-35405085",
+        "handbook-docetaxel",
+        "handbook-nubeqa"
+      ],
+      "location": "Exact label/trial/guideline sections in linked source records"
+    },
+    {
+      "id": "handbook-regimen-10",
+      "name": "Niraparib/abiraterone (AKEEGA) + prednisone",
+      "population": "FDA deleterious/suspected deleterious BRCA2-mutated mCSPC, selected by FDA-approved test; continue ADT.[^45]",
+      "dose": "200 mg niraparib/1,000 mg abiraterone PO daily fasting + prednisone 5 mg daily.[^45]",
+      "duration": "Until progression/toxicity. Do not extrapolate to every HRR alteration. Avoid moderate/severe hepatic impairment; severe renal impairment data limited.[^45]",
+      "monitoring": "See chapter Counseling, toxicity, and monitoring",
+      "source_ids": [
+        "handbook-akeega"
+      ],
+      "location": "Exact label/trial/guideline sections in linked source records"
+    },
+    {
+      "id": "handbook-regimen-11",
+      "name": "Capivasertib + abiraterone/prednisone",
+      "population": "FDA PTEN-deficient mAPMN/S prostate cancer using authorized tumor test; continue ADT.[^46]",
+      "dose": "Capivasertib 400 mg PO twice daily, 4 days on/3 off; abiraterone 1,000 mg PO daily fasting + prednisone 5 mg daily.[^46]",
+      "duration": "Until progression/toxicity. Avoid strong/moderate CYP3A inducers; strong/moderate inhibitors require label-directed reduction. Severe renal/hepatic impairment not studied.[^46]",
+      "monitoring": "See chapter Counseling, toxicity, and monitoring",
+      "source_ids": [
+        "handbook-truqap"
+      ],
+      "location": "Exact label/trial/guideline sections in linked source records"
+    },
+    {
+      "id": "handbook-regimen-12",
+      "name": "Lutetium-177 vipivotide tetraxetan + ARPI",
+      "population": "FDA PSMA-positive mAPMN/S disease selected with an approved PSMA PET product; continue ADT.[^53]",
+      "dose": "7.4 GBq (200 mCi) IV every 6 weeks plus ARPI at its indicated dose.[^53]",
+      "duration": "6 doses maximum or earlier progression/toxicity; ADT/ARPI are not capped at six radioligand doses. Evaluate marrow/renal reserve and radiation-safety suitability.[^53]",
+      "monitoring": "See chapter Counseling, toxicity, and monitoring",
+      "source_ids": [
+        "handbook-pluvicto"
+      ],
+      "location": "Exact label/trial/guideline sections in linked source records"
+    },
+    {
+      "id": "handbook-regimen-13",
+      "name": "Leuprolide depot — injectable ADT",
+      "population": "FDA advanced-prostate indication; select the formulation and disease-specific ADT course.[^54][^44]",
+      "dose": "LUPRON DEPOT 22.5 mg IM every 12 weeks (one specified formulation); other depot strengths have different intervals and are not interchangeable by splitting doses.[^54]",
+      "duration": "Finite duration with local RT when selected; continuous castration in metastatic/CRPC care. Initial agonist flare can worsen pain, urinary obstruction or spinal disease; consider an antagonist when rapid suppression is needed and monitor closely.[^54][^44]",
+      "monitoring": "See chapter Counseling, toxicity, and monitoring",
+      "source_ids": [
+        "handbook-lupron",
+        "handbook-eau-clinical"
+      ],
+      "location": "Exact label/trial/guideline sections in linked source records"
+    },
+    {
+      "id": "handbook-regimen-14",
+      "name": "Degarelix — injectable ADT",
+      "population": "FDA advanced-prostate indication; GnRH antagonist option when ADT is indicated.[^55]",
+      "dose": "240 mg SC as two 120-mg abdominal injections initially, then 80 mg SC every 28 days, beginning day 28.[^55]",
+      "duration": "Follow the selected disease-state duration. Injection-site reactions and QT risk need counseling; caution if CrCl <50 mL/min. In hepatic impairment, monitor testosterone monthly until castration, then consider every other month.[^55]",
+      "monitoring": "See chapter Counseling, toxicity, and monitoring",
+      "source_ids": [
+        "handbook-firmagon"
+      ],
+      "location": "Exact label/trial/guideline sections in linked source records"
+    }
+  ],
+  "revision_history": [
+    {
+      "date": "2026-10-21",
+      "reason": "Independent review clarified hematologic threshold units and ENZAMET memory-impairment toxicity grade.",
+      "changes": [
+        {
+          "file": "evidence.md",
+          "previous_lines": [
+            "| AKEEGA[^45] | CBC weekly month 1, every 2 weeks months 2–3, monthly through year 1, then every other month; BP/K/fluid status at least weekly first 2 months, then monthly; LFTs baseline/every 2 weeks ×3 months, then monthly.[^45] | Hold for Hb <8, platelets <100,000 or ANC <1,000; label restart thresholds/reductions differ by cell line. Persistent cytopenia >28 days requires discontinuation/hematology workup; stop confirmed MDS/AML. Report infection, bleeding, dyspnea, edema or jaundice; do not independently stop prednisone.[^45] |",
+            "| Enzalutamide plus ADT | ENZAMET: grade 3–4 fatigue 6% vs 1%, hypertension 10% vs 6%, and memory impairment 13% vs 4%[^9]. | Monitor fatigue, blood pressure, falls/cognition, and seizure-like symptoms; a fall, new confusion, loss of consciousness, or chest symptoms needs prompt contact[^9]. |"
+          ],
+          "replacement_lines": [
+            "| AKEEGA[^45] | CBC weekly month 1, every 2 weeks months 2–3, monthly through year 1, then every other month; BP/K/fluid status at least weekly first 2 months, then monthly; LFTs baseline/every 2 weeks ×3 months, then monthly.[^45] | Hold for Hb <8 g/dL, platelets <100,000 or ANC <1,000 /µL; label restart thresholds/reductions differ by cell line. Persistent cytopenia >28 days requires discontinuation/hematology workup; stop confirmed MDS/AML. Report infection, bleeding, dyspnea, edema or jaundice; do not independently stop prednisone.[^45] |",
+            "| Enzalutamide plus ADT | ENZAMET: grade 3–4 fatigue 6% vs 1%, hypertension 10% vs 6%, and grade 1–3 memory impairment 13% vs 4%[^9]. | Monitor fatigue, blood pressure, falls/cognition, and seizure-like symptoms; a fall, new confusion, loss of consciousness, or chest symptoms needs prompt contact[^9]. |"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-10-21",
+      "reason": "Independent review distinguished EAU follow-up guidance from an unverified fixed imaging interval.",
+      "changes": [
+        {
+          "file": "evidence.md",
+          "previous_lines": [
+            "| On ADT plus ARPI or triplet[^13] | PSA and testosterone every 3 months; CBC/CMP and regimen-specific labs per label[^13][^14]. | Cross-sectional imaging every 6–12 months or for symptoms[^13][^14]. | Continue systemic therapy until radiographic or clinical progression or unacceptable toxicity; hold individual agents for toxicity rather than stopping ADT. Fixed-cycle components (docetaxel ×6, 177Lu-PSMA-617 up to 6 doses) complete per protocol then continue the remaining backbone[^1][^3][^13]. | Castration-resistant progression on conventional or PSMA imaging → mCRPC pathway with full prior-exposure documentation[^13]. |",
+            "| After completing fixed-cycle intensification[^13] | Same PSA/testosterone every-3-month cadence; marrow and renal monitoring after radioligand or taxane exposure[^3][^13]. | Same risk-adapted 6–12 month or symptom-triggered imaging[^13][^14]. | Do not stop ADT at progression to CRPC[^13]. | See Therapy sequencing for biomarker-directed and next-line options[^4][^12][^13]. |"
+          ],
+          "replacement_lines": [
+            "| On ADT plus ARPI or triplet[^13] | EAU follow-up at least every 3–6 months, with PSA/testosterone and label-specific safety checks; use more frequent review as required by the selected drug/cycle.[^38] | Regular imaging even with stable PSA; optimal interval is uncertain. Set cadence by burden, symptoms and treatment; investigate suspected progression promptly.[^38] | Continue systemic therapy until radiographic or clinical progression or unacceptable toxicity; hold individual agents for toxicity rather than stopping ADT. Fixed-cycle components (docetaxel ×6, 177Lu-PSMA-617 up to 6 doses) complete per protocol then continue the remaining backbone[^1][^3][^13]. | Castration-resistant progression on conventional or PSMA imaging → mCRPC pathway with full prior-exposure documentation[^13]. |",
+            "| After completing fixed-cycle intensification[^13] | Continue the EAU 3–6-month clinical framework plus treatment-specific marrow/renal monitoring after radioligand or taxane exposure.[^38][^46] | Continue regular risk-adapted imaging; stable PSA alone does not justify omitting imaging.[^38] | Do not stop ADT at progression to CRPC[^13]. | See Therapy sequencing for biomarker-directed and next-line options[^4][^12][^13]. |"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-10-21",
+      "reason": "Reconciled surveillance citations and paired counseling with the EAU source and current radioligand label.",
+      "changes": [
+        {
+          "file": "evidence.md",
+          "previous_lines": [
+            "| On ADT plus ARPI or triplet[^13] | EAU follow-up at least every 3–6 months, with PSA/testosterone and label-specific safety checks; use more frequent review as required by the selected drug/cycle.[^38] | Regular imaging even with stable PSA; optimal interval is uncertain. Set cadence by burden, symptoms and treatment; investigate suspected progression promptly.[^38] | Continue systemic therapy until radiographic or clinical progression or unacceptable toxicity; hold individual agents for toxicity rather than stopping ADT. Fixed-cycle components (docetaxel ×6, 177Lu-PSMA-617 up to 6 doses) complete per protocol then continue the remaining backbone[^1][^3][^13]. | Castration-resistant progression on conventional or PSMA imaging → mCRPC pathway with full prior-exposure documentation[^13]. |",
+            "| After completing fixed-cycle intensification[^13] | Continue the EAU 3–6-month clinical framework plus treatment-specific marrow/renal monitoring after radioligand or taxane exposure.[^38][^46] | Continue regular risk-adapted imaging; stable PSA alone does not justify omitting imaging.[^38] | Do not stop ADT at progression to CRPC[^13]. | See Therapy sequencing for biomarker-directed and next-line options[^4][^12][^13]. |"
+          ],
+          "replacement_lines": [
+            "| On ADT plus ARPI or triplet[^13] | EAU follow-up at least every 3–6 months, with PSA/testosterone and label-specific safety checks; use more frequent review as required by the selected drug/cycle.[^44] | Regular imaging even with stable PSA; optimal interval is uncertain. Set cadence by burden, symptoms and treatment; investigate suspected progression promptly.[^44] | Continue systemic therapy until radiographic or clinical progression or unacceptable toxicity; hold individual agents for toxicity rather than stopping ADT. Fixed-cycle components (docetaxel ×6, 177Lu-PSMA-617 up to 6 doses) complete per protocol then continue the remaining backbone[^1][^3][^13]. | Castration-resistant progression on conventional or PSMA imaging → mCRPC pathway with full prior-exposure documentation[^13]. |",
+            "| After completing fixed-cycle intensification[^13] | Continue the EAU 3–6-month clinical framework plus treatment-specific marrow/renal monitoring after radioligand or taxane exposure.[^44][^53] | Continue regular risk-adapted imaging; stable PSA alone does not justify omitting imaging.[^44] | Do not stop ADT at progression to CRPC[^13]. | See Therapy sequencing for biomarker-directed and next-line options[^4][^12][^13]. |"
+          ]
+        },
+        {
+          "file": "dotphrase.md",
+          "previous_lines": [
+            "- Counseling: Reviewed surveillance and de-escalation: PSA/testosterone every 3 months; imaging every 6–12 months or for symptoms; complete fixed-cycle docetaxel or Pluvicto then continue ADT/ARPI backbone; hold agents for toxicity but continue ADT; castration-resistant progression → mCRPC pathway."
+          ],
+          "replacement_lines": [
+            "- Counseling: Reviewed surveillance and de-escalation: EAU clinical follow-up at least every 3–6 months with PSA/testosterone and regular imaging; optimal imaging interval is uncertain, and drug-specific safety checks may be more frequent[^44]; complete fixed-cycle docetaxel or Pluvicto then continue ADT/ARPI backbone; hold agents for toxicity but continue ADT; castration-resistant progression → mCRPC pathway."
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-10-21",
+      "reason": "Independent journal-editor review consolidated repeated prose and paired counseling while retaining setting-specific guidance, source limits and prescribing details.",
+      "changes": [
+        {
+          "file": "evidence.md",
+          "previous_lines": [
+            "Review scope: 2026-10-21 new diagnosis/staging/workup organization, commercial-test decision context, prescribing and monitoring additions; prior clinical text retained with its existing source-specific limitations. Independent review pending; no blanket recertification of legacy outcomes.",
+            "- Synchronous or metachronous metastatic hormone-sensitive prostate cancer (mHSPC / mCSPC / mAPMN/S)[^13].",
+            "| Clinical group | Option | Key inclusion | Typical course |",
+            "| Most fit patients with mHSPC | ADT plus ARPI doublet[^5][^6][^7][^8][^9] | Confirm metastatic hormone-sensitive state and comorbidity profile[^13]. | Continue per regimen until progression or unacceptable toxicity[^13]. |",
+            "| Chemo-fit, de novo high-volume/high-risk disease | ADT plus ARPI plus docetaxel discussion[^1][^2] | ARASENS/PEACE-1 populations; triplets were not compared with every modern doublet[^1][^2]. | Protocol- and regimen-specific[^1][^2]. |",
+            "| PSMA-positive or biomarker-defined population | Labeled radioligand or biomarker-directed combination[^3][^4][^12] | Match exact imaging or companion-diagnostic criteria[^3][^4][^12]. | Label-specific[^3][^4][^12]. |",
+            "| Relugolix (oral ADT example) | FDA advanced-prostate indication; use as the castration backbone when ADT is indicated in this chapter. It does not independently establish a finite RT-associated duration.[^47] | 360 mg PO day 1, then 120 mg PO daily, with or without food. If interrupted >7 days, repeat loading dose. Avoid oral P-gp inhibitors; if unavoidable, give relugolix first and separate ≥6 hours. Avoid combined P-gp/strong CYP3A inducers; if unavoidable, increase relugolix to 240 mg/day while coadministered.[^47] | Duration follows the disease-setting plan below. Check adherence before interpreting testosterone escape; ESRD/dialysis and severe hepatic impairment lack established pharmacokinetic data.[^44][^47] |"
+          ],
+          "replacement_lines": [
+            "Review scope: 2026-10-21 new diagnosis/staging/workup organization, commercial-test decision context, prescribing and monitoring additions; prior clinical text retained with its existing source-specific limitations. Independent review status is recorded separately; no blanket recertification of legacy outcomes.",
+            "| Relugolix (oral ADT example) | FDA advanced-prostate indication; use as the castration backbone when ADT is indicated in this chapter.[^47] | 360 mg PO day 1, then 120 mg PO daily, with or without food. If interrupted >7 days, repeat loading dose. Avoid oral P-gp inhibitors; if unavoidable, give relugolix first and separate ≥6 hours. Avoid combined P-gp/strong CYP3A inducers; if unavoidable, increase relugolix to 240 mg/day while coadministered.[^47] | Duration follows the disease-setting plan below. Check adherence before interpreting testosterone escape; ESRD/dialysis and severe hepatic impairment lack established pharmacokinetic data.[^44][^47] |"
+          ]
+        },
+        {
+          "file": "dotphrase.md",
+          "previous_lines": [
+            "- Counseling: Reviewed ADT plus ARPI doublet as standard for most fit mHSPC. In TITAN (apalutamide), about 82 in 100 vs 74 in 100 were alive at 2 years with placebo (OS HR 0.67 vs placebo). In LATITUDE high-risk de novo disease, median overall survival was not reached vs about 35 months with ADT alone (OS HR 0.62 vs ADT alone). For docetaxel triplet in ARASENS, median OS was improved vs placebo plus ADT plus docetaxel (OS HR 0.68 vs placebo); for PEACE-1 docetaxel subset, OS HR 0.75 vs ADT plus docetaxel. PSMAddition rPFS HR 0.72 vs ADT plus ARPI; overall survival not mature in the retrieved Lancet abstract. CAPItello-281 and AMPLITUDE overall survival were immature at primary analysis—shared decision for biomarker combinations.",
+            "- Disease-state review: diagnosis ***, stage/imaging ***, risk group ***, workup completed ***, and commercial-test question/result ***; testing interpreted within the validated setting.[^44]",
+            "- Prescribing/monitoring: selected regimen ***, regulatory status ***, component dose/schedule ***, planned stop date/rule ***, baseline safety checks ***, next monitoring ***. Discussed common burdens, urgent toxicity symptoms and persistent functional effects using the chapter’s regimen-specific counseling.[^44]"
+          ],
+          "replacement_lines": [
+            "- Counseling: Reviewed ADT plus ARPI doublet as standard for most fit mHSPC. In TITAN (apalutamide), about 82 in 100 vs 74 in 100 were alive at 2 years with placebo (OS HR 0.67 vs placebo). In LATITUDE high-risk de novo disease, median overall survival was not reached vs about 35 months with ADT alone (OS HR 0.62 vs ADT alone). For docetaxel triplet in ARASENS, OS improved vs placebo plus ADT plus docetaxel (OS HR 0.68 vs placebo); for PEACE-1 docetaxel subset, OS HR 0.75 vs ADT plus docetaxel. PSMAddition rPFS HR 0.72 vs ADT plus ARPI; overall survival not mature in the retrieved Lancet abstract. CAPItello-281 and AMPLITUDE overall survival were immature at primary analysis—shared decision for biomarker combinations.",
+            "- Prescribing/monitoring: selected regimen ***, regulatory status ***, component dose/schedule ***, planned stop date/rule ***, baseline safety checks ***, next monitoring ***.[^44]"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-10-21",
+      "reason": "Removed obsolete ADT-product wording after adding named prescribing examples.",
+      "changes": [
+        {
+          "file": "evidence.md",
+          "previous_lines": [
+            "| ADT backbone | This page does not specify one ADT product, so no defensible generic pivotal frequency is assigned[^13]. | Monitor hot flashes, energy/mood and sexual changes, bone density, metabolic health, and cardiovascular risk; chest symptoms, syncope, or severe mood symptoms needs prompt contact[^13]. |"
+          ],
+          "replacement_lines": [
+            "| ADT backbone | ADT products differ; no single class-wide event frequency is assigned[^13]. | Monitor hot flashes, energy/mood and sexual changes, bone density, metabolic health, and cardiovascular risk; chest symptoms, syncope, or severe mood symptoms needs prompt contact[^13]. |"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-10-27",
+      "reason": "Scoped ESMO 2026 addition; all unchanged source scopes retained.",
+      "scope": "CAPItello-281 updated survival (ESMO 2026)"
+    },
+    {
+      "date": "2026-10-27",
+      "reason": "Scoped ESMO 2026 addition; all unchanged source scopes retained.",
+      "scope": "PEACE-1 long-term survival (ESMO 2026)"
+    }
+  ],
+  "historical_claims": [
+    {
+      "id": "handbook-final-26",
+      "text": "| AKEEGA[^45] | CBC weekly month 1, every 2 weeks months 2–3, monthly through year 1, then every other month; BP/K/fluid status at least weekly first 2 months, then monthly; LFTs baseline/every 2 weeks ×3 months, then monthly.[^45] | Hold for Hb <8, platelets <100,000 or ANC <1,000; label restart thresholds/reductions differ by cell line. Persistent cytopenia >28 days requires discontinuation/hematology workup; stop confirmed MDS/AML. Report infection, bleeding, dyspnea, edema or jaundice; do not independently stop prednisone.[^45] |",
+      "source_ids": [
+        "handbook-akeega"
+      ],
+      "location": "§§1–2, 5.1–5.6, 7–8; BRCA2 mCSPC versus BRCA mCRPC, prednisone dose and CBC/BP/LFT schedule",
+      "chapter_location": "evidence.md:105",
+      "section": "Counseling, toxicity, and monitoring",
+      "verification": "verified",
+      "limitations": [],
+      "current_status": "superseded-by-independent-review",
+      "archived_at": "2026-10-21"
+    },
+    {
+      "id": "handbook-final-37",
+      "text": "| Enzalutamide plus ADT | ENZAMET: grade 3–4 fatigue 6% vs 1%, hypertension 10% vs 6%, and memory impairment 13% vs 4%[^9]. | Monitor fatigue, blood pressure, falls/cognition, and seizure-like symptoms; a fall, new confusion, loss of consciousness, or chest symptoms needs prompt contact[^9]. |",
+      "source_ids": [
+        "durations-pmid-31157964"
+      ],
+      "location": "Methods/Procedures or abstract Methods for treatment schedule; Results/main-text response endpoints for DOR availability. Only newly added duration claims checked.",
+      "chapter_location": "evidence.md:130",
+      "section": "Counseling, toxicity, and monitoring",
+      "verification": "source-scope-retained",
+      "limitations": [
+        "Preserve source-specific access and prior audit scope; mixed clinical interpretation is not an independent review approval."
+      ],
+      "current_status": "superseded-by-independent-review",
+      "archived_at": "2026-10-21"
+    },
+    {
+      "id": "handbook-final-9",
+      "text": "| Relugolix (oral ADT example) | FDA advanced-prostate indication; use as the castration backbone when ADT is indicated in this chapter. It does not independently establish a finite RT-associated duration.[^47] | 360 mg PO day 1, then 120 mg PO daily, with or without food. If interrupted >7 days, repeat loading dose. Avoid oral P-gp inhibitors; if unavoidable, give relugolix first and separate ≥6 hours. Avoid combined P-gp/strong CYP3A inducers; if unavoidable, increase relugolix to 240 mg/day while coadministered.[^47] | Duration follows the disease-setting plan below. Check adherence before interpreting testosterone escape; ESRD/dialysis and severe hepatic impairment lack established pharmacokinetic data.[^44][^47] |",
+      "source_ids": [
+        "handbook-orgovyx",
+        "handbook-eau-clinical"
+      ],
+      "location": "§§1–2, 5, 7, 12.3; oral ADT dosing, interruption, interactions and QT monitoring; Table 4.3; §§5.3.3–5.3.4, 5.8.5, 6.3, 6.4.2–6.4.7, 6.6, 6.7.1–6.7.9, 7.4.3–7.4.5; exact setting-specific passages read from full PDF",
+      "chapter_location": "evidence.md:78",
+      "section": "Approved drugs and regimens",
+      "verification": "verified",
+      "limitations": [],
+      "current_status": "superseded-by-independent-review",
+      "archived_at": "2026-10-21"
+    },
+    {
+      "id": "handbook-final-35",
+      "text": "| ADT backbone | This page does not specify one ADT product, so no defensible generic pivotal frequency is assigned[^13]. | Monitor hot flashes, energy/mood and sexual changes, bone density, metabolic health, and cardiovascular risk; chest symptoms, syncope, or severe mood symptoms needs prompt contact[^13]. |",
+      "source_ids": [
+        "legacy-13"
+      ],
+      "location": "Original chapter source record",
+      "chapter_location": "evidence.md:128",
+      "section": "Counseling, toxicity, and monitoring",
+      "verification": "source-scope-retained",
+      "limitations": [
+        "Preserve source-specific access and prior audit scope; mixed clinical interpretation is not an independent review approval."
+      ],
+      "current_status": "superseded-by-independent-review",
+      "archived_at": "2026-10-21"
+    }
+  ],
+  "presentation_revisions": [
+    {
+      "date": "2026-10-26",
+      "scope": "Landmark table takeaways condensed from existing cited outcomes/clinical selection text. Original source-verification scope retained; not a new re-extraction of legacy evidence.",
+      "row_mappings": [
+        {
+          "original": "| ARASENS NCT02799602 | mHSPC; 86.1% de novo; N=1306[^1] | Darolutamide 600 mg BID + ADT + docetaxel[^1] Docetaxel 6 q3-week cycles; darolutamide until symptomatic progression/new therapy/toxicity/withdrawal; ADT ongoing.[^1] | Placebo + ADT + docetaxel[^1] Same 6-cycle docetaxel and ongoing ADT; placebo follows study-drug stop rules.[^1] | OS: both-arm medians not in sources; grade 3–4 AE 66.1% vs 63.5%[^1] DOR not reported in retrieved main full text; this is not a response-selected trial.[^1] | OS HR 0.68 (95% CI 0.57–0.80)[^1] | Smith 2022 NEJM PMID 35179323[^1] |",
+          "reorganized": "| ARASENS NCT02799602 | mHSPC; 86.1% de novo; N=1306[^1] | Darolutamide 600 mg BID + ADT + docetaxel[^1] Docetaxel 6 q3-week cycles; darolutamide until symptomatic progression/new therapy/toxicity/withdrawal; ADT ongoing.[^1] | Placebo + ADT + docetaxel[^1] Same 6-cycle docetaxel and ongoing ADT; placebo follows study-drug stop rules.[^1] | OS: both-arm medians not in sources; grade 3–4 AE 66.1% vs 63.5%[^1] DOR not reported in retrieved main full text; this is not a response-selected trial.[^1] | OS HR 0.68 (95% CI 0.57–0.80)[^1] | Smith 2022 NEJM PMID 35179323[^1] | Supports upfront triplet intensification in chemotherapy-fit patients. It did not compare the triplet with a modern ADT + ARPI doublet.[^1] |"
+        },
+        {
+          "original": "| ARANOTE | mHSPC; N=669 (2:1)[^5] | Darolutamide 600 mg BID + ADT[^5] Darolutamide until radiological progression/toxicity/new therapy/withdrawal; ongoing ADT; no fixed cap.[^5] | Placebo + ADT[^5] Placebo under same stopping rules with ongoing ADT.[^5] | rPFS medians not in sources; OS immature[^5] DOR not supplied in retrieved full text.[^5] | rPFS HR 0.54 (0.41–0.71); OS HR 0.81 (0.59–1.12)[^5] | Saad 2024 JCO PMID 39279580[^5] |",
+          "reorganized": "| ARANOTE | mHSPC; N=669 (2:1)[^5] | Darolutamide 600 mg BID + ADT[^5] Darolutamide until radiological progression/toxicity/new therapy/withdrawal; ongoing ADT; no fixed cap.[^5] | Placebo + ADT[^5] Placebo under same stopping rules with ongoing ADT.[^5] | rPFS medians not in sources; OS immature[^5] DOR not supplied in retrieved full text.[^5] | rPFS HR 0.54 (0.41–0.71); OS HR 0.81 (0.59–1.12)[^5] | Saad 2024 JCO PMID 39279580[^5] | Supports an ADT + darolutamide doublet. Do not rank ARPIs using cross-trial comparisons.[^5][^13] |"
+        },
+        {
+          "original": "| PEACE-1 NCT01957436 | De novo mCSPC; N=1173 factorial; docetaxel subset n=355 per abi yes/no[^2] | ADT ± docetaxel 75 mg/m² q3wk + abi 1000 mg + pred 5 mg BID ± prostate RT[^2] Docetaxel 6 q3-week cycles; prostate RT when allocated 74 Gy/37 fractions. Exact abiraterone stopping rule not verified in accessed primary abstract/registry.[^37] | Same SOC without abi[^2] Same ADT/docetaxel/RT allocations without abiraterone.[^37] | Docetaxel pop grade ≥3 AE 63% vs 52%; medians not in PubMed abstract[^2] DOR unavailable in retrieved primary abstract.[^2] | Docetaxel subset rPFS HR 0.50 (99.9% CI 0.34–0.71); OS HR 0.75 (95.1% CI 0.59–0.95)[^2] | Fizazi 2022 Lancet PMID 35405085[^2] |",
+          "reorganized": "| PEACE-1 NCT01957436 | De novo mCSPC; N=1173 factorial; docetaxel subset n=355 per abi yes/no[^2] | ADT ± docetaxel 75 mg/m² q3wk + abi 1000 mg + pred 5 mg BID ± prostate RT[^2] Docetaxel 6 q3-week cycles; prostate RT when allocated 74 Gy/37 fractions. Exact abiraterone stopping rule not verified in accessed primary abstract/registry.[^37] | Same SOC without abi[^2] Same ADT/docetaxel/RT allocations without abiraterone.[^37] | Docetaxel pop grade ≥3 AE 63% vs 52%; medians not in PubMed abstract[^2] DOR unavailable in retrieved primary abstract.[^2] | Docetaxel subset rPFS HR 0.50 (99.9% CI 0.34–0.71); OS HR 0.75 (95.1% CI 0.59–0.95)[^2] | Fizazi 2022 Lancet PMID 35405085[^2] | Supports upfront abiraterone-containing triplet intensification in the studied setting. The comparator was not a modern ARPI doublet.[^2] |"
+        },
+        {
+          "original": "| ARCHES NCT02677896 | mHSPC; N=1150[^8] | Enzalutamide 160 mg daily + ADT[^8] Enzalutamide until radiographic progression/toxicity/new therapy; ADT ongoing; no fixed course.[^8] | Placebo + ADT[^8] Placebo with same stopping rule and ongoing ADT.[^8] | Median rPFS NR vs 19.0 mo; 5-y OS 66% vs 53% (post hoc)[^8] DOR not supplied in retrieved main full text.[^8] | rPFS HR 0.39 (0.30–0.50); 5-y OS HR 0.70 (0.58–0.85), nominal p[^8] | Armstrong 2019 JCO PMID 31329516; 5-y Eur Urol PMID 41633900[^8] |",
+          "reorganized": "| ARCHES NCT02677896 | mHSPC; N=1150[^8] | Enzalutamide 160 mg daily + ADT[^8] Enzalutamide until radiographic progression/toxicity/new therapy; ADT ongoing; no fixed course.[^8] | Placebo + ADT[^8] Placebo with same stopping rule and ongoing ADT.[^8] | Median rPFS NR vs 19.0 mo; 5-y OS 66% vs 53% (post hoc)[^8] DOR not supplied in retrieved main full text.[^8] | rPFS HR 0.39 (0.30–0.50); 5-y OS HR 0.70 (0.58–0.85), nominal p[^8] | Armstrong 2019 JCO PMID 31329516; 5-y Eur Urol PMID 41633900[^8] | Supports ADT + enzalutamide intensification. This is not a head-to-head comparison against another ARPI.[^8][^13] |"
+        },
+        {
+          "original": "| ENZAMET | mHSPC; N=1125; early docetaxel allowed[^9] | Testosterone suppression + enzalutamide[^9] Enzalutamide until clinical progression/prohibitive toxicity; continuous background castration.[^38] | Testosterone suppression + NSAA[^9] Conventional NSAA until same stopping criteria with background castration.[^38] | 3-y OS 80% vs 72%; 8-y OS 50% vs 40%; median OS 7.9 vs 5.8 y[^9] DOR unavailable in retrieved primary abstract/registry.[^9][^38] | OS HR 0.67 (0.52–0.86) primary; 8-y OS HR 0.73 (0.63–0.86)[^9] | Davis 2019 NEJM PMID 31157964; 8-y Ann Oncol PMID 42607762[^9] |",
+          "reorganized": "| ENZAMET | mHSPC; N=1125; early docetaxel allowed[^9] | Testosterone suppression + enzalutamide[^9] Enzalutamide until clinical progression/prohibitive toxicity; continuous background castration.[^38] | Testosterone suppression + NSAA[^9] Conventional NSAA until same stopping criteria with background castration.[^38] | 3-y OS 80% vs 72%; 8-y OS 50% vs 40%; median OS 7.9 vs 5.8 y[^9] DOR unavailable in retrieved primary abstract/registry.[^9][^38] | OS HR 0.67 (0.52–0.86) primary; 8-y OS HR 0.73 (0.63–0.86)[^9] | Davis 2019 NEJM PMID 31157964; 8-y Ann Oncol PMID 42607762[^9] | Supports enzalutamide intensification with ADT. Prioritize the stated comparator and docetaxel context when applying the result.[^9] |"
+        },
+        {
+          "original": "| TITAN NCT02489318 | mCSPC; N=1052; high-volume 62.7%[^6] | Apalutamide 240 mg daily + ADT[^6] Apalutamide until progression/toxicity; ongoing ADT; no fixed cap.[^40] | Placebo + ADT[^6] Placebo until same criteria with ongoing ADT.[^40] | 24-mo rPFS 68.2% vs 47.5%; 24-mo OS 82.4% vs 73.5%[^6] DOR unavailable in accessed primary abstract/US label.[^6][^40] | rPFS HR 0.48 (0.39–0.60); OS HR 0.67 (0.51–0.89)[^6] | Chi 2019 NEJM PMID 31150574[^6] |",
+          "reorganized": "| TITAN NCT02489318 | mCSPC; N=1052; high-volume 62.7%[^6] | Apalutamide 240 mg daily + ADT[^6] Apalutamide until progression/toxicity; ongoing ADT; no fixed cap.[^40] | Placebo + ADT[^6] Placebo until same criteria with ongoing ADT.[^40] | 24-mo rPFS 68.2% vs 47.5%; 24-mo OS 82.4% vs 73.5%[^6] DOR unavailable in accessed primary abstract/US label.[^6][^40] | rPFS HR 0.48 (0.39–0.60); OS HR 0.67 (0.51–0.89)[^6] | Chi 2019 NEJM PMID 31150574[^6] | Supports ADT + apalutamide intensification. No head-to-head superiority over other ARPI doublets is established here.[^6][^13] |"
+        },
+        {
+          "original": "| LATITUDE | Newly diagnosed high-risk mCSPC; N=1199[^7] | ADT + abi 1000 mg + pred 5 mg daily[^7] Daily abiraterone/prednisone until progression/toxicity/withdrawal; ongoing ADT.[^39] | ADT + dual placebo[^7] Dual placebo under same stopping rule with ADT.[^39] | Median OS NR vs 34.7 mo; rPFS 33.0 vs 14.8 mo[^7] DOR unavailable in retrieved primary abstract/registry.[^7][^39] | OS HR 0.62 (0.51–0.76); rPFS HR 0.47 (0.39–0.55)[^7] | Fizazi 2017 NEJM PMID 28578607[^7] |",
+          "reorganized": "| LATITUDE | Newly diagnosed high-risk mCSPC; N=1199[^7] | ADT + abi 1000 mg + pred 5 mg daily[^7] Daily abiraterone/prednisone until progression/toxicity/withdrawal; ongoing ADT.[^39] | ADT + dual placebo[^7] Dual placebo under same stopping rule with ADT.[^39] | Median OS NR vs 34.7 mo; rPFS 33.0 vs 14.8 mo[^7] DOR unavailable in retrieved primary abstract/registry.[^7][^39] | OS HR 0.62 (0.51–0.76); rPFS HR 0.47 (0.39–0.55)[^7] | Fizazi 2017 NEJM PMID 28578607[^7] | Supports abiraterone/prednisone + ADT in the high-risk population studied. Preserve the trial risk definition.[^7] |"
+        },
+        {
+          "original": "| CHAARTED NCT00309985 | mHSPC; N=790[^10] | ADT + docetaxel 75 mg/m² q3wk ×6[^10] Docetaxel total 6 q3-week cycles (18-week cycle plan); ADT continuous.[^10] | ADT alone[^10] Continuous ADT alone.[^10] | Median OS 57.6 vs 44.0 mo; TTP 20.2 vs 11.7 mo[^10] RECIST DOR not supplied in retrieved full text; time to progression is not DOR.[^10] | OS HR 0.61 (0.47–0.80)[^10] | Sweeney 2015 NEJM PMID 26244877[^10] |",
+          "reorganized": "| CHAARTED NCT00309985 | mHSPC; N=790[^10] | ADT + docetaxel 75 mg/m² q3wk ×6[^10] Docetaxel total 6 q3-week cycles (18-week cycle plan); ADT continuous.[^10] | ADT alone[^10] Continuous ADT alone.[^10] | Median OS 57.6 vs 44.0 mo; TTP 20.2 vs 11.7 mo[^10] RECIST DOR not supplied in retrieved full text; time to progression is not DOR.[^10] | OS HR 0.61 (0.47–0.80)[^10] | Sweeney 2015 NEJM PMID 26244877[^10] | Supports finite upfront docetaxel intensification. Apply disease-volume context and distinguish this from modern triplet comparisons.[^10][^1][^2] |"
+        },
+        {
+          "original": "| PSMAddition NCT04720157 | PSMA+ metastatic APMN/S; N=1144; 68% high-volume[^3] | 177Lu-PSMA-617 7.4 GBq q6wk ×≤6 + ADT + ARPI[^3] Radioligand 6 q6-week cycles; ARPI continuous per label + ADT, not stopped at completion of radioligand.[^42] | ADT + ARPI (crossover after rPD allowed)[^3] Continuous ARPI + ADT, per protocol/physician.[^42] | rPFS events 139/572 vs 172/572; median NR vs NR; dry mouth 46% vs 4%[^3] DOR unavailable in retrieved primary abstract/registry; not inferred from rPFS.[^3][^42] | rPFS HR 0.72 (0.58–0.90). OS HR not in Lancet abstract[^3] | Tagawa 2026 Lancet PMID 42561994; FDA 31 Jul 2026[^3] |",
+          "reorganized": "| PSMAddition NCT04720157 | PSMA+ metastatic APMN/S; N=1144; 68% high-volume[^3] | 177Lu-PSMA-617 7.4 GBq q6wk ×≤6 + ADT + ARPI[^3] Radioligand 6 q6-week cycles; ARPI continuous per label + ADT, not stopped at completion of radioligand.[^42] | ADT + ARPI (crossover after rPD allowed)[^3] Continuous ARPI + ADT, per protocol/physician.[^42] | rPFS events 139/572 vs 172/572; median NR vs NR; dry mouth 46% vs 4%[^3] DOR unavailable in retrieved primary abstract/registry; not inferred from rPFS.[^3][^42] | rPFS HR 0.72 (0.58–0.90). OS HR not in Lancet abstract[^3] | Tagawa 2026 Lancet PMID 42561994; FDA 31 Jul 2026[^3] | A PSMA-selected intensification pathway. Prior radioligand exposure must inform later marrow and sequencing assessment.[^3] |"
+        },
+        {
+          "original": "| AMPLITUDE NCT04497844 | HRR-altered mCSPC; N=696; BRCA 56%[^4] | Niraparib + AAP + ADT[^4] Daily niraparib/AAP until progression/toxicity; ongoing ADT; no fixed finite cap.[^41] | Placebo + AAP + ADT[^4] Placebo/AAP until progression/toxicity, with ADT.[^41] | BRCA rPFS NR vs 26 mo; grade 3–4 AE 75% vs 59%[^4] Responders: DOR HR 0.55 (95% CI 0.35–0.86), nominal P=.008; arm-specific medians not supplied in main text. Measurable-disease ORR 72% vs 74%.[^4] | BRCA rPFS HR 0.52 (0.37–0.72); ITT rPFS HR 0.63 (0.49–0.80); OS HR 0.79 (0.59–1.04) immature[^4] | Attard 2025 Nat Med PMID 41057655; FDA Akeega BRCA2 mCSPC 12 Dec 2025[^4] |",
+          "reorganized": "| AMPLITUDE NCT04497844 | HRR-altered mCSPC; N=696; BRCA 56%[^4] | Niraparib + AAP + ADT[^4] Daily niraparib/AAP until progression/toxicity; ongoing ADT; no fixed finite cap.[^41] | Placebo + AAP + ADT[^4] Placebo/AAP until progression/toxicity, with ADT.[^41] | BRCA rPFS NR vs 26 mo; grade 3–4 AE 75% vs 59%[^4] Responders: DOR HR 0.55 (95% CI 0.35–0.86), nominal P=.008; arm-specific medians not supplied in main text. Measurable-disease ORR 72% vs 74%.[^4] | BRCA rPFS HR 0.52 (0.37–0.72); ITT rPFS HR 0.63 (0.49–0.80); OS HR 0.79 (0.59–1.04) immature[^4] | Attard 2025 Nat Med PMID 41057655; FDA Akeega BRCA2 mCSPC 12 Dec 2025[^4] | Apply the US BRCA2-specific indication. Do not generalize the result to every non-BRCA2 HRR alteration.[^4] |"
+        },
+        {
+          "original": "| CAPItello-281 NCT04493853 | Newly diagnosed PTEN-deficient mAPMN/S; N=1012[^12] | Capivasertib 400 mg BID 4 on/3 off + abi + pred + ADT[^12] Capivasertib + AAP until progression/death/withdrawal/toxicity; ongoing castration; no fixed cap.[^43] | Placebo + abi + pred + ADT[^12] Placebo + AAP with same stopping criteria and ongoing castration.[^43] | Median rPFS 33.2 vs 25.7 mo; OS immature at rPFS analysis[^12] DOR unavailable in retrieved primary report/label; rPFS is not a surrogate label for response duration.[^43] | rPFS HR 0.81 (0.66–0.98). OS not mature[^12] | FDA 12 Jun 2026; companion VENTANA PTEN (SP218) RxDx[^12] |",
+          "reorganized": "| CAPItello-281 NCT04493853 | Newly diagnosed PTEN-deficient mAPMN/S; N=1012[^12] | Capivasertib 400 mg BID 4 on/3 off + abi + pred + ADT[^12] Capivasertib + AAP until progression/death/withdrawal/toxicity; ongoing castration; no fixed cap.[^43] | Placebo + abi + pred + ADT[^12] Placebo + AAP with same stopping criteria and ongoing castration.[^43] | Median rPFS 33.2 vs 25.7 mo; OS immature at rPFS analysis[^12] DOR unavailable in retrieved primary report/label; rPFS is not a surrogate label for response duration.[^43] | rPFS HR 0.81 (0.66–0.98). OS not mature[^12] | FDA 12 Jun 2026; companion VENTANA PTEN (SP218) RxDx[^12] | Requires the authorized PTEN-deficiency assay context. OS remains immature in this source set.[^12] |"
+        }
+      ]
+    }
+  ],
+  "queries": [
+    {
+      "query": "CAPItello-281 updated survival ESMO 2026 PubMed concurrent publication",
+      "source": "Original ESMO abstract PDF and targeted PubMed/web search",
+      "date": "2026-10-27",
+      "status": "primary abstract retrieved/read"
+    },
+    {
+      "query": "PEACE-1 long-term survival ESMO 2026 PubMed concurrent publication",
+      "source": "Original ESMO abstract PDF and targeted PubMed/web search",
+      "date": "2026-10-27",
+      "status": "primary abstract retrieved/read"
+    }
+  ]
+}

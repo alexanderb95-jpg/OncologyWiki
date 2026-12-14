@@ -1,0 +1,643 @@
+{
+  "issues": [
+    {
+      "id": "esmo-2026",
+      "meeting": "ESMO",
+      "year": 2026,
+      "title": "ESMO 2026",
+      "date": "2026-10-27",
+      "intro": "Selected decision-relevant reports across GU oncology, including negative trials, mature follow-up and early studies in rare cancers. The ENZARAD companion is an October 2026 journal update of an ESMO 2025 presentation. This is a curated issue, not an exhaustive abstract catalogue.",
+      "items": [
+        {
+          "id": "dasl-hicap",
+          "title": "DASL-HiCaP adds darolutamide to curative-intent RT",
+          "disease": "Prostate cancer",
+          "status": "ESMO 2026 · LBA4 · Interim phase III abstract",
+          "summary": "In 1,106 patients, darolutamide 600 mg twice daily or placebo for 96 weeks accompanied 96 weeks of ADT and locoregional RT. At median follow-up of 3.8 years, four-year conventional-imaging MFS was 95% versus 88% (HR 0.42, 95% CI 0.27–0.66). Grade ≥3 adverse events occurred in 43% versus 36%.",
+          "interpretation": "A positive intensification result for very-high-risk disease. Overall survival benefit is not established.",
+          "limitations": "Definitive and postoperative patients were pooled. Only 15% had prior prostatectomy, so the overall estimate is not a salvage-specific effect. Conference abstract, not a verified new prescribing indication.",
+          "chapter_links": [
+            {
+              "label": "Localized high-risk prostate cancer",
+              "href": "gu/prostate/localized-high-risk.html"
+            },
+            {
+              "label": "Salvage radiotherapy",
+              "href": "gu/prostate/salvage-radiotherapy-post-prostatectomy.html"
+            }
+          ],
+          "sources": [
+            {
+              "label": "Niazi et al. ESMO 2026 LBA4, primary abstract",
+              "url": "https://s3.eu-central-1.amazonaws.com/m-anage.com.storage.esmo/static/esmo2026_abstracts/LBA4.html.pdf"
+            },
+            {
+              "label": "UroToday coverage (article text accessed 28 October 2026)",
+              "url": "https://www.urotoday.com/conference-highlights/esmo-2026/esmo-2026-prostate-cancer/172748-esmo-2026-dasl-hicap-anzup1801-darolutamide-with-adt-and-definitive-or-salvage-locoregional-radiation-therapy-for-localized-very-high-risk-prostate-cancer-interim-analysis-of-an-international-placebo-controlled-randomized-phase-3-trial.html"
+            }
+          ],
+          "summary_refs": [
+            1
+          ],
+          "interpretation_refs": [
+            1
+          ],
+          "limitations_refs": [
+            1
+          ]
+        },
+        {
+          "id": "volga",
+          "title": "VOLGA reports survival benefit without cisplatin",
+          "disease": "Bladder cancer",
+          "status": "ESMO 2026 · LBA2 · Concurrent NEJM publication",
+          "summary": "For cisplatin-ineligible or declining MIBC, three neoadjuvant durvalumab–EV cycles followed by cystectomy and nine adjuvant durvalumab cycles improved 24-month EFS (63.5% versus 45.1%, HR 0.51, 95% CI 0.38–0.67) and overall survival (78.4% versus 69.4%, HR 0.58, 95% CI 0.40–0.83) versus cystectomy followed by observation or locally approved adjuvant treatment.",
+          "interpretation": "The doublet comparison randomized 233 versus 229 patients. EV was confined to the neoadjuvant phase. This was not a comparison against perioperative EV–pembrolizumab.",
+          "limitations": "Grade ≥3 adverse events of any cause occurred in 71.1% versus 50.2%. The separate tremelimumab-containing arm also improved EFS but was not directly compared with the doublet. Publication does not itself establish regulatory approval.",
+          "chapter_links": [
+            {
+              "label": "Perioperative MIBC",
+              "href": "gu/bladder/neoadjuvant-mibc.html"
+            }
+          ],
+          "sources": [
+            {
+              "label": "Powles et al. NEJM 2026, PMID 42929692 (abstract read)",
+              "url": "https://pubmed.ncbi.nlm.nih.gov/42929692/"
+            },
+            {
+              "label": "ESMO 2026 LBA2, primary abstract",
+              "url": "https://s3.eu-central-1.amazonaws.com/m-anage.com.storage.esmo/static/esmo2026_abstracts/LBA2.html.pdf"
+            }
+          ],
+          "summary_refs": [
+            1,
+            2
+          ],
+          "interpretation_refs": [
+            1,
+            2
+          ],
+          "limitations_refs": [
+            1
+          ]
+        },
+        {
+          "id": "pe-pe",
+          "title": "PE-PE tests one year of pembrolizumab around MDT",
+          "disease": "Kidney cancer",
+          "status": "ESMO 2026 · LBA88 · Randomized phase II abstract",
+          "summary": "Among 85 patients after nephrectomy with ≤3 metastases within five years of nephrectomy or previous metastasectomy, pembrolizumab 400 mg every six weeks for nine cycles plus surgery or SABR to all metastatic sites was compared with MDT alone. Median RFS was 25.4 versus 11.0 months (HR 0.47, 95% CI 0.24–0.92).",
+          "interpretation": "A signal supporting systemic treatment around MDT in a selected oligometastatic population. The first pembrolizumab dose preceded MDT.",
+          "limitations": "Median follow-up was 17.5 months, with only two deaths. This does not establish an OS benefit or equivalence to metastatic combination therapy. Grade 3 adverse events occurred in 7% versus 3%. Conference-only evidence.",
+          "chapter_links": [
+            {
+              "label": "Oligometastatic and locally advanced RCC",
+              "href": "gu/kidney/oligometastatic-locally-advanced.html"
+            }
+          ],
+          "sources": [
+            {
+              "label": "Iacovelli et al. ESMO 2026 LBA88, primary abstract",
+              "url": "https://s3.eu-central-1.amazonaws.com/m-anage.com.storage.esmo/static/esmo2026_abstracts/LBA88.html.pdf"
+            }
+          ]
+        },
+        {
+          "id": "capitello-281-os",
+          "title": "CAPItello-281 updated survival",
+          "disease": "Prostate",
+          "status": "ESMO 2026 · LBA56 · Published survival update",
+          "summary": "Capivasertib versus placebo, each with abiraterone/prednisone and ADT, yielded median OS 57.4 versus 46.5 months, HR 0.82 (95% CI 0.68–0.99), in 1,012 patients with PTEN-deficient de novo mHSPC.",
+          "interpretation": "The favorable OS estimate did not cross the alpha-controlled significance threshold. This updates counseling without establishing a definitive survival advantage.",
+          "limitations": "Ad hoc descriptive analysis at 41.6% OS maturity. The PTEN IHC-defined population should not be generalized to every genomic PTEN alteration.",
+          "chapter_links": [
+            {
+              "label": "mHSPC",
+              "href": "gu/prostate/mhspc.html#capitello-281-updated-survival-esmo-2026"
+            }
+          ],
+          "sources": [
+            {
+              "label": "Original ESMO 2026 LBA56 abstract",
+              "url": "https://s3.eu-central-1.amazonaws.com/m-anage.com.storage.esmo/static/esmo2026_abstracts/LBA56.html.pdf"
+            },
+            {
+              "label": "Concurrent Annals of Oncology update",
+              "url": "https://pubmed.ncbi.nlm.nih.gov/42918424/"
+            }
+          ],
+          "summary_refs": [
+            1
+          ],
+          "interpretation_refs": [
+            1
+          ],
+          "limitations_refs": [
+            1
+          ]
+        },
+        {
+          "id": "proteus-substudy",
+          "title": "PROTEUS substudy uses a surgery-alone control",
+          "disease": "Prostate",
+          "status": "ESMO 2026 · LBA53 · Conference abstract",
+          "summary": "The randomized PROTEUS substudy compared one year of perioperative apalutamide + ADT with immediate RP/PLND alone in 408 patients with high-risk localized or locally advanced M0 prostate cancer. EFS HR was 0.38 (95% CI 0.26–0.55) and MFS HR 0.49 (0.26–0.90).",
+          "interpretation": "The surgery-alone control addresses a practical limitation of the main PROTEUS trial. Grade 3–4 adverse events were 30.7% versus 21.7%.",
+          "limitations": "Open-label substudy with 37.8-month median follow-up. EFS includes biochemical failure. MFS used conventional or PSMA PET imaging. It does not establish superiority over an RT-based strategy or an OS benefit.",
+          "chapter_links": [
+            {
+              "label": "localized-high-risk",
+              "href": "gu/prostate/localized-high-risk.html#proteus-surgery-alone-substudy-esmo-2026"
+            }
+          ],
+          "sources": [
+            {
+              "label": "Original ESMO 2026 LBA53 abstract",
+              "url": "https://s3.eu-central-1.amazonaws.com/m-anage.com.storage.esmo/static/esmo2026_abstracts/LBA53.html.pdf"
+            }
+          ],
+          "summary_refs": [
+            1
+          ],
+          "interpretation_refs": [
+            1
+          ],
+          "limitations_refs": [
+            1
+          ]
+        },
+        {
+          "id": "keynote-365-nepc",
+          "title": "KEYNOTE-365 offers a randomized NEPC signal",
+          "disease": "Prostate",
+          "status": "ESMO 2026 · 2217RO · Conference abstract",
+          "summary": "In 70 treated patients with metastatic NEPC, pembrolizumab + carboplatin/etoposide versus chemotherapy alone produced median OS 10.2 versus 7.1 months, HR 0.33 (95% CI 0.17–0.63). ORR among patients with measurable disease was 28% (10/36) versus 15% (4/27) and median DOR 5.9 versus 4.5 months.",
+          "interpretation": "A randomized prostate-specific signal strengthens the rationale for further immunochemotherapy trials in this rare phenotype.",
+          "limitations": "Phase Ib/II cohort with no formal hypothesis testing. The rPFS CI crossed 1. PD-L1 analyses were small and post hoc. This is not phase III confirmation or evidence of a new FDA indication.",
+          "chapter_links": [
+            {
+              "label": "neuroendocrine-small-cell",
+              "href": "gu/prostate/neuroendocrine-small-cell.html#keynote-365-cohort-i-esmo-2026"
+            }
+          ],
+          "sources": [
+            {
+              "label": "Original ESMO 2026 2217RO abstract",
+              "url": "https://s3.eu-central-1.amazonaws.com/m-anage.com.storage.esmo/static/esmo2026_abstracts/2217RO.html.pdf"
+            }
+          ],
+          "summary_refs": [
+            1
+          ],
+          "interpretation_refs": [
+            1
+          ],
+          "limitations_refs": [
+            1
+          ]
+        },
+        {
+          "id": "peace-1-long-term",
+          "title": "PEACE-1 long-term survival",
+          "disease": "Prostate",
+          "status": "ESMO 2026 · 2215O · Conference abstract · Long-term survival update",
+          "summary": "At 7.7 years of follow-up, adding abiraterone/prednisone to ADT/docetaxel yielded median OS 6.2 versus 4.4 years, HR 0.68 (95% CI 0.56–0.82), in the 710-patient docetaxel subgroup. Eight-year OS was 40.3% versus 27.1%.",
+          "interpretation": "The benefit of upfront triplet therapy against ADT/docetaxel persists well beyond early disease control.",
+          "limitations": "This is not a comparison with ADT/ARPI. Low-volume OS HR 0.74 (95% CI 0.52–1.05) remains imprecise despite no detected volume interaction. DOR is not reported in this update.",
+          "chapter_links": [
+            {
+              "label": "mHSPC",
+              "href": "gu/prostate/mhspc.html#peace-1-long-term-survival-esmo-2026"
+            }
+          ],
+          "sources": [
+            {
+              "label": "Original ESMO 2026 2215O abstract",
+              "url": "https://s3.eu-central-1.amazonaws.com/m-anage.com.storage.esmo/static/esmo2026_abstracts/2215O.html.pdf"
+            }
+          ],
+          "summary_refs": [
+            1
+          ],
+          "interpretation_refs": [
+            1
+          ],
+          "limitations_refs": [
+            1
+          ]
+        },
+        {
+          "id": "enzarad-journal-update",
+          "title": "ENZARAD publication confirms a negative overall result",
+          "disease": "Prostate",
+          "status": "October 2026 · Journal publication",
+          "summary": "The October 2026 ENZARAD publication reports 8-year MFS 74% with enzalutamide versus 72% with an older NSAA, HR 0.88 (95% CI 0.67–1.15), P=0.34, on a definitive-RT/24-month ADT backbone.",
+          "interpretation": "This negative overall phase III result is an important counterweight to positive intensification studies. A pelvic-node RT subgroup signal does not establish an overall treatment benefit.",
+          "limitations": "Journal publication during ESMO week, not a newly verified ESMO 2026 presentation. Primary journal abstract accessed, full report unavailable. Do not infer equivalence among ARPIs or a proven predictive pelvic-RT interaction.",
+          "chapter_links": [
+            {
+              "label": "localized-high-risk",
+              "href": "gu/prostate/localized-high-risk.html#enzarad-october-2026-journal-update"
+            }
+          ],
+          "sources": [
+            {
+              "label": "ENZARAD primary JCO abstract",
+              "url": "https://pubmed.ncbi.nlm.nih.gov/42921729/"
+            }
+          ],
+          "summary_refs": [
+            1
+          ],
+          "interpretation_refs": [
+            1
+          ],
+          "limitations_refs": [
+            1
+          ],
+          "meeting_label": "October 2026 journal companion"
+        },
+        {
+          "id": "keynote-866",
+          "title": "KEYNOTE-866 does not improve EFS with pembrolizumab plus GC",
+          "disease": "Bladder cancer",
+          "status": "ESMO 2026 · 4735O · Concurrent Annals of Oncology publication",
+          "summary": "In 907 cisplatin-eligible MIBC patients, pembrolizumab or placebo accompanied four GC cycles before cystectomy and continued for 13 postoperative cycles. At median follow-up 60.9 months, five-year EFS was 63.5% versus 61.9% (HR 0.88, 95% CI 0.71–1.10). Grade ≥3 treatment-emergent AEs were 80.2% versus 75.1%.",
+          "interpretation": "Adding pembrolizumab to this GC/surgery schedule did not significantly improve EFS.",
+          "limitations": "pCR and OS were not formally tested after the negative primary endpoint. Results cannot be transferred to other perioperative regimens. Journal abstract and congress abstract were read, full journal text was inaccessible.",
+          "chapter_links": [
+            {
+              "label": "KEYNOTE-866 in clinical chapter",
+              "href": "gu/bladder/neoadjuvant-mibc.html"
+            }
+          ],
+          "sources": [
+            {
+              "label": "KEYNOTE-866 ESMO 2026 4735O",
+              "url": "https://s3.eu-central-1.amazonaws.com/m-anage.com.storage.esmo/static/esmo2026_abstracts/4735O.html.pdf"
+            },
+            {
+              "label": "KEYNOTE-866 primary publication (abstract read)",
+              "url": "https://pubmed.ncbi.nlm.nih.gov/42918422/"
+            }
+          ]
+        },
+        {
+          "id": "energize",
+          "title": "ENERGIZE misses both EFS and pCR endpoints",
+          "disease": "Bladder cancer",
+          "status": "ESMO 2026 · 4736O · Phase III abstract",
+          "summary": "In 653 cisplatin-eligible MIBC patients, four nivolumab/GC cycles followed by surgery and nine nivolumab cycles were compared with four GC cycles and surgery without adjuvant nivolumab. At median follow-up 54.5 months, EFS HR was 0.94 (95.74% CI 0.71–1.25). pCR was 39.1% versus 29.6%, without statistical significance.",
+          "interpretation": "Neither primary endpoint improved significantly. This perioperative result is distinct from evidence for adjuvant nivolumab after surgery.",
+          "limitations": "OS was immature. Numerical pCR improvement does not establish EFS benefit or equivalence. Abstract-reported grade ≥3 TRAEs were 45.9% versus 49.5%, with a discrepant later news summary documented in the chapter ledger.",
+          "chapter_links": [
+            {
+              "label": "ENERGIZE / CA017-078 in clinical chapter",
+              "href": "gu/bladder/neoadjuvant-mibc.html"
+            }
+          ],
+          "sources": [
+            {
+              "label": "ENERGIZE / CA017-078 ESMO 2026 4736O",
+              "url": "https://s3.eu-central-1.amazonaws.com/m-anage.com.storage.esmo/static/esmo2026_abstracts/4736O.html.pdf"
+            }
+          ]
+        },
+        {
+          "id": "potomac-papillary",
+          "title": "POTOMAC clarifies benefit and immune burden in papillary-only NMIBC",
+          "disease": "Bladder cancer",
+          "status": "ESMO 2026 · 4737RO · Exploratory subgroup abstract",
+          "summary": "In BCG-naïve high-risk papillary-only NMIBC, durvalumab for 13 four-week cycles plus BCG induction/maintenance through month 24 was compared with the same BCG alone. High-risk events occurred in 28/217 versus 44/220 patients. Cystectomy-free survival HR was 0.59 (95% CI 0.38–0.92). Grade 3/4 TRAEs were 23% versus 3%.",
+          "interpretation": "Recurrence reduction must be weighed against added systemic immune toxicity.",
+          "limitations": "This was a post hoc subgroup analysis. Cystectomy-free survival includes death. Cystectomy alone was not significantly reduced (HR 0.51, 95% CI 0.18–1.32), and metastasis or OS benefit is not established.",
+          "chapter_links": [
+            {
+              "label": "POTOMAC papillary-only subgroup in clinical chapter",
+              "href": "gu/bladder/nmibc.html"
+            }
+          ],
+          "sources": [
+            {
+              "label": "POTOMAC papillary-only subgroup ESMO 2026 4737RO",
+              "url": "https://s3.eu-central-1.amazonaws.com/m-anage.com.storage.esmo/static/esmo2026_abstracts/4737RO.html.pdf"
+            },
+            {
+              "label": "POTOMAC parent trial (2025), treatment schedule source (abstract read)",
+              "url": "https://pubmed.ncbi.nlm.nih.gov/41115436/"
+            }
+          ]
+        },
+        {
+          "id": "trophy-u01-cohort7",
+          "title": "Dual ADC plus ICI has early activity but substantial toxicity",
+          "disease": "Metastatic urothelial cancer",
+          "status": "ESMO 2026 · 4742O · Early-phase abstract",
+          "summary": "This single-arm phase Ib study treated 21 patients with untreated unresectable locally advanced/metastatic UC using sacituzumab govitecan, EV and zimberelimab every three weeks with mandatory primary G-CSF. Confirmed ORR was 72% among 18 efficacy-evaluable patients, including three CRs. Grade ≥3 treatment-emergent AEs occurred in 62%, and 33% discontinued at least one drug.",
+          "interpretation": "An investigational activity signal with substantial toxicity, not evidence of superiority over EV/pembrolizumab.",
+          "limitations": "Small uncontrolled cohort. DOR, PFS, OS and total treatment cap were not reported.",
+          "chapter_links": [
+            {
+              "label": "TROPHY-U-01 cohort 7 in clinical chapter",
+              "href": "gu/bladder/muc.html"
+            }
+          ],
+          "sources": [
+            {
+              "label": "TROPHY-U-01 cohort 7 ESMO 2026 4742O",
+              "url": "https://s3.eu-central-1.amazonaws.com/m-anage.com.storage.esmo/static/esmo2026_abstracts/4742O.html.pdf"
+            }
+          ]
+        },
+        {
+          "id": "wutsup-02",
+          "title": "WUTSUP-02 reports a perioperative ADC–ICI signal in UTUC",
+          "disease": "Upper tract urothelial cancer",
+          "status": "ESMO 2026 · 4749RO · Early-phase abstract",
+          "summary": "In cT2–4N0–2M0 UTUC, 42 patients received four tislelizumab/disitamab vedotin cycles before nephroureterectomy and eight planned postoperative tislelizumab cycles. Among 39 evaluable/resected patients, pCR was 28.2% and ORR 79.5%. At median follow-up 24 months, two-year OS was 87.1% and MFS 83.9%.",
+          "interpretation": "A perioperative ADC–ICI signal warranting comparative testing, not evidence of superiority to platinum.",
+          "limitations": "Single-arm phase II analysis excludes three enrolled patients from response assessment. DOR and graded toxicity rates were not reported. Small exploratory HER2 subgroups do not establish predictive selection.",
+          "chapter_links": [
+            {
+              "label": "WUTSUP-02 in clinical chapter",
+              "href": "gu/utuc/neoadjuvant-node-positive.html"
+            }
+          ],
+          "sources": [
+            {
+              "label": "WUTSUP-02 ESMO 2026 4749RO",
+              "url": "https://s3.eu-central-1.amazonaws.com/m-anage.com.storage.esmo/static/esmo2026_abstracts/4749RO.html.pdf"
+            }
+          ]
+        },
+        {
+          "id": "ixotatug-gct",
+          "title": "CLDN6-targeted ADC shows an early salvage signal in germ-cell tumors",
+          "disease": "Germ-cell cancer",
+          "status": "ESMO 2026 · 1210RO · Early-phase abstract",
+          "summary": "The original phase I abstract included 12 heavily pretreated GCT patients, comprising nine testicular, two ovarian and one extragonadal tumor, treated with ixotatug vedotin every three weeks. ORR was 50% among ten efficacy-evaluable patients. Median DOR was 4.5 months (95% CI 1.9–not estimable). Grade 3/4 neutropenia occurred in three patients and sensory neuropathy in two.",
+          "interpretation": "An early CLDN6-directed salvage signal, not a replacement for established curative salvage.",
+          "limitations": "Small uncontrolled, mixed-tumor and mixed-dose cohort. Total treatment cap was not reported. Original abstract counts differ from later presentation reports. Updated primary presentation verification remains pending and readouts are not pooled.",
+          "chapter_links": [
+            {
+              "label": "Ixotatug vedotin GCT cohort in clinical chapter",
+              "href": "gu/testis/relapsed-refractory.html"
+            }
+          ],
+          "sources": [
+            {
+              "label": "Ixotatug vedotin GCT cohort ESMO 2026 1210RO",
+              "url": "https://s3.eu-central-1.amazonaws.com/m-anage.com.storage.esmo/static/esmo2026_abstracts/1210RO.html.pdf"
+            }
+          ]
+        },
+        {
+          "id": "toripalimab-tip",
+          "title": "Toripalimab–TIP has a penile-cancer signal with frequent severe toxicity",
+          "disease": "Penile cancer",
+          "status": "ESMO 2026 · 1209RO · Early-phase abstract",
+          "summary": "In 25 chemotherapy-naïve patients with locally advanced penile SCC, up to four toripalimab/TIP cycles preceded surgery, followed by up to 17 toripalimab cycles. ORR was 84%. At median follow-up 16.1 months, 12-month EFS was 72% and OS 88%. Grade 3–4 TRAEs occurred in 84%, with no treatment-related deaths.",
+          "interpretation": "Investigational activity accompanied by frequent severe toxicity.",
+          "limitations": "Single-arm phase II cohort requiring ≥2 cycles, without a TIP control to isolate immunotherapy benefit. DOR was not reported and survival follow-up remains short. The unclear pCR denominator prevents reliable counseling with that percentage.",
+          "chapter_links": [
+            {
+              "label": "Neoadjuvant toripalimab plus TIP in clinical chapter",
+              "href": "gu/penile/advanced.html"
+            }
+          ],
+          "sources": [
+            {
+              "label": "Neoadjuvant toripalimab plus TIP ESMO 2026 1209RO",
+              "url": "https://s3.eu-central-1.amazonaws.com/m-anage.com.storage.esmo/static/esmo2026_abstracts/1209RO.html.pdf"
+            }
+          ]
+        },
+        {
+          "id": "litespark012-esmo-2026",
+          "title": "LITESPARK-012 does not support first-line triplet intensification",
+          "disease": "Metastatic RCC",
+          "status": "ESMO 2026 · phase III · concurrent publication",
+          "summary": "In 1,688 untreated advanced ccRCC patients, adding belzutifan or quavonlimab to pembrolizumab/lenvatinib did not improve PFS or OS. Median PFS was 20.8 and 20.7 months versus 23.7 with the doublet.",
+          "interpretation": "Any-drug AE discontinuation rose to 51.6% and 51.4% versus 36.2%. Retain the doublet rather than routine triplet intensification.",
+          "limitations": "This first-line trial does not negate post-PD-(L)1 LITESPARK-011. DOR was not reported in the retrieved abstracts.",
+          "chapter_links": [
+            {
+              "label": "Metastatic RCC",
+              "href": "gu/kidney/mrcc.html#esmo-2026-systemic-therapy-updates"
+            }
+          ],
+          "sources": [
+            {
+              "label": "ESMO 2026 abstract 3586O",
+              "url": "https://s3.eu-central-1.amazonaws.com/m-anage.com.storage.esmo/static/esmo2026_abstracts/3586O.html.pdf"
+            },
+            {
+              "label": "Concurrent Annals of Oncology publication",
+              "url": "https://pubmed.ncbi.nlm.nih.gov/42927856/"
+            }
+          ],
+          "summary_refs": [
+            1
+          ],
+          "interpretation_refs": [
+            1
+          ],
+          "limitations_refs": [
+            1
+          ]
+        },
+        {
+          "id": "litespark011-final-esmo-2026",
+          "title": "LITESPARK-011 final analysis retains response benefit but no significant OS gain",
+          "disease": "Metastatic RCC",
+          "status": "ESMO 2026 · final phase III · concurrent publication",
+          "summary": "After anti-PD-(L)1, belzutifan/lenvatinib versus cabozantinib produced median PFS 14.8 versus 10.8 months and median DOR 22.0 versus 11.9 months.",
+          "interpretation": "Median OS was 33.7 versus 28.6 months, HR 0.85 (95% CI 0.70–1.03). One-sided P=.04689 missed the prespecified .0223 boundary.",
+          "limitations": "PFS and ORR were already significant at earlier analyses and were not formally retested. Grade ≥3 treatment-emergent AEs were 85.4% versus 83.0%.",
+          "chapter_links": [
+            {
+              "label": "Metastatic RCC",
+              "href": "gu/kidney/mrcc.html#esmo-2026-systemic-therapy-updates"
+            }
+          ],
+          "sources": [
+            {
+              "label": "ESMO 2026 abstract 3587O",
+              "url": "https://s3.eu-central-1.amazonaws.com/m-anage.com.storage.esmo/static/esmo2026_abstracts/3587O.html.pdf"
+            },
+            {
+              "label": "Concurrent Annals of Oncology final analysis",
+              "url": "https://pubmed.ncbi.nlm.nih.gov/42927855/"
+            }
+          ],
+          "summary_refs": [
+            1
+          ],
+          "interpretation_refs": [
+            1
+          ],
+          "limitations_refs": [
+            1
+          ]
+        },
+        {
+          "id": "keynote564-final-esmo-2026",
+          "title": "KEYNOTE-564 maintains survival benefit at seven years",
+          "disease": "Adjuvant clear-cell RCC",
+          "status": "ESMO 2026 · final phase III follow-up",
+          "summary": "At 85.9-month median follow-up, one year of adjuvant pembrolizumab versus placebo yielded 7-year DFS 57.2% versus 44.6% and OS 82.3% versus 76.6%.",
+          "interpretation": "Final DFS HR was 0.68 (95% CI 0.56–0.82) and OS HR 0.70 (0.53–0.92). The benefit persists after the finite treatment course.",
+          "limitations": "Longer follow-up of the same trial, not independent replication. Applies to increased-risk clear-cell RCC. DOR is not an adjuvant endpoint.",
+          "chapter_links": [
+            {
+              "label": "Adjuvant clear-cell RCC",
+              "href": "gu/kidney/adjuvant-ccrcc.html#esmo-2026-final-keynote-564-follow-up"
+            }
+          ],
+          "sources": [
+            {
+              "label": "ESMO 2026 abstract 3589RO",
+              "url": "https://s3.eu-central-1.amazonaws.com/m-anage.com.storage.esmo/static/esmo2026_abstracts/3589RO.html.pdf"
+            }
+          ],
+          "summary_refs": [
+            1
+          ],
+          "interpretation_refs": [
+            1
+          ],
+          "limitations_refs": [
+            1
+          ]
+        },
+        {
+          "id": "xmab819-esmo-2026",
+          "title": "XmAb819 adds an early T-cell engager signal in heavily pretreated RCC",
+          "disease": "Metastatic RCC",
+          "status": "ESMO 2026 · investigational phase I",
+          "summary": "The ENPP3×CD3 bispecific produced 27% ORR, including unconfirmed responses, in 60 target-dose patients with a postbaseline scan. Grade ≥3 treatment-related AEs occurred in 61% of the 101-patient IV safety population.",
+          "interpretation": "A potential trial option after ICI and VEGFR therapy, including patients previously exposed to HIF-2 inhibition.",
+          "limitations": "Selected response-evaluable subset, no comparator and short follow-up. Median follow-up of ongoing responders was 21 weeks. Median DOR was not reported.",
+          "chapter_links": [
+            {
+              "label": "Metastatic RCC",
+              "href": "gu/kidney/mrcc.html#esmo-2026-early-phase-research"
+            }
+          ],
+          "sources": [
+            {
+              "label": "ESMO 2026 abstract 3588O",
+              "url": "https://s3.eu-central-1.amazonaws.com/m-anage.com.storage.esmo/static/esmo2026_abstracts/3588O.html.pdf"
+            }
+          ],
+          "summary_refs": [
+            1
+          ],
+          "interpretation_refs": [
+            1
+          ],
+          "limitations_refs": [
+            1
+          ]
+        },
+        {
+          "id": "reprint-esmo-2026",
+          "title": "REPRINT signal is confined to medullary-phenotype tumors in a tiny cohort",
+          "disease": "Non-clear-cell RCC",
+          "status": "ESMO 2026 · investigational phase II first stage",
+          "summary": "EV/pembrolizumab produced responses in 2/9 evaluable patients, both with SMARCB1-deficient RCCU-MP. None of the 7 collecting-duct carcinoma patients responded.",
+          "interpretation": "Preserve the histology distinction when discussing trial eligibility. These results do not justify routine EV/pembrolizumab for collecting-duct carcinoma.",
+          "limitations": "Only 9 evaluable patients and median follow-up 3.9 months. DOR not reported. No observed grade 3–4 AEs does not establish safety.",
+          "chapter_links": [
+            {
+              "label": "Non-clear-cell RCC",
+              "href": "gu/kidney/non-clear-cell.html#esmo-2026-rare-histology-research"
+            }
+          ],
+          "sources": [
+            {
+              "label": "ESMO 2026 abstract 3612RO",
+              "url": "https://s3.eu-central-1.amazonaws.com/m-anage.com.storage.esmo/static/esmo2026_abstracts/3612RO.html.pdf"
+            }
+          ],
+          "summary_refs": [
+            1
+          ],
+          "interpretation_refs": [
+            1
+          ],
+          "limitations_refs": [
+            1
+          ]
+        },
+        {
+          "id": "papmet2-esmo-2026",
+          "title": "PAPMET2 suggests a PFS signal but closed far short of its target",
+          "disease": "Non-clear-cell RCC",
+          "status": "ESMO 2026 · randomized phase II · severe under-accrual",
+          "summary": "Cabozantinib/atezolizumab versus cabozantinib in metastatic papillary RCC yielded PFS HR 0.46 (90% CI 0.22–0.97), one-sided P=.043. Only 33 patients were eligible versus 180 planned.",
+          "interpretation": "No OS improvement was established, HR 1.67 (90% CI 0.59–4.7). This is a limited randomized signal, not a definitive ranking of modern IO/TKI options.",
+          "limitations": "Early closure for poor accrual. The reported confidence intervals are 90%, not 95%. DOR and total treatment duration were not reported in the abstract.",
+          "chapter_links": [
+            {
+              "label": "Non-clear-cell RCC",
+              "href": "gu/kidney/non-clear-cell.html#esmo-2026-randomized-papillary-rcc-evidence"
+            }
+          ],
+          "sources": [
+            {
+              "label": "ESMO 2026 abstract 3591RO",
+              "url": "https://s3.eu-central-1.amazonaws.com/m-anage.com.storage.esmo/static/esmo2026_abstracts/3591RO.html.pdf"
+            }
+          ],
+          "summary_refs": [
+            1
+          ],
+          "interpretation_refs": [
+            1
+          ],
+          "limitations_refs": [
+            1
+          ]
+        },
+        {
+          "id": "jnj-6143-esmo-2026",
+          "title": "JNJ-6143 updated RIPTAC signal at the selected phase II dose",
+          "disease": "Metastatic castration-resistant prostate cancer",
+          "status": "ESMO 2026 · investigational phase I · updated presenter deck",
+          "summary": "At the September 21, 2026 cutoff, NCT06800313 had treated 105 patients; 38 received the selected 50-mg once-daily RP2D in 21-day cycles after a median four prior metastatic systemic lines. In the 50-mg cohort, confirmed PSA50/PSA90 were 77%/48% (n=31), and confirmed ORR was 69% (11/16), DCR 88%, with median DOR 11.0 months (95% CI 5.9–NE).",
+          "interpretation": "This updated single-arm phase I signal supports clinical-trial consideration after extensive prior therapy, not comparative efficacy, approval or standard-of-care use. At 5.6-month median follow-up, 27/38 remained on treatment; no fixed total treatment cap was reported.",
+          "limitations": "The dose-selected cohorts were small and uncontrolled. At 50 mg, any TRAE occurred in 58%; the two initially classified grade ≥3 TRAEs were reclassified after cutoff as unrelated, and treatment-related interruption/reduction/discontinuation occurred in 11%/3%/3%. The March 18 abstract (N=52; 50-mg n=17) remains a distinct earlier snapshot.",
+          "chapter_links": [
+            {
+              "label": "mCRPC",
+              "href": "gu/prostate/mCRPC.html#jnj-6143-riptac-esmo-2026"
+            }
+          ],
+          "sources": [
+            {
+              "label": "ESMO 2026 abstract 2216O (March 18 cutoff; historical snapshot)",
+              "url": "https://s3.eu-central-1.amazonaws.com/m-anage.com.storage.esmo/static/esmo2026_abstracts/2216O.html.pdf"
+            },
+            {
+              "label": "Garmezy et al. ESMO 2026 presenter slides (September 21 cutoff)",
+              "url": "https://www.jnjmedicalconnect.com/media/attestation/congresses/oncology/2026/esmo/safety-and-efficacy-of-jnj6143-a-firstinclass-oral-artargeted-regulated-ind.pdf"
+            }
+          ],
+          "summary_refs": [
+            2
+          ],
+          "interpretation_refs": [
+            2
+          ],
+          "limitations_refs": [
+            1,
+            2
+          ]
+        }
+      ],
+      "updated": "2026-10-29"
+    }
+  ]
+}

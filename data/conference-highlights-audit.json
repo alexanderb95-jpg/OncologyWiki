@@ -1,0 +1,700 @@
+{
+  "review_scope": "Expanded GU issue with 21 selected reports, including an explicitly labeled October 2026 ENZARAD publication companion. Independent source and editorial reviews required for final content hash.",
+  "retrieved_at": "2026-10-29",
+  "author_ids": [
+    "/root",
+    "/root/esmo_prostate_expansion",
+    "/root/esmo_bladder_expansion",
+    "/root/esmo_kidney_expansion"
+  ],
+  "claims": [
+    {
+      "item_id": "dasl-hicap",
+      "fields": [
+        "summary",
+        "interpretation",
+        "limitations"
+      ],
+      "sources": [
+        {
+          "label": "Niazi et al. ESMO 2026 LBA4, primary abstract",
+          "url": "https://s3.eu-central-1.amazonaws.com/m-anage.com.storage.esmo/static/esmo2026_abstracts/LBA4.html.pdf"
+        },
+        {
+          "label": "UroToday coverage (article text accessed 28 October 2026)",
+          "url": "https://www.urotoday.com/conference-highlights/esmo-2026/esmo-2026-prostate-cancer/172748-esmo-2026-dasl-hicap-anzup1801-darolutamide-with-adt-and-definitive-or-salvage-locoregional-radiation-therapy-for-localized-very-high-risk-prostate-cancer-interim-analysis-of-an-international-placebo-controlled-randomized-phase-3-trial.html",
+          "retrieved_at": "2026-10-28",
+          "locations": "Article body, eligibility and treatment-exposure paragraphs, primary MFS results and exploratory outcome paragraphs.",
+          "access_method": "Chrome rendered article text"
+        }
+      ],
+      "locations": "ESMO LBA4 PDF page 1, Methods (96-week components), Results (N, prior RP, follow-up, MFS, toxicity), outcome table (OS).",
+      "verification": "Primary abstract text retrieved and read. Interpretations confined to design, comparator and outcome maturity.",
+      "access_limits": "Primary conference abstract read on 2026-10-27. Automated UroToday retrieval returned HTTP 403 on 2026-10-27 and 2026-10-28. Article text was successfully accessed and read through Chrome on 2026-10-28. The primary ESMO abstract remains the verification source for clinical claims. No full journal report located in the prior focused PubMed search.",
+      "retrieved_at": "2026-10-27"
+    },
+    {
+      "item_id": "volga",
+      "fields": [
+        "summary",
+        "interpretation",
+        "limitations"
+      ],
+      "sources": [
+        {
+          "label": "Powles et al. NEJM 2026, PMID 42929692 (abstract read)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42929692/"
+        },
+        {
+          "label": "ESMO 2026 LBA2, primary abstract",
+          "url": "https://s3.eu-central-1.amazonaws.com/m-anage.com.storage.esmo/static/esmo2026_abstracts/LBA2.html.pdf"
+        }
+      ],
+      "locations": "PMID 42929692 abstract Methods and Results via NCBI efetch XML. ESMO LBA2 PDF page 1 Methods for control options and neoadjuvant/adjuvant components; Results for interim status.",
+      "verification": "Primary abstract text retrieved and read. Interpretations confined to design, comparator and outcome maturity.",
+      "access_limits": "Journal abstract and primary conference abstract read. No PMCID listed. NEJM full text/PDF returned HTTP 403. Primary abstract gives exact published percentages; conference abstract rounds them.",
+      "retrieved_at": "2026-10-27"
+    },
+    {
+      "item_id": "pe-pe",
+      "fields": [
+        "summary",
+        "interpretation",
+        "limitations"
+      ],
+      "sources": [
+        {
+          "label": "Iacovelli et al. ESMO 2026 LBA88, primary abstract",
+          "url": "https://s3.eu-central-1.amazonaws.com/m-anage.com.storage.esmo/static/esmo2026_abstracts/LBA88.html.pdf"
+        }
+      ],
+      "locations": "ESMO LBA88 PDF page 1 Methods for eligibility, randomization, dose/duration and MDT timing; Results for RFS, follow-up, death counts and grade 3 AEs.",
+      "verification": "Primary abstract text retrieved and read. Interpretations confined to design, comparator and outcome maturity.",
+      "access_limits": "Primary conference abstract read via curl and pypdf. No full journal report located in focused search. No OS benefit established by the reported two deaths.",
+      "retrieved_at": "2026-10-27"
+    },
+    {
+      "item_id": "capitello-281-os",
+      "fields": [
+        "summary",
+        "interpretation",
+        "limitations"
+      ],
+      "sources": [
+        {
+          "label": "Original ESMO 2026 LBA56 abstract",
+          "url": "https://s3.eu-central-1.amazonaws.com/m-anage.com.storage.esmo/static/esmo2026_abstracts/LBA56.html.pdf"
+        },
+        {
+          "label": "Concurrent Annals of Oncology update",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42918424/"
+        }
+      ],
+      "locations": "Abstract Methods and Results, Table LBA56 and its asterisk/dagger statistical footnotes. Journal abstract Methods and Results independently cross-checked via PubMed XML.",
+      "verification": "Primary original abstract read directly and numbers checked. Author extraction, independent review pending.",
+      "access_limits": "[Concurrent Annals of Oncology survival update, PMID 42918424](https://pubmed.ncbi.nlm.nih.gov/42918424/), primary abstract retrieved/read via PubMed XML. Publisher full text not retrieved.",
+      "retrieved_at": "2026-10-27"
+    },
+    {
+      "item_id": "proteus-substudy",
+      "fields": [
+        "summary",
+        "interpretation",
+        "limitations"
+      ],
+      "sources": [
+        {
+          "label": "Original ESMO 2026 LBA53 abstract",
+          "url": "https://s3.eu-central-1.amazonaws.com/m-anage.com.storage.esmo/static/esmo2026_abstracts/LBA53.html.pdf"
+        }
+      ],
+      "locations": "Primary abstract Background and Methods for independent comparator, planned duration and EFS definition. Results for population, follow-up, EFS, MFS and grade 3/4 adverse events.",
+      "verification": "Primary original abstract read directly and numbers checked. Author extraction, independent review pending.",
+      "access_limits": "Concurrent European Urology report [DOI 10.1016/j.eururo.2026.10.016](https://doi.org/10.1016/j.eururo.2026.10.016) identified. Publisher access returned HTTP 403. Numerical extraction uses the original conference abstract, not an inaccessible full paper.",
+      "retrieved_at": "2026-10-27"
+    },
+    {
+      "item_id": "keynote-365-nepc",
+      "fields": [
+        "summary",
+        "interpretation",
+        "limitations"
+      ],
+      "sources": [
+        {
+          "label": "Original ESMO 2026 2217RO abstract",
+          "url": "https://s3.eu-central-1.amazonaws.com/m-anage.com.storage.esmo/static/esmo2026_abstracts/2217RO.html.pdf"
+        }
+      ],
+      "locations": "Primary abstract Methods for central histology, amended randomization, endpoints, doses and caps. Results and Table 2217RO for all-treated versus measurable-disease denominators, DOR, rPFS, OS, toxicity and subgroup limitations.",
+      "verification": "Primary original abstract read directly and numbers checked. Author extraction, independent review pending.",
+      "access_limits": "No concurrent cohort-I full report located in the targeted PubMed/web search. Conference abstract is the evidence source.",
+      "retrieved_at": "2026-10-27"
+    },
+    {
+      "item_id": "peace-1-long-term",
+      "fields": [
+        "summary",
+        "interpretation",
+        "limitations"
+      ],
+      "sources": [
+        {
+          "label": "Original ESMO 2026 2215O abstract",
+          "url": "https://s3.eu-central-1.amazonaws.com/m-anage.com.storage.esmo/static/esmo2026_abstracts/2215O.html.pdf"
+        }
+      ],
+      "locations": "Original abstract Background and Methods for factorial design and total N. Results for follow-up, overall comparison, docetaxel subgroup N, OS medians/rates and low-volume interaction.",
+      "verification": "Primary original abstract read directly and numbers checked. Author extraction, independent review pending.",
+      "access_limits": "Original 2026 conference abstract read. A concurrent full long-term journal report was not located in the targeted search. Existing regimen-duration source retained.",
+      "retrieved_at": "2026-10-27"
+    },
+    {
+      "item_id": "enzarad-journal-update",
+      "fields": [
+        "summary",
+        "interpretation",
+        "limitations"
+      ],
+      "sources": [
+        {
+          "label": "ENZARAD primary JCO abstract",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42921729/"
+        }
+      ],
+      "locations": "Journal primary abstract Methods for doses, durations, imaging and RT allocation. Results for N, follow-up, MFS and AE counts. Conclusions for absence of significant OS improvement.",
+      "verification": "Primary journal abstract retrieved/read via PubMed XML. Independent review pending.",
+      "access_limits": "Primary journal abstract retrieved/read through PubMed XML, PMID42921729. Original presentation was ESMO2025 LBA86, not relabeled as ESMO2026. Publisher full text not retrieved.",
+      "retrieved_at": "2026-10-27"
+    },
+    {
+      "item_id": "keynote-866",
+      "chapter": "gu/bladder/neoadjuvant-mibc",
+      "retrieved_at": "2026-10-27",
+      "sources": [
+        {
+          "id": "keynote-866-esmo2026",
+          "citation_number": 24,
+          "title": "KEYNOTE-866 ESMO 2026 4735O",
+          "url": "https://s3.eu-central-1.amazonaws.com/m-anage.com.storage.esmo/static/esmo2026_abstracts/4735O.html.pdf",
+          "access": "conference-abstract",
+          "retrieved_at": "2026-10-27",
+          "location": "PDF page 1, Methods, Results and Conclusions",
+          "local_cache": "non-portable retrieval path omitted"
+        },
+        {
+          "id": "keynote-866-journal",
+          "citation_number": 25,
+          "title": "KEYNOTE-866 primary publication",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42918422/",
+          "access": "abstract-only",
+          "retrieved_at": "2026-10-27",
+          "location": "NCBI PubMed XML Abstract Methods and Results/Findings",
+          "limitations": [
+            "Publisher full text HTTP 403. No PMCID in retrieved PubMed XML."
+          ]
+        }
+      ],
+      "claims": [
+        {
+          "field": "summary",
+          "text": "In 907 cisplatin-eligible MIBC patients, pembrolizumab or placebo accompanied four GC cycles before cystectomy and continued for 13 postoperative cycles. At median follow-up 60.9 months, five-year EFS was 63.5% versus 61.9% (HR 0.88, 95% CI 0.71–1.10). Grade ≥3 treatment-emergent AEs were 80.2% versus 75.1%.",
+          "source_ids": [
+            "keynote-866-esmo2026",
+            "keynote-866-journal"
+          ],
+          "location": "PDF page 1 Methods, Results, Conclusions; journal abstract Methods/Results where included"
+        },
+        {
+          "field": "interpretation",
+          "text": "Adding pembrolizumab to this GC/surgery schedule did not significantly improve EFS.",
+          "source_ids": [
+            "keynote-866-esmo2026",
+            "keynote-866-journal"
+          ],
+          "location": "PDF page 1 Methods, Results, Conclusions; journal abstract Methods/Results where included"
+        },
+        {
+          "field": "limitations",
+          "text": "pCR and OS were not formally tested after the negative primary endpoint. Results cannot be transferred to other perioperative regimens. Journal abstract and congress abstract were read, full journal text was inaccessible.",
+          "source_ids": [
+            "keynote-866-esmo2026",
+            "keynote-866-journal"
+          ],
+          "location": "PDF page 1 Methods, Results, Conclusions; journal abstract Methods/Results where included"
+        }
+      ],
+      "access_limitations": [
+        "Conference abstract supports only reported analysis. No new prescribing approval inferred. Unchanged legacy claims not recertified."
+      ]
+    },
+    {
+      "item_id": "energize",
+      "chapter": "gu/bladder/neoadjuvant-mibc",
+      "retrieved_at": "2026-10-27",
+      "sources": [
+        {
+          "id": "energize-esmo2026",
+          "citation_number": 26,
+          "title": "ENERGIZE / CA017-078 ESMO 2026 4736O",
+          "url": "https://s3.eu-central-1.amazonaws.com/m-anage.com.storage.esmo/static/esmo2026_abstracts/4736O.html.pdf",
+          "access": "conference-abstract",
+          "retrieved_at": "2026-10-27",
+          "location": "PDF page 1, Methods, Results and Conclusions",
+          "local_cache": "non-portable retrieval path omitted"
+        }
+      ],
+      "claims": [
+        {
+          "field": "summary",
+          "text": "In 653 cisplatin-eligible MIBC patients, four nivolumab/GC cycles followed by surgery and nine nivolumab cycles were compared with four GC cycles and surgery without adjuvant nivolumab. At median follow-up 54.5 months, EFS HR was 0.94 (95.74% CI 0.71–1.25). pCR was 39.1% versus 29.6%, without statistical significance.",
+          "source_ids": [
+            "energize-esmo2026"
+          ],
+          "location": "PDF page 1 Methods, Results, Conclusions; journal abstract Methods/Results where included"
+        },
+        {
+          "field": "interpretation",
+          "text": "Neither primary endpoint improved significantly. This perioperative result is distinct from evidence for adjuvant nivolumab after surgery.",
+          "source_ids": [
+            "energize-esmo2026"
+          ],
+          "location": "PDF page 1 Methods, Results, Conclusions; journal abstract Methods/Results where included"
+        },
+        {
+          "field": "limitations",
+          "text": "OS was immature. Numerical pCR improvement does not establish EFS benefit or equivalence. Abstract-reported grade ≥3 TRAEs were 45.9% versus 49.5%, with a discrepant later news summary documented in the chapter ledger.",
+          "source_ids": [
+            "energize-esmo2026"
+          ],
+          "location": "PDF page 1 Methods, Results, Conclusions; journal abstract Methods/Results where included"
+        }
+      ],
+      "access_limitations": [
+        "Conference abstract supports only reported analysis. No new prescribing approval inferred. Unchanged legacy claims not recertified.",
+        "Abstract grade ≥3 TRAEs 45.9% versus 49.5% differs from ESMO news summary 50.0% versus 49.5%. Retained explicitly abstract-reported values pending full report/slide reconciliation."
+      ]
+    },
+    {
+      "item_id": "potomac-papillary",
+      "chapter": "gu/bladder/nmibc",
+      "retrieved_at": "2026-10-27",
+      "sources": [
+        {
+          "id": "potomac-papillary-esmo2026",
+          "citation_number": 41,
+          "title": "POTOMAC papillary-only subgroup ESMO 2026 4737RO",
+          "url": "https://s3.eu-central-1.amazonaws.com/m-anage.com.storage.esmo/static/esmo2026_abstracts/4737RO.html.pdf",
+          "access": "conference-abstract",
+          "retrieved_at": "2026-10-27",
+          "location": "PDF page 1, Methods, Results and Conclusions",
+          "local_cache": "non-portable retrieval path omitted"
+        },
+        {
+          "id": "potomac-papillary-journal",
+          "citation_number": 42,
+          "title": "POTOMAC parent trial (2025), treatment schedule source",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/41115436/",
+          "access": "abstract-only",
+          "retrieved_at": "2026-10-27",
+          "location": "NCBI PubMed XML Abstract Methods and Results/Findings",
+          "limitations": [
+            "Publisher full text HTTP 403. No PMCID in retrieved PubMed XML. POTOMAC journal source supplies parent-trial schedule, not the 2026 subgroup outcomes."
+          ]
+        }
+      ],
+      "claims": [
+        {
+          "field": "summary",
+          "text": "In BCG-naïve high-risk papillary-only NMIBC, durvalumab for 13 four-week cycles plus BCG induction/maintenance through month 24 was compared with the same BCG alone. High-risk events occurred in 28/217 versus 44/220 patients. Cystectomy-free survival HR was 0.59 (95% CI 0.38–0.92). Grade 3/4 TRAEs were 23% versus 3%.",
+          "source_ids": [
+            "potomac-papillary-esmo2026",
+            "potomac-papillary-journal"
+          ],
+          "location": "PDF page 1 Methods, Results, Conclusions; journal abstract Methods/Results where included"
+        },
+        {
+          "field": "interpretation",
+          "text": "Recurrence reduction must be weighed against added systemic immune toxicity.",
+          "source_ids": [
+            "potomac-papillary-esmo2026",
+            "potomac-papillary-journal"
+          ],
+          "location": "PDF page 1 Methods, Results, Conclusions; journal abstract Methods/Results where included"
+        },
+        {
+          "field": "limitations",
+          "text": "This was a post hoc subgroup analysis. Cystectomy-free survival includes death. Cystectomy alone was not significantly reduced (HR 0.51, 95% CI 0.18–1.32), and metastasis or OS benefit is not established.",
+          "source_ids": [
+            "potomac-papillary-esmo2026",
+            "potomac-papillary-journal"
+          ],
+          "location": "PDF page 1 Methods, Results, Conclusions; journal abstract Methods/Results where included"
+        }
+      ],
+      "access_limitations": [
+        "Conference abstract supports only reported analysis. No new prescribing approval inferred. Unchanged legacy claims not recertified."
+      ]
+    },
+    {
+      "item_id": "trophy-u01-cohort7",
+      "chapter": "gu/bladder/mUC",
+      "retrieved_at": "2026-10-27",
+      "sources": [
+        {
+          "id": "trophy-u01-cohort7-esmo2026",
+          "citation_number": 52,
+          "title": "TROPHY-U-01 cohort 7 ESMO 2026 4742O",
+          "url": "https://s3.eu-central-1.amazonaws.com/m-anage.com.storage.esmo/static/esmo2026_abstracts/4742O.html.pdf",
+          "access": "conference-abstract",
+          "retrieved_at": "2026-10-27",
+          "location": "PDF page 1, Methods, Results and Conclusions",
+          "local_cache": "non-portable retrieval path omitted"
+        }
+      ],
+      "claims": [
+        {
+          "field": "summary",
+          "text": "This single-arm phase Ib study treated 21 patients with untreated unresectable locally advanced/metastatic UC using sacituzumab govitecan, EV and zimberelimab every three weeks with mandatory primary G-CSF. Confirmed ORR was 72% among 18 efficacy-evaluable patients, including three CRs. Grade ≥3 treatment-emergent AEs occurred in 62%, and 33% discontinued at least one drug.",
+          "source_ids": [
+            "trophy-u01-cohort7-esmo2026"
+          ],
+          "location": "PDF page 1 Methods, Results, Conclusions; journal abstract Methods/Results where included"
+        },
+        {
+          "field": "interpretation",
+          "text": "An investigational activity signal with substantial toxicity, not evidence of superiority over EV/pembrolizumab.",
+          "source_ids": [
+            "trophy-u01-cohort7-esmo2026"
+          ],
+          "location": "PDF page 1 Methods, Results, Conclusions; journal abstract Methods/Results where included"
+        },
+        {
+          "field": "limitations",
+          "text": "Small uncontrolled cohort. DOR, PFS, OS and total treatment cap were not reported.",
+          "source_ids": [
+            "trophy-u01-cohort7-esmo2026"
+          ],
+          "location": "PDF page 1 Methods, Results, Conclusions; journal abstract Methods/Results where included"
+        }
+      ],
+      "access_limitations": [
+        "Conference abstract supports only reported analysis. No new prescribing approval inferred. Unchanged legacy claims not recertified.",
+        "Treatment cap, DOR, PFS and OS not reported. Withdrawn monotherapy indication remains unchanged in existing chapter."
+      ]
+    },
+    {
+      "item_id": "wutsup-02",
+      "chapter": "gu/utuc/neoadjuvant-node-positive",
+      "retrieved_at": "2026-10-27",
+      "sources": [
+        {
+          "id": "wutsup-02-esmo2026",
+          "citation_number": 19,
+          "title": "WUTSUP-02 ESMO 2026 4749RO",
+          "url": "https://s3.eu-central-1.amazonaws.com/m-anage.com.storage.esmo/static/esmo2026_abstracts/4749RO.html.pdf",
+          "access": "conference-abstract",
+          "retrieved_at": "2026-10-27",
+          "location": "PDF page 1, Methods, Results and Conclusions",
+          "local_cache": "non-portable retrieval path omitted"
+        }
+      ],
+      "claims": [
+        {
+          "field": "summary",
+          "text": "In cT2–4N0–2M0 UTUC, 42 patients received four tislelizumab/disitamab vedotin cycles before nephroureterectomy and eight planned postoperative tislelizumab cycles. Among 39 evaluable/resected patients, pCR was 28.2% and ORR 79.5%. At median follow-up 24 months, two-year OS was 87.1% and MFS 83.9%.",
+          "source_ids": [
+            "wutsup-02-esmo2026"
+          ],
+          "location": "PDF page 1 Methods, Results, Conclusions; journal abstract Methods/Results where included"
+        },
+        {
+          "field": "interpretation",
+          "text": "A perioperative ADC–ICI signal warranting comparative testing, not evidence of superiority to platinum.",
+          "source_ids": [
+            "wutsup-02-esmo2026"
+          ],
+          "location": "PDF page 1 Methods, Results, Conclusions; journal abstract Methods/Results where included"
+        },
+        {
+          "field": "limitations",
+          "text": "Single-arm phase II analysis excludes three enrolled patients from response assessment. DOR and graded toxicity rates were not reported. Small exploratory HER2 subgroups do not establish predictive selection.",
+          "source_ids": [
+            "wutsup-02-esmo2026"
+          ],
+          "location": "PDF page 1 Methods, Results, Conclusions; journal abstract Methods/Results where included"
+        }
+      ],
+      "access_limitations": [
+        "Conference abstract supports only reported analysis. No new prescribing approval inferred. Unchanged legacy claims not recertified.",
+        "Adjuvant dose/interval, graded toxicity rates, DOR and survival analysis denominator not specified. Did not reproduce exploratory HER2 numerical subgroup claims."
+      ]
+    },
+    {
+      "item_id": "ixotatug-gct",
+      "chapter": "gu/testis/relapsed-refractory",
+      "retrieved_at": "2026-10-27",
+      "sources": [
+        {
+          "id": "ixotatug-gct-esmo2026",
+          "citation_number": 13,
+          "title": "Ixotatug vedotin GCT cohort ESMO 2026 1210RO",
+          "url": "https://s3.eu-central-1.amazonaws.com/m-anage.com.storage.esmo/static/esmo2026_abstracts/1210RO.html.pdf",
+          "access": "conference-abstract",
+          "retrieved_at": "2026-10-27",
+          "location": "PDF page 1, Methods, Results and Conclusions",
+          "local_cache": "non-portable retrieval path omitted"
+        }
+      ],
+      "claims": [
+        {
+          "field": "summary",
+          "text": "The original phase I abstract included 12 heavily pretreated GCT patients, comprising nine testicular, two ovarian and one extragonadal tumor, treated with ixotatug vedotin every three weeks. ORR was 50% among ten efficacy-evaluable patients. Median DOR was 4.5 months (95% CI 1.9–not estimable). Grade 3/4 neutropenia occurred in three patients and sensory neuropathy in two.",
+          "source_ids": [
+            "ixotatug-gct-esmo2026"
+          ],
+          "location": "PDF page 1 Methods, Results, Conclusions; journal abstract Methods/Results where included"
+        },
+        {
+          "field": "interpretation",
+          "text": "An early CLDN6-directed salvage signal, not a replacement for established curative salvage.",
+          "source_ids": [
+            "ixotatug-gct-esmo2026"
+          ],
+          "location": "PDF page 1 Methods, Results, Conclusions; journal abstract Methods/Results where included"
+        },
+        {
+          "field": "limitations",
+          "text": "Small uncontrolled, mixed-tumor and mixed-dose cohort. Total treatment cap was not reported. Original abstract counts differ from later presentation reports. Updated primary presentation verification remains pending and readouts are not pooled.",
+          "source_ids": [
+            "ixotatug-gct-esmo2026"
+          ],
+          "location": "PDF page 1 Methods, Results, Conclusions; journal abstract Methods/Results where included"
+        }
+      ],
+      "access_limitations": [
+        "Conference abstract supports only reported analysis. No new prescribing approval inferred. Unchanged legacy claims not recertified."
+      ]
+    },
+    {
+      "item_id": "toripalimab-tip",
+      "chapter": "gu/penile/advanced",
+      "retrieved_at": "2026-10-27",
+      "sources": [
+        {
+          "id": "toripalimab-tip-esmo2026",
+          "citation_number": 8,
+          "title": "Neoadjuvant toripalimab plus TIP ESMO 2026 1209RO",
+          "url": "https://s3.eu-central-1.amazonaws.com/m-anage.com.storage.esmo/static/esmo2026_abstracts/1209RO.html.pdf",
+          "access": "conference-abstract",
+          "retrieved_at": "2026-10-27",
+          "location": "PDF page 1, Methods, Results and Conclusions",
+          "local_cache": "non-portable retrieval path omitted"
+        }
+      ],
+      "claims": [
+        {
+          "field": "summary",
+          "text": "In 25 chemotherapy-naïve patients with locally advanced penile SCC, up to four toripalimab/TIP cycles preceded surgery, followed by up to 17 toripalimab cycles. ORR was 84%. At median follow-up 16.1 months, 12-month EFS was 72% and OS 88%. Grade 3–4 TRAEs occurred in 84%, with no treatment-related deaths.",
+          "source_ids": [
+            "toripalimab-tip-esmo2026"
+          ],
+          "location": "PDF page 1 Methods, Results, Conclusions; journal abstract Methods/Results where included"
+        },
+        {
+          "field": "interpretation",
+          "text": "Investigational activity accompanied by frequent severe toxicity.",
+          "source_ids": [
+            "toripalimab-tip-esmo2026"
+          ],
+          "location": "PDF page 1 Methods, Results, Conclusions; journal abstract Methods/Results where included"
+        },
+        {
+          "field": "limitations",
+          "text": "Single-arm phase II cohort requiring ≥2 cycles, without a TIP control to isolate immunotherapy benefit. DOR was not reported and survival follow-up remains short. The unclear pCR denominator prevents reliable counseling with that percentage.",
+          "source_ids": [
+            "toripalimab-tip-esmo2026"
+          ],
+          "location": "PDF page 1 Methods, Results, Conclusions; journal abstract Methods/Results where included"
+        }
+      ],
+      "access_limitations": [
+        "Conference abstract supports only reported analysis. No new prescribing approval inferred. Unchanged legacy claims not recertified."
+      ]
+    },
+    {
+      "item_id": "litespark012-esmo-2026",
+      "retrieved_at": "2026-10-27",
+      "sources": [
+        {
+          "label": "ESMO 2026 abstract 3586O",
+          "url": "https://s3.eu-central-1.amazonaws.com/m-anage.com.storage.esmo/static/esmo2026_abstracts/3586O.html.pdf"
+        },
+        {
+          "label": "Concurrent Annals of Oncology publication",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42927856/"
+        }
+      ],
+      "claims": [
+        {
+          "fields": [
+            "summary",
+            "interpretation",
+            "limitations"
+          ],
+          "location": "Page 1, Methods and Results; Results table",
+          "verification": "verified against primary congress PDF",
+          "access_limits": "Congress abstract read in full. Slide presentation and supplementary analyses not retrieved. Concurrent journal abstract also read. Full journal text not retrieved. Concurrent Annals of Oncology publisher full text returned HTTP403 on 2026-10-27."
+        }
+      ]
+    },
+    {
+      "item_id": "litespark011-final-esmo-2026",
+      "retrieved_at": "2026-10-27",
+      "sources": [
+        {
+          "label": "ESMO 2026 abstract 3587O",
+          "url": "https://s3.eu-central-1.amazonaws.com/m-anage.com.storage.esmo/static/esmo2026_abstracts/3587O.html.pdf"
+        },
+        {
+          "label": "Concurrent Annals of Oncology final analysis",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42927855/"
+        }
+      ],
+      "claims": [
+        {
+          "fields": [
+            "summary",
+            "interpretation",
+            "limitations"
+          ],
+          "location": "Page 1, Methods and Results",
+          "verification": "verified against primary congress PDF",
+          "access_limits": "Congress abstract read in full. Slide presentation and supplementary analyses not retrieved. Concurrent journal abstract also read. Full journal text not retrieved. Concurrent Annals of Oncology publisher full text returned HTTP403 on 2026-10-27."
+        }
+      ]
+    },
+    {
+      "item_id": "keynote564-final-esmo-2026",
+      "retrieved_at": "2026-10-27",
+      "sources": [
+        {
+          "label": "ESMO 2026 abstract 3589RO",
+          "url": "https://s3.eu-central-1.amazonaws.com/m-anage.com.storage.esmo/static/esmo2026_abstracts/3589RO.html.pdf"
+        }
+      ],
+      "claims": [
+        {
+          "fields": [
+            "summary",
+            "interpretation",
+            "limitations"
+          ],
+          "location": "Page 1, Methods and Results; Results table spans pages 1–2",
+          "verification": "verified against primary congress PDF",
+          "access_limits": "Congress abstract read in full. Slide presentation and supplementary analyses not retrieved. No full journal report retrieved."
+        }
+      ]
+    },
+    {
+      "item_id": "xmab819-esmo-2026",
+      "retrieved_at": "2026-10-27",
+      "sources": [
+        {
+          "label": "ESMO 2026 abstract 3588O",
+          "url": "https://s3.eu-central-1.amazonaws.com/m-anage.com.storage.esmo/static/esmo2026_abstracts/3588O.html.pdf"
+        }
+      ],
+      "claims": [
+        {
+          "fields": [
+            "summary",
+            "interpretation",
+            "limitations"
+          ],
+          "location": "Page 1, Methods and Results",
+          "verification": "verified against primary congress PDF",
+          "access_limits": "Congress abstract read in full. Slide presentation and supplementary analyses not retrieved. No full journal report retrieved."
+        }
+      ]
+    },
+    {
+      "item_id": "reprint-esmo-2026",
+      "retrieved_at": "2026-10-27",
+      "sources": [
+        {
+          "label": "ESMO 2026 abstract 3612RO",
+          "url": "https://s3.eu-central-1.amazonaws.com/m-anage.com.storage.esmo/static/esmo2026_abstracts/3612RO.html.pdf"
+        }
+      ],
+      "claims": [
+        {
+          "fields": [
+            "summary",
+            "interpretation",
+            "limitations"
+          ],
+          "location": "Page 1, Methods and Results",
+          "verification": "verified against primary congress PDF",
+          "access_limits": "Congress abstract read in full. Slide presentation and supplementary analyses not retrieved. No full journal report retrieved."
+        }
+      ]
+    },
+    {
+      "item_id": "papmet2-esmo-2026",
+      "retrieved_at": "2026-10-27",
+      "sources": [
+        {
+          "label": "ESMO 2026 abstract 3591RO",
+          "url": "https://s3.eu-central-1.amazonaws.com/m-anage.com.storage.esmo/static/esmo2026_abstracts/3591RO.html.pdf"
+        }
+      ],
+      "claims": [
+        {
+          "fields": [
+            "summary",
+            "interpretation",
+            "limitations"
+          ],
+          "location": "Page 1, Methods and Results",
+          "verification": "verified against primary congress PDF",
+          "access_limits": "Full congress abstract retrieved. No full journal report or presentation slides retrieved."
+        }
+      ]
+    },
+    {
+      "item_id": "jnj-6143-esmo-2026",
+      "retrieved_at": "2026-10-29",
+      "sources": [
+        {
+          "label": "ESMO 2026 abstract 2216O",
+          "url": "https://s3.eu-central-1.amazonaws.com/m-anage.com.storage.esmo/static/esmo2026_abstracts/2216O.html.pdf"
+        },
+        {
+          "label": "Garmezy et al. ESMO 2026 presenter slides",
+          "url": "https://www.jnjmedicalconnect.com/media/attestation/congresses/oncology/2026/esmo/safety-and-efficacy-of-jnj6143-a-firstinclass-oral-artargeted-regulated-ind.pdf"
+        }
+      ],
+      "claims": [
+        {
+          "fields": [
+            "limitations"
+          ],
+          "location": "Abstract page 1, Background, Methods, Results and Conclusions; data cutoff 2026-03-18",
+          "verification": "verified against primary congress PDF and retained as a historical snapshot",
+          "access_limits": "Earlier abstract readout only; it must not replace the later presenter-deck analysis."
+        },
+        {
+          "fields": [
+            "summary",
+            "interpretation",
+            "limitations"
+          ],
+          "location": "Presenter deck pp 4–7 and 9–11: design/RP2D, baseline, safety, exposure, PSA, RECIST/DOR and conclusions; data cutoff 2026-09-21",
+          "verification": "verified against the official 13-page J&J MedicalConnect presenter slide deck",
+          "access_limits": "Uncontrolled phase I; no randomized comparator, peer-reviewed full report, fixed total treatment cap, approval or standard-of-care inference."
+        }
+      ]
+    }
+  ]
+}

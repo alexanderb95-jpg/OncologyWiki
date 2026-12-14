@@ -1,0 +1,1194 @@
+{
+  "schema_version": 1,
+  "setting_id": "gu/bladder/bladder-preservation",
+  "searched_at": "2026-10-21",
+  "review_scope": "Selection, radiosensitization, follow-up and salvage decisions for definitive TMT in MIBC; 2026 pembrolizumab/gemcitabine/RT phaseII abstract and fresh S1806/KEYNOTE-992 registry status; foundational BC2001 retained; 2026-10-21 scoped update: disease-state definition and all landmark planned treatment/response durations; other claims retain prior review scope; 2026-10-21 handbook clinical-front-matter and operational prescribing expansion; independent review pending",
+  "queries": [
+    {
+      "query": "BC2001 10 year follow up",
+      "source": "PubMed Entrez plugin + targeted primary-paper web search",
+      "date": "2026-10-19",
+      "status": "completed; initial search retrieved commentary before primary"
+    },
+    {
+      "query": "NCT03775265,NCT04241185",
+      "source": "ClinicalTrials.gov plugin",
+      "date": "2026-10-19",
+      "status": "completed"
+    },
+    {
+      "query": "Recent NMIBC and TMT studies: 40450141,40691368,40737582,42508433,41945031; S1806 NCT03775265 and KEYNOTE-992 NCT04241185 status; sasanlimab regulatory filing context",
+      "date": "2026-10-19",
+      "source": "PubMed primary abstracts, NCBI BioC, ClinicalTrials.gov API v2, primary sponsor annual report",
+      "status": "Success within cited access scope; CREST/correction full text read via BioC; SunRISe quantitative extraction restricted to complete primary abstract; BOND publisher HTTP403 and TMT full text not retrieved. No registry results posted for S1806/KEYNOTE-992."
+    },
+    {
+      "query": "Named landmark-trial PubMed/PMC primary reports and updates; treatment duration / stopping criteria / duration of response; NCI bladder TNM or EAU UTUC staging",
+      "source": "Web search, PubMed E-utilities XML, PMC HTML/XML/BioC, official labels and ClinicalTrials.gov where cited",
+      "date": "2026-10-21",
+      "status": "Retrieved and read sources listed in duration-20261021 records; access limitations and exact source locations retained per source. Restricted full-text failures are not treated as evidence that an endpoint was never reported."
+    }
+  ],
+  "sources": [
+    {
+      "title": "EAU Guidelines 2026: muscle-invasive-and-metastatic-bladder-cancer — disease-management",
+      "url": "https://uroweb.org/guidelines/muscle-invasive-and-metastatic-bladder-cancer/chapter/disease-management",
+      "location": "Section 6.8: patient selection, radiation, radiosensitization, outcomes and toxicity",
+      "access": "guideline-full-text",
+      "pmid": null,
+      "doi": null,
+      "retrieved_at": "2026-10-19",
+      "id": "local-1",
+      "citation_number": 1
+    },
+    {
+      "title": "EAU Guidelines 2026: muscle-invasive-and-metastatic-bladder-cancer — followup",
+      "url": "https://uroweb.org/guidelines/muscle-invasive-and-metastatic-bladder-cancer/chapter/followup",
+      "location": "Section on follow-up after trimodality therapy",
+      "access": "guideline-full-text",
+      "pmid": null,
+      "doi": null,
+      "retrieved_at": "2026-10-19",
+      "id": "local-2",
+      "citation_number": 2
+    },
+    {
+      "title": "James et al. BC2001 primary report, NEJM 2012",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/22512481/",
+      "location": "Abstract: Methods and Results",
+      "access": "abstract-only",
+      "pmid": "22512481",
+      "doi": "10.1056/NEJMoa1106106",
+      "retrieved_at": "2026-10-19",
+      "id": "local-3",
+      "citation_number": 3
+    },
+    {
+      "title": "Hall et al. BC2001 10-year follow-up, European Urology 2022",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/35577644/",
+      "location": "Abstract: Methods and Results",
+      "access": "abstract-only",
+      "pmid": "35577644",
+      "doi": "10.1016/j.eururo.2022.04.017",
+      "retrieved_at": "2026-10-19",
+      "id": "local-4",
+      "citation_number": 4
+    },
+    {
+      "title": "S1806: chemoradiotherapy with or without atezolizumab",
+      "url": "https://clinicaltrials.gov/study/NCT03775265",
+      "location": "Protocol identification, study status, interventions and results availability; ClinicalTrials.gov API v2 retrieved 2026-10-19",
+      "access": "registry",
+      "pmid": null,
+      "doi": null,
+      "retrieved_at": "2026-10-19",
+      "id": "local-5",
+      "citation_number": 5
+    },
+    {
+      "title": "KEYNOTE-992: chemoradiotherapy with pembrolizumab or placebo",
+      "url": "https://clinicaltrials.gov/study/NCT04241185",
+      "location": "Protocol identification, study status, interventions and results availability; ClinicalTrials.gov API v2 retrieved 2026-10-19",
+      "access": "registry",
+      "pmid": null,
+      "doi": null,
+      "retrieved_at": "2026-10-19",
+      "id": "local-6",
+      "citation_number": 6
+    },
+    {
+      "id": "pembro-tmt-2026",
+      "citation_number": 7,
+      "title": "Economides2026 pembrolizumab/gemcitabine/hypofractionatedRT phaseII",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41945031/",
+      "pmid": "41945031",
+      "doi": "10.1016/j.eururo.2026.02.016",
+      "source_year": 2026,
+      "access": "abstract-only",
+      "retrieved_at": "2026-10-19",
+      "location": "Abstract Methods and Key findings/limitations; no PMCID in PubMed record; full text not retrieved"
+    },
+    {
+      "id": "duration-20261021-8",
+      "citation_number": 8,
+      "title": "NCI PDQ: Bladder Cancer Treatment, health-professional version",
+      "url": "https://www.cancer.gov/types/bladder/hp/bladder-treatment-pdq",
+      "location": "Stage information, TNM tables and treatment-by-stage sections",
+      "access": "full text",
+      "pmid": null,
+      "doi": null,
+      "retrieved_at": "2026-10-21"
+    },
+    {
+      "id": "duration-20261021-9",
+      "citation_number": 9,
+      "title": "Chemoradiotherapy in Muscle-invasive Bladder Cancer: 10-yr Follow-up of the Phase 3 Randomised Controlled BC2001 Trial.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/35577644/",
+      "location": "Abstract Intervention: 55 Gy/20 fractions/4 weeks or 64 Gy/32 fractions/6.5 weeks",
+      "access": "abstract-only",
+      "pmid": "35577644",
+      "doi": "10.1016/j.eururo.2022.04.017",
+      "retrieved_at": "2026-10-21"
+    },
+    {
+      "id": "duration-20261021-10",
+      "citation_number": 10,
+      "title": "ClinicalTrials.gov NCT02621151",
+      "url": "https://clinicaltrials.gov/study/NCT02621151",
+      "location": "API v2 armsInterventionsModule: radiation, gemcitabine and four total pembrolizumab doses",
+      "access": "registry protocol",
+      "pmid": null,
+      "doi": null,
+      "retrieved_at": "2026-10-21"
+    },
+    {
+      "id": "handbook-20261021-tmt",
+      "citation_number": 11,
+      "title": "eviQ1440 fluorouracil/mitomycin chemoradiation protocol",
+      "url": "https://www.eviq.org.au/medical-oncology/urogenital/bladder-and-urothelial/1440-bladder-urothelial-fluorouracil-and-mitomycin",
+      "access": "full-text",
+      "retrieved_at": "2026-10-21",
+      "location": "Treatment schedule/schema, clinical information, blood tests, DPD/cardiac warnings and dose modifications",
+      "local_cache": "/Users/Alex/Documents/ChatGPT/Clinical/work/urothelial-handbook-20261021/eviq-tmt.txt"
+    },
+    {
+      "id": "handbook-20261021-mibc",
+      "citation_number": 12,
+      "title": "EAU 2026 MIBC full guideline",
+      "url": "https://d56bochluxqnz.cloudfront.net/documents/full-guideline/EAU-Guidelines-on-Muscle-invasive-and-Metastatic-Bladder-Cancer-2026_2026-03-30-080305_dfon.pdf",
+      "access": "full-text",
+      "retrieved_at": "2026-10-21",
+      "location": "§§4.2,4.9,5.1–5.6,6.2,6.5,6.8,9; printed pp11–20,22–29,42–44,49–57; staging: §§4.3–4.4/Table4.1, printed pp11–12",
+      "local_cache": "/Users/Alex/Documents/ChatGPT/Clinical/work/urothelial-handbook-20261021/mibc-guideline.txt"
+    },
+    {
+      "id": "handbook-20261021-gc",
+      "citation_number": 13,
+      "title": "eviQ4036 perioperative gemcitabine/cisplatin protocol",
+      "url": "https://www.eviq.org.au/medical-oncology/urogenital/bladder-and-urothelial/4036-bladder-urothelial-neoadjuvant-adjuvant-cispl",
+      "access": "full-text",
+      "retrieved_at": "2026-10-21",
+      "location": "Treatment schedule, clinical information, dose modifications and POUT evidence; operational protocol, not US regulatory source",
+      "local_cache": "/Users/Alex/Documents/ChatGPT/Clinical/work/urothelial-handbook-20261021/eviq-gc.txt"
+    },
+    {
+      "id": "handbook-20261021-signatera",
+      "citation_number": 14,
+      "title": "Signatera CDx FDA technical document, P260004",
+      "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf26/P260004D.pdf",
+      "access": "full-text",
+      "retrieved_at": "2026-10-21",
+      "location": "§§1–5.2, pp1–4: intended use, contraindication, limitations, specimens, serial schedule and result interpretation",
+      "local_cache": "/Users/Alex/Documents/ChatGPT/Clinical/work/urothelial-handbook-20261021/signatera.txt"
+    },
+    {
+      "id": "handbook-20261021-atezo",
+      "citation_number": 15,
+      "title": "TECENTRIQ US prescribing information, current2026 label",
+      "url": "https://www.gene.com/download/pdf/tecentriq_prescribing.pdf",
+      "access": "full-text",
+      "retrieved_at": "2026-10-21",
+      "location": "§§1.6,2.1–2.3,5.1,14.6 IMvigor011; serial MRD selection and one-year adjuvant course",
+      "local_cache": "/Users/Alex/Documents/ChatGPT/Clinical/work/urothelial-handbook-20261021/atezo.txt"
+    },
+    {
+      "id": "handbook-20261021-nivo",
+      "citation_number": 16,
+      "title": "OPDIVO US prescribing information, current retrieved label",
+      "url": "https://packageinserts.bms.com/pi/pi_opdivo.pdf",
+      "access": "full-text",
+      "retrieved_at": "2026-10-21",
+      "location": "§§1.10,2.1–2.3,5.1,14 urothelial studies; adjuvant and cisplatin/gemcitabine schedules",
+      "local_cache": "/Users/Alex/Documents/ChatGPT/Clinical/work/urothelial-handbook-20261021/opdivo.txt"
+    },
+    {
+      "id": "handbook-20261021-ev",
+      "citation_number": 17,
+      "title": "PADCEV US prescribing information, July2026",
+      "url": "https://astellas.us/docs/padcev_label.pdf",
+      "access": "full-text",
+      "retrieved_at": "2026-10-21",
+      "location": "§§1,2.1–2.2 Tables1–4,5.1–5.5,7.1,8.6,14; setting-specific schedules and toxicity actions",
+      "local_cache": "/Users/Alex/Documents/ChatGPT/Clinical/work/urothelial-handbook-20261021/padcev.txt"
+    }
+  ],
+  "claims": [
+    {
+      "id": "claim-1",
+      "text": "| MIBC considered for definitive bladder preservation | Maximal TURBT → concurrent chemotherapy and radiotherapy (TMT). Favor solitary cT2–T3a, good bladder function, no extensive/multifocal CIS and no or unilateral hydronephrosis; discuss in a multidisciplinary bladder clinic. |",
+      "source_ids": [
+        "local-1"
+      ],
+      "location": "evidence.md:13 — Who this applies to",
+      "source_locations": [
+        "Section 6.8: patient selection, radiation, radiosensitization, outcomes and toxicity"
+      ],
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "claim-2",
+      "text": "| BC2001 direct randomized population | T2–T4a N0M0 MIBC; 360 patients in the chemotherapy comparison. This trial compared chemoradiotherapy with radiotherapy, not with cystectomy. |",
+      "source_ids": [
+        "local-3",
+        "local-4"
+      ],
+      "location": "evidence.md:14 — Who this applies to",
+      "source_locations": [
+        "Abstract: Methods and Results",
+        "Abstract: Methods and Results"
+      ],
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "claim-3",
+      "text": "| Node-positive, extensive CIS, poorly functioning bladder or unresectable tumor | These factors change selection and radiation/systemic plans; do not apply favorable TMT-series outcomes without addressing them. |",
+      "source_ids": [
+        "local-1"
+      ],
+      "location": "evidence.md:15 — Who this applies to",
+      "source_locations": [
+        "Section 6.8: patient selection, radiation, radiosensitization, outcomes and toxicity"
+      ],
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "claim-4",
+      "text": "| Suitable for bladder preservation | Maximal TURBT then definitive radiation with radiosensitization. | 55 Gy/20 fractions or 64 Gy/32 fractions are established bladder schedules; fields and nodal coverage are radiation-oncology decisions. |",
+      "source_ids": [
+        "local-1",
+        "local-4"
+      ],
+      "location": "evidence.md:21 — Standard options",
+      "source_locations": [
+        "Section 6.8: patient selection, radiation, radiosensitization, outcomes and toxicity",
+        "Abstract: Methods and Results"
+      ],
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "claim-5",
+      "text": "| Non-cisplatin candidate | Fluorouracil/mitomycin or low-dose gemcitabine with radiation. | BC2001: fluorouracil 500 mg/m²/day during RT fractions 1–5 and 16–20; mitomycin 12 mg/m² on day 1. |",
+      "source_ids": [
+        "local-1",
+        "local-3"
+      ],
+      "location": "evidence.md:22 — Standard options",
+      "source_locations": [
+        "Section 6.8: patient selection, radiation, radiosensitization, outcomes and toxicity",
+        "Abstract: Methods and Results"
+      ],
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "claim-6",
+      "text": "| Cisplatin candidate | Cisplatin-based radiosensitization is an established option. | Select a defined radiation/chemotherapy protocol; cisplatin fitness is not a requirement for all TMT regimens. |",
+      "source_ids": [
+        "local-1"
+      ],
+      "location": "evidence.md:23 — Standard options",
+      "source_locations": [
+        "Section 6.8: patient selection, radiation, radiosensitization, outcomes and toxicity"
+      ],
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "claim-7",
+      "text": "| Unable to tolerate concurrent therapy | Radiation alone may be appropriate for selected patients. | Locoregional control is inferior to combined treatment in BC2001. |",
+      "source_ids": [
+        "local-1",
+        "local-3",
+        "local-4"
+      ],
+      "location": "evidence.md:24 — Standard options",
+      "source_locations": [
+        "Section 6.8: patient selection, radiation, radiosensitization, outcomes and toxicity",
+        "Abstract: Methods and Results",
+        "Abstract: Methods and Results"
+      ],
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "claim-8",
+      "text": "| Complete local response | Enter bladder and systemic surveillance. | Bladder preservation requires continuing cystoscopic follow-up. |",
+      "source_ids": [
+        "local-2"
+      ],
+      "location": "evidence.md:30 — Therapy sequencing",
+      "source_locations": [
+        "Section on follow-up after trimodality therapy"
+      ],
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "claim-9",
+      "text": "| Persistent/recurrent muscle invasion | Prompt salvage cystectomy evaluation when feasible. | Do not continue surveillance simply because the first post-treatment examination was negative. |",
+      "source_ids": [
+        "local-2"
+      ],
+      "location": "evidence.md:31 — Therapy sequencing",
+      "source_locations": [
+        "Section on follow-up after trimodality therapy"
+      ],
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "claim-10",
+      "text": "| Non-muscle-invasive recurrence | Reassess stage/grade and discuss local salvage versus cystectomy with urology. | Manage according to the new recurrence state and prior treatment. |",
+      "source_ids": [
+        "local-1",
+        "local-2"
+      ],
+      "location": "evidence.md:32 — Therapy sequencing",
+      "source_locations": [
+        "Section 6.8: patient selection, radiation, radiosensitization, outcomes and toxicity",
+        "Section on follow-up after trimodality therapy"
+      ],
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "claim-11",
+      "text": "| Adding perioperative EV/ICI or maintenance ICI | Clinical trial assessment. | Cystectomy-based perioperative benefits do not prove benefit in TMT; immunotherapy plus TMT remains investigational in the retrieved guideline. |",
+      "source_ids": [
+        "local-1",
+        "local-5",
+        "local-6"
+      ],
+      "location": "evidence.md:33 — Therapy sequencing",
+      "source_locations": [
+        "Section 6.8: patient selection, radiation, radiosensitization, outcomes and toxicity",
+        "Protocol identification, study status, interventions and results availability; ClinicalTrials.gov API v2 retrieved 2026-10-19",
+        "Protocol identification, study status, interventions and results availability; ClinicalTrials.gov API v2 retrieved 2026-10-19"
+      ],
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "claim-12",
+      "text": "| First 2 years | Cystoscopy every 3 months. |",
+      "source_ids": [
+        "local-2"
+      ],
+      "location": "evidence.md:39 — Surveillance and treatment de-escalation",
+      "source_locations": [
+        "Section on follow-up after trimodality therapy"
+      ],
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "claim-13",
+      "text": "| Years 3–5 | Cystoscopy every 6 months. |",
+      "source_ids": [
+        "local-2"
+      ],
+      "location": "evidence.md:40 — Surveillance and treatment de-escalation",
+      "source_locations": [
+        "Section on follow-up after trimodality therapy"
+      ],
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "claim-14",
+      "text": "| Thereafter | Annual cystoscopy. |",
+      "source_ids": [
+        "local-2"
+      ],
+      "location": "evidence.md:41 — Surveillance and treatment de-escalation",
+      "source_locations": [
+        "Section on follow-up after trimodality therapy"
+      ],
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "claim-15",
+      "text": "| First 3–5 years | Urine cytology and cross-sectional chest/abdomen/pelvis imaging, including upper tracts, every 6–12 months; afterwards as clinically indicated. |",
+      "source_ids": [
+        "local-2"
+      ],
+      "location": "evidence.md:42 — Surveillance and treatment de-escalation",
+      "source_locations": [
+        "Section on follow-up after trimodality therapy"
+      ],
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "claim-16",
+      "text": "- Complete the planned finite chemoradiation course, then assess response and recover bladder/bowel function. New hematuria, pelvic pain, obstruction or systemic symptoms trigger earlier evaluation.",
+      "source_ids": [
+        "local-1",
+        "local-2"
+      ],
+      "location": "evidence.md:44 — Surveillance and treatment de-escalation",
+      "source_locations": [
+        "Section 6.8: patient selection, radiation, radiosensitization, outcomes and toxicity",
+        "Section on follow-up after trimodality therapy"
+      ],
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "claim-17",
+      "text": "| BC2001 primary 2012 | N=360; fluorouracil/mitomycin plus RT vs RT alone. | 2-year locoregional disease-free survival 67% (95% CI 59–74) vs 54% (46–62); HR 0.68 (95% CI 0.48–0.96). Five-year OS 48% vs 35%; OS HR 0.82 (95% CI 0.63–1.09), not statistically significant. | Benefit demonstrated for local control; the OS result does not establish a survival advantage. |",
+      "source_ids": [
+        "local-3"
+      ],
+      "location": "evidence.md:50 — Landmark evidence",
+      "source_locations": [
+        "Abstract: Methods and Results"
+      ],
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "claim-18",
+      "text": "| BC2001 follow-up 2022 | Same randomized cohort; median follow-up 9.9 years. | Locoregional-control HR 0.61 (95% CI 0.43–0.86); invasive local-control HR 0.55 (0.36–0.84). Five-year cystectomy 14% vs 22% with RT alone; OS HR 0.88 (0.69–1.13). | Keep the long-term estimate separate from the original readout. No randomized TMT-versus-cystectomy comparison. |",
+      "source_ids": [
+        "local-4",
+        "local-1"
+      ],
+      "location": "evidence.md:51 — Landmark evidence",
+      "source_locations": [
+        "Abstract: Methods and Results",
+        "Section 6.8: patient selection, radiation, radiosensitization, outcomes and toxicity"
+      ],
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "claim-19",
+      "text": "Published 2-year estimates and 95% confidence intervals; no intervening Kaplan–Meier curve reconstructed.",
+      "source_ids": [
+        "local-3"
+      ],
+      "location": "evidence.md:55 — Landmark evidence",
+      "source_locations": [
+        "Abstract: Methods and Results"
+      ],
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "claim-20",
+      "text": "| Clinical stage, CIS, hydronephrosis, bladder function and TURBT completeness | Core TMT-selection and counseling features. | No single feature replaces a multidisciplinary feasibility assessment. |",
+      "source_ids": [
+        "local-1"
+      ],
+      "location": "evidence.md:61 — Biomarkers",
+      "source_locations": [
+        "Section 6.8: patient selection, radiation, radiosensitization, outcomes and toxicity"
+      ],
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "claim-21",
+      "text": "| Histology | Urothelial tumors with some divergent differentiation may be considered; pure SCC/adenocarcinoma require separate discussion. | Most variant evidence is retrospective and histology-specific certainty is limited. |",
+      "source_ids": [
+        "local-1"
+      ],
+      "location": "evidence.md:62 — Biomarkers",
+      "source_locations": [
+        "Section 6.8: patient selection, radiation, radiosensitization, outcomes and toxicity"
+      ],
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "claim-22",
+      "text": "| ctDNA / molecular radiosensitivity | Research tools; not established criteria for omitting definitive local therapy in this chapter. | A clinical complete response is not pathologic proof of eradication. |",
+      "source_ids": [
+        "local-1",
+        "local-5",
+        "local-6"
+      ],
+      "location": "evidence.md:63 — Biomarkers",
+      "source_locations": [
+        "Section 6.8: patient selection, radiation, radiosensitization, outcomes and toxicity",
+        "Protocol identification, study status, interventions and results availability; ClinicalTrials.gov API v2 retrieved 2026-10-19",
+        "Protocol identification, study status, interventions and results availability; ClinicalTrials.gov API v2 retrieved 2026-10-19"
+      ],
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "claim-23",
+      "text": "- S1806 (NCT03775265) evaluates adding atezolizumab to chemoradiotherapy; KEYNOTE-992 (NCT04241185) evaluates pembrolizumab versus placebo with chemoradiotherapy. Both registry records were active, not recruiting, with no results posted at the October 19, 2026 check.",
+      "source_ids": [
+        "local-5",
+        "local-6"
+      ],
+      "location": "evidence.md:67 — Upcoming research",
+      "source_locations": [
+        "Protocol identification, study status, interventions and results availability; ClinicalTrials.gov API v2 retrieved 2026-10-19",
+        "Protocol identification, study status, interventions and results availability; ClinicalTrials.gov API v2 retrieved 2026-10-19"
+      ],
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "claim-24",
+      "text": "| Fluorouracil/mitomycin plus RT | BC2001 acute grade 3–4 events 36.0% vs 27.5% with RT alone; during follow-up 8.3% vs 15.7% with RT alone. | Discuss urinary and bowel irritation, marrow suppression and potential late bladder/bowel effects. |",
+      "source_ids": [
+        "local-3",
+        "local-1"
+      ],
+      "location": "evidence.md:73 — Toxicity",
+      "source_locations": [
+        "Abstract: Methods and Results",
+        "Section 6.8: patient selection, radiation, radiosensitization, outcomes and toxicity"
+      ],
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "claim-25",
+      "text": "| Cisplatin or low-dose gemcitabine radiosensitization | Established options; a directly comparable severe-toxicity table was not extracted from their primary trials in this review. | Avoid importing toxicity percentages from full-dose metastatic chemotherapy. |",
+      "source_ids": [
+        "local-1"
+      ],
+      "location": "evidence.md:74 — Toxicity",
+      "source_locations": [
+        "Section 6.8: patient selection, radiation, radiosensitization, outcomes and toxicity"
+      ],
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "claim-26",
+      "text": "| Concurrent chemoradiation | Review urine/bowel symptoms and nutrition during treatment; CBC and renal function according to the selected protocol. Fever, inability to void, severe diarrhea or dehydration warrants prompt assessment and possible treatment hold. |",
+      "source_ids": [
+        "local-1",
+        "local-3"
+      ],
+      "location": "evidence.md:80 — Toxicity",
+      "source_locations": [
+        "Section 6.8: patient selection, radiation, radiosensitization, outcomes and toxicity",
+        "Abstract: Methods and Results"
+      ],
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "claim-27",
+      "text": "| Cisplatin-containing radiosensitization | Assess renal function, electrolytes, hearing and neuropathy; clinically important deterioration changes the concurrent regimen. No matched TMT-specific organ-event percentages were verified here. |",
+      "source_ids": [
+        "local-1"
+      ],
+      "location": "evidence.md:81 — Toxicity",
+      "source_locations": [
+        "Section 6.8: patient selection, radiation, radiosensitization, outcomes and toxicity"
+      ],
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "claim-28",
+      "text": "| Survivorship | Monitor bladder function, hematuria, bowel symptoms and quality of life; distinguish late toxicity from recurrence with appropriate evaluation. |",
+      "source_ids": [
+        "local-1",
+        "local-2"
+      ],
+      "location": "evidence.md:82 — Toxicity",
+      "source_locations": [
+        "Section 6.8: patient selection, radiation, radiosensitization, outcomes and toxicity",
+        "Section on follow-up after trimodality therapy"
+      ],
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "claim-29",
+      "text": "EAU 2026 MIBC sections 6.8 and follow-up support TMT as a curative option in selected patients. NCCN and AUA/ASCO full guideline text was not retrieved in this focused chapter review.",
+      "source_ids": [
+        "local-1",
+        "local-2"
+      ],
+      "location": "evidence.md:86 — Guideline references",
+      "source_locations": [
+        "Section 6.8: patient selection, radiation, radiosensitization, outcomes and toxicity",
+        "Section on follow-up after trimodality therapy"
+      ],
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "claim-30",
+      "text": "- Counseling: We discussed maximal TURBT followed by concurrent chemotherapy/radiation, versus cystectomy-based treatment. Suitability: stage ***, CIS ***, hydronephrosis ***, baseline bladder function ***, TURBT completeness ***.",
+      "source_ids": [
+        "local-1"
+      ],
+      "location": "dotphrase.md:2 — Header",
+      "source_locations": [
+        "Section 6.8: patient selection, radiation, radiosensitization, outcomes and toxicity"
+      ],
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "claim-31",
+      "text": "- Counseling: In BC2001, 2-year freedom from local/regional disease was 67% with fluorouracil/mitomycin plus radiation versus 54% with radiation alone. The trial did not compare bladder preservation with cystectomy, and did not demonstrate a statistically significant OS benefit.",
+      "source_ids": [
+        "local-3"
+      ],
+      "location": "dotphrase.md:3 — Header",
+      "source_locations": [
+        "Abstract: Methods and Results"
+      ],
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "claim-32",
+      "text": "- Counseling: Acute grade 3–4 events were 36.0% with chemoradiation versus 27.5% with radiation alone. Discussed urinary/bowel irritation, marrow effects and possible lasting functional changes.",
+      "source_ids": [
+        "local-1",
+        "local-3"
+      ],
+      "location": "dotphrase.md:4 — Header",
+      "source_locations": [
+        "Section 6.8: patient selection, radiation, radiosensitization, outcomes and toxicity",
+        "Abstract: Methods and Results"
+      ],
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "claim-33",
+      "text": "- Monitoring: Report fever, inability to urinate, substantial hematuria, severe diarrhea or dehydration promptly; CBC/renal monitoring per protocol ***.",
+      "source_ids": [
+        "local-1",
+        "local-3"
+      ],
+      "location": "dotphrase.md:6 — Header",
+      "source_locations": [
+        "Section 6.8: patient selection, radiation, radiosensitization, outcomes and toxicity",
+        "Abstract: Methods and Results"
+      ],
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "claim-34",
+      "text": "- Follow-up: Cystoscopy every 3 months for 2 years, every 6 months to year 5, then annually; cytology and chest/abdominal/pelvic imaging every 6–12 months for 3–5 years. Recurrent muscle invasion prompts salvage cystectomy assessment.",
+      "source_ids": [
+        "local-2"
+      ],
+      "location": "dotphrase.md:7 — Header",
+      "source_locations": [
+        "Section on follow-up after trimodality therapy"
+      ],
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "pembro-tmt-2026",
+      "text": "2026 multicenter phase II:54 enrolled,48 efficacy patients; 2-year BIDFS 60% (95% CI 45–73), MFS 81% (66–92), OS 83% (69–91); grade≥3 TRAEs 25%.",
+      "source_ids": [
+        "pembro-tmt-2026"
+      ],
+      "location": "Abstract Methods; Key findings and limitations",
+      "verification": "verified",
+      "limitations": [
+        "Single-arm, modest sample; no incremental pembrolizumab benefit or TMT/cystectomy equivalence demonstrated."
+      ]
+    },
+    {
+      "id": "duration-20261021-0",
+      "text": "Definitive bladder preservation treats nonmetastatic MIBC (T2 or greater) while retaining the bladder, typically through maximal TURBT plus concurrent chemoradiation. This is distinct from intravesical management of NMIBC and from palliative RT for metastatic disease.[^8]",
+      "citation_numbers": [
+        8
+      ],
+      "source_ids": [
+        "duration-20261021-8"
+      ],
+      "location": "Disease-state definition",
+      "verified_at": "2026-10-21",
+      "scope": "New definition/duration wording only; unchanged quantitative claims retain original provenance"
+    },
+    {
+      "id": "duration-20261021-1",
+      "text": "| Pembrolizumab + gemcitabine/RT, 2026 | Single-arm, 54 enrolled/48 efficacy: pembrolizumab lead-in ×1 → maximal TURBT → RT 52 Gy/20 fractions over 4 weeks with twice-weekly gemcitabine ×4 weeks and pembrolizumab q3wk ×3; total 4 pembrolizumab doses.[^7][^10] | Primary 2-year bladder-intact DFS 60% (95% CI 45–73); 2-year MFS 81% (66–92), OS 83% (69–91).[^7]. DOR not applicable; bladder-intact DFS is the durability endpoint.[^7] | Recent investigational signal; no demonstrated incremental ICI benefit versus TMT or cystectomy.[^7] |",
+      "citation_numbers": [
+        7,
+        10
+      ],
+      "source_ids": [
+        "pembro-tmt-2026",
+        "duration-20261021-10"
+      ],
+      "location": "Landmark evidence: intervention/comparator and outcomes cells",
+      "verified_at": "2026-10-21",
+      "scope": "New definition/duration wording only; unchanged quantitative claims retain original provenance"
+    },
+    {
+      "id": "duration-20261021-2",
+      "text": "| BC2001 follow-up 2022 | BC2001: RT 55 Gy/20 fractions over 4 weeks or 64 Gy/32 fractions over 6.5 weeks + 5-FU during fractions 1–5 and 16–20 and mitomycin day 1, versus same RT without chemotherapy.[^3][^9] | Locoregional-control HR 0.61 (95% CI 0.43–0.86); invasive local-control HR 0.55 (0.36–0.84). Five-year cystectomy 14% vs 22% with RT alone; OS HR 0.88 (0.69–1.13).[^4]. DOR not applicable; locoregional disease-free/control endpoint.[^9] | Keep the long-term estimate separate from the original readout. No randomized TMT-versus-cystectomy comparison.[^1][^4] |",
+      "citation_numbers": [
+        3,
+        9,
+        4,
+        1
+      ],
+      "source_ids": [
+        "local-1",
+        "local-3",
+        "local-4",
+        "duration-20261021-9"
+      ],
+      "location": "Landmark evidence: intervention/comparator and outcomes cells",
+      "verified_at": "2026-10-21",
+      "scope": "New definition/duration wording only; unchanged quantitative claims retain original provenance"
+    },
+    {
+      "id": "duration-20261021-3",
+      "text": "| BC2001 primary 2012 | BC2001: RT 55 Gy/20 fractions over 4 weeks or 64 Gy/32 fractions over 6.5 weeks + 5-FU during fractions 1–5 and 16–20 and mitomycin day 1, versus same RT without chemotherapy.[^3][^9] | 2-year locoregional disease-free survival 67% (95% CI 59–74) vs 54% (46–62); HR 0.68 (95% CI 0.48–0.96). Five-year OS 48% vs 35%; OS HR 0.82 (95% CI 0.63–1.09), not statistically significant.[^3]. DOR not applicable; locoregional disease-free/control endpoint.[^9] | Benefit demonstrated for local control; the OS result does not establish a survival advantage.[^3] |",
+      "citation_numbers": [
+        3,
+        9
+      ],
+      "source_ids": [
+        "local-3",
+        "duration-20261021-9"
+      ],
+      "location": "Landmark evidence: intervention/comparator and outcomes cells",
+      "verified_at": "2026-10-21",
+      "scope": "New definition/duration wording only; unchanged quantitative claims retain original provenance"
+    },
+    {
+      "id": "handbook-20261021-staging-0",
+      "text": "Use the 2025 UICC TNM, 9th edition, as presented in EAU 2026; distinguish clinical cTNM from postoperative pTNM and post-neoadjuvant ypTNM.[^12]",
+      "source_ids": [
+        "handbook-20261021-mibc"
+      ],
+      "location": "staging: §§4.2,4.9,5.1–5.6,6.2,6.5,6.8,9; printed pp11–20,22–29,42–44,49–57",
+      "verification": "verified-source-text",
+      "limitations": [
+        "Independent disease-specialist/editorial review pending; not an approval attestation."
+      ]
+    },
+    {
+      "id": "handbook-20261021-staging-2",
+      "text": "Anatomic group | Definition / decision boundary[^12]",
+      "source_ids": [
+        "handbook-20261021-mibc"
+      ],
+      "location": "staging: §§4.2,4.9,5.1–5.6,6.2,6.5,6.8,9; printed pp11–20,22–29,42–44,49–57",
+      "verification": "verified-source-text",
+      "limitations": [
+        "Independent disease-specialist/editorial review pending; not an approval attestation."
+      ]
+    },
+    {
+      "id": "handbook-20261021-staging-4",
+      "text": "T2 | Muscularis-propria invasion; T2a inner half, T2b outer half.[^12]",
+      "source_ids": [
+        "handbook-20261021-mibc"
+      ],
+      "location": "staging: §§4.2,4.9,5.1–5.6,6.2,6.5,6.8,9; printed pp11–20,22–29,42–44,49–57",
+      "verification": "verified-source-text",
+      "limitations": [
+        "Independent disease-specialist/editorial review pending; not an approval attestation."
+      ]
+    },
+    {
+      "id": "handbook-20261021-staging-5",
+      "text": "T3 | Perivesical tissue invasion; T3a microscopic, T3b macroscopic.[^12]",
+      "source_ids": [
+        "handbook-20261021-mibc"
+      ],
+      "location": "staging: §§4.2,4.9,5.1–5.6,6.2,6.5,6.8,9; printed pp11–20,22–29,42–44,49–57",
+      "verification": "verified-source-text",
+      "limitations": [
+        "Independent disease-specialist/editorial review pending; not an approval attestation."
+      ]
+    },
+    {
+      "id": "handbook-20261021-staging-6",
+      "text": "T4 | T4a adjacent prostate stroma/seminal vesicles/uterus/vagina; T4b pelvic or abdominal wall.[^12]",
+      "source_ids": [
+        "handbook-20261021-mibc"
+      ],
+      "location": "staging: §§4.2,4.9,5.1–5.6,6.2,6.5,6.8,9; printed pp11–20,22–29,42–44,49–57",
+      "verification": "verified-source-text",
+      "limitations": [
+        "Independent disease-specialist/editorial review pending; not an approval attestation."
+      ]
+    },
+    {
+      "id": "handbook-20261021-staging-7",
+      "text": "Regional nodes / metastases | N1 single true-pelvic node; N2 multiple true-pelvic nodes; N3 common iliac nodes. M1a nonregional nodes; M1b other distant sites.[^12]",
+      "source_ids": [
+        "handbook-20261021-mibc"
+      ],
+      "location": "staging: §§4.2,4.9,5.1–5.6,6.2,6.5,6.8,9; printed pp11–20,22–29,42–44,49–57",
+      "verification": "verified-source-text",
+      "limitations": [
+        "Independent disease-specialist/editorial review pending; not an approval attestation."
+      ]
+    },
+    {
+      "id": "handbook-20261021-staging-9",
+      "text": "Resectability, renal function and ECOG status determine treatment eligibility; they are not TNM categories.[^12]",
+      "source_ids": [
+        "handbook-20261021-mibc"
+      ],
+      "location": "staging: §§4.2,4.9,5.1–5.6,6.2,6.5,6.8,9; printed pp11–20,22–29,42–44,49–57",
+      "verification": "verified-source-text",
+      "limitations": [
+        "Independent disease-specialist/editorial review pending; not an approval attestation."
+      ]
+    },
+    {
+      "id": "handbook-20261021-workup-2",
+      "text": "Pathology / local assessment | Review TURBT with detrusor muscle, grade, CIS, lymphovascular invasion and subtype; expert GU review for variant histology. | Establish muscle invasion and whether conventional-UC evidence applies.[^12]",
+      "source_ids": [
+        "handbook-20261021-mibc"
+      ],
+      "location": "workup: §§4.2,4.9,5.1–5.6,6.2,6.5,6.8,9; printed pp11–20,22–29,42–44,49–57",
+      "verification": "verified-source-text",
+      "limitations": [
+        "Independent disease-specialist/editorial review pending; not an approval attestation."
+      ]
+    },
+    {
+      "id": "handbook-20261021-workup-3",
+      "text": "Anatomic staging | CT chest/abdomen/pelvis including urographic evaluation; MRI when needed for local extent or contrast limitations. | Separate local/regional M0 disease from distant spread; document sites before therapy.[^12]",
+      "source_ids": [
+        "handbook-20261021-mibc"
+      ],
+      "location": "workup: §§4.2,4.9,5.1–5.6,6.2,6.5,6.8,9; printed pp11–20,22–29,42–44,49–57",
+      "verification": "verified-source-text",
+      "limitations": [
+        "Independent disease-specialist/editorial review pending; not an approval attestation."
+      ]
+    },
+    {
+      "id": "handbook-20261021-workup-4",
+      "text": "Conditional imaging | Bone imaging for suspicious symptoms/findings; brain imaging for neurologic symptoms. | Routine bone/brain screening is not required for otherwise asymptomatic conventional MIBC; small-cell disease has a separate staging approach.[^12]",
+      "source_ids": [
+        "handbook-20261021-mibc"
+      ],
+      "location": "workup: §§4.2,4.9,5.1–5.6,6.2,6.5,6.8,9; printed pp11–20,22–29,42–44,49–57",
+      "verification": "verified-source-text",
+      "limitations": [
+        "Independent disease-specialist/editorial review pending; not an approval attestation."
+      ]
+    },
+    {
+      "id": "handbook-20261021-workup-5",
+      "text": "Treatment fitness | ECOG, frailty/comorbidity, renal function, hearing, neuropathy, cardiac status; CBC, chemistry/electrolytes and hepatic tests before systemic therapy. | Select cisplatin, ADC/ICI or local therapy; address obstruction and reassess renal function when relevant.[^12][^13]",
+      "source_ids": [
+        "handbook-20261021-mibc",
+        "handbook-20261021-gc"
+      ],
+      "location": "workup: §§4.2,4.9,5.1–5.6,6.2,6.5,6.8,9; printed pp11–20,22–29,42–44,49–57; Treatment schedule, clinical information, dose modifications and POUT evidence; operational protocol, not US regulatory source",
+      "verification": "verified-source-text",
+      "limitations": [
+        "Independent disease-specialist/editorial review pending; not an approval attestation."
+      ]
+    },
+    {
+      "id": "handbook-20261021-workup-6",
+      "text": "Bladder-preservation assessment | Maximal TURBT, bladder function, CIS distribution, hydronephrosis, resectability and ability to attend cystoscopic follow-up. | Discuss TMT and salvage cystectomy with radiation oncology/urology before starting.[^12]",
+      "source_ids": [
+        "handbook-20261021-mibc"
+      ],
+      "location": "workup: §§4.2,4.9,5.1–5.6,6.2,6.5,6.8,9; printed pp11–20,22–29,42–44,49–57",
+      "verification": "verified-source-text",
+      "limitations": [
+        "Independent disease-specialist/editorial review pending; not an approval attestation."
+      ]
+    },
+    {
+      "id": "handbook-20261021-commercial-tests-2",
+      "text": "Signatera CDx, tumor-informed plasma MRD | FFPE tumor plus matched blood to construct the assay; serial plasma beginning ≥6 weeks after cystectomy, every 6 weeks for 9 months and final test at 1 year. | FDA-authorized selector for adjuvant atezolizumab after cystectomy when ctDNA MRD-positive; a positive result prompts imaging confirmation of no radiographic recurrence.[^14][^15] | Negative does not exclude MRD; continue serial testing. Not a germline assay, standalone diagnosis, or validated reason to omit cystectomy/chemoradiation. Contraindicated after allogeneic marrow transplant.[^14]",
+      "source_ids": [
+        "handbook-20261021-signatera",
+        "handbook-20261021-atezo"
+      ],
+      "location": "commercial-tests: §§1–5.2, pp1–4: intended use, contraindication, limitations, specimens, serial schedule and result interpretation; §§1.6,2.1–2.3,5.1,14.6 IMvigor011; serial MRD selection and one-year adjuvant course",
+      "verification": "verified-source-text",
+      "limitations": [
+        "Independent disease-specialist/editorial review pending; not an approval attestation."
+      ]
+    },
+    {
+      "id": "handbook-20261021-commercial-tests-3",
+      "text": "Commercial molecular subtyping / DDR panels | Tumor tissue; generally research or trial enrollment in localized disease. | Basal/luminal subtype and DNA-repair alterations have response associations; routine omission of definitive local therapy or selection of one perioperative regimen is not established.[^12] | Association with response is not proof of benefit from assay-directed treatment; do not substitute a branded classifier for stage/fitness-based planning.[^12]",
+      "source_ids": [
+        "handbook-20261021-mibc"
+      ],
+      "location": "commercial-tests: §§4.2,4.9,5.1–5.6,6.2,6.5,6.8,9; printed pp11–20,22–29,42–44,49–57",
+      "verification": "verified-source-text",
+      "limitations": [
+        "Independent disease-specialist/editorial review pending; not an approval attestation."
+      ]
+    },
+    {
+      "id": "handbook-20261021-commercial-tests-4",
+      "text": "PD-L1 IHC | Use only when the exact drug/jurisdiction requires it. | US nivolumab adjuvant and EV/pembrolizumab perioperative indications do not require PD-L1 positivity.[^16][^17] | European PD-L1 restrictions differ; no universal predictive cutoff across assays/settings.[^12]",
+      "source_ids": [
+        "handbook-20261021-mibc",
+        "handbook-20261021-nivo",
+        "handbook-20261021-ev"
+      ],
+      "location": "commercial-tests: §§4.2,4.9,5.1–5.6,6.2,6.5,6.8,9; printed pp11–20,22–29,42–44,49–57; §§1.10,2.1–2.3,5.1,14 urothelial studies; adjuvant and cisplatin/gemcitabine schedules; §§1,2.1–2.2 Tables1–4,5.1–5.5,7.1,8.6,14; setting-specific schedules and toxicity actions",
+      "verification": "verified-source-text",
+      "limitations": [
+        "Independent disease-specialist/editorial review pending; not an approval attestation."
+      ]
+    },
+    {
+      "id": "handbook-20261021-regimens-4",
+      "text": "Fluorouracil + mitomycin with RT | BC2001-type definitive bladder preservation after maximal TURBT | Mitomycin 12 mg/m² IV once on day 1; fluorouracil 500 mg/m²/day continuous IV×5 days during RT fractions1–5 and 16–20; One finite RT course:55Gy/20 fractions or 64Gy/32 fractions; two fluorouracil infusions, no maintenance chemotherapy | Use RT-fraction timing, not calendar day 16: second infusion begins calendar day 22 with weekday RT. Requires infusion access/pump and fluoropyrimidine safety assessment[^11][^12]",
+      "source_ids": [
+        "handbook-20261021-tmt",
+        "handbook-20261021-mibc"
+      ],
+      "location": "regimens: Treatment schedule/schema, clinical information, blood tests, DPD/cardiac warnings and dose modifications; §§4.2,4.9,5.1–5.6,6.2,6.5,6.8,9; printed pp11–20,22–29,42–44,49–57",
+      "verification": "verified-source-text",
+      "limitations": [
+        "Independent disease-specialist/editorial review pending; not an approval attestation."
+      ]
+    },
+    {
+      "id": "handbook-20261021-regimens-6",
+      "text": "Low-dose gemcitabine or cisplatin radiosensitization are guideline-supported alternatives; choose a complete validated RT/chemotherapy protocol with radiation oncology. Pembrolizumab or atezolizumab added to TMT remains investigational in the retained randomized-trial landscape.[^12]",
+      "source_ids": [
+        "handbook-20261021-mibc"
+      ],
+      "location": "regimens: §§4.2,4.9,5.1–5.6,6.2,6.5,6.8,9; printed pp11–20,22–29,42–44,49–57",
+      "verification": "verified-source-text",
+      "limitations": [
+        "Independent disease-specialist/editorial review pending; not an approval attestation."
+      ]
+    },
+    {
+      "id": "handbook-20261021-monitoring-2",
+      "text": "Fluorouracil/mitomycin + RT | CBC, renal/electrolytes and hepatic tests before treatment and during the course; evaluate DPD deficiency risk before fluorouracil, baseline cardiac history, bowel/urinary function and pump/line access. | Fever, severe early diarrhea/mucositis, chest pain, inability to maintain intake or reduced urine output requires immediate review. Interrupt fluorouracil for suspected cardiotoxicity/severe toxicity; modify chemotherapy per protocol and coordinate RT decisions rather than independently abandoning curative RT.[^11]",
+      "source_ids": [
+        "handbook-20261021-tmt"
+      ],
+      "location": "monitoring: Treatment schedule/schema, clinical information, blood tests, DPD/cardiac warnings and dose modifications",
+      "verification": "verified-source-text",
+      "limitations": [
+        "Independent disease-specialist/editorial review pending; not an approval attestation."
+      ]
+    },
+    {
+      "id": "handbook-20261021-monitoring-3",
+      "text": "Bladder/bowel effects and response | Review urinary frequency, dysuria, hematuria and bowel symptoms during RT; assess response with urology and maintain cystoscopy afterward. | Persistent/recurrent muscle invasion requires prompt salvage-cystectomy assessment. A symptom-free interval or negative urine assay cannot replace response assessment.[^12]",
+      "source_ids": [
+        "handbook-20261021-mibc"
+      ],
+      "location": "monitoring: §§4.2,4.9,5.1–5.6,6.2,6.5,6.8,9; printed pp11–20,22–29,42–44,49–57",
+      "verification": "verified-source-text",
+      "limitations": [
+        "Independent disease-specialist/editorial review pending; not an approval attestation."
+      ]
+    },
+    {
+      "id": "reviewer-fix-1-0-0",
+      "text": "| Signatera CDx | No established treatment-selection role after trimodality therapy. | Its authorized MRD use is after cystectomy; see the [adjuvant chapter](../adjuvant-urothelial/evidence.md#commercial-tests).[^14][^15] | Do not use the cystectomy indication to omit TMT, cystoscopy or indicated salvage cystectomy.[^14] |",
+      "source_ids": [
+        "handbook-20261021-signatera",
+        "handbook-20261021-atezo",
+        "handbook-20261021-signatera"
+      ],
+      "location": "§§1–5.2, pp1–4: intended use, contraindication, limitations, specimens, serial schedule and result interpretation; §§1.6,2.1–2.3,5.1,14.6 IMvigor011; serial MRD selection and one-year adjuvant course; §§1–5.2, pp1–4: intended use, contraindication, limitations, specimens, serial schedule and result interpretation",
+      "chapter_location": "evidence.md",
+      "verification": "reviewed-source-supported",
+      "limitations": [
+        "Independent review revision; source-specific access boundaries retained."
+      ]
+    }
+  ],
+  "readouts": [
+    {
+      "id": "bc2001-2012",
+      "trial": "BC2001",
+      "n": 360,
+      "population": "T2-T4a N0M0 MIBC",
+      "design": "Phase 3 randomized",
+      "intervention": "5-FU/mitomycin + RT",
+      "comparator": "RT alone",
+      "endpoint": "Locoregional disease-free survival",
+      "result": "2-year 67% vs 54%; HR 0.68 (95% CI 0.48–0.96); OS HR 0.82 (0.63–1.09)",
+      "source_ids": [
+        "local-3"
+      ],
+      "analysis": "Primary published analysis",
+      "location": "See cited source location"
+    },
+    {
+      "id": "bc2001-2022",
+      "trial": "BC2001",
+      "n": 360,
+      "population": "Same randomized cohort",
+      "design": "Phase 3 randomized follow-up",
+      "intervention": "5-FU/mitomycin + RT",
+      "comparator": "RT alone",
+      "endpoint": "Locoregional control",
+      "result": "HR 0.61 (95% CI 0.43–0.86); 5-year cystectomy 14% vs 22%; OS HR 0.88 (0.69–1.13)",
+      "source_ids": [
+        "local-4"
+      ],
+      "analysis": "10-year follow-up; median 9.9 years",
+      "location": "See cited source location"
+    },
+    {
+      "id": "pembro-tmt-2026",
+      "trial": "Pembrolizumab + gemcitabine/hypofractionated RT",
+      "source_year": 2026,
+      "n": 54,
+      "population": "MIBC ;48 efficacy cohort;67% cT2",
+      "design": "Multicenter single-arm phase II",
+      "intervention": "Pembrolizumab lead-in, maximal TURBT, gemcitabine/RT with pembrolizumab",
+      "comparator": "No randomized comparator",
+      "analysis": "2026 primary publication",
+      "endpoint": "2-year bladder-intact DFS",
+      "result": "BIDFS 60% (95% CI 45–73); MFS 81% (66–92); OS 83% (69–91); grade≥3 TRAEs 25%.",
+      "source_ids": [
+        "pembro-tmt-2026"
+      ],
+      "location": "Abstract Methods/Key findings",
+      "limitations": [
+        "Abstract-only; does not establish incremental ICI benefit or equivalence to standard TMT/cystectomy."
+      ]
+    }
+  ],
+  "limitations": [
+    "Primary BC2001 reports accessed as abstracts. No full curve reconstruction was attempted; reported landmarks only.",
+    "Full gemcitabine/cisplatin TMT regimen-specific toxicity and dose modification tables remain to extract.",
+    "No randomized TMT-versus-cystectomy trial establishes equivalence.",
+    "Recent-first presentation is not a treatment ranking; source/readout year is distinct from retrieval date. New primary readouts retain study design, access limits, denominators and regulatory boundaries."
+  ],
+  "regimens": [
+    {
+      "id": "bc2001",
+      "name": "Fluorouracil + mitomycin with bladder RT",
+      "population": "T2-T4a N0M0 MIBC suitable for bladder preservation",
+      "dose": "5-FU 500 mg/m²/day; mitomycin 12 mg/m²",
+      "schedule": "5-FU during RT fractions 1–5 and 16–20; mitomycin day 1; RT 55 Gy/20 fractions or 64 Gy/32 fractions",
+      "duration": "Finite radiation course",
+      "monitoring": "CBC/renal and bowel/urinary symptoms under chosen protocol",
+      "holds": "Full dose-hold/supportive-care protocol not available in retained abstract",
+      "source_ids": [
+        "local-3",
+        "local-4"
+      ],
+      "location": "BC2001 primary Abstract Methods; follow-up intervention"
+    },
+    {
+      "id": "handbook-20261021-fluorouracil-mitomycin-with-rt",
+      "name": "Fluorouracil + mitomycin with RT",
+      "setting": "BC2001-type definitive bladder preservation after maximal TURBT",
+      "dose": "Mitomycin 12 mg/m² IV once on day 1; fluorouracil 500 mg/m²/day continuous IV×5 days during RT fractions1–5 and 16–20",
+      "schedule": "Mitomycin 12 mg/m² IV once on day 1; fluorouracil 500 mg/m²/day continuous IV×5 days during RT fractions1–5 and 16–20",
+      "duration": "One finite RT course:55Gy/20 fractions or 64Gy/32 fractions; two fluorouracil infusions, no maintenance chemotherapy",
+      "administration": "Use RT-fraction timing, not calendar day 16: second infusion begins calendar day 22 with weekday RT. Requires infusion access/pump and fluoropyrimidine safety assessment",
+      "regulatory_status": "US FDA indication or separately labeled guideline use; see chapter",
+      "source_ids": [
+        "handbook-20261021-tmt",
+        "handbook-20261021-mibc"
+      ],
+      "location": "Treatment schedule/schema, clinical information, blood tests, DPD/cardiac warnings and dose modifications; §§4.2, 4.9, 5.1–5.6, 6.2, 6.5, 6.8, 9; printed pp11–20, 22–29, 42–44, 49–57",
+      "limitations": []
+    }
+  ],
+  "review_updates": [
+    {
+      "date": "2026-10-21",
+      "scope": "Disease-state definition and all landmark intervention duration/DOR fields",
+      "source_ids": [
+        "duration-20261021-8",
+        "duration-20261021-9",
+        "duration-20261021-10"
+      ],
+      "limitations": [
+        "Planned course, observed exposure, and response duration are separate quantities. DOR omissions reflect the specified retrieved text only; they are not a claim that the study never reported DOR."
+      ]
+    },
+    {
+      "date": "2026-10-21",
+      "scope": "Review scope: 2026-10-21 diagnosis/staging/workup, commercial tests, practical prescribing and monitoring additions; unchanged legacy efficacy claims retain their prior audit scope.",
+      "author": "/root/urothelial_author",
+      "sources_read": [
+        "eviQ1440 fluorouracil/mitomycin chemoradiation protocol",
+        "EAU 2026 MIBC full guideline",
+        "eviQ4036 perioperative gemcitabine/cisplatin protocol",
+        "Signatera CDx FDA technical document, P260004",
+        "TECENTRIQ US prescribing information, current2026 label",
+        "OPDIVO US prescribing information, current retrieved label",
+        "PADCEV US prescribing information, July2026"
+      ]
+    }
+  ],
+  "access_limitations": [
+    "2026-10-21: EAU public chapter HTML returned application-error content; official full PDF guidelines were read instead. EA8141 main article read; supplementary DOCX endpoint returned HTML, so component-day dosing is explicitly an eviQ protocol example. Manufacturer IMFINZI PDF was inaccessible; full DailyMed label read. ANKTIVA DailyMed displayed older CIS indication; October 2026 FDA expansion notice retained separately."
+  ],
+  "revision_history": [
+    {
+      "date": "2026-10-21",
+      "reason": "Journal-editor review limited commercial-test discussion to bladder-preservation decisions and removed an editorial instruction.",
+      "changes": [
+        {
+          "file": "evidence.md",
+          "previous_lines": [
+            "| Signatera CDx, tumor-informed plasma MRD — no established TMT role | FFPE tumor plus matched blood to construct the assay; serial plasma beginning ≥6 weeks after cystectomy, every 6 weeks for 9 months and final test at 1 year. | The FDA-authorized use is after cystectomy, not after TMT: selection for adjuvant atezolizumab when ctDNA MRD-positive; a positive result prompts imaging confirmation of no radiographic recurrence.[^14][^15] | Negative does not exclude MRD; continue serial testing. Not a germline assay, standalone diagnosis, or validated reason to omit cystectomy/chemoradiation. Contraindicated after allogeneic marrow transplant.[^14] |",
+            "| PD-L1 IHC | Use only when the exact drug/jurisdiction requires it. | US nivolumab adjuvant and EV/pembrolizumab perioperative indications do not require PD-L1 positivity.[^16][^17] | European PD-L1 restrictions differ; no universal predictive cutoff across assays/settings.[^12] |",
+            "| BC2001 long-term update, 2022 | Show the later follow-up before the original 2012 analysis while retaining both.[^3][^4] | Foundational randomized evidence still supports radiosensitization; recency alone does not outweigh study design.[^3][^4] |"
+          ],
+          "replacement_lines": [
+            "| Signatera CDx | No established treatment-selection role after trimodality therapy. | Its authorized MRD use is after cystectomy; see the [adjuvant chapter](../adjuvant-urothelial/evidence.md#commercial-tests).[^14][^15] | Do not use the cystectomy indication to omit TMT, cystoscopy or indicated salvage cystectomy.[^14] |",
+            "| PD-L1 IHC | No validated PD-L1 selector for standard trimodality treatment in this chapter. | Perioperative/advanced drug indications are separate settings.[^13] | Do not use PD-L1 to select or omit standard radiosensitization.[^13] |"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-10-21",
+      "reason": "Removed redundant PD-L1 selector row with an inapplicable chemotherapy citation; retained the molecular-testing limitations.",
+      "changes": [
+        {
+          "file": "evidence.md",
+          "previous_lines": [
+            "| PD-L1 IHC | No validated PD-L1 selector for standard trimodality treatment in this chapter. | Perioperative/advanced drug indications are separate settings.[^13] | Do not use PD-L1 to select or omit standard radiosensitization.[^13] |"
+          ],
+          "replacement_lines": []
+        }
+      ]
+    }
+  ],
+  "historical_claims": [
+    {
+      "id": "reviewer-fix-1-0-1",
+      "text": "| PD-L1 IHC | No validated PD-L1 selector for standard trimodality treatment in this chapter. | Perioperative/advanced drug indications are separate settings.[^13] | Do not use PD-L1 to select or omit standard radiosensitization.[^13] |",
+      "source_ids": [
+        "handbook-20261021-gc",
+        "handbook-20261021-gc"
+      ],
+      "location": "Treatment schedule, clinical information, dose modifications and POUT evidence; operational protocol, not US regulatory source; Treatment schedule, clinical information, dose modifications and POUT evidence; operational protocol, not US regulatory source",
+      "chapter_location": "evidence.md",
+      "verification": "reviewed-source-supported",
+      "limitations": [
+        "Independent review revision; source-specific access boundaries retained."
+      ],
+      "current_status": "superseded-by-independent-review",
+      "archived_at": "2026-10-21"
+    }
+  ]
+}

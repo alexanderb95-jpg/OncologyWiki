@@ -1,0 +1,28 @@
+{
+  "review_date": "2026-10-21",
+  "scope": "Added landmark duration/DOR fields and explicit disease-state/scope headings; not full chapter recertification",
+  "sources": {
+    "2": {
+      "location": "PubMed Methods/Results: four courses every3–4weeks",
+      "access": "abstract-only; PMC BioC/efetch/EuropePMC attempts unsuccessful for full text"
+    }
+  },
+  "claims": [
+    {
+      "id": "duration-20261021-001",
+      "text": "| Pagliaro TIP, N=30 | Prospective single-arm phase 2; N2/N3 M0 penile SCC.[^2] | Four TIP courses every 3–4 weeks (approximately 12–16 weeks including cycle recovery), followed by surgery when feasible; ORR 15/30 (50%); 22/30 proceeded to surgery; 3 had no residual tumor histologically; 9/30 were alive without recurrence at median follow-up 34 months. Median DOR was not supplied in the retrieved primary abstract; follow-up is not DOR.[^2] | No randomized comparator; response-selected surgery and no M1 enrollment. Do not use these data to promise a survival gain.[^2] |",
+      "source_ids": [
+        "local-2",
+        "local-2",
+        "local-2"
+      ],
+      "chapter_section": "Landmark evidence",
+      "verification": "verified",
+      "location": "[2] PubMed Methods/Results: four courses every3–4weeks",
+      "limitations": [
+        "Scoped verification: new duration/DOR wording only; unchanged row outcomes retain prior review."
+      ]
+    }
+  ],
+  "access_notes": "PubMed XML retrieved as one batch; PMCID full-page attempted, then BioC/efetch; some JCO articles remained abstract-only. Registry v2 and current WELIREG PDF read. Unverified durations/median DOR remain explicitly unverified in tables."
+}

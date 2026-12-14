@@ -1,0 +1,10 @@
+#gctstageisii
+- Counseling: Histology ***, marker trend ***, nodal size/distribution ***. Discussed that true stage IS and marker-positive NSGCT require systemic treatment, whereas equivocal small marker-negative nodes may be reimaged before committing to therapy.
+- Counseling: Seminoma stage IIA/B options are BEP × 3 or EP × 4 if bleomycin contraindicated, or radiation after specialist discussion. Selected RPLND requires an experienced center; SEMS2-year RFS81% was single-arm without a randomized comparator and some patients required subsequent chemotherapy.
+- Decision: ***; prechemotherapy AFP/hCG/LDH *** and IGCCCG group *** documented. Marker-negative NSGCT surgical pathology may lead to surveillance or selected postoperative chemotherapy.
+- Counseling: Fertility preservation ***; potential lasting hearing loss/neuropathy, renal injury, pulmonary toxicity with bleomycin, late vascular/second-cancer risks and ejaculation effects reviewed. Fever, new cough/dyspnea, reduced urine output or new neurologic symptoms warrant prompt contact.
+- Monitoring: CBC, chemistry/renal/liver function and magnesium; hydration/antiemetics ***. Dose delay/reduction decisions reviewed with germ-cell expert ***.
+- Follow-up: Possible stage IS weekly markers; equivocal nodes repeat imaging *** at6 weeks(NSGCT) or6–8 weeks(seminoma). After suitable complete remission, markers/visits4 times yearly years 1–2 then2 times yearly years 3–5; abdominal/pelvic CT/MRI1–2 times year 1,24,36,60 months. Tailored plan *** if poor-risk/no remission or surgery-only followup.
+
+- Diagnostic/risk review: histology ***, TNM/S category ***, applicable IGCCCG or salvage IPFSG ***, marker trajectory ***, imaging ***. Commercial miRNA testing does not replace markers/imaging or exclude teratoma. [^8][^7]
+- Prescribing/counseling: named protocol ***, planned cycles ***, hydration/antiemetics/growth-factor plan ***, renal/electrolyte and marrow checks ***, pulmonary assessment if bleomycin ***, hearing/neuropathy review ***. Discuss sperm banking and report fever, dyspnea, poor intake, reduced urine or hearing changes immediately. [^9]

@@ -1,0 +1,1435 @@
+{
+  "schema_version": 1,
+  "setting_id": "gu/bladder/post-ev-pembrolizumab",
+  "searched_at": "2026-10-21",
+  "review_scope": "Evidence-bounded next-line treatment after first-line enfortumab vedotin plus pembrolizumab; 2026-10-21 scoped update: disease-state definition and all landmark planned treatment/response durations; other claims retain prior review scope; 2026-10-21 handbook clinical-front-matter and operational prescribing expansion; independent review pending",
+  "queries": [
+    {
+      "query": "urothelial after enfortumab pembrolizumab subsequent therapy",
+      "source": "PubMed Entrez plugin",
+      "date": "2026-10-19",
+      "status": "completed"
+    },
+    {
+      "query": "THOR erdafitinib and FDA indication",
+      "source": "PubMed/FDA",
+      "date": "2026-10-19",
+      "status": "completed"
+    },
+    {
+      "query": "NCT07043972",
+      "source": "ClinicalTrials.gov plugin",
+      "date": "2026-10-19",
+      "status": "completed"
+    },
+    {
+      "query": "Named landmark-trial PubMed/PMC primary reports and updates; treatment duration / stopping criteria / duration of response; NCI bladder TNM or EAU UTUC staging",
+      "source": "Web search, PubMed E-utilities XML, PMC HTML/XML/BioC, official labels and ClinicalTrials.gov where cited",
+      "date": "2026-10-21",
+      "status": "Retrieved and read sources listed in duration-20261021 records; access limitations and exact source locations retained per source. Restricted full-text failures are not treated as evidence that an endpoint was never reported."
+    }
+  ],
+  "sources": [
+    {
+      "title": "EAU Guidelines 2026: muscle-invasive-and-metastatic-bladder-cancer — metastatic-disease",
+      "url": "https://uroweb.org/guidelines/muscle-invasive-and-metastatic-bladder-cancer/chapter/metastatic-disease",
+      "location": "Later-line treatment recommendations, including after EV+CPI and after EV/CPI/platinum",
+      "access": "guideline-full-text",
+      "pmid": null,
+      "doi": null,
+      "retrieved_at": "2026-10-19",
+      "id": "local-1",
+      "citation_number": 1
+    },
+    {
+      "title": "Sternschuss et al. Platinum after EV/pembrolizumab, ESMO Open 2026",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42497482/",
+      "location": "Methods; Results; Table 2; Discussion",
+      "access": "full-text",
+      "pmid": "42497482",
+      "doi": "10.1016/j.esmoop.2026.108318",
+      "retrieved_at": "2026-10-19",
+      "id": "local-2",
+      "citation_number": 2
+    },
+    {
+      "title": "Loriot et al. THOR cohort 1, NEJM 2023",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37870920/",
+      "location": "Abstract: Methods and Results",
+      "access": "abstract-only",
+      "pmid": "37870920",
+      "doi": "10.1056/NEJMoa2308849",
+      "retrieved_at": "2026-10-19",
+      "id": "local-3",
+      "citation_number": 3
+    },
+    {
+      "title": "FDA: erdafitinib traditional approval, 2024-01-19",
+      "url": "https://www.fda.gov/drugs/resources-information-approved-drugs/fda-approves-erdafitinib-locally-advanced-or-metastatic-urothelial-carcinoma",
+      "location": "Current FGFR3 indication, THOR population and efficacy; dose",
+      "access": "full-text",
+      "pmid": null,
+      "doi": null,
+      "retrieved_at": "2026-10-19",
+      "id": "local-4",
+      "citation_number": 4
+    },
+    {
+      "title": "BALVERSA US prescribing information, October 2024",
+      "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2024/212018s010lbl.pdf",
+      "location": "Sections 2.2–2.3; 5.1–5.2; 6.1 Tables 3–4",
+      "access": "full-text",
+      "pmid": null,
+      "doi": null,
+      "retrieved_at": "2026-10-19",
+      "id": "local-5",
+      "citation_number": 5
+    },
+    {
+      "title": "FDA: trastuzumab deruxtecan HER2 IHC3+ solid-tumor accelerated approval",
+      "url": "https://www.fda.gov/drugs/resources-information-approved-drugs/fda-grants-accelerated-approval-fam-trastuzumab-deruxtecan-nxki-unresectable-or-metastatic-her2",
+      "location": "Indication, trial exclusions, boxed warning and 5.4 mg/kg schedule",
+      "access": "full-text",
+      "pmid": null,
+      "doi": null,
+      "retrieved_at": "2026-10-19",
+      "id": "local-6",
+      "citation_number": 6
+    },
+    {
+      "title": "FDA withdrawn cancer accelerated approvals",
+      "url": "https://www.fda.gov/drugs/resources-information-approved-drugs/withdrawn-cancer-accelerated-approvals",
+      "location": "Trodelvy urothelial entry: withdrawal 2024-11-22",
+      "access": "full-text",
+      "pmid": null,
+      "doi": null,
+      "retrieved_at": "2026-10-19",
+      "id": "local-7",
+      "citation_number": 7
+    },
+    {
+      "title": "Gemcitabine/carboplatin after EV/pembrolizumab",
+      "url": "https://clinicaltrials.gov/study/NCT07043972",
+      "location": "Protocol identification, study status, interventions and results availability; ClinicalTrials.gov API v2 retrieved 2026-10-19",
+      "access": "registry",
+      "pmid": null,
+      "doi": null,
+      "retrieved_at": "2026-10-19",
+      "id": "local-8",
+      "citation_number": 8
+    },
+    {
+      "title": "EAU Guidelines 2026: upper-urinary-tract-urothelial-cell-carcinoma — disease-management",
+      "url": "https://uroweb.org/guidelines/upper-urinary-tract-urothelial-cell-carcinoma/chapter/disease-management",
+      "location": "Section 7.3.2.b.1: later-line platinum and lack of maintenance avelumab evidence outside first line",
+      "access": "guideline-full-text",
+      "pmid": null,
+      "doi": null,
+      "retrieved_at": "2026-10-19",
+      "id": "local-9",
+      "citation_number": 9
+    },
+    {
+      "id": "duration-20261021-10",
+      "citation_number": 10,
+      "title": "NCI PDQ: Bladder Cancer Treatment, health-professional version",
+      "url": "https://www.cancer.gov/types/bladder/hp/bladder-treatment-pdq",
+      "location": "Stage information, TNM tables and treatment-by-stage sections",
+      "access": "full text",
+      "pmid": null,
+      "doi": null,
+      "retrieved_at": "2026-10-21"
+    },
+    {
+      "id": "duration-20261021-11",
+      "citation_number": 11,
+      "title": "Platinum-based chemotherapy after enfortumab vedotin and pembrolizumab in metastatic urothelial carcinoma: a real-world study.",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13449362/",
+      "location": "Full text—Treatment delivery and safety/Table3: observed median5cycles, IQR3–6",
+      "access": "PMC efetch full-text",
+      "pmid": "42497482",
+      "doi": "10.1016/j.esmoop.2026.108318",
+      "retrieved_at": "2026-10-21"
+    },
+    {
+      "id": "duration-20261021-12",
+      "citation_number": 12,
+      "title": "THOR cohort1 full-enrollment final data (2026)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13654028/",
+      "location": "Methods—Interventions; Results/Table1, final N278; cutoff2024-04-15",
+      "access": "full text via PMC efetch",
+      "pmid": null,
+      "doi": "10.1016/j.esmoop.2026.108583",
+      "retrieved_at": "2026-10-21"
+    },
+    {
+      "id": "handbook-20261021-erda",
+      "citation_number": 13,
+      "title": "BALVERSA US prescribing information, October2025",
+      "url": "https://www.jnjlabels.com/package-insert/product-monograph/prescribing-information/BALVERSA-pi.pdf",
+      "access": "full-text",
+      "retrieved_at": "2026-10-21",
+      "location": "§§1,2.1–2.3 Tables1–2,5.1–5.2,7,12.3; FGFR3 selector, titration, phosphate/ocular actions",
+      "local_cache": "/Users/Alex/Documents/ChatGPT/Clinical/work/urothelial-handbook-20261021/balversa.txt"
+    },
+    {
+      "id": "handbook-20261021-dxd",
+      "citation_number": 14,
+      "title": "ENHERTU US prescribing information, 2026",
+      "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/761139s039lbl.pdf",
+      "access": "full-text",
+      "retrieved_at": "2026-10-21",
+      "location": "§§1.5,2.1–2.4 Tables1–3,5.1–5.3,8.6–8.7; tumor-agnostic IHC3+ indication and ILD actions",
+      "local_cache": "/Users/Alex/Documents/ChatGPT/Clinical/work/urothelial-handbook-20261021/enhertu.txt"
+    },
+    {
+      "id": "handbook-20261021-gc",
+      "citation_number": 15,
+      "title": "eviQ4036 perioperative gemcitabine/cisplatin protocol",
+      "url": "https://www.eviq.org.au/medical-oncology/urogenital/bladder-and-urothelial/4036-bladder-urothelial-neoadjuvant-adjuvant-cispl",
+      "access": "full-text",
+      "retrieved_at": "2026-10-21",
+      "location": "Treatment schedule, clinical information, dose modifications and POUT evidence; operational protocol, not US regulatory source",
+      "local_cache": "/Users/Alex/Documents/ChatGPT/Clinical/work/urothelial-handbook-20261021/eviq-gc.txt"
+    },
+    {
+      "id": "handbook-20261021-gemcarbo",
+      "citation_number": 16,
+      "title": "eviQ1446 gemcitabine/carboplatin protocol",
+      "url": "https://www.eviq.org.au/medical-oncology/urogenital/bladder-and-urothelial/1446-bladder-urothelial-locally-advanced-or-metast",
+      "access": "full-text",
+      "retrieved_at": "2026-10-21",
+      "location": "Treatment schedule, blood tests and modifications; Australian operational protocol, not US regulatory source",
+      "local_cache": "/Users/Alex/Documents/ChatGPT/Clinical/work/urothelial-handbook-20261021/gemcarbo.txt"
+    },
+    {
+      "id": "handbook-20261021-mibc",
+      "citation_number": 17,
+      "title": "EAU 2026 MIBC full guideline",
+      "url": "https://d56bochluxqnz.cloudfront.net/documents/full-guideline/EAU-Guidelines-on-Muscle-invasive-and-Metastatic-Bladder-Cancer-2026_2026-03-30-080305_dfon.pdf",
+      "access": "full-text",
+      "retrieved_at": "2026-10-21",
+      "location": "§§4.2,4.9,5.1–5.6,6.2,6.5,6.8,9; printed pp11–20,22–29,42–44,49–57; staging: §§4.3–4.4/Table4.1, printed pp11–12",
+      "local_cache": "/Users/Alex/Documents/ChatGPT/Clinical/work/urothelial-handbook-20261021/mibc-guideline.txt"
+    },
+    {
+      "id": "handbook-20261021-docetaxel",
+      "citation_number": 18,
+      "title": "eviQ4438 docetaxel protocol",
+      "url": "https://www.eviq.org.au/medical-oncology/urogenital/bladder-and-urothelial/4438-bladder-urothelial-recurrent-or-metastatic-do",
+      "access": "full-text",
+      "retrieved_at": "2026-10-21",
+      "location": "Treatment schedule, steroid premedication, blood tests, hepatic/neuropathy modification table",
+      "local_cache": "/Users/Alex/Documents/ChatGPT/Clinical/work/urothelial-handbook-20261021/docetaxel.txt"
+    },
+    {
+      "id": "handbook-20261021-pembro",
+      "citation_number": 19,
+      "title": "KEYTRUDA US prescribing information, July2026",
+      "url": "https://www.merck.com/product/usa/pi_circulars/k/keytruda/keytruda_pi.pdf",
+      "access": "full-text",
+      "retrieved_at": "2026-10-21",
+      "location": "§§1.7,2.2–2.3,5.1,14.7; UC/NMIBC and perioperative MIBC dosing, immune-toxicity table; §2.3 Table3 pneumonitis recurrence and permanent discontinuation.",
+      "local_cache": "/Users/Alex/Documents/ChatGPT/Clinical/work/urothelial-handbook-20261021/keytruda.txt"
+    },
+    {
+      "id": "handbook-20261021-nivo",
+      "citation_number": 20,
+      "title": "OPDIVO US prescribing information, current retrieved label",
+      "url": "https://packageinserts.bms.com/pi/pi_opdivo.pdf",
+      "access": "full-text",
+      "retrieved_at": "2026-10-21",
+      "location": "§§1.10,2.1–2.3,5.1,14 urothelial studies; adjuvant and cisplatin/gemcitabine schedules",
+      "local_cache": "/Users/Alex/Documents/ChatGPT/Clinical/work/urothelial-handbook-20261021/opdivo.txt"
+    },
+    {
+      "id": "handbook-20261021-ev",
+      "citation_number": 21,
+      "title": "PADCEV US prescribing information, July2026",
+      "url": "https://astellas.us/docs/padcev_label.pdf",
+      "access": "full-text",
+      "retrieved_at": "2026-10-21",
+      "location": "§§1,2.1–2.2 Tables1–4,5.1–5.5,7.1,8.6,14; setting-specific schedules and toxicity actions",
+      "local_cache": "/Users/Alex/Documents/ChatGPT/Clinical/work/urothelial-handbook-20261021/padcev.txt"
+    },
+    {
+      "id": "handbook-20261021-cdx",
+      "citation_number": 22,
+      "title": "FDA authorized companion diagnostic devices list",
+      "url": "https://www.fda.gov/medical-devices/in-vitro-diagnostics/list-fda-authorized-companion-diagnostic-devices-in-vitro-and-imaging-tools",
+      "access": "full-page-via-web-tool",
+      "retrieved_at": "2026-10-21",
+      "location": "Urothelial cancer—therascreen FGFR RGQ RT-PCR Kit, FGFR3 variants and tissue specimen",
+      "local_cache": "/Users/Alex/Documents/ChatGPT/Clinical/work/urothelial-handbook-20261021/cdx.txt",
+      "access_limitation": "Direct requests404; cache is reading receipt, not original full HTML."
+    },
+    {
+      "id": "handbook-20261021-signatera",
+      "citation_number": 23,
+      "title": "Signatera CDx FDA technical document, P260004",
+      "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf26/P260004D.pdf",
+      "access": "full-text",
+      "retrieved_at": "2026-10-21",
+      "location": "§§1–5.2, pp1–4: intended use, contraindication, limitations, specimens, serial schedule and result interpretation",
+      "local_cache": "/Users/Alex/Documents/ChatGPT/Clinical/work/urothelial-handbook-20261021/signatera.txt"
+    }
+  ],
+  "claims": [
+    {
+      "id": "claim-1",
+      "text": "- Advanced/metastatic urothelial carcinoma progressing after EV plus pembrolizumab (EV/P). Document whether both agents stopped for progression or one stopped for toxicity; record prior platinum exposure, renal function, residual neuropathy, performance status and actionable alterations.",
+      "source_ids": [
+        "local-1",
+        "local-2"
+      ],
+      "location": "evidence.md:11 — Who this applies to",
+      "source_locations": [
+        "Later-line treatment recommendations, including after EV+CPI and after EV/CPI/platinum",
+        "Methods; Results; Table 2; Discussion"
+      ],
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "claim-2",
+      "text": "- This is a sequencing chapter. Pivotal later-line studies mostly predated routine first-line EV/P; their treatment effects must not be represented as directly validated post-EV/P effects.",
+      "source_ids": [
+        "local-1",
+        "local-2",
+        "local-3"
+      ],
+      "location": "evidence.md:12 — Who this applies to",
+      "source_locations": [
+        "Later-line treatment recommendations, including after EV+CPI and after EV/CPI/platinum",
+        "Methods; Results; Table 2; Discussion",
+        "Abstract: Methods and Results"
+      ],
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "claim-3",
+      "text": "| Platinum-naïve and fit | Gemcitabine/cisplatin; gemcitabine/carboplatin if cisplatin-ineligible but platinum-fit. | Guideline-supported after EV/P; direct clinical outcomes are currently supported by observational evidence, not a randomized sequence comparison. |",
+      "source_ids": [
+        "local-1",
+        "local-2"
+      ],
+      "location": "evidence.md:18 — Standard options",
+      "source_locations": [
+        "Later-line treatment recommendations, including after EV+CPI and after EV/CPI/platinum",
+        "Methods; Results; Table 2; Discussion"
+      ],
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "claim-4",
+      "text": "| Susceptible FGFR3 alteration after prior systemic therapy | Erdafitinib; verify an eligible alteration with an FDA-approved companion diagnostic. | US indication is FGFR3, not any FGFR2/3 alteration. THOR supports efficacy after PD-(L)1 exposure but does not establish superiority to platinum after first-line EV/P. |",
+      "source_ids": [
+        "local-4",
+        "local-3"
+      ],
+      "location": "evidence.md:19 — Standard options",
+      "source_locations": [
+        "Current FGFR3 indication, THOR population and efficacy; dose",
+        "Abstract: Methods and Results"
+      ],
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "claim-5",
+      "text": "| HER2 IHC3+, prior therapy, no satisfactory alternatives | Trastuzumab deruxtecan 5.4 mg/kg IV every 3 weeks, under the US tumor-agnostic accelerated indication. | IHC2+ alone is outside this US indication; urothelial-specific post-EV/P benefit and optimal sequencing remain incompletely defined. |",
+      "source_ids": [
+        "local-6",
+        "local-1"
+      ],
+      "location": "evidence.md:20 — Standard options",
+      "source_locations": [
+        "Indication, trial exclusions, boxed warning and 5.4 mg/kg schedule",
+        "Later-line treatment recommendations, including after EV+CPI and after EV/CPI/platinum"
+      ],
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "claim-6",
+      "text": "| No suitable targeted option / later lines | Trial, a taxane (or vinflunine where available), or symptom-directed care according to fitness/goals. | Do not imply a proven preferred sequence among these choices. |",
+      "source_ids": [
+        "local-1"
+      ],
+      "location": "evidence.md:21 — Standard options",
+      "source_locations": [
+        "Later-line treatment recommendations, including after EV+CPI and after EV/CPI/platinum"
+      ],
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "claim-7",
+      "text": "| EV/P → platinum response or stability | Reassess after the planned chemotherapy course, balancing response and tolerance. | JAVELIN maintenance avelumab evidence is first-line platinum in ICI-naïve patients; it does not establish maintenance after second-line platinum following pembrolizumab. |",
+      "source_ids": [
+        "local-1",
+        "local-9"
+      ],
+      "location": "evidence.md:27 — Therapy sequencing",
+      "source_locations": [
+        "Later-line treatment recommendations, including after EV+CPI and after EV/CPI/platinum",
+        "Section 7.3.2.b.1: later-line platinum and lack of maintenance avelumab evidence outside first line"
+      ],
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "claim-8",
+      "text": "| Progression on EV/P | Switch to an active non-cross-resistant strategy or a trial. | EV-301 was not an EV rechallenge trial; KEYNOTE-045 was not a pembrolizumab-rechallenge trial. |",
+      "source_ids": [
+        "local-1"
+      ],
+      "location": "evidence.md:28 — Therapy sequencing",
+      "source_locations": [
+        "Later-line treatment recommendations, including after EV+CPI and after EV/CPI/platinum"
+      ],
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "claim-9",
+      "text": "| Prior EV, ICI and platinum | Molecularly matched therapy when eligible; trial or other chemotherapy/palliation. | Sacituzumab govitecan's US urothelial indication was withdrawn November 22, 2024; it is not a current FDA-approved urothelial option. |",
+      "source_ids": [
+        "local-1",
+        "local-7"
+      ],
+      "location": "evidence.md:29 — Therapy sequencing",
+      "source_locations": [
+        "Later-line treatment recommendations, including after EV+CPI and after EV/CPI/platinum",
+        "Trodelvy urothelial entry: withdrawal 2024-11-22"
+      ],
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "claim-10",
+      "text": "| Platinum after EV/P | Document a measurable-disease baseline and reassess during treatment; the retrieved post-EV/P cohort does not define a validated imaging or maintenance schedule. Set the actual protocol and reassessment date before treatment. |",
+      "source_ids": [
+        "local-2"
+      ],
+      "location": "evidence.md:35 — Surveillance and treatment de-escalation",
+      "source_locations": [
+        "Methods; Results; Table 2; Discussion"
+      ],
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "claim-11",
+      "text": "| Erdafitinib | Continue to progression or unacceptable toxicity; phosphate at days 14–21 and monthly, eye examinations monthly for 4 months then every 3 months, urgently for visual symptoms. |",
+      "source_ids": [
+        "local-4",
+        "local-5"
+      ],
+      "location": "evidence.md:36 — Surveillance and treatment de-escalation",
+      "source_locations": [
+        "Current FGFR3 indication, THOR population and efficacy; dose",
+        "Sections 2.2–2.3; 5.1–5.2; 6.1 Tables 3–4"
+      ],
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "claim-12",
+      "text": "| Trastuzumab deruxtecan | Continue to progression or unacceptable toxicity; monitor pulmonary symptoms and hold for suspected pneumonitis pending evaluation. |",
+      "source_ids": [
+        "local-6"
+      ],
+      "location": "evidence.md:37 — Surveillance and treatment de-escalation",
+      "source_locations": [
+        "Indication, trial exclusions, boxed warning and 5.4 mg/kg schedule"
+      ],
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "claim-13",
+      "text": "| Sternschuss 2026; N=46 | Second-line platinum after first-line EV/P. | Platinum chemotherapy; 34 carboplatin, 12 cisplatin. | None; retrospective single-center cohort. | Investigator-assessed response and survival outcomes. | ORR 22/45, 49% (95% CI 34–64); median DOR 5.2 months, PFS 5 months, OS 12 months from platinum start. | Selected treated survivors; small subgroups and confounding. Lack of difference between platinum agents does not prove equivalence. |",
+      "source_ids": [
+        "local-2"
+      ],
+      "location": "evidence.md:44 — Landmark evidence",
+      "source_locations": [
+        "Methods; Results; Table 2; Discussion"
+      ],
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "claim-14",
+      "text": "| THOR cohort 1; N=266 | FGFR-altered advanced UC after 1–2 lines including anti-PD-(L)1. | Erdafitinib. | Docetaxel or vinflunine. | OS. | Median OS 12.1 vs 7.8 months, HR 0.64 (95% CI 0.47–0.88); PFS 5.6 vs 2.7 months, HR 0.58 (0.44–0.78). | Not a randomized study specifically after first-line EV/P; comparator was not platinum. |",
+      "source_ids": [
+        "local-3"
+      ],
+      "location": "evidence.md:45 — Landmark evidence",
+      "source_locations": [
+        "Abstract: Methods and Results"
+      ],
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "claim-15",
+      "text": "| FGFR3 | Identify susceptible alterations for erdafitinib; do not rely on a generic “FGFR positive” result. | Confirm assay and alteration; prior PD-(L)1 exposure matters to the label's limitation of use. |",
+      "source_ids": [
+        "local-4"
+      ],
+      "location": "evidence.md:51 — Biomarkers",
+      "source_locations": [
+        "Current FGFR3 indication, THOR population and efficacy; dose"
+      ],
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "claim-16",
+      "text": "| HER2 immunohistochemistry | IHC3+ can establish a tumor-agnostic T-DXd option when other label requirements apply. | HER2 mutation, amplification, IHC2+ and IHC3+ are not interchangeable indications. |",
+      "source_ids": [
+        "local-6"
+      ],
+      "location": "evidence.md:52 — Biomarkers",
+      "source_locations": [
+        "Indication, trial exclusions, boxed warning and 5.4 mg/kg schedule"
+      ],
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "claim-17",
+      "text": "| PD-L1 / ctDNA | Neither establishes benefit from routine ICI rechallenge or maintenance avelumab after EV/P in the evidence reviewed. | This is an evidence gap, not proof that every rechallenge is ineffective. |",
+      "source_ids": [
+        "local-1",
+        "local-9"
+      ],
+      "location": "evidence.md:53 — Biomarkers",
+      "source_locations": [
+        "Later-line treatment recommendations, including after EV+CPI and after EV/CPI/platinum",
+        "Section 7.3.2.b.1: later-line platinum and lack of maintenance avelumab evidence outside first line"
+      ],
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "claim-18",
+      "text": "- NCT07043972 prospectively evaluates gemcitabine/carboplatin after progression on EV/P. Registry recruiting, updated September 17, 2026; no results posted at this check.",
+      "source_ids": [
+        "local-8"
+      ],
+      "location": "evidence.md:57 — Upcoming research",
+      "source_locations": [
+        "Protocol identification, study status, interventions and results availability; ClinicalTrials.gov API v2 retrieved 2026-10-19"
+      ],
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "claim-19",
+      "text": "| Platinum chemotherapy after EV/P | Detailed post-EV/P toxicity rates were not established in the cohort evidence extracted here. | Residual EV neuropathy and renal reserve may constrain platinum selection; use the chosen regimen's protocol rather than importing first-line trial percentages. |",
+      "source_ids": [
+        "local-2",
+        "local-1"
+      ],
+      "location": "evidence.md:63 — Toxicity",
+      "source_locations": [
+        "Methods; Results; Table 2; Discussion",
+        "Later-line treatment recommendations, including after EV+CPI and after EV/CPI/platinum"
+      ],
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "claim-20",
+      "text": "| Erdafitinib | THOR grade 3–4 treatment-related events 45.9% vs 46.4% with docetaxel/vinflunine. | Label THOR safety: permanent discontinuation 14% in erdafitinib arm; this is not a paired comparator percentage. |",
+      "source_ids": [
+        "local-3",
+        "local-5"
+      ],
+      "location": "evidence.md:64 — Toxicity",
+      "source_locations": [
+        "Abstract: Methods and Results",
+        "Sections 2.2–2.3; 5.1–5.2; 6.1 Tables 3–4"
+      ],
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "claim-21",
+      "text": "| Trastuzumab deruxtecan | Boxed warning for ILD/pneumonitis; blood-count and GI toxicities common in the pooled solid-tumor evidence. | No post-EV/P-specific grade ≥3, ILD or discontinuation percentage is claimed. |",
+      "source_ids": [
+        "local-6"
+      ],
+      "location": "evidence.md:65 — Toxicity",
+      "source_locations": [
+        "Indication, trial exclusions, boxed warning and 5.4 mg/kg schedule"
+      ],
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "claim-22",
+      "text": "| Taxanes | Cytopenias and neuropathy can constrain treatment after EV. | No matched post-EV/P randomized safety estimate retrieved. |",
+      "source_ids": [
+        "local-1"
+      ],
+      "location": "evidence.md:66 — Toxicity",
+      "source_locations": [
+        "Later-line treatment recommendations, including after EV+CPI and after EV/CPI/platinum"
+      ],
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "claim-23",
+      "text": "| Erdafitinib | Start 8 mg daily; consider 9 mg at days 14–21 only if label criteria met. Check phosphate and eye symptoms; withhold for retinal toxicity. In THOR label safety, central serous retinopathy was 18% (grade 3–4 2.2%) versus 0% with chemotherapy. |",
+      "source_ids": [
+        "local-5"
+      ],
+      "location": "evidence.md:72 — Toxicity",
+      "source_locations": [
+        "Sections 2.2–2.3; 5.1–5.2; 6.1 Tables 3–4"
+      ],
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "claim-24",
+      "text": "| Platinum / taxane | CBC, renal function/electrolytes and neuropathy assessment per protocol; fever, hearing change, reduced intake or worsening numbness prompts reassessment before further dosing. |",
+      "source_ids": [
+        "local-1",
+        "local-2"
+      ],
+      "location": "evidence.md:73 — Toxicity",
+      "source_locations": [
+        "Later-line treatment recommendations, including after EV+CPI and after EV/CPI/platinum",
+        "Methods; Results; Table 2; Discussion"
+      ],
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "claim-25",
+      "text": "| T-DXd | New cough, fever or dyspnea → urgent assessment for ILD and treatment interruption; monitor blood counts and cardiac status according to the product protocol. The approval trials excluded significant active pulmonary/cardiac disease. |",
+      "source_ids": [
+        "local-6"
+      ],
+      "location": "evidence.md:74 — Toxicity",
+      "source_locations": [
+        "Indication, trial exclusions, boxed warning and 5.4 mg/kg schedule"
+      ],
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "claim-26",
+      "text": "EAU 2026 later-line algorithm and US FDA indications/withdrawals were checked. European guideline choices such as HER2 IHC2+ T-DXd are not represented as US-approved uses.",
+      "source_ids": [
+        "local-1",
+        "local-4",
+        "local-6",
+        "local-7"
+      ],
+      "location": "evidence.md:78 — Guideline references",
+      "source_locations": [
+        "Later-line treatment recommendations, including after EV+CPI and after EV/CPI/platinum",
+        "Current FGFR3 indication, THOR population and efficacy; dose",
+        "Indication, trial exclusions, boxed warning and 5.4 mg/kg schedule",
+        "Trodelvy urothelial entry: withdrawal 2024-11-22"
+      ],
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "claim-27",
+      "text": "- Counseling: We reviewed progression after EV/pembrolizumab and prior platinum exposure ***. There is no randomized trial establishing the best complete sequence after EV/P.",
+      "source_ids": [
+        "local-1",
+        "local-2"
+      ],
+      "location": "dotphrase.md:2 — Header",
+      "source_locations": [
+        "Later-line treatment recommendations, including after EV+CPI and after EV/CPI/platinum",
+        "Methods; Results; Table 2; Discussion"
+      ],
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "claim-28",
+      "text": "- Counseling: In a retrospective post-EV/P cohort, 22/45 evaluable patients responded to platinum (49%), with median PFS 5 months and OS 12 months from platinum start; single-arm, not a comparison of platinum agents.",
+      "source_ids": [
+        "local-2"
+      ],
+      "location": "dotphrase.md:3 — Header",
+      "source_locations": [
+        "Methods; Results; Table 2; Discussion"
+      ],
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "claim-29",
+      "text": "- Counseling: For eligible FGFR3-altered disease, THOR showed OS 12.1 versus 7.8 months with docetaxel/vinflunine (HR 0.64); grade 3–4 treatment-related events 45.9% versus 46.4% with chemotherapy. THOR was not specifically a post-first-line-EV/P trial.",
+      "source_ids": [
+        "local-3",
+        "local-4"
+      ],
+      "location": "dotphrase.md:4 — Header",
+      "source_locations": [
+        "Abstract: Methods and Results",
+        "Current FGFR3 indication, THOR population and efficacy; dose"
+      ],
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "claim-30",
+      "text": "- Decision: ***. Molecular review: eligible FGFR3 alteration ***, HER2 IHC ***, trial ***.",
+      "source_ids": [
+        "local-4",
+        "local-6"
+      ],
+      "location": "dotphrase.md:5 — Header",
+      "source_locations": [
+        "Current FGFR3 indication, THOR population and efficacy; dose",
+        "Indication, trial exclusions, boxed warning and 5.4 mg/kg schedule"
+      ],
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "claim-31",
+      "text": "- Monitoring: Labs and neuropathy assessment ***. Erdafitinib requires phosphate assessment at days 14–21 and monthly plus monthly eye exams for 4 months then every 3 months; new vision symptoms prompt urgent review. On T-DXd, new cough/breathlessness requires urgent evaluation for pneumonitis.",
+      "source_ids": [
+        "local-5",
+        "local-6"
+      ],
+      "location": "dotphrase.md:6 — Header",
+      "source_locations": [
+        "Sections 2.2–2.3; 5.1–5.2; 6.1 Tables 3–4",
+        "Indication, trial exclusions, boxed warning and 5.4 mg/kg schedule"
+      ],
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "claim-32",
+      "text": "- Follow-up: Response assessment/protocol ***. Maintenance avelumab after second-line platinum following EV/P is not supported by the first-line maintenance trial evidence.",
+      "source_ids": [
+        "local-9"
+      ],
+      "location": "dotphrase.md:7 — Header",
+      "source_locations": [
+        "Section 7.3.2.b.1: later-line platinum and lack of maintenance avelumab evidence outside first line"
+      ],
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "duration-20261021-0",
+      "text": "This is unresectable locally advanced or metastatic urothelial carcinoma with progression after EV plus pembrolizumab. Record whether one/both components stopped for progression or toxicity; toxicity-only discontinuation with ongoing disease control is a different clinical branch.[^1][^2][^10]",
+      "citation_numbers": [
+        1,
+        2,
+        10
+      ],
+      "source_ids": [
+        "local-1",
+        "local-2",
+        "duration-20261021-10"
+      ],
+      "location": "Disease-state definition",
+      "verified_at": "2026-10-21",
+      "scope": "New definition/duration wording only; unchanged quantitative claims retain original provenance"
+    },
+    {
+      "id": "duration-20261021-1",
+      "text": "| Sternschuss 2026; N=46 | Second-line platinum after first-line EV/P.[^2] | Platinum chemotherapy; 34 carboplatin/12 cisplatin. Observed median 5 cycles (IQR 3–6); retrospective clinician-selected courses, not a randomized fixed-duration strategy.[^11] | None; retrospective single-center cohort.[^2] | Investigator-assessed response and survival outcomes.[^2] | ORR 22/45, 49% (95% CI 34–64); median DOR 5.2 months, PFS 5 months, OS 12 months from platinum start.[^2] | Selected treated survivors; small subgroups and confounding. Lack of difference between platinum agents does not prove equivalence.[^2] |",
+      "citation_numbers": [
+        2,
+        11
+      ],
+      "source_ids": [
+        "local-2",
+        "duration-20261021-11"
+      ],
+      "location": "Landmark evidence: intervention/comparator and outcomes cells",
+      "verified_at": "2026-10-21",
+      "scope": "New definition/duration wording only; unchanged quantitative claims retain original provenance"
+    },
+    {
+      "id": "duration-20261021-2",
+      "text": "| THOR cohort 1; N=266 | FGFR-altered advanced UC after 1–2 lines including anti-PD-(L)1.[^3] | Erdafitinib 8 mg orally daily, protocol escalation to 9 mg; continue until progression/intolerable toxicity, no fixed maximum.[^12] | Docetaxel or vinflunine q3wk until progression/intolerable toxicity; no fixed maximum.[^12] | OS.[^3] | Median OS 12.1 vs 7.8 months, HR 0.64 (95% CI 0.47–0.88); PFS 5.6 vs 2.7 months, HR 0.58 (0.44–0.78).[^3]. Updated full-enrollment N=278 (143 vs 135), cutoff 2024-04-15: median investigator-assessed DOR 4.9 months (95% CI 3.8–6.9) vs 5.6 (2.8–6.0). This later population is distinct from original N=266 OS/PFS above.[^12] | Not a randomized study specifically after first-line EV/P; comparator was not platinum.[^3] |",
+      "citation_numbers": [
+        3,
+        12
+      ],
+      "source_ids": [
+        "local-3",
+        "duration-20261021-12"
+      ],
+      "location": "Landmark evidence: intervention/comparator and outcomes cells",
+      "verified_at": "2026-10-21",
+      "scope": "New definition/duration wording only; unchanged quantitative claims retain original provenance"
+    },
+    {
+      "id": "handbook-20261021-staging-0",
+      "text": "Use the 2025 UICC TNM, 9th edition, as presented in EAU 2026; distinguish clinical cTNM from postoperative pTNM and post-neoadjuvant ypTNM.[^17]",
+      "source_ids": [
+        "handbook-20261021-mibc"
+      ],
+      "location": "staging: §§4.2,4.9,5.1–5.6,6.2,6.5,6.8,9; printed pp11–20,22–29,42–44,49–57",
+      "verification": "verified-source-text",
+      "limitations": [
+        "Independent disease-specialist/editorial review pending; not an approval attestation."
+      ]
+    },
+    {
+      "id": "handbook-20261021-staging-2",
+      "text": "Anatomic group | Definition / decision boundary[^17]",
+      "source_ids": [
+        "handbook-20261021-mibc"
+      ],
+      "location": "staging: §§4.2,4.9,5.1–5.6,6.2,6.5,6.8,9; printed pp11–20,22–29,42–44,49–57",
+      "verification": "verified-source-text",
+      "limitations": [
+        "Independent disease-specialist/editorial review pending; not an approval attestation."
+      ]
+    },
+    {
+      "id": "handbook-20261021-staging-4",
+      "text": "T2 | Muscularis-propria invasion; T2a inner half, T2b outer half.[^17]",
+      "source_ids": [
+        "handbook-20261021-mibc"
+      ],
+      "location": "staging: §§4.2,4.9,5.1–5.6,6.2,6.5,6.8,9; printed pp11–20,22–29,42–44,49–57",
+      "verification": "verified-source-text",
+      "limitations": [
+        "Independent disease-specialist/editorial review pending; not an approval attestation."
+      ]
+    },
+    {
+      "id": "handbook-20261021-staging-5",
+      "text": "T3 | Perivesical tissue invasion; T3a microscopic, T3b macroscopic.[^17]",
+      "source_ids": [
+        "handbook-20261021-mibc"
+      ],
+      "location": "staging: §§4.2,4.9,5.1–5.6,6.2,6.5,6.8,9; printed pp11–20,22–29,42–44,49–57",
+      "verification": "verified-source-text",
+      "limitations": [
+        "Independent disease-specialist/editorial review pending; not an approval attestation."
+      ]
+    },
+    {
+      "id": "handbook-20261021-staging-6",
+      "text": "T4 | T4a adjacent prostate stroma/seminal vesicles/uterus/vagina; T4b pelvic or abdominal wall.[^17]",
+      "source_ids": [
+        "handbook-20261021-mibc"
+      ],
+      "location": "staging: §§4.2,4.9,5.1–5.6,6.2,6.5,6.8,9; printed pp11–20,22–29,42–44,49–57",
+      "verification": "verified-source-text",
+      "limitations": [
+        "Independent disease-specialist/editorial review pending; not an approval attestation."
+      ]
+    },
+    {
+      "id": "handbook-20261021-staging-7",
+      "text": "Regional nodes / metastases | N1 single true-pelvic node; N2 multiple true-pelvic nodes; N3 common iliac nodes. M1a nonregional nodes; M1b other distant sites.[^17]",
+      "source_ids": [
+        "handbook-20261021-mibc"
+      ],
+      "location": "staging: §§4.2,4.9,5.1–5.6,6.2,6.5,6.8,9; printed pp11–20,22–29,42–44,49–57",
+      "verification": "verified-source-text",
+      "limitations": [
+        "Independent disease-specialist/editorial review pending; not an approval attestation."
+      ]
+    },
+    {
+      "id": "handbook-20261021-staging-9",
+      "text": "Resectability, renal function and ECOG status determine treatment eligibility; they are not TNM categories.[^17]",
+      "source_ids": [
+        "handbook-20261021-mibc"
+      ],
+      "location": "staging: §§4.2,4.9,5.1–5.6,6.2,6.5,6.8,9; printed pp11–20,22–29,42–44,49–57",
+      "verification": "verified-source-text",
+      "limitations": [
+        "Independent disease-specialist/editorial review pending; not an approval attestation."
+      ]
+    },
+    {
+      "id": "handbook-20261021-workup-2",
+      "text": "Pathology / local assessment | Review TURBT with detrusor muscle, grade, CIS, lymphovascular invasion and subtype; expert GU review for variant histology. | Establish muscle invasion and whether conventional-UC evidence applies.[^17]",
+      "source_ids": [
+        "handbook-20261021-mibc"
+      ],
+      "location": "workup: §§4.2,4.9,5.1–5.6,6.2,6.5,6.8,9; printed pp11–20,22–29,42–44,49–57",
+      "verification": "verified-source-text",
+      "limitations": [
+        "Independent disease-specialist/editorial review pending; not an approval attestation."
+      ]
+    },
+    {
+      "id": "handbook-20261021-workup-3",
+      "text": "Anatomic staging | CT chest/abdomen/pelvis including urographic evaluation; MRI when needed for local extent or contrast limitations. | Separate local/regional M0 disease from distant spread; document sites before therapy.[^17]",
+      "source_ids": [
+        "handbook-20261021-mibc"
+      ],
+      "location": "workup: §§4.2,4.9,5.1–5.6,6.2,6.5,6.8,9; printed pp11–20,22–29,42–44,49–57",
+      "verification": "verified-source-text",
+      "limitations": [
+        "Independent disease-specialist/editorial review pending; not an approval attestation."
+      ]
+    },
+    {
+      "id": "handbook-20261021-workup-4",
+      "text": "Conditional imaging | Bone imaging for suspicious symptoms/findings; brain imaging for neurologic symptoms. | Routine bone/brain screening is not required for otherwise asymptomatic conventional MIBC; small-cell disease has a separate staging approach.[^17]",
+      "source_ids": [
+        "handbook-20261021-mibc"
+      ],
+      "location": "workup: §§4.2,4.9,5.1–5.6,6.2,6.5,6.8,9; printed pp11–20,22–29,42–44,49–57",
+      "verification": "verified-source-text",
+      "limitations": [
+        "Independent disease-specialist/editorial review pending; not an approval attestation."
+      ]
+    },
+    {
+      "id": "handbook-20261021-workup-5",
+      "text": "Treatment fitness | ECOG, frailty/comorbidity, renal function, hearing, neuropathy, cardiac status; CBC, chemistry/electrolytes and hepatic tests before systemic therapy. | Select cisplatin, ADC/ICI or local therapy; address obstruction and reassess renal function when relevant.[^17][^15]",
+      "source_ids": [
+        "handbook-20261021-gc",
+        "handbook-20261021-mibc"
+      ],
+      "location": "workup: Treatment schedule, clinical information, dose modifications and POUT evidence; operational protocol, not US regulatory source; §§4.2,4.9,5.1–5.6,6.2,6.5,6.8,9; printed pp11–20,22–29,42–44,49–57",
+      "verification": "verified-source-text",
+      "limitations": [
+        "Independent disease-specialist/editorial review pending; not an approval attestation."
+      ]
+    },
+    {
+      "id": "handbook-20261021-workup-6",
+      "text": "Prior exposure and target selection | Record every prior EV, platinum and ICI course, last dose, response, residual toxicity and reason for stopping; obtain FGFR3 testing and HER2 IHC before later-line selection. | A label-eligible drug is not automatically evidence-supported rechallenge after the same agent.[^17][^13][^14]",
+      "source_ids": [
+        "handbook-20261021-erda",
+        "handbook-20261021-dxd",
+        "handbook-20261021-mibc"
+      ],
+      "location": "workup: §§1,2.1–2.3 Tables1–2,5.1–5.2,7,12.3; FGFR3 selector, titration, phosphate/ocular actions; §§1.5,2.1–2.4 Tables1–3,5.1–5.3,8.6–8.7; tumor-agnostic IHC3+ indication and ILD actions; §§4.2,4.9,5.1–5.6,6.2,6.5,6.8,9; printed pp11–20,22–29,42–44,49–57",
+      "verification": "verified-source-text",
+      "limitations": [
+        "Independent disease-specialist/editorial review pending; not an approval attestation."
+      ]
+    },
+    {
+      "id": "handbook-20261021-commercial-tests-2",
+      "text": "therascreen FGFR RGQ RT-PCR Kit / indication-matched tissue testing | Tumor tissue, ideally early in metastatic workup; verify the reported variant against susceptible FGFR3 alterations and the current CDx listing. | Selects erdafitinib after progression on ≥1 systemic line; do not use before PD-(L)1 in an eligible patient who has not received it.[^13][^22] | A broad-panel FGFR2 result or FGFR3 variant of uncertain significance is not equivalent to the current susceptible-FGFR3 indication; targeted panels do not cover every alteration.[^13][^22]",
+      "source_ids": [
+        "handbook-20261021-erda",
+        "handbook-20261021-cdx"
+      ],
+      "location": "commercial-tests: §§1,2.1–2.3 Tables1–2,5.1–5.2,7,12.3; FGFR3 selector, titration, phosphate/ocular actions; Urothelial cancer—therascreen FGFR RGQ RT-PCR Kit, FGFR3 variants and tissue specimen",
+      "verification": "verified-source-text",
+      "limitations": [
+        "Independent disease-specialist/editorial review pending; not an approval attestation."
+      ]
+    },
+    {
+      "id": "handbook-20261021-commercial-tests-3",
+      "text": "HER2 IHC | Tumor tissue with explicit assay/scoring and IHC category. | IHC3+ supports the tumor-agnostic T-DXd pathway after prior systemic therapy when no satisfactory alternative exists.[^14] | No FDA-approved pan-solid-tumor IHC3+ companion test was available in the retrieved label. IHC2+, ERBB2 amplification alone and HER2 mutation alone do not meet this UC indication.[^14]",
+      "source_ids": [
+        "handbook-20261021-dxd"
+      ],
+      "location": "commercial-tests: §§1.5,2.1–2.4 Tables1–3,5.1–5.3,8.6–8.7; tumor-agnostic IHC3+ indication and ILD actions",
+      "verification": "verified-source-text",
+      "limitations": [
+        "Independent disease-specialist/editorial review pending; not an approval attestation."
+      ]
+    },
+    {
+      "id": "handbook-20261021-commercial-tests-4",
+      "text": "PD-L1 IHC / Nectin-4 assays | Do not delay EV/pembrolizumab to obtain a test not required by its label. | Neither is a mandated selector for US EV/pembrolizumab; Nectin-4 predictive assays remain investigational.[^21][^17] | PD-L1 assays/cutoffs are setting- and jurisdiction-specific; a negative assay does not establish ICI futility.[^17]",
+      "source_ids": [
+        "handbook-20261021-mibc",
+        "handbook-20261021-ev"
+      ],
+      "location": "commercial-tests: §§4.2,4.9,5.1–5.6,6.2,6.5,6.8,9; printed pp11–20,22–29,42–44,49–57; §§1,2.1–2.2 Tables1–4,5.1–5.5,7.1,8.6,14; setting-specific schedules and toxicity actions",
+      "verification": "verified-source-text",
+      "limitations": [
+        "Independent disease-specialist/editorial review pending; not an approval attestation."
+      ]
+    },
+    {
+      "id": "handbook-20261021-commercial-tests-5",
+      "text": "Plasma MRD assays | Distinguish molecular surveillance from actionable metastatic tissue testing. | Signatera CDx clinical utility here is established in the separate post-cystectomy MRD-adjuvant setting.[^23] | No validated ctDNA stopping rule for EV/pembrolizumab is supplied by that approval; maintain clinical/radiographic assessment.[^23][^21]",
+      "source_ids": [
+        "handbook-20261021-ev",
+        "handbook-20261021-signatera"
+      ],
+      "location": "commercial-tests: §§1,2.1–2.2 Tables1–4,5.1–5.5,7.1,8.6,14; setting-specific schedules and toxicity actions; §§1–5.2, pp1–4: intended use, contraindication, limitations, specimens, serial schedule and result interpretation",
+      "verification": "verified-source-text",
+      "limitations": [
+        "Independent disease-specialist/editorial review pending; not an approval attestation."
+      ]
+    },
+    {
+      "id": "handbook-20261021-regimens-2",
+      "text": "Erdafitinib | US FDA: susceptible FGFR3 la/mUC progressing after ≥1 systemic line; PD-(L)1-naïve eligible patients should first receive PD-(L)1 therapy | 8 mg orally daily, potentially 9 mg after days 14–21 assessment; Until progression or unacceptable toxicity | Swallow whole, with/without food; FDA-approved CDx selection; no extra dose after vomiting; ocular/phosphate actions below[^13]",
+      "source_ids": [
+        "handbook-20261021-erda"
+      ],
+      "location": "regimens: §§1,2.1–2.3 Tables1–2,5.1–5.2,7,12.3; FGFR3 selector, titration, phosphate/ocular actions",
+      "verification": "verified-source-text",
+      "limitations": [
+        "Independent disease-specialist/editorial review pending; not an approval attestation."
+      ]
+    },
+    {
+      "id": "handbook-20261021-regimens-3",
+      "text": "Trastuzumab deruxtecan | US FDA accelerated tumor-agnostic: unresectable/metastatic HER2 IHC3+ solid tumor after prior systemic therapy, no satisfactory alternative | 5.4 mg/kg IV q3wk; Until progression or unacceptable toxicity | Initial infusion 90 min, subsequent 30 min if tolerated; prophylactic antiemetics; do not substitute gastric 6.4 mg/kg dosing or expand to IHC2+ UC[^14]",
+      "source_ids": [
+        "handbook-20261021-dxd"
+      ],
+      "location": "regimens: §§1.5,2.1–2.4 Tables1–3,5.1–5.3,8.6–8.7; tumor-agnostic IHC3+ indication and ILD actions",
+      "verification": "verified-source-text",
+      "limitations": [
+        "Independent disease-specialist/editorial review pending; not an approval attestation."
+      ]
+    },
+    {
+      "id": "handbook-20261021-regimens-9",
+      "text": "Gemcitabine–cisplatin | Guideline-supported platinum option when fit; after EV/P evidence is nonrandomized | Gemcitabine 1000 mg/m² IV days 1, 8 + cisplatin 70 mg/m² IV day 1 q21d; Finite course, usually 4–6 cycles in advanced-UC pathways; reassess each cycle rather than continue indefinitely | Cisplatin hydration/antiemetics; assess GFR, hearing, neuropathy and cardiac fitness; use protocol-specific renal modifications[^15]",
+      "source_ids": [
+        "handbook-20261021-gc"
+      ],
+      "location": "regimens: Treatment schedule, clinical information, dose modifications and POUT evidence; operational protocol, not US regulatory source",
+      "verification": "verified-source-text",
+      "limitations": [
+        "Independent disease-specialist/editorial review pending; not an approval attestation."
+      ]
+    },
+    {
+      "id": "handbook-20261021-regimens-10",
+      "text": "Gemcitabine–carboplatin | Guideline-supported off-label combination for cisplatin-unfit advanced UC; post-EV/P evidence is nonrandomized | Gemcitabine 1000 mg/m² IV days 1, 8 + carboplatin AUC 5 IV day 1 every 21 days; Usually up to 6 cycles; earlier stop for progression/toxicity | Calculate carboplatin by renal function; antiemetic prophylaxis; do not infer equivalence to cisplatin or use as equivalent curative NAC[^16][^17]",
+      "source_ids": [
+        "handbook-20261021-gemcarbo",
+        "handbook-20261021-mibc"
+      ],
+      "location": "regimens: Treatment schedule, blood tests and modifications; Australian operational protocol, not US regulatory source; §§4.2,4.9,5.1–5.6,6.2,6.5,6.8,9; printed pp11–20,22–29,42–44,49–57",
+      "verification": "verified-source-text",
+      "limitations": [
+        "Independent disease-specialist/editorial review pending; not an approval attestation."
+      ]
+    },
+    {
+      "id": "handbook-20261021-regimens-11",
+      "text": "Docetaxel | Guideline-supported off-label later-line UC when preferred options/trials are unsuitable | 75 mg/m² IV over 60 min every 21 days; Until progression/unacceptable toxicity | Dexamethasone 8 mg orally twice daily for 3 days starting day before; consider lower initial dose for frailty; hepatic dysfunction and neuropathy may preclude use[^18][^17]",
+      "source_ids": [
+        "handbook-20261021-mibc",
+        "handbook-20261021-docetaxel"
+      ],
+      "location": "regimens: §§4.2,4.9,5.1–5.6,6.2,6.5,6.8,9; printed pp11–20,22–29,42–44,49–57; Treatment schedule, steroid premedication, blood tests, hepatic/neuropathy modification table",
+      "verification": "verified-source-text",
+      "limitations": [
+        "Independent disease-specialist/editorial review pending; not an approval attestation."
+      ]
+    },
+    {
+      "id": "handbook-20261021-regimens-13",
+      "text": "Sacituzumab govitecan is not an active US UC indication after its withdrawal; clinical trials remain important after EV/P.[^17]",
+      "source_ids": [
+        "handbook-20261021-mibc"
+      ],
+      "location": "regimens: §§4.2,4.9,5.1–5.6,6.2,6.5,6.8,9; printed pp11–20,22–29,42–44,49–57",
+      "verification": "verified-source-text",
+      "limitations": [
+        "Independent disease-specialist/editorial review pending; not an approval attestation."
+      ]
+    },
+    {
+      "id": "handbook-20261021-monitoring-2",
+      "text": "PD-1/PD-L1 component | Liver enzymes, creatinine and thyroid function at baseline and periodically; review bowel, respiratory, endocrine, skin and neurologic symptoms at each treatment encounter. | No dose reduction. Hold grade 2 pneumonitis; permanently stop grade 3–4 or recurrent grade 2 pneumonitis. Other organ events use the agent-specific table; endocrine replacement can be lasting. New dyspnea, persistent diarrhea, jaundice, severe weakness, chest pain or confusion requires urgent evaluation, including after treatment ends.[^19][^20]",
+      "source_ids": [
+        "handbook-20261021-pembro",
+        "handbook-20261021-nivo"
+      ],
+      "location": "monitoring: §§1.7,2.2–2.3,5.1,14.7; UC/NMIBC and perioperative MIBC dosing, immune-toxicity table; §§1.10,2.1–2.3,5.1,14 urothelial studies; adjuvant and cisplatin/gemcitabine schedules",
+      "verification": "verified-source-text",
+      "limitations": [
+        "Independent disease-specialist/editorial review pending; not an approval attestation."
+      ]
+    },
+    {
+      "id": "handbook-20261021-monitoring-3",
+      "text": "Gemcitabine–cisplatin | CBC, creatinine/eGFR, electrolytes including Mg/Ca/phosphate and hepatic tests at baseline and before each treatment; assess hearing and neuropathy. Give hydration and multi-agent antiemetics; review nephrotoxic/ototoxic co-medications. | Protocol example: delay for ANC 0.5–<1.0×10⁹/L or platelets 50–<75×10⁹/L; more severe cytopenia/febrile neutropenia prompts recovery, dose review and possible G-CSF. If day 8 cannot be delivered, omit rather than shift it. Renal decline, grade ≥2 neuropathy or hearing change requires cisplatin reassessment. Fever, oliguria, uncontrolled vomiting or bleeding needs urgent contact; discuss fertility before treatment. These are eviQ protocol rules, not universal FDA thresholds.[^15]",
+      "source_ids": [
+        "handbook-20261021-gc"
+      ],
+      "location": "monitoring: Treatment schedule, clinical information, dose modifications and POUT evidence; operational protocol, not US regulatory source",
+      "verification": "verified-source-text",
+      "limitations": [
+        "Independent disease-specialist/editorial review pending; not an approval attestation."
+      ]
+    },
+    {
+      "id": "handbook-20261021-monitoring-4",
+      "text": "Erdafitinib | Phosphate baseline, days 14–21 and monthly; ophthalmology monthly for 4 months then every 3 months and urgently for symptoms (visual acuity, slit lamp, fundoscopy, OCT). Dry-eye prophylaxis as needed; review CYP2C9/CYP3A4 interactions and phosphate-raising agents. | Increase 8→9 mg only if phosphate <9 mg/dL, no ocular disorder and no grade ≥2 AE. Restrict phosphate 600–800 mg/day; binder/dose actions per label. Phosphate 9–10: hold, check weekly, resume below 7; >10: hold then reduce; persistent ≥10 for >2 weeks: stop. Any CSR/RPED: hold and ophthalmology; no improvement by 4 weeks or grade 4: permanent stop. Avoid doubling missed/vomited doses.[^13]",
+      "source_ids": [
+        "handbook-20261021-erda"
+      ],
+      "location": "monitoring: §§1,2.1–2.3 Tables1–2,5.1–5.2,7,12.3; FGFR3 selector, titration, phosphate/ocular actions",
+      "verification": "verified-source-text",
+      "limitations": [
+        "Independent disease-specialist/editorial review pending; not an approval attestation."
+      ]
+    },
+    {
+      "id": "handbook-20261021-monitoring-5",
+      "text": "Trastuzumab deruxtecan | CBC before each dose; baseline and periodic LVEF; assess pulmonary symptoms every encounter. Highly emetogenic: prophylactic antiemetics. More frequent ILD monitoring with moderate renal impairment; severe renal/hepatic dosing is not established. | Suspected ILD: interrupt and investigate promptly. Grade 1: hold to resolution; reduce if recovery takes >28 days. Grade ≥2 ILD: permanently stop and promptly start corticosteroids. Grade 3 neutropenia: hold to ≤2; grade 4/febrile neutropenia: hold then reduce. Dose 5.4→4.4→3.2 mg/kg; no re-escalation. New cough, fever or dyspnea merits urgent contact; confirmed symptomatic heart failure requires discontinuation.[^14]",
+      "source_ids": [
+        "handbook-20261021-dxd"
+      ],
+      "location": "monitoring: §§1.5,2.1–2.4 Tables1–3,5.1–5.3,8.6–8.7; tumor-agnostic IHC3+ indication and ILD actions",
+      "verification": "verified-source-text",
+      "limitations": [
+        "Independent disease-specialist/editorial review pending; not an approval attestation."
+      ]
+    },
+    {
+      "id": "handbook-20261021-monitoring-6",
+      "text": "Carboplatin/gemcitabine or docetaxel | CBC before each treatment; renal/hepatic tests before each cycle. Carboplatin dose follows renal estimate; docetaxel requires edema, neuropathy and steroid-adherence review. | Protocols hold for ANC 0.5–<1×10⁹/L; more severe cytopenia/febrile neutropenia requires dose/G-CSF review. Omit day 8 gemcitabine if it cannot be delivered. Docetaxel grade 2 neuropathy: reduce; grade 3–4: omit. Moderate/severe hepatic dysfunction: omit docetaxel. Fever, bleeding or infusion reaction requires urgent assessment.[^16][^18]",
+      "source_ids": [
+        "handbook-20261021-gemcarbo",
+        "handbook-20261021-docetaxel"
+      ],
+      "location": "monitoring: Treatment schedule, blood tests and modifications; Australian operational protocol, not US regulatory source; Treatment schedule, steroid premedication, blood tests, hepatic/neuropathy modification table",
+      "verification": "verified-source-text",
+      "limitations": [
+        "Independent disease-specialist/editorial review pending; not an approval attestation."
+      ]
+    },
+    {
+      "id": "reviewer-fix-1-0-1",
+      "text": "| Erdafitinib | Phosphate baseline, days 14–21 and monthly; ophthalmology monthly for 4 months then every 3 months and urgently for symptoms (visual acuity, slit lamp, fundoscopy, OCT). Dry-eye prophylaxis as needed; review CYP2C9/CYP3A4 interactions and phosphate-raising agents. | Increase 8→9 mg only if phosphate <9 mg/dL, no ocular disorder and no grade ≥2 AE. Restrict phosphate 600–800 mg/day; binder/dose actions per label. Phosphate 9–10: hold, check weekly, resume below 7; >10: hold then reduce; persistent ≥10 for >2 weeks: stop. Any CSR/RPED: hold and obtain ophthalmic evaluation within 2 weeks. If improving within 14 days, restart at the same dose; otherwise hold until improving, then consider the next lower dose. Monitor every 1–2 weeks for a month after restart. Consider permanent discontinuation if recurrent or not improving after 4 weeks; grade 4 toxicity requires permanent discontinuation. Avoid doubling missed/vomited doses.[^13] |",
+      "source_ids": [
+        "handbook-20261021-erda"
+      ],
+      "location": "§§1,2.1–2.3 Tables1–2,5.1–5.2,7,12.3; FGFR3 selector, titration, phosphate/ocular actions",
+      "chapter_location": "evidence.md",
+      "verification": "reviewed-source-supported",
+      "limitations": [
+        "Independent review revision; source-specific access boundaries retained."
+      ]
+    },
+    {
+      "id": "reviewer-fix-3-0-0",
+      "text": "| Prior pembrolizumab: delayed immune toxicity | Continue symptom-directed assessment of bowel, respiratory, endocrine, skin and neurologic effects after treatment ends; persistent abnormalities may need liver/renal/thyroid testing and specialist care.[^19] | New dyspnea, persistent diarrhea, jaundice, severe weakness, chest pain or confusion requires urgent evaluation. Routine checkpoint rechallenge after EV/P is not established.[^19][^9] |",
+      "source_ids": [
+        "handbook-20261021-pembro",
+        "handbook-20261021-pembro",
+        "local-9"
+      ],
+      "location": "§§1.7,2.2–2.3,5.1,14.7; UC/NMIBC and perioperative MIBC dosing, immune-toxicity table; §2.3 Table3 pneumonitis recurrence and permanent discontinuation.; §§1.7,2.2–2.3,5.1,14.7; UC/NMIBC and perioperative MIBC dosing, immune-toxicity table; §2.3 Table3 pneumonitis recurrence and permanent discontinuation.; Section 7.3.2.b.1: later-line platinum and lack of maintenance avelumab evidence outside first line",
+      "chapter_location": "evidence.md",
+      "verification": "reviewed-source-supported",
+      "limitations": [
+        "Independent review revision; source-specific access boundaries retained."
+      ]
+    },
+    {
+      "id": "reviewer-fix-3-1-0",
+      "text": "- Safety counseling: report new cough/dyspnea, persistent diarrhea, jaundice, marked weakness, fever or visual change promptly. Residual neuropathy or new rash after EV still requires review; blistering rash requires urgent assessment. For erdafitinib, phosphate and scheduled eye checks are required; for T-DXd, new respiratory symptoms require immediate treatment review. [^21][^13][^14]",
+      "source_ids": [
+        "handbook-20261021-ev",
+        "handbook-20261021-erda",
+        "handbook-20261021-dxd"
+      ],
+      "location": "§§1,2.1–2.2 Tables1–4,5.1–5.5,7.1,8.6,14; setting-specific schedules and toxicity actions; §§1,2.1–2.3 Tables1–2,5.1–5.2,7,12.3; FGFR3 selector, titration, phosphate/ocular actions; §§1.5,2.1–2.4 Tables1–3,5.1–5.3,8.6–8.7; tumor-agnostic IHC3+ indication and ILD actions",
+      "chapter_location": "dotphrase.md",
+      "verification": "reviewed-source-supported",
+      "limitations": [
+        "Independent review revision; source-specific access boundaries retained."
+      ]
+    }
+  ],
+  "readouts": [
+    {
+      "id": "platinum-postev-2026",
+      "trial": "Sternschuss post-EV/P cohort",
+      "n": 46,
+      "population": "After first-line EV + pembrolizumab",
+      "design": "Retrospective single-center",
+      "intervention": "Platinum chemotherapy",
+      "comparator": "None",
+      "endpoint": "ORR, PFS, OS",
+      "result": "ORR 22/45=49% (95% CI 34–64); PFS median 5 months; OS median 12 months; DOR 5.2 months",
+      "source_ids": [
+        "local-2"
+      ],
+      "analysis": "Primary published analysis",
+      "location": "See cited source location"
+    },
+    {
+      "id": "thor-2023",
+      "trial": "THOR cohort 1",
+      "n": 266,
+      "population": "FGFR-altered UC after 1–2 prior treatments including PD-(L)1",
+      "design": "Randomized phase 3",
+      "intervention": "Erdafitinib",
+      "comparator": "Docetaxel or vinflunine",
+      "endpoint": "OS",
+      "result": "12.1 vs 7.8 months; HR 0.64 (95% CI 0.47–0.88)",
+      "source_ids": [
+        "local-3"
+      ],
+      "analysis": "Primary published analysis",
+      "location": "See cited source location"
+    }
+  ],
+  "limitations": [
+    "Direct post-EV/P evidence is observational; THOR and HER2 basket evidence are extrapolations for this sequence.",
+    "Detailed chemotherapy protocols and post-EV/P toxicity are incomplete.",
+    "Sternschuss PMC BioC route returned no-result despite HTTP 200; PMC full HTML was successfully read via web.",
+    "Erdafitinib label version retrieved October 2024; latest indication corroborated with FDA approval statement, not a claim that every later label supplement was reviewed."
+  ],
+  "regimens": [
+    {
+      "id": "erda",
+      "name": "Erdafitinib",
+      "population": "Susceptible FGFR3-altered advanced UC after prior systemic therapy",
+      "dose": "8 mg orally daily; eligible escalation to 9 mg",
+      "schedule": "Assess phosphate days 14–21; escalate only if phosphate <9 mg/dL and no ocular disorder or grade ≥2 adverse reaction",
+      "duration": "Until progression/unacceptable toxicity",
+      "monitoring": "Phosphate monthly; eye exams monthly first 4 months then every 3 months, urgent visual-symptom review",
+      "holds": "Retinal toxicity: withhold and ophthalmic assessment; other grade 3: hold until<=grade 1/baseline then dose reduce; grade 4 discontinue. See label for phosphate-specific table",
+      "source_ids": [
+        "local-4",
+        "local-5"
+      ],
+      "location": "BALVERSA10/2024 sections2.2–2.3 and5"
+    },
+    {
+      "id": "tdxd",
+      "name": "Trastuzumab deruxtecan",
+      "population": "HER2 IHC3+ unresectable/metastatic solid tumor after prior therapy without satisfactory alternatives; postEV/P efficacy extrapolated",
+      "dose": "5.4 mg/kg IV",
+      "schedule": "Every 3 weeks",
+      "duration": "Until progression/unacceptable toxicity",
+      "monitoring": "Pulmonary symptoms, blood counts, cardiac status per label",
+      "holds": "Suspected ILD requires interruption/evaluation; complete grade-specific dose-modification table not extracted",
+      "source_ids": [
+        "local-6"
+      ],
+      "location": "FDA Apr5 2024 indication/dose/boxed warning"
+    },
+    {
+      "id": "handbook-20261021-erdafitinib",
+      "name": "Erdafitinib",
+      "setting": "US FDA: susceptible FGFR3 la/mUC progressing after ≥1 systemic line; PD-(L)1-naïve eligible patients should first receive PD-(L)1 therapy",
+      "dose": "8 mg orally daily, potentially 9 mg after days 14–21 assessment",
+      "schedule": "8 mg orally daily, potentially 9 mg after days 14–21 assessment",
+      "duration": "Until progression or unacceptable toxicity",
+      "administration": "Swallow whole, with/without food; FDA-approved CDx selection; no extra dose after vomiting; ocular/phosphate actions below",
+      "regulatory_status": "US FDA indication or separately labeled guideline use; see chapter",
+      "source_ids": [
+        "handbook-20261021-erda"
+      ],
+      "location": "§§1, 2.1–2.3 Tables1–2, 5.1–5.2, 7, 12.3; FGFR3 selector, titration, phosphate/ocular actions",
+      "limitations": []
+    },
+    {
+      "id": "handbook-20261021-trastuzumab-deruxtecan",
+      "name": "Trastuzumab deruxtecan",
+      "setting": "US FDA accelerated tumor-agnostic: unresectable/metastatic HER2 IHC3+ solid tumor after prior systemic therapy, no satisfactory alternative",
+      "dose": "5.4 mg/kg IV q3wk",
+      "schedule": "5.4 mg/kg IV q3wk",
+      "duration": "Until progression or unacceptable toxicity",
+      "administration": "Initial infusion 90 min, subsequent 30 min if tolerated; prophylactic antiemetics; do not substitute gastric 6.4 mg/kg dosing or expand to IHC2+ UC",
+      "regulatory_status": "US FDA indication or separately labeled guideline use; see chapter",
+      "source_ids": [
+        "handbook-20261021-dxd"
+      ],
+      "location": "§§1.5, 2.1–2.4 Tables1–3, 5.1–5.3, 8.6–8.7; tumor-agnostic IHC3+ indication and ILD actions",
+      "limitations": []
+    },
+    {
+      "id": "handbook-20261021-gemcitabine-cisplatin",
+      "name": "Gemcitabine–cisplatin",
+      "setting": "Guideline-supported platinum option when fit; after EV/P evidence is nonrandomized",
+      "dose": "Gemcitabine 1000 mg/m² IV days 1, 8 + cisplatin 70 mg/m² IV day 1 q21d",
+      "schedule": "Gemcitabine 1000 mg/m² IV days 1, 8 + cisplatin 70 mg/m² IV day 1 q21d",
+      "duration": "Finite course, usually 4–6 cycles in advanced-UC pathways; reassess each cycle rather than continue indefinitely",
+      "administration": "Cisplatin hydration/antiemetics; assess GFR, hearing, neuropathy and cardiac fitness; use protocol-specific renal modifications",
+      "regulatory_status": "US FDA indication or separately labeled guideline use; see chapter",
+      "source_ids": [
+        "handbook-20261021-gc"
+      ],
+      "location": "Treatment schedule, clinical information, dose modifications and POUT evidence; operational protocol, not US regulatory source",
+      "limitations": []
+    },
+    {
+      "id": "handbook-20261021-gemcitabine-carboplatin",
+      "name": "Gemcitabine–carboplatin",
+      "setting": "Guideline-supported off-label combination for cisplatin-unfit advanced UC; post-EV/P evidence is nonrandomized",
+      "dose": "Gemcitabine 1000 mg/m² IV days 1, 8 + carboplatin AUC 5 IV day 1 every 21 days",
+      "schedule": "Gemcitabine 1000 mg/m² IV days 1, 8 + carboplatin AUC 5 IV day 1 every 21 days",
+      "duration": "Usually up to 6 cycles; earlier stop for progression/toxicity",
+      "administration": "Calculate carboplatin by renal function; antiemetic prophylaxis; do not infer equivalence to cisplatin or use as equivalent curative NAC",
+      "regulatory_status": "US FDA indication or separately labeled guideline use; see chapter",
+      "source_ids": [
+        "handbook-20261021-gemcarbo",
+        "handbook-20261021-mibc"
+      ],
+      "location": "Treatment schedule, blood tests and modifications; Australian operational protocol, not US regulatory source; §§4.2, 4.9, 5.1–5.6, 6.2, 6.5, 6.8, 9; printed pp11–20, 22–29, 42–44, 49–57",
+      "limitations": []
+    },
+    {
+      "id": "handbook-20261021-docetaxel",
+      "name": "Docetaxel",
+      "setting": "Guideline-supported off-label later-line UC when preferred options/trials are unsuitable",
+      "dose": "75 mg/m² IV over 60 min every 21 days",
+      "schedule": "75 mg/m² IV over 60 min every 21 days",
+      "duration": "Until progression/unacceptable toxicity",
+      "administration": "Dexamethasone 8 mg orally twice daily for 3 days starting day before; consider lower initial dose for frailty; hepatic dysfunction and neuropathy may preclude use",
+      "regulatory_status": "US FDA indication or separately labeled guideline use; see chapter",
+      "source_ids": [
+        "handbook-20261021-docetaxel",
+        "handbook-20261021-mibc"
+      ],
+      "location": "Treatment schedule, steroid premedication, blood tests, hepatic/neuropathy modification table; §§4.2, 4.9, 5.1–5.6, 6.2, 6.5, 6.8, 9; printed pp11–20, 22–29, 42–44, 49–57",
+      "limitations": []
+    }
+  ],
+  "review_updates": [
+    {
+      "date": "2026-10-21",
+      "scope": "Disease-state definition and all landmark intervention duration/DOR fields",
+      "source_ids": [
+        "duration-20261021-10",
+        "duration-20261021-11",
+        "duration-20261021-12"
+      ],
+      "limitations": [
+        "Planned course, observed exposure, and response duration are separate quantities. DOR omissions reflect the specified retrieved text only; they are not a claim that the study never reported DOR."
+      ]
+    },
+    {
+      "date": "2026-10-21",
+      "scope": "Review scope: 2026-10-21 diagnosis/staging/workup, commercial tests, practical prescribing and monitoring additions; unchanged legacy efficacy claims retain their prior audit scope.",
+      "author": "/root/urothelial_author",
+      "sources_read": [
+        "BALVERSA US prescribing information, October2025",
+        "ENHERTU US prescribing information, 2026",
+        "eviQ4036 perioperative gemcitabine/cisplatin protocol",
+        "eviQ1446 gemcitabine/carboplatin protocol",
+        "EAU 2026 MIBC full guideline",
+        "eviQ4438 docetaxel protocol",
+        "KEYTRUDA US prescribing information, July2026",
+        "OPDIVO US prescribing information, current retrieved label",
+        "PADCEV US prescribing information, July2026",
+        "FDA authorized companion diagnostic devices list",
+        "Signatera CDx FDA technical document, P260004"
+      ]
+    }
+  ],
+  "access_limitations": [
+    "2026-10-21: EAU public chapter HTML returned application-error content; official full PDF guidelines were read instead. EA8141 main article read; supplementary DOCX endpoint returned HTML, so component-day dosing is explicitly an eviQ protocol example. Manufacturer IMFINZI PDF was inaccessible; full DailyMed label read. ANKTIVA DailyMed displayed older CIS indication; October 2026 FDA expansion notice retained separately."
+  ],
+  "revision_history": [
+    {
+      "date": "2026-10-21",
+      "reason": "Independent specialist review clarified agent-specific pneumonitis recurrence and, where applicable, erdafitinib ocular restart/discontinuation rules.",
+      "changes": [
+        {
+          "file": "evidence.md",
+          "previous_lines": [
+            "| PD-1/PD-L1 component | Liver enzymes, creatinine and thyroid function at baseline and periodically; review bowel, respiratory, endocrine, skin and neurologic symptoms at each treatment encounter. | No dose reduction. Hold grade 2 pneumonitis; permanently stop grade 3–4 or recurrent grade 2 pneumonitis. Other organ events use the agent-specific table; endocrine replacement can be lasting. New dyspnea, persistent diarrhea, jaundice, severe weakness, chest pain or confusion requires urgent evaluation, including after treatment ends.[^19][^20] |",
+            "| Erdafitinib | Phosphate baseline, days 14–21 and monthly; ophthalmology monthly for 4 months then every 3 months and urgently for symptoms (visual acuity, slit lamp, fundoscopy, OCT). Dry-eye prophylaxis as needed; review CYP2C9/CYP3A4 interactions and phosphate-raising agents. | Increase 8→9 mg only if phosphate <9 mg/dL, no ocular disorder and no grade ≥2 AE. Restrict phosphate 600–800 mg/day; binder/dose actions per label. Phosphate 9–10: hold, check weekly, resume below 7; >10: hold then reduce; persistent ≥10 for >2 weeks: stop. Any CSR/RPED: hold and ophthalmology; no improvement by 4 weeks or grade 4: permanent stop. Avoid doubling missed/vomited doses.[^13] |"
+          ],
+          "replacement_lines": [
+            "| PD-1/PD-L1 component | Liver enzymes, creatinine and thyroid function at baseline and periodically; review bowel, respiratory, endocrine, skin and neurologic symptoms at each treatment encounter. | No dose reduction. Hold grade 2 pneumonitis; permanently stop grade 3–4. For recurrence/restart use the specific agent’s label table. Other organ events use the agent-specific table; endocrine replacement can be lasting. New dyspnea, persistent diarrhea, jaundice, severe weakness, chest pain or confusion requires urgent evaluation, including after treatment ends.[^19][^20] |",
+            "| Erdafitinib | Phosphate baseline, days 14–21 and monthly; ophthalmology monthly for 4 months then every 3 months and urgently for symptoms (visual acuity, slit lamp, fundoscopy, OCT). Dry-eye prophylaxis as needed; review CYP2C9/CYP3A4 interactions and phosphate-raising agents. | Increase 8→9 mg only if phosphate <9 mg/dL, no ocular disorder and no grade ≥2 AE. Restrict phosphate 600–800 mg/day; binder/dose actions per label. Phosphate 9–10: hold, check weekly, resume below 7; >10: hold then reduce; persistent ≥10 for >2 weeks: stop. Any CSR/RPED: hold and obtain ophthalmic evaluation within 2 weeks. If improving within 14 days, restart at the same dose; otherwise hold until improving, then consider the next lower dose. Monitor every 1–2 weeks for a month after restart. Consider permanent discontinuation if recurrent or not improving after 4 weeks; grade 4 toxicity requires permanent discontinuation. Avoid doubling missed/vomited doses.[^13] |"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-10-21",
+      "reason": "Retained pembrolizumab’s recurrent-grade-2 pneumonitis rule with its own label citation.",
+      "changes": [
+        {
+          "file": "evidence.md",
+          "previous_lines": [
+            "| PD-1/PD-L1 component | Liver enzymes, creatinine and thyroid function at baseline and periodically; review bowel, respiratory, endocrine, skin and neurologic symptoms at each treatment encounter. | No dose reduction. Hold grade 2 pneumonitis; permanently stop grade 3–4. For recurrence/restart use the specific agent’s label table. Other organ events use the agent-specific table; endocrine replacement can be lasting. New dyspnea, persistent diarrhea, jaundice, severe weakness, chest pain or confusion requires urgent evaluation, including after treatment ends.[^19][^20] |"
+          ],
+          "replacement_lines": [
+            "| PD-1/PD-L1 component | Liver enzymes, creatinine and thyroid function at baseline and periodically; review bowel, respiratory, endocrine, skin and neurologic symptoms at each treatment encounter. | No dose reduction. Hold grade 2 pneumonitis; permanently stop grade 3–4. Pembrolizumab also requires permanent discontinuation for recurrent grade 2 pneumonitis.[^19] For other agents, use their own recurrence/restart table. Other organ events use the agent-specific table; endocrine replacement can be lasting. New dyspnea, persistent diarrhea, jaundice, severe weakness, chest pain or confusion requires urgent evaluation, including after treatment ends.[^19][^20] |"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-10-21",
+      "reason": "Journal-editor review clarified delayed toxicity after prior EV/pembrolizumab rather than implying routine continuation or rechallenge.",
+      "changes": [
+        {
+          "file": "evidence.md",
+          "previous_lines": [
+            "| PD-1/PD-L1 component | Liver enzymes, creatinine and thyroid function at baseline and periodically; review bowel, respiratory, endocrine, skin and neurologic symptoms at each treatment encounter. | No dose reduction. Hold grade 2 pneumonitis; permanently stop grade 3–4. Pembrolizumab also requires permanent discontinuation for recurrent grade 2 pneumonitis.[^19] For other agents, use their own recurrence/restart table. Other organ events use the agent-specific table; endocrine replacement can be lasting. New dyspnea, persistent diarrhea, jaundice, severe weakness, chest pain or confusion requires urgent evaluation, including after treatment ends.[^19][^20] |"
+          ],
+          "replacement_lines": [
+            "| Prior pembrolizumab: delayed immune toxicity | Continue symptom-directed assessment of bowel, respiratory, endocrine, skin and neurologic effects after treatment ends; persistent abnormalities may need liver/renal/thyroid testing and specialist care.[^19] | New dyspnea, persistent diarrhea, jaundice, severe weakness, chest pain or confusion requires urgent evaluation. Routine checkpoint rechallenge after EV/P is not established.[^19][^9] |"
+          ]
+        },
+        {
+          "file": "dotphrase.md",
+          "previous_lines": [
+            "- Safety counseling: report new cough/dyspnea, persistent diarrhea, jaundice, marked weakness, fever or visual change promptly. For EV, report worsening numbness/weakness and rash before the next dose; blistering rash requires urgent assessment. For erdafitinib, phosphate and scheduled eye checks are required; for T-DXd, new respiratory symptoms require immediate treatment review. [^21][^13][^14]"
+          ],
+          "replacement_lines": [
+            "- Safety counseling: report new cough/dyspnea, persistent diarrhea, jaundice, marked weakness, fever or visual change promptly. Residual neuropathy or new rash after EV still requires review; blistering rash requires urgent assessment. For erdafitinib, phosphate and scheduled eye checks are required; for T-DXd, new respiratory symptoms require immediate treatment review. [^21][^13][^14]"
+          ]
+        }
+      ]
+    }
+  ],
+  "historical_claims": [
+    {
+      "id": "reviewer-fix-1-0-0",
+      "text": "| PD-1/PD-L1 component | Liver enzymes, creatinine and thyroid function at baseline and periodically; review bowel, respiratory, endocrine, skin and neurologic symptoms at each treatment encounter. | No dose reduction. Hold grade 2 pneumonitis; permanently stop grade 3–4. For recurrence/restart use the specific agent’s label table. Other organ events use the agent-specific table; endocrine replacement can be lasting. New dyspnea, persistent diarrhea, jaundice, severe weakness, chest pain or confusion requires urgent evaluation, including after treatment ends.[^19][^20] |",
+      "source_ids": [
+        "handbook-20261021-pembro",
+        "handbook-20261021-nivo"
+      ],
+      "location": "§§1.7,2.2–2.3,5.1,14.7; UC/NMIBC and perioperative MIBC dosing, immune-toxicity table; §§1.10,2.1–2.3,5.1,14 urothelial studies; adjuvant and cisplatin/gemcitabine schedules",
+      "chapter_location": "evidence.md",
+      "verification": "reviewed-source-supported",
+      "limitations": [
+        "Independent review revision; source-specific access boundaries retained."
+      ],
+      "current_status": "superseded-by-independent-review",
+      "archived_at": "2026-10-21"
+    },
+    {
+      "id": "reviewer-fix-2-0-0",
+      "text": "| PD-1/PD-L1 component | Liver enzymes, creatinine and thyroid function at baseline and periodically; review bowel, respiratory, endocrine, skin and neurologic symptoms at each treatment encounter. | No dose reduction. Hold grade 2 pneumonitis; permanently stop grade 3–4. Pembrolizumab also requires permanent discontinuation for recurrent grade 2 pneumonitis.[^19] For other agents, use their own recurrence/restart table. Other organ events use the agent-specific table; endocrine replacement can be lasting. New dyspnea, persistent diarrhea, jaundice, severe weakness, chest pain or confusion requires urgent evaluation, including after treatment ends.[^19][^20] |",
+      "source_ids": [
+        "handbook-20261021-pembro",
+        "handbook-20261021-pembro",
+        "handbook-20261021-nivo"
+      ],
+      "location": "§§1.7,2.2–2.3,5.1,14.7; UC/NMIBC and perioperative MIBC dosing, immune-toxicity table; §2.3 Table3 pneumonitis recurrence and permanent discontinuation.; §§1.7,2.2–2.3,5.1,14.7; UC/NMIBC and perioperative MIBC dosing, immune-toxicity table; §2.3 Table3 pneumonitis recurrence and permanent discontinuation.; §§1.10,2.1–2.3,5.1,14 urothelial studies; adjuvant and cisplatin/gemcitabine schedules",
+      "chapter_location": "evidence.md",
+      "verification": "reviewed-source-supported",
+      "limitations": [
+        "Independent review revision; source-specific access boundaries retained."
+      ],
+      "current_status": "superseded-by-independent-review",
+      "archived_at": "2026-10-21"
+    }
+  ]
+}

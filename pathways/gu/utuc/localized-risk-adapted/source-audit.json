@@ -1,0 +1,1017 @@
+{
+  "schema_version": 1,
+  "setting_id": "gu/utuc/localized-risk-adapted",
+  "searched_at": "2026-10-21",
+  "review_scope": "Kidney preservation versus radical nephroureterectomy, chemoablation and surveillance for localized UTUC; 2026-10-21 scoped update: disease-state definition and all landmark planned treatment/response durations; other claims retain prior review scope; 2026-10-21 handbook clinical-front-matter and operational prescribing expansion; independent review pending",
+  "queries": [
+    {
+      "query": "OLYMPUS mitomycin reverse thermal gel trial",
+      "source": "PubMed Entrez plugin",
+      "date": "2026-10-19",
+      "status": "completed"
+    },
+    {
+      "query": "EAU UTUC risk and follow-up",
+      "source": "EAU guideline text",
+      "date": "2026-10-19",
+      "status": "completed"
+    },
+    {
+      "query": "UGN-104",
+      "source": "ClinicalTrials.gov plugin",
+      "date": "2026-10-19",
+      "status": "completed"
+    },
+    {
+      "query": "PMC12721675 full-text access for OLYMPUS durability report",
+      "source": "NCBI PMC web retrieval",
+      "date": "2026-10-19",
+      "status": "blocked: browser-check/reCAPTCHA returned; retained verified PubMed abstract"
+    },
+    {
+      "query": "Named landmark-trial PubMed/PMC primary reports and updates; treatment duration / stopping criteria / duration of response; NCI bladder TNM or EAU UTUC staging",
+      "source": "Web search, PubMed E-utilities XML, PMC HTML/XML/BioC, official labels and ClinicalTrials.gov where cited",
+      "date": "2026-10-21",
+      "status": "Retrieved and read sources listed in duration-20261021 records; access limitations and exact source locations retained per source. Restricted full-text failures are not treated as evidence that an endpoint was never reported."
+    }
+  ],
+  "sources": [
+    {
+      "title": "EAU Guidelines 2026: upper-urinary-tract-urothelial-cell-carcinoma — disease-management",
+      "url": "https://uroweb.org/guidelines/upper-urinary-tract-urothelial-cell-carcinoma/chapter/disease-management",
+      "location": "Sections 7.1–7.2: kidney-sparing treatment, RNU and perioperative intravesical treatment",
+      "access": "guideline-full-text",
+      "pmid": null,
+      "doi": null,
+      "retrieved_at": "2026-10-19",
+      "id": "local-1",
+      "citation_number": 1
+    },
+    {
+      "title": "EAU Guidelines 2026: upper-urinary-tract-urothelial-cell-carcinoma — risk-stratification",
+      "url": "https://uroweb.org/guidelines/upper-urinary-tract-urothelial-cell-carcinoma/chapter/risk-stratification",
+      "location": "Section 6.1: grade, invasion, histology, and limitations of size/multifocality/hydronephrosis alone",
+      "access": "guideline-full-text",
+      "pmid": null,
+      "doi": null,
+      "retrieved_at": "2026-10-19",
+      "id": "local-2",
+      "citation_number": 2
+    },
+    {
+      "title": "EAU Guidelines 2026: upper-urinary-tract-urothelial-cell-carcinoma — followup",
+      "url": "https://uroweb.org/guidelines/upper-urinary-tract-urothelial-cell-carcinoma/chapter/followup",
+      "location": "Section 8.1: post-kidney-sparing and post-RNU schedules",
+      "access": "guideline-full-text",
+      "pmid": null,
+      "doi": null,
+      "retrieved_at": "2026-10-19",
+      "id": "local-3",
+      "citation_number": 3
+    },
+    {
+      "title": "Kleinmann et al. OLYMPUS primary report, Lancet Oncology 2020",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/32631491/",
+      "location": "Abstract: Methods and Results",
+      "access": "abstract-only",
+      "pmid": "32631491",
+      "doi": "10.1016/S1470-2045(20)30147-9",
+      "retrieved_at": "2026-10-19",
+      "id": "local-4",
+      "citation_number": 4
+    },
+    {
+      "title": "Matin et al. OLYMPUS final durability report, Journal of Urology 2022",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/34915741/",
+      "location": "Abstract: Methods and Results",
+      "access": "abstract-only",
+      "pmid": "34915741",
+      "doi": "10.1097/JU.0000000000002350",
+      "retrieved_at": "2026-10-19",
+      "id": "local-5",
+      "citation_number": 5
+    },
+    {
+      "title": "UGN-104 phase 3 low-grade UTUC study",
+      "url": "https://clinicaltrials.gov/study/NCT06774131",
+      "location": "Protocol identification, study status, interventions and results availability; ClinicalTrials.gov API v2 retrieved 2026-10-19",
+      "access": "registry",
+      "pmid": null,
+      "doi": null,
+      "retrieved_at": "2026-10-19",
+      "id": "local-6",
+      "citation_number": 6
+    },
+    {
+      "id": "duration-20261021-7",
+      "citation_number": 7,
+      "title": "EAU UTUC staging and classification systems (2026)",
+      "url": "https://uroweb.org/guidelines/upper-urinary-tract-urothelial-cell-carcinoma/chapter/staging-and-classification-systems",
+      "location": "Section 4.2, TNM table",
+      "access": "indexed guideline text; direct page returned application error",
+      "pmid": null,
+      "doi": null,
+      "retrieved_at": "2026-10-21"
+    },
+    {
+      "id": "duration-20261021-8",
+      "citation_number": 8,
+      "title": "Durability of Response to Primary Chemoablation of Low-Grade Upper Tract Urothelial Carcinoma Using UGN-101, a Mitomycin-Containing Reverse Thermal Gel: OLYMPUS Trial Final Report.",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12721675/",
+      "location": "Methods; Results; Fig 2: optional maintenance and CR durability",
+      "access": "full-text via PMC efetch",
+      "pmid": "34915741",
+      "doi": "10.1097/JU.0000000000002350",
+      "retrieved_at": "2026-10-21"
+    },
+    {
+      "id": "handbook-20261021-utuc",
+      "citation_number": 9,
+      "title": "EAU 2026 UTUC pocket guideline",
+      "url": "https://d56bochluxqnz.cloudfront.net/documents/pocket-guidelines/EAU-Pocket-on-Upper-Urinary-Tract-Urolthelial-Carcinoma-2026.pdf",
+      "access": "full-text",
+      "retrieved_at": "2026-10-21",
+      "location": "Table1 TNM2025, Figure2 risk groups, diagnosis, hereditary screening, systemic treatment; printed pp35–47",
+      "local_cache": "/Users/Alex/Documents/ChatGPT/Clinical/work/urothelial-handbook-20261021/utuc-pocket.txt"
+    },
+    {
+      "id": "handbook-20261021-gc",
+      "citation_number": 10,
+      "title": "eviQ4036 perioperative gemcitabine/cisplatin protocol",
+      "url": "https://www.eviq.org.au/medical-oncology/urogenital/bladder-and-urothelial/4036-bladder-urothelial-neoadjuvant-adjuvant-cispl",
+      "access": "full-text",
+      "retrieved_at": "2026-10-21",
+      "location": "Treatment schedule, clinical information, dose modifications and POUT evidence; operational protocol, not US regulatory source",
+      "local_cache": "/Users/Alex/Documents/ChatGPT/Clinical/work/urothelial-handbook-20261021/eviq-gc.txt"
+    },
+    {
+      "id": "handbook-20261021-jelmyto",
+      "citation_number": 11,
+      "title": "JELMYTO US prescribing information, June2025",
+      "url": "https://www.urogen.com/download/pdf/jelmyto_prescribing.pdf",
+      "access": "full-text",
+      "retrieved_at": "2026-10-21",
+      "location": "§§1,2.1–2.2,4,5.1–5.3,8.6; route/dose, bicarbonate, obstruction/CBC and renal restrictions",
+      "local_cache": "/Users/Alex/Documents/ChatGPT/Clinical/work/urothelial-handbook-20261021/jelmyto.txt"
+    },
+    {
+      "id": "handbook-20261021-signatera",
+      "citation_number": 12,
+      "title": "Signatera CDx FDA technical document, P260004",
+      "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf26/P260004D.pdf",
+      "access": "full-text",
+      "retrieved_at": "2026-10-21",
+      "location": "§§1–5.2, pp1–4: intended use, contraindication, limitations, specimens, serial schedule and result interpretation",
+      "local_cache": "/Users/Alex/Documents/ChatGPT/Clinical/work/urothelial-handbook-20261021/signatera.txt"
+    },
+    {
+      "id": "handbook-20261021-atezo",
+      "citation_number": 13,
+      "title": "TECENTRIQ US prescribing information, current2026 label",
+      "url": "https://www.gene.com/download/pdf/tecentriq_prescribing.pdf",
+      "access": "full-text",
+      "retrieved_at": "2026-10-21",
+      "location": "§§1.6,2.1–2.3,5.1,14.6 IMvigor011; serial MRD selection and one-year adjuvant course",
+      "local_cache": "/Users/Alex/Documents/ChatGPT/Clinical/work/urothelial-handbook-20261021/atezo.txt"
+    },
+    {
+      "id": "handbook-20261021-erda",
+      "citation_number": 14,
+      "title": "BALVERSA US prescribing information, October2025",
+      "url": "https://www.jnjlabels.com/package-insert/product-monograph/prescribing-information/BALVERSA-pi.pdf",
+      "access": "full-text",
+      "retrieved_at": "2026-10-21",
+      "location": "§§1,2.1–2.3 Tables1–2,5.1–5.2,7,12.3; FGFR3 selector, titration, phosphate/ocular actions",
+      "local_cache": "/Users/Alex/Documents/ChatGPT/Clinical/work/urothelial-handbook-20261021/balversa.txt"
+    },
+    {
+      "id": "handbook-20261021-dxd",
+      "citation_number": 15,
+      "title": "ENHERTU US prescribing information, 2026",
+      "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/761139s039lbl.pdf",
+      "access": "full-text",
+      "retrieved_at": "2026-10-21",
+      "location": "§§1.5,2.1–2.4 Tables1–3,5.1–5.3,8.6–8.7; tumor-agnostic IHC3+ indication and ILD actions",
+      "local_cache": "/Users/Alex/Documents/ChatGPT/Clinical/work/urothelial-handbook-20261021/enhertu.txt"
+    }
+  ],
+  "claims": [
+    {
+      "id": "claim-1",
+      "text": "- Localized urothelial carcinoma of the renal pelvis or ureter. Use grade/cytology, imaging invasion, location, multifocality and renal reserve to make the kidney-sparing versus radical-treatment decision; biopsy can understage disease.",
+      "source_ids": [
+        "local-1",
+        "local-2"
+      ],
+      "location": "evidence.md:11 — Who this applies to",
+      "source_locations": [
+        "Sections 7.1–7.2: kidney-sparing treatment, RNU and perioperative intravesical treatment",
+        "Section 6.1: grade, invasion, histology, and limitations of size/multifocality/hydronephrosis alone"
+      ],
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "claim-2",
+      "text": "- High-grade disease, invasive imaging or aggressive histology weighs strongly toward high-risk management. Size, multifocality and hydronephrosis alone have limited specificity, particularly with otherwise low-grade disease.",
+      "source_ids": [
+        "local-2"
+      ],
+      "location": "evidence.md:12 — Who this applies to",
+      "source_locations": [
+        "Section 6.1: grade, invasion, histology, and limitations of size/multifocality/hydronephrosis alone"
+      ],
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "claim-3",
+      "text": "| Low-risk, technically accessible tumor | Endoscopic ablation with commitment to early second-look ureteroscopy and repeat surveillance. | Recurrence and repeated procedures are common; renal preservation is a treatment objective, not a guarantee. |",
+      "source_ids": [
+        "local-1"
+      ],
+      "location": "evidence.md:18 — Standard options",
+      "source_locations": [
+        "Sections 7.1–7.2: kidney-sparing treatment, RNU and perioperative intravesical treatment"
+      ],
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "claim-4",
+      "text": "| Low-risk distal ureter | Endoscopic management or distal ureterectomy with reimplantation, based on anatomy and ability to achieve clearance. | Discuss local recurrence and renal preservation together. |",
+      "source_ids": [
+        "local-1"
+      ],
+      "location": "evidence.md:19 — Standard options",
+      "source_locations": [
+        "Sections 7.1–7.2: kidney-sparing treatment, RNU and perioperative intravesical treatment"
+      ],
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "claim-5",
+      "text": "| Selected low-grade pyelocalyceal tumor | Mitomycin reverse thermal gel (UGN-101/Jelmyto) chemoablation. | OLYMPUS studied biopsy-proven low-grade 5–15 mm tumors; six weekly instillations, 4 mg/mL, volume-based dose up to 60 mg. This is not evidence for high-grade/invasive tumors. |",
+      "source_ids": [
+        "local-1",
+        "local-4"
+      ],
+      "location": "evidence.md:20 — Standard options",
+      "source_locations": [
+        "Sections 7.1–7.2: kidney-sparing treatment, RNU and perioperative intravesical treatment",
+        "Abstract: Methods and Results"
+      ],
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "claim-6",
+      "text": "| High-risk localized disease | RNU with bladder cuff excision; discuss template-based nodal dissection and perioperative systemic treatment. | Consult medical oncology before RNU when neoadjuvant cisplatin is being considered; see the paired neoadjuvant setting. |",
+      "source_ids": [
+        "local-1"
+      ],
+      "location": "evidence.md:21 — Standard options",
+      "source_locations": [
+        "Sections 7.1–7.2: kidney-sparing treatment, RNU and perioperative intravesical treatment"
+      ],
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "claim-7",
+      "text": "| Imperative renal preservation | Selected kidney-sparing treatment in a solitary kidney, bilateral disease or severe CKD, after multidisciplinary discussion. | High-risk kidney-sparing care carries a greater progression risk; document the trade-off. |",
+      "source_ids": [
+        "local-1"
+      ],
+      "location": "evidence.md:22 — Standard options",
+      "source_locations": [
+        "Sections 7.1–7.2: kidney-sparing treatment, RNU and perioperative intravesical treatment"
+      ],
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "claim-8",
+      "text": "| Endoscopic treatment | Second-look ureteroscopy within 8 weeks; clear residual disease and re-evaluate risk before surveillance. |",
+      "source_ids": [
+        "local-1"
+      ],
+      "location": "evidence.md:28 — Therapy sequencing",
+      "source_locations": [
+        "Sections 7.1–7.2: kidney-sparing treatment, RNU and perioperative intravesical treatment"
+      ],
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "claim-9",
+      "text": "| Upgrading, invasion, incomplete clearance or uncontrollable recurrence | Reassess for RNU and systemic-treatment planning rather than repeating ablation indefinitely. |",
+      "source_ids": [
+        "local-1",
+        "local-2"
+      ],
+      "location": "evidence.md:29 — Therapy sequencing",
+      "source_locations": [
+        "Sections 7.1–7.2: kidney-sparing treatment, RNU and perioperative intravesical treatment",
+        "Section 6.1: grade, invasion, histology, and limitations of size/multifocality/hydronephrosis alone"
+      ],
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "claim-10",
+      "text": "| RNU completed | Review final pT/pN status for the existing adjuvant UTUC pathway; consider a single postoperative intravesical chemotherapy dose when appropriate to reduce bladder recurrence. |",
+      "source_ids": [
+        "local-1"
+      ],
+      "location": "evidence.md:30 — Therapy sequencing",
+      "source_locations": [
+        "Sections 7.1–7.2: kidney-sparing treatment, RNU and perioperative intravesical treatment"
+      ],
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "claim-11",
+      "text": "| Intracavitary treatment | Confirm no infection, leakage or obstruction and a safe low-pressure system before upper-tract instillation. |",
+      "source_ids": [
+        "local-1"
+      ],
+      "location": "evidence.md:31 — Therapy sequencing",
+      "source_locations": [
+        "Sections 7.1–7.2: kidney-sparing treatment, RNU and perioperative intravesical treatment"
+      ],
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "claim-12",
+      "text": "| Low-risk kidney-sparing, negative second look | Cystoscopy and CT urography at 3 and 6 months, then annually for 5 years; ureteroscopy according to the endoscopic plan. |",
+      "source_ids": [
+        "local-3"
+      ],
+      "location": "evidence.md:37 — Surveillance and treatment de-escalation",
+      "source_locations": [
+        "Section 8.1: post-kidney-sparing and post-RNU schedules"
+      ],
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "claim-13",
+      "text": "| High-risk kidney-sparing | Upper-tract imaging and ureteroscopy at 3/6 months; CT urography every 6 months for 2 years then annually to year 5, with further ureteroscopy individualized. |",
+      "source_ids": [
+        "local-3"
+      ],
+      "location": "evidence.md:38 — Surveillance and treatment de-escalation",
+      "source_locations": [
+        "Section 8.1: post-kidney-sparing and post-RNU schedules"
+      ],
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "claim-14",
+      "text": "| High-risk bladder surveillance without prior NMIBC | Cystoscopy/cytology at 3 months, then every 6 months for 2 years and annually to year 5. |",
+      "source_ids": [
+        "local-3"
+      ],
+      "location": "evidence.md:39 — Surveillance and treatment de-escalation",
+      "source_locations": [
+        "Section 8.1: post-kidney-sparing and post-RNU schedules"
+      ],
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "claim-15",
+      "text": "| High-risk with prior NMIBC | Cystoscopy/cytology at 3 months, then every 3 months for 2 years, every 6 months until year 5, then annually. |",
+      "source_ids": [
+        "local-3"
+      ],
+      "location": "evidence.md:40 — Surveillance and treatment de-escalation",
+      "source_locations": [
+        "Section 8.1: post-kidney-sparing and post-RNU schedules"
+      ],
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "claim-16",
+      "text": "| High-risk after RNU | CT urography and chest CT every 6 months for 2 years, then annually; bladder schedule determined by prior NMIBC. |",
+      "source_ids": [
+        "local-3"
+      ],
+      "location": "evidence.md:41 — Surveillance and treatment de-escalation",
+      "source_locations": [
+        "Section 8.1: post-kidney-sparing and post-RNU schedules"
+      ],
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "claim-17",
+      "text": "- Long-term high-risk kidney-sparing surveillance may extend beyond 5 years; early recurrence, worsening cytology or invasive features triggers restaging rather than automatic de-escalation.",
+      "source_ids": [
+        "local-1",
+        "local-3"
+      ],
+      "location": "evidence.md:43 — Surveillance and treatment de-escalation",
+      "source_locations": [
+        "Sections 7.1–7.2: kidney-sparing treatment, RNU and perioperative intravesical treatment",
+        "Section 8.1: post-kidney-sparing and post-RNU schedules"
+      ],
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "claim-18",
+      "text": "| OLYMPUS primary, cutoff May 22, 2019 | Single-arm phase 3; 71 treated low-grade UTUC; UGN-101 weekly ×6. | CR 42/71 (59%; 95% CI 47–71) at initial disease evaluation; no randomized comparator. | Initial response, not comparison with RNU or proof of long-term cure. |",
+      "source_ids": [
+        "local-4"
+      ],
+      "location": "evidence.md:49 — Landmark evidence",
+      "source_locations": [
+        "Abstract: Methods and Results"
+      ],
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "claim-19",
+      "text": "| OLYMPUS final durability | 41 initial responders consented to follow-up; maintenance optional. | 23/41 (56%) remained in CR at 12 months; KM-estimated durability 82% (95% CI 66–91). | Raw observed proportion and KM estimate have different denominators/censoring; do not interchange them. No randomized maintenance comparison. |",
+      "source_ids": [
+        "local-5"
+      ],
+      "location": "evidence.md:50 — Landmark evidence",
+      "source_locations": [
+        "Abstract: Methods and Results"
+      ],
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "claim-20",
+      "text": "| Histologic grade, selective cytology and CT invasion | Establish risk and suitability for renal preservation. | Small biopsy samples can under-stage; size alone is insufficient. |",
+      "source_ids": [
+        "local-2"
+      ],
+      "location": "evidence.md:56 — Biomarkers",
+      "source_locations": [
+        "Section 6.1: grade, invasion, histology, and limitations of size/multifocality/hydronephrosis alone"
+      ],
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "claim-21",
+      "text": "| Urine molecular markers | Investigational adjunct to surveillance. | No verified replacement for endoscopy/imaging in this chapter. |",
+      "source_ids": [
+        "local-3"
+      ],
+      "location": "evidence.md:57 — Biomarkers",
+      "source_locations": [
+        "Section 8.1: post-kidney-sparing and post-RNU schedules"
+      ],
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "claim-22",
+      "text": "| Lynch syndrome context | Refer an appropriate personal/family history for hereditary evaluation and coordinate follow-up. | Optimal long-term upper-tract screening schedules in Lynch syndrome are not established by these sources. |",
+      "source_ids": [
+        "local-3"
+      ],
+      "location": "evidence.md:58 — Biomarkers",
+      "source_locations": [
+        "Section 8.1: post-kidney-sparing and post-RNU schedules"
+      ],
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "claim-23",
+      "text": "- NCT06774131 is a recruiting single-arm phase 3 study of UGN-104, a new mitomycin formulation for low-grade UTUC. Registry updated September 3, 2026; no results posted at this check. A new formulation is not interchangeable evidence for a new risk population.",
+      "source_ids": [
+        "local-6"
+      ],
+      "location": "evidence.md:62 — Upcoming research",
+      "source_locations": [
+        "Protocol identification, study status, interventions and results availability; ClinicalTrials.gov API v2 retrieved 2026-10-19"
+      ],
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "claim-24",
+      "text": "| UGN-101 | OLYMPUS N=71: ureteric stenosis 44%, UTI 32%, hematuria 31%, flank pain 30%, nausea 24%; drug/procedure-related serious adverse events 27%. Single-arm; no randomized comparator. |",
+      "source_ids": [
+        "local-4"
+      ],
+      "location": "evidence.md:68 — Toxicity",
+      "source_locations": [
+        "Abstract: Methods and Results"
+      ],
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "claim-25",
+      "text": "| Repeat endoscopy / segmental surgery | Discuss procedure burden, infection, stricture and recurrent disease requiring further treatment. |",
+      "source_ids": [
+        "local-1"
+      ],
+      "location": "evidence.md:69 — Toxicity",
+      "source_locations": [
+        "Sections 7.1–7.2: kidney-sparing treatment, RNU and perioperative intravesical treatment"
+      ],
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "claim-26",
+      "text": "| RNU | Loss of renal reserve can limit later cisplatin eligibility; assess renal trajectory before committing to treatment order. |",
+      "source_ids": [
+        "local-1"
+      ],
+      "location": "evidence.md:70 — Toxicity",
+      "source_locations": [
+        "Sections 7.1–7.2: kidney-sparing treatment, RNU and perioperative intravesical treatment"
+      ],
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "claim-27",
+      "text": "| Upper-tract mitomycin / repeated instrumentation | Review renal function, obstruction and infection; new flank pain, fever or reduced urine output requires evaluation for obstruction/UTI before further instillation. Ureteric stenosis was 44% in the original single-arm OLYMPUS population. |",
+      "source_ids": [
+        "local-1",
+        "local-4"
+      ],
+      "location": "evidence.md:76 — Toxicity",
+      "source_locations": [
+        "Sections 7.1–7.2: kidney-sparing treatment, RNU and perioperative intravesical treatment",
+        "Abstract: Methods and Results"
+      ],
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "claim-28",
+      "text": "| Kidney-sparing follow-up | Confirm early complete clearance, then adhere to endoscopic/imaging review; unexplained high-grade cytology requires further urothelial evaluation. |",
+      "source_ids": [
+        "local-1",
+        "local-3"
+      ],
+      "location": "evidence.md:77 — Toxicity",
+      "source_locations": [
+        "Sections 7.1–7.2: kidney-sparing treatment, RNU and perioperative intravesical treatment",
+        "Section 8.1: post-kidney-sparing and post-RNU schedules"
+      ],
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "claim-29",
+      "text": "| RNU planning | Establish baseline kidney function and cisplatin fitness before surgery; discuss anticipated renal impact and perioperative oncology referral. |",
+      "source_ids": [
+        "local-1"
+      ],
+      "location": "evidence.md:78 — Toxicity",
+      "source_locations": [
+        "Sections 7.1–7.2: kidney-sparing treatment, RNU and perioperative intravesical treatment"
+      ],
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "claim-30",
+      "text": "EAU 2026 risk stratification, disease management and follow-up were reviewed. These surveillance recommendations have limited comparative evidence and should be linked to the actual procedure and risk group.",
+      "source_ids": [
+        "local-1",
+        "local-2",
+        "local-3"
+      ],
+      "location": "evidence.md:82 — Guideline references",
+      "source_locations": [
+        "Sections 7.1–7.2: kidney-sparing treatment, RNU and perioperative intravesical treatment",
+        "Section 6.1: grade, invasion, histology, and limitations of size/multifocality/hydronephrosis alone",
+        "Section 8.1: post-kidney-sparing and post-RNU schedules"
+      ],
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "claim-31",
+      "text": "- Counseling: Upper-tract site ***, biopsy grade ***, cytology ***, imaging invasion ***, renal function ***, contralateral kidney ***. Discussed kidney-sparing treatment versus RNU and risk of under-staging/repeated procedures.",
+      "source_ids": [
+        "local-1",
+        "local-2"
+      ],
+      "location": "dotphrase.md:2 — Header",
+      "source_locations": [
+        "Sections 7.1–7.2: kidney-sparing treatment, RNU and perioperative intravesical treatment",
+        "Section 6.1: grade, invasion, histology, and limitations of size/multifocality/hydronephrosis alone"
+      ],
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "claim-32",
+      "text": "- Counseling: OLYMPUS reported complete response in 42/71 patients (59%) with UGN-101 for selected low-grade disease; single-arm, no randomized comparator. Ureteric stenosis occurred in 44% and UTI in 32%.",
+      "source_ids": [
+        "local-4"
+      ],
+      "location": "dotphrase.md:3 — Header",
+      "source_locations": [
+        "Abstract: Methods and Results"
+      ],
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "claim-33",
+      "text": "- Decision: ***. Urology/medical-oncology review before RNU ***; hereditary assessment when indicated ***.",
+      "source_ids": [
+        "local-1",
+        "local-3"
+      ],
+      "location": "dotphrase.md:4 — Header",
+      "source_locations": [
+        "Sections 7.1–7.2: kidney-sparing treatment, RNU and perioperative intravesical treatment",
+        "Section 8.1: post-kidney-sparing and post-RNU schedules"
+      ],
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "claim-34",
+      "text": "- Monitoring: Fever, flank pain or reduced urine output require prompt review for infection/obstruction.",
+      "source_ids": [
+        "local-1",
+        "local-4"
+      ],
+      "location": "dotphrase.md:5 — Header",
+      "source_locations": [
+        "Sections 7.1–7.2: kidney-sparing treatment, RNU and perioperative intravesical treatment",
+        "Abstract: Methods and Results"
+      ],
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "claim-35",
+      "text": "- Follow-up: After endoscopic treatment, second-look ureteroscopy within 8 weeks. For low-risk disease with negative second look, cystoscopy/CT urography at 3 and 6 months then annually for 5 years. High-risk schedule and escalation triggers documented ***.",
+      "source_ids": [
+        "local-1",
+        "local-3"
+      ],
+      "location": "dotphrase.md:6 — Header",
+      "source_locations": [
+        "Sections 7.1–7.2: kidney-sparing treatment, RNU and perioperative intravesical treatment",
+        "Section 8.1: post-kidney-sparing and post-RNU schedules"
+      ],
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "duration-20261021-0",
+      "text": "Localized UTUC arises in the renal pelvis or ureter without distant metastasis. Ta/Tis/T1 and muscle-invasive (T2+) tumors belong to different stage groups; pretreatment low/high-risk classification also uses grade and imaging because biopsy staging is imperfect.[^7]",
+      "citation_numbers": [
+        7
+      ],
+      "source_ids": [
+        "duration-20261021-7"
+      ],
+      "location": "Disease-state definition",
+      "verified_at": "2026-10-21",
+      "scope": "New definition/duration wording only; unchanged quantitative claims retain original provenance"
+    },
+    {
+      "id": "duration-20261021-1",
+      "text": "| OLYMPUS primary, cutoff May 22, 2019 | Single-arm phase 3; 71 low-grade UTUC patients. UGN-101 weekly ×6 (6-week induction); responders could receive up to 11 monthly maintenance instillations.[^4][^8] | CR 42/71 (59%; 95% CI 47–71) at initial disease evaluation; no randomized comparator.[^4] Duration of CR reported separately in final durability row.[^8] | Initial response, not comparison with RNU or proof of long-term cure.[^4] |",
+      "citation_numbers": [
+        4,
+        8
+      ],
+      "source_ids": [
+        "local-4",
+        "duration-20261021-8"
+      ],
+      "location": "Landmark evidence: intervention/comparator and outcomes cells",
+      "verified_at": "2026-10-21",
+      "scope": "New definition/duration wording only; unchanged quantitative claims retain original provenance"
+    },
+    {
+      "id": "duration-20261021-2",
+      "text": "| OLYMPUS final durability | 41 initial responders entered follow-up; six weekly induction doses, then optional monthly maintenance ×≤11; no randomized maintenance comparator.[^8] | 23/41 (56%) remained in CR at 12 months; KM-estimated durability 82% (95% CI 66–91).[^5] Median time to recurrence not estimable at final 12-month durability analysis; CR durability is not RECIST DOR.[^8] | Raw observed proportion and KM estimate have different denominators/censoring; do not interchange them. No randomized maintenance comparison.[^5] |",
+      "citation_numbers": [
+        8,
+        5
+      ],
+      "source_ids": [
+        "local-5",
+        "duration-20261021-8"
+      ],
+      "location": "Landmark evidence: intervention/comparator and outcomes cells",
+      "verified_at": "2026-10-21",
+      "scope": "New definition/duration wording only; unchanged quantitative claims retain original provenance"
+    },
+    {
+      "id": "handbook-20261021-staging-0",
+      "text": "Use renal-pelvis/ureter TNM 2025 (EAU 2026 Table 1), rather than bladder-specific T3 definitions. T1 invades subepithelial connective tissue; T2 muscularis; renal-pelvis T3 invades peripelvic fat/renal parenchyma, ureter T3 periureteric fat; T4 adjacent organs or through kidney into perinephric fat. N1 is one regional node ≤2 cm; N2 one >2 cm or multiple nodes; M1 is distant metastasis.[^9]",
+      "source_ids": [
+        "handbook-20261021-utuc"
+      ],
+      "location": "staging: Table1 TNM2025, Figure2 risk groups, diagnosis, hereditary screening, systemic treatment; printed pp35–47",
+      "verification": "verified-source-text",
+      "limitations": [
+        "Independent disease-specialist/editorial review pending; not an approval attestation."
+      ]
+    },
+    {
+      "id": "handbook-20261021-staging-4",
+      "text": "Low risk | All: unifocal, size <2 cm, negative high-grade cytology, low-grade ureteroscopic biopsy and no invasive CT features.[^9]",
+      "source_ids": [
+        "handbook-20261021-utuc"
+      ],
+      "location": "staging: Table1 TNM2025, Figure2 risk groups, diagnosis, hereditary screening, systemic treatment; printed pp35–47",
+      "verification": "verified-source-text",
+      "limitations": [
+        "Independent disease-specialist/editorial review pending; not an approval attestation."
+      ]
+    },
+    {
+      "id": "handbook-20261021-staging-5",
+      "text": "High risk | Strong features: high-grade cytology/biopsy, local invasion on CT or histologic subtype. Multifocality, size ≥2 cm and hydronephrosis are weaker features and need context, especially with low-grade disease.[^9]",
+      "source_ids": [
+        "handbook-20261021-utuc"
+      ],
+      "location": "staging: Table1 TNM2025, Figure2 risk groups, diagnosis, hereditary screening, systemic treatment; printed pp35–47",
+      "verification": "verified-source-text",
+      "limitations": [
+        "Independent disease-specialist/editorial review pending; not an approval attestation."
+      ]
+    },
+    {
+      "id": "handbook-20261021-staging-7",
+      "text": "Clinical risk predicts occult invasion; it is not a substitute for the final p/ypTNM used in postoperative decisions.[^9]",
+      "source_ids": [
+        "handbook-20261021-utuc"
+      ],
+      "location": "staging: Table1 TNM2025, Figure2 risk groups, diagnosis, hereditary screening, systemic treatment; printed pp35–47",
+      "verification": "verified-source-text",
+      "limitations": [
+        "Independent disease-specialist/editorial review pending; not an approval attestation."
+      ]
+    },
+    {
+      "id": "handbook-20261021-workup-2",
+      "text": "Local diagnosis | CT urography (MR urography if contraindicated), urine cytology, cystoscopy to exclude bladder tumor; ureteroscopy when imaging/cytology are insufficient for diagnosis/risk classification. | Define site, burden, grade, obstruction and feasibility of kidney preservation.[^9]",
+      "source_ids": [
+        "handbook-20261021-utuc"
+      ],
+      "location": "workup: Table1 TNM2025, Figure2 risk groups, diagnosis, hereditary screening, systemic treatment; printed pp35–47",
+      "verification": "verified-source-text",
+      "limitations": [
+        "Independent disease-specialist/editorial review pending; not an approval attestation."
+      ]
+    },
+    {
+      "id": "handbook-20261021-workup-3",
+      "text": "High-risk staging | Chest CT; assess regional nodes and distant lesions. | Distinguish cN+M0 induction/consolidation from unresectable/metastatic systemic treatment.[^9]",
+      "source_ids": [
+        "handbook-20261021-utuc"
+      ],
+      "location": "workup: Table1 TNM2025, Figure2 risk groups, diagnosis, hereditary screening, systemic treatment; printed pp35–47",
+      "verification": "verified-source-text",
+      "limitations": [
+        "Independent disease-specialist/editorial review pending; not an approval attestation."
+      ]
+    },
+    {
+      "id": "handbook-20261021-workup-4",
+      "text": "Functional / hereditary assessment | Renal reserve and expected postoperative function, ECOG, hearing, neuropathy and comorbidities; personal/family Lynch history. | Decide timing of cisplatin before renal loss; route abnormal MMR/MSI or suspicious history to genetics.[^9][^10]",
+      "source_ids": [
+        "handbook-20261021-utuc",
+        "handbook-20261021-gc"
+      ],
+      "location": "workup: Table1 TNM2025, Figure2 risk groups, diagnosis, hereditary screening, systemic treatment; printed pp35–47; Treatment schedule, clinical information, dose modifications and POUT evidence; operational protocol, not US regulatory source",
+      "verification": "verified-source-text",
+      "limitations": [
+        "Independent disease-specialist/editorial review pending; not an approval attestation."
+      ]
+    },
+    {
+      "id": "handbook-20261021-commercial-tests-2",
+      "text": "Tumor MMR IHC / MSI; germline hereditary-cancer panel | Tumor specimen for MLH1/PMS2/MSH2/MSH6 or MSI; germline blood/saliva after genetics assessment when hereditary risk is suspected or tumor screening is abnormal. | Identifies patients for Lynch evaluation and family counseling; clinical suspicion includes young age or personal/family Lynch-spectrum cancers.[^9] | Tumor dMMR/MSI does not itself establish a germline pathogenic variant. Germline interpretation requires genetics review.[^9]",
+      "source_ids": [
+        "handbook-20261021-utuc"
+      ],
+      "location": "commercial-tests: Table1 TNM2025, Figure2 risk groups, diagnosis, hereditary screening, systemic treatment; printed pp35–47",
+      "verification": "verified-source-text",
+      "limitations": [
+        "Independent disease-specialist/editorial review pending; not an approval attestation."
+      ]
+    },
+    {
+      "id": "handbook-20261021-commercial-tests-3",
+      "text": "Commercial urinary assays / plasma ctDNA | Adjunctive or research use, not a substitute for CT urography, cytology and ureteroscopic/pathologic assessment. | No validated molecular selector in the retrieved guideline replaces localized UTUC risk stratification.[^9] | Do not transfer the post-cystectomy MIBC Signatera CDx/atezolizumab indication to post-nephroureterectomy UTUC.[^12][^13]",
+      "source_ids": [
+        "handbook-20261021-utuc",
+        "handbook-20261021-signatera",
+        "handbook-20261021-atezo"
+      ],
+      "location": "commercial-tests: Table1 TNM2025, Figure2 risk groups, diagnosis, hereditary screening, systemic treatment; printed pp35–47; §§1–5.2, pp1–4: intended use, contraindication, limitations, specimens, serial schedule and result interpretation; §§1.6,2.1–2.3,5.1,14.6 IMvigor011; serial MRD selection and one-year adjuvant course",
+      "verification": "verified-source-text",
+      "limitations": [
+        "Independent disease-specialist/editorial review pending; not an approval attestation."
+      ]
+    },
+    {
+      "id": "handbook-20261021-commercial-tests-4",
+      "text": "FGFR3 / HER2 testing | Reconsider on metastatic progression. | Metastatic target selection follows the advanced UC labels, not localized risk classification.[^9][^14][^15] | No perioperative targeted-drug indication is established by these metastatic labels.[^14][^15]",
+      "source_ids": [
+        "handbook-20261021-utuc",
+        "handbook-20261021-erda",
+        "handbook-20261021-dxd"
+      ],
+      "location": "commercial-tests: Table1 TNM2025, Figure2 risk groups, diagnosis, hereditary screening, systemic treatment; printed pp35–47; §§1,2.1–2.3 Tables1–2,5.1–5.2,7,12.3; FGFR3 selector, titration, phosphate/ocular actions; §§1.5,2.1–2.4 Tables1–3,5.1–5.3,8.6–8.7; tumor-agnostic IHC3+ indication and ILD actions",
+      "verification": "verified-source-text",
+      "limitations": [
+        "Independent disease-specialist/editorial review pending; not an approval attestation."
+      ]
+    },
+    {
+      "id": "handbook-20261021-regimens-2",
+      "text": "JELMYTO mitomycin gel | US FDA: adult low-grade UTUC; not high-grade/invasive disease | 4 mg/mL pyelocalyceal via ureteral catheter/nephrostomy; measured volume≤15 mL (max 60 mg), weekly×6; At3-month CR assessment, optional monthly maintenance up to 11 additional instillations | Sodium bicarbonate 1.3 g orally evening before, morning of and 30 min before (anesthesia exception per label). Avoid eGFR<30; contraindicated perforation. Consider holding diuretics day before to4 h after[^11]",
+      "source_ids": [
+        "handbook-20261021-jelmyto"
+      ],
+      "location": "regimens: §§1,2.1–2.2,4,5.1–5.3,8.6; route/dose, bicarbonate, obstruction/CBC and renal restrictions",
+      "verification": "verified-source-text",
+      "limitations": [
+        "Independent disease-specialist/editorial review pending; not an approval attestation."
+      ]
+    },
+    {
+      "id": "handbook-20261021-regimens-6",
+      "text": "Endoscopic ablation/distal ureterectomy and RNU are selected by risk and renal imperatives. A single postoperative intravesical chemotherapy dose after RNU is a separate bladder-recurrence prevention measure; it is not JELMYTO or systemic adjuvant treatment.[^9]",
+      "source_ids": [
+        "handbook-20261021-utuc"
+      ],
+      "location": "regimens: Table1 TNM2025, Figure2 risk groups, diagnosis, hereditary screening, systemic treatment; printed pp35–47",
+      "verification": "verified-source-text",
+      "limitations": [
+        "Independent disease-specialist/editorial review pending; not an approval attestation."
+      ]
+    },
+    {
+      "id": "handbook-20261021-monitoring-2",
+      "text": "JELMYTO | CBC/differential/platelets/Hb before every instillation; monitor renal function, flank pain, fever and obstruction. | Hold for grade 2 neutropenia/thrombocytopenia; permanently stop grade ≥3. Obstruction can require stent, drainage or discontinuation; reduced renal function or fever/flank pain needs urgent review. Avoid urine contact for 6 h; sit to void and flush several times. Discuss fertility/contraception per label.[^11]",
+      "source_ids": [
+        "handbook-20261021-jelmyto"
+      ],
+      "location": "monitoring: §§1,2.1–2.2,4,5.1–5.3,8.6; route/dose, bicarbonate, obstruction/CBC and renal restrictions",
+      "verification": "verified-source-text",
+      "limitations": [
+        "Independent disease-specialist/editorial review pending; not an approval attestation."
+      ]
+    },
+    {
+      "id": "reviewer-fix-1-0-0",
+      "text": "| JELMYTO mitomycin gel | US FDA: adult low-grade UTUC; not high-grade/invasive disease | 4 mg/mL pyelocalyceal via ureteral catheter/nephrostomy; measured volume≤15 mL (max 60 mg), weekly×6; At 3 months after treatment initiation, if complete response, optional monthly maintenance up to 11 additional instillations | Sodium bicarbonate 1.3 g orally evening before, morning of and 30 min before (anesthesia exception per label). Avoid eGFR<30; contraindicated perforation. Consider holding diuretics day before to4 h after[^11] |",
+      "source_ids": [
+        "handbook-20261021-jelmyto"
+      ],
+      "location": "§§1,2.1–2.2,4,5.1–5.3,8.6; route/dose, bicarbonate, obstruction/CBC and renal restrictions",
+      "chapter_location": "evidence.md",
+      "verification": "reviewed-source-supported",
+      "limitations": [
+        "Independent review revision; source-specific access boundaries retained."
+      ]
+    }
+  ],
+  "readouts": [
+    {
+      "id": "olympus-2020",
+      "trial": "OLYMPUS",
+      "n": 71,
+      "population": "Low-grade UTUC 5–15 mm",
+      "design": "Single-arm phase 3",
+      "intervention": "UGN-101 weekly x6",
+      "comparator": "None",
+      "endpoint": "Initial CR",
+      "result": "42/71 (59%; 95% CI 47–71)",
+      "source_ids": [
+        "local-4"
+      ],
+      "analysis": "Cutoff 2019-05-22",
+      "location": "See cited source location"
+    },
+    {
+      "id": "olympus-final",
+      "trial": "OLYMPUS",
+      "n": 41,
+      "population": "Initial responders consenting to follow-up",
+      "design": "Single-arm durability analysis",
+      "intervention": "UGN-101 with optional maintenance",
+      "comparator": "None",
+      "endpoint": "CR durability",
+      "result": "23/41 (56%) remained in CR at 12 months; KM durability estimate 82% (95% CI 66–91)",
+      "source_ids": [
+        "local-5"
+      ],
+      "analysis": "Primary published analysis",
+      "location": "See cited source location"
+    }
+  ],
+  "limitations": [
+    "OLYMPUS primary/durability results read as abstracts; no randomized efficacy or maintenance comparison.",
+    "Genetic-testing eligibility details and complete drug-label dose-hold table remain to be extracted; no invented thresholds supplied.",
+    "Kidney-sparing high-risk and follow-up evidence is predominantly nonrandomized.",
+    "OLYMPUS final durability PMID 34915741: PMC12721675 web retrieval returned a browser-check/reCAPTCHA page on 2026-10-19; numerical extraction remains abstract-only."
+  ],
+  "regimens": [
+    {
+      "id": "ugn101",
+      "name": "UGN-101 mitomycin reverse thermal gel",
+      "population": "OLYMPUS biopsy-proven low-grade pyelocalyceal UTUC5–15mm",
+      "dose": "Mitomycin 4 mg/mL; renal-pelvis/calyces volume-based dose, maximum 60 mg",
+      "schedule": "Retrograde instillation weekly x 6",
+      "duration": "Primary disease evaluation 4–6 weeks after induction; optional maintenance in study",
+      "monitoring": "Ureteroscopy/cytology, renal function, obstruction/infection; stenosis 44% in trial",
+      "holds": "Detailed commercial-label dose-hold table not extracted; do not instill with leakage, obstruction or infection",
+      "source_ids": [
+        "local-1",
+        "local-4",
+        "local-5"
+      ],
+      "location": "OLYMPUS Abstract Methods; EAU upper-tract instillation precautions"
+    },
+    {
+      "id": "handbook-20261021-jelmyto-mitomycin-gel",
+      "name": "JELMYTO mitomycin gel",
+      "setting": "US FDA: adult low-grade UTUC; not high-grade/invasive disease",
+      "dose": "4 mg/mL pyelocalyceal via ureteral catheter/nephrostomy; measured volume≤15 mL (max 60 mg), weekly×6",
+      "schedule": "4 mg/mL pyelocalyceal via ureteral catheter/nephrostomy; measured volume≤15 mL (max 60 mg), weekly×6",
+      "duration": "At3-month CR assessment, optional monthly maintenance up to 11 additional instillations",
+      "administration": "Sodium bicarbonate 1.3 g orally evening before, morning of and 30 min before (anesthesia exception per label). Avoid eGFR<30; contraindicated perforation. Consider holding diuretics day before to4 h after",
+      "regulatory_status": "US FDA indication or separately labeled guideline use; see chapter",
+      "source_ids": [
+        "handbook-20261021-jelmyto"
+      ],
+      "location": "§§1, 2.1–2.2, 4, 5.1–5.3, 8.6; route/dose, bicarbonate, obstruction/CBC and renal restrictions",
+      "limitations": []
+    }
+  ],
+  "review_updates": [
+    {
+      "date": "2026-10-21",
+      "scope": "Disease-state definition and all landmark intervention duration/DOR fields",
+      "source_ids": [
+        "duration-20261021-7",
+        "duration-20261021-8"
+      ],
+      "limitations": [
+        "Planned course, observed exposure, and response duration are separate quantities. DOR omissions reflect the specified retrieved text only; they are not a claim that the study never reported DOR."
+      ]
+    },
+    {
+      "date": "2026-10-21",
+      "scope": "Review scope: 2026-10-21 diagnosis/staging/workup, commercial tests, practical prescribing and monitoring additions; unchanged legacy efficacy claims retain their prior audit scope.",
+      "author": "/root/urothelial_author",
+      "sources_read": [
+        "EAU 2026 UTUC pocket guideline",
+        "eviQ4036 perioperative gemcitabine/cisplatin protocol",
+        "JELMYTO US prescribing information, June2025",
+        "Signatera CDx FDA technical document, P260004",
+        "TECENTRIQ US prescribing information, current2026 label",
+        "BALVERSA US prescribing information, October2025",
+        "ENHERTU US prescribing information, 2026"
+      ]
+    }
+  ],
+  "access_limitations": [
+    "2026-10-21: EAU public chapter HTML returned application-error content; official full PDF guidelines were read instead. EA8141 main article read; supplementary DOCX endpoint returned HTML, so component-day dosing is explicitly an eviQ protocol example. Manufacturer IMFINZI PDF was inaccessible; full DailyMed label read. ANKTIVA DailyMed displayed older CIS indication; October 2026 FDA expansion notice retained separately."
+  ],
+  "revision_history": [
+    {
+      "date": "2026-10-21",
+      "reason": "Independent specialist review clarified the JELMYTO response-assessment time origin.",
+      "changes": [
+        {
+          "file": "evidence.md",
+          "previous_lines": [
+            "| JELMYTO mitomycin gel | US FDA: adult low-grade UTUC; not high-grade/invasive disease | 4 mg/mL pyelocalyceal via ureteral catheter/nephrostomy; measured volume≤15 mL (max 60 mg), weekly×6; At3-month CR assessment, optional monthly maintenance up to 11 additional instillations | Sodium bicarbonate 1.3 g orally evening before, morning of and 30 min before (anesthesia exception per label). Avoid eGFR<30; contraindicated perforation. Consider holding diuretics day before to4 h after[^11] |"
+          ],
+          "replacement_lines": [
+            "| JELMYTO mitomycin gel | US FDA: adult low-grade UTUC; not high-grade/invasive disease | 4 mg/mL pyelocalyceal via ureteral catheter/nephrostomy; measured volume≤15 mL (max 60 mg), weekly×6; At 3 months after treatment initiation, if complete response, optional monthly maintenance up to 11 additional instillations | Sodium bicarbonate 1.3 g orally evening before, morning of and 30 min before (anesthesia exception per label). Avoid eGFR<30; contraindicated perforation. Consider holding diuretics day before to4 h after[^11] |"
+          ]
+        }
+      ]
+    }
+  ],
+  "historical_claims": []
+}

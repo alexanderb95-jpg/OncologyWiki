@@ -1,0 +1,86 @@
+{
+  "review_date": "2026-10-21",
+  "scope": "Added landmark duration/DOR fields and explicit disease-state/scope headings; not full chapter recertification",
+  "sources": {
+    "2": {
+      "location": "NEJM Methods Treatment; Exposure and Safety",
+      "access": "full-text author article copy"
+    },
+    "3": {
+      "location": "PMC11975425 Methods Procedures; Results; radiation table",
+      "access": "full-text efetch"
+    },
+    "4": {
+      "location": "PMC9199453 Methods Procedures; Abstract/Results",
+      "access": "full-text BioC"
+    },
+    "6": {
+      "location": "DescriptionModule detailed description stopping rules",
+      "access": "registry API"
+    },
+    "7": {
+      "location": "NEJM Methods Treatment; Exposure and Safety",
+      "access": "full-text author article copy"
+    }
+  },
+  "claims": [
+    {
+      "id": "duration-20261021-001",
+      "text": "| CARMENA; N=450 | Synchronous metastatic clear-cell RCC; nephrectomy candidates, MSKCC intermediate/poor risk.[^2] | Sunitinib 50 mg daily, 4 weeks on/2 weeks off, begun within 21 days of randomization; until progression, unacceptable toxicity or withdrawal, with no fixed cap.[^2][^6] | One immediate nephrectomy → sunitinib on the same 6-week schedule, starting 3–6 weeks after surgery; until progression, unacceptable toxicity or withdrawal, with no fixed cap.[^2][^6] | OS noninferiority.[^2] | Median OS18.4 vs13.9 months; HR 0.89(95%CI 0.71–1.10); noninferiority margin upper95%CI≤1.20 met. Median DOR not supplied in the retrieved primary report. Median observed sunitinib duration was 8.5 months without immediate surgery versus 6.7 months after nephrectomy; exposure is not the planned course.[^2][^7] | Sunitinib era; excludes favorable-risk and does not answer every complete-resection/low-volume scenario.[^2] |",
+      "source_ids": [
+        "local-2",
+        "local-2",
+        "local-6",
+        "local-2",
+        "local-6",
+        "local-2",
+        "local-2",
+        "local-7",
+        "local-2"
+      ],
+      "chapter_section": "Landmark evidence",
+      "verification": "verified",
+      "location": "[2] NEJM Methods Treatment; Exposure and Safety; [6] DescriptionModule detailed description stopping rules; [7] NEJM Methods Treatment; Exposure and Safety",
+      "limitations": [
+        "Scoped verification: new duration/DOR wording only; unchanged row outcomes retain prior review."
+      ]
+    },
+    {
+      "id": "duration-20261021-002",
+      "text": "| Tang et al.; N=30 | ≤5 metastases, ECOG 0–2, ≤1 previous systemic therapy; all enrolled patients had clear-cell histology and previous nephrectomy.[^3] | Radiation to all lesions: SBRT ≤5 fractions or hypofractionated IMRT 10–15 fractions when SBRT unsafe; additional courses for new limited progression permitted, without a fixed total number of courses; systemic therapy deferred.[^3] | None; single-arm feasibility phase II.[^3] | Feasibility and PFS.[^3] | Median PFS22.7 months(95%CI 10.4–not reached); 1-year PFS64%(48–85); 1-year systemic-therapy-free survival 82% (95% CI 70–98), median not reached. These are PFS/treatment-free outcomes, not DOR; no comparative OS claim.[^3] | Selected patients; cannot prove survival equivalence to immediate systemic treatment.[^3] |",
+      "source_ids": [
+        "local-3",
+        "local-3",
+        "local-3",
+        "local-3",
+        "local-3",
+        "local-3"
+      ],
+      "chapter_section": "Landmark evidence",
+      "verification": "verified",
+      "location": "[3] PMC11975425 Methods Procedures; Results; radiation table",
+      "limitations": [
+        "Scoped verification: new duration/DOR wording only; unchanged row outcomes retain prior review."
+      ]
+    },
+    {
+      "id": "duration-20261021-003",
+      "text": "| Rini et al. surveillance; N=52 enrolled | Asymptomatic, treatment-naive metastatic RCC selected for observation.[^4] | Active surveillance without a fixed end date; imaging every 3 months in year 1, every 4 months in year 2, then every 6 months; systemic treatment starts by physician/patient decision, not automatically at RECIST progression.[^4] | None; single-arm phase II.[^4] | Time to systemic therapy.[^4] | Median14.9 months(95%CI 10.6–25.0) among48 evaluable patients. DOR is inapplicable to this untreated observation strategy.[^4] | Clinical selection and investigator discretion; not a randomized treatment-delay experiment.[^4] |",
+      "source_ids": [
+        "local-4",
+        "local-4",
+        "local-4",
+        "local-4",
+        "local-4",
+        "local-4"
+      ],
+      "chapter_section": "Landmark evidence",
+      "verification": "verified",
+      "location": "[4] PMC9199453 Methods Procedures; Abstract/Results",
+      "limitations": [
+        "Scoped verification: new duration/DOR wording only; unchanged row outcomes retain prior review."
+      ]
+    }
+  ],
+  "access_notes": "PubMed XML retrieved as one batch; PMCID full-page attempted, then BioC/efetch; some JCO articles remained abstract-only. Registry v2 and current WELIREG PDF read. Unverified durations/median DOR remain explicitly unverified in tables."
+}

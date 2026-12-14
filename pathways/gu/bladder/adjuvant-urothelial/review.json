@@ -1,0 +1,58 @@
+{
+  "reviews": [
+    {
+      "role": "disease-specialist",
+      "reviewer_id": "/root/takeaway_specialist",
+      "status": "approved",
+      "content_hash": "59a82d49f2dbf60e033cda00ff19c0dc910d45af216872f428b61d7d3e3899a1",
+      "reviewed_at": "2026-10-26T15:15:52.967861+00:00",
+      "preferences_revision": "2026-10-26.3",
+      "preferences_sha256": "a19bf8d926bb6f141246c312095afce5af48350d4053b54e5f5005fcddb214e9",
+      "scope": "Scoped landmark takeaway reorganization. Independently compared new summaries with baseline numerical rows, treatment selection and prescribing passages and source-audit mappings. No new source retrieval or blanket legacy claim recertification. NCCN bibliography completeness remains outside this approval.",
+      "checks": [
+        "EP-001, EP-004, EP-005, EP-006, EP-009, EP-012, EP-013 applied within scope",
+        "Summaries preserve comparator, population, endpoint, uncertainty, approved-versus-trial boundaries",
+        "Existing numerical outcomes, duration, DOR and paired counseling retained",
+        "Re-read final editorial refinements and audited provenance; no complete NCCN audit claimed"
+      ],
+      "findings": [
+        {
+          "id": "AMBASSADOR-label-boundary",
+          "severity": "minor",
+          "status": "resolved",
+          "resolution": "Takeaway now explicitly states standalone adjuvant use is off-label in retrieved US label, retaining existing prescribing boundary."
+        }
+      ]
+    },
+    {
+      "role": "journal-editor",
+      "reviewer_id": "/root/takeaway_editor",
+      "status": "approved",
+      "content_hash": "59a82d49f2dbf60e033cda00ff19c0dc910d45af216872f428b61d7d3e3899a1",
+      "reviewed_at": "2026-10-26T15:15:38.659884+00:00",
+      "scope": "Scoped editorial review of landmark/key evidence table headings and cited takeaway reorganization against /tmp/handbook-takeaway-baseline. Checked current table text, retained outcome/duration/comparator cells, paired phrase preservation and presentation provenance mappings where added. Does not recertify legacy claims or NCCN bibliography completeness.",
+      "checks": [
+        "EP-001 concise specialist utility",
+        "EP-002 restrained emphasis",
+        "EP-004 source-adjacent citation preservation",
+        "EP-005 comparator and applicability limits retained",
+        "EP-006 planned duration and DOR unchanged",
+        "EP-009 interpretation does not imply equivalence or causality",
+        "EP-012 explicit takeaway/interpretation table content",
+        "EP-013 no claim of completed NCCN audit",
+        "Inspected changed row structure and interpretation in context; no new malformed landmark row found"
+      ],
+      "findings": [],
+      "preferences_revision": "2026-10-26.3",
+      "preferences_sha256": "a19bf8d926bb6f141246c312095afce5af48350d4053b54e5f5005fcddb214e9"
+    }
+  ],
+  "author_ids": [
+    "/root",
+    "/root/duration_author_oct26",
+    "/root/mcrpc_author_oct26",
+    "/root/pet_author_oct26",
+    "/root/takeaways_nonprostate",
+    "/root/urothelial_author"
+  ]
+}

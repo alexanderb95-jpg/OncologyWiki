@@ -1,0 +1,1930 @@
+{
+ "schema_version": 1,
+ "setting_id": "lung/nsclc/nrg1",
+ "searched_at": "2026-12-14",
+ "cutoff": "2026-12-14",
+ "author_agent_id": null,
+ "author_execution_id": "claude-author-nrg1-20261214",
+ "author_session_id": null,
+ "author_role": "clinical AUTHOR only (Claude subagent; no separate agent id exposed)",
+ "preferences_revision": "2026-12-13.1",
+ "preferences_sha256": "d35e3f021225b9e4c92eb49e3b6bb616de53e3855047b3f8a5d08efe983f2022",
+ "review_scope": "Author revision after journal-editor approval with 9 minors at hash cb2849a3 and disease-specialist review at hash 8cbd02b3 (1 major, 11 minor), each finding rechecked against the retrieved source. Original basis: Built from DailyMed SPL XML (current and prior Bizengri; Gilotrif), FDA approval notice, ongoing/verified/withdrawn accelerated-approval lists and CDx list, PMC JATS XML (tables and footnotes extracted separately) for open full texts, PubMed abstracts where full text was unavailable, and ClinicalTrials.gov API records. Absence claims (no FDA test, no CDx row, no verified/withdrawn entry, no NRG1 in PDQ, no NRG1 in Gilotrif label, no intracranial data in NEJM) were checked in two renderings (raw HTML/XML and text). | 2026-12-14 status-only pass (claude-author-lung-status-pass-20261214): header Status line replaced after independent approval; Changelog line added; no clinical content changed; review dates unchanged. | 2026-12-14 status correction pass (claude-author-lung-status-pass-20261214, second pass): Status line reworded to name separate AI review agents, the latest approval date and the open-finding state; review-status limitations items updated to the approved state, source-access items kept; first-pass Changelog bullet revised in place; no clinical content changed. | 2026-12-14 third pass (claude-author-lung-status-pass-20261214, after round-2 reviews): publication_status set to approved-ai-review with publication_status_note; no clinical content changed.",
+ "sources": [
+  {
+   "id": "s1",
+   "citation_number": 1,
+   "title": "BIZENGRI (zenocutuzumab-zbco) US prescribing information, DailyMed setid 203daea4-fc87-40a4-a92f-ba2351b16de1, SPL version 3 published 25 May 2026; revised 05/2026 (Partner Therapeutics)",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=203daea4-fc87-40a4-a92f-ba2351b16de1",
+   "location": "USPI boxed warning; 1.1-1.3; 2.1 (no FDA-approved test); 2.2 LVEF; 2.3 750 mg q2w; 2.4 Table 1 premedication; 2.5 Table 2 holds; 2.7 4-h infusion, 0.2 um PES filter, 1-h observation; 5.1 IRR 13% pooled, 91% first infusion, onset 63 min; 5.2 ILD 2 (1.1%); 5.3 LVEF grade 2 2%, cardiac failure 1.7% incl 1 fatal; 5.4 contraception 2 months; 6.1 NSCLC n=99 serious 25%, fatal 3%, discontinuation 3%, interruptions 29%, Table 3, Table 4 (lab denominators 93-96); 8.2 lactation; 12.3 PK special populations; 14.1 n=64, Table 9 ORR 33% (22-46), DOR 7.4 (4.0-16.6), DOR>=6 mo 43%; Table 10 partners",
+   "access": "full label read (DailyMed SPL XML)",
+   "retrieved_at": "2026-12-14",
+   "saved_copy": "/Volumes/EXTERNAL_USB/Mac-offload-20261208/Documents/ChatGPT/Clinical/work/lung-handbook-20261213/author-sources/nrg1/bizengri_203daea4-fc87-40a4-a92f-ba2351b16de1.xml/.txt",
+   "label_published_date": "2026-05-25 (SPL v3; effective 2026-05-19; revised 05/2026)"
+  },
+  {
+   "id": "s2",
+   "citation_number": 2,
+   "title": "BIZENGRI US prescribing information, DailyMed setid 2a33e782-fc75-4dba-b77c-a44536ac13a5, SPL version 2 published 23 Jan 2025 (Merus)",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=2a33e782-fc75-4dba-b77c-a44536ac13a5",
+   "location": "Merus SPL v2 (effective 2025-01-17): 1.1 identical NSCLC accelerated-approval wording; 14.1 identical n=64 and ORR 33% (22-46), DOR 7.4",
+   "access": "full label read (DailyMed SPL XML)",
+   "retrieved_at": "2026-12-14",
+   "saved_copy": "/Volumes/EXTERNAL_USB/Mac-offload-20261208/Documents/ChatGPT/Clinical/work/lung-handbook-20261213/author-sources/nrg1/bizengri_2a33e782-fc75-4dba-b77c-a44536ac13a5.xml/.txt",
+   "label_published_date": "2025-01-23 (SPL v2; effective 2025-01-17)"
+  },
+  {
+   "id": "s3",
+   "citation_number": 3,
+   "title": "FDA grants accelerated approval to zenocutuzumab-zbco for non-small cell lung cancer and pancreatic adenocarcinoma. FDA notice, 4 Dec 2024 (content current 4 Dec 2024)",
+   "url": "https://www.fda.gov/drugs/cancer-approvals/fda-grants-accelerated-approval-zenocutuzumab-zbco-non-small-cell-lung-cancer-and-pancreatic",
+   "location": "Notice paragraphs 1-4: AA 4 Dec 2024, indications, n=64 NSCLC, ORR 33%, DOR 7.4, boxed warning, 750 mg q2w",
+   "access": "full page read (public)",
+   "retrieved_at": "2026-12-14",
+   "saved_copy": "/Volumes/EXTERNAL_USB/Mac-offload-20261208/Documents/ChatGPT/Clinical/work/lung-handbook-20261213/author-sources/nrg1/fda_notice_2024.html/.txt"
+  },
+  {
+   "id": "s4",
+   "citation_number": 4,
+   "title": "FDA Ongoing Cancer Accelerated Approvals (content current 11 Dec 2026)",
+   "url": "https://www.fda.gov/drugs/resources-information-approved-drugs/ongoing-cancer-accelerated-approvals",
+   "location": "Table row Bizengri NSCLC: AA 12/4/2024; PMR 4727-1 >=100 evaluable, >=12 months follow-up from response onset; original projected completion 8/31/2026; footnote 1",
+   "access": "full page read (public)",
+   "retrieved_at": "2026-12-14",
+   "saved_copy": "/Volumes/EXTERNAL_USB/Mac-offload-20261208/Documents/ChatGPT/Clinical/work/lung-handbook-20261213/author-sources/nrg1/fda_aa_ongoing.html/.txt"
+  },
+  {
+   "id": "s5",
+   "citation_number": 5,
+   "title": "FDA Verified Clinical Benefit Cancer Accelerated Approvals (content current 11 Dec 2026)",
+   "url": "https://www.fda.gov/drugs/resources-information-approved-drugs/verified-clinical-benefit-cancer-accelerated-approvals",
+   "location": "Full list searched (text and HTML) for zenocutuzumab/Bizengri/NRG1: no entry",
+   "access": "full page read (public)",
+   "retrieved_at": "2026-12-14",
+   "saved_copy": "/Volumes/EXTERNAL_USB/Mac-offload-20261208/Documents/ChatGPT/Clinical/work/lung-handbook-20261213/author-sources/nrg1/fda_aa_verified.html/.txt"
+  },
+  {
+   "id": "s6",
+   "citation_number": 6,
+   "title": "FDA Withdrawn Cancer Accelerated Approvals (content current 5 Oct 2026)",
+   "url": "https://www.fda.gov/drugs/resources-information-approved-drugs/withdrawn-cancer-accelerated-approvals",
+   "location": "Full list searched (text and HTML): no entry",
+   "access": "full page read (public)",
+   "retrieved_at": "2026-12-14",
+   "saved_copy": "/Volumes/EXTERNAL_USB/Mac-offload-20261208/Documents/ChatGPT/Clinical/work/lung-handbook-20261213/author-sources/nrg1/fda_aa_withdrawn.html/.txt"
+  },
+  {
+   "id": "s7",
+   "citation_number": 7,
+   "title": "FDA List of Cleared or Approved Companion Diagnostic Devices (content current 3 Nov 2026)",
+   "url": "https://www.fda.gov/medical-devices/in-vitro-diagnostics/list-cleared-or-approved-companion-diagnostic-devices-in-vitro-and-imaging-tools",
+   "location": "Full list searched for NRG1, neuregulin, zenocutuzumab: none (afatinib rows are EGFR only)",
+   "access": "full page read (public)",
+   "retrieved_at": "2026-12-14",
+   "saved_copy": "/Volumes/EXTERNAL_USB/Mac-offload-20261208/Documents/ChatGPT/Clinical/work/lung-handbook-20261213/author-sources/nrg1/fda_cdx.html/.txt"
+  },
+  {
+   "id": "s8",
+   "citation_number": 8,
+   "title": "Schram AM, et al. Efficacy of zenocutuzumab in NRG1 fusion-positive cancer. N Engl J Med 2025;392:566-576. DOI 10.1056/NEJMoa2405008; PMC11878197",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11878197/",
+   "location": "Abstract; Methods (eligibility, primary efficacy set definition, 4-h first infusion then 2 h, q8w imaging, continuation beyond progression); Results (204 treated 25 Sep 2019-31 Jan 2024; 43 excluded; NSCLC 94, 82 pretreated, platinum 76%, IO 56%, afatinib 9%; CD74 56%, SLC3A2 23%; 10/204 co-drivers; previously treated NSCLC ORR 28% (19-39) n=81; NSCLC PFS 6.8 (5.3-7.5); TTR 1.8 mo); Table 1 (CNS mets 14 (9%); footnote 14 IMA); Table 2 (NSCLC inv 27/93 29% (20-39), DOR 12.7; BICR 29/94 31% (22-41), DOR 13.4); Table 3 (grade 3-4 35%, TR 7%); Safety (1 TR discontinuation grade 2 pneumonitis); Discussion (registry figures, RNA superiority)",
+   "access": "author manuscript full text (PMC XML incl. tables and footnotes); supplement and protocol access-limited",
+   "retrieved_at": "2026-12-14",
+   "saved_copy": "/Volumes/EXTERNAL_USB/Mac-offload-20261208/Documents/ChatGPT/Clinical/work/lung-handbook-20261213/author-sources/nrg1/pmc_PMC11878197.xml; pmc_PMC11878197_tables.txt"
+  },
+  {
+   "id": "s9",
+   "citation_number": 9,
+   "title": "Kim DW, et al. The phase I/II eNRGy trial: zenocutuzumab in patients with cancers harboring NRG1 gene fusions. Future Oncol 2024;20:1057-1067. DOI 10.2217/fon-2023-0824; PMC11721935",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11721935/",
+   "location": "Patients/eligibility paragraph; Table 1 inclusion/exclusion with footnotes (dagger: post-afatinib biopsy preferred; section: asymptomatic brain mets stable >=1 month, steroids stable >=1 month); treatment paragraph; sample-size paragraph (NSCLC limited to 100; >=100 NSCLC post platinum)",
+   "access": "full text read",
+   "retrieved_at": "2026-12-14",
+   "saved_copy": "/Volumes/EXTERNAL_USB/Mac-offload-20261208/Documents/ChatGPT/Clinical/work/lung-handbook-20261213/author-sources/nrg1/pmc_PMC11721935.xml/.txt"
+  },
+  {
+   "id": "s10",
+   "citation_number": 10,
+   "title": "eNRGy, NCT02912949, ClinicalTrials.gov (last update 29 Apr 2025)",
+   "url": "https://clinicaltrials.gov/study/NCT02912949",
+   "location": "statusModule (ACTIVE_NOT_RECRUITING; primary completion 2026-12-31 estimated; last update 2025-04-29); eligibilityModule (ECOG 0-2; symptomatic/unstable brain mets and leptomeningeal excluded; LVEF<50% excluded)",
+   "access": "registry record (current version only)",
+   "retrieved_at": "2026-12-14",
+   "saved_copy": "/Volumes/EXTERNAL_USB/Mac-offload-20261208/Documents/ChatGPT/Clinical/work/lung-handbook-20261213/author-sources/nrg1/ctg_NCT02912949.json"
+  },
+  {
+   "id": "s11",
+   "citation_number": 11,
+   "title": "Drilon A, et al. Clinicopathologic features and response to therapy of NRG1 fusion-driven lung cancers: the eNRGy1 global multicenter registry. J Clin Oncol 2021;39:2791-2802. DOI 10.1200/JCO.20.03307; PMID 34077268",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/34077268/",
+   "location": "Abstract Methods and Results: 110 patients, 57% never smokers, 57% mucinous, 43% nonmucinous, 6% nonadenocarcinoma, 71% nonmetastatic, RNA 74%, ORR/PFS by regimen, PD-L1 28%, TMB 0.9; full text access-limited",
+   "access": "abstract only; PMC and publisher full text not retrievable",
+   "retrieved_at": "2026-12-14",
+   "saved_copy": "/Volumes/EXTERNAL_USB/Mac-offload-20261208/Documents/ChatGPT/Clinical/work/lung-handbook-20261213/author-sources/nrg1/pubmed_abstracts.txt (PMID 34077268); jco_registry.html (blocked page)"
+  },
+  {
+   "id": "s12",
+   "citation_number": 12,
+   "title": "Liu SV, et al. Real-world outcomes associated with afatinib use in patients with solid tumors harboring NRG1 gene fusions. Lung Cancer 2024;188:107469. PMID 38219288",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/38219288/",
+   "location": "Abstract Results: N=110, 72 afatinib, 70.8% second line, ECOG 2-4 69.4%, ORR 37.5% (43.8% first line), PFS 5.5, OS 7.2; non-afatinib ORR 76.3%; conclusion on imbalance",
+   "access": "abstract only",
+   "retrieved_at": "2026-12-14",
+   "saved_copy": "/Volumes/EXTERNAL_USB/Mac-offload-20261208/Documents/ChatGPT/Clinical/work/lung-handbook-20261213/author-sources/nrg1/pubmed_abstracts.txt (PMID 38219288)"
+  },
+  {
+   "id": "s13",
+   "citation_number": 13,
+   "title": "Cadranel J, et al. Therapeutic potential of afatinib in NRG1 fusion-driven solid tumors: a case series. Oncologist 2021;26:7-16. PMID 32852072",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/32852072/",
+   "location": "Abstract: 6 cases, 5 lung; PR >18 months in 3; one PR at 40 mg then 50 mg",
+   "access": "abstract only; PMC body not available",
+   "retrieved_at": "2026-12-14",
+   "saved_copy": "/Volumes/EXTERNAL_USB/Mac-offload-20261208/Documents/ChatGPT/Clinical/work/lung-handbook-20261213/author-sources/nrg1/pubmed_abstracts.txt (PMID 32852072)"
+  },
+  {
+   "id": "s14",
+   "citation_number": 14,
+   "title": "Rodon J, et al. Afatinib in patients with solid tumors with NRG1 fusions: a case series from TAPUR. ESMO Open 2025;10:104545. PMC12018038",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12018038/",
+   "location": "Abstract; Methods (afatinib 40 mg daily); Case No. 1 (NSCLC CD74-NRG1, 3 prior lines); Discussion line (PR 24 weeks); no drug-related grade 3-5",
+   "access": "full text read",
+   "retrieved_at": "2026-12-14",
+   "saved_copy": "/Volumes/EXTERNAL_USB/Mac-offload-20261208/Documents/ChatGPT/Clinical/work/lung-handbook-20261213/author-sources/nrg1/pmc_PMC12018038.xml/.txt"
+  },
+  {
+   "id": "s15",
+   "citation_number": 15,
+   "title": "Drilon A, et al. Response to ERBB3-directed targeted therapy in NRG1-rearranged cancers. Cancer Discov 2018;8:686-695. PMID 29610121",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/29610121/",
+   "location": "Abstract: GSK2849330 response; no afatinib response in 4 NRG1 IMA",
+   "access": "abstract only",
+   "retrieved_at": "2026-12-14",
+   "saved_copy": "/Volumes/EXTERNAL_USB/Mac-offload-20261208/Documents/ChatGPT/Clinical/work/lung-handbook-20261213/author-sources/nrg1/pubmed_abstracts.txt (PMID 29610121)"
+  },
+  {
+   "id": "s16",
+   "citation_number": 16,
+   "title": "GILOTRIF (afatinib) US prescribing information, DailyMed setid fd638e5e-8032-e7ca-0179-95e96ab5d387, SPL version 20 published 19 Nov 2025",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=fd638e5e-8032-e7ca-0179-95e96ab5d387",
+   "location": "SPL v20 (effective 2025-11-13): 1.1, 1.2, 2.2 (40 mg daily); full text searched for NRG1: none",
+   "access": "full label read (DailyMed SPL XML)",
+   "retrieved_at": "2026-12-14",
+   "saved_copy": "/Volumes/EXTERNAL_USB/Mac-offload-20261208/Documents/ChatGPT/Clinical/work/lung-handbook-20261213/author-sources/nrg1/gilotrif_fd638e5e-8032-e7ca-0179-95e96ab5d387.xml/.txt",
+   "label_published_date": "2025-11-19 (SPL v20; effective 2025-11-13)"
+  },
+  {
+   "id": "s17",
+   "citation_number": 17,
+   "title": "Patil T, et al. CRESTONE: a phase II study of the HER3 monoclonal antibody seribantumab in solid tumors with NRG1 fusions. JCO Precis Oncol 2025;9:e2500221. DOI 10.1200/PO-25-00221; PMC12736398",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12736398/",
+   "location": "Abstract; Methods (cohorts, primary efficacy set, central confirmation); Results (54 enrolled, 29 primary efficacy, 22 NSCLC, 100% prior platinum, 59% ICI; NSCLC ORR 36% (17.2-59.3), 2 CR; DOR 8.1 (2.9-17.0); NSCLC PFS 4.9; follow-up 18.6 mo; cohort 2 PDAC response after zeno); Fig 1 legend (7 excluded); safety (TR diarrhea 39%). Not used: NSCLC DCR 77% with CI 28-72 (internally inconsistent in source)",
+   "access": "full text read",
+   "retrieved_at": "2026-12-14",
+   "saved_copy": "/Volumes/EXTERNAL_USB/Mac-offload-20261208/Documents/ChatGPT/Clinical/work/lung-handbook-20261213/author-sources/nrg1/pmc_PMC12736398.xml/.txt"
+  },
+  {
+   "id": "s18",
+   "citation_number": 18,
+   "title": "CRESTONE, NCT04383210, ClinicalTrials.gov (last update 3 Apr 2025)",
+   "url": "https://clinicaltrials.gov/study/NCT04383210",
+   "location": "statusModule TERMINATED, primary completion 2024-02-28, enrollment 54; eligibility (brain mets, prior ERBB therapy cohort 1)",
+   "access": "registry record (current version only)",
+   "retrieved_at": "2026-12-14",
+   "saved_copy": "/Volumes/EXTERNAL_USB/Mac-offload-20261208/Documents/ChatGPT/Clinical/work/lung-handbook-20261213/author-sources/nrg1/ctg_NCT04383210.json"
+  },
+  {
+   "id": "s19",
+   "citation_number": 19,
+   "title": "Patritumab deruxtecan in NRG1 fusion solid tumors, NCT06383884, ClinicalTrials.gov (last update 15 Dec 2025)",
+   "url": "https://clinicaltrials.gov/study/NCT06383884",
+   "location": "statusModule RECRUITING; PCD 2027-04-30 estimated; primary outcome ORR; eligibility (prior anti-HER3 excluded)",
+   "access": "registry record (current version only)",
+   "retrieved_at": "2026-12-14",
+   "saved_copy": "/Volumes/EXTERNAL_USB/Mac-offload-20261208/Documents/ChatGPT/Clinical/work/lung-handbook-20261213/author-sources/nrg1/ctg_NCT06383884.json"
+  },
+  {
+   "id": "s20",
+   "citation_number": 20,
+   "title": "HMBD-001 with or without chemotherapy, NCT05919537, ClinicalTrials.gov (last update 18 Apr 2025)",
+   "url": "https://clinicaltrials.gov/study/NCT05919537",
+   "location": "statusModule ACTIVE_NOT_RECRUITING; eligibility (prior pan-HER TKI excluded)",
+   "access": "registry record (current version only)",
+   "retrieved_at": "2026-12-14",
+   "saved_copy": "/Volumes/EXTERNAL_USB/Mac-offload-20261208/Documents/ChatGPT/Clinical/work/lung-handbook-20261213/author-sources/nrg1/ctg_NCT05919537.json"
+  },
+  {
+   "id": "s21",
+   "citation_number": 21,
+   "title": "CGT4255, NCT07361562, ClinicalTrials.gov (last update 4 Sep 2026)",
+   "url": "https://clinicaltrials.gov/study/NCT07361562",
+   "location": "statusModule RECRUITING; part A eligibility includes NRG1 fusion",
+   "access": "registry record (current version only)",
+   "retrieved_at": "2026-12-14",
+   "saved_copy": "/Volumes/EXTERNAL_USB/Mac-offload-20261208/Documents/ChatGPT/Clinical/work/lung-handbook-20261213/author-sources/nrg1/ctg_NCT07361562.json"
+  },
+  {
+   "id": "s22",
+   "citation_number": 22,
+   "title": "Yan X, et al. Clinical outcomes of immune checkpoint inhibitor based therapy in NRG1 fusion positive non small cell lung cancer: a retrospective study. Discov Oncol 2026. DOI 10.1007/s12672-026-05411-4; PMID 42399487",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42399487/",
+   "location": "Abstract Results: n=20, ORR 15.0%, PFS 3.8 mo, first line 8 patients. DCR 65.1% not used (not consistent with n=20)",
+   "access": "abstract only",
+   "retrieved_at": "2026-12-14",
+   "saved_copy": "/Volumes/EXTERNAL_USB/Mac-offload-20261208/Documents/ChatGPT/Clinical/work/lung-handbook-20261213/author-sources/nrg1/pubmed_abstracts.txt (PMID 42399487)"
+  },
+  {
+   "id": "s23",
+   "citation_number": 23,
+   "title": "Jonna S, et al. Detection of NRG1 gene fusions in solid tumors. Clin Cancer Res 2019;25:4966-4972. DOI 10.1158/1078-0432.CCR-19-0160; PMC7470623",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7470623/",
+   "location": "Abstract; Results incidence paragraph (25/9,592 NSCLC, 0.3%); co-occurrence paragraph; Discussion (8/25 mucinous)",
+   "access": "full text read",
+   "retrieved_at": "2026-12-14",
+   "saved_copy": "/Volumes/EXTERNAL_USB/Mac-offload-20261208/Documents/ChatGPT/Clinical/work/lung-handbook-20261213/author-sources/nrg1/pmc_PMC7470623.xml/.txt"
+  },
+  {
+   "id": "s24",
+   "citation_number": 24,
+   "title": "Ishida M, et al. Prevalence and molecular landscape of NRG1 fusions in Japanese solid tumors (C-CAT). Lung Cancer 2025;210:108843. PMID 41242285",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41242285/",
+   "location": "Abstract Results: 95,149 patients; lung 17/5,670 (0.30%); CD74 82.4%; co-occurring 20/29 (69.0%); mucinous 17.6%",
+   "access": "abstract only",
+   "retrieved_at": "2026-12-14",
+   "saved_copy": "/Volumes/EXTERNAL_USB/Mac-offload-20261208/Documents/ChatGPT/Clinical/work/lung-handbook-20261213/author-sources/nrg1/pubmed_abstracts.txt (PMID 41242285)"
+  },
+  {
+   "id": "s25",
+   "citation_number": 25,
+   "title": "Fernandez-Cuesta L, et al. CD74-NRG1 fusions in lung adenocarcinoma. Cancer Discov 2014;4:415-422. PMID 24469108",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/24469108/",
+   "location": "Abstract: 4 additional fusion-positive of 102, all IMA; significance statement (multifocal unresectable)",
+   "access": "abstract only",
+   "retrieved_at": "2026-12-14",
+   "saved_copy": "/Volumes/EXTERNAL_USB/Mac-offload-20261208/Documents/ChatGPT/Clinical/work/lung-handbook-20261213/author-sources/nrg1/pubmed_abstracts.txt (PMID 24469108)"
+  },
+  {
+   "id": "s26",
+   "citation_number": 26,
+   "title": "Nakaoku T, et al. Druggable oncogene fusions in invasive mucinous lung adenocarcinoma. Clin Cancer Res 2014;20:3087-3093. PMC6329293",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6329293/",
+   "location": "Abstract Results: NRG1 fusions in 6/34 (17.6%) KRAS-negative IMAs",
+   "access": "full text read",
+   "retrieved_at": "2026-12-14",
+   "saved_copy": "/Volumes/EXTERNAL_USB/Mac-offload-20261208/Documents/ChatGPT/Clinical/work/lung-handbook-20261213/author-sources/nrg1/pmc_PMC6329293.xml/.txt"
+  },
+  {
+   "id": "s27",
+   "citation_number": 27,
+   "title": "Trombetta D, et al. Frequent NRG1 fusions in Caucasian pulmonary mucinous adenocarcinoma predicted by phospho-ErbB3 expression. Oncotarget 2018;9:9661-9671. PMC5839392",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5839392/",
+   "location": "Abstract: 51 IMA, 34 non-IMA; NRG1 rearrangement 31% IMA, 3% non-IMA; pErbB3 pre-screen",
+   "access": "full text read",
+   "retrieved_at": "2026-12-14",
+   "saved_copy": "/Volumes/EXTERNAL_USB/Mac-offload-20261208/Documents/ChatGPT/Clinical/work/lung-handbook-20261213/author-sources/nrg1/pmc_PMC5839392.xml/.txt"
+  },
+  {
+   "id": "s28",
+   "citation_number": 28,
+   "title": "Schram AM, et al. NRG1 fusion-positive solid tumors: clinical detection, genomic landscape, and real-world data in pancreatic cancer. J Natl Cancer Inst 2026;118:847-855. DOI 10.1093/jnci/djaf361; PMC13155229",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13155229/",
+   "location": "Results paragraph 1 (48 pathogenic, 15 VUS; 29/32 co-tested RNA not DNA; 34 RNA, 11 DNA, 3 both); Discussion detection paragraph (introns too large for tissue or plasma DNA panels; 14 DNA-detected via partner tiling; WTS vs targeted panels; RNA for VUS)",
+   "access": "full text read",
+   "retrieved_at": "2026-12-14",
+   "saved_copy": "/Volumes/EXTERNAL_USB/Mac-offload-20261208/Documents/ChatGPT/Clinical/work/lung-handbook-20261213/author-sources/nrg1/pmc_PMC13155229.xml/.txt"
+  },
+  {
+   "id": "s29",
+   "citation_number": 29,
+   "title": "Keller-Evans RB, et al. DNA and RNA-based next-generation sequencing for companion diagnostic rearrangement detection in solid tumors. Oncologist 2026;31. DOI 10.1093/oncolo/oyag001; PMC12923117",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12923117/",
+   "location": "Abstract; Results paragraphs on solid tumors and ITT (NRG1 3/1,305 NSCLC); Figure 1-2 legends (CD74/SDC4 partner baiting); Methods (F1RNA is an LDT)",
+   "access": "full text read",
+   "retrieved_at": "2026-12-14",
+   "saved_copy": "/Volumes/EXTERNAL_USB/Mac-offload-20261208/Documents/ChatGPT/Clinical/work/lung-handbook-20261213/author-sources/nrg1/pmc_PMC12923117.xml/.txt"
+  },
+  {
+   "id": "s30",
+   "citation_number": 30,
+   "title": "Benayed R, et al. High yield of RNA sequencing for targetable kinase fusions in lung adenocarcinomas with no mitogenic driver alteration detected by DNA sequencing and low tumor mutation burden. Clin Cancer Res 2019;25:4712-4722. PMID 31028088",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/31028088/",
+   "location": "Abstract Results: 36/254 (14%) previously undetected alterations by RNAseq in DNA driver-negative cases",
+   "access": "abstract only",
+   "retrieved_at": "2026-12-14",
+   "saved_copy": "/Volumes/EXTERNAL_USB/Mac-offload-20261208/Documents/ChatGPT/Clinical/work/lung-handbook-20261213/author-sources/nrg1/pubmed_abstracts.txt (PMID 31028088)"
+  },
+  {
+   "id": "s31",
+   "citation_number": 31,
+   "title": "Araújo BJ, et al. Increased detection of NRG1 fusions in non-squamous NSCLC using combined DNA and RNA sequencing in a real-world cohort. Lung Cancer 2026;215:109370. PMID 41825178",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41825178/",
+   "location": "Abstract Results: 12/1,536 (0.8%); 10 IMA all PD-L1 negative TMB-low; CNS 2 patients; 8 stage IV; none received HER2-HER3 therapy; stage IV OS 7.9 (5.4-NA)",
+   "access": "abstract only",
+   "retrieved_at": "2026-12-14",
+   "saved_copy": "/Volumes/EXTERNAL_USB/Mac-offload-20261208/Documents/ChatGPT/Clinical/work/lung-handbook-20261213/author-sources/nrg1/pubmed_abstracts.txt (PMID 41825178)"
+  },
+  {
+   "id": "s32",
+   "citation_number": 32,
+   "title": "Severson E, et al. RNA sequencing identifies novel NRG1 fusions in solid tumors that lack co-occurring oncogenic drivers. J Mol Diagn 2023;25:454-466. PMID 37164276",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/37164276/",
+   "location": "Abstract: 4,397 samples; breakpoints across four NRG1 introns spanning 1.4 Mb",
+   "access": "abstract only",
+   "retrieved_at": "2026-12-14",
+   "saved_copy": "/Volumes/EXTERNAL_USB/Mac-offload-20261208/Documents/ChatGPT/Clinical/work/lung-handbook-20261213/author-sources/nrg1/pubmed_abstracts.txt (PMID 37164276)"
+  },
+  {
+   "id": "s33",
+   "citation_number": 33,
+   "title": "Fan Y, et al. Characterizing the molecular and clinical implications of NRG1 fusions in NSCLC through integrated RNA and DNA sequencing analysis. Eur J Med Res 2026;31:162. PMC12853695",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12853695/",
+   "location": "Results: 79/50,634 (0.16%) by DNA; tissue-plasma partner concordance 16/16; uncommon fusions EGFR 45%",
+   "access": "full text read",
+   "retrieved_at": "2026-12-14",
+   "saved_copy": "/Volumes/EXTERNAL_USB/Mac-offload-20261208/Documents/ChatGPT/Clinical/work/lung-handbook-20261213/author-sources/nrg1/pmc_PMC12853695.xml/.txt"
+  },
+  {
+   "id": "s34",
+   "citation_number": 34,
+   "title": "NCI PDQ Non-Small Cell Lung Cancer Treatment, Health Professional Version (latest updates 27 Oct 2026)",
+   "url": "https://www.cancer.gov/types/lung/hp/non-small-cell-lung-treatment-pdq",
+   "location": "Stage Information (AJCC version 9 tables); Evaluation of brain metastasis; full page and HTML searched for NRG1/neuregulin/zenocutuzumab: 0 hits",
+   "access": "full page read (public)",
+   "retrieved_at": "2026-12-14",
+   "saved_copy": "/Volumes/EXTERNAL_USB/Mac-offload-20261208/Documents/ChatGPT/Clinical/work/lung-handbook-20261213/author-sources/nrg1/pdq_nsclc.html/.txt"
+  }
+ ],
+ "claims": [
+  {
+   "id": "evidence-line-11",
+   "file": "evidence.md",
+   "section": "Disease-state definition",
+   "source_line": 11,
+   "text": "- Scope: advanced unresectable or metastatic NSCLC with a functional NRG1 gene fusion, from first systemic therapy through progression on HER2/HER3-directed therapy. Resected or definitively treatable disease follows the stage-specific pathway; no NRG1-directed perioperative data were found. [^1][^10]",
+   "source_ids": [
+    "s1",
+    "s10"
+   ],
+   "location": "[1] USPI boxed warning; 1.1-1.3; 2.1 (no FDA-approved test); 2.2 LVEF; 2.3 750 mg q2w; 2.4 Table 1 premedication; 2.5 Table 2 holds; 2.7 4-h infusion, 0.2 um PES filter, 1-h observation; 5.1 IRR 13% pooled, 91% first infusion, onset 63 min; 5.2 ILD 2 (1.1%); 5.3 LVEF grade 2 2%, cardiac failure 1.7% incl 1 fatal; 5.4 contraception 2 months; 6.1 NSCLC n=99 serious 25%, fatal 3%, discontinuation 3%, interruptions 29%, Table 3, Table 4 (lab denominators 93-96); 8.2 lactation; 12.3 PK special populations; 14.1 n=64, Table 9 ORR 33% (22-46), DOR 7.4 (4.0-16.6), DOR>=6 mo 43%; Table 10 partners || [10] statusModule (ACTIVE_NOT_RECRUITING; primary completion 2026-12-31 estimated; last update 2025-04-29); eligibilityModule (ECOG 0-2; symptomatic/unstable brain mets and leptomeningeal excluded; LVEF<50% excluded)",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-12",
+   "file": "evidence.md",
+   "section": "Disease-state definition",
+   "source_line": 12,
+   "text": "- Functional fusion as used for the eNRGy primary efficacy set: in-frame, NRG1 in the 3′ position, EGF-like domain retained, and partner identified in the sequence. NRG1 structural variants of unknown significance or 5′-NRG1 events do not meet this definition. [^8][^28][^33]",
+   "source_ids": [
+    "s8",
+    "s28",
+    "s33"
+   ],
+   "location": "[8] Abstract; Methods (eligibility, primary efficacy set definition, 4-h first infusion then 2 h, q8w imaging, continuation beyond progression); Results (204 treated 25 Sep 2019-31 Jan 2024; 43 excluded; NSCLC 94, 82 pretreated, platinum 76%, IO 56%, afatinib 9%; CD74 56%, SLC3A2 23%; 10/204 co-drivers; previously treated NSCLC ORR 28% (19-39) n=81; NSCLC PFS 6.8 (5.3-7.5); TTR 1.8 mo); Table 1 (CNS mets 14 (9%); footnote 14 IMA); Table 2 (NSCLC inv 27/93 29% (20-39), DOR 12.7; BICR 29/94 31% (22-41), DOR 13.4); Table 3 (grade 3-4 35%, TR 7%); Safety (1 TR discontinuation grade 2 pneumonitis); Discussion (registry figures, RNA superiority) || [28] Results paragraph 1 (48 pathogenic, 15 VUS; 29/32 co-tested RNA not DNA; 34 RNA, 11 DNA, 3 both); Discussion detection paragraph (introns too large for tissue or plasma DNA panels; 14 DNA-detected via partner tiling; WTS vs targeted panels; RNA for VUS) || [33] Results: 79/50,634 (0.16%) by DNA; tissue-plasma partner concordance 16/16; uncommon fusions EGFR 45%",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-13",
+   "file": "evidence.md",
+   "section": "Disease-state definition",
+   "source_line": 13,
+   "text": "- Record separately: histology (invasive mucinous adenocarcinoma or not), fusion partner and assay (DNA, RNA or both), CNS status, and each prior platinum, immunotherapy and HER-directed agent with dates and whether it stopped for progression or intolerance. The label indication requires disease progression on or after prior systemic therapy. [^1][^8]",
+   "source_ids": [
+    "s1",
+    "s8"
+   ],
+   "location": "[1] USPI boxed warning; 1.1-1.3; 2.1 (no FDA-approved test); 2.2 LVEF; 2.3 750 mg q2w; 2.4 Table 1 premedication; 2.5 Table 2 holds; 2.7 4-h infusion, 0.2 um PES filter, 1-h observation; 5.1 IRR 13% pooled, 91% first infusion, onset 63 min; 5.2 ILD 2 (1.1%); 5.3 LVEF grade 2 2%, cardiac failure 1.7% incl 1 fatal; 5.4 contraception 2 months; 6.1 NSCLC n=99 serious 25%, fatal 3%, discontinuation 3%, interruptions 29%, Table 3, Table 4 (lab denominators 93-96); 8.2 lactation; 12.3 PK special populations; 14.1 n=64, Table 9 ORR 33% (22-46), DOR 7.4 (4.0-16.6), DOR>=6 mo 43%; Table 10 partners || [8] Abstract; Methods (eligibility, primary efficacy set definition, 4-h first infusion then 2 h, q8w imaging, continuation beyond progression); Results (204 treated 25 Sep 2019-31 Jan 2024; 43 excluded; NSCLC 94, 82 pretreated, platinum 76%, IO 56%, afatinib 9%; CD74 56%, SLC3A2 23%; 10/204 co-drivers; previously treated NSCLC ORR 28% (19-39) n=81; NSCLC PFS 6.8 (5.3-7.5); TTR 1.8 mo); Table 1 (CNS mets 14 (9%); footnote 14 IMA); Table 2 (NSCLC inv 27/93 29% (20-39), DOR 12.7; BICR 29/94 31% (22-41), DOR 13.4); Table 3 (grade 3-4 35%, TR 7%); Safety (1 TR discontinuation grade 2 pneumonitis); Discussion (registry figures, RNA superiority)",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-14",
+   "file": "evidence.md",
+   "section": "Disease-state definition",
+   "source_line": 14,
+   "text": "- Current FDA label: zenocutuzumab-zbco (Bizengri) for adults with advanced unresectable or metastatic NRG1 fusion-positive NSCLC with disease progression on or after prior systemic therapy, under accelerated approval based on overall response rate (ORR) and duration of response (DOR). No FDA-approved NRG1 test exists. [^1]",
+   "source_ids": [
+    "s1"
+   ],
+   "location": "[1] USPI boxed warning; 1.1-1.3; 2.1 (no FDA-approved test); 2.2 LVEF; 2.3 750 mg q2w; 2.4 Table 1 premedication; 2.5 Table 2 holds; 2.7 4-h infusion, 0.2 um PES filter, 1-h observation; 5.1 IRR 13% pooled, 91% first infusion, onset 63 min; 5.2 ILD 2 (1.1%); 5.3 LVEF grade 2 2%, cardiac failure 1.7% incl 1 fatal; 5.4 contraception 2 months; 6.1 NSCLC n=99 serious 25%, fatal 3%, discontinuation 3%, interruptions 29%, Table 3, Table 4 (lab denominators 93-96); 8.2 lactation; 12.3 PK special populations; 14.1 n=64, Table 9 ORR 33% (22-46), DOR 7.4 (4.0-16.6), DOR>=6 mo 43%; Table 10 partners",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-18",
+   "file": "evidence.md",
+   "section": "Diagnosis",
+   "source_line": 18,
+   "text": "- Frequency in NSCLC is about 0.2% to 0.3% in large series: 0.3% (25/9,592) by targeted RNA sequencing (Caris), 0.30% (17/5,670) of advanced lung cancers in the Japanese Center for Cancer Genomics and Advanced Therapeutics (C-CAT) database, and 0.16% (79/50,634) by DNA sequencing in a Chinese series. [^23][^24][^33]",
+   "source_ids": [
+    "s23",
+    "s24",
+    "s33"
+   ],
+   "location": "[23] Abstract; Results incidence paragraph (25/9,592 NSCLC, 0.3%); co-occurrence paragraph; Discussion (8/25 mucinous) || [24] Abstract Results: 95,149 patients; lung 17/5,670 (0.30%); CD74 82.4%; co-occurring 20/29 (69.0%); mucinous 17.6% || [33] Results: 79/50,634 (0.16%) by DNA; tissue-plasma partner concordance 16/16; uncommon fusions EGFR 45%",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-19",
+   "file": "evidence.md",
+   "section": "Diagnosis",
+   "source_line": 19,
+   "text": "- Higher yields appear with RNA added: 0.8% (12/1,536) of non-squamous NSCLC in a Brazilian cohort tested with paired DNA and RNA NGS (single laboratory, retrospective). [^31]",
+   "source_ids": [
+    "s31"
+   ],
+   "location": "[31] Abstract Results: 12/1,536 (0.8%); 10 IMA all PD-L1 negative TMB-low; CNS 2 patients; 8 stage IV; none received HER2-HER3 therapy; stage IV OS 7.9 (5.4-NA)",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-20",
+   "file": "evidence.md",
+   "section": "Diagnosis",
+   "source_line": 20,
+   "text": "- Invasive mucinous adenocarcinoma (IMA) is enriched: NRG1 fusions in 6 of 34 (17.6%) KRAS-negative IMAs (Japan, whole-transcriptome), 31% of 51 IMAs versus 3% of 34 non-IMAs by FISH (Italy), and 4 of 102 driver-negative adenocarcinomas, all IMA, in the discovery series. [^25][^26][^27]",
+   "source_ids": [
+    "s25",
+    "s26",
+    "s27"
+   ],
+   "location": "[25] Abstract: 4 additional fusion-positive of 102, all IMA; significance statement (multifocal unresectable) || [26] Abstract Results: NRG1 fusions in 6/34 (17.6%) KRAS-negative IMAs || [27] Abstract: 51 IMA, 34 non-IMA; NRG1 rearrangement 31% IMA, 3% non-IMA; pErbB3 pre-screen",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-21",
+   "file": "evidence.md",
+   "section": "Diagnosis",
+   "source_line": 21,
+   "text": "- NRG1 fusion-positive NSCLC is not confined to IMA: in the eNRGy1 registry (n=110) 57% were mucinous, 43% nonmucinous and 6% non-adenocarcinoma; 57% never smoked. Only 14 of 94 NSCLC patients in the eNRGy primary efficacy set had IMA recorded. Mucinous histology was present in 17.6% of C-CAT lung cases. [^8][^11][^24]",
+   "source_ids": [
+    "s8",
+    "s11",
+    "s24"
+   ],
+   "location": "[8] Abstract; Methods (eligibility, primary efficacy set definition, 4-h first infusion then 2 h, q8w imaging, continuation beyond progression); Results (204 treated 25 Sep 2019-31 Jan 2024; 43 excluded; NSCLC 94, 82 pretreated, platinum 76%, IO 56%, afatinib 9%; CD74 56%, SLC3A2 23%; 10/204 co-drivers; previously treated NSCLC ORR 28% (19-39) n=81; NSCLC PFS 6.8 (5.3-7.5); TTR 1.8 mo); Table 1 (CNS mets 14 (9%); footnote 14 IMA); Table 2 (NSCLC inv 27/93 29% (20-39), DOR 12.7; BICR 29/94 31% (22-41), DOR 13.4); Table 3 (grade 3-4 35%, TR 7%); Safety (1 TR discontinuation grade 2 pneumonitis); Discussion (registry figures, RNA superiority) || [11] Abstract Methods and Results: 110 patients, 57% never smokers, 57% mucinous, 43% nonmucinous, 6% nonadenocarcinoma, 71% nonmetastatic, RNA 74%, ORR/PFS by regimen, PD-L1 28%, TMB 0.9; full text access-limited || [24] Abstract Results: 95,149 patients; lung 17/5,670 (0.30%); CD74 82.4%; co-occurring 20/29 (69.0%); mucinous 17.6%",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-22",
+   "file": "evidence.md",
+   "section": "Diagnosis",
+   "source_line": 22,
+   "text": "- Fusions are usually the sole driver. Jonna found mutual exclusivity with EGFR, KRAS, ALK, ROS1 and RET in NSCLC; eNRGy excluded the 10 of 204 treated patients (5%) with a concomitant driver from the primary efficacy set. C-CAT reported co-occurring alterations in 69% (20/29) across all NRG1-positive solid tumors, not lung only, most frequently CDKN2A, CDKN2B and MTAP; the abstract does not report whether any were oncogenic drivers. [^8][^23][^24]",
+   "source_ids": [
+    "s8",
+    "s23",
+    "s24"
+   ],
+   "location": "[8] Abstract; Methods (eligibility, primary efficacy set definition, 4-h first infusion then 2 h, q8w imaging, continuation beyond progression); Results (204 treated 25 Sep 2019-31 Jan 2024; 43 excluded; NSCLC 94, 82 pretreated, platinum 76%, IO 56%, afatinib 9%; CD74 56%, SLC3A2 23%; 10/204 co-drivers; previously treated NSCLC ORR 28% (19-39) n=81; NSCLC PFS 6.8 (5.3-7.5); TTR 1.8 mo); Table 1 (CNS mets 14 (9%); footnote 14 IMA); Table 2 (NSCLC inv 27/93 29% (20-39), DOR 12.7; BICR 29/94 31% (22-41), DOR 13.4); Table 3 (grade 3-4 35%, TR 7%); Safety (1 TR discontinuation grade 2 pneumonitis); Discussion (registry figures, RNA superiority) || [23] Abstract; Results incidence paragraph (25/9,592 NSCLC, 0.3%); co-occurrence paragraph; Discussion (8/25 mucinous) || [24] Abstract Results: 95,149 patients; lung 17/5,670 (0.30%); CD74 82.4%; co-occurring 20/29 (69.0%); mucinous 17.6%",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-23",
+   "file": "evidence.md",
+   "section": "Diagnosis",
+   "source_line": 23,
+   "text": "- Partners: CD74 dominates in lung (56% of eNRGy NSCLC; 82.4% of C-CAT lung cases), then SLC3A2 (23% of eNRGy NSCLC) and SDC4; 39 distinct partners occurred across eNRGy tumor types. [^8][^24]",
+   "source_ids": [
+    "s8",
+    "s24"
+   ],
+   "location": "[8] Abstract; Methods (eligibility, primary efficacy set definition, 4-h first infusion then 2 h, q8w imaging, continuation beyond progression); Results (204 treated 25 Sep 2019-31 Jan 2024; 43 excluded; NSCLC 94, 82 pretreated, platinum 76%, IO 56%, afatinib 9%; CD74 56%, SLC3A2 23%; 10/204 co-drivers; previously treated NSCLC ORR 28% (19-39) n=81; NSCLC PFS 6.8 (5.3-7.5); TTR 1.8 mo); Table 1 (CNS mets 14 (9%); footnote 14 IMA); Table 2 (NSCLC inv 27/93 29% (20-39), DOR 12.7; BICR 29/94 31% (22-41), DOR 13.4); Table 3 (grade 3-4 35%, TR 7%); Safety (1 TR discontinuation grade 2 pneumonitis); Discussion (registry figures, RNA superiority) || [24] Abstract Results: 95,149 patients; lung 17/5,670 (0.30%); CD74 82.4%; co-occurring 20/29 (69.0%); mucinous 17.6%",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-24",
+   "file": "evidence.md",
+   "section": "Diagnosis",
+   "source_line": 24,
+   "text": "- Immunophenotype is typically cold: registry PD-L1 expression in 28% and median TMB 0.9 mutations/Mb; all 10 IMAs in the Brazilian cohort were PD-L1 negative and TMB-low. [^11][^31]",
+   "source_ids": [
+    "s11",
+    "s31"
+   ],
+   "location": "[11] Abstract Methods and Results: 110 patients, 57% never smokers, 57% mucinous, 43% nonmucinous, 6% nonadenocarcinoma, 71% nonmetastatic, RNA 74%, ORR/PFS by regimen, PD-L1 28%, TMB 0.9; full text access-limited || [31] Abstract Results: 12/1,536 (0.8%); 10 IMA all PD-L1 negative TMB-low; CNS 2 patients; 8 stage IV; none received HER2-HER3 therapy; stage IV OS 7.9 (5.4-NA)",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-28",
+   "file": "evidence.md",
+   "section": "Staging and risk classification",
+   "source_line": 28,
+   "text": "- Stage by AJCC version 9 TNM; the fusion does not change anatomic stage. [^34]",
+   "source_ids": [
+    "s34"
+   ],
+   "location": "[34] Stage Information (AJCC version 9 tables); Evaluation of brain metastasis; full page and HTML searched for NRG1/neuregulin/zenocutuzumab: 0 hits",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-29",
+   "file": "evidence.md",
+   "section": "Staging and risk classification",
+   "source_line": 29,
+   "text": "- IMA often presents as multifocal disease that is not resectable, per the discovery-series authors. In the registry abstract 71% were nonmetastatic; the abstract does not state the time point of this classification. [^11][^25]",
+   "source_ids": [
+    "s11",
+    "s25"
+   ],
+   "location": "[11] Abstract Methods and Results: 110 patients, 57% never smokers, 57% mucinous, 43% nonmucinous, 6% nonadenocarcinoma, 71% nonmetastatic, RNA 74%, ORR/PFS by regimen, PD-L1 28%, TMB 0.9; full text access-limited || [25] Abstract: 4 additional fusion-positive of 102, all IMA; significance statement (multifocal unresectable)",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-30",
+   "file": "evidence.md",
+   "section": "Staging and risk classification",
+   "source_line": 30,
+   "text": "- Performance status: eNRGy enrolled ECOG 0 to 2 (label NSCLC set: 97% ECOG 0 to 1, 3% ECOG 2). [^1][^8]",
+   "source_ids": [
+    "s1",
+    "s8"
+   ],
+   "location": "[1] USPI boxed warning; 1.1-1.3; 2.1 (no FDA-approved test); 2.2 LVEF; 2.3 750 mg q2w; 2.4 Table 1 premedication; 2.5 Table 2 holds; 2.7 4-h infusion, 0.2 um PES filter, 1-h observation; 5.1 IRR 13% pooled, 91% first infusion, onset 63 min; 5.2 ILD 2 (1.1%); 5.3 LVEF grade 2 2%, cardiac failure 1.7% incl 1 fatal; 5.4 contraception 2 months; 6.1 NSCLC n=99 serious 25%, fatal 3%, discontinuation 3%, interruptions 29%, Table 3, Table 4 (lab denominators 93-96); 8.2 lactation; 12.3 PK special populations; 14.1 n=64, Table 9 ORR 33% (22-46), DOR 7.4 (4.0-16.6), DOR>=6 mo 43%; Table 10 partners || [8] Abstract; Methods (eligibility, primary efficacy set definition, 4-h first infusion then 2 h, q8w imaging, continuation beyond progression); Results (204 treated 25 Sep 2019-31 Jan 2024; 43 excluded; NSCLC 94, 82 pretreated, platinum 76%, IO 56%, afatinib 9%; CD74 56%, SLC3A2 23%; 10/204 co-drivers; previously treated NSCLC ORR 28% (19-39) n=81; NSCLC PFS 6.8 (5.3-7.5); TTR 1.8 mo); Table 1 (CNS mets 14 (9%); footnote 14 IMA); Table 2 (NSCLC inv 27/93 29% (20-39), DOR 12.7; BICR 29/94 31% (22-41), DOR 13.4); Table 3 (grade 3-4 35%, TR 7%); Safety (1 TR discontinuation grade 2 pneumonitis); Discussion (registry figures, RNA superiority)",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-31",
+   "file": "evidence.md",
+   "section": "Staging and risk classification",
+   "source_line": 31,
+   "text": "- CNS disease: 14 of 161 (9%) in the eNRGy primary efficacy set had CNS metastases, across all tumor types (NSCLC count not in the main text); 2 of 8 metastatic patients in the Brazilian cohort had CNS metastases. No intracranial response data were found in the retrieved sources (see Treatment selection). [^8][^31]",
+   "source_ids": [
+    "s8",
+    "s31"
+   ],
+   "location": "[8] Abstract; Methods (eligibility, primary efficacy set definition, 4-h first infusion then 2 h, q8w imaging, continuation beyond progression); Results (204 treated 25 Sep 2019-31 Jan 2024; 43 excluded; NSCLC 94, 82 pretreated, platinum 76%, IO 56%, afatinib 9%; CD74 56%, SLC3A2 23%; 10/204 co-drivers; previously treated NSCLC ORR 28% (19-39) n=81; NSCLC PFS 6.8 (5.3-7.5); TTR 1.8 mo); Table 1 (CNS mets 14 (9%); footnote 14 IMA); Table 2 (NSCLC inv 27/93 29% (20-39), DOR 12.7; BICR 29/94 31% (22-41), DOR 13.4); Table 3 (grade 3-4 35%, TR 7%); Safety (1 TR discontinuation grade 2 pneumonitis); Discussion (registry figures, RNA superiority) || [31] Abstract Results: 12/1,536 (0.8%); 10 IMA all PD-L1 negative TMB-low; CNS 2 patients; 8 stage IV; none received HER2-HER3 therapy; stage IV OS 7.9 (5.4-NA)",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-32",
+   "file": "evidence.md",
+   "section": "Staging and risk classification",
+   "source_line": 32,
+   "text": "- Prognosis on non-targeted therapy appears poor: stage IV median OS 7.9 months (95% CI 5.4 to NA) in 8 Brazilian patients without HER2/HER3-directed therapy (retrospective, small). [^31]",
+   "source_ids": [
+    "s31"
+   ],
+   "location": "[31] Abstract Results: 12/1,536 (0.8%); 10 IMA all PD-L1 negative TMB-low; CNS 2 patients; 8 stage IV; none received HER2-HER3 therapy; stage IV OS 7.9 (5.4-NA)",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-36",
+   "file": "evidence.md",
+   "section": "Workup",
+   "source_line": 36,
+   "text": "- Broad molecular testing of advanced non-squamous NSCLC with an assay that includes RNA fusion detection (see Commercial tests); request RNA NGS when DNA NGS finds no driver. [^28][^29][^30]",
+   "source_ids": [
+    "s28",
+    "s29",
+    "s30"
+   ],
+   "location": "[28] Results paragraph 1 (48 pathogenic, 15 VUS; 29/32 co-tested RNA not DNA; 34 RNA, 11 DNA, 3 both); Discussion detection paragraph (introns too large for tissue or plasma DNA panels; 14 DNA-detected via partner tiling; WTS vs targeted panels; RNA for VUS) || [29] Abstract; Results paragraphs on solid tumors and ITT (NRG1 3/1,305 NSCLC); Figure 1-2 legends (CD74/SDC4 partner baiting); Methods (F1RNA is an LDT) || [30] Abstract Results: 36/254 (14%) previously undetected alterations by RNAseq in DNA driver-negative cases",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-37",
+   "file": "evidence.md",
+   "section": "Workup",
+   "source_line": 37,
+   "text": "- Before zenocutuzumab, per label: baseline LVEF (eNRGy excluded LVEF below 50% and significant cardiac disease; the label states use has not been studied in these patients), and pregnancy status in females of reproductive potential. [^1][^10]",
+   "source_ids": [
+    "s1",
+    "s10"
+   ],
+   "location": "[1] USPI boxed warning; 1.1-1.3; 2.1 (no FDA-approved test); 2.2 LVEF; 2.3 750 mg q2w; 2.4 Table 1 premedication; 2.5 Table 2 holds; 2.7 4-h infusion, 0.2 um PES filter, 1-h observation; 5.1 IRR 13% pooled, 91% first infusion, onset 63 min; 5.2 ILD 2 (1.1%); 5.3 LVEF grade 2 2%, cardiac failure 1.7% incl 1 fatal; 5.4 contraception 2 months; 6.1 NSCLC n=99 serious 25%, fatal 3%, discontinuation 3%, interruptions 29%, Table 3, Table 4 (lab denominators 93-96); 8.2 lactation; 12.3 PK special populations; 14.1 n=64, Table 9 ORR 33% (22-46), DOR 7.4 (4.0-16.6), DOR>=6 mo 43%; Table 10 partners || [10] statusModule (ACTIVE_NOT_RECRUITING; primary completion 2026-12-31 estimated; last update 2025-04-29); eligibilityModule (ECOG 0-2; symptomatic/unstable brain mets and leptomeningeal excluded; LVEF<50% excluded)",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-38",
+   "file": "evidence.md",
+   "section": "Workup",
+   "source_line": 38,
+   "text": "- Brain imaging for staging (PDQ: CT or MRI for patients at risk). eNRGy excluded symptomatic or unstable brain metastases and leptomeningeal disease. [^9][^10][^34]",
+   "source_ids": [
+    "s9",
+    "s10",
+    "s34"
+   ],
+   "location": "[9] Patients/eligibility paragraph; Table 1 inclusion/exclusion with footnotes (dagger: post-afatinib biopsy preferred; section: asymptomatic brain mets stable >=1 month, steroids stable >=1 month); treatment paragraph; sample-size paragraph (NSCLC limited to 100; >=100 NSCLC post platinum) || [10] statusModule (ACTIVE_NOT_RECRUITING; primary completion 2026-12-31 estimated; last update 2025-04-29); eligibilityModule (ECOG 0-2; symptomatic/unstable brain mets and leptomeningeal excluded; LVEF<50% excluded) || [34] Stage Information (AJCC version 9 tables); Evaluation of brain metastasis; full page and HTML searched for NRG1/neuregulin/zenocutuzumab: 0 hits",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-39",
+   "file": "evidence.md",
+   "section": "Workup",
+   "source_line": 39,
+   "text": "- Interactions and organ function: the label has no drug interactions section and no organ-function dose adjustment; it reports no clinically significant pharmacokinetic differences with mild or moderate renal impairment (CrCl 30 to 89 mL/min) or mild hepatic impairment; pharmacokinetics are unknown in moderate to severe hepatic impairment (bilirubin above 1.5 times ULN) and CrCl below 30 mL/min. [^1]",
+   "source_ids": [
+    "s1"
+   ],
+   "location": "[1] USPI boxed warning; 1.1-1.3; 2.1 (no FDA-approved test); 2.2 LVEF; 2.3 750 mg q2w; 2.4 Table 1 premedication; 2.5 Table 2 holds; 2.7 4-h infusion, 0.2 um PES filter, 1-h observation; 5.1 IRR 13% pooled, 91% first infusion, onset 63 min; 5.2 ILD 2 (1.1%); 5.3 LVEF grade 2 2%, cardiac failure 1.7% incl 1 fatal; 5.4 contraception 2 months; 6.1 NSCLC n=99 serious 25%, fatal 3%, discontinuation 3%, interruptions 29%, Table 3, Table 4 (lab denominators 93-96); 8.2 lactation; 12.3 PK special populations; 14.1 n=64, Table 9 ORR 33% (22-46), DOR 7.4 (4.0-16.6), DOR>=6 mo 43%; Table 10 partners",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-45",
+   "file": "evidence.md",
+   "section": "Commercial tests",
+   "source_line": 45,
+   "text": "| RNA-based NGS (targeted panel including NRG1, or whole-transcriptome) at diagnosis of advanced NSCLC, or after a driver-negative DNA panel | Is there a functional NRG1 fusion? | Memorial Sloan Kettering (MSK): of 32 NRG1 fusion cases tested sequentially by DNA and RNA NGS, 29 (91%) were detected by RNA but not DNA (selected institutional series, not an assay sensitivity estimate). eNRGy: 86% of fusions were identified by RNA NGS; label NSCLC set 84% (54/64) by RNA-based NGS (that may include DNA) and 14% (9/64) by DNA NGS [^1][^8][^28] | RNA testing is the preferred route to find NRG1 fusions. A targeted RNA panel detects NRG1 only if NRG1 or the partner is on the panel; whole-transcriptome sequencing avoids this at higher cost and turnaround [^28] |",
+   "source_ids": [
+    "s1",
+    "s8",
+    "s28"
+   ],
+   "location": "[1] USPI boxed warning; 1.1-1.3; 2.1 (no FDA-approved test); 2.2 LVEF; 2.3 750 mg q2w; 2.4 Table 1 premedication; 2.5 Table 2 holds; 2.7 4-h infusion, 0.2 um PES filter, 1-h observation; 5.1 IRR 13% pooled, 91% first infusion, onset 63 min; 5.2 ILD 2 (1.1%); 5.3 LVEF grade 2 2%, cardiac failure 1.7% incl 1 fatal; 5.4 contraception 2 months; 6.1 NSCLC n=99 serious 25%, fatal 3%, discontinuation 3%, interruptions 29%, Table 3, Table 4 (lab denominators 93-96); 8.2 lactation; 12.3 PK special populations; 14.1 n=64, Table 9 ORR 33% (22-46), DOR 7.4 (4.0-16.6), DOR>=6 mo 43%; Table 10 partners || [8] Abstract; Methods (eligibility, primary efficacy set definition, 4-h first infusion then 2 h, q8w imaging, continuation beyond progression); Results (204 treated 25 Sep 2019-31 Jan 2024; 43 excluded; NSCLC 94, 82 pretreated, platinum 76%, IO 56%, afatinib 9%; CD74 56%, SLC3A2 23%; 10/204 co-drivers; previously treated NSCLC ORR 28% (19-39) n=81; NSCLC PFS 6.8 (5.3-7.5); TTR 1.8 mo); Table 1 (CNS mets 14 (9%); footnote 14 IMA); Table 2 (NSCLC inv 27/93 29% (20-39), DOR 12.7; BICR 29/94 31% (22-41), DOR 13.4); Table 3 (grade 3-4 35%, TR 7%); Safety (1 TR discontinuation grade 2 pneumonitis); Discussion (registry figures, RNA superiority) || [28] Results paragraph 1 (48 pathogenic, 15 VUS; 29/32 co-tested RNA not DNA; 34 RNA, 11 DNA, 3 both); Discussion detection paragraph (introns too large for tissue or plasma DNA panels; 14 DNA-detected via partner tiling; WTS vs targeted panels; RNA for VUS)",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-46",
+   "file": "evidence.md",
+   "section": "Commercial tests",
+   "source_line": 46,
+   "text": "| DNA-based NGS panel | Can a DNA panel exclude NRG1? | NRG1 introns are too large to tile on tissue or plasma DNA panels; DNA detection occurs mainly when the partner (for example CD74) is baited. Of 14 DNA-detected MSK fusions, all relied on partner tiling [^28]. Breakpoints spread across four NRG1 introns spanning 1.4 Mb in a 4,397-sample RNA series [^32]. Foundation Medicine parallel testing: 2 of 3 NRG1-positive NSCLC detected on RNA only (n=3; 0.2% of 1,305 NSCLC) [^29] | A negative DNA panel does not exclude an NRG1 fusion. RNA NGS after a driver-negative DNA result is supported by the MSK series, in which RNA found a previously undetected alteration in 14% (36/254) of DNA driver-negative adenocarcinomas [^28][^29][^30][^32] |",
+   "source_ids": [
+    "s28",
+    "s29",
+    "s30",
+    "s32"
+   ],
+   "location": "[28] Results paragraph 1 (48 pathogenic, 15 VUS; 29/32 co-tested RNA not DNA; 34 RNA, 11 DNA, 3 both); Discussion detection paragraph (introns too large for tissue or plasma DNA panels; 14 DNA-detected via partner tiling; WTS vs targeted panels; RNA for VUS) || [29] Abstract; Results paragraphs on solid tumors and ITT (NRG1 3/1,305 NSCLC); Figure 1-2 legends (CD74/SDC4 partner baiting); Methods (F1RNA is an LDT) || [30] Abstract Results: 36/254 (14%) previously undetected alterations by RNAseq in DNA driver-negative cases || [32] Abstract: 4,397 samples; breakpoints across four NRG1 introns spanning 1.4 Mb",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-47",
+   "file": "evidence.md",
+   "section": "Commercial tests",
+   "source_line": 47,
+   "text": "| RNA NGS for an NRG1 structural variant of unknown significance on DNA | Is the DNA rearrangement transcribed into a pathogenic fusion? | MSK identified 15 NRG1 structural variants of unknown significance besides 48 pathogenic fusions [^28] | Confirm functionality (in-frame, EGF-like domain retained) before treating; eNRGy required predicted functionality for its primary efficacy set [^8][^28] |",
+   "source_ids": [
+    "s8",
+    "s28"
+   ],
+   "location": "[8] Abstract; Methods (eligibility, primary efficacy set definition, 4-h first infusion then 2 h, q8w imaging, continuation beyond progression); Results (204 treated 25 Sep 2019-31 Jan 2024; 43 excluded; NSCLC 94, 82 pretreated, platinum 76%, IO 56%, afatinib 9%; CD74 56%, SLC3A2 23%; 10/204 co-drivers; previously treated NSCLC ORR 28% (19-39) n=81; NSCLC PFS 6.8 (5.3-7.5); TTR 1.8 mo); Table 1 (CNS mets 14 (9%); footnote 14 IMA); Table 2 (NSCLC inv 27/93 29% (20-39), DOR 12.7; BICR 29/94 31% (22-41), DOR 13.4); Table 3 (grade 3-4 35%, TR 7%); Safety (1 TR discontinuation grade 2 pneumonitis); Discussion (registry figures, RNA superiority) || [28] Results paragraph 1 (48 pathogenic, 15 VUS; 29/32 co-tested RNA not DNA; 34 RNA, 11 DNA, 3 both); Discussion detection paragraph (introns too large for tissue or plasma DNA panels; 14 DNA-detected via partner tiling; WTS vs targeted panels; RNA for VUS)",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-48",
+   "file": "evidence.md",
+   "section": "Commercial tests",
+   "source_line": 48,
+   "text": "| Plasma cfDNA NGS | Fusion detection when tissue is limited | Schram and colleagues state plasma DNA panels share the intron-tiling limitation [^28]. In a Chinese DNA series, 16 patients with both tissue and plasma had concordant fusion partners (16/16), but this measures agreement among detected cases, not sensitivity [^33] | Plasma can rule in a fusion; a negative plasma result does not exclude one. Obtain tissue RNA testing [^28][^33] |",
+   "source_ids": [
+    "s28",
+    "s33"
+   ],
+   "location": "[28] Results paragraph 1 (48 pathogenic, 15 VUS; 29/32 co-tested RNA not DNA; 34 RNA, 11 DNA, 3 both); Discussion detection paragraph (introns too large for tissue or plasma DNA panels; 14 DNA-detected via partner tiling; WTS vs targeted panels; RNA for VUS) || [33] Results: 79/50,634 (0.16%) by DNA; tissue-plasma partner concordance 16/16; uncommon fusions EGFR 45%",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-49",
+   "file": "evidence.md",
+   "section": "Commercial tests",
+   "source_line": 49,
+   "text": "| Break-apart FISH or pErbB3 IHC | Screening | Italian IMA series used FISH and proposed pErbB3 IHC as a pre-screen [^27] | Neither identifies the partner or reading frame; not used to select patients for eNRGy, which required NGS [^8][^27] |",
+   "source_ids": [
+    "s8",
+    "s27"
+   ],
+   "location": "[8] Abstract; Methods (eligibility, primary efficacy set definition, 4-h first infusion then 2 h, q8w imaging, continuation beyond progression); Results (204 treated 25 Sep 2019-31 Jan 2024; 43 excluded; NSCLC 94, 82 pretreated, platinum 76%, IO 56%, afatinib 9%; CD74 56%, SLC3A2 23%; 10/204 co-drivers; previously treated NSCLC ORR 28% (19-39) n=81; NSCLC PFS 6.8 (5.3-7.5); TTR 1.8 mo); Table 1 (CNS mets 14 (9%); footnote 14 IMA); Table 2 (NSCLC inv 27/93 29% (20-39), DOR 12.7; BICR 29/94 31% (22-41), DOR 13.4); Table 3 (grade 3-4 35%, TR 7%); Safety (1 TR discontinuation grade 2 pneumonitis); Discussion (registry figures, RNA superiority) || [27] Abstract: 51 IMA, 34 non-IMA; NRG1 rearrangement 31% IMA, 3% non-IMA; pErbB3 pre-screen",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-50",
+   "file": "evidence.md",
+   "section": "Commercial tests",
+   "source_line": 50,
+   "text": "| FDA companion diagnostic | Label-required test | No FDA-approved test for NRG1 fusions (label 2.1); no NRG1 row on the FDA CDx list (content current 3 Nov 2026) [^1][^7] | A CLIA-certified NGS result is the basis for selection, as in eNRGy [^1][^8][^10] |",
+   "source_ids": [
+    "s1",
+    "s7",
+    "s8",
+    "s10"
+   ],
+   "location": "[1] USPI boxed warning; 1.1-1.3; 2.1 (no FDA-approved test); 2.2 LVEF; 2.3 750 mg q2w; 2.4 Table 1 premedication; 2.5 Table 2 holds; 2.7 4-h infusion, 0.2 um PES filter, 1-h observation; 5.1 IRR 13% pooled, 91% first infusion, onset 63 min; 5.2 ILD 2 (1.1%); 5.3 LVEF grade 2 2%, cardiac failure 1.7% incl 1 fatal; 5.4 contraception 2 months; 6.1 NSCLC n=99 serious 25%, fatal 3%, discontinuation 3%, interruptions 29%, Table 3, Table 4 (lab denominators 93-96); 8.2 lactation; 12.3 PK special populations; 14.1 n=64, Table 9 ORR 33% (22-46), DOR 7.4 (4.0-16.6), DOR>=6 mo 43%; Table 10 partners || [7] Full list searched for NRG1, neuregulin, zenocutuzumab: none (afatinib rows are EGFR only) || [8] Abstract; Methods (eligibility, primary efficacy set definition, 4-h first infusion then 2 h, q8w imaging, continuation beyond progression); Results (204 treated 25 Sep 2019-31 Jan 2024; 43 excluded; NSCLC 94, 82 pretreated, platinum 76%, IO 56%, afatinib 9%; CD74 56%, SLC3A2 23%; 10/204 co-drivers; previously treated NSCLC ORR 28% (19-39) n=81; NSCLC PFS 6.8 (5.3-7.5); TTR 1.8 mo); Table 1 (CNS mets 14 (9%); footnote 14 IMA); Table 2 (NSCLC inv 27/93 29% (20-39), DOR 12.7; BICR 29/94 31% (22-41), DOR 13.4); Table 3 (grade 3-4 35%, TR 7%); Safety (1 TR discontinuation grade 2 pneumonitis); Discussion (registry figures, RNA superiority) || [10] statusModule (ACTIVE_NOT_RECRUITING; primary completion 2026-12-31 estimated; last update 2025-04-29); eligibilityModule (ECOG 0-2; symptomatic/unstable brain mets and leptomeningeal excluded; LVEF<50% excluded)",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-51",
+   "file": "evidence.md",
+   "section": "Commercial tests",
+   "source_line": 51,
+   "text": "| PD-L1 IHC | Immunotherapy expectation | PD-L1 expressed in 28% of registry tumors; single-agent immunotherapy ORR 20% in the registry abstract [^11] | PD-L1 positivity does not establish immunotherapy benefit in this subset; see Treatment selection [^11] |",
+   "source_ids": [
+    "s11"
+   ],
+   "location": "[11] Abstract Methods and Results: 110 patients, 57% never smokers, 57% mucinous, 43% nonmucinous, 6% nonadenocarcinoma, 71% nonmetastatic, RNA 74%, ORR/PFS by regimen, PD-L1 28%, TMB 0.9; full text access-limited",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-55",
+   "file": "evidence.md",
+   "section": "Treatment selection and sequencing",
+   "source_line": 55,
+   "text": "No randomized trial has been done in NRG1 fusion-positive NSCLC. All zenocutuzumab, afatinib and seribantumab results below are non-randomized (single-arm trials, a registry, retrospective series or case series), use different assessors and analysis sets, and cannot be ranked. [^1][^8][^11][^17]",
+   "source_ids": [
+    "s1",
+    "s8",
+    "s11",
+    "s17"
+   ],
+   "location": "[1] USPI boxed warning; 1.1-1.3; 2.1 (no FDA-approved test); 2.2 LVEF; 2.3 750 mg q2w; 2.4 Table 1 premedication; 2.5 Table 2 holds; 2.7 4-h infusion, 0.2 um PES filter, 1-h observation; 5.1 IRR 13% pooled, 91% first infusion, onset 63 min; 5.2 ILD 2 (1.1%); 5.3 LVEF grade 2 2%, cardiac failure 1.7% incl 1 fatal; 5.4 contraception 2 months; 6.1 NSCLC n=99 serious 25%, fatal 3%, discontinuation 3%, interruptions 29%, Table 3, Table 4 (lab denominators 93-96); 8.2 lactation; 12.3 PK special populations; 14.1 n=64, Table 9 ORR 33% (22-46), DOR 7.4 (4.0-16.6), DOR>=6 mo 43%; Table 10 partners || [8] Abstract; Methods (eligibility, primary efficacy set definition, 4-h first infusion then 2 h, q8w imaging, continuation beyond progression); Results (204 treated 25 Sep 2019-31 Jan 2024; 43 excluded; NSCLC 94, 82 pretreated, platinum 76%, IO 56%, afatinib 9%; CD74 56%, SLC3A2 23%; 10/204 co-drivers; previously treated NSCLC ORR 28% (19-39) n=81; NSCLC PFS 6.8 (5.3-7.5); TTR 1.8 mo); Table 1 (CNS mets 14 (9%); footnote 14 IMA); Table 2 (NSCLC inv 27/93 29% (20-39), DOR 12.7; BICR 29/94 31% (22-41), DOR 13.4); Table 3 (grade 3-4 35%, TR 7%); Safety (1 TR discontinuation grade 2 pneumonitis); Discussion (registry figures, RNA superiority) || [11] Abstract Methods and Results: 110 patients, 57% never smokers, 57% mucinous, 43% nonmucinous, 6% nonadenocarcinoma, 71% nonmetastatic, RNA 74%, ORR/PFS by regimen, PD-L1 28%, TMB 0.9; full text access-limited || [17] Abstract; Methods (cohorts, primary efficacy set, central confirmation); Results (54 enrolled, 29 primary efficacy, 22 NSCLC, 100% prior platinum, 59% ICI; NSCLC ORR 36% (17.2-59.3), 2 CR; DOR 8.1 (2.9-17.0); NSCLC PFS 4.9; follow-up 18.6 mo; cohort 2 PDAC response after zeno); Fig 1 legend (7 excluded); safety (TR diarrhea 39%). Not used: NSCLC DCR 77% with CI 28-72 (internally inconsistent in source)",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-59",
+   "file": "evidence.md",
+   "section": "Treatment selection and sequencing",
+   "source_line": 59,
+   "text": "| Fusion known before any systemic therapy | Zenocutuzumab is not FDA-labeled first line (label requires progression on or after prior systemic therapy). Histology-appropriate platinum-based therapy or a clinical trial; off-label first-line zenocutuzumab is a handbook-author suggestion to discuss, not a label or guideline statement [^1][^8] | eNRGy allowed patients not suited to standard therapy; 12 of 94 NSCLC (13%) had no prior systemic therapy; no outcomes for these 12 untreated NSCLC patients are reported in the NEJM main text (supplement access-limited). Registry abstract: platinum-doublet ORR 13% (progression-free survival [PFS] 5.8 months), chemoimmunotherapy ORR 0% (PFS 3.3 months); denominators not in the abstract [^8][^11] |",
+   "source_ids": [
+    "s1",
+    "s8",
+    "s11"
+   ],
+   "location": "[1] USPI boxed warning; 1.1-1.3; 2.1 (no FDA-approved test); 2.2 LVEF; 2.3 750 mg q2w; 2.4 Table 1 premedication; 2.5 Table 2 holds; 2.7 4-h infusion, 0.2 um PES filter, 1-h observation; 5.1 IRR 13% pooled, 91% first infusion, onset 63 min; 5.2 ILD 2 (1.1%); 5.3 LVEF grade 2 2%, cardiac failure 1.7% incl 1 fatal; 5.4 contraception 2 months; 6.1 NSCLC n=99 serious 25%, fatal 3%, discontinuation 3%, interruptions 29%, Table 3, Table 4 (lab denominators 93-96); 8.2 lactation; 12.3 PK special populations; 14.1 n=64, Table 9 ORR 33% (22-46), DOR 7.4 (4.0-16.6), DOR>=6 mo 43%; Table 10 partners || [8] Abstract; Methods (eligibility, primary efficacy set definition, 4-h first infusion then 2 h, q8w imaging, continuation beyond progression); Results (204 treated 25 Sep 2019-31 Jan 2024; 43 excluded; NSCLC 94, 82 pretreated, platinum 76%, IO 56%, afatinib 9%; CD74 56%, SLC3A2 23%; 10/204 co-drivers; previously treated NSCLC ORR 28% (19-39) n=81; NSCLC PFS 6.8 (5.3-7.5); TTR 1.8 mo); Table 1 (CNS mets 14 (9%); footnote 14 IMA); Table 2 (NSCLC inv 27/93 29% (20-39), DOR 12.7; BICR 29/94 31% (22-41), DOR 13.4); Table 3 (grade 3-4 35%, TR 7%); Safety (1 TR discontinuation grade 2 pneumonitis); Discussion (registry figures, RNA superiority) || [11] Abstract Methods and Results: 110 patients, 57% never smokers, 57% mucinous, 43% nonmucinous, 6% nonadenocarcinoma, 71% nonmetastatic, RNA 74%, ORR/PFS by regimen, PD-L1 28%, TMB 0.9; full text access-limited",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-60",
+   "file": "evidence.md",
+   "section": "Treatment selection and sequencing",
+   "source_line": 60,
+   "text": "| Progression on or after platinum with or without immunotherapy | Zenocutuzumab 750 mg IV every 2 weeks (labeled, accelerated approval) [^1] | Label: blinded independent central review (BICR) ORR 33% (95% CI 22 to 46), median DOR 7.4 months (4.0 to 16.6), n=64; 95% prior platinum, 64% prior anti-PD-(L)1. NEJM investigator ORR 28% (19 to 39) in 81 previously treated NSCLC with measurable disease [^1][^8] |",
+   "source_ids": [
+    "s1",
+    "s8"
+   ],
+   "location": "[1] USPI boxed warning; 1.1-1.3; 2.1 (no FDA-approved test); 2.2 LVEF; 2.3 750 mg q2w; 2.4 Table 1 premedication; 2.5 Table 2 holds; 2.7 4-h infusion, 0.2 um PES filter, 1-h observation; 5.1 IRR 13% pooled, 91% first infusion, onset 63 min; 5.2 ILD 2 (1.1%); 5.3 LVEF grade 2 2%, cardiac failure 1.7% incl 1 fatal; 5.4 contraception 2 months; 6.1 NSCLC n=99 serious 25%, fatal 3%, discontinuation 3%, interruptions 29%, Table 3, Table 4 (lab denominators 93-96); 8.2 lactation; 12.3 PK special populations; 14.1 n=64, Table 9 ORR 33% (22-46), DOR 7.4 (4.0-16.6), DOR>=6 mo 43%; Table 10 partners || [8] Abstract; Methods (eligibility, primary efficacy set definition, 4-h first infusion then 2 h, q8w imaging, continuation beyond progression); Results (204 treated 25 Sep 2019-31 Jan 2024; 43 excluded; NSCLC 94, 82 pretreated, platinum 76%, IO 56%, afatinib 9%; CD74 56%, SLC3A2 23%; 10/204 co-drivers; previously treated NSCLC ORR 28% (19-39) n=81; NSCLC PFS 6.8 (5.3-7.5); TTR 1.8 mo); Table 1 (CNS mets 14 (9%); footnote 14 IMA); Table 2 (NSCLC inv 27/93 29% (20-39), DOR 12.7; BICR 29/94 31% (22-41), DOR 13.4); Table 3 (grade 3-4 35%, TR 7%); Safety (1 TR discontinuation grade 2 pneumonitis); Discussion (registry figures, RNA superiority)",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-61",
+   "file": "evidence.md",
+   "section": "Treatment selection and sequencing",
+   "source_line": 61,
+   "text": "| Stopped prior therapy for intolerance without progression | Label wording is \"disease progression on or after prior systemic therapy\"; use after intolerance alone is outside the literal label wording [^1] | eNRGy enrolled patients who had received standard therapy or were not candidates for it; outcomes after intolerance are not reported separately [^8][^10] |",
+   "source_ids": [
+    "s1",
+    "s8",
+    "s10"
+   ],
+   "location": "[1] USPI boxed warning; 1.1-1.3; 2.1 (no FDA-approved test); 2.2 LVEF; 2.3 750 mg q2w; 2.4 Table 1 premedication; 2.5 Table 2 holds; 2.7 4-h infusion, 0.2 um PES filter, 1-h observation; 5.1 IRR 13% pooled, 91% first infusion, onset 63 min; 5.2 ILD 2 (1.1%); 5.3 LVEF grade 2 2%, cardiac failure 1.7% incl 1 fatal; 5.4 contraception 2 months; 6.1 NSCLC n=99 serious 25%, fatal 3%, discontinuation 3%, interruptions 29%, Table 3, Table 4 (lab denominators 93-96); 8.2 lactation; 12.3 PK special populations; 14.1 n=64, Table 9 ORR 33% (22-46), DOR 7.4 (4.0-16.6), DOR>=6 mo 43%; Table 10 partners || [8] Abstract; Methods (eligibility, primary efficacy set definition, 4-h first infusion then 2 h, q8w imaging, continuation beyond progression); Results (204 treated 25 Sep 2019-31 Jan 2024; 43 excluded; NSCLC 94, 82 pretreated, platinum 76%, IO 56%, afatinib 9%; CD74 56%, SLC3A2 23%; 10/204 co-drivers; previously treated NSCLC ORR 28% (19-39) n=81; NSCLC PFS 6.8 (5.3-7.5); TTR 1.8 mo); Table 1 (CNS mets 14 (9%); footnote 14 IMA); Table 2 (NSCLC inv 27/93 29% (20-39), DOR 12.7; BICR 29/94 31% (22-41), DOR 13.4); Table 3 (grade 3-4 35%, TR 7%); Safety (1 TR discontinuation grade 2 pneumonitis); Discussion (registry figures, RNA superiority) || [10] statusModule (ACTIVE_NOT_RECRUITING; primary completion 2026-12-31 estimated; last update 2025-04-29); eligibilityModule (ECOG 0-2; symptomatic/unstable brain mets and leptomeningeal excluded; LVEF<50% excluded)",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-62",
+   "file": "evidence.md",
+   "section": "Treatment selection and sequencing",
+   "source_line": 62,
+   "text": "| Prior afatinib or other HER-directed TKI | Zenocutuzumab remains an option [^1][^8] | eNRGy allowed prior HER-family antibodies or TKIs; 9% of NSCLC had prior afatinib. Prior anti-HER3 antibody excluded patients from the primary efficacy set. Results after afatinib are not reported in the main text [^8] |",
+   "source_ids": [
+    "s1",
+    "s8"
+   ],
+   "location": "[1] USPI boxed warning; 1.1-1.3; 2.1 (no FDA-approved test); 2.2 LVEF; 2.3 750 mg q2w; 2.4 Table 1 premedication; 2.5 Table 2 holds; 2.7 4-h infusion, 0.2 um PES filter, 1-h observation; 5.1 IRR 13% pooled, 91% first infusion, onset 63 min; 5.2 ILD 2 (1.1%); 5.3 LVEF grade 2 2%, cardiac failure 1.7% incl 1 fatal; 5.4 contraception 2 months; 6.1 NSCLC n=99 serious 25%, fatal 3%, discontinuation 3%, interruptions 29%, Table 3, Table 4 (lab denominators 93-96); 8.2 lactation; 12.3 PK special populations; 14.1 n=64, Table 9 ORR 33% (22-46), DOR 7.4 (4.0-16.6), DOR>=6 mo 43%; Table 10 partners || [8] Abstract; Methods (eligibility, primary efficacy set definition, 4-h first infusion then 2 h, q8w imaging, continuation beyond progression); Results (204 treated 25 Sep 2019-31 Jan 2024; 43 excluded; NSCLC 94, 82 pretreated, platinum 76%, IO 56%, afatinib 9%; CD74 56%, SLC3A2 23%; 10/204 co-drivers; previously treated NSCLC ORR 28% (19-39) n=81; NSCLC PFS 6.8 (5.3-7.5); TTR 1.8 mo); Table 1 (CNS mets 14 (9%); footnote 14 IMA); Table 2 (NSCLC inv 27/93 29% (20-39), DOR 12.7; BICR 29/94 31% (22-41), DOR 13.4); Table 3 (grade 3-4 35%, TR 7%); Safety (1 TR discontinuation grade 2 pneumonitis); Discussion (registry figures, RNA superiority)",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-63",
+   "file": "evidence.md",
+   "section": "Treatment selection and sequencing",
+   "source_line": 63,
+   "text": "| Progression on zenocutuzumab | Clinical trial; histology-appropriate chemotherapy not yet used (registry post-platinum taxane ORR 14%, PFS 4.0 months); afatinib off-label [^11][^16][^19][^20][^21] | No prospective data after zenocutuzumab in NSCLC. CRESTONE cohort 2 (prior ErbB-directed therapy) had one response, in pancreatic cancer after prior zenocutuzumab. The eNRGy design strongly preferred a biopsy after prior afatinib or other HER-targeting agents to assess resistance mechanisms. Eligibility caution: NCT06383884 (patritumab deruxtecan) excludes any prior anti-HER3 antibody, prior single-agent topoisomerase I inhibitor or topoisomerase-I-payload ADC, and active brain metastases; whether prior zenocutuzumab counts as a prior anti-HER3 antibody is not stated, so confirm with the site. NCT05919537 (HMBD-001) excludes prior HMBD-001, pertuzumab or any HER3-targeting agent including pan-HER TKIs, and is not recruiting [^9][^17][^19][^20] |",
+   "source_ids": [
+    "s9",
+    "s11",
+    "s16",
+    "s17",
+    "s19",
+    "s20",
+    "s21"
+   ],
+   "location": "[9] Patients/eligibility paragraph; Table 1 inclusion/exclusion with footnotes (dagger: post-afatinib biopsy preferred; section: asymptomatic brain mets stable >=1 month, steroids stable >=1 month); treatment paragraph; sample-size paragraph (NSCLC limited to 100; >=100 NSCLC post platinum) || [11] Abstract Methods and Results: 110 patients, 57% never smokers, 57% mucinous, 43% nonmucinous, 6% nonadenocarcinoma, 71% nonmetastatic, RNA 74%, ORR/PFS by regimen, PD-L1 28%, TMB 0.9; full text access-limited || [16] SPL v20 (effective 2025-11-13): 1.1, 1.2, 2.2 (40 mg daily); full text searched for NRG1: none || [17] Abstract; Methods (cohorts, primary efficacy set, central confirmation); Results (54 enrolled, 29 primary efficacy, 22 NSCLC, 100% prior platinum, 59% ICI; NSCLC ORR 36% (17.2-59.3), 2 CR; DOR 8.1 (2.9-17.0); NSCLC PFS 4.9; follow-up 18.6 mo; cohort 2 PDAC response after zeno); Fig 1 legend (7 excluded); safety (TR diarrhea 39%). Not used: NSCLC DCR 77% with CI 28-72 (internally inconsistent in source) || [19] statusModule RECRUITING; PCD 2027-04-30 estimated; primary outcome ORR; eligibility (prior anti-HER3 excluded) || [20] statusModule ACTIVE_NOT_RECRUITING; eligibility (prior pan-HER TKI excluded) || [21] statusModule RECRUITING; part A eligibility includes NRG1 fusion",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-64",
+   "file": "evidence.md",
+   "section": "Treatment selection and sequencing",
+   "source_line": 64,
+   "text": "| Stable, asymptomatic brain metastases | Zenocutuzumab can be considered; the trial allowed lesions stable for at least 1 month (steroids, if any, stable for at least 1 month) [^9][^10] | No intracranial ORR found in the NEJM main text, NEJM tables or label. 14 of 161 (9%) eNRGy efficacy patients had CNS metastases, across all tumor types (NSCLC count not in the main text). Author suggestion: treat symptomatic or progressing brain metastases locally before or alongside systemic therapy [^1][^8][^9] |",
+   "source_ids": [
+    "s1",
+    "s8",
+    "s9",
+    "s10"
+   ],
+   "location": "[1] USPI boxed warning; 1.1-1.3; 2.1 (no FDA-approved test); 2.2 LVEF; 2.3 750 mg q2w; 2.4 Table 1 premedication; 2.5 Table 2 holds; 2.7 4-h infusion, 0.2 um PES filter, 1-h observation; 5.1 IRR 13% pooled, 91% first infusion, onset 63 min; 5.2 ILD 2 (1.1%); 5.3 LVEF grade 2 2%, cardiac failure 1.7% incl 1 fatal; 5.4 contraception 2 months; 6.1 NSCLC n=99 serious 25%, fatal 3%, discontinuation 3%, interruptions 29%, Table 3, Table 4 (lab denominators 93-96); 8.2 lactation; 12.3 PK special populations; 14.1 n=64, Table 9 ORR 33% (22-46), DOR 7.4 (4.0-16.6), DOR>=6 mo 43%; Table 10 partners || [8] Abstract; Methods (eligibility, primary efficacy set definition, 4-h first infusion then 2 h, q8w imaging, continuation beyond progression); Results (204 treated 25 Sep 2019-31 Jan 2024; 43 excluded; NSCLC 94, 82 pretreated, platinum 76%, IO 56%, afatinib 9%; CD74 56%, SLC3A2 23%; 10/204 co-drivers; previously treated NSCLC ORR 28% (19-39) n=81; NSCLC PFS 6.8 (5.3-7.5); TTR 1.8 mo); Table 1 (CNS mets 14 (9%); footnote 14 IMA); Table 2 (NSCLC inv 27/93 29% (20-39), DOR 12.7; BICR 29/94 31% (22-41), DOR 13.4); Table 3 (grade 3-4 35%, TR 7%); Safety (1 TR discontinuation grade 2 pneumonitis); Discussion (registry figures, RNA superiority) || [9] Patients/eligibility paragraph; Table 1 inclusion/exclusion with footnotes (dagger: post-afatinib biopsy preferred; section: asymptomatic brain mets stable >=1 month, steroids stable >=1 month); treatment paragraph; sample-size paragraph (NSCLC limited to 100; >=100 NSCLC post platinum) || [10] statusModule (ACTIVE_NOT_RECRUITING; primary completion 2026-12-31 estimated; last update 2025-04-29); eligibilityModule (ECOG 0-2; symptomatic/unstable brain mets and leptomeningeal excluded; LVEF<50% excluded)",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-65",
+   "file": "evidence.md",
+   "section": "Treatment selection and sequencing",
+   "source_line": 65,
+   "text": "| Symptomatic or unstable brain metastases, or leptomeningeal disease | Local therapy first; zenocutuzumab has no data here (excluded from eNRGy) [^9][^10] | Outside trial evidence [^9][^10] |",
+   "source_ids": [
+    "s9",
+    "s10"
+   ],
+   "location": "[9] Patients/eligibility paragraph; Table 1 inclusion/exclusion with footnotes (dagger: post-afatinib biopsy preferred; section: asymptomatic brain mets stable >=1 month, steroids stable >=1 month); treatment paragraph; sample-size paragraph (NSCLC limited to 100; >=100 NSCLC post platinum) || [10] statusModule (ACTIVE_NOT_RECRUITING; primary completion 2026-12-31 estimated; last update 2025-04-29); eligibilityModule (ECOG 0-2; symptomatic/unstable brain mets and leptomeningeal excluded; LVEF<50% excluded)",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-66",
+   "file": "evidence.md",
+   "section": "Treatment selection and sequencing",
+   "source_line": 66,
+   "text": "| NRG1 fusion with another known driver | Treat the established driver per its pathway; NRG1 role uncertain [^8][^33] | eNRGy excluded concomitant drivers from its primary efficacy set (10 of 204 treated). Singleton-partner fusions in a Chinese DNA series co-occurred with EGFR mutations in 45% [^8][^33] |",
+   "source_ids": [
+    "s8",
+    "s33"
+   ],
+   "location": "[8] Abstract; Methods (eligibility, primary efficacy set definition, 4-h first infusion then 2 h, q8w imaging, continuation beyond progression); Results (204 treated 25 Sep 2019-31 Jan 2024; 43 excluded; NSCLC 94, 82 pretreated, platinum 76%, IO 56%, afatinib 9%; CD74 56%, SLC3A2 23%; 10/204 co-drivers; previously treated NSCLC ORR 28% (19-39) n=81; NSCLC PFS 6.8 (5.3-7.5); TTR 1.8 mo); Table 1 (CNS mets 14 (9%); footnote 14 IMA); Table 2 (NSCLC inv 27/93 29% (20-39), DOR 12.7; BICR 29/94 31% (22-41), DOR 13.4); Table 3 (grade 3-4 35%, TR 7%); Safety (1 TR discontinuation grade 2 pneumonitis); Discussion (registry figures, RNA superiority) || [33] Results: 79/50,634 (0.16%) by DNA; tissue-plasma partner concordance 16/16; uncommon fusions EGFR 45%",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-68",
+   "file": "evidence.md",
+   "section": "Treatment selection and sequencing",
+   "source_line": 68,
+   "text": "- Afatinib, other pan-HER agents and seribantumab are not FDA-labeled for NRG1 fusions. Afatinib's label covers EGFR-mutant NSCLC and metastatic squamous NSCLC after platinum; use for an NRG1 fusion is off-label, although a squamous NRG1-positive tumor after platinum falls within the histology-based indication. [^16][^17]",
+   "source_ids": [
+    "s16",
+    "s17"
+   ],
+   "location": "[16] SPL v20 (effective 2025-11-13): 1.1, 1.2, 2.2 (40 mg daily); full text searched for NRG1: none || [17] Abstract; Methods (cohorts, primary efficacy set, central confirmation); Results (54 enrolled, 29 primary efficacy, 22 NSCLC, 100% prior platinum, 59% ICI; NSCLC ORR 36% (17.2-59.3), 2 CR; DOR 8.1 (2.9-17.0); NSCLC PFS 4.9; follow-up 18.6 mo; cohort 2 PDAC response after zeno); Fig 1 legend (7 excluded); safety (TR diarrhea 39%). Not used: NSCLC DCR 77% with CI 28-72 (internally inconsistent in source)",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-74",
+   "file": "evidence.md",
+   "section": "Approved drugs and regimens",
+   "source_line": 74,
+   "text": "| Zenocutuzumab-zbco (Bizengri), HER2 x HER3 bispecific IgG1 | Accelerated approval 4 Dec 2024; adults with advanced unresectable or metastatic NRG1 fusion-positive NSCLC with progression on or after prior systemic therapy. Listed on the FDA ongoing accelerated approvals page (content current 11 Dec 2026); not on the verified-benefit or withdrawn lists. Confirmatory postmarketing requirement (PMR) 4727-1: at least 100 evaluable patients, responders followed at least 12 months; original projected completion 31 Aug 2026 [^1][^3][^4][^5][^6] | 750 mg IV every 2 weeks, infused over 4 hours via 0.2-micron polyethersulfone (PES) in-line filter, separate line. Premedicate before each infusion: dexamethasone 10 mg (optional after the first infusion), acetaminophen 1,000 mg, H1 antihistamine (dexchlorpheniramine 5 mg or equivalent). Observe at least 1 hour after the first infusion [^1] | Until progression or unacceptable toxicity. No dose reductions. Holds per label Table 2 (see On-treatment monitoring). Contraception for females during treatment and 2 months after; no breastfeeding during treatment and for 2 months after the last dose. Administer where resuscitation is available [^1] |",
+   "source_ids": [
+    "s1",
+    "s3",
+    "s4",
+    "s5",
+    "s6"
+   ],
+   "location": "[1] USPI boxed warning; 1.1-1.3; 2.1 (no FDA-approved test); 2.2 LVEF; 2.3 750 mg q2w; 2.4 Table 1 premedication; 2.5 Table 2 holds; 2.7 4-h infusion, 0.2 um PES filter, 1-h observation; 5.1 IRR 13% pooled, 91% first infusion, onset 63 min; 5.2 ILD 2 (1.1%); 5.3 LVEF grade 2 2%, cardiac failure 1.7% incl 1 fatal; 5.4 contraception 2 months; 6.1 NSCLC n=99 serious 25%, fatal 3%, discontinuation 3%, interruptions 29%, Table 3, Table 4 (lab denominators 93-96); 8.2 lactation; 12.3 PK special populations; 14.1 n=64, Table 9 ORR 33% (22-46), DOR 7.4 (4.0-16.6), DOR>=6 mo 43%; Table 10 partners || [3] Notice paragraphs 1-4: AA 4 Dec 2024, indications, n=64 NSCLC, ORR 33%, DOR 7.4, boxed warning, 750 mg q2w || [4] Table row Bizengri NSCLC: AA 12/4/2024; PMR 4727-1 >=100 evaluable, >=12 months follow-up from response onset; original projected completion 8/31/2026; footnote 1 || [5] Full list searched (text and HTML) for zenocutuzumab/Bizengri/NRG1: no entry || [6] Full list searched (text and HTML): no entry",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-75",
+   "file": "evidence.md",
+   "section": "Approved drugs and regimens",
+   "source_line": 75,
+   "text": "| Afatinib (Gilotrif) | Off-label for NRG1 (labeled for EGFR-mutant NSCLC and previously treated squamous NSCLC) [^16] | Label dose 40 mg orally daily; dosing in NRG1 reports included 40 mg, with one patient increased to 50 mg [^13][^16] | Registry, retrospective, case-series and small prospective basket-trial evidence only (TAPUR afatinib cohort: 4 patients, 1 NSCLC); no randomized or NSCLC-specific afatinib trial (see Landmark evidence) [^11][^12][^13][^14] |",
+   "source_ids": [
+    "s11",
+    "s12",
+    "s13",
+    "s14",
+    "s16"
+   ],
+   "location": "[11] Abstract Methods and Results: 110 patients, 57% never smokers, 57% mucinous, 43% nonmucinous, 6% nonadenocarcinoma, 71% nonmetastatic, RNA 74%, ORR/PFS by regimen, PD-L1 28%, TMB 0.9; full text access-limited || [12] Abstract Results: N=110, 72 afatinib, 70.8% second line, ECOG 2-4 69.4%, ORR 37.5% (43.8% first line), PFS 5.5, OS 7.2; non-afatinib ORR 76.3%; conclusion on imbalance || [13] Abstract: 6 cases, 5 lung; PR >18 months in 3; one PR at 40 mg then 50 mg || [14] Abstract; Methods (afatinib 40 mg daily); Case No. 1 (NSCLC CD74-NRG1, 3 prior lines); Discussion line (PR 24 weeks); no drug-related grade 3-5 || [16] SPL v20 (effective 2025-11-13): 1.1, 1.2, 2.2 (40 mg daily); full text searched for NRG1: none",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-76",
+   "file": "evidence.md",
+   "section": "Approved drugs and regimens",
+   "source_line": 76,
+   "text": "| Seribantumab, patritumab deruxtecan, HMBD-001, CGT4255 | Investigational; no DailyMed labels found [^17][^19][^20][^21] | Trial only | See Upcoming research [^18][^19][^20][^21] |",
+   "source_ids": [
+    "s17",
+    "s18",
+    "s19",
+    "s20",
+    "s21"
+   ],
+   "location": "[17] Abstract; Methods (cohorts, primary efficacy set, central confirmation); Results (54 enrolled, 29 primary efficacy, 22 NSCLC, 100% prior platinum, 59% ICI; NSCLC ORR 36% (17.2-59.3), 2 CR; DOR 8.1 (2.9-17.0); NSCLC PFS 4.9; follow-up 18.6 mo; cohort 2 PDAC response after zeno); Fig 1 legend (7 excluded); safety (TR diarrhea 39%). Not used: NSCLC DCR 77% with CI 28-72 (internally inconsistent in source) || [18] statusModule TERMINATED, primary completion 2024-02-28, enrollment 54; eligibility (brain mets, prior ERBB therapy cohort 1) || [19] statusModule RECRUITING; PCD 2027-04-30 estimated; primary outcome ORR; eligibility (prior anti-HER3 excluded) || [20] statusModule ACTIVE_NOT_RECRUITING; eligibility (prior pan-HER TKI excluded) || [21] statusModule RECRUITING; part A eligibility includes NRG1 fusion",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-78",
+   "file": "evidence.md",
+   "section": "Approved drugs and regimens",
+   "source_line": 78,
+   "text": "- Label versus publication: the label specifies a 4-hour infusion; the NEJM methods describe a 4-hour first infusion then 2-hour infusions. Follow the label. [^1][^8]",
+   "source_ids": [
+    "s1",
+    "s8"
+   ],
+   "location": "[1] USPI boxed warning; 1.1-1.3; 2.1 (no FDA-approved test); 2.2 LVEF; 2.3 750 mg q2w; 2.4 Table 1 premedication; 2.5 Table 2 holds; 2.7 4-h infusion, 0.2 um PES filter, 1-h observation; 5.1 IRR 13% pooled, 91% first infusion, onset 63 min; 5.2 ILD 2 (1.1%); 5.3 LVEF grade 2 2%, cardiac failure 1.7% incl 1 fatal; 5.4 contraception 2 months; 6.1 NSCLC n=99 serious 25%, fatal 3%, discontinuation 3%, interruptions 29%, Table 3, Table 4 (lab denominators 93-96); 8.2 lactation; 12.3 PK special populations; 14.1 n=64, Table 9 ORR 33% (22-46), DOR 7.4 (4.0-16.6), DOR>=6 mo 43%; Table 10 partners || [8] Abstract; Methods (eligibility, primary efficacy set definition, 4-h first infusion then 2 h, q8w imaging, continuation beyond progression); Results (204 treated 25 Sep 2019-31 Jan 2024; 43 excluded; NSCLC 94, 82 pretreated, platinum 76%, IO 56%, afatinib 9%; CD74 56%, SLC3A2 23%; 10/204 co-drivers; previously treated NSCLC ORR 28% (19-39) n=81; NSCLC PFS 6.8 (5.3-7.5); TTR 1.8 mo); Table 1 (CNS mets 14 (9%); footnote 14 IMA); Table 2 (NSCLC inv 27/93 29% (20-39), DOR 12.7; BICR 29/94 31% (22-41), DOR 13.4); Table 3 (grade 3-4 35%, TR 7%); Safety (1 TR discontinuation grade 2 pneumonitis); Discussion (registry figures, RNA superiority)",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-79",
+   "file": "evidence.md",
+   "section": "Approved drugs and regimens",
+   "source_line": 79,
+   "text": "- Label 14.1 notes that the identified fusion partners may not represent all potential partners; partner-specific ORR in the label set: CD74 12/37 (32%), SLC3A2 5/14 (36%), SDC4 2/7 (29%). [^1]",
+   "source_ids": [
+    "s1"
+   ],
+   "location": "[1] USPI boxed warning; 1.1-1.3; 2.1 (no FDA-approved test); 2.2 LVEF; 2.3 750 mg q2w; 2.4 Table 1 premedication; 2.5 Table 2 holds; 2.7 4-h infusion, 0.2 um PES filter, 1-h observation; 5.1 IRR 13% pooled, 91% first infusion, onset 63 min; 5.2 ILD 2 (1.1%); 5.3 LVEF grade 2 2%, cardiac failure 1.7% incl 1 fatal; 5.4 contraception 2 months; 6.1 NSCLC n=99 serious 25%, fatal 3%, discontinuation 3%, interruptions 29%, Table 3, Table 4 (lab denominators 93-96); 8.2 lactation; 12.3 PK special populations; 14.1 n=64, Table 9 ORR 33% (22-46), DOR 7.4 (4.0-16.6), DOR>=6 mo 43%; Table 10 partners",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-80",
+   "file": "evidence.md",
+   "section": "Approved drugs and regimens",
+   "source_line": 80,
+   "text": "- The May 2026 label adds a cholangiocarcinoma indication (section 1.3, without an accelerated-approval statement) to the 2024 NSCLC and pancreatic indications; the NSCLC indication wording and the 64-patient efficacy data are unchanged from the January 2025 label. [^1][^2]",
+   "source_ids": [
+    "s1",
+    "s2"
+   ],
+   "location": "[1] USPI boxed warning; 1.1-1.3; 2.1 (no FDA-approved test); 2.2 LVEF; 2.3 750 mg q2w; 2.4 Table 1 premedication; 2.5 Table 2 holds; 2.7 4-h infusion, 0.2 um PES filter, 1-h observation; 5.1 IRR 13% pooled, 91% first infusion, onset 63 min; 5.2 ILD 2 (1.1%); 5.3 LVEF grade 2 2%, cardiac failure 1.7% incl 1 fatal; 5.4 contraception 2 months; 6.1 NSCLC n=99 serious 25%, fatal 3%, discontinuation 3%, interruptions 29%, Table 3, Table 4 (lab denominators 93-96); 8.2 lactation; 12.3 PK special populations; 14.1 n=64, Table 9 ORR 33% (22-46), DOR 7.4 (4.0-16.6), DOR>=6 mo 43%; Table 10 partners || [2] Merus SPL v2 (effective 2025-01-17): 1.1 identical NSCLC accelerated-approval wording; 14.1 identical n=64 and ORR 33% (22-46), DOR 7.4",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-84",
+   "file": "evidence.md",
+   "section": "Counseling, toxicity, and monitoring",
+   "source_line": 84,
+   "text": "- Benefit (single-arm; no randomized comparator): about 1 in 3 previously treated patients had a confirmed tumor response (partial or complete; label BICR ORR 33%, n=64), median response duration 7.4 months; 43% of responders had responses lasting at least 6 months. The full NSCLC cohort (n=94, 87% pretreated) had BICR ORR 31% and median PFS 6.8 months (assessor not specified in the main text). Overall survival is not reported. [^1][^8]",
+   "source_ids": [
+    "s1",
+    "s8"
+   ],
+   "location": "[1] USPI boxed warning; 1.1-1.3; 2.1 (no FDA-approved test); 2.2 LVEF; 2.3 750 mg q2w; 2.4 Table 1 premedication; 2.5 Table 2 holds; 2.7 4-h infusion, 0.2 um PES filter, 1-h observation; 5.1 IRR 13% pooled, 91% first infusion, onset 63 min; 5.2 ILD 2 (1.1%); 5.3 LVEF grade 2 2%, cardiac failure 1.7% incl 1 fatal; 5.4 contraception 2 months; 6.1 NSCLC n=99 serious 25%, fatal 3%, discontinuation 3%, interruptions 29%, Table 3, Table 4 (lab denominators 93-96); 8.2 lactation; 12.3 PK special populations; 14.1 n=64, Table 9 ORR 33% (22-46), DOR 7.4 (4.0-16.6), DOR>=6 mo 43%; Table 10 partners || [8] Abstract; Methods (eligibility, primary efficacy set definition, 4-h first infusion then 2 h, q8w imaging, continuation beyond progression); Results (204 treated 25 Sep 2019-31 Jan 2024; 43 excluded; NSCLC 94, 82 pretreated, platinum 76%, IO 56%, afatinib 9%; CD74 56%, SLC3A2 23%; 10/204 co-drivers; previously treated NSCLC ORR 28% (19-39) n=81; NSCLC PFS 6.8 (5.3-7.5); TTR 1.8 mo); Table 1 (CNS mets 14 (9%); footnote 14 IMA); Table 2 (NSCLC inv 27/93 29% (20-39), DOR 12.7; BICR 29/94 31% (22-41), DOR 13.4); Table 3 (grade 3-4 35%, TR 7%); Safety (1 TR discontinuation grade 2 pneumonitis); Discussion (registry figures, RNA superiority)",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-85",
+   "file": "evidence.md",
+   "section": "Counseling, toxicity, and monitoring",
+   "source_line": 85,
+   "text": "- Label NSCLC safety (n=99, single-arm): serious adverse reactions 25%, fatal 3% (respiratory failure 2, cardiac failure 1), permanent discontinuation 3%, dose interruptions 29% (excluding temporary interruptions for infusion reactions). [^1]",
+   "source_ids": [
+    "s1"
+   ],
+   "location": "[1] USPI boxed warning; 1.1-1.3; 2.1 (no FDA-approved test); 2.2 LVEF; 2.3 750 mg q2w; 2.4 Table 1 premedication; 2.5 Table 2 holds; 2.7 4-h infusion, 0.2 um PES filter, 1-h observation; 5.1 IRR 13% pooled, 91% first infusion, onset 63 min; 5.2 ILD 2 (1.1%); 5.3 LVEF grade 2 2%, cardiac failure 1.7% incl 1 fatal; 5.4 contraception 2 months; 6.1 NSCLC n=99 serious 25%, fatal 3%, discontinuation 3%, interruptions 29%, Table 3, Table 4 (lab denominators 93-96); 8.2 lactation; 12.3 PK special populations; 14.1 n=64, Table 9 ORR 33% (22-46), DOR 7.4 (4.0-16.6), DOR>=6 mo 43%; Table 10 partners",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-89",
+   "file": "evidence.md",
+   "section": "Counseling, toxicity, and monitoring",
+   "source_line": 89,
+   "text": "| Diarrhea | 25% | 2% [^1] |",
+   "source_ids": [
+    "s1"
+   ],
+   "location": "[1] USPI boxed warning; 1.1-1.3; 2.1 (no FDA-approved test); 2.2 LVEF; 2.3 750 mg q2w; 2.4 Table 1 premedication; 2.5 Table 2 holds; 2.7 4-h infusion, 0.2 um PES filter, 1-h observation; 5.1 IRR 13% pooled, 91% first infusion, onset 63 min; 5.2 ILD 2 (1.1%); 5.3 LVEF grade 2 2%, cardiac failure 1.7% incl 1 fatal; 5.4 contraception 2 months; 6.1 NSCLC n=99 serious 25%, fatal 3%, discontinuation 3%, interruptions 29%, Table 3, Table 4 (lab denominators 93-96); 8.2 lactation; 12.3 PK special populations; 14.1 n=64, Table 9 ORR 33% (22-46), DOR 7.4 (4.0-16.6), DOR>=6 mo 43%; Table 10 partners",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-90",
+   "file": "evidence.md",
+   "section": "Counseling, toxicity, and monitoring",
+   "source_line": 90,
+   "text": "| Musculoskeletal pain | 23% | 1% [^1] |",
+   "source_ids": [
+    "s1"
+   ],
+   "location": "[1] USPI boxed warning; 1.1-1.3; 2.1 (no FDA-approved test); 2.2 LVEF; 2.3 750 mg q2w; 2.4 Table 1 premedication; 2.5 Table 2 holds; 2.7 4-h infusion, 0.2 um PES filter, 1-h observation; 5.1 IRR 13% pooled, 91% first infusion, onset 63 min; 5.2 ILD 2 (1.1%); 5.3 LVEF grade 2 2%, cardiac failure 1.7% incl 1 fatal; 5.4 contraception 2 months; 6.1 NSCLC n=99 serious 25%, fatal 3%, discontinuation 3%, interruptions 29%, Table 3, Table 4 (lab denominators 93-96); 8.2 lactation; 12.3 PK special populations; 14.1 n=64, Table 9 ORR 33% (22-46), DOR 7.4 (4.0-16.6), DOR>=6 mo 43%; Table 10 partners",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-91",
+   "file": "evidence.md",
+   "section": "Counseling, toxicity, and monitoring",
+   "source_line": 91,
+   "text": "| Dyspnea | 18% | 5% [^1] |",
+   "source_ids": [
+    "s1"
+   ],
+   "location": "[1] USPI boxed warning; 1.1-1.3; 2.1 (no FDA-approved test); 2.2 LVEF; 2.3 750 mg q2w; 2.4 Table 1 premedication; 2.5 Table 2 holds; 2.7 4-h infusion, 0.2 um PES filter, 1-h observation; 5.1 IRR 13% pooled, 91% first infusion, onset 63 min; 5.2 ILD 2 (1.1%); 5.3 LVEF grade 2 2%, cardiac failure 1.7% incl 1 fatal; 5.4 contraception 2 months; 6.1 NSCLC n=99 serious 25%, fatal 3%, discontinuation 3%, interruptions 29%, Table 3, Table 4 (lab denominators 93-96); 8.2 lactation; 12.3 PK special populations; 14.1 n=64, Table 9 ORR 33% (22-46), DOR 7.4 (4.0-16.6), DOR>=6 mo 43%; Table 10 partners",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-92",
+   "file": "evidence.md",
+   "section": "Counseling, toxicity, and monitoring",
+   "source_line": 92,
+   "text": "| Fatigue | 17% | 2% [^1] |",
+   "source_ids": [
+    "s1"
+   ],
+   "location": "[1] USPI boxed warning; 1.1-1.3; 2.1 (no FDA-approved test); 2.2 LVEF; 2.3 750 mg q2w; 2.4 Table 1 premedication; 2.5 Table 2 holds; 2.7 4-h infusion, 0.2 um PES filter, 1-h observation; 5.1 IRR 13% pooled, 91% first infusion, onset 63 min; 5.2 ILD 2 (1.1%); 5.3 LVEF grade 2 2%, cardiac failure 1.7% incl 1 fatal; 5.4 contraception 2 months; 6.1 NSCLC n=99 serious 25%, fatal 3%, discontinuation 3%, interruptions 29%, Table 3, Table 4 (lab denominators 93-96); 8.2 lactation; 12.3 PK special populations; 14.1 n=64, Table 9 ORR 33% (22-46), DOR 7.4 (4.0-16.6), DOR>=6 mo 43%; Table 10 partners",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-93",
+   "file": "evidence.md",
+   "section": "Counseling, toxicity, and monitoring",
+   "source_line": 93,
+   "text": "| Cough | 15% | 1% [^1] |",
+   "source_ids": [
+    "s1"
+   ],
+   "location": "[1] USPI boxed warning; 1.1-1.3; 2.1 (no FDA-approved test); 2.2 LVEF; 2.3 750 mg q2w; 2.4 Table 1 premedication; 2.5 Table 2 holds; 2.7 4-h infusion, 0.2 um PES filter, 1-h observation; 5.1 IRR 13% pooled, 91% first infusion, onset 63 min; 5.2 ILD 2 (1.1%); 5.3 LVEF grade 2 2%, cardiac failure 1.7% incl 1 fatal; 5.4 contraception 2 months; 6.1 NSCLC n=99 serious 25%, fatal 3%, discontinuation 3%, interruptions 29%, Table 3, Table 4 (lab denominators 93-96); 8.2 lactation; 12.3 PK special populations; 14.1 n=64, Table 9 ORR 33% (22-46), DOR 7.4 (4.0-16.6), DOR>=6 mo 43%; Table 10 partners",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-94",
+   "file": "evidence.md",
+   "section": "Counseling, toxicity, and monitoring",
+   "source_line": 94,
+   "text": "| Rash | 14% | 0 [^1] |",
+   "source_ids": [
+    "s1"
+   ],
+   "location": "[1] USPI boxed warning; 1.1-1.3; 2.1 (no FDA-approved test); 2.2 LVEF; 2.3 750 mg q2w; 2.4 Table 1 premedication; 2.5 Table 2 holds; 2.7 4-h infusion, 0.2 um PES filter, 1-h observation; 5.1 IRR 13% pooled, 91% first infusion, onset 63 min; 5.2 ILD 2 (1.1%); 5.3 LVEF grade 2 2%, cardiac failure 1.7% incl 1 fatal; 5.4 contraception 2 months; 6.1 NSCLC n=99 serious 25%, fatal 3%, discontinuation 3%, interruptions 29%, Table 3, Table 4 (lab denominators 93-96); 8.2 lactation; 12.3 PK special populations; 14.1 n=64, Table 9 ORR 33% (22-46), DOR 7.4 (4.0-16.6), DOR>=6 mo 43%; Table 10 partners",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-95",
+   "file": "evidence.md",
+   "section": "Counseling, toxicity, and monitoring",
+   "source_line": 95,
+   "text": "| Infusion-related reaction | 12% | 0 [^1] |",
+   "source_ids": [
+    "s1"
+   ],
+   "location": "[1] USPI boxed warning; 1.1-1.3; 2.1 (no FDA-approved test); 2.2 LVEF; 2.3 750 mg q2w; 2.4 Table 1 premedication; 2.5 Table 2 holds; 2.7 4-h infusion, 0.2 um PES filter, 1-h observation; 5.1 IRR 13% pooled, 91% first infusion, onset 63 min; 5.2 ILD 2 (1.1%); 5.3 LVEF grade 2 2%, cardiac failure 1.7% incl 1 fatal; 5.4 contraception 2 months; 6.1 NSCLC n=99 serious 25%, fatal 3%, discontinuation 3%, interruptions 29%, Table 3, Table 4 (lab denominators 93-96); 8.2 lactation; 12.3 PK special populations; 14.1 n=64, Table 9 ORR 33% (22-46), DOR 7.4 (4.0-16.6), DOR>=6 mo 43%; Table 10 partners",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-96",
+   "file": "evidence.md",
+   "section": "Counseling, toxicity, and monitoring",
+   "source_line": 96,
+   "text": "| Edema | 11% | 0 [^1] |",
+   "source_ids": [
+    "s1"
+   ],
+   "location": "[1] USPI boxed warning; 1.1-1.3; 2.1 (no FDA-approved test); 2.2 LVEF; 2.3 750 mg q2w; 2.4 Table 1 premedication; 2.5 Table 2 holds; 2.7 4-h infusion, 0.2 um PES filter, 1-h observation; 5.1 IRR 13% pooled, 91% first infusion, onset 63 min; 5.2 ILD 2 (1.1%); 5.3 LVEF grade 2 2%, cardiac failure 1.7% incl 1 fatal; 5.4 contraception 2 months; 6.1 NSCLC n=99 serious 25%, fatal 3%, discontinuation 3%, interruptions 29%, Table 3, Table 4 (lab denominators 93-96); 8.2 lactation; 12.3 PK special populations; 14.1 n=64, Table 9 ORR 33% (22-46), DOR 7.4 (4.0-16.6), DOR>=6 mo 43%; Table 10 partners",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-97",
+   "file": "evidence.md",
+   "section": "Counseling, toxicity, and monitoring",
+   "source_line": 97,
+   "text": "| Decreased appetite | 11% | 1% [^1] |",
+   "source_ids": [
+    "s1"
+   ],
+   "location": "[1] USPI boxed warning; 1.1-1.3; 2.1 (no FDA-approved test); 2.2 LVEF; 2.3 750 mg q2w; 2.4 Table 1 premedication; 2.5 Table 2 holds; 2.7 4-h infusion, 0.2 um PES filter, 1-h observation; 5.1 IRR 13% pooled, 91% first infusion, onset 63 min; 5.2 ILD 2 (1.1%); 5.3 LVEF grade 2 2%, cardiac failure 1.7% incl 1 fatal; 5.4 contraception 2 months; 6.1 NSCLC n=99 serious 25%, fatal 3%, discontinuation 3%, interruptions 29%, Table 3, Table 4 (lab denominators 93-96); 8.2 lactation; 12.3 PK special populations; 14.1 n=64, Table 9 ORR 33% (22-46), DOR 7.4 (4.0-16.6), DOR>=6 mo 43%; Table 10 partners",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-98",
+   "file": "evidence.md",
+   "section": "Counseling, toxicity, and monitoring",
+   "source_line": 98,
+   "text": "| Nausea | 10% | 1% [^1] |",
+   "source_ids": [
+    "s1"
+   ],
+   "location": "[1] USPI boxed warning; 1.1-1.3; 2.1 (no FDA-approved test); 2.2 LVEF; 2.3 750 mg q2w; 2.4 Table 1 premedication; 2.5 Table 2 holds; 2.7 4-h infusion, 0.2 um PES filter, 1-h observation; 5.1 IRR 13% pooled, 91% first infusion, onset 63 min; 5.2 ILD 2 (1.1%); 5.3 LVEF grade 2 2%, cardiac failure 1.7% incl 1 fatal; 5.4 contraception 2 months; 6.1 NSCLC n=99 serious 25%, fatal 3%, discontinuation 3%, interruptions 29%, Table 3, Table 4 (lab denominators 93-96); 8.2 lactation; 12.3 PK special populations; 14.1 n=64, Table 9 ORR 33% (22-46), DOR 7.4 (4.0-16.6), DOR>=6 mo 43%; Table 10 partners",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-99",
+   "file": "evidence.md",
+   "section": "Counseling, toxicity, and monitoring",
+   "source_line": 99,
+   "text": "| Vomiting; stomatitis | 8%; 7% | Not reported in label [^1] |",
+   "source_ids": [
+    "s1"
+   ],
+   "location": "[1] USPI boxed warning; 1.1-1.3; 2.1 (no FDA-approved test); 2.2 LVEF; 2.3 750 mg q2w; 2.4 Table 1 premedication; 2.5 Table 2 holds; 2.7 4-h infusion, 0.2 um PES filter, 1-h observation; 5.1 IRR 13% pooled, 91% first infusion, onset 63 min; 5.2 ILD 2 (1.1%); 5.3 LVEF grade 2 2%, cardiac failure 1.7% incl 1 fatal; 5.4 contraception 2 months; 6.1 NSCLC n=99 serious 25%, fatal 3%, discontinuation 3%, interruptions 29%, Table 3, Table 4 (lab denominators 93-96); 8.2 lactation; 12.3 PK special populations; 14.1 n=64, Table 9 ORR 33% (22-46), DOR 7.4 (4.0-16.6), DOR>=6 mo 43%; Table 10 partners",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-100",
+   "file": "evidence.md",
+   "section": "Counseling, toxicity, and monitoring",
+   "source_line": 100,
+   "text": "| Decreased hemoglobin; increased ALT; decreased magnesium (labs) | 35%; 30%; 28% | 4.2%; 3.1%; 4.3% [^1] |",
+   "source_ids": [
+    "s1"
+   ],
+   "location": "[1] USPI boxed warning; 1.1-1.3; 2.1 (no FDA-approved test); 2.2 LVEF; 2.3 750 mg q2w; 2.4 Table 1 premedication; 2.5 Table 2 holds; 2.7 4-h infusion, 0.2 um PES filter, 1-h observation; 5.1 IRR 13% pooled, 91% first infusion, onset 63 min; 5.2 ILD 2 (1.1%); 5.3 LVEF grade 2 2%, cardiac failure 1.7% incl 1 fatal; 5.4 contraception 2 months; 6.1 NSCLC n=99 serious 25%, fatal 3%, discontinuation 3%, interruptions 29%, Table 3, Table 4 (lab denominators 93-96); 8.2 lactation; 12.3 PK special populations; 14.1 n=64, Table 9 ORR 33% (22-46), DOR 7.4 (4.0-16.6), DOR>=6 mo 43%; Table 10 partners",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-102",
+   "file": "evidence.md",
+   "section": "Counseling, toxicity, and monitoring",
+   "source_line": 102,
+   "text": "Source: label Table 3 and Table 4 (lab denominators 93 to 96). [^1]",
+   "source_ids": [
+    "s1"
+   ],
+   "location": "[1] USPI boxed warning; 1.1-1.3; 2.1 (no FDA-approved test); 2.2 LVEF; 2.3 750 mg q2w; 2.4 Table 1 premedication; 2.5 Table 2 holds; 2.7 4-h infusion, 0.2 um PES filter, 1-h observation; 5.1 IRR 13% pooled, 91% first infusion, onset 63 min; 5.2 ILD 2 (1.1%); 5.3 LVEF grade 2 2%, cardiac failure 1.7% incl 1 fatal; 5.4 contraception 2 months; 6.1 NSCLC n=99 serious 25%, fatal 3%, discontinuation 3%, interruptions 29%, Table 3, Table 4 (lab denominators 93-96); 8.2 lactation; 12.3 PK special populations; 14.1 n=64, Table 9 ORR 33% (22-46), DOR 7.4 (4.0-16.6), DOR>=6 mo 43%; Table 10 partners",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-104",
+   "file": "evidence.md",
+   "section": "Counseling, toxicity, and monitoring",
+   "source_line": 104,
+   "text": "- eNRGy all-tumor safety (n=204): grade 3 to 4 adverse events regardless of attribution 35%, treatment-related grade 3 to 4 7%; one treatment-related discontinuation (grade 2 pneumonitis). [^8]",
+   "source_ids": [
+    "s8"
+   ],
+   "location": "[8] Abstract; Methods (eligibility, primary efficacy set definition, 4-h first infusion then 2 h, q8w imaging, continuation beyond progression); Results (204 treated 25 Sep 2019-31 Jan 2024; 43 excluded; NSCLC 94, 82 pretreated, platinum 76%, IO 56%, afatinib 9%; CD74 56%, SLC3A2 23%; 10/204 co-drivers; previously treated NSCLC ORR 28% (19-39) n=81; NSCLC PFS 6.8 (5.3-7.5); TTR 1.8 mo); Table 1 (CNS mets 14 (9%); footnote 14 IMA); Table 2 (NSCLC inv 27/93 29% (20-39), DOR 12.7; BICR 29/94 31% (22-41), DOR 13.4); Table 3 (grade 3-4 35%, TR 7%); Safety (1 TR discontinuation grade 2 pneumonitis); Discussion (registry figures, RNA superiority)",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-105",
+   "file": "evidence.md",
+   "section": "Counseling, toxicity, and monitoring",
+   "source_line": 105,
+   "text": "- Patient counseling: call during or after an infusion for chills, fever, throat tightness, swelling, wheeze or chest discomfort; call promptly for new or worse breathlessness, cough or fever, ankle swelling, sudden weight gain, palpitations or fainting; report pregnancy. [^1]",
+   "source_ids": [
+    "s1"
+   ],
+   "location": "[1] USPI boxed warning; 1.1-1.3; 2.1 (no FDA-approved test); 2.2 LVEF; 2.3 750 mg q2w; 2.4 Table 1 premedication; 2.5 Table 2 holds; 2.7 4-h infusion, 0.2 um PES filter, 1-h observation; 5.1 IRR 13% pooled, 91% first infusion, onset 63 min; 5.2 ILD 2 (1.1%); 5.3 LVEF grade 2 2%, cardiac failure 1.7% incl 1 fatal; 5.4 contraception 2 months; 6.1 NSCLC n=99 serious 25%, fatal 3%, discontinuation 3%, interruptions 29%, Table 3, Table 4 (lab denominators 93-96); 8.2 lactation; 12.3 PK special populations; 14.1 n=64, Table 9 ORR 33% (22-46), DOR 7.4 (4.0-16.6), DOR>=6 mo 43%; Table 10 partners",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-111",
+   "file": "evidence.md",
+   "section": "On-treatment monitoring",
+   "source_line": 111,
+   "text": "| Infusion-related reaction, hypersensitivity, anaphylaxis | 13% (all grade 1 to 2) in the pooled eNRGy safety set (n=175); 91% during the first infusion; median onset 63 minutes [^1] | Premedicate every infusion; observe during infusion and at least 1 hour after the first [^1] | Grade 3 or lower: interrupt, treat, resume at 50% of the rate, then escalate if no symptoms. Grade 4 or any grade hypersensitivity or anaphylaxis: permanently discontinue [^1] |",
+   "source_ids": [
+    "s1"
+   ],
+   "location": "[1] USPI boxed warning; 1.1-1.3; 2.1 (no FDA-approved test); 2.2 LVEF; 2.3 750 mg q2w; 2.4 Table 1 premedication; 2.5 Table 2 holds; 2.7 4-h infusion, 0.2 um PES filter, 1-h observation; 5.1 IRR 13% pooled, 91% first infusion, onset 63 min; 5.2 ILD 2 (1.1%); 5.3 LVEF grade 2 2%, cardiac failure 1.7% incl 1 fatal; 5.4 contraception 2 months; 6.1 NSCLC n=99 serious 25%, fatal 3%, discontinuation 3%, interruptions 29%, Table 3, Table 4 (lab denominators 93-96); 8.2 lactation; 12.3 PK special populations; 14.1 n=64, Table 9 ORR 33% (22-46), DOR 7.4 (4.0-16.6), DOR>=6 mo 43%; Table 10 partners",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-112",
+   "file": "evidence.md",
+   "section": "On-treatment monitoring",
+   "source_line": 112,
+   "text": "| Interstitial lung disease / pneumonitis | 1.1% (2/175) pooled; NSCLC pneumonitis 2% [^1] | New or worse dyspnea, cough or fever [^1] | Withhold if suspected. Grade 1: interrupt until recovery, consider steroids, resume after resolution. Grade 2 or higher: permanently discontinue and give steroids [^1] |",
+   "source_ids": [
+    "s1"
+   ],
+   "location": "[1] USPI boxed warning; 1.1-1.3; 2.1 (no FDA-approved test); 2.2 LVEF; 2.3 750 mg q2w; 2.4 Table 1 premedication; 2.5 Table 2 holds; 2.7 4-h infusion, 0.2 um PES filter, 1-h observation; 5.1 IRR 13% pooled, 91% first infusion, onset 63 min; 5.2 ILD 2 (1.1%); 5.3 LVEF grade 2 2%, cardiac failure 1.7% incl 1 fatal; 5.4 contraception 2 months; 6.1 NSCLC n=99 serious 25%, fatal 3%, discontinuation 3%, interruptions 29%, Table 3, Table 4 (lab denominators 93-96); 8.2 lactation; 12.3 PK special populations; 14.1 n=64, Table 9 ORR 33% (22-46), DOR 7.4 (4.0-16.6), DOR>=6 mo 43%; Table 10 partners",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-113",
+   "file": "evidence.md",
+   "section": "On-treatment monitoring",
+   "source_line": 113,
+   "text": "| Left ventricular dysfunction | Grade 2 LVEF decrease 2% of evaluable; cardiac failure without LVEF decrease 1.7% including 1 fatal (0.6%) [^1] | LVEF before starting and at regular intervals as clinically indicated; no fixed interval in the label [^1] | LVEF 45% to 49% with absolute drop of 10% or more, or below 45%: interrupt and repeat within 3 weeks. Stop if still below 45% or not recovered to within 10% of baseline; resume if 50% or higher, or 45% to 49% and recovered to within 10%, then LVEF every 12 weeks. Symptomatic CHF: permanently discontinue. Label inconsistency: section 5.3 says to permanently discontinue once LVEF below 45%, or below 50% with an absolute drop of 10% or more, is confirmed, whereas Table 2 says to interrupt and repeat within 3 weeks [^1] |",
+   "source_ids": [
+    "s1"
+   ],
+   "location": "[1] USPI boxed warning; 1.1-1.3; 2.1 (no FDA-approved test); 2.2 LVEF; 2.3 750 mg q2w; 2.4 Table 1 premedication; 2.5 Table 2 holds; 2.7 4-h infusion, 0.2 um PES filter, 1-h observation; 5.1 IRR 13% pooled, 91% first infusion, onset 63 min; 5.2 ILD 2 (1.1%); 5.3 LVEF grade 2 2%, cardiac failure 1.7% incl 1 fatal; 5.4 contraception 2 months; 6.1 NSCLC n=99 serious 25%, fatal 3%, discontinuation 3%, interruptions 29%, Table 3, Table 4 (lab denominators 93-96); 8.2 lactation; 12.3 PK special populations; 14.1 n=64, Table 9 ORR 33% (22-46), DOR 7.4 (4.0-16.6), DOR>=6 mo 43%; Table 10 partners",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-114",
+   "file": "evidence.md",
+   "section": "On-treatment monitoring",
+   "source_line": 114,
+   "text": "| Embryo-fetal toxicity (boxed warning) | Mechanism-based; HER2-antibody pregnancy reports of oligohydramnios [^1] | Pregnancy test before starting; contraception during and 2 months after; monitor for oligohydramnios if exposed [^1] | Not a dose-hold item [^1] |",
+   "source_ids": [
+    "s1"
+   ],
+   "location": "[1] USPI boxed warning; 1.1-1.3; 2.1 (no FDA-approved test); 2.2 LVEF; 2.3 750 mg q2w; 2.4 Table 1 premedication; 2.5 Table 2 holds; 2.7 4-h infusion, 0.2 um PES filter, 1-h observation; 5.1 IRR 13% pooled, 91% first infusion, onset 63 min; 5.2 ILD 2 (1.1%); 5.3 LVEF grade 2 2%, cardiac failure 1.7% incl 1 fatal; 5.4 contraception 2 months; 6.1 NSCLC n=99 serious 25%, fatal 3%, discontinuation 3%, interruptions 29%, Table 3, Table 4 (lab denominators 93-96); 8.2 lactation; 12.3 PK special populations; 14.1 n=64, Table 9 ORR 33% (22-46), DOR 7.4 (4.0-16.6), DOR>=6 mo 43%; Table 10 partners",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-115",
+   "file": "evidence.md",
+   "section": "On-treatment monitoring",
+   "source_line": 115,
+   "text": "| Other grade 3 to 4 adverse reactions (diarrhea, liver tests, electrolytes) | NSCLC grade 3 to 4: GGT increase 5%, magnesium decrease 4.3%, ALT 3.1% [^1] | The label sets no routine laboratory schedule; eNRGy assessed adverse events to 30 days after the last dose [^1][^8] | Withhold until grade 1 or baseline, then resume; no dose reduction [^1] |",
+   "source_ids": [
+    "s1",
+    "s8"
+   ],
+   "location": "[1] USPI boxed warning; 1.1-1.3; 2.1 (no FDA-approved test); 2.2 LVEF; 2.3 750 mg q2w; 2.4 Table 1 premedication; 2.5 Table 2 holds; 2.7 4-h infusion, 0.2 um PES filter, 1-h observation; 5.1 IRR 13% pooled, 91% first infusion, onset 63 min; 5.2 ILD 2 (1.1%); 5.3 LVEF grade 2 2%, cardiac failure 1.7% incl 1 fatal; 5.4 contraception 2 months; 6.1 NSCLC n=99 serious 25%, fatal 3%, discontinuation 3%, interruptions 29%, Table 3, Table 4 (lab denominators 93-96); 8.2 lactation; 12.3 PK special populations; 14.1 n=64, Table 9 ORR 33% (22-46), DOR 7.4 (4.0-16.6), DOR>=6 mo 43%; Table 10 partners || [8] Abstract; Methods (eligibility, primary efficacy set definition, 4-h first infusion then 2 h, q8w imaging, continuation beyond progression); Results (204 treated 25 Sep 2019-31 Jan 2024; 43 excluded; NSCLC 94, 82 pretreated, platinum 76%, IO 56%, afatinib 9%; CD74 56%, SLC3A2 23%; 10/204 co-drivers; previously treated NSCLC ORR 28% (19-39) n=81; NSCLC PFS 6.8 (5.3-7.5); TTR 1.8 mo); Table 1 (CNS mets 14 (9%); footnote 14 IMA); Table 2 (NSCLC inv 27/93 29% (20-39), DOR 12.7; BICR 29/94 31% (22-41), DOR 13.4); Table 3 (grade 3-4 35%, TR 7%); Safety (1 TR discontinuation grade 2 pneumonitis); Discussion (registry figures, RNA superiority)",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-119",
+   "file": "evidence.md",
+   "section": "Surveillance and treatment de-escalation",
+   "source_line": 119,
+   "text": "- Continue zenocutuzumab until progression or unacceptable toxicity; there is no planned stop and no de-escalation evidence. eNRGy allowed continuation beyond progression with investigator assessment and sponsor approval. [^1][^8]",
+   "source_ids": [
+    "s1",
+    "s8"
+   ],
+   "location": "[1] USPI boxed warning; 1.1-1.3; 2.1 (no FDA-approved test); 2.2 LVEF; 2.3 750 mg q2w; 2.4 Table 1 premedication; 2.5 Table 2 holds; 2.7 4-h infusion, 0.2 um PES filter, 1-h observation; 5.1 IRR 13% pooled, 91% first infusion, onset 63 min; 5.2 ILD 2 (1.1%); 5.3 LVEF grade 2 2%, cardiac failure 1.7% incl 1 fatal; 5.4 contraception 2 months; 6.1 NSCLC n=99 serious 25%, fatal 3%, discontinuation 3%, interruptions 29%, Table 3, Table 4 (lab denominators 93-96); 8.2 lactation; 12.3 PK special populations; 14.1 n=64, Table 9 ORR 33% (22-46), DOR 7.4 (4.0-16.6), DOR>=6 mo 43%; Table 10 partners || [8] Abstract; Methods (eligibility, primary efficacy set definition, 4-h first infusion then 2 h, q8w imaging, continuation beyond progression); Results (204 treated 25 Sep 2019-31 Jan 2024; 43 excluded; NSCLC 94, 82 pretreated, platinum 76%, IO 56%, afatinib 9%; CD74 56%, SLC3A2 23%; 10/204 co-drivers; previously treated NSCLC ORR 28% (19-39) n=81; NSCLC PFS 6.8 (5.3-7.5); TTR 1.8 mo); Table 1 (CNS mets 14 (9%); footnote 14 IMA); Table 2 (NSCLC inv 27/93 29% (20-39), DOR 12.7; BICR 29/94 31% (22-41), DOR 13.4); Table 3 (grade 3-4 35%, TR 7%); Safety (1 TR discontinuation grade 2 pneumonitis); Discussion (registry figures, RNA superiority)",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-120",
+   "file": "evidence.md",
+   "section": "Surveillance and treatment de-escalation",
+   "source_line": 120,
+   "text": "- Imaging every 8 weeks was used in eNRGy (label 14.1 and NEJM). Median time to response was 1.8 months across tumor types, consistent with the first protocol-planned assessment. [^1][^8]",
+   "source_ids": [
+    "s1",
+    "s8"
+   ],
+   "location": "[1] USPI boxed warning; 1.1-1.3; 2.1 (no FDA-approved test); 2.2 LVEF; 2.3 750 mg q2w; 2.4 Table 1 premedication; 2.5 Table 2 holds; 2.7 4-h infusion, 0.2 um PES filter, 1-h observation; 5.1 IRR 13% pooled, 91% first infusion, onset 63 min; 5.2 ILD 2 (1.1%); 5.3 LVEF grade 2 2%, cardiac failure 1.7% incl 1 fatal; 5.4 contraception 2 months; 6.1 NSCLC n=99 serious 25%, fatal 3%, discontinuation 3%, interruptions 29%, Table 3, Table 4 (lab denominators 93-96); 8.2 lactation; 12.3 PK special populations; 14.1 n=64, Table 9 ORR 33% (22-46), DOR 7.4 (4.0-16.6), DOR>=6 mo 43%; Table 10 partners || [8] Abstract; Methods (eligibility, primary efficacy set definition, 4-h first infusion then 2 h, q8w imaging, continuation beyond progression); Results (204 treated 25 Sep 2019-31 Jan 2024; 43 excluded; NSCLC 94, 82 pretreated, platinum 76%, IO 56%, afatinib 9%; CD74 56%, SLC3A2 23%; 10/204 co-drivers; previously treated NSCLC ORR 28% (19-39) n=81; NSCLC PFS 6.8 (5.3-7.5); TTR 1.8 mo); Table 1 (CNS mets 14 (9%); footnote 14 IMA); Table 2 (NSCLC inv 27/93 29% (20-39), DOR 12.7; BICR 29/94 31% (22-41), DOR 13.4); Table 3 (grade 3-4 35%, TR 7%); Safety (1 TR discontinuation grade 2 pneumonitis); Discussion (registry figures, RNA superiority)",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-121",
+   "file": "evidence.md",
+   "section": "Surveillance and treatment de-escalation",
+   "source_line": 121,
+   "text": "- After LVEF recovery and restart, LVEF every 12 weeks per label; otherwise interval is clinically guided. [^1]",
+   "source_ids": [
+    "s1"
+   ],
+   "location": "[1] USPI boxed warning; 1.1-1.3; 2.1 (no FDA-approved test); 2.2 LVEF; 2.3 750 mg q2w; 2.4 Table 1 premedication; 2.5 Table 2 holds; 2.7 4-h infusion, 0.2 um PES filter, 1-h observation; 5.1 IRR 13% pooled, 91% first infusion, onset 63 min; 5.2 ILD 2 (1.1%); 5.3 LVEF grade 2 2%, cardiac failure 1.7% incl 1 fatal; 5.4 contraception 2 months; 6.1 NSCLC n=99 serious 25%, fatal 3%, discontinuation 3%, interruptions 29%, Table 3, Table 4 (lab denominators 93-96); 8.2 lactation; 12.3 PK special populations; 14.1 n=64, Table 9 ORR 33% (22-46), DOR 7.4 (4.0-16.6), DOR>=6 mo 43%; Table 10 partners",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-122",
+   "file": "evidence.md",
+   "section": "Surveillance and treatment de-escalation",
+   "source_line": 122,
+   "text": "- Resected NRG1-positive IMA: no NRG1-directed adjuvant evidence was found; follow stage-specific surveillance. [^34]",
+   "source_ids": [
+    "s34"
+   ],
+   "location": "[34] Stage Information (AJCC version 9 tables); Evaluation of brain metastasis; full page and HTML searched for NRG1/neuregulin/zenocutuzumab: 0 hits",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-129",
+   "file": "evidence.md",
+   "section": "Landmark evidence",
+   "source_line": 129,
+   "text": "| eNRGy, FDA label set (NCT02912949) | Advanced NRG1+ NSCLC after systemic therapy; ECOG 0 to 2; median 2 prior lines; 95% prior platinum, 64% prior anti-PD-(L)1; 84% RNA-detected | 64 (label efficacy set; cutoff not stated in label) | Zenocutuzumab 750 mg IV every 2 weeks until progression | None (single-arm) | BICR confirmed ORR 33% (22 to 46); CR 1.6% [^1][^3] | Median DOR 7.4 months (4.0 to 16.6); 43% of responses at least 6 months [^1] | NSCLC n=99: serious 25%, fatal 3%, discontinuation 3% [^1] | Basis of accelerated approval. Response-rate evidence only; no PFS or OS in the label [^1][^3] |",
+   "source_ids": [
+    "s1",
+    "s3"
+   ],
+   "location": "[1] USPI boxed warning; 1.1-1.3; 2.1 (no FDA-approved test); 2.2 LVEF; 2.3 750 mg q2w; 2.4 Table 1 premedication; 2.5 Table 2 holds; 2.7 4-h infusion, 0.2 um PES filter, 1-h observation; 5.1 IRR 13% pooled, 91% first infusion, onset 63 min; 5.2 ILD 2 (1.1%); 5.3 LVEF grade 2 2%, cardiac failure 1.7% incl 1 fatal; 5.4 contraception 2 months; 6.1 NSCLC n=99 serious 25%, fatal 3%, discontinuation 3%, interruptions 29%, Table 3, Table 4 (lab denominators 93-96); 8.2 lactation; 12.3 PK special populations; 14.1 n=64, Table 9 ORR 33% (22-46), DOR 7.4 (4.0-16.6), DOR>=6 mo 43%; Table 10 partners || [3] Notice paragraphs 1-4: AA 4 Dec 2024, indications, n=64 NSCLC, ORR 33%, DOR 7.4, boxed warning, 750 mg q2w",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-130",
+   "file": "evidence.md",
+   "section": "Landmark evidence",
+   "source_line": 130,
+   "text": "| eNRGy, NEJM 2025 | NRG1+ solid tumors, standard therapy received or unsuitable; functional fusion, no co-driver, no prior anti-HER3 | 94 NSCLC in primary efficacy set (93 investigator-measurable; 94 BICR); 82 (87%) pretreated; data cutoff 31 Jan 2024 | Same; 4-hour first infusion | None (single-arm) | Investigator ORR 29% (20 to 39); BICR 31% (22 to 41); pretreated investigator ORR 28% (19 to 39), n=81; median PFS 6.8 months (5.3 to 7.5; assessor not specified in the main text) [^8] | Median DOR investigator 12.7 months (range 1.8+ to 29.5+), BICR 13.4 months (1.9+ to 29.5+) [^8] | All tumors n=204: grade 3 to 4 any cause 35%, treatment-related 7% [^8] | Larger analysis set than the label set (label data cutoff not stated); overlapping patients, so do not add. Median DOR differs: label BICR 7.4 months versus NEJM BICR 13.4 months; counseling in this chapter uses the label figure. OS not reported [^1][^8] |",
+   "source_ids": [
+    "s1",
+    "s8"
+   ],
+   "location": "[1] USPI boxed warning; 1.1-1.3; 2.1 (no FDA-approved test); 2.2 LVEF; 2.3 750 mg q2w; 2.4 Table 1 premedication; 2.5 Table 2 holds; 2.7 4-h infusion, 0.2 um PES filter, 1-h observation; 5.1 IRR 13% pooled, 91% first infusion, onset 63 min; 5.2 ILD 2 (1.1%); 5.3 LVEF grade 2 2%, cardiac failure 1.7% incl 1 fatal; 5.4 contraception 2 months; 6.1 NSCLC n=99 serious 25%, fatal 3%, discontinuation 3%, interruptions 29%, Table 3, Table 4 (lab denominators 93-96); 8.2 lactation; 12.3 PK special populations; 14.1 n=64, Table 9 ORR 33% (22-46), DOR 7.4 (4.0-16.6), DOR>=6 mo 43%; Table 10 partners || [8] Abstract; Methods (eligibility, primary efficacy set definition, 4-h first infusion then 2 h, q8w imaging, continuation beyond progression); Results (204 treated 25 Sep 2019-31 Jan 2024; 43 excluded; NSCLC 94, 82 pretreated, platinum 76%, IO 56%, afatinib 9%; CD74 56%, SLC3A2 23%; 10/204 co-drivers; previously treated NSCLC ORR 28% (19-39) n=81; NSCLC PFS 6.8 (5.3-7.5); TTR 1.8 mo); Table 1 (CNS mets 14 (9%); footnote 14 IMA); Table 2 (NSCLC inv 27/93 29% (20-39), DOR 12.7; BICR 29/94 31% (22-41), DOR 13.4); Table 3 (grade 3-4 35%, TR 7%); Safety (1 TR discontinuation grade 2 pneumonitis); Discussion (registry figures, RNA superiority)",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-131",
+   "file": "evidence.md",
+   "section": "Landmark evidence",
+   "source_line": 131,
+   "text": "| eNRGy1 global registry | Multicenter registry, 22 centers, 2018 to 2020; NRG1+ lung cancer | 110 (denominators per regimen not in the abstract) | Platinum doublet; taxane after platinum; chemoimmunotherapy; single-agent immunotherapy; afatinib | None | ORR 13% (PFS 5.8 months); 14% (4.0); 0% (3.3); 20% (3.6); afatinib 25% (2.8) [^11] | Not reported in the abstract [^11] | Not reported in the abstract [^11] | Contrary evidence for chemotherapy, immunotherapy and afatinib. Abstract only; full text access-limited [^11] |",
+   "source_ids": [
+    "s11"
+   ],
+   "location": "[11] Abstract Methods and Results: 110 patients, 57% never smokers, 57% mucinous, 43% nonmucinous, 6% nonadenocarcinoma, 71% nonmetastatic, RNA 74%, ORR/PFS by regimen, PD-L1 28%, TMB 0.9; full text access-limited",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-132",
+   "file": "evidence.md",
+   "section": "Landmark evidence",
+   "source_line": 132,
+   "text": "| Afatinib real-world (Cardinal Health network) | Retrospective, NRG1+ solid tumors of various types, any line | 72 afatinib (70.8% second line; 69.4% ECOG 2 to 4); 38 other therapies | Afatinib | Non-randomized other-therapy cohort (n=38; 94.7% first line; ECOG 2 to 4 in 31.6%): ORR 76.3%, PFS 12.9 months, OS 22.6 months; imbalanced and not comparable | Afatinib ORR 37.5% (43.8% first line); PFS 5.5 months, OS 7.2 months [^12] | Not reported in the abstract [^12] | Not reported in the abstract [^12] | Mixed tumor types; authors state cohorts were not designed for comparison [^12] |",
+   "source_ids": [
+    "s12"
+   ],
+   "location": "[12] Abstract Results: N=110, 72 afatinib, 70.8% second line, ECOG 2-4 69.4%, ORR 37.5% (43.8% first line), PFS 5.5, OS 7.2; non-afatinib ORR 76.3%; conclusion on imbalance",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-133",
+   "file": "evidence.md",
+   "section": "Landmark evidence",
+   "source_line": 133,
+   "text": "| TAPUR afatinib cohort | Phase 2 basket, no standard options, ECOG 0 to 2 | 4 (1 NSCLC) | Afatinib 40 mg daily | None | NSCLC (CD74-NRG1, 3 prior lines): PR lasting 24 weeks [^14] | 24 weeks for the NSCLC patient [^14] | No drug-related grade 3 to 5 events [^14] | Case-level evidence only [^14] |",
+   "source_ids": [
+    "s14"
+   ],
+   "location": "[14] Abstract; Methods (afatinib 40 mg daily); Case No. 1 (NSCLC CD74-NRG1, 3 prior lines); Discussion line (PR 24 weeks); no drug-related grade 3-5",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-134",
+   "file": "evidence.md",
+   "section": "Landmark evidence",
+   "source_line": 134,
+   "text": "| CRESTONE (seribantumab, investigational) | Phase 2, NRG1+ solid tumors after at least 1 standard therapy, no prior ErbB therapy (cohort 1); terminated early by sponsor | 22 NSCLC of 29 in primary efficacy set; 100% prior platinum, 59% prior immune checkpoint inhibitor (ICI) in that set | Seribantumab 3,000 mg IV weekly | None | NSCLC investigator ORR 36% (17.2 to 59.3), 2 CR; median PFS 4.9 months [^17] | Median DOR 8.1 months (2.9 to 17.0), primary efficacy set; median follow-up 18.6 months [^17] | Safety population n=54: mostly grade 1 to 2; treatment-related diarrhea 39% [^17] | Supports HER3 targeting; development stopped, not available [^17][^18] |",
+   "source_ids": [
+    "s17",
+    "s18"
+   ],
+   "location": "[17] Abstract; Methods (cohorts, primary efficacy set, central confirmation); Results (54 enrolled, 29 primary efficacy, 22 NSCLC, 100% prior platinum, 59% ICI; NSCLC ORR 36% (17.2-59.3), 2 CR; DOR 8.1 (2.9-17.0); NSCLC PFS 4.9; follow-up 18.6 mo; cohort 2 PDAC response after zeno); Fig 1 legend (7 excluded); safety (TR diarrhea 39%). Not used: NSCLC DCR 77% with CI 28-72 (internally inconsistent in source) || [18] statusModule TERMINATED, primary completion 2024-02-28, enrollment 54; eligibility (brain mets, prior ERBB therapy cohort 1)",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-136",
+   "file": "evidence.md",
+   "section": "Landmark evidence",
+   "source_line": 136,
+   "text": "- Contrary and boundary evidence: in four NRG1-rearranged IMAs, afatinib produced no response (one index patient had earlier responded to an anti-HER3 antibody). Afatinib case series report responses beyond 18 months in some patients. [^13][^15]",
+   "source_ids": [
+    "s13",
+    "s15"
+   ],
+   "location": "[13] Abstract: 6 cases, 5 lung; PR >18 months in 3; one PR at 40 mg then 50 mg || [15] Abstract: GSK2849330 response; no afatinib response in 4 NRG1 IMA",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-137",
+   "file": "evidence.md",
+   "section": "Landmark evidence",
+   "source_line": 137,
+   "text": "- Immunotherapy: a two-center Chinese retrospective series (n=20, no comparator) reported ICI-based ORR 15% and median PFS 3.8 months; the chemoimmunotherapy subgroup (n=11; the abstract's accompanying 61.5% does not match 11/20) had median PFS 5.5 months, and the authors concluded the data support first-line ICI-based treatment. This contrasts with the eNRGy1 registry abstract (chemoimmunotherapy ORR 0%, PFS 3.3 months). Neither has a comparator arm; the Yan series is small (n=20) and retrospective, and the registry abstract (110 patients from 22 centers) does not state whether data were collected retrospectively and does not report per-regimen denominators. [^11][^22]",
+   "source_ids": [
+    "s11",
+    "s22"
+   ],
+   "location": "[11] Abstract Methods and Results: 110 patients, 57% never smokers, 57% mucinous, 43% nonmucinous, 6% nonadenocarcinoma, 71% nonmetastatic, RNA 74%, ORR/PFS by regimen, PD-L1 28%, TMB 0.9; full text access-limited || [22] Abstract Results: n=20, ORR 15.0%, PFS 3.8 mo, first line 8 patients. DCR 65.1% not used (not consistent with n=20)",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-141",
+   "file": "evidence.md",
+   "section": "Eligibility and analyzed subsets",
+   "source_line": 141,
+   "text": "- eNRGy parent eligibility (NEJM methods; design paper Table 1; current registry): age 18 or older, advanced solid tumor with NRG1 fusion by DNA or RNA NGS in a CLIA-certified laboratory, prior standard therapy or unsuitable for it, ECOG 0 to 2, measurable disease (up to 10 nonmeasurable allowed), LVEF 50% or higher. Excluded: symptomatic or unstable brain metastases, leptomeningeal disease, significant cardiac disease. Asymptomatic brain metastases allowed if stable at least 1 month. Prior HER-directed antibodies or TKIs allowed. [^8][^9][^10]",
+   "source_ids": [
+    "s8",
+    "s9",
+    "s10"
+   ],
+   "location": "[8] Abstract; Methods (eligibility, primary efficacy set definition, 4-h first infusion then 2 h, q8w imaging, continuation beyond progression); Results (204 treated 25 Sep 2019-31 Jan 2024; 43 excluded; NSCLC 94, 82 pretreated, platinum 76%, IO 56%, afatinib 9%; CD74 56%, SLC3A2 23%; 10/204 co-drivers; previously treated NSCLC ORR 28% (19-39) n=81; NSCLC PFS 6.8 (5.3-7.5); TTR 1.8 mo); Table 1 (CNS mets 14 (9%); footnote 14 IMA); Table 2 (NSCLC inv 27/93 29% (20-39), DOR 12.7; BICR 29/94 31% (22-41), DOR 13.4); Table 3 (grade 3-4 35%, TR 7%); Safety (1 TR discontinuation grade 2 pneumonitis); Discussion (registry figures, RNA superiority) || [9] Patients/eligibility paragraph; Table 1 inclusion/exclusion with footnotes (dagger: post-afatinib biopsy preferred; section: asymptomatic brain mets stable >=1 month, steroids stable >=1 month); treatment paragraph; sample-size paragraph (NSCLC limited to 100; >=100 NSCLC post platinum) || [10] statusModule (ACTIVE_NOT_RECRUITING; primary completion 2026-12-31 estimated; last update 2025-04-29); eligibilityModule (ECOG 0-2; symptomatic/unstable brain mets and leptomeningeal excluded; LVEF<50% excluded)",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-142",
+   "file": "evidence.md",
+   "section": "Eligibility and analyzed subsets",
+   "source_line": 142,
+   "text": "- Enrolled versus analyzed: 204 treated from 25 Sep 2019 to 31 Jan 2024; 43 excluded from the primary efficacy set (first dose under 24 weeks before cutoff, co-driver, prior anti-HER3 antibody, nonfunctional fusion, or prohibited medication). NSCLC: 94 in the efficacy set, of whom 12 had no prior systemic therapy. The label set (64) is limited to previously treated NSCLC and assessed by BICR. [^1][^8]",
+   "source_ids": [
+    "s1",
+    "s8"
+   ],
+   "location": "[1] USPI boxed warning; 1.1-1.3; 2.1 (no FDA-approved test); 2.2 LVEF; 2.3 750 mg q2w; 2.4 Table 1 premedication; 2.5 Table 2 holds; 2.7 4-h infusion, 0.2 um PES filter, 1-h observation; 5.1 IRR 13% pooled, 91% first infusion, onset 63 min; 5.2 ILD 2 (1.1%); 5.3 LVEF grade 2 2%, cardiac failure 1.7% incl 1 fatal; 5.4 contraception 2 months; 6.1 NSCLC n=99 serious 25%, fatal 3%, discontinuation 3%, interruptions 29%, Table 3, Table 4 (lab denominators 93-96); 8.2 lactation; 12.3 PK special populations; 14.1 n=64, Table 9 ORR 33% (22-46), DOR 7.4 (4.0-16.6), DOR>=6 mo 43%; Table 10 partners || [8] Abstract; Methods (eligibility, primary efficacy set definition, 4-h first infusion then 2 h, q8w imaging, continuation beyond progression); Results (204 treated 25 Sep 2019-31 Jan 2024; 43 excluded; NSCLC 94, 82 pretreated, platinum 76%, IO 56%, afatinib 9%; CD74 56%, SLC3A2 23%; 10/204 co-drivers; previously treated NSCLC ORR 28% (19-39) n=81; NSCLC PFS 6.8 (5.3-7.5); TTR 1.8 mo); Table 1 (CNS mets 14 (9%); footnote 14 IMA); Table 2 (NSCLC inv 27/93 29% (20-39), DOR 12.7; BICR 29/94 31% (22-41), DOR 13.4); Table 3 (grade 3-4 35%, TR 7%); Safety (1 TR discontinuation grade 2 pneumonitis); Discussion (registry figures, RNA superiority)",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-143",
+   "file": "evidence.md",
+   "section": "Eligibility and analyzed subsets",
+   "source_line": 143,
+   "text": "- CRESTONE primary efficacy set required central RNA confirmation of the fusion; 7 of 36 cohort 1 patients were excluded (5 unconfirmed fusion, 2 not on the 3,000 mg weekly regimen). [^17]",
+   "source_ids": [
+    "s17"
+   ],
+   "location": "[17] Abstract; Methods (cohorts, primary efficacy set, central confirmation); Results (54 enrolled, 29 primary efficacy, 22 NSCLC, 100% prior platinum, 59% ICI; NSCLC ORR 36% (17.2-59.3), 2 CR; DOR 8.1 (2.9-17.0); NSCLC PFS 4.9; follow-up 18.6 mo; cohort 2 PDAC response after zeno); Fig 1 legend (7 excluded); safety (TR diarrhea 39%). Not used: NSCLC DCR 77% with CI 28-72 (internally inconsistent in source)",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-144",
+   "file": "evidence.md",
+   "section": "Eligibility and analyzed subsets",
+   "source_line": 144,
+   "text": "- Gaps: eNRGy protocol versions and the NEJM supplement (Tables S5 to S8, intracranial and post-afatinib subsets) were not retrievable (PMC supplement blocked; NEJM protocol not accessed). The design paper reflects the protocol at publication (2024), not necessarily earlier amendments. Registry and Cadranel full texts were access-limited; abstracts only. [^8][^9][^11][^13]",
+   "source_ids": [
+    "s8",
+    "s9",
+    "s11",
+    "s13"
+   ],
+   "location": "[8] Abstract; Methods (eligibility, primary efficacy set definition, 4-h first infusion then 2 h, q8w imaging, continuation beyond progression); Results (204 treated 25 Sep 2019-31 Jan 2024; 43 excluded; NSCLC 94, 82 pretreated, platinum 76%, IO 56%, afatinib 9%; CD74 56%, SLC3A2 23%; 10/204 co-drivers; previously treated NSCLC ORR 28% (19-39) n=81; NSCLC PFS 6.8 (5.3-7.5); TTR 1.8 mo); Table 1 (CNS mets 14 (9%); footnote 14 IMA); Table 2 (NSCLC inv 27/93 29% (20-39), DOR 12.7; BICR 29/94 31% (22-41), DOR 13.4); Table 3 (grade 3-4 35%, TR 7%); Safety (1 TR discontinuation grade 2 pneumonitis); Discussion (registry figures, RNA superiority) || [9] Patients/eligibility paragraph; Table 1 inclusion/exclusion with footnotes (dagger: post-afatinib biopsy preferred; section: asymptomatic brain mets stable >=1 month, steroids stable >=1 month); treatment paragraph; sample-size paragraph (NSCLC limited to 100; >=100 NSCLC post platinum) || [11] Abstract Methods and Results: 110 patients, 57% never smokers, 57% mucinous, 43% nonmucinous, 6% nonadenocarcinoma, 71% nonmetastatic, RNA 74%, ORR/PFS by regimen, PD-L1 28%, TMB 0.9; full text access-limited || [13] Abstract: 6 cases, 5 lung; PR >18 months in 3; one PR at 40 mg then 50 mg",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-150",
+   "file": "evidence.md",
+   "section": "Upcoming research",
+   "source_line": 150,
+   "text": "| eNRGy (NCT02912949), confirmatory PMR 4727-1 | Phase 1/2; NSCLC enrollment planned to 100 patients previously treated with platinum | Active, not recruiting; estimated primary completion 31 Dec 2026; FDA PMR original projected completion 31 Aug 2026 [^4][^9][^10] |",
+   "source_ids": [
+    "s4",
+    "s9",
+    "s10"
+   ],
+   "location": "[4] Table row Bizengri NSCLC: AA 12/4/2024; PMR 4727-1 >=100 evaluable, >=12 months follow-up from response onset; original projected completion 8/31/2026; footnote 1 || [9] Patients/eligibility paragraph; Table 1 inclusion/exclusion with footnotes (dagger: post-afatinib biopsy preferred; section: asymptomatic brain mets stable >=1 month, steroids stable >=1 month); treatment paragraph; sample-size paragraph (NSCLC limited to 100; >=100 NSCLC post platinum) || [10] statusModule (ACTIVE_NOT_RECRUITING; primary completion 2026-12-31 estimated; last update 2025-04-29); eligibilityModule (ECOG 0-2; symptomatic/unstable brain mets and leptomeningeal excluded; LVEF<50% excluded)",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-151",
+   "file": "evidence.md",
+   "section": "Upcoming research",
+   "source_line": 151,
+   "text": "| Patritumab deruxtecan (NCT06383884) | Phase 2 basket, NRG1 fusion solid tumors; ORR. Excludes prior anti-HER3 antibody, prior single-agent topoisomerase I inhibitor or topoisomerase-I-payload ADC, and active brain metastases | Recruiting; estimated primary completion April 2027; investigational. Whether prior zenocutuzumab counts as a prior anti-HER3 antibody is not stated; confirm with the site [^19] |",
+   "source_ids": [
+    "s19"
+   ],
+   "location": "[19] statusModule RECRUITING; PCD 2027-04-30 estimated; primary outcome ORR; eligibility (prior anti-HER3 excluded)",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-152",
+   "file": "evidence.md",
+   "section": "Upcoming research",
+   "source_line": 152,
+   "text": "| HMBD-001 anti-HER3 (NCT05919537) | Phase 1b, with or without chemotherapy; excludes prior HMBD-001, pertuzumab or any agent specifically targeting HER3, including pan-HER TKIs | Active, not recruiting (not an enrollment option); investigational [^20] |",
+   "source_ids": [
+    "s20"
+   ],
+   "location": "[20] statusModule ACTIVE_NOT_RECRUITING; eligibility (prior pan-HER TKI excluded)",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-153",
+   "file": "evidence.md",
+   "section": "Upcoming research",
+   "source_line": 153,
+   "text": "| CGT4255 selective ERBB2 inhibitor (NCT07361562) | Phase 1, includes NRG1 fusion in part A | Recruiting; investigational [^21] |",
+   "source_ids": [
+    "s21"
+   ],
+   "location": "[21] statusModule RECRUITING; part A eligibility includes NRG1 fusion",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-154",
+   "file": "evidence.md",
+   "section": "Upcoming research",
+   "source_line": 154,
+   "text": "| Seribantumab (CRESTONE, NCT04383210) | Phase 2 | Terminated by sponsor decision; peer-reviewed results [^17][^18] |",
+   "source_ids": [
+    "s17",
+    "s18"
+   ],
+   "location": "[17] Abstract; Methods (cohorts, primary efficacy set, central confirmation); Results (54 enrolled, 29 primary efficacy, 22 NSCLC, 100% prior platinum, 59% ICI; NSCLC ORR 36% (17.2-59.3), 2 CR; DOR 8.1 (2.9-17.0); NSCLC PFS 4.9; follow-up 18.6 mo; cohort 2 PDAC response after zeno); Fig 1 legend (7 excluded); safety (TR diarrhea 39%). Not used: NSCLC DCR 77% with CI 28-72 (internally inconsistent in source) || [18] statusModule TERMINATED, primary completion 2024-02-28, enrollment 54; eligibility (brain mets, prior ERBB therapy cohort 1)",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-163",
+   "file": "evidence.md",
+   "section": "Guideline references",
+   "source_line": 163,
+   "text": "- NCI PDQ NSCLC (latest updates 27 Oct 2026) was used only for AJCC version 9 staging and brain imaging; it contains no NRG1 or zenocutuzumab content in either the HTML or text rendering checked. ESMO, ASCO and CAP/IASLC/AMP NRG1-specific statements were not reviewed. [^34]",
+   "source_ids": [
+    "s34"
+   ],
+   "location": "[34] Stage Information (AJCC version 9 tables); Evaluation of brain metastasis; full page and HTML searched for NRG1/neuregulin/zenocutuzumab: 0 hits",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "dotphrase-line-2",
+   "file": "dotphrase.md",
+   "section": "phrase",
+   "source_line": 2,
+   "text": "- Counseling. Advanced NRG1 fusion-positive NSCLC; goal is disease control, not cure. Zenocutuzumab (Bizengri) has FDA accelerated approval after prior systemic therapy, based on response rate and response duration only; a confirmatory requirement is still open. In the label study, tumors shrank enough to count as a confirmed response in about 33 in 100 previously treated patients (single-arm; no randomized comparator), with median response duration about 7 months. In the larger published NSCLC cohort (which included some patients with no prior therapy), about 31 in 100 responded and median progression-free survival was about 7 months; survival benefit is not established. For context only (multicenter registry, not a comparison), responses with platinum chemotherapy were about 13 in 100, with single-agent immunotherapy about 20 in 100, and with afatinib about 25 in 100. [^1][^4][^8][^11]",
+   "source_ids": [
+    "s1",
+    "s4",
+    "s8",
+    "s11"
+   ],
+   "location": "[1] USPI boxed warning; 1.1-1.3; 2.1 (no FDA-approved test); 2.2 LVEF; 2.3 750 mg q2w; 2.4 Table 1 premedication; 2.5 Table 2 holds; 2.7 4-h infusion, 0.2 um PES filter, 1-h observation; 5.1 IRR 13% pooled, 91% first infusion, onset 63 min; 5.2 ILD 2 (1.1%); 5.3 LVEF grade 2 2%, cardiac failure 1.7% incl 1 fatal; 5.4 contraception 2 months; 6.1 NSCLC n=99 serious 25%, fatal 3%, discontinuation 3%, interruptions 29%, Table 3, Table 4 (lab denominators 93-96); 8.2 lactation; 12.3 PK special populations; 14.1 n=64, Table 9 ORR 33% (22-46), DOR 7.4 (4.0-16.6), DOR>=6 mo 43%; Table 10 partners || [4] Table row Bizengri NSCLC: AA 12/4/2024; PMR 4727-1 >=100 evaluable, >=12 months follow-up from response onset; original projected completion 8/31/2026; footnote 1 || [8] Abstract; Methods (eligibility, primary efficacy set definition, 4-h first infusion then 2 h, q8w imaging, continuation beyond progression); Results (204 treated 25 Sep 2019-31 Jan 2024; 43 excluded; NSCLC 94, 82 pretreated, platinum 76%, IO 56%, afatinib 9%; CD74 56%, SLC3A2 23%; 10/204 co-drivers; previously treated NSCLC ORR 28% (19-39) n=81; NSCLC PFS 6.8 (5.3-7.5); TTR 1.8 mo); Table 1 (CNS mets 14 (9%); footnote 14 IMA); Table 2 (NSCLC inv 27/93 29% (20-39), DOR 12.7; BICR 29/94 31% (22-41), DOR 13.4); Table 3 (grade 3-4 35%, TR 7%); Safety (1 TR discontinuation grade 2 pneumonitis); Discussion (registry figures, RNA superiority) || [11] Abstract Methods and Results: 110 patients, 57% never smokers, 57% mucinous, 43% nonmucinous, 6% nonadenocarcinoma, 71% nonmetastatic, RNA 74%, ORR/PFS by regimen, PD-L1 28%, TMB 0.9; full text access-limited",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "dotphrase-line-3",
+   "file": "dotphrase.md",
+   "section": "phrase",
+   "source_line": 3,
+   "text": "- Decision. NRG1 assay (RNA vs DNA), fusion partner, in-frame with EGF-like domain ***. Histology (invasive mucinous or not) ***. Prior platinum, immunotherapy and HER-directed drugs with dates and reason stopped (progression vs intolerance) ***. Label requires progression on or after prior systemic therapy; first-line zenocutuzumab is off-label; afatinib is off-label for NRG1 except in squamous NSCLC after platinum (afatinib label 1.2). Brain MRI result; symptomatic or unstable brain metastases or leptomeningeal disease were excluded from the trial ***. Clinical trial considered ***. [^1][^8][^10][^16]",
+   "source_ids": [
+    "s1",
+    "s8",
+    "s10",
+    "s16"
+   ],
+   "location": "[1] USPI boxed warning; 1.1-1.3; 2.1 (no FDA-approved test); 2.2 LVEF; 2.3 750 mg q2w; 2.4 Table 1 premedication; 2.5 Table 2 holds; 2.7 4-h infusion, 0.2 um PES filter, 1-h observation; 5.1 IRR 13% pooled, 91% first infusion, onset 63 min; 5.2 ILD 2 (1.1%); 5.3 LVEF grade 2 2%, cardiac failure 1.7% incl 1 fatal; 5.4 contraception 2 months; 6.1 NSCLC n=99 serious 25%, fatal 3%, discontinuation 3%, interruptions 29%, Table 3, Table 4 (lab denominators 93-96); 8.2 lactation; 12.3 PK special populations; 14.1 n=64, Table 9 ORR 33% (22-46), DOR 7.4 (4.0-16.6), DOR>=6 mo 43%; Table 10 partners || [8] Abstract; Methods (eligibility, primary efficacy set definition, 4-h first infusion then 2 h, q8w imaging, continuation beyond progression); Results (204 treated 25 Sep 2019-31 Jan 2024; 43 excluded; NSCLC 94, 82 pretreated, platinum 76%, IO 56%, afatinib 9%; CD74 56%, SLC3A2 23%; 10/204 co-drivers; previously treated NSCLC ORR 28% (19-39) n=81; NSCLC PFS 6.8 (5.3-7.5); TTR 1.8 mo); Table 1 (CNS mets 14 (9%); footnote 14 IMA); Table 2 (NSCLC inv 27/93 29% (20-39), DOR 12.7; BICR 29/94 31% (22-41), DOR 13.4); Table 3 (grade 3-4 35%, TR 7%); Safety (1 TR discontinuation grade 2 pneumonitis); Discussion (registry figures, RNA superiority) || [10] statusModule (ACTIVE_NOT_RECRUITING; primary completion 2026-12-31 estimated; last update 2025-04-29); eligibilityModule (ECOG 0-2; symptomatic/unstable brain mets and leptomeningeal excluded; LVEF<50% excluded) || [16] SPL v20 (effective 2025-11-13): 1.1, 1.2, 2.2 (40 mg daily); full text searched for NRG1: none",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "dotphrase-line-4",
+   "file": "dotphrase.md",
+   "section": "phrase",
+   "source_line": 4,
+   "text": "- Labs/NGS. RNA-based NGS (or whole-transcriptome) if DNA panel negative or shows an NRG1 variant of uncertain significance; a negative DNA or plasma result does not exclude a fusion. No FDA-approved NRG1 test. Baseline LVEF (label does not specify modality; eNRGy screened by echocardiogram) ***. Pregnancy test if applicable ***. [^1][^7][^10][^28][^29]",
+   "source_ids": [
+    "s1",
+    "s7",
+    "s10",
+    "s28",
+    "s29"
+   ],
+   "location": "[1] USPI boxed warning; 1.1-1.3; 2.1 (no FDA-approved test); 2.2 LVEF; 2.3 750 mg q2w; 2.4 Table 1 premedication; 2.5 Table 2 holds; 2.7 4-h infusion, 0.2 um PES filter, 1-h observation; 5.1 IRR 13% pooled, 91% first infusion, onset 63 min; 5.2 ILD 2 (1.1%); 5.3 LVEF grade 2 2%, cardiac failure 1.7% incl 1 fatal; 5.4 contraception 2 months; 6.1 NSCLC n=99 serious 25%, fatal 3%, discontinuation 3%, interruptions 29%, Table 3, Table 4 (lab denominators 93-96); 8.2 lactation; 12.3 PK special populations; 14.1 n=64, Table 9 ORR 33% (22-46), DOR 7.4 (4.0-16.6), DOR>=6 mo 43%; Table 10 partners || [7] Full list searched for NRG1, neuregulin, zenocutuzumab: none (afatinib rows are EGFR only) || [10] statusModule (ACTIVE_NOT_RECRUITING; primary completion 2026-12-31 estimated; last update 2025-04-29); eligibilityModule (ECOG 0-2; symptomatic/unstable brain mets and leptomeningeal excluded; LVEF<50% excluded) || [28] Results paragraph 1 (48 pathogenic, 15 VUS; 29/32 co-tested RNA not DNA; 34 RNA, 11 DNA, 3 both); Discussion detection paragraph (introns too large for tissue or plasma DNA panels; 14 DNA-detected via partner tiling; WTS vs targeted panels; RNA for VUS) || [29] Abstract; Results paragraphs on solid tumors and ITT (NRG1 3/1,305 NSCLC); Figure 1-2 legends (CD74/SDC4 partner baiting); Methods (F1RNA is an LDT)",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "dotphrase-line-5",
+   "file": "dotphrase.md",
+   "section": "phrase",
+   "source_line": 5,
+   "text": "- Meds. Zenocutuzumab 750 mg IV every 2 weeks over 4 hours with 0.2-micron in-line filter, until progression or unacceptable toxicity; no dose reductions. Premedicate each infusion: acetaminophen 1,000 mg, H1 antihistamine (dexchlorpheniramine 5 mg or equivalent), dexamethasone 10 mg (optional after first infusion). Observe at least 1 hour after the first infusion; give where emergency resuscitation is available. [^1]",
+   "source_ids": [
+    "s1"
+   ],
+   "location": "[1] USPI boxed warning; 1.1-1.3; 2.1 (no FDA-approved test); 2.2 LVEF; 2.3 750 mg q2w; 2.4 Table 1 premedication; 2.5 Table 2 holds; 2.7 4-h infusion, 0.2 um PES filter, 1-h observation; 5.1 IRR 13% pooled, 91% first infusion, onset 63 min; 5.2 ILD 2 (1.1%); 5.3 LVEF grade 2 2%, cardiac failure 1.7% incl 1 fatal; 5.4 contraception 2 months; 6.1 NSCLC n=99 serious 25%, fatal 3%, discontinuation 3%, interruptions 29%, Table 3, Table 4 (lab denominators 93-96); 8.2 lactation; 12.3 PK special populations; 14.1 n=64, Table 9 ORR 33% (22-46), DOR 7.4 (4.0-16.6), DOR>=6 mo 43%; Table 10 partners",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "dotphrase-line-6",
+   "file": "dotphrase.md",
+   "section": "phrase",
+   "source_line": 6,
+   "text": "- Safety. Call during or after infusion for chills, fever, throat tightness, face or tongue swelling, wheeze or chest discomfort. Call promptly for new or worse shortness of breath, cough or fever (lung inflammation); ankle swelling, sudden weight gain, palpitations, dizziness or fainting (heart weakness). Effective contraception during treatment and 2 months after; no breastfeeding during treatment and for 2 months after the last dose; report pregnancy. In the label NSCLC group (n=99): serious side effects 25%, fatal 3%, stopped for side effects 3%; diarrhea 25%, infusion reaction 12%. [^1]",
+   "source_ids": [
+    "s1"
+   ],
+   "location": "[1] USPI boxed warning; 1.1-1.3; 2.1 (no FDA-approved test); 2.2 LVEF; 2.3 750 mg q2w; 2.4 Table 1 premedication; 2.5 Table 2 holds; 2.7 4-h infusion, 0.2 um PES filter, 1-h observation; 5.1 IRR 13% pooled, 91% first infusion, onset 63 min; 5.2 ILD 2 (1.1%); 5.3 LVEF grade 2 2%, cardiac failure 1.7% incl 1 fatal; 5.4 contraception 2 months; 6.1 NSCLC n=99 serious 25%, fatal 3%, discontinuation 3%, interruptions 29%, Table 3, Table 4 (lab denominators 93-96); 8.2 lactation; 12.3 PK special populations; 14.1 n=64, Table 9 ORR 33% (22-46), DOR 7.4 (4.0-16.6), DOR>=6 mo 43%; Table 10 partners",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "dotphrase-line-7",
+   "file": "dotphrase.md",
+   "section": "phrase",
+   "source_line": 7,
+   "text": "- Holds per label. Infusion reaction grade 3 or lower: pause, treat, restart at half rate; grade 4, or any-grade hypersensitivity or anaphylaxis: stop permanently. Pneumonitis: hold if suspected; grade 1 resume after recovery; grade 2 or higher stop permanently with steroids. LVEF below 45%, or 45% to 49% with a 10-point drop: hold and repeat within 3 weeks; stop if not recovered (label inconsistency: section 5.3 says stop permanently once such a drop is confirmed); symptomatic heart failure: stop. Other grade 3 to 4: hold until grade 1 or baseline. [^1]",
+   "source_ids": [
+    "s1"
+   ],
+   "location": "[1] USPI boxed warning; 1.1-1.3; 2.1 (no FDA-approved test); 2.2 LVEF; 2.3 750 mg q2w; 2.4 Table 1 premedication; 2.5 Table 2 holds; 2.7 4-h infusion, 0.2 um PES filter, 1-h observation; 5.1 IRR 13% pooled, 91% first infusion, onset 63 min; 5.2 ILD 2 (1.1%); 5.3 LVEF grade 2 2%, cardiac failure 1.7% incl 1 fatal; 5.4 contraception 2 months; 6.1 NSCLC n=99 serious 25%, fatal 3%, discontinuation 3%, interruptions 29%, Table 3, Table 4 (lab denominators 93-96); 8.2 lactation; 12.3 PK special populations; 14.1 n=64, Table 9 ORR 33% (22-46), DOR 7.4 (4.0-16.6), DOR>=6 mo 43%; Table 10 partners",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "dotphrase-line-8",
+   "file": "dotphrase.md",
+   "section": "phrase",
+   "source_line": 8,
+   "text": "- Follow-up. CT every 8 weeks as in the trial, with head imaging when brain metastases are present ***. LVEF at regular intervals as clinically indicated, and every 12 weeks after an LVEF hold and restart ***. At progression: clinical trial (HER3-directed trials may exclude prior zenocutuzumab; check eligibility), chemotherapy not yet given, or afatinib (off-label for NRG1 except squamous NSCLC after platinum); no prospective data after zenocutuzumab ***. [^1][^8][^9][^11][^16][^19][^20]",
+   "source_ids": [
+    "s1",
+    "s8",
+    "s9",
+    "s11",
+    "s16",
+    "s19",
+    "s20"
+   ],
+   "location": "[1] USPI boxed warning; 1.1-1.3; 2.1 (no FDA-approved test); 2.2 LVEF; 2.3 750 mg q2w; 2.4 Table 1 premedication; 2.5 Table 2 holds; 2.7 4-h infusion, 0.2 um PES filter, 1-h observation; 5.1 IRR 13% pooled, 91% first infusion, onset 63 min; 5.2 ILD 2 (1.1%); 5.3 LVEF grade 2 2%, cardiac failure 1.7% incl 1 fatal; 5.4 contraception 2 months; 6.1 NSCLC n=99 serious 25%, fatal 3%, discontinuation 3%, interruptions 29%, Table 3, Table 4 (lab denominators 93-96); 8.2 lactation; 12.3 PK special populations; 14.1 n=64, Table 9 ORR 33% (22-46), DOR 7.4 (4.0-16.6), DOR>=6 mo 43%; Table 10 partners || [8] Abstract; Methods (eligibility, primary efficacy set definition, 4-h first infusion then 2 h, q8w imaging, continuation beyond progression); Results (204 treated 25 Sep 2019-31 Jan 2024; 43 excluded; NSCLC 94, 82 pretreated, platinum 76%, IO 56%, afatinib 9%; CD74 56%, SLC3A2 23%; 10/204 co-drivers; previously treated NSCLC ORR 28% (19-39) n=81; NSCLC PFS 6.8 (5.3-7.5); TTR 1.8 mo); Table 1 (CNS mets 14 (9%); footnote 14 IMA); Table 2 (NSCLC inv 27/93 29% (20-39), DOR 12.7; BICR 29/94 31% (22-41), DOR 13.4); Table 3 (grade 3-4 35%, TR 7%); Safety (1 TR discontinuation grade 2 pneumonitis); Discussion (registry figures, RNA superiority) || [9] Patients/eligibility paragraph; Table 1 inclusion/exclusion with footnotes (dagger: post-afatinib biopsy preferred; section: asymptomatic brain mets stable >=1 month, steroids stable >=1 month); treatment paragraph; sample-size paragraph (NSCLC limited to 100; >=100 NSCLC post platinum) || [11] Abstract Methods and Results: 110 patients, 57% never smokers, 57% mucinous, 43% nonmucinous, 6% nonadenocarcinoma, 71% nonmetastatic, RNA 74%, ORR/PFS by regimen, PD-L1 28%, TMB 0.9; full text access-limited || [16] SPL v20 (effective 2025-11-13): 1.1, 1.2, 2.2 (40 mg daily); full text searched for NRG1: none || [19] statusModule RECRUITING; PCD 2027-04-30 estimated; primary outcome ORR; eligibility (prior anti-HER3 excluded) || [20] statusModule ACTIVE_NOT_RECRUITING; eligibility (prior pan-HER TKI excluded)",
+   "verification": "author-source-checked-review-pending"
+  }
+ ],
+ "readouts": [
+  {
+   "id": "enrgy-label",
+   "trial": "eNRGy (label set)",
+   "n": "64",
+   "population": "Advanced NRG1+ NSCLC after systemic therapy; 95% prior platinum, 64% prior anti-PD-(L)1; ECOG 0-1 97%",
+   "design": "Phase 2 cohort, single-arm",
+   "intervention": "Zenocutuzumab 750 mg IV q2w until progression",
+   "comparator": "None",
+   "endpoint": "BICR confirmed ORR, DOR",
+   "result": "ORR 33% (22-46), CR 1.6%; DOR 7.4 mo (4.0-16.6); DOR>=6 mo 43%",
+   "source_ids": [
+    "s1",
+    "s3"
+   ],
+   "location": "USPI 14.1 Table 9; FDA notice",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "enrgy-nejm-nsclc",
+   "trial": "eNRGy (NEJM 2025)",
+   "n": "94 NSCLC (93 inv-measurable; 81 pretreated measurable)",
+   "population": "Functional NRG1 fusion, no co-driver, no prior anti-HER3; first dose >=24 wk before 31 Jan 2024 cutoff",
+   "design": "Phase 2, single-arm",
+   "intervention": "Zenocutuzumab 750 mg q2w",
+   "comparator": "None",
+   "endpoint": "Investigator ORR (primary); BICR ORR; DOR; PFS",
+   "result": "Inv ORR 29% (20-39), DOR 12.7; BICR ORR 31% (22-41), DOR 13.4; pretreated ORR 28% (19-39); PFS 6.8 (5.3-7.5), assessor not specified in main text",
+   "source_ids": [
+    "s8"
+   ],
+   "location": "Results Efficacy; Table 2 and footnotes",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "enrgy1-registry",
+   "trial": "eNRGy1 registry",
+   "n": "110",
+   "population": "NRG1+ lung cancer, 22 centers, 9 countries, data contributed June 2018-Feb 2020",
+   "design": "Multicenter registry (design not stated as retrospective or prospective in the abstract)",
+   "intervention": "Various",
+   "comparator": "None",
+   "endpoint": "ORR, PFS",
+   "result": "Platinum ORR 13%/PFS 5.8; taxane 14%/4.0; chemo-IO 0%/3.3; IO 20%/3.6; afatinib 25%/2.8 (denominators not in abstract)",
+   "source_ids": [
+    "s11"
+   ],
+   "location": "Abstract",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "afatinib-rw",
+   "trial": "Afatinib real-world",
+   "n": "72 afatinib / 38 other",
+   "population": "NRG1+ solid tumors, mixed",
+   "design": "Retrospective, non-comparative",
+   "intervention": "Afatinib",
+   "comparator": "Other therapies n=38 (94.7% first line, ECOG 2-4 31.6%; ORR 76.3%, PFS 12.9, OS 22.6); imbalanced, not comparable",
+   "endpoint": "ORR, PFS, OS",
+   "result": "ORR 37.5% (43.8% first line), PFS 5.5, OS 7.2",
+   "source_ids": [
+    "s12"
+   ],
+   "location": "Abstract",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "tapur-afatinib",
+   "trial": "TAPUR afatinib",
+   "n": "4 (1 NSCLC)",
+   "population": "No standard options, ECOG 0-2",
+   "design": "Phase 2 basket",
+   "intervention": "Afatinib 40 mg",
+   "comparator": "None",
+   "endpoint": "Disease control",
+   "result": "NSCLC PR 24 weeks",
+   "source_ids": [
+    "s14"
+   ],
+   "location": "Case 1; Discussion",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "crestone",
+   "trial": "CRESTONE",
+   "n": "22 NSCLC of 29 primary efficacy",
+   "population": "After >=1 standard therapy, no prior ErbB (cohort 1), central confirmation",
+   "design": "Phase 2, terminated by sponsor",
+   "intervention": "Seribantumab 3,000 mg IV weekly",
+   "comparator": "None",
+   "endpoint": "Investigator ORR",
+   "result": "NSCLC ORR 36% (17.2-59.3), 2 CR; PFS 4.9; DOR 8.1 (2.9-17.0) primary set",
+   "source_ids": [
+    "s17",
+    "s18"
+   ],
+   "location": "Results; Table 2",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "yan-ici",
+   "trial": "Yan 2026 ICI series",
+   "n": "20",
+   "population": "NRG1+ NSCLC, 2 Shanghai centers",
+   "design": "Retrospective",
+   "intervention": "ICI-based",
+   "comparator": "None",
+   "endpoint": "ORR, PFS",
+   "result": "ORR 15%, PFS 3.8 mo",
+   "source_ids": [
+    "s22"
+   ],
+   "location": "Abstract",
+   "verification": "author-source-checked-review-pending"
+  }
+ ],
+ "regimens": [
+  {
+   "id": "zenocutuzumab",
+   "name": "zenocutuzumab-zbco (Bizengri)",
+   "population": "Adults, advanced unresectable or metastatic NRG1+ NSCLC with progression on or after prior systemic therapy; accelerated approval; no FDA-approved test",
+   "dose": "750 mg IV q2w",
+   "schedule": "4-h infusion, 0.2 um PES in-line filter; premedication dexamethasone 10 mg (optional after first), acetaminophen 1,000 mg, H1 antihistamine",
+   "duration": "Until progression or unacceptable toxicity",
+   "reductions": "None permitted",
+   "holds": "Label Table 2: IRR, ILD, LVEF, other grade 3-4",
+   "monitoring": "LVEF baseline and periodically; >=1 h observation after first infusion; pregnancy test; contraception 2 months",
+   "safety": "NSCLC n=99: serious 25%, fatal 3%, discontinuation 3%",
+   "source_ids": [
+    "s1"
+   ],
+   "location": "USPI 1.1, 2.1-2.7, 5.1-5.4, 6.1, 8.1-8.3",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "afatinib",
+   "name": "afatinib (Gilotrif), off-label for NRG1",
+   "population": "Labeled only for EGFR-mutant and previously treated squamous NSCLC",
+   "dose": "40 mg daily (label); 40-50 mg in case reports",
+   "schedule": "Oral, 1 h before or 2 h after a meal",
+   "duration": "Until progression or intolerance",
+   "source_ids": [
+    "s16",
+    "s13",
+    "s14"
+   ],
+   "location": "USPI 1.1, 1.2, 2.2; case series abstract; TAPUR methods",
+   "verification": "author-source-checked-review-pending"
+  }
+ ],
+ "eligibility_review": {
+  "trials": [
+   "eNRGy",
+   "CRESTONE",
+   "TAPUR afatinib",
+   "eNRGy1 registry"
+  ],
+  "source_ids": [
+   "s1",
+   "s8",
+   "s9",
+   "s10",
+   "s11",
+   "s14",
+   "s17",
+   "s18"
+  ],
+  "parent_eligibility": "eNRGy: age >=18; advanced solid tumor with NRG1 fusion by DNA or RNA NGS in CLIA lab; prior standard therapy or unsuitable; ECOG 0-2; measurable (<=10 nonmeasurable); LVEF >=50%; excluded symptomatic/unstable brain mets, leptomeningeal disease, significant cardiac disease; asymptomatic brain mets stable >=1 month allowed; prior HER-directed antibodies/TKIs allowed (NEJM Methods; design paper Table 1 footnotes; current registry). CRESTONE cohort 1: >=1 prior standard therapy, no prior ErbB-directed therapy, central confirmation.",
+  "enrolled_vs_analyzed": "eNRGy: 204 treated (25 Sep 2019-31 Jan 2024); 161 primary efficacy set; NSCLC 94 (93 investigator-measurable; 94 BICR); 82 pretreated, 12 untreated; label set 64 previously treated NSCLC by BICR (cutoff not stated in label). CRESTONE: 36 cohort 1, 29 primary efficacy (5 unconfirmed fusion, 2 off regimen), 22 NSCLC.",
+  "disease_and_treatment_context": "Disease: advanced NSCLC with functional NRG1 fusion; IMA 14/94 in eNRGy NSCLC. Prior therapy NSCLC: platinum 76%, IO 56%, afatinib 9% (NEJM); label set platinum 95%, anti-PD-(L)1 64%. Sampling: local NGS (RNA 86% overall). Baseline sampling is not treatment-naive status.",
+  "protocol_version_vs_enrollment": "Not certified. Design paper (2024) reflects protocol at publication; NEJM protocol/SAP and amendments not retrieved; registry is current version only.",
+  "unresolved_gaps": [
+   "NEJM supplement (Tables S5-S8: NSCLC subsets, untreated NSCLC ORR, post-afatinib outcomes, intracranial data) blocked by PMC download check",
+   "eNRGy protocol versions not retrieved",
+   "Registry (JCO 2021) per-regimen denominators: abstract only",
+   "Label data cutoff for n=64 set not stated"
+  ]
+ },
+ "limitations": "All efficacy evidence is non-randomized (single-arm trials, a registry of unstated design, retrospective series or case series). No intracranial response data found. Registry and several detection/epidemiology sources were abstract-only. Approved 2026-12-14 at hash 0597922f by separate AI disease-specialist and journal-editor review agents (not human specialist sign-off); remaining minor findings are listed in review.json.",
+ "guideline_coverage": {
+  "nccn": "license-restricted-not-used-by-ai",
+  "version": null,
+  "bibliography_reconciled": false,
+  "note": "NCCN text not opened. Reconciliation pending licensed human review.",
+  "other": {
+   "nci_pdq": "full text read (latest updates 10/27/2026); staging and brain imaging only; no NRG1 content",
+   "esmo": "not reviewed",
+   "asco": "not reviewed",
+   "cap_iaslc_amp": "not reviewed"
+  }
+ },
+ "coordinator_notices": {
+  "checked": "docs/lung-reviews/specialist/COORDINATOR_NOTICES.md read; no NRG1-specific notice"
+ },
+ "integrity_ledger_precheck": {
+  "likely_root_causes": [
+   "RC1 unsourced specificity",
+   "RC3 qualifier loss in transit"
+  ],
+  "incidents_logged": 21
+ },
+ "review_response": [
+  {
+   "finding": "nrg1-ds-01",
+   "status": "applied",
+   "note": "NCT06383884 and NCT05919537 exclusions verified in saved registry JSON; added to sequencing row, Upcoming research and phrase; ledger RC3 serious"
+  },
+  {
+   "finding": "nrg1-ds-02",
+   "status": "applied",
+   "note": "label cutoff not stated; later-cut claim removed; ledger RC1"
+  },
+  {
+   "finding": "nrg1-ds-03",
+   "status": "applied",
+   "note": "NEJM Results PFS sentence names no assessor; ledger RC1"
+  },
+  {
+   "finding": "nrg1-ds-04",
+   "status": "applied",
+   "note": "USPI 6.1 wording; ledger RC3"
+  },
+  {
+   "finding": "nrg1-ds-05",
+   "status": "applied",
+   "note": "USPI 17 and 8.2; ledger RC3"
+  },
+  {
+   "finding": "nrg1-ds-06",
+   "status": "applied",
+   "note": "USPI 12.3 wording adopted; no section 7 in XML or text; precision change, original statement not false, not logged"
+  },
+  {
+   "finding": "nrg1-ds-07",
+   "status": "applied",
+   "note": "USPI 5.3 vs Table 2 conflict disclosed; ledger RC3"
+  },
+  {
+   "finding": "nrg1-ds-08",
+   "status": "applied",
+   "note": "NEJM Table 1 is the 161-patient all-tumor set; ledger RC3"
+  },
+  {
+   "finding": "nrg1-ds-09",
+   "status": "modified",
+   "note": "C-CAT 20/29 is all tumors; abstract does not say whether co-alterations were drivers, so the draft states that instead of asserting none were; ledger RC3"
+  },
+  {
+   "finding": "nrg1-ds-10",
+   "status": "applied",
+   "note": "Liu 2024 abstract figures; ledger RC3"
+  },
+  {
+   "finding": "nrg1-ds-11",
+   "status": "modified",
+   "note": "source says sequential DNA/RNA without stated order; wording kept to source; ledger RC3"
+  },
+  {
+   "finding": "nrg1-ds-12",
+   "status": "applied",
+   "note": "NEJM 12/94 untreated; ledger RC3"
+  },
+  {
+   "finding": "ed-nrg1-counsel-endpoint-wording",
+   "status": "applied",
+   "note": "USPI Table 9 confirmed ORR = CR+PR by BICR; tumor shrinkage substituted a different property; ledger RC6"
+  },
+  {
+   "finding": "ed-nrg1-abbrev-first-use",
+   "status": "applied",
+   "note": "expansions checked against label (PES) and C-CAT abstract; PFS also expanded; presentation only, not logged"
+  },
+  {
+   "finding": "ed-nrg1-firstline-author-flag",
+   "status": "applied",
+   "note": "NEJM main text and tables report no outcomes for untreated NSCLC; wording change, original statement true, not logged"
+  },
+  {
+   "finding": "ed-nrg1-ici-series-balance",
+   "status": "modified",
+   "note": "Yan abstract verified incl. conclusion; abstract 11/20 [61.5%] internally inconsistent so only n=11 used; completeness addition, not logged"
+  },
+  {
+   "finding": "ed-nrg1-dor-discrepancy-takeaway",
+   "status": "applied",
+   "note": "verified counseling (evidence Benefit line, phrase line 2) uses label DOR 7.4; added flag; not logged (both values already shown)"
+  },
+  {
+   "finding": "ed-nrg1-phrase-afatinib-label-consistency",
+   "status": "applied",
+   "note": "Gilotrif 1.2; squamous qualifier lost in phrase; ledger RC3"
+  },
+  {
+   "finding": "ed-nrg1-phrase-lvef-inconsistency-qualifier",
+   "status": "applied",
+   "note": "USPI 5.3 vs Table 2; correction not propagated to phrase; ledger RC7"
+  },
+  {
+   "finding": "ed-nrg1-phrase-lvef-modality",
+   "status": "modified",
+   "note": "label names no modality (XML and text searched); eNRGy registry exclusion cites screening echocardiogram, so both stated; ledger RC1"
+  },
+  {
+   "finding": "ed-nrg1-ttr-interpretation",
+   "status": "applied",
+   "note": "NEJM Results sentence; first scan is informative was unsupported interpretation; ledger RC1"
+  },
+  {
+   "finding": "ed-nrg1-yan-registry-size-characterization",
+   "status": "modified",
+   "note": "Registry abstract (PMID 34077268): 110 patients, 22 centers, data contributed June 2018-Feb 2020; no retrospective wording and no per-regimen denominators. Yan abstract (PMID 42399487): retrospective, n=20. Proposed both are retrospective not supported for registry, so adapted; ledger RC1. Landmark-table registry row then relabeled on coordinator request"
+  },
+  {
+   "finding": "coordinator-enrgy1-design-label",
+   "status": "applied",
+   "note": "Searched PubMed abstract, Europe PMC core record (not OA; abstract has no retrospective/prospective wording) and PMC8407651 full text (unavailable; Europe PMC timed out). Only secondary description: Patil 2025 CRESTONE discussion (afatinib retrospectively evaluated in eNRGy1). No primary source states design, so neutral label applied; ledger RC1"
+  },
+  {
+   "finding": "coordinator-summary-sentences",
+   "status": "modified",
+   "note": "Intro: added case series (Cadranel 2021 is a case series). Afatinib row: proposed no prospective trial rejected; TAPUR (Rodon 2025 Methods) is a prospective phase II pragmatic basket trial, 4 patients, 1 NSCLC. Liu 2024 abstract confirms retrospective. Prior wording extended the unsupported retrospective label to the registry (ledger RC7 minor) and omitted the prospective TAPUR basket (ledger RC1 minor)"
+  },
+  {
+   "finding": "ed-nrg1-phrase-registry-design-propagation",
+   "status": "applied",
+   "note": "dotphrase line 2: retrospective registry changed to multicenter registry; claim text regenerated from the phrase. Missed in the INC-704 and INC-705 sweeps; ledger RC7"
+  },
+  {
+   "finding": "ed-nrg1-audit-limitations-propagation",
+   "status": "applied",
+   "note": "Top-level limitations reworded to non-randomized (single-arm trials, a registry of unstated design, retrospective series or case series). Covered by the same RC7 ledger entry"
+  },
+  {
+   "finding": "coordinator-full-sweep-retrospective-registry-enrgy1",
+   "status": "applied",
+   "note": "Case-insensitive sweep of evidence.md, dotphrase.md and source-audit.json: no remaining text gives eNRGy1 a retrospective design; remaining retrospective hits refer to Liu 2024, Yan 2026, the Brazilian cohort, a reference title, or changelog/audit notes describing the fix"
+  }
+ ],
+ "publication_status": "approved-ai-review",
+ "publication_status_note": "Approved by separate AI disease-specialist and journal-editor review agents; see review.json for the approved content hash."
+}

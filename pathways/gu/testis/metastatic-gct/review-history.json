@@ -1,0 +1,149 @@
+[
+  {
+    "author_ids": [
+      "/root",
+      "/root/renal_other_author"
+    ],
+    "reviews": [
+      {
+        "role": "disease-specialist",
+        "reviewer_id": "/root/renal_other_specialist_review",
+        "status": "approved",
+        "content_hash": "e725a8d38460ee5a016ed18c56b0ca42f3d1dc02c323cd45f35d5af43c6995d9",
+        "reviewed_at": "2026-10-21T18:45:48.175798+00:00",
+        "scope": "Independent AI clinical review of this final chapter revision: new diagnosis/staging/workup, commercial-testing and practical prescribing/monitoring additions, paired clinic-phrase consistency, and relevant ledger entries. EAU 2026 testicular staging/diagnostic/follow-up text and eviQ BEP320/adjuvantBEP, EP1617, VIP318, TIP316 and carboplatin schedules as applicable; miRNA/teratoma limits and salvage/residual/survivorship boundaries. Read corrected content after coordinator resolutions. Existing legacy efficacy readouts, DOR audits and figures were inspected for context but are not all freshly source-recertified by this review. Cached primary text from October19\u201321 used; direct EAU web refresh on October21 returned an error. Original penile TIP efficacy/full safety and some legacy trial data remain abstract/access-limited as disclosed. No human specialist credential is implied.",
+        "checks": [
+          "Read chapter, paired phrase and source-audit; assessed clinical setting and adjacent-state boundaries.",
+          "Checked applicable risk/biomarker scope, regulatory versus guideline/off-label claims and current regimen selection boundaries.",
+          "Independently read supporting primary guideline/protocol/label passages for component doses, units, schedules, total course, clinically consequential monitoring and hold/stop thresholds.",
+          "Checked paired counseling for urgent symptoms, persistent toxicities and treatment-duration boundaries.",
+          "Reread coordinator corrections and their claim/source ledger revisions; no unresolved consequential finding within the stated scope."
+        ],
+        "findings": [
+          {
+            "id": "testis-metastatic-gct-igcccg-overlap",
+            "severity": "major",
+            "status": "resolved",
+            "resolution": "Explicit highest-risk-feature assignment prevents intermediate-range markers overriding any poor-risk criterion; EAU Table3."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "archived_at": "2026-10-21T18:59:15.120361+00:00",
+    "record": {
+      "author_ids": [
+        "/root",
+        "/root/renal_other_author"
+      ],
+      "reviews": [
+        {
+          "role": "disease-specialist",
+          "reviewer_id": "/root/renal_other_specialist_review",
+          "status": "approved",
+          "content_hash": "e725a8d38460ee5a016ed18c56b0ca42f3d1dc02c323cd45f35d5af43c6995d9",
+          "reviewed_at": "2026-10-21T18:45:48.175798+00:00",
+          "scope": "Independent AI clinical review of this final chapter revision: new diagnosis/staging/workup, commercial-testing and practical prescribing/monitoring additions, paired clinic-phrase consistency, and relevant ledger entries. EAU 2026 testicular staging/diagnostic/follow-up text and eviQ BEP320/adjuvantBEP, EP1617, VIP318, TIP316 and carboplatin schedules as applicable; miRNA/teratoma limits and salvage/residual/survivorship boundaries. Read corrected content after coordinator resolutions. Existing legacy efficacy readouts, DOR audits and figures were inspected for context but are not all freshly source-recertified by this review. Cached primary text from October19\u201321 used; direct EAU web refresh on October21 returned an error. Original penile TIP efficacy/full safety and some legacy trial data remain abstract/access-limited as disclosed. No human specialist credential is implied.",
+          "checks": [
+            "Read chapter, paired phrase and source-audit; assessed clinical setting and adjacent-state boundaries.",
+            "Checked applicable risk/biomarker scope, regulatory versus guideline/off-label claims and current regimen selection boundaries.",
+            "Independently read supporting primary guideline/protocol/label passages for component doses, units, schedules, total course, clinically consequential monitoring and hold/stop thresholds.",
+            "Checked paired counseling for urgent symptoms, persistent toxicities and treatment-duration boundaries.",
+            "Reread coordinator corrections and their claim/source ledger revisions; no unresolved consequential finding within the stated scope."
+          ],
+          "findings": [
+            {
+              "id": "testis-metastatic-gct-igcccg-overlap",
+              "severity": "major",
+              "status": "resolved",
+              "resolution": "Explicit highest-risk-feature assignment prevents intermediate-range markers overriding any poor-risk criterion; EAU Table3."
+            }
+          ]
+        },
+        {
+          "role": "journal-editor",
+          "reviewer_id": "/root/renal_other_editor_review",
+          "status": "approved",
+          "content_hash": "cb0da2db804faa0262db8308b8704ceffdac16de19162a77cebc4ec84ea8a635",
+          "reviewed_at": "2026-10-21T18:56:06.214072+00:00",
+          "scope": "Independent AI journal-editor review of complete clinical narrative/tables and paired clinic phrase, followed by rereading coordinator edits and documented resolutions for this final revision. Checked concise specialist utility, setting relevance, duplication, major qualifications, comparator naming, planned duration versus DOR and preservation of safety detail. This editorial approval does not replace the required independent specialist re-review of clinical consistency corrections, freshly verify every legacy statistic or imply human credentials.",
+          "checks": [
+            "Read the complete clinical narrative and paired phrase before proposing edits.",
+            "Sent specific duplicate/setting-consistency findings to coordinator without silently editing approved clinical files.",
+            "Reread revised passages and checked retained dosing, comparator, duration, monitoring and source citations.",
+            "Confirmed major editorial findings resolved; clinical changes must receive fresh specialist approval of this same hash."
+          ],
+          "findings": [
+            {
+              "id": "metastatic-gct-pathway-consistency",
+              "severity": "major",
+              "status": "resolved",
+              "resolution": "Replaced generic cisplatin-reduction wording with specialist protocol reassessment, replaced default salvage BEP language with the salvage pathway, and removed implication that seminoma PET positivity mandates radiation; specialist re-review required."
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "author_ids": [
+      "/root",
+      "/root/renal_other_author"
+    ],
+    "reviews": [
+      {
+        "role": "disease-specialist",
+        "reviewer_id": "/root/renal_other_specialist_review",
+        "status": "approved",
+        "content_hash": "cb0da2db804faa0262db8308b8704ceffdac16de19162a77cebc4ec84ea8a635",
+        "reviewed_at": "2026-10-21T18:59:15.120843+00:00",
+        "scope": "Independent AI clinical review of this final chapter revision: new diagnosis/staging/workup, commercial-testing and practical prescribing/monitoring additions, paired clinic-phrase consistency, and relevant ledger entries. EAU 2026 testicular staging/diagnostic/follow-up text and eviQ BEP320/adjuvantBEP, EP1617, VIP318, TIP316 and carboplatin schedules as applicable; miRNA/teratoma limits and salvage/residual/survivorship boundaries. Read corrected content after coordinator resolutions. Existing legacy efficacy readouts, DOR audits and figures were inspected for context but are not all freshly source-recertified by this review. Cached primary text from October19\u201321 used; direct EAU web refresh on October21 returned an error. Original penile TIP efficacy/full safety and some legacy trial data remain abstract/access-limited as disclosed. No human specialist credential is implied. Follow-up independent review after journal-editor changes: Re-read revised cisplatin, relapse and residual-mass guidance against eviQ curative dose-intensity precautions and EAU management: no automatic generic cisplatin reduction, no default repeat first-line BEP, no PET-positive-to-radiation rule. Linked specialist pathways and paired counseling remain consistent.",
+        "checks": [
+          "Read chapter, paired phrase and source-audit; assessed clinical setting and adjacent-state boundaries.",
+          "Checked applicable risk/biomarker scope, regulatory versus guideline/off-label claims and current regimen selection boundaries.",
+          "Independently read supporting primary guideline/protocol/label passages for component doses, units, schedules, total course, clinically consequential monitoring and hold/stop thresholds.",
+          "Checked paired counseling for urgent symptoms, persistent toxicities and treatment-duration boundaries.",
+          "Reread coordinator corrections and their claim/source ledger revisions; no unresolved consequential finding within the stated scope.",
+          "Verified final editorial changes preserve clinically important meaning and applicable citations; reread revised ledger and unchanged paired phrase."
+        ],
+        "findings": [
+          {
+            "id": "testis-metastatic-gct-igcccg-overlap",
+            "severity": "major",
+            "status": "resolved",
+            "resolution": "Explicit highest-risk-feature assignment prevents intermediate-range markers overriding any poor-risk criterion; EAU Table3."
+          },
+          {
+            "id": "testis-metastatic-gct-editor-rereview",
+            "severity": "minor",
+            "status": "resolved",
+            "resolution": "Re-read revised cisplatin, relapse and residual-mass guidance against eviQ curative dose-intensity precautions and EAU management: no automatic generic cisplatin reduction, no default repeat first-line BEP, no PET-positive-to-radiation rule. Linked specialist pathways and paired counseling remain consistent."
+          }
+        ]
+      },
+      {
+        "role": "journal-editor",
+        "reviewer_id": "/root/renal_other_editor_review",
+        "status": "approved",
+        "content_hash": "cb0da2db804faa0262db8308b8704ceffdac16de19162a77cebc4ec84ea8a635",
+        "reviewed_at": "2026-10-21T18:56:06.214072+00:00",
+        "scope": "Independent AI journal-editor review of complete clinical narrative/tables and paired clinic phrase, followed by rereading coordinator edits and documented resolutions for this final revision. Checked concise specialist utility, setting relevance, duplication, major qualifications, comparator naming, planned duration versus DOR and preservation of safety detail. This editorial approval does not replace the required independent specialist re-review of clinical consistency corrections, freshly verify every legacy statistic or imply human credentials.",
+        "checks": [
+          "Read the complete clinical narrative and paired phrase before proposing edits.",
+          "Sent specific duplicate/setting-consistency findings to coordinator without silently editing approved clinical files.",
+          "Reread revised passages and checked retained dosing, comparator, duration, monitoring and source citations.",
+          "Confirmed major editorial findings resolved; clinical changes must receive fresh specialist approval of this same hash."
+        ],
+        "findings": [
+          {
+            "id": "metastatic-gct-pathway-consistency",
+            "severity": "major",
+            "status": "resolved",
+            "resolution": "Replaced generic cisplatin-reduction wording with specialist protocol reassessment, replaced default salvage BEP language with the salvage pathway, and removed implication that seminoma PET positivity mandates radiation; specialist re-review required."
+          }
+        ]
+      }
+    ]
+  }
+]

@@ -1,0 +1,161 @@
+[
+  {
+    "author_ids": [
+      "/root/renal_other_author"
+    ],
+    "reviews": [
+      {
+        "role": "disease-specialist",
+        "reviewer_id": "/root/renal_other_specialist_review",
+        "status": "approved",
+        "content_hash": "e6c78742c8199913efba298ebc2c0077913ff464d3b6773a1a2ade3d8fc0f91f",
+        "reviewed_at": "2026-10-21T18:45:48.180221+00:00",
+        "scope": "Independent AI clinical review of this final chapter revision: new diagnosis/staging/workup, commercial-testing and practical prescribing/monitoring additions, paired clinic-phrase consistency, and relevant ledger entries. EAU penile2026 staging/workup/treatment passages; eviQ4430 penile TIP schedule/supportive care; KEYTRUDA tissue-agnostic indication and modification passages. Read corrected content after coordinator resolutions. Existing legacy efficacy readouts, DOR audits and figures were inspected for context but are not all freshly source-recertified by this review. Cached primary text from October19–21 used; direct EAU web refresh on October21 returned an error. Original penile TIP efficacy/full safety and some legacy trial data remain abstract/access-limited as disclosed. No human specialist credential is implied.",
+        "checks": [
+          "Read chapter, paired phrase and source-audit; assessed clinical setting and adjacent-state boundaries.",
+          "Checked applicable risk/biomarker scope, regulatory versus guideline/off-label claims and current regimen selection boundaries.",
+          "Independently read supporting primary guideline/protocol/label passages for component doses, units, schedules, total course, clinically consequential monitoring and hold/stop thresholds.",
+          "Checked paired counseling for urgent symptoms, persistent toxicities and treatment-duration boundaries.",
+          "Reread coordinator corrections and their claim/source ledger revisions; no unresolved consequential finding within the stated scope."
+        ],
+        "findings": []
+      }
+    ]
+  },
+  {
+    "author_ids": [
+      "/root/renal_other_author"
+    ],
+    "reviews": [
+      {
+        "role": "disease-specialist",
+        "reviewer_id": "/root/renal_other_specialist_review",
+        "status": "approved",
+        "content_hash": "e6c78742c8199913efba298ebc2c0077913ff464d3b6773a1a2ade3d8fc0f91f",
+        "reviewed_at": "2026-10-21T18:45:48.180221+00:00",
+        "scope": "Independent AI clinical review of this final chapter revision: new diagnosis/staging/workup, commercial-testing and practical prescribing/monitoring additions, paired clinic-phrase consistency, and relevant ledger entries. EAU penile2026 staging/workup/treatment passages; eviQ4430 penile TIP schedule/supportive care; KEYTRUDA tissue-agnostic indication and modification passages. Read corrected content after coordinator resolutions. Existing legacy efficacy readouts, DOR audits and figures were inspected for context but are not all freshly source-recertified by this review. Cached primary text from October19–21 used; direct EAU web refresh on October21 returned an error. Original penile TIP efficacy/full safety and some legacy trial data remain abstract/access-limited as disclosed. No human specialist credential is implied.",
+        "checks": [
+          "Read chapter, paired phrase and source-audit; assessed clinical setting and adjacent-state boundaries.",
+          "Checked applicable risk/biomarker scope, regulatory versus guideline/off-label claims and current regimen selection boundaries.",
+          "Independently read supporting primary guideline/protocol/label passages for component doses, units, schedules, total course, clinically consequential monitoring and hold/stop thresholds.",
+          "Checked paired counseling for urgent symptoms, persistent toxicities and treatment-duration boundaries.",
+          "Reread coordinator corrections and their claim/source ledger revisions; no unresolved consequential finding within the stated scope."
+        ],
+        "findings": []
+      },
+      {
+        "role": "journal-editor",
+        "reviewer_id": "/root/renal_other_editor_review",
+        "status": "approved",
+        "content_hash": "e6c78742c8199913efba298ebc2c0077913ff464d3b6773a1a2ade3d8fc0f91f",
+        "reviewed_at": "2026-10-21T18:51:58.002662+00:00",
+        "scope": "Independent AI journal-editor review of complete clinical narrative/tables and paired clinic phrase for this final revision. Checked specialist utility, setting relevance, repetition, major qualifications, comparator naming, duration versus DOR, and preservation of practical safety detail. This is an editorial assessment, not a fresh primary-source verification of every legacy statistic or a human journal-editor credential; disease-specialist review remains separately required.",
+        "checks": [
+          "Read all diagnosis, staging, workup, commercial-testing, treatment, prescribing, counseling, surveillance, landmark and research content plus paired phrase.",
+          "Assessed unnecessary repetition versus justified decision/safety reinforcement; retained setting-specific rare-toxicity and evidence-access qualifications.",
+          "Checked named comparators, single-arm/extrapolation boundaries, planned course versus observed exposure/DOR, and actionable monitoring remained explicit.",
+          "Confirmed current specialist approval hash matched the unchanged clinical revision before adding this independent editorial record."
+        ],
+        "findings": []
+      }
+    ]
+  },
+  {
+    "reviews": [
+      {
+        "role": "disease-specialist",
+        "reviewer_id": "/root/takeaway_specialist",
+        "status": "approved",
+        "content_hash": "bd7ae910d5ed6fc481a13e4e3b49d81db498fbde559c7a5028ab608cc043eb8e",
+        "reviewed_at": "2026-10-26T15:11:59.466027+00:00",
+        "preferences_revision": "2026-10-26.3",
+        "preferences_sha256": "a19bf8d926bb6f141246c312095afce5af48350d4053b54e5f5005fcddb214e9",
+        "scope": "Presentation-only landmark evidence header relabeling and changelog. Compared final evidence, paired phrase and ledger against pre-edit baseline. Retained clinical content is not newly recertified; NCCN bibliography completeness is not certified.",
+        "checks": [
+          "EP-001, EP-004, EP-005, EP-006, EP-009, EP-012 and EP-013 read and applied within scope",
+          "No numerical outcome, comparator, duration, applicability qualification or source citation changed",
+          "Paired phrase and clinical ledger unchanged",
+          "Clinical review dates retained; source-access limits retained"
+        ],
+        "findings": []
+      },
+      {
+        "role": "journal-editor",
+        "reviewer_id": "/root/takeaway_editor",
+        "status": "approved",
+        "content_hash": "bd7ae910d5ed6fc481a13e4e3b49d81db498fbde559c7a5028ab608cc043eb8e",
+        "reviewed_at": "2026-10-26T15:15:38.656597+00:00",
+        "scope": "Scoped editorial review of landmark/key evidence table headings and cited takeaway reorganization against /tmp/handbook-takeaway-baseline. Checked current table text, retained outcome/duration/comparator cells, paired phrase preservation and presentation provenance mappings where added. Does not recertify legacy claims or NCCN bibliography completeness.",
+        "checks": [
+          "EP-001 concise specialist utility",
+          "EP-002 restrained emphasis",
+          "EP-004 source-adjacent citation preservation",
+          "EP-005 comparator and applicability limits retained",
+          "EP-006 planned duration and DOR unchanged",
+          "EP-009 interpretation does not imply equivalence or causality",
+          "EP-012 explicit takeaway/interpretation table content",
+          "EP-013 no claim of completed NCCN audit",
+          "Inspected changed row structure and interpretation in context; no new malformed landmark row found"
+        ],
+        "findings": [],
+        "preferences_revision": "2026-10-26.3",
+        "preferences_sha256": "a19bf8d926bb6f141246c312095afce5af48350d4053b54e5f5005fcddb214e9"
+      }
+    ],
+    "author_ids": [
+      "/root",
+      "/root/renal_other_author",
+      "/root/takeaways_nonprostate"
+    ]
+  },
+  {
+    "author_ids": [
+      "/root",
+      "/root/esmo_bladder_expansion",
+      "/root/esmo_kidney_expansion",
+      "/root/esmo_prostate_expansion",
+      "/root/renal_other_author",
+      "/root/takeaways_nonprostate"
+    ],
+    "reviews": [
+      {
+        "role": "disease-specialist",
+        "reviewer_id": "/root/esmo_specialist_review",
+        "status": "approved",
+        "content_hash": "91a7a36a05f8c995069b64ce346b9418696c1184b755f94cb24953ea9a9e1fec",
+        "reviewed_at": "2026-10-27T20:49:13.683231+00:00",
+        "scope": "Toripalimab/TIP new table, counseling and ledger against independently retrieved1209RO. Nonmetastatic locally advanced setting,25 patients with at least2 cycles, severe toxicity and planned course checked. Unclear pCR denominator appropriately omitted. Unchanged legacy clinical content excluded.",
+        "checks": [
+          "EP-004 independent retrieval and reading of primary abstract Methods, Results and tables; journal abstract access limits retained",
+          "EP-005 named comparators, population, evaluability denominators and endpoint definitions verified",
+          "EP-006 planned cycles, duration and caps distinguished from observed exposure and response duration; absent data not invented",
+          "EP-009 negative superiority results not treated as equivalence; exploratory signals not treated as established benefit",
+          "EP-010 separate specialist execution independent of authors; paired counseling checked",
+          "EP-012 treatment takeaway and consequential uncertainty preserved",
+          "EP-014 meeting/year, conference versus journal status and selected coverage boundaries verified"
+        ],
+        "findings": [],
+        "preferences_revision": "2026-10-27.2",
+        "preferences_sha256": "bf6b06fe4f00cfc502135a6266062a4b23cdf0f2229506beb9c3231a85125970"
+      },
+      {
+        "role": "journal-editor",
+        "reviewer_id": "/root/conference_ui",
+        "status": "approved",
+        "content_hash": "91a7a36a05f8c995069b64ce346b9418696c1184b755f94cb24953ea9a9e1fec",
+        "reviewed_at": "2026-10-27T20:48:58.421218+00:00",
+        "preferences_revision": "2026-10-27.2",
+        "preferences_sha256": "bf6b06fe4f00cfc502135a6266062a4b23cdf0f2229506beb9c3231a85125970",
+        "scope": "Toripalimab/TIP early-phase perioperative addition, paired counseling and source ledger. All unchanged legacy claims excluded from recertification.",
+        "checks": [
+          "Read editorial preference revision 2026-10-27.2 and review workflow.",
+          "Reviewed concise specialist wording, explicit population and comparator, treatment-duration/DOR reporting and consequential uncertainty without unnecessary emphasis.",
+          "Read new clinical rows and paired counseling against their ledger entries and cached original congress abstract Methods/Results/Conclusions for editorial applicability. Independent specialist review remains responsible for full clinical verification.",
+          "Checked new citation numbers resolve, source-adjacent citations and source-access limitations are retained, and no conference result is promoted to a new regulatory indication.",
+          "Checked negative results, subgroup analyses, phase I/II signals and journal companions are clearly distinguished from confirmatory practice evidence."
+        ],
+        "findings": []
+      }
+    ]
+  }
+]

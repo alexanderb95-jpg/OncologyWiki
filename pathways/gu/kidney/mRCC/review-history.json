@@ -1,0 +1,215 @@
+[
+  {
+    "author_ids": [
+      "/root",
+      "/root/renal_other_author"
+    ],
+    "reviews": [
+      {
+        "role": "disease-specialist",
+        "reviewer_id": "/root/renal_other_specialist_review",
+        "status": "approved",
+        "content_hash": "518939202c1b78ff59cd2e2a0bbd553f6e40bcf46711a8a79012652ed39d423e",
+        "reviewed_at": "2026-10-21T18:45:48.171904+00:00",
+        "scope": "Independent AI clinical review of this final chapter revision: new diagnosis/staging/workup, commercial-testing and practical prescribing/monitoring additions, paired clinic-phrase consistency, and relevant ledger entries. EAU RCC 2026 Chapters4–6; current manufacturer/DailyMed KEYTRUDA, OPDIVO, CABOMETYX, LENVIMA, WELIREG and INLYTA prescribing passages, including doses, indication restrictions and modification tables. Read corrected content after coordinator resolutions. Existing legacy efficacy readouts, DOR audits and figures were inspected for context but are not all freshly source-recertified by this review. Cached primary text from October19–21 used; direct EAU web refresh on October21 returned an error. Original penile TIP efficacy/full safety and some legacy trial data remain abstract/access-limited as disclosed. No human specialist credential is implied.",
+        "checks": [
+          "Read chapter, paired phrase and source-audit; assessed clinical setting and adjacent-state boundaries.",
+          "Checked applicable risk/biomarker scope, regulatory versus guideline/off-label claims and current regimen selection boundaries.",
+          "Independently read supporting primary guideline/protocol/label passages for component doses, units, schedules, total course, clinically consequential monitoring and hold/stop thresholds.",
+          "Checked paired counseling for urgent symptoms, persistent toxicities and treatment-duration boundaries.",
+          "Reread coordinator corrections and their claim/source ledger revisions; no unresolved consequential finding within the stated scope."
+        ],
+        "findings": [
+          {
+            "id": "kidney-mRCC-lenvatinib-dose",
+            "severity": "major",
+            "status": "resolved",
+            "resolution": "Clarified 20 mg versus 18 mg starting regimens and shared 14→10→8 mg reductions per LENVIMA Table3."
+          },
+          {
+            "id": "kidney-mRCC-cardiac-components",
+            "severity": "major",
+            "status": "resolved",
+            "resolution": "Added WELIREG Table3 grade3 hold/recovery/reduced restart and grade4 permanent stop for BOTH belzutifan and lenvatinib, mirrored in phrase."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "archived_at": "2026-10-21T18:59:15.116968+00:00",
+    "record": {
+      "author_ids": [
+        "/root",
+        "/root/renal_other_author"
+      ],
+      "reviews": [
+        {
+          "role": "disease-specialist",
+          "reviewer_id": "/root/renal_other_specialist_review",
+          "status": "approved",
+          "content_hash": "518939202c1b78ff59cd2e2a0bbd553f6e40bcf46711a8a79012652ed39d423e",
+          "reviewed_at": "2026-10-21T18:45:48.171904+00:00",
+          "scope": "Independent AI clinical review of this final chapter revision: new diagnosis/staging/workup, commercial-testing and practical prescribing/monitoring additions, paired clinic-phrase consistency, and relevant ledger entries. EAU RCC 2026 Chapters4–6; current manufacturer/DailyMed KEYTRUDA, OPDIVO, CABOMETYX, LENVIMA, WELIREG and INLYTA prescribing passages, including doses, indication restrictions and modification tables. Read corrected content after coordinator resolutions. Existing legacy efficacy readouts, DOR audits and figures were inspected for context but are not all freshly source-recertified by this review. Cached primary text from October19–21 used; direct EAU web refresh on October21 returned an error. Original penile TIP efficacy/full safety and some legacy trial data remain abstract/access-limited as disclosed. No human specialist credential is implied.",
+          "checks": [
+            "Read chapter, paired phrase and source-audit; assessed clinical setting and adjacent-state boundaries.",
+            "Checked applicable risk/biomarker scope, regulatory versus guideline/off-label claims and current regimen selection boundaries.",
+            "Independently read supporting primary guideline/protocol/label passages for component doses, units, schedules, total course, clinically consequential monitoring and hold/stop thresholds.",
+            "Checked paired counseling for urgent symptoms, persistent toxicities and treatment-duration boundaries.",
+            "Reread coordinator corrections and their claim/source ledger revisions; no unresolved consequential finding within the stated scope."
+          ],
+          "findings": [
+            {
+              "id": "kidney-mRCC-lenvatinib-dose",
+              "severity": "major",
+              "status": "resolved",
+              "resolution": "Clarified 20 mg versus 18 mg starting regimens and shared 14→10→8 mg reductions per LENVIMA Table3."
+            },
+            {
+              "id": "kidney-mRCC-cardiac-components",
+              "severity": "major",
+              "status": "resolved",
+              "resolution": "Added WELIREG Table3 grade3 hold/recovery/reduced restart and grade4 permanent stop for BOTH belzutifan and lenvatinib, mirrored in phrase."
+            }
+          ]
+        },
+        {
+          "role": "journal-editor",
+          "reviewer_id": "/root/renal_other_editor_review",
+          "status": "approved",
+          "content_hash": "9d189bde5722959223406a5a2bcb1ae3db335cd5049327eb9f72801af67f294a",
+          "reviewed_at": "2026-10-21T18:56:06.210280+00:00",
+          "scope": "Independent AI journal-editor review of complete clinical narrative/tables and paired clinic phrase, followed by rereading coordinator edits and documented resolutions for this final revision. Checked concise specialist utility, setting relevance, duplication, major qualifications, comparator naming, planned duration versus DOR and preservation of safety detail. This editorial approval does not replace the required independent specialist re-review of clinical consistency corrections, freshly verify every legacy statistic or imply human credentials.",
+          "checks": [
+            "Read the complete clinical narrative and paired phrase before proposing edits.",
+            "Sent specific duplicate/setting-consistency findings to coordinator without silently editing approved clinical files.",
+            "Reread revised passages and checked retained dosing, comparator, duration, monitoring and source citations.",
+            "Confirmed major editorial findings resolved; clinical changes must receive fresh specialist approval of this same hash."
+          ],
+          "findings": [
+            {
+              "id": "mrcc-repetition",
+              "severity": "minor",
+              "status": "resolved",
+              "resolution": "Removed duplicated first-line selection bullets and repeated cardiac-hold sentence; regimen choices, doses, comparative safety and the full practical cardiac rule remain."
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "author_ids": [
+      "/root",
+      "/root/renal_other_author"
+    ],
+    "reviews": [
+      {
+        "role": "disease-specialist",
+        "reviewer_id": "/root/renal_other_specialist_review",
+        "status": "approved",
+        "content_hash": "9d189bde5722959223406a5a2bcb1ae3db335cd5049327eb9f72801af67f294a",
+        "reviewed_at": "2026-10-21T18:59:15.117925+00:00",
+        "scope": "Independent AI clinical review of this final chapter revision: new diagnosis/staging/workup, commercial-testing and practical prescribing/monitoring additions, paired clinic-phrase consistency, and relevant ledger entries. EAU RCC 2026 Chapters4–6; current manufacturer/DailyMed KEYTRUDA, OPDIVO, CABOMETYX, LENVIMA, WELIREG and INLYTA prescribing passages, including doses, indication restrictions and modification tables. Read corrected content after coordinator resolutions. Existing legacy efficacy readouts, DOR audits and figures were inspected for context but are not all freshly source-recertified by this review. Cached primary text from October19–21 used; direct EAU web refresh on October21 returned an error. Original penile TIP efficacy/full safety and some legacy trial data remain abstract/access-limited as disclosed. No human specialist credential is implied. Follow-up independent review after journal-editor changes: Re-read editorial removal of repeated selection bullets and duplicate cardiac instruction; regimen doses, eligibility, important adverse effects and both-component cardiac actions remain in prescribing/counseling and paired phrase.",
+        "checks": [
+          "Read chapter, paired phrase and source-audit; assessed clinical setting and adjacent-state boundaries.",
+          "Checked applicable risk/biomarker scope, regulatory versus guideline/off-label claims and current regimen selection boundaries.",
+          "Independently read supporting primary guideline/protocol/label passages for component doses, units, schedules, total course, clinically consequential monitoring and hold/stop thresholds.",
+          "Checked paired counseling for urgent symptoms, persistent toxicities and treatment-duration boundaries.",
+          "Reread coordinator corrections and their claim/source ledger revisions; no unresolved consequential finding within the stated scope.",
+          "Verified final editorial changes preserve clinically important meaning and applicable citations; reread revised ledger and unchanged paired phrase."
+        ],
+        "findings": [
+          {
+            "id": "kidney-mRCC-lenvatinib-dose",
+            "severity": "major",
+            "status": "resolved",
+            "resolution": "Clarified 20 mg versus 18 mg starting regimens and shared 14→10→8 mg reductions per LENVIMA Table3."
+          },
+          {
+            "id": "kidney-mRCC-cardiac-components",
+            "severity": "major",
+            "status": "resolved",
+            "resolution": "Added WELIREG Table3 grade3 hold/recovery/reduced restart and grade4 permanent stop for BOTH belzutifan and lenvatinib, mirrored in phrase."
+          },
+          {
+            "id": "kidney-mRCC-editor-rereview",
+            "severity": "minor",
+            "status": "resolved",
+            "resolution": "Re-read editorial removal of repeated selection bullets and duplicate cardiac instruction; regimen doses, eligibility, important adverse effects and both-component cardiac actions remain in prescribing/counseling and paired phrase."
+          }
+        ]
+      },
+      {
+        "role": "journal-editor",
+        "reviewer_id": "/root/renal_other_editor_review",
+        "status": "approved",
+        "content_hash": "9d189bde5722959223406a5a2bcb1ae3db335cd5049327eb9f72801af67f294a",
+        "reviewed_at": "2026-10-21T18:56:06.210280+00:00",
+        "scope": "Independent AI journal-editor review of complete clinical narrative/tables and paired clinic phrase, followed by rereading coordinator edits and documented resolutions for this final revision. Checked concise specialist utility, setting relevance, duplication, major qualifications, comparator naming, planned duration versus DOR and preservation of safety detail. This editorial approval does not replace the required independent specialist re-review of clinical consistency corrections, freshly verify every legacy statistic or imply human credentials.",
+        "checks": [
+          "Read the complete clinical narrative and paired phrase before proposing edits.",
+          "Sent specific duplicate/setting-consistency findings to coordinator without silently editing approved clinical files.",
+          "Reread revised passages and checked retained dosing, comparator, duration, monitoring and source citations.",
+          "Confirmed major editorial findings resolved; clinical changes must receive fresh specialist approval of this same hash."
+        ],
+        "findings": [
+          {
+            "id": "mrcc-repetition",
+            "severity": "minor",
+            "status": "resolved",
+            "resolution": "Removed duplicated first-line selection bullets and repeated cardiac-hold sentence; regimen choices, doses, comparative safety and the full practical cardiac rule remain."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "reviews": [
+      {
+        "role": "disease-specialist",
+        "reviewer_id": "/root/takeaway_specialist",
+        "status": "approved",
+        "content_hash": "1d1ca9d3e33335fd7b61c2515162879db0483dd2fd6c1039ad22c6b5f052a468",
+        "reviewed_at": "2026-10-26T15:15:52.962280+00:00",
+        "preferences_revision": "2026-10-26.3",
+        "preferences_sha256": "a19bf8d926bb6f141246c312095afce5af48350d4053b54e5f5005fcddb214e9",
+        "scope": "Scoped landmark takeaway reorganization. Independently compared new summaries with baseline numerical rows, treatment selection and prescribing passages and source-audit mappings. No new source retrieval or blanket legacy claim recertification. NCCN bibliography completeness remains outside this approval.",
+        "checks": [
+          "EP-001, EP-004, EP-005, EP-006, EP-009, EP-012, EP-013 applied within scope",
+          "Summaries preserve comparator, population, endpoint, uncertainty, approved-versus-trial boundaries",
+          "Existing numerical outcomes, duration, DOR and paired counseling retained",
+          "Re-read final editorial refinements and audited provenance; no complete NCCN audit claimed"
+        ],
+        "findings": []
+      },
+      {
+        "role": "journal-editor",
+        "reviewer_id": "/root/takeaway_editor",
+        "status": "approved",
+        "content_hash": "1d1ca9d3e33335fd7b61c2515162879db0483dd2fd6c1039ad22c6b5f052a468",
+        "reviewed_at": "2026-10-26T15:15:38.653966+00:00",
+        "scope": "Scoped editorial review of landmark/key evidence table headings and cited takeaway reorganization against /tmp/handbook-takeaway-baseline. Checked current table text, retained outcome/duration/comparator cells, paired phrase preservation and presentation provenance mappings where added. Does not recertify legacy claims or NCCN bibliography completeness.",
+        "checks": [
+          "EP-001 concise specialist utility",
+          "EP-002 restrained emphasis",
+          "EP-004 source-adjacent citation preservation",
+          "EP-005 comparator and applicability limits retained",
+          "EP-006 planned duration and DOR unchanged",
+          "EP-009 interpretation does not imply equivalence or causality",
+          "EP-012 explicit takeaway/interpretation table content",
+          "EP-013 no claim of completed NCCN audit",
+          "Inspected changed row structure and interpretation in context; no new malformed landmark row found"
+        ],
+        "findings": [],
+        "preferences_revision": "2026-10-26.3",
+        "preferences_sha256": "a19bf8d926bb6f141246c312095afce5af48350d4053b54e5f5005fcddb214e9"
+      }
+    ],
+    "author_ids": [
+      "/root",
+      "/root/renal_other_author",
+      "/root/takeaways_nonprostate"
+    ]
+  }
+]

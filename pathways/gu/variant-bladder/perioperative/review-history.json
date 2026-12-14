@@ -1,0 +1,268 @@
+[
+  {
+    "author_ids": [
+      "/root",
+      "/root/urothelial_author"
+    ],
+    "reviews": [
+      {
+        "role": "disease-specialist",
+        "reviewer_id": "/root/urothelial_specialist_review",
+        "status": "approved",
+        "content_hash": "95ba3e6977f58dac74f073935f633569395b3c220ca97ecf66fd05050cf5fcfa",
+        "reviewed_at": "2026-10-21T18:56:20.165453+00:00",
+        "scope": "Independent AI disease-and-indication review of the 2026-10-21 diagnosis/staging, workup, commercial testing, operational prescribing and monitoring additions, paired phrase and claim ledger; final corrective passages re-read. Primary label/guideline/protocol text checked against doses, durations, eligibility, assay applicability and safety actions. Existing landmark efficacy/readouts were checked for internal consistency and retained limitations, not exhaustively recertified against every original publication. This is an AI review, not human specialist certification.",
+        "checks": [
+          "Read clinical chapter, paired phrase and source-audit records; verified linked source identifiers and additions against retrieved primary passages.",
+          "Checked current US indication boundaries separately from guideline-supported off-label protocols and investigational use.",
+          "Checked component doses, routes, schedules, caps, renal restrictions and key hold/restart/permanent-stop thresholds.",
+          "Checked disease definitions, TNM/risk classification and commercial-test setting applicability, prognosis/prediction/utility boundaries.",
+          "Preserved planned treatment duration versus observed exposure and DOR versus nonresponse endpoints; retained access-limited legacy readouts.",
+          "Re-read coordinator corrections and confirmed essential counseling and source-specific limitations."
+        ],
+        "findings": [
+          {
+            "id": "adjuvant-nivolumab-after-nac",
+            "severity": "major",
+            "status": "resolved",
+            "resolution": "Removed incorrect exclusion of patients with prior NAC from nivolumab eligibility in evidence and both paired-phrase occurrences. OPDIVO section14.10 supports residual ypT2-ypT4a/ypN+ after neoadjuvant cisplatin; histology and prior ICI boundaries remain explicit."
+          },
+          {
+            "id": "variant-mrd-applicability",
+            "severity": "major",
+            "status": "resolved",
+            "resolution": "Signatera/atezolizumab utility is restricted to trial-defined urothelial MIBC and is not represented as independently established for small-cell/pure non-UC histologies."
+          },
+          {
+            "id": "agent-specific-pneumonitis",
+            "severity": "major",
+            "status": "resolved",
+            "resolution": "Pembrolizumab recurrence rule separately identified; other agents use their specific label tables."
+          },
+          {
+            "id": "staging-source-location",
+            "severity": "minor",
+            "status": "resolved",
+            "resolution": "EAU source record now includes actual TNM9 sections4.3-4.4/Table4.1, printed pages11-12."
+          }
+        ],
+        "source_context": {
+          "retrieved_source_cache": "/Users/Alex/Documents/ChatGPT/Clinical/work/urothelial-handbook-20261021",
+          "primary_sources": [
+            "EAU 2026 MIBC full guideline",
+            "CAGMO small-cell bladder consensus guideline,2013",
+            "eviQ4036 perioperative gemcitabine/cisplatin protocol",
+            "eviQ1220 cisplatin/etoposide protocol",
+            "IMFINZI US prescribing information, May2026 bladder indications",
+            "OPDIVO US prescribing information, current retrieved label",
+            "KEYTRUDA US prescribing information, July2026",
+            "Signatera CDx FDA technical document, P260004",
+            "TECENTRIQ US prescribing information, current2026 label",
+            "PADCEV US prescribing information, July2026"
+          ],
+          "access_boundaries": "EA8141 original dosing supplement unavailable; eviQ schedule explicitly identified as an operational example. ANKTIVA older DailyMed indication is separated from the independently opened October 14 FDA expansion. No hidden full-text access is assumed."
+        }
+      },
+      {
+        "role": "journal-editor",
+        "reviewer_id": "/root/urothelial_editor_review",
+        "status": "approved",
+        "content_hash": "5f1ef536d14115ad89efa407db08d0ce11b3477575cfb4891295eac8fbfcf59b",
+        "reviewed_at": "2026-10-21T19:07:46.891493+00:00",
+        "scope": "Independent AI journal-editor review of complete evidence chapter and paired clinic phrase, source-adjacent citations, source-list and audit scope/access metadata. Reviewed diagnosis, staging, workup, testing, prescribing, monitoring, sequencing, duration/DOR and research boundaries for concise specialist utility and internal consistency; re-read coordinator corrections. This editorial review does not independently recertify unchanged legacy quantitative outcomes or replace the disease-specialist primary-source review.",
+        "checks": [
+          "Read complete evidence and paired phrase; checked setting relevance and repetition.",
+          "Preserved named comparator, dose, duration, serious toxicity, monitoring cadence and uncertainty in proposed shortening.",
+          "Checked numbered citation targets and separation of FDA, guideline, protocol and investigational statements.",
+          "Re-read final corrected passages and audit revision history; author/coordinator made edits, reviewer did not author clinical content."
+        ],
+        "findings": [
+          {
+            "id": "variant-filler",
+            "severity": "minor",
+            "status": "resolved",
+            "resolution": "Removed unsupported no-decision SMARCB1 placeholder and duplicate research-gap paragraph; subtype-specific uncertainty and practical platinum-etoposide remain."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "author_ids": [
+      "/root",
+      "/root/urothelial_author"
+    ],
+    "reviews": [
+      {
+        "role": "disease-specialist",
+        "reviewer_id": "/root/urothelial_specialist_review",
+        "status": "approved",
+        "content_hash": "95ba3e6977f58dac74f073935f633569395b3c220ca97ecf66fd05050cf5fcfa",
+        "reviewed_at": "2026-10-21T18:56:20.165453+00:00",
+        "scope": "Independent AI disease-and-indication review of the 2026-10-21 diagnosis/staging, workup, commercial testing, operational prescribing and monitoring additions, paired phrase and claim ledger; final corrective passages re-read. Primary label/guideline/protocol text checked against doses, durations, eligibility, assay applicability and safety actions. Existing landmark efficacy/readouts were checked for internal consistency and retained limitations, not exhaustively recertified against every original publication. This is an AI review, not human specialist certification.",
+        "checks": [
+          "Read clinical chapter, paired phrase and source-audit records; verified linked source identifiers and additions against retrieved primary passages.",
+          "Checked current US indication boundaries separately from guideline-supported off-label protocols and investigational use.",
+          "Checked component doses, routes, schedules, caps, renal restrictions and key hold/restart/permanent-stop thresholds.",
+          "Checked disease definitions, TNM/risk classification and commercial-test setting applicability, prognosis/prediction/utility boundaries.",
+          "Preserved planned treatment duration versus observed exposure and DOR versus nonresponse endpoints; retained access-limited legacy readouts.",
+          "Re-read coordinator corrections and confirmed essential counseling and source-specific limitations."
+        ],
+        "findings": [
+          {
+            "id": "adjuvant-nivolumab-after-nac",
+            "severity": "major",
+            "status": "resolved",
+            "resolution": "Removed incorrect exclusion of patients with prior NAC from nivolumab eligibility in evidence and both paired-phrase occurrences. OPDIVO section14.10 supports residual ypT2-ypT4a/ypN+ after neoadjuvant cisplatin; histology and prior ICI boundaries remain explicit."
+          },
+          {
+            "id": "variant-mrd-applicability",
+            "severity": "major",
+            "status": "resolved",
+            "resolution": "Signatera/atezolizumab utility is restricted to trial-defined urothelial MIBC and is not represented as independently established for small-cell/pure non-UC histologies."
+          },
+          {
+            "id": "agent-specific-pneumonitis",
+            "severity": "major",
+            "status": "resolved",
+            "resolution": "Pembrolizumab recurrence rule separately identified; other agents use their specific label tables."
+          },
+          {
+            "id": "staging-source-location",
+            "severity": "minor",
+            "status": "resolved",
+            "resolution": "EAU source record now includes actual TNM9 sections4.3-4.4/Table4.1, printed pages11-12."
+          }
+        ],
+        "source_context": {
+          "retrieved_source_cache": "/Users/Alex/Documents/ChatGPT/Clinical/work/urothelial-handbook-20261021",
+          "primary_sources": [
+            "EAU 2026 MIBC full guideline",
+            "CAGMO small-cell bladder consensus guideline,2013",
+            "eviQ4036 perioperative gemcitabine/cisplatin protocol",
+            "eviQ1220 cisplatin/etoposide protocol",
+            "IMFINZI US prescribing information, May2026 bladder indications",
+            "OPDIVO US prescribing information, current retrieved label",
+            "KEYTRUDA US prescribing information, July2026",
+            "Signatera CDx FDA technical document, P260004",
+            "TECENTRIQ US prescribing information, current2026 label",
+            "PADCEV US prescribing information, July2026"
+          ],
+          "access_boundaries": "EA8141 original dosing supplement unavailable; eviQ schedule explicitly identified as an operational example. ANKTIVA older DailyMed indication is separated from the independently opened October 14 FDA expansion. No hidden full-text access is assumed."
+        }
+      },
+      {
+        "role": "journal-editor",
+        "reviewer_id": "/root/urothelial_editor_review",
+        "status": "approved",
+        "content_hash": "5f1ef536d14115ad89efa407db08d0ce11b3477575cfb4891295eac8fbfcf59b",
+        "reviewed_at": "2026-10-21T19:07:46.891493+00:00",
+        "scope": "Independent AI journal-editor review of complete evidence chapter and paired clinic phrase, source-adjacent citations, source-list and audit scope/access metadata. Reviewed diagnosis, staging, workup, testing, prescribing, monitoring, sequencing, duration/DOR and research boundaries for concise specialist utility and internal consistency; re-read coordinator corrections. This editorial review does not independently recertify unchanged legacy quantitative outcomes or replace the disease-specialist primary-source review.",
+        "checks": [
+          "Read complete evidence and paired phrase; checked setting relevance and repetition.",
+          "Preserved named comparator, dose, duration, serious toxicity, monitoring cadence and uncertainty in proposed shortening.",
+          "Checked numbered citation targets and separation of FDA, guideline, protocol and investigational statements.",
+          "Re-read final corrected passages and audit revision history; author/coordinator made edits, reviewer did not author clinical content."
+        ],
+        "findings": [
+          {
+            "id": "variant-filler",
+            "severity": "minor",
+            "status": "resolved",
+            "resolution": "Removed unsupported no-decision SMARCB1 placeholder and duplicate research-gap paragraph; subtype-specific uncertainty and practical platinum-etoposide remain."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "author_ids": [
+      "/root",
+      "/root/urothelial_author"
+    ],
+    "reviews": [
+      {
+        "role": "disease-specialist",
+        "reviewer_id": "/root/urothelial_specialist_review",
+        "status": "approved",
+        "content_hash": "5f1ef536d14115ad89efa407db08d0ce11b3477575cfb4891295eac8fbfcf59b",
+        "reviewed_at": "2026-10-21T19:12:11.370703+00:00",
+        "scope": "Independent AI disease-and-indication review of the 2026-10-21 diagnosis/staging, workup, commercial testing, operational prescribing and monitoring additions, paired phrase and claim ledger; final corrective passages re-read. Primary label/guideline/protocol text checked against doses, durations, eligibility, assay applicability and safety actions. Existing landmark efficacy/readouts were checked for internal consistency and retained limitations, not exhaustively recertified against every original publication. This is an AI review, not human specialist certification. Final post-editor review: independently reread audit revision history and the affected final clinical/paired-phrase passages; accepted editorial shortening only where clinical meaning and limitations remain. This is not a hash-only renewal.",
+        "checks": [
+          "Read clinical chapter, paired phrase and source-audit records; verified linked source identifiers and additions against retrieved primary passages.",
+          "Checked current US indication boundaries separately from guideline-supported off-label protocols and investigational use.",
+          "Checked component doses, routes, schedules, caps, renal restrictions and key hold/restart/permanent-stop thresholds.",
+          "Checked disease definitions, TNM/risk classification and commercial-test setting applicability, prognosis/prediction/utility boundaries.",
+          "Preserved planned treatment duration versus observed exposure and DOR versus nonresponse endpoints; retained access-limited legacy readouts.",
+          "Re-read coordinator corrections and confirmed essential counseling and source-specific limitations.",
+          "Reread removal of irrelevant SMARCB1 row and duplicate research line; retained histology-specific evidence boundaries, residual high-risk UC eligibility after neoadjuvant cisplatin, and assay utility restriction for small-cell/pure non-UC disease."
+        ],
+        "findings": [
+          {
+            "id": "adjuvant-nivolumab-after-nac",
+            "severity": "major",
+            "status": "resolved",
+            "resolution": "Removed incorrect exclusion of patients with prior NAC from nivolumab eligibility in evidence and both paired-phrase occurrences. OPDIVO section14.10 supports residual ypT2-ypT4a/ypN+ after neoadjuvant cisplatin; histology and prior ICI boundaries remain explicit."
+          },
+          {
+            "id": "variant-mrd-applicability",
+            "severity": "major",
+            "status": "resolved",
+            "resolution": "Signatera/atezolizumab utility is restricted to trial-defined urothelial MIBC and is not represented as independently established for small-cell/pure non-UC histologies."
+          },
+          {
+            "id": "agent-specific-pneumonitis",
+            "severity": "major",
+            "status": "resolved",
+            "resolution": "Pembrolizumab recurrence rule separately identified; other agents use their specific label tables."
+          },
+          {
+            "id": "staging-source-location",
+            "severity": "minor",
+            "status": "resolved",
+            "resolution": "EAU source record now includes actual TNM9 sections4.3-4.4/Table4.1, printed pages11-12."
+          }
+        ],
+        "source_context": {
+          "retrieved_source_cache": "/Users/Alex/Documents/ChatGPT/Clinical/work/urothelial-handbook-20261021",
+          "primary_sources": [
+            "EAU 2026 MIBC full guideline",
+            "CAGMO small-cell bladder consensus guideline,2013",
+            "eviQ4036 perioperative gemcitabine/cisplatin protocol",
+            "eviQ1220 cisplatin/etoposide protocol",
+            "IMFINZI US prescribing information, May2026 bladder indications",
+            "OPDIVO US prescribing information, current retrieved label",
+            "KEYTRUDA US prescribing information, July2026",
+            "Signatera CDx FDA technical document, P260004",
+            "TECENTRIQ US prescribing information, current2026 label",
+            "PADCEV US prescribing information, July2026"
+          ],
+          "access_boundaries": "EA8141 original dosing supplement unavailable; eviQ schedule explicitly identified as an operational example. ANKTIVA older DailyMed indication is separated from the independently opened October 14 FDA expansion. No hidden full-text access is assumed.",
+          "final_editorial_rereview": "Reread removal of irrelevant SMARCB1 row and duplicate research line; retained histology-specific evidence boundaries, residual high-risk UC eligibility after neoadjuvant cisplatin, and assay utility restriction for small-cell/pure non-UC disease."
+        }
+      },
+      {
+        "role": "journal-editor",
+        "reviewer_id": "/root/urothelial_editor_review",
+        "status": "approved",
+        "content_hash": "5f1ef536d14115ad89efa407db08d0ce11b3477575cfb4891295eac8fbfcf59b",
+        "reviewed_at": "2026-10-21T19:07:46.891493+00:00",
+        "scope": "Independent AI journal-editor review of complete evidence chapter and paired clinic phrase, source-adjacent citations, source-list and audit scope/access metadata. Reviewed diagnosis, staging, workup, testing, prescribing, monitoring, sequencing, duration/DOR and research boundaries for concise specialist utility and internal consistency; re-read coordinator corrections. This editorial review does not independently recertify unchanged legacy quantitative outcomes or replace the disease-specialist primary-source review.",
+        "checks": [
+          "Read complete evidence and paired phrase; checked setting relevance and repetition.",
+          "Preserved named comparator, dose, duration, serious toxicity, monitoring cadence and uncertainty in proposed shortening.",
+          "Checked numbered citation targets and separation of FDA, guideline, protocol and investigational statements.",
+          "Re-read final corrected passages and audit revision history; author/coordinator made edits, reviewer did not author clinical content."
+        ],
+        "findings": [
+          {
+            "id": "variant-filler",
+            "severity": "minor",
+            "status": "resolved",
+            "resolution": "Removed unsupported no-decision SMARCB1 placeholder and duplicate research-gap paragraph; subtype-specific uncertainty and practical platinum-etoposide remain."
+          }
+        ]
+      }
+    ]
+  }
+]

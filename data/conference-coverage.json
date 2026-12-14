@@ -1,0 +1,269 @@
+{
+  "meeting": "ESMO 2026",
+  "survey_date": "2026-10-29",
+  "scope": "Selected decision-relevant GU reports. Inclusion is not a claim of exhaustive conference coverage. Exclusions, access gaps and trial-in-progress reports remain visible for future scheduled checks.",
+  "groups": {
+    "prostate": {
+      "date": "2026-10-27",
+      "included": [
+        {
+          "trial_id": "capitello-281",
+          "readout_id": "capitello-281-os",
+          "trial": "CAPItello-281 updated survival",
+          "abstract": "LBA56",
+          "chapter": "mHSPC"
+        },
+        {
+          "trial_id": "proteus",
+          "readout_id": "proteus-substudy",
+          "trial": "PROTEUS substudy uses a surgery-alone control",
+          "abstract": "LBA53",
+          "chapter": "localized-high-risk"
+        },
+        {
+          "trial_id": "keynote-365",
+          "readout_id": "keynote-365-nepc",
+          "trial": "KEYNOTE-365 offers a randomized NEPC signal",
+          "abstract": "2217RO",
+          "chapter": "neuroendocrine-small-cell"
+        },
+        {
+          "trial_id": "peace-1",
+          "readout_id": "peace-1-long-term",
+          "trial": "PEACE-1 long-term survival",
+          "abstract": "2215O",
+          "chapter": "mHSPC"
+        },
+        {
+          "trial_id": "enzarad",
+          "readout_id": "enzarad-journal-update",
+          "trial": "ENZARAD publication confirms a negative overall result",
+          "abstract": "JCO-26-01794",
+          "chapter": "localized-high-risk"
+        },
+        {
+          "trial_id": "nct06800313-jnj-6143",
+          "readout_id": "jnj-6143-esmo-2026",
+          "trial": "JNJ-6143 RIPTAC phase I",
+          "abstract": "2216O",
+          "chapter": "mCRPC",
+          "current_primary_readout_id": "jnj-6143-esmo-2026-presentation-20260921",
+          "prior_readout_ids": [
+            "jnj-6143-esmo-2026-abstract-20260318"
+          ],
+          "status": "updated official presenter deck retrieved 2026-10-29; earlier abstract preserved"
+        }
+      ],
+      "preserved": [
+        {
+          "trial_id": "dasl-hicap",
+          "readout_id": "dasl-hicap",
+          "trial": "DASL-HiCaP",
+          "status": "preserved from prior ESMO 2026 coverage"
+        }
+      ],
+      "not_added": [
+        {
+          "trial": "ARACOG 48-week update",
+          "reason": "ESMO 2026 report found but original ESMO abstract not yet retrieved. ASCO 2026 24-week abstract cannot substitute for the ESMO update."
+        },
+        {
+          "trial": "TALAPRO-3 ctDNA and PRO analyses, 2219RO/2222RO",
+          "reason": "Secondary biomarker/PRO analyses identified for later review; main efficacy readout must not be relabeled as a new ESMO result."
+        },
+        {
+          "trial": "KLK2-comPAS/pasritamig",
+          "reason": "Trial-in-progress design is not an efficacy result."
+        },
+        {
+          "trial": "CELC-G-201 gedatolisib/darolutamide",
+          "reason": "Early-phase signal identified, not prioritized over randomized studies in this pass."
+        }
+      ],
+      "scope": "Focused clinically consequential prostate expansion, not exhaustive abstract inclusion."
+    },
+    "bladder": {
+      "searched_at": "2026-10-27",
+      "scope": "Focused primary-source expansion of urothelial and rare GU ESMO 2026, not exhaustive programme audit",
+      "included": [
+        {
+          "trial_id": "keynote-866",
+          "readout_id": "keynote-866",
+          "trial": "KEYNOTE-866",
+          "abstract": "4735O",
+          "chapter": "bladder/neoadjuvant-mibc"
+        },
+        {
+          "trial_id": "energize-ca017-078",
+          "readout_id": "energize",
+          "trial": "ENERGIZE / CA017-078",
+          "abstract": "4736O",
+          "chapter": "bladder/neoadjuvant-mibc"
+        },
+        {
+          "trial_id": "potomac",
+          "readout_id": "potomac-papillary",
+          "trial": "POTOMAC papillary-only subgroup",
+          "abstract": "4737RO",
+          "chapter": "bladder/nmibc"
+        },
+        {
+          "trial_id": "trophy-u-01",
+          "readout_id": "trophy-u01-cohort7",
+          "trial": "TROPHY-U-01 cohort 7",
+          "abstract": "4742O",
+          "chapter": "bladder/mUC"
+        },
+        {
+          "trial_id": "wutsup-02",
+          "readout_id": "wutsup-02",
+          "trial": "WUTSUP-02",
+          "abstract": "4749RO",
+          "chapter": "utuc/neoadjuvant-node-positive"
+        },
+        {
+          "trial_id": "ixotatug-gct",
+          "readout_id": "ixotatug-gct",
+          "trial": "Ixotatug vedotin GCT cohort",
+          "abstract": "1210RO",
+          "chapter": "testis/relapsed-refractory"
+        },
+        {
+          "trial_id": "toripalimab-tip",
+          "readout_id": "toripalimab-tip",
+          "trial": "Neoadjuvant toripalimab plus TIP",
+          "abstract": "1209RO",
+          "chapter": "penile/advanced"
+        }
+      ],
+      "preserved": [
+        {
+          "trial_id": "volga",
+          "readout_id": "volga",
+          "trial": "VOLGA",
+          "abstract": "LBA2",
+          "status": "preserved from prior ESMO 2026 coverage"
+        }
+      ],
+      "deferred": [
+        {
+          "trial": "KEYNOTE-905 ad hoc / KEYNOTE-B15 ctDNA and HRQoL / NIAGARA molecular subtypes",
+          "abstracts": [
+            "4733O",
+            "4734O",
+            "4738RO",
+            "4741RO"
+          ],
+          "reason": "Prioritized new comparative efficacy and other disease settings over secondary analyses for this expansion. Primary abstract retrieval pending."
+        },
+        {
+          "trial": "GDFather-NEO",
+          "abstract": "4757RO",
+          "reason": "Early phase MIBC analysis deferred behind randomized phase III readouts and UTUC coverage."
+        },
+        {
+          "trial": "GDFather-NEO primary abstract reviewed",
+          "abstract": "4757RO",
+          "reason": "Exploratory sequential assignment,28 efficacy-evaluable, mixed cystectomy/re-TURBT and no comparative EFS estimate. Deferred from concise issue behind phase III MIBC and rare-GU signals."
+        },
+        {
+          "trial": "EV-209",
+          "reason": "Identified as trial-in-progress, no efficacy readout verified. Keep surveillance task, do not imply bladder-preservation efficacy."
+        }
+      ],
+      "no_verified_new_readout": [
+        "Urethral cancer"
+      ],
+      "search_queries": [
+        "ESMO 2026 KEYNOTE-866 CA017-078 abstract",
+        "ESMO 2026 POTOMAC papillary only abstract",
+        "ESMO 2026 bladder NMIBC metastatic urothelial important trials highlights",
+        "ESMO 2026 testicular penile urethral upper tract trial results",
+        "ESMO 2026 testicular trial results",
+        "ESMO 2026 penile trial",
+        "ESMO 2026 urethral trial"
+      ],
+      "discovery_sources": [
+        "https://oncodaily.com/genitourinary-oncology/bladder-cancer-esmo-2026",
+        "https://www.ioncol.com/article/NewsInfo.aspx?id=14095"
+      ],
+      "access_notes": [
+        "Ixotatug original1210RO abstract12 treated/10 evaluable differs from later sponsor presentation report11 patients. Abstract readout labeled explicitly, updated primary slides needed."
+      ]
+    },
+    "kidney": [
+      {
+        "trial_id": "litespark-012",
+        "readout_id": "litespark012-esmo-2026",
+        "trial": "LITESPARK-012 does not support first-line triplet intensification",
+        "abstract": "3586O",
+        "status": "included",
+        "priority": "essential randomized readout",
+        "chapter": "mrcc"
+      },
+      {
+        "trial_id": "litespark-011",
+        "readout_id": "litespark011-final-esmo-2026",
+        "trial": "LITESPARK-011 final analysis retains response benefit but no significant OS gain",
+        "abstract": "3587O",
+        "status": "included",
+        "priority": "essential randomized readout",
+        "chapter": "mrcc"
+      },
+      {
+        "trial_id": "keynote-564",
+        "readout_id": "keynote564-final-esmo-2026",
+        "trial": "KEYNOTE-564 maintains survival benefit at seven years",
+        "abstract": "3589RO",
+        "status": "included",
+        "priority": "essential randomized readout",
+        "chapter": "adjuvant-ccrcc"
+      },
+      {
+        "trial_id": "xmab819",
+        "readout_id": "xmab819-esmo-2026",
+        "trial": "XmAb819 adds an early T-cell engager signal in heavily pretreated RCC",
+        "abstract": "3588O",
+        "status": "included",
+        "priority": "selected early-phase signal",
+        "chapter": "mrcc"
+      },
+      {
+        "trial_id": "reprint",
+        "readout_id": "reprint-esmo-2026",
+        "trial": "REPRINT signal is confined to medullary-phenotype tumors in a tiny cohort",
+        "abstract": "3612RO",
+        "status": "included",
+        "priority": "selected early-phase signal",
+        "chapter": "non-clear-cell"
+      },
+      {
+        "trial_id": "swog-s2200-papmet2",
+        "readout_id": "papmet2-esmo-2026",
+        "trial": "SWOG S2200/PAPMET2",
+        "abstract": "3591RO",
+        "status": "included",
+        "priority": "randomized papillary RCC evidence with severe limitations",
+        "chapter": "non-clear-cell"
+      },
+      {
+        "trial_id": "pe-pe",
+        "readout_id": "pe-pe",
+        "trial": "PE-PE",
+        "status": "included by separate parent task",
+        "priority": "oligometastatic RCC randomized study",
+        "chapter": "oligometastatic"
+      },
+      {
+        "trial": "SUNNIFORECAST",
+        "status": "considered; not added as an ESMO2026 readout",
+        "reason": "Existing primary and 2026 subtype publications retained. No distinct ESMO2026 randomized follow-up was verified in this focused search."
+      },
+      {
+        "trial": "Other exploratory RCC biomarker abstracts",
+        "status": "not exhaustively covered",
+        "reason": "Prioritized decision-relevant randomized efficacy and selected rare-histology or first-in-human signals. No claim of complete abstract-book coverage."
+      }
+    ]
+  }
+}

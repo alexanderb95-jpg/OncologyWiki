@@ -1,0 +1,1244 @@
+{
+  "schema_version": 1,
+  "setting_id": "gu/utuc/neoadjuvant-node-positive",
+  "searched_at": "2026-10-21",
+  "review_scope": "Preoperative systemic treatment for high-risk UTUC and induction treatment for regional node-positive disease; 2026-10-21 scoped update: disease-state definition and all landmark planned treatment/response durations; other claims retain prior review scope; 2026-10-21 handbook clinical-front-matter and operational prescribing expansion; independent review pending",
+  "queries": [
+    {
+      "query": "Multicenter Phase II Clinical Trial Gemcitabine Cisplatin Neoadjuvant High-Grade Upper Tract Urothelial",
+      "source": "PubMed Entrez plugin",
+      "date": "2026-10-19",
+      "status": "completed"
+    },
+    {
+      "query": "PMC10043554 / PMC7735436",
+      "source": "Life Science Research PMC helper + BioC + PMC HTML",
+      "date": "2026-10-19",
+      "status": "OA helper 404; EA8141 full text retrieved; Coleman abstract-only"
+    },
+    {
+      "query": "NCT04628767",
+      "source": "ClinicalTrials.gov plugin",
+      "date": "2026-10-19",
+      "status": "completed"
+    },
+    {
+      "query": "Named landmark-trial PubMed/PMC primary reports and updates; treatment duration / stopping criteria / duration of response; NCI bladder TNM or EAU UTUC staging",
+      "source": "Web search, PubMed E-utilities XML, PMC HTML/XML/BioC, official labels and ClinicalTrials.gov where cited",
+      "date": "2026-10-21",
+      "status": "Retrieved and read sources listed in duration-20261021 records; access limitations and exact source locations retained per source. Restricted full-text failures are not treated as evidence that an endpoint was never reported."
+    }
+  ],
+  "sources": [
+    {
+      "title": "EAU Guidelines 2026: upper-urinary-tract-urothelial-cell-carcinoma — disease-management",
+      "url": "https://uroweb.org/guidelines/upper-urinary-tract-urothelial-cell-carcinoma/chapter/disease-management",
+      "location": "Sections 7.2.2.a (neoadjuvant systemic therapy), Table 2 (platinum eligibility), 7.3.1 (locoregional nodes)",
+      "access": "guideline-full-text",
+      "pmid": null,
+      "doi": null,
+      "retrieved_at": "2026-10-19",
+      "id": "local-1",
+      "citation_number": 1
+    },
+    {
+      "title": "Coleman et al. Split-dose GC neoadjuvant phase 2, JCO 2023",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/36603175/",
+      "location": "Abstract: Methods and Results",
+      "access": "abstract-only",
+      "pmid": "36603175",
+      "doi": "10.1200/JCO.22.00763",
+      "retrieved_at": "2026-10-19",
+      "id": "local-2",
+      "citation_number": 2
+    },
+    {
+      "title": "Margulis et al. ECOG-ACRIN EA8141 neoadjuvant trial, Journal of Urology 2020",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/31702432/",
+      "location": "Full text: Methods (treatment plan); Results; Table 3 (toxicity)",
+      "access": "full-text",
+      "pmid": "31702432",
+      "doi": "10.1097/JU.0000000000000644",
+      "retrieved_at": "2026-10-19",
+      "id": "local-3",
+      "citation_number": 3
+    },
+    {
+      "title": "EAU Guidelines 2026: upper-urinary-tract-urothelial-cell-carcinoma — followup",
+      "url": "https://uroweb.org/guidelines/upper-urinary-tract-urothelial-cell-carcinoma/chapter/followup",
+      "location": "Section 8.1: high-risk post-RNU surveillance",
+      "access": "guideline-full-text",
+      "pmid": null,
+      "doi": null,
+      "retrieved_at": "2026-10-19",
+      "id": "local-4",
+      "citation_number": 4
+    },
+    {
+      "title": "EA8192: durvalumab plus chemotherapy before surgery",
+      "url": "https://clinicaltrials.gov/study/NCT04628767",
+      "location": "Protocol identification, study status, interventions and results availability; ClinicalTrials.gov API v2 retrieved 2026-10-19",
+      "access": "registry",
+      "pmid": null,
+      "doi": null,
+      "retrieved_at": "2026-10-19",
+      "id": "local-5",
+      "citation_number": 5
+    },
+    {
+      "id": "duration-20261021-6",
+      "citation_number": 6,
+      "title": "EAU UTUC staging and classification systems (2026)",
+      "url": "https://uroweb.org/guidelines/upper-urinary-tract-urothelial-cell-carcinoma/chapter/staging-and-classification-systems",
+      "location": "Section 4.2, TNM table",
+      "access": "indexed guideline text; direct page returned application error",
+      "pmid": null,
+      "doi": null,
+      "retrieved_at": "2026-10-21"
+    },
+    {
+      "id": "duration-20261021-7",
+      "citation_number": 7,
+      "title": "Multicenter Phase II Clinical Trial of Gemcitabine and Cisplatin as Neoadjuvant Chemotherapy for Patients With High-Grade Upper Tract Urothelial Carcinoma.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/36603175/",
+      "location": "Abstract Methods: four cycles before resection; cycle length not available in retrieved abstract",
+      "access": "abstract-only",
+      "pmid": "36603175",
+      "doi": "10.1200/JCO.22.00763",
+      "retrieved_at": "2026-10-21"
+    },
+    {
+      "id": "duration-20261021-8",
+      "citation_number": 8,
+      "title": "Phase II Trial of Neoadjuvant Systemic Chemotherapy Followed by Extirpative Surgery in Patients with High Grade Upper Tract Urothelial Carcinoma.",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7735436/",
+      "location": "Full text—Treatment: four 14-day aMVAC cycles",
+      "access": "full-text via PMC efetch",
+      "pmid": "31702432",
+      "doi": "10.1097/JU.0000000000000644",
+      "retrieved_at": "2026-10-21"
+    },
+    {
+      "id": "handbook-20261021-utuc",
+      "citation_number": 9,
+      "title": "EAU 2026 UTUC pocket guideline",
+      "url": "https://d56bochluxqnz.cloudfront.net/documents/pocket-guidelines/EAU-Pocket-on-Upper-Urinary-Tract-Urolthelial-Carcinoma-2026.pdf",
+      "access": "full-text",
+      "retrieved_at": "2026-10-21",
+      "location": "Table1 TNM2025, Figure2 risk groups, diagnosis, hereditary screening, systemic treatment; printed pp35–47",
+      "local_cache": "non-portable retrieval path omitted"
+    },
+    {
+      "id": "handbook-20261021-gc",
+      "citation_number": 10,
+      "title": "eviQ4036 perioperative gemcitabine/cisplatin protocol",
+      "url": "https://www.eviq.org.au/medical-oncology/urogenital/bladder-and-urothelial/4036-bladder-urothelial-neoadjuvant-adjuvant-cispl",
+      "access": "full-text",
+      "retrieved_at": "2026-10-21",
+      "location": "Treatment schedule, clinical information, dose modifications and POUT evidence; operational protocol, not US regulatory source",
+      "local_cache": "non-portable retrieval path omitted"
+    },
+    {
+      "id": "handbook-20261021-coleman",
+      "citation_number": 11,
+      "title": "Coleman et al. phase II split-dose GC in high-risk UTUC",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10043554/",
+      "access": "full-text",
+      "retrieved_at": "2026-10-21",
+      "location": "Coleman JCO2023 full text Methods—Procedures: four21-day split-doseGC cycles; Results—treatment/toxicity andTable2: grade≥3 42/57, febrileneutropenia4/57,no treatment-related deaths; coleman.txt.",
+      "local_cache": "non-portable retrieval path omitted"
+    },
+    {
+      "id": "handbook-20261021-ddmvac",
+      "citation_number": 12,
+      "title": "eviQ1616 neoadjuvant ddMVAC protocol",
+      "url": "https://www.eviq.org.au/medical-oncology/urogenital/bladder-and-urothelial/1616-bladder-urothelial-neoad-ddmvac-dd-methotrex",
+      "access": "full-text",
+      "retrieved_at": "2026-10-21",
+      "location": "Treatment schedule, growth-factor support, clinical information and dose modifications; operational protocol, not US regulatory source",
+      "local_cache": "non-portable retrieval path omitted"
+    },
+    {
+      "id": "handbook-20261021-ea8141",
+      "citation_number": 13,
+      "title": "EA8141 phase II neoadjuvant chemotherapy for high-grade UTUC",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7735436/",
+      "access": "full-text",
+      "retrieved_at": "2026-10-21",
+      "location": "Methods: four cycles aMVAC every14 days for CrCl>50; main article does not contain component-day detail; supplementary DOCX retrieval returned HTML",
+      "local_cache": "non-portable retrieval path omitted"
+    },
+    {
+      "id": "handbook-20261021-nivo",
+      "citation_number": 14,
+      "title": "OPDIVO US prescribing information, current retrieved label",
+      "url": "https://packageinserts.bms.com/pi/pi_opdivo.pdf",
+      "access": "full-text",
+      "retrieved_at": "2026-10-21",
+      "location": "§§1.10,2.1–2.3,5.1,14 urothelial studies; adjuvant and cisplatin/gemcitabine schedules",
+      "local_cache": "non-portable retrieval path omitted"
+    },
+    {
+      "id": "handbook-20261021-signatera",
+      "citation_number": 15,
+      "title": "Signatera CDx FDA technical document, P260004",
+      "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf26/P260004D.pdf",
+      "access": "full-text",
+      "retrieved_at": "2026-10-21",
+      "location": "§§1–5.2, pp1–4: intended use, contraindication, limitations, specimens, serial schedule and result interpretation",
+      "local_cache": "non-portable retrieval path omitted"
+    },
+    {
+      "id": "handbook-20261021-atezo",
+      "citation_number": 16,
+      "title": "TECENTRIQ US prescribing information, current2026 label",
+      "url": "https://www.gene.com/download/pdf/tecentriq_prescribing.pdf",
+      "access": "full-text",
+      "retrieved_at": "2026-10-21",
+      "location": "§§1.6,2.1–2.3,5.1,14.6 IMvigor011; serial MRD selection and one-year adjuvant course",
+      "local_cache": "non-portable retrieval path omitted"
+    },
+    {
+      "id": "handbook-20261021-erda",
+      "citation_number": 17,
+      "title": "BALVERSA US prescribing information, October2025",
+      "url": "https://www.jnjlabels.com/package-insert/product-monograph/prescribing-information/BALVERSA-pi.pdf",
+      "access": "full-text",
+      "retrieved_at": "2026-10-21",
+      "location": "§§1,2.1–2.3 Tables1–2,5.1–5.2,7,12.3; FGFR3 selector, titration, phosphate/ocular actions",
+      "local_cache": "non-portable retrieval path omitted"
+    },
+    {
+      "id": "handbook-20261021-dxd",
+      "citation_number": 18,
+      "title": "ENHERTU US prescribing information, 2026",
+      "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/761139s039lbl.pdf",
+      "access": "full-text",
+      "retrieved_at": "2026-10-21",
+      "location": "§§1.5,2.1–2.4 Tables1–3,5.1–5.3,8.6–8.7; tumor-agnostic IHC3+ indication and ILD actions",
+      "local_cache": "non-portable retrieval path omitted"
+    },
+    {
+      "id": "wutsup-02-esmo2026",
+      "citation_number": 19,
+      "title": "WUTSUP-02 ESMO 2026 4749RO",
+      "url": "https://s3.eu-central-1.amazonaws.com/m-anage.com.storage.esmo/static/esmo2026_abstracts/4749RO.html.pdf",
+      "access": "conference-abstract",
+      "retrieved_at": "2026-10-27",
+      "location": "PDF page 1, Methods, Results and Conclusions",
+      "local_cache": "non-portable retrieval path omitted"
+    }
+  ],
+  "claims": [
+    {
+      "id": "claim-1",
+      "text": "| Resectable high-grade / clinically invasive UTUC, cN0M0 | Consider neoadjuvant cisplatin-based chemotherapy before renal function declines after RNU. |",
+      "source_ids": [
+        "local-1"
+      ],
+      "location": "evidence.md:13 — Who this applies to",
+      "source_locations": [
+        "Sections 7.2.2.a (neoadjuvant systemic therapy), Table 2 (platinum eligibility), 7.3.1 (locoregional nodes)"
+      ],
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "claim-2",
+      "text": "| Regional cN+ potentially resectable UTUC | Start with systemic treatment and reassess potential RNU/nodal consolidation in responders. |",
+      "source_ids": [
+        "local-1"
+      ],
+      "location": "evidence.md:14 — Who this applies to",
+      "source_locations": [
+        "Sections 7.2.2.a (neoadjuvant systemic therapy), Table 2 (platinum eligibility), 7.3.1 (locoregional nodes)"
+      ],
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "claim-3",
+      "text": "| Unresectable cN+ / distant metastases | Treat using advanced urothelial principles; a planned operation is not assumed. |",
+      "source_ids": [
+        "local-1"
+      ],
+      "location": "evidence.md:15 — Who this applies to",
+      "source_locations": [
+        "Sections 7.2.2.a (neoadjuvant systemic therapy), Table 2 (platinum eligibility), 7.3.1 (locoregional nodes)"
+      ],
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "claim-4",
+      "text": "- Trial boundaries matter: Coleman phase 2 enrolled high-risk localized UTUC for four cycles split-dose gemcitabine/cisplatin before surgery; EA8141 assigned accelerated MVAC when CrCl >50 mL/min. Neither trial randomized NAC against immediate RNU.",
+      "source_ids": [
+        "local-2",
+        "local-3"
+      ],
+      "location": "evidence.md:17 — Who this applies to",
+      "source_locations": [
+        "Abstract: Methods and Results",
+        "Full text: Methods (treatment plan); Results; Table 3 (toxicity)"
+      ],
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "claim-5",
+      "text": "| Cisplatin-fit high-risk localized UTUC | Split-dose gemcitabine/cisplatin ×4 or a defined accelerated MVAC protocol, followed by RNU and nodal evaluation. | Phase 2 pathological-response evidence; no demonstrated randomized UTUC-specific NAC OS advantage. |",
+      "source_ids": [
+        "local-1",
+        "local-2",
+        "local-3"
+      ],
+      "location": "evidence.md:23 — Standard options",
+      "source_locations": [
+        "Sections 7.2.2.a (neoadjuvant systemic therapy), Table 2 (platinum eligibility), 7.3.1 (locoregional nodes)",
+        "Abstract: Methods and Results",
+        "Full text: Methods (treatment plan); Results; Table 3 (toxicity)"
+      ],
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "claim-6",
+      "text": "| Cisplatin-unfit cN0 disease | Definitive local treatment or a trial after multidisciplinary assessment. | Carboplatin is not an established neoadjuvant substitute; EA8141 carboplatin cohort closed after only 6 patients. |",
+      "source_ids": [
+        "local-1",
+        "local-3"
+      ],
+      "location": "evidence.md:24 — Standard options",
+      "source_locations": [
+        "Sections 7.2.2.a (neoadjuvant systemic therapy), Table 2 (platinum eligibility), 7.3.1 (locoregional nodes)",
+        "Full text: Methods (treatment plan); Results; Table 3 (toxicity)"
+      ],
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "claim-7",
+      "text": "| Regional cN+ | Induction platinum-based chemotherapy or EV/pembrolizumab may be considered; reassess for surgery in responders. | No comparative data establish RNU after EV/P; do not import cystectomy-based perioperative schedules as validated UTUC protocols. |",
+      "source_ids": [
+        "local-1"
+      ],
+      "location": "evidence.md:25 — Standard options",
+      "source_locations": [
+        "Sections 7.2.2.a (neoadjuvant systemic therapy), Table 2 (platinum eligibility), 7.3.1 (locoregional nodes)"
+      ],
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "claim-8",
+      "text": "| Neoadjuvant ICI / chemo-ICI | Trial strategy. | Small UTUC studies are insufficient to establish routine preoperative immunotherapy; EA8192 is testing intensification. |",
+      "source_ids": [
+        "local-1",
+        "local-5"
+      ],
+      "location": "evidence.md:26 — Standard options",
+      "source_locations": [
+        "Sections 7.2.2.a (neoadjuvant systemic therapy), Table 2 (platinum eligibility), 7.3.1 (locoregional nodes)",
+        "Protocol identification, study status, interventions and results availability; ClinicalTrials.gov API v2 retrieved 2026-10-19"
+      ],
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "claim-9",
+      "text": "| Before NAC | Confirm pathology/stage, drainage needs, renal function and hearing/neuropathy/cardiac fitness; arrange definitive surgery before starting. |",
+      "source_ids": [
+        "local-1"
+      ],
+      "location": "evidence.md:32 — Therapy sequencing",
+      "source_locations": [
+        "Sections 7.2.2.a (neoadjuvant systemic therapy), Table 2 (platinum eligibility), 7.3.1 (locoregional nodes)"
+      ],
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "claim-10",
+      "text": "| After planned chemotherapy | Restage to exclude progression and proceed to RNU if feasible. EA8141 specified surgery 21–60 days after chemotherapy; use the actual selected protocol. |",
+      "source_ids": [
+        "local-3"
+      ],
+      "location": "evidence.md:33 — Therapy sequencing",
+      "source_locations": [
+        "Full text: Methods (treatment plan); Results; Table 3 (toxicity)"
+      ],
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "claim-11",
+      "text": "| Residual high-risk pathology after NAC | Review adjuvant options in the existing post-nephroureterectomy chapter; distinguish platinum evidence from exploratory UTUC ICI subgroups. |",
+      "source_ids": [
+        "local-1"
+      ],
+      "location": "evidence.md:34 — Therapy sequencing",
+      "source_locations": [
+        "Sections 7.2.2.a (neoadjuvant systemic therapy), Table 2 (platinum eligibility), 7.3.1 (locoregional nodes)"
+      ],
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "claim-12",
+      "text": "| Induction for cN+ | Responding/resectable: multidisciplinary consolidation review. Progressing/unresectable: advanced UC next-line pathway. |",
+      "source_ids": [
+        "local-1"
+      ],
+      "location": "evidence.md:35 — Therapy sequencing",
+      "source_locations": [
+        "Sections 7.2.2.a (neoadjuvant systemic therapy), Table 2 (platinum eligibility), 7.3.1 (locoregional nodes)"
+      ],
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "claim-13",
+      "text": "| Neoadjuvant therapy | Complete finite planned chemotherapy, hold/reassess for toxicity, and restage before operation; a radiographic response does not justify omitting surgery outside a protocol. |",
+      "source_ids": [
+        "local-2",
+        "local-3"
+      ],
+      "location": "evidence.md:41 — Surveillance and treatment de-escalation",
+      "source_locations": [
+        "Abstract: Methods and Results",
+        "Full text: Methods (treatment plan); Results; Table 3 (toxicity)"
+      ],
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "claim-14",
+      "text": "| High-risk after RNU | CT urography and chest CT every 6 months for 2 years, then annually. |",
+      "source_ids": [
+        "local-4"
+      ],
+      "location": "evidence.md:42 — Surveillance and treatment de-escalation",
+      "source_locations": [
+        "Section 8.1: high-risk post-RNU surveillance"
+      ],
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "claim-15",
+      "text": "| Bladder follow-up without prior NMIBC | Cystoscopy/cytology at 3 months, then every 6 months for 2 years and annually until 5 years. |",
+      "source_ids": [
+        "local-4"
+      ],
+      "location": "evidence.md:43 — Surveillance and treatment de-escalation",
+      "source_locations": [
+        "Section 8.1: high-risk post-RNU surveillance"
+      ],
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "claim-16",
+      "text": "| Prior NMIBC | Cystoscopy/cytology every 3 months for 2 years, every 6 months until 5 years, then annually. |",
+      "source_ids": [
+        "local-4"
+      ],
+      "location": "evidence.md:44 — Surveillance and treatment de-escalation",
+      "source_locations": [
+        "Section 8.1: high-risk post-RNU surveillance"
+      ],
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "claim-17",
+      "text": "| Coleman phase 2; N=57 | High-risk localized UTUC. | Split-dose GC ×4 → surgery. | None; single-arm. | Pathologic response <ypT2N0. | Response 36/57 (63%; 95% CI 49–76); ypT0N0 11/57 (19%). Two-year PFS 89%, OS 93%; five-year PFS 72%, OS 79%. | Survival is single-arm with median follow-up 3.1 years; no proof of benefit versus surgery/adjuvant therapy. |",
+      "source_ids": [
+        "local-2"
+      ],
+      "location": "evidence.md:51 — Landmark evidence",
+      "source_locations": [
+        "Abstract: Methods and Results"
+      ],
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "claim-18",
+      "text": "| EA8141 accelerated-MVAC arm | 29 eligible for efficacy; 30 treated for safety; CrCl >50 mL/min. | Accelerated MVAC every 14 days ×4 → RNU. | None; nonrandomized. | pCR. | ypT0N0 3/29 (10.3%); including one ypT0Nx, pCR 13.8% (90% CI 4.9–28.8). | Preserve node-evaluable vs Nx definitions and the 90% CI; tiny carboplatin arm cannot establish efficacy. |",
+      "source_ids": [
+        "local-3"
+      ],
+      "location": "evidence.md:52 — Landmark evidence",
+      "source_locations": [
+        "Full text: Methods (treatment plan); Results; Table 3 (toxicity)"
+      ],
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "claim-19",
+      "text": "| Grade, invasive imaging and regional nodes | Define pretreatment risk and sequence. | Preoperative clinical staging is imperfect. |",
+      "source_ids": [
+        "local-1",
+        "local-3"
+      ],
+      "location": "evidence.md:58 — Biomarkers",
+      "source_locations": [
+        "Sections 7.2.2.a (neoadjuvant systemic therapy), Table 2 (platinum eligibility), 7.3.1 (locoregional nodes)",
+        "Full text: Methods (treatment plan); Results; Table 3 (toxicity)"
+      ],
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "claim-20",
+      "text": "| Renal function / cisplatin fitness | Determines feasible platinum regimen and highlights the pre-RNU treatment window. | Trial CrCl >50 is not a universal definition of fitness; consider other organ toxicities. |",
+      "source_ids": [
+        "local-1",
+        "local-3"
+      ],
+      "location": "evidence.md:59 — Biomarkers",
+      "source_locations": [
+        "Sections 7.2.2.a (neoadjuvant systemic therapy), Table 2 (platinum eligibility), 7.3.1 (locoregional nodes)",
+        "Full text: Methods (treatment plan); Results; Table 3 (toxicity)"
+      ],
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "claim-21",
+      "text": "| PD-L1 / molecular profiling | No validated test selects routine neoadjuvant ICI here; profiling may support advanced-disease or trial decisions. | Do not transfer bladder perioperative biomarker claims to UTUC. |",
+      "source_ids": [
+        "local-1",
+        "local-5"
+      ],
+      "location": "evidence.md:60 — Biomarkers",
+      "source_locations": [
+        "Sections 7.2.2.a (neoadjuvant systemic therapy), Table 2 (platinum eligibility), 7.3.1 (locoregional nodes)",
+        "Protocol identification, study status, interventions and results availability; ClinicalTrials.gov API v2 retrieved 2026-10-19"
+      ],
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "claim-22",
+      "text": "- EA8192 (NCT04628767) tests durvalumab added to chemotherapy before surgery for high-grade UTUC, with distinct cisplatin fitness cohorts. Registry recruiting, updated October 13, 2026; no results posted. A cohort-specific congress report is not a completed randomized result.",
+      "source_ids": [
+        "local-5"
+      ],
+      "location": "evidence.md:64 — Upcoming research",
+      "source_locations": [
+        "Protocol identification, study status, interventions and results availability; ClinicalTrials.gov API v2 retrieved 2026-10-19"
+      ],
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "claim-23",
+      "text": "| Split-dose GC | 89% completed at least 3 cycles and 47% completed all 4; all 57 proceeded to surgery. Full grade ≥3/discontinuation table was not accessible in the retrieved abstract. | Do not equate receipt of surgery with absence of important toxicity. |",
+      "source_ids": [
+        "local-2"
+      ],
+      "location": "evidence.md:70 — Toxicity",
+      "source_locations": [
+        "Abstract: Methods and Results"
+      ],
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "claim-24",
+      "text": "| Accelerated MVAC | EA8141 grade 3–4 toxicity 7/30 (23%), no grade 5 event; one grade 4 sepsis event prevented further NAC/RNU. | Single-arm; marrow, renal, hydration and infection risks matter before surgery. |",
+      "source_ids": [
+        "local-3"
+      ],
+      "location": "evidence.md:71 — Toxicity",
+      "source_locations": [
+        "Full text: Methods (treatment plan); Results; Table 3 (toxicity)"
+      ],
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "claim-25",
+      "text": "| EV/P induction for cN+ | No UTUC-only induction-to-surgery toxicity percentage verified. | Use the advanced UC regimen's monitoring and preserve this population limitation. |",
+      "source_ids": [
+        "local-1"
+      ],
+      "location": "evidence.md:72 — Toxicity",
+      "source_locations": [
+        "Sections 7.2.2.a (neoadjuvant systemic therapy), Table 2 (platinum eligibility), 7.3.1 (locoregional nodes)"
+      ],
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "claim-26",
+      "text": "| Cisplatin-based NAC | Check CBC/renal function/electrolytes per cycle; assess hearing, neuropathy and hydration. Fever or reduced intake/urine output warrants prompt evaluation. EA8141 creatinine increases occurred in 10/30, all grade 1–2; this is an aMVAC-specific single-arm count. |",
+      "source_ids": [
+        "local-1",
+        "local-3"
+      ],
+      "location": "evidence.md:78 — Toxicity",
+      "source_locations": [
+        "Sections 7.2.2.a (neoadjuvant systemic therapy), Table 2 (platinum eligibility), 7.3.1 (locoregional nodes)",
+        "Full text: Methods (treatment plan); Results; Table 3 (toxicity)"
+      ],
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "claim-27",
+      "text": "| Accelerated MVAC | Growth-factor support per protocol, cytopenia review and cardiac fitness for doxorubicin; defer treatment for significant toxicity and coordinate changes with surgical timing. |",
+      "source_ids": [
+        "local-3"
+      ],
+      "location": "evidence.md:79 — Toxicity",
+      "source_locations": [
+        "Full text: Methods (treatment plan); Results; Table 3 (toxicity)"
+      ],
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "claim-28",
+      "text": "| Induction EV/P | Review skin, neurologic, glucose and immune symptoms; full current label dose-hold extraction is outside this UTUC chapter's reviewed scope. |",
+      "source_ids": [
+        "local-1"
+      ],
+      "location": "evidence.md:80 — Toxicity",
+      "source_locations": [
+        "Sections 7.2.2.a (neoadjuvant systemic therapy), Table 2 (platinum eligibility), 7.3.1 (locoregional nodes)"
+      ],
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "claim-29",
+      "text": "EAU 2026 UTUC perioperative and regional-node guidance was read. Prospective NAC evidence remains phase 2 and adjuvant POUT evidence does not itself prove a neoadjuvant survival effect.",
+      "source_ids": [
+        "local-1",
+        "local-2",
+        "local-3"
+      ],
+      "location": "evidence.md:84 — Guideline references",
+      "source_locations": [
+        "Sections 7.2.2.a (neoadjuvant systemic therapy), Table 2 (platinum eligibility), 7.3.1 (locoregional nodes)",
+        "Abstract: Methods and Results",
+        "Full text: Methods (treatment plan); Results; Table 3 (toxicity)"
+      ],
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "claim-30",
+      "text": "- Counseling: We discussed systemic treatment before RNU to use the current renal-function window. Stage ***, nodal status ***, renal/cisplatin fitness ***, definitive local-treatment plan ***.",
+      "source_ids": [
+        "local-1"
+      ],
+      "location": "dotphrase.md:2 — Header",
+      "source_locations": [
+        "Sections 7.2.2.a (neoadjuvant systemic therapy), Table 2 (platinum eligibility), 7.3.1 (locoregional nodes)"
+      ],
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "claim-31",
+      "text": "- Counseling: In a single-arm split-dose GC trial, 63% had <ypT2N0 response and 19% ypT0N0; these data do not demonstrate survival benefit versus immediate surgery. EA8141 aMVAC had grade 3–4 toxicity 23%, without a randomized comparator.",
+      "source_ids": [
+        "local-2",
+        "local-3"
+      ],
+      "location": "dotphrase.md:3 — Header",
+      "source_locations": [
+        "Abstract: Methods and Results",
+        "Full text: Methods (treatment plan); Results; Table 3 (toxicity)"
+      ],
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "claim-32",
+      "text": "- Decision: ***. Surgery and restaging dates ***. Carboplatin is not a proven neoadjuvant replacement for cisplatin in cN0 disease.",
+      "source_ids": [
+        "local-1",
+        "local-3"
+      ],
+      "location": "dotphrase.md:4 — Header",
+      "source_locations": [
+        "Sections 7.2.2.a (neoadjuvant systemic therapy), Table 2 (platinum eligibility), 7.3.1 (locoregional nodes)",
+        "Full text: Methods (treatment plan); Results; Table 3 (toxicity)"
+      ],
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "claim-33",
+      "text": "- Monitoring: CBC/renal/electrolytes ***; hydration and growth-factor plan ***. Report fever, hearing change, worsening numbness, poor intake or reduced urine output promptly.",
+      "source_ids": [
+        "local-1",
+        "local-3"
+      ],
+      "location": "dotphrase.md:5 — Header",
+      "source_locations": [
+        "Sections 7.2.2.a (neoadjuvant systemic therapy), Table 2 (platinum eligibility), 7.3.1 (locoregional nodes)",
+        "Full text: Methods (treatment plan); Results; Table 3 (toxicity)"
+      ],
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "claim-34",
+      "text": "- Follow-up: Restage before RNU; review pathology for adjuvant planning. High-risk post-RNU CT urography/chest CT every 6 months for 2 years then annually; cystoscopy/cytology according to prior NMIBC ***.",
+      "source_ids": [
+        "local-1",
+        "local-4"
+      ],
+      "location": "dotphrase.md:6 — Header",
+      "source_locations": [
+        "Sections 7.2.2.a (neoadjuvant systemic therapy), Table 2 (platinum eligibility), 7.3.1 (locoregional nodes)",
+        "Section 8.1: high-risk post-RNU surveillance"
+      ],
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "duration-20261021-0",
+      "text": "High-risk nonmetastatic UTUC is renal-pelvis/ureter carcinoma selected by grade, invasion and other risk features. Regional cN+ M0 disease is distinct from distant M1 disease; hilar/retroperitoneal and location-dependent pelvic nodes are regional.[^6]",
+      "citation_numbers": [
+        6
+      ],
+      "source_ids": [
+        "duration-20261021-6"
+      ],
+      "location": "Disease-state definition",
+      "verified_at": "2026-10-21",
+      "scope": "New definition/duration wording only; unchanged quantitative claims retain original provenance"
+    },
+    {
+      "id": "duration-20261021-2",
+      "text": "| EA8141 accelerated-MVAC arm | 29 eligible for efficacy; 30 treated for safety; CrCl >50 mL/min.[^3] | Accelerated MVAC q14d ×4 (8-week planned chemotherapy course) → RNU.[^8] | None; nonrandomized.[^3] | pCR.[^3] | ypT0N0 3/29 (10.3%); including one ypT0Nx, pCR 13.8% (90% CI 4.9–28.8).[^3]. DOR not applicable to surgical pCR.[^8] | Preserve node-evaluable vs Nx definitions and the 90% CI; tiny carboplatin arm cannot establish efficacy.[^3] |",
+      "citation_numbers": [
+        3,
+        8
+      ],
+      "source_ids": [
+        "local-3",
+        "duration-20261021-8"
+      ],
+      "location": "Landmark evidence: intervention/comparator and outcomes cells",
+      "verified_at": "2026-10-21",
+      "scope": "New definition/duration wording only; unchanged quantitative claims retain original provenance"
+    },
+    {
+      "id": "handbook-20261021-staging-0",
+      "text": "Use renal-pelvis/ureter TNM 2025 (EAU 2026 Table 1), rather than bladder-specific T3 definitions. T1 invades subepithelial connective tissue; T2 muscularis; renal-pelvis T3 invades peripelvic fat/renal parenchyma, ureter T3 periureteric fat; T4 adjacent organs or through kidney into perinephric fat. N1 is one regional node ≤2 cm; N2 one >2 cm or multiple nodes; M1 is distant metastasis.[^9]",
+      "source_ids": [
+        "handbook-20261021-utuc"
+      ],
+      "location": "staging: Table1 TNM2025, Figure2 risk groups, diagnosis, hereditary screening, systemic treatment; printed pp35–47",
+      "verification": "verified-source-text",
+      "limitations": [
+        "Independent disease-specialist/editorial review pending; not an approval attestation."
+      ]
+    },
+    {
+      "id": "handbook-20261021-staging-4",
+      "text": "Low risk | All: unifocal, size <2 cm, negative high-grade cytology, low-grade ureteroscopic biopsy and no invasive CT features.[^9]",
+      "source_ids": [
+        "handbook-20261021-utuc"
+      ],
+      "location": "staging: Table1 TNM2025, Figure2 risk groups, diagnosis, hereditary screening, systemic treatment; printed pp35–47",
+      "verification": "verified-source-text",
+      "limitations": [
+        "Independent disease-specialist/editorial review pending; not an approval attestation."
+      ]
+    },
+    {
+      "id": "handbook-20261021-staging-5",
+      "text": "High risk | Strong features: high-grade cytology/biopsy, local invasion on CT or histologic subtype. Multifocality, size ≥2 cm and hydronephrosis are weaker features and need context, especially with low-grade disease.[^9]",
+      "source_ids": [
+        "handbook-20261021-utuc"
+      ],
+      "location": "staging: Table1 TNM2025, Figure2 risk groups, diagnosis, hereditary screening, systemic treatment; printed pp35–47",
+      "verification": "verified-source-text",
+      "limitations": [
+        "Independent disease-specialist/editorial review pending; not an approval attestation."
+      ]
+    },
+    {
+      "id": "handbook-20261021-staging-7",
+      "text": "Clinical risk predicts occult invasion; it is not a substitute for the final p/ypTNM used in postoperative decisions.[^9]",
+      "source_ids": [
+        "handbook-20261021-utuc"
+      ],
+      "location": "staging: Table1 TNM2025, Figure2 risk groups, diagnosis, hereditary screening, systemic treatment; printed pp35–47",
+      "verification": "verified-source-text",
+      "limitations": [
+        "Independent disease-specialist/editorial review pending; not an approval attestation."
+      ]
+    },
+    {
+      "id": "handbook-20261021-workup-2",
+      "text": "Local diagnosis | CT urography (MR urography if contraindicated), urine cytology, cystoscopy to exclude bladder tumor; ureteroscopy when imaging/cytology are insufficient for diagnosis/risk classification. | Define site, burden, grade, obstruction and feasibility of kidney preservation.[^9]",
+      "source_ids": [
+        "handbook-20261021-utuc"
+      ],
+      "location": "workup: Table1 TNM2025, Figure2 risk groups, diagnosis, hereditary screening, systemic treatment; printed pp35–47",
+      "verification": "verified-source-text",
+      "limitations": [
+        "Independent disease-specialist/editorial review pending; not an approval attestation."
+      ]
+    },
+    {
+      "id": "handbook-20261021-workup-3",
+      "text": "High-risk staging | Chest CT; assess regional nodes and distant lesions. | Distinguish cN+M0 induction/consolidation from unresectable/metastatic systemic treatment.[^9]",
+      "source_ids": [
+        "handbook-20261021-utuc"
+      ],
+      "location": "workup: Table1 TNM2025, Figure2 risk groups, diagnosis, hereditary screening, systemic treatment; printed pp35–47",
+      "verification": "verified-source-text",
+      "limitations": [
+        "Independent disease-specialist/editorial review pending; not an approval attestation."
+      ]
+    },
+    {
+      "id": "handbook-20261021-workup-4",
+      "text": "Functional / hereditary assessment | Renal reserve and expected postoperative function, ECOG, hearing, neuropathy and comorbidities; personal/family Lynch history. | Decide timing of cisplatin before renal loss; route abnormal MMR/MSI or suspicious history to genetics.[^9][^10]",
+      "source_ids": [
+        "handbook-20261021-utuc",
+        "handbook-20261021-gc"
+      ],
+      "location": "workup: Table1 TNM2025, Figure2 risk groups, diagnosis, hereditary screening, systemic treatment; printed pp35–47; Treatment schedule, clinical information, dose modifications and POUT evidence; operational protocol, not US regulatory source",
+      "verification": "verified-source-text",
+      "limitations": [
+        "Independent disease-specialist/editorial review pending; not an approval attestation."
+      ]
+    },
+    {
+      "id": "handbook-20261021-commercial-tests-2",
+      "text": "Tumor MMR IHC / MSI; germline hereditary-cancer panel | Tumor specimen for MLH1/PMS2/MSH2/MSH6 or MSI; germline blood/saliva after genetics assessment when hereditary risk is suspected or tumor screening is abnormal. | Identifies patients for Lynch evaluation and family counseling; clinical suspicion includes young age or personal/family Lynch-spectrum cancers.[^9] | Tumor dMMR/MSI does not itself establish a germline pathogenic variant. Germline interpretation requires genetics review.[^9]",
+      "source_ids": [
+        "handbook-20261021-utuc"
+      ],
+      "location": "commercial-tests: Table1 TNM2025, Figure2 risk groups, diagnosis, hereditary screening, systemic treatment; printed pp35–47",
+      "verification": "verified-source-text",
+      "limitations": [
+        "Independent disease-specialist/editorial review pending; not an approval attestation."
+      ]
+    },
+    {
+      "id": "handbook-20261021-commercial-tests-3",
+      "text": "Commercial urinary assays / plasma ctDNA | Adjunctive or research use, not a substitute for CT urography, cytology and ureteroscopic/pathologic assessment. | No validated molecular selector in the retrieved guideline replaces localized UTUC risk stratification.[^9] | Do not transfer the post-cystectomy MIBC Signatera CDx/atezolizumab indication to post-nephroureterectomy UTUC.[^15][^16]",
+      "source_ids": [
+        "handbook-20261021-utuc",
+        "handbook-20261021-signatera",
+        "handbook-20261021-atezo"
+      ],
+      "location": "commercial-tests: Table1 TNM2025, Figure2 risk groups, diagnosis, hereditary screening, systemic treatment; printed pp35–47; §§1–5.2, pp1–4: intended use, contraindication, limitations, specimens, serial schedule and result interpretation; §§1.6,2.1–2.3,5.1,14.6 IMvigor011; serial MRD selection and one-year adjuvant course",
+      "verification": "verified-source-text",
+      "limitations": [
+        "Independent disease-specialist/editorial review pending; not an approval attestation."
+      ]
+    },
+    {
+      "id": "handbook-20261021-commercial-tests-4",
+      "text": "FGFR3 / HER2 testing | Reconsider on metastatic progression. | Metastatic target selection follows the advanced UC labels, not localized risk classification.[^9][^17][^18] | No perioperative targeted-drug indication is established by these metastatic labels.[^17][^18]",
+      "source_ids": [
+        "handbook-20261021-utuc",
+        "handbook-20261021-erda",
+        "handbook-20261021-dxd"
+      ],
+      "location": "commercial-tests: Table1 TNM2025, Figure2 risk groups, diagnosis, hereditary screening, systemic treatment; printed pp35–47; §§1,2.1–2.3 Tables1–2,5.1–5.2,7,12.3; FGFR3 selector, titration, phosphate/ocular actions; §§1.5,2.1–2.4 Tables1–3,5.1–5.3,8.6–8.7; tumor-agnostic IHC3+ indication and ILD actions",
+      "verification": "verified-source-text",
+      "limitations": [
+        "Independent disease-specialist/editorial review pending; not an approval attestation."
+      ]
+    },
+    {
+      "id": "handbook-20261021-regimens-4",
+      "text": "Split-dose gemcitabine–cisplatin | High-risk localized UTUC; phase 2 trial eligibility included eGFR≥55 and cisplatin fitness | Gemcitabine 1000 mg/m² IV + cisplatin 35 mg/m² IV on days 1 and 8 every 21 days; Four cycles then extirpative surgery | Hydration/antiemetics and renal/hearing/neuropathy reassessment; not a randomized comparison with immediate surgery[^11][^10]",
+      "source_ids": [
+        "handbook-20261021-gc",
+        "handbook-20261021-coleman"
+      ],
+      "location": "regimens: Treatment schedule, clinical information, dose modifications and POUT evidence; operational protocol, not US regulatory source; Methods: Patients and Procedures, four cycles of gemcitabine1000/cisplatin35 days1 and8 every21 days",
+      "verification": "verified-source-text",
+      "limitations": [
+        "Independent disease-specialist/editorial review pending; not an approval attestation."
+      ]
+    },
+    {
+      "id": "handbook-20261021-regimens-5",
+      "text": "Accelerated MVAC | Cisplatin-fit high-grade UTUC; EA8141 used four accelerated cycles with CrCl>50 | Methotrexate 30 mg/m² IV day 1; vinblastine 3 mg/m², doxorubicin 30 mg/m², cisplatin 70 mg/m² IV day 2 with G-CSF support; q14d; Four cycles then restaging and RNU in the EA8141 pathway | Component-day schedule shown is the eviQ ddMVAC protocol, not independently verified EA8141 supplement; renal/hepatic and cardiac review required[^12][^13]",
+      "source_ids": [
+        "handbook-20261021-ddmvac",
+        "handbook-20261021-ea8141"
+      ],
+      "location": "regimens: Treatment schedule, growth-factor support, clinical information and dose modifications; operational protocol, not US regulatory source; Methods: four cycles aMVAC every14 days for CrCl>50; main article does not contain component-day detail; supplementary DOCX retrieval returned HTML",
+      "verification": "verified-source-text",
+      "limitations": [
+        "Independent disease-specialist/editorial review pending; not an approval attestation."
+      ]
+    },
+    {
+      "id": "handbook-20261021-monitoring-2",
+      "text": "Gemcitabine–cisplatin | CBC, creatinine/eGFR, electrolytes including Mg/Ca/phosphate and hepatic tests at baseline and before each treatment; assess hearing and neuropathy. Give hydration and multi-agent antiemetics; review nephrotoxic/ototoxic co-medications. | Protocol example: delay for ANC 0.5–<1.0×10⁹/L or platelets 50–<75×10⁹/L; more severe cytopenia/febrile neutropenia prompts recovery, dose review and possible G-CSF. If day 8 cannot be delivered, omit rather than shift it. Renal decline, grade ≥2 neuropathy or hearing change requires cisplatin reassessment. Fever, oliguria, uncontrolled vomiting or bleeding needs urgent contact; discuss fertility before treatment. These are eviQ protocol rules, not universal FDA thresholds.[^10]",
+      "source_ids": [
+        "handbook-20261021-gc"
+      ],
+      "location": "monitoring: Treatment schedule, clinical information, dose modifications and POUT evidence; operational protocol, not US regulatory source",
+      "verification": "verified-source-text",
+      "limitations": [
+        "Independent disease-specialist/editorial review pending; not an approval attestation."
+      ]
+    },
+    {
+      "id": "handbook-20261021-monitoring-3",
+      "text": "PD-1/PD-L1 component | Liver enzymes, creatinine and thyroid function at baseline and periodically; review bowel, respiratory, endocrine, skin and neurologic symptoms at each treatment encounter. | No dose reduction. Hold grade 2 pneumonitis; permanently stop grade 3–4 or recurrent grade 2 pneumonitis. Other organ events use the agent-specific table; endocrine replacement can be lasting. New dyspnea, persistent diarrhea, jaundice, severe weakness, chest pain or confusion requires urgent evaluation, including after treatment ends.[^14]",
+      "source_ids": [
+        "handbook-20261021-nivo"
+      ],
+      "location": "monitoring: §§1.10,2.1–2.3,5.1,14 urothelial studies; adjuvant and cisplatin/gemcitabine schedules",
+      "verification": "verified-source-text",
+      "limitations": [
+        "Independent disease-specialist/editorial review pending; not an approval attestation."
+      ]
+    },
+    {
+      "id": "handbook-20261021-monitoring-4",
+      "text": "Accelerated MVAC | CBC, renal/electrolytes, hepatic tests and cardiac assessment; G-CSF support; assess mucositis and neuropathy each cycle. | Renal dysfunction affects cisplatin/methotrexate; hepatic dysfunction affects doxorubicin/vinblastine. Significant cytopenia, mucositis or neuropathy requires protocol-directed hold/reduction; fever needs urgent assessment.[^12]",
+      "source_ids": [
+        "handbook-20261021-ddmvac"
+      ],
+      "location": "monitoring: Treatment schedule, growth-factor support, clinical information and dose modifications; operational protocol, not US regulatory source",
+      "verification": "verified-source-text",
+      "limitations": [
+        "Independent disease-specialist/editorial review pending; not an approval attestation."
+      ]
+    },
+    {
+      "id": "reviewer-fix-2-0-0",
+      "text": "| Split-dose GC | 89% completed at least 3 cycles and 47% completed all 4; all 57 proceeded to surgery. Newly read full-text results: grade ≥3 toxicity 42/57 (74%), febrile neutropenia 4/57 (7%), no treatment-related deaths; single-arm study.[^11] | Do not equate receipt of surgery with absence of important toxicity.[^2] |",
+      "source_ids": [
+        "handbook-20261021-coleman",
+        "local-2"
+      ],
+      "location": "Coleman JCO2023 full text Methods—Procedures: four21-day split-doseGC cycles; Results—treatment/toxicity andTable2: grade≥3 42/57, febrileneutropenia4/57,no treatment-related deaths; coleman.txt.; Abstract: Methods and Results",
+      "chapter_location": "evidence.md",
+      "verification": "reviewed-source-supported",
+      "limitations": [
+        "Independent review revision; source-specific access boundaries retained."
+      ]
+    },
+    {
+      "id": "reviewer-fix-2-0-1",
+      "text": "| Coleman phase 2; N=57 | High-risk localized UTUC.[^2] | Split-dose GC for 4 planned 21-day cycles (~12 weeks), then surgery.[^11] | None; single-arm.[^2] | Pathologic response <ypT2N0.[^2] | Response 36/57 (63%; 95% CI 49–76); ypT0N0 11/57 (19%). Two-year PFS 89%, OS 93%; five-year PFS 72%, OS 79%.[^2]. DOR not applicable to pathologic response at surgery; subsequent durability described by PFS/OS.[^7] | Survival is single-arm with median follow-up 3.1 years; no proof of benefit versus surgery/adjuvant therapy.[^2] |",
+      "source_ids": [
+        "local-2",
+        "handbook-20261021-coleman",
+        "local-2",
+        "local-2",
+        "local-2",
+        "duration-20261021-7",
+        "local-2"
+      ],
+      "location": "Abstract: Methods and Results; Coleman JCO2023 full text Methods—Procedures: four21-day split-doseGC cycles; Results—treatment/toxicity andTable2: grade≥3 42/57, febrileneutropenia4/57,no treatment-related deaths; coleman.txt.; Abstract: Methods and Results; Abstract: Methods and Results; Abstract: Methods and Results; Abstract Methods: four cycles before resection; cycle length not available in retrieved abstract; Abstract: Methods and Results",
+      "chapter_location": "evidence.md",
+      "verification": "reviewed-source-supported",
+      "limitations": [
+        "Independent review revision; source-specific access boundaries retained."
+      ]
+    },
+    {
+      "id": "reviewer-fix-2-1-0",
+      "text": "- Split-dose GC trial safety: grade ≥3 toxicity 42/57 (74%); febrile neutropenia 4/57 (7%); no treatment-related deaths, without a randomized comparator. Fever requires urgent oncology assessment. Planned 4 cycles every 21 days, then surgical reassessment.[^11]",
+      "source_ids": [
+        "handbook-20261021-coleman"
+      ],
+      "location": "Coleman JCO2023 full text Methods—Procedures: four21-day split-doseGC cycles; Results—treatment/toxicity andTable2: grade≥3 42/57, febrileneutropenia4/57,no treatment-related deaths; coleman.txt.",
+      "chapter_location": "dotphrase.md",
+      "verification": "reviewed-source-supported",
+      "limitations": [
+        "Independent review revision; source-specific access boundaries retained."
+      ]
+    },
+    {
+      "id": "reviewer-fix-3-0-0",
+      "text": "| Induction EV/P | Review skin, neurologic, glucose and immune symptoms; use the [advanced UC prescribing and monitoring reference](../../bladder/mUC/evidence.md#counseling-toxicity-and-monitoring), recognizing that UTUC induction-to-surgery is an extrapolation rather than a separately validated perioperative regimen.[^1] |",
+      "source_ids": [
+        "local-1"
+      ],
+      "location": "Sections 7.2.2.a (neoadjuvant systemic therapy), Table 2 (platinum eligibility), 7.3.1 (locoregional nodes)",
+      "chapter_location": "evidence.md",
+      "verification": "reviewed-source-supported",
+      "limitations": [
+        "Independent review revision; source-specific access boundaries retained."
+      ]
+    },
+    {
+      "id": "wutsup-02-esmo2026-0",
+      "text": "| WUTSUP-02 (ESMO 2026), Single-arm phase II interim, 42 enrolled, 39 resected[^19] | cT2–4N0–2M0 UTUC, regardless of HER2/PD-L1 status.[^19] | Tislelizumab 200 mg + disitamab vedotin 2 mg/kg q3wk ×4 → nephroureterectomy → tislelizumab ×8 cycles. Adjuvant dose/interval not stated in abstract.[^19] | None.[^19] | Co-primary pCR (ypT0N0M0) and ORR.[^19] | Among 39 evaluable patients, pCR 11/39 (28.2%) and ORR 31/39 (79.5%). At median follow-up 24 months, 2-year OS 87.1% and MFS 83.9%. DOR and graded toxicity rates not reported.[^19] | Promising but noncomparative. Surgical/evaluable denominator excludes three enrolled patients. Exploratory HER2 subgroups are too small to establish predictive selection. Does not establish superiority to platinum or a new US perioperative indication.[^19] |",
+      "source_ids": [
+        "wutsup-02-esmo2026"
+      ],
+      "citation_numbers": [
+        19
+      ],
+      "location": "PDF page 1 Methods, Results, Conclusions",
+      "chapter_location": "evidence.md#WUTSUP-02 ESMO 2026",
+      "verification": "source-verified",
+      "limitations": [
+        "Conference abstract supports only reported analysis. No new prescribing approval inferred. Unchanged legacy claims not recertified.",
+        "Adjuvant dose/interval, graded toxicity rates, DOR and survival analysis denominator not specified. Did not reproduce exploratory HER2 numerical subgroup claims."
+      ]
+    },
+    {
+      "id": "wutsup-02-esmo2026-1",
+      "text": "- ESMO 2026 discussion, if relevant. A 42-patient study of preoperative tislelizumab/disitamab followed by postoperative tislelizumab found no residual cancer in 11 of 39 resected/evaluable patients. There was no comparison group, so it cannot establish superiority to platinum. The planned course was four combination cycles, surgery and eight tislelizumab cycles. [^19]",
+      "source_ids": [
+        "wutsup-02-esmo2026"
+      ],
+      "citation_numbers": [
+        19
+      ],
+      "location": "PDF page 1 Methods, Results, Conclusions",
+      "chapter_location": "dotphrase.md",
+      "verification": "source-verified",
+      "limitations": [
+        "Conference abstract supports only reported analysis. No new prescribing approval inferred. Unchanged legacy claims not recertified.",
+        "Adjuvant dose/interval, graded toxicity rates, DOR and survival analysis denominator not specified. Did not reproduce exploratory HER2 numerical subgroup claims."
+      ]
+    }
+  ],
+  "readouts": [
+    {
+      "id": "coleman-gc",
+      "trial": "Coleman GC phase 2",
+      "n": 57,
+      "population": "High-risk localized UTUC",
+      "design": "Single-arm phase 2",
+      "intervention": "Split-dose gemcitabine/cisplatin x4 then surgery",
+      "comparator": "None",
+      "endpoint": "Pathological response <ypT2N0",
+      "result": "36/57 63% (95% CI 49–76); ypT0N0 11/57 (19%); 2-year OS 93%, PFS 89%",
+      "source_ids": [
+        "local-2"
+      ],
+      "analysis": "Primary published analysis",
+      "location": "See cited source location"
+    },
+    {
+      "id": "ea8141-amvac",
+      "trial": "EA8141",
+      "n": 29,
+      "population": "High-grade UTUC, CrCl >50 mL/min",
+      "design": "Nonrandomized phase 2",
+      "intervention": "aMVAC every 14 days x4 then RNU",
+      "comparator": "None",
+      "endpoint": "pCR",
+      "result": "3/29 ypT0N0 (10.3%); one additional ypT0Nx yields 13.8% (90% CI 4.9–28.8)",
+      "source_ids": [
+        "local-3"
+      ],
+      "analysis": "Primary published analysis",
+      "location": "See cited source location"
+    },
+    {
+      "id": "wutsup-02-esmo2026",
+      "trial": "WUTSUP-02",
+      "date": "2026-10-27",
+      "source_ids": [
+        "wutsup-02-esmo2026"
+      ],
+      "population": "cT2–4N0–2M0 UTUC, regardless of HER2/PD-L1 status.",
+      "intervention_duration": "Tislelizumab 200 mg + disitamab vedotin 2 mg/kg q3wk ×4 → nephroureterectomy → tislelizumab ×8 cycles. Adjuvant dose/interval not stated in abstract.",
+      "comparator": "None.",
+      "endpoint": "Co-primary pCR (ypT0N0M0) and ORR.",
+      "results": "Among 39 evaluable patients, pCR 11/39 (28.2%) and ORR 31/39 (79.5%). At median follow-up 24 months, 2-year OS 87.1% and MFS 83.9%. DOR and graded toxicity rates not reported.",
+      "interpretation": "Promising but noncomparative. Surgical/evaluable denominator excludes three enrolled patients. Exploratory HER2 subgroups are too small to establish predictive selection. Does not establish superiority to platinum or a new US perioperative indication.",
+      "status": "conference update, independently reviewed before publication"
+    }
+  ],
+  "limitations": [
+    "Coleman full-text attempt via PMC OA/BioC returned no-result; PMC HTML returned challenge; abstract is the retained source.",
+    "EA8141 full text obtained through PMC BioC.",
+    "No randomized NAC-versus-RNU or randomized induction-to-surgery EV/P result was verified.",
+    "Detailed GC dose/hold tables and cohort-specific newer congress results remain to audit."
+  ],
+  "review_updates": [
+    {
+      "date": "2026-10-21",
+      "scope": "Disease-state definition and all landmark intervention duration/DOR fields",
+      "source_ids": [
+        "duration-20261021-6",
+        "duration-20261021-7",
+        "duration-20261021-8"
+      ],
+      "limitations": [
+        "Planned course, observed exposure, and response duration are separate quantities. DOR omissions reflect the specified retrieved text only; they are not a claim that the study never reported DOR."
+      ]
+    },
+    {
+      "date": "2026-10-21",
+      "scope": "Review scope: 2026-10-21 diagnosis/staging/workup, commercial tests, practical prescribing and monitoring additions; unchanged legacy efficacy claims retain their prior audit scope.",
+      "author": "/root/urothelial_author",
+      "sources_read": [
+        "EAU 2026 UTUC pocket guideline",
+        "eviQ4036 perioperative gemcitabine/cisplatin protocol",
+        "Coleman et al. phase II split-dose GC in high-risk UTUC",
+        "eviQ1616 neoadjuvant ddMVAC protocol",
+        "EA8141 phase II neoadjuvant chemotherapy for high-grade UTUC",
+        "OPDIVO US prescribing information, current retrieved label",
+        "Signatera CDx FDA technical document, P260004",
+        "TECENTRIQ US prescribing information, current2026 label",
+        "BALVERSA US prescribing information, October2025",
+        "ENHERTU US prescribing information, 2026"
+      ]
+    }
+  ],
+  "regimens": [
+    {
+      "id": "handbook-20261021-split-dose-gemcitabine-cisplatin",
+      "name": "Split-dose gemcitabine–cisplatin",
+      "setting": "High-risk localized UTUC; phase 2 trial eligibility included eGFR≥55 and cisplatin fitness",
+      "dose": "Gemcitabine 1000 mg/m² IV + cisplatin 35 mg/m² IV on days 1 and 8 every 21 days",
+      "schedule": "Gemcitabine 1000 mg/m² IV + cisplatin 35 mg/m² IV on days 1 and 8 every 21 days",
+      "duration": "Four cycles then extirpative surgery",
+      "administration": "Hydration/antiemetics and renal/hearing/neuropathy reassessment; not a randomized comparison with immediate surgery",
+      "regulatory_status": "US FDA indication or separately labeled guideline use; see chapter",
+      "source_ids": [
+        "handbook-20261021-coleman",
+        "handbook-20261021-gc"
+      ],
+      "location": "Methods: Patients and Procedures, four cycles of gemcitabine 1000/cisplatin 35 days 1 and 8 every 21 days; Treatment schedule, clinical information, dose modifications and POUT evidence; operational protocol, not US regulatory source",
+      "limitations": []
+    },
+    {
+      "id": "handbook-20261021-accelerated-mvac",
+      "name": "Accelerated MVAC",
+      "setting": "Cisplatin-fit high-grade UTUC; EA8141 used four accelerated cycles with CrCl>50",
+      "dose": "Methotrexate 30 mg/m² IV day 1; vinblastine 3 mg/m², doxorubicin 30 mg/m², cisplatin 70 mg/m² IV day 2 with G-CSF support; q14d",
+      "schedule": "Methotrexate 30 mg/m² IV day 1; vinblastine 3 mg/m², doxorubicin 30 mg/m², cisplatin 70 mg/m² IV day 2 with G-CSF support; q14d",
+      "duration": "Four cycles then restaging and RNU in the EA8141 pathway",
+      "administration": "Component-day schedule shown is the eviQ ddMVAC protocol, not independently verified EA8141 supplement; renal/hepatic and cardiac review required",
+      "regulatory_status": "US FDA indication or separately labeled guideline use; see chapter",
+      "source_ids": [
+        "handbook-20261021-ddmvac",
+        "handbook-20261021-ea8141"
+      ],
+      "location": "Treatment schedule, growth-factor support, clinical information and dose modifications; operational protocol, not US regulatory source; Methods: four cycles aMVAC every 14 days for CrCl>50; main article does not contain component-day detail; supplementary DOCX retrieval returned HTML",
+      "limitations": []
+    }
+  ],
+  "access_limitations": [
+    "2026-10-21: EAU public chapter HTML returned application-error content; official full PDF guidelines were read instead. EA8141 main article read; supplementary DOCX endpoint returned HTML, so component-day dosing is explicitly an eviQ protocol example. Manufacturer IMFINZI PDF was inaccessible; full DailyMed label read. ANKTIVA DailyMed displayed older CIS indication; October 2026 FDA expansion notice retained separately."
+  ],
+  "revision_history": [
+    {
+      "date": "2026-10-21",
+      "reason": "Independent specialist review clarified agent-specific pneumonitis recurrence and, where applicable, erdafitinib ocular restart/discontinuation rules.",
+      "changes": [
+        {
+          "file": "evidence.md",
+          "previous_lines": [
+            "| PD-1/PD-L1 component | Liver enzymes, creatinine and thyroid function at baseline and periodically; review bowel, respiratory, endocrine, skin and neurologic symptoms at each treatment encounter. | No dose reduction. Hold grade 2 pneumonitis; permanently stop grade 3–4 or recurrent grade 2 pneumonitis. Other organ events use the agent-specific table; endocrine replacement can be lasting. New dyspnea, persistent diarrhea, jaundice, severe weakness, chest pain or confusion requires urgent evaluation, including after treatment ends.[^14] |"
+          ],
+          "replacement_lines": [
+            "| PD-1/PD-L1 component | Liver enzymes, creatinine and thyroid function at baseline and periodically; review bowel, respiratory, endocrine, skin and neurologic symptoms at each treatment encounter. | No dose reduction. Hold grade 2 pneumonitis; permanently stop grade 3–4. For recurrence/restart use the specific agent’s label table. Other organ events use the agent-specific table; endocrine replacement can be lasting. New dyspnea, persistent diarrhea, jaundice, severe weakness, chest pain or confusion requires urgent evaluation, including after treatment ends.[^14] |"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-10-21",
+      "reason": "Independent specialist review incorporated newly available Coleman full-text toxicity and planned duration.",
+      "changes": [
+        {
+          "file": "evidence.md",
+          "previous_lines": [
+            "| Split-dose GC | 89% completed at least 3 cycles and 47% completed all 4; all 57 proceeded to surgery. Full grade ≥3/discontinuation table was not accessible in the retrieved abstract.[^2] | Do not equate receipt of surgery with absence of important toxicity.[^2] |",
+            "| Coleman phase 2; N=57 | High-risk localized UTUC.[^2] | Split-dose GC for 4 planned cycles → surgery; exact calendar duration was not verified from the accessible abstract.[^7] | None; single-arm.[^2] | Pathologic response <ypT2N0.[^2] | Response 36/57 (63%; 95% CI 49–76); ypT0N0 11/57 (19%). Two-year PFS 89%, OS 93%; five-year PFS 72%, OS 79%.[^2]. DOR not applicable to pathologic response at surgery; subsequent durability described by PFS/OS.[^7] | Survival is single-arm with median follow-up 3.1 years; no proof of benefit versus surgery/adjuvant therapy.[^2] |"
+          ],
+          "replacement_lines": [
+            "| Split-dose GC | 89% completed at least 3 cycles and 47% completed all 4; all 57 proceeded to surgery. Newly read full-text results: grade ≥3 toxicity 42/57 (74%), febrile neutropenia 4/57 (7%), no treatment-related deaths; single-arm study.[^11] | Do not equate receipt of surgery with absence of important toxicity.[^2] |",
+            "| Coleman phase 2; N=57 | High-risk localized UTUC.[^2] | Split-dose GC for 4 planned 21-day cycles (~12 weeks), then surgery.[^11] | None; single-arm.[^2] | Pathologic response <ypT2N0.[^2] | Response 36/57 (63%; 95% CI 49–76); ypT0N0 11/57 (19%). Two-year PFS 89%, OS 93%; five-year PFS 72%, OS 79%.[^2]. DOR not applicable to pathologic response at surgery; subsequent durability described by PFS/OS.[^7] | Survival is single-arm with median follow-up 3.1 years; no proof of benefit versus surgery/adjuvant therapy.[^2] |"
+          ]
+        },
+        {
+          "file": "dotphrase.md",
+          "previous_lines": [],
+          "replacement_lines": [
+            "- Split-dose GC trial safety: grade ≥3 toxicity 42/57 (74%); febrile neutropenia 4/57 (7%); no treatment-related deaths, without a randomized comparator. Fever requires urgent oncology assessment. Planned 4 cycles every 21 days, then surgical reassessment.[^11]"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-10-21",
+      "reason": "Journal-editor review removed irrelevant nivolumab prescribing and linked induction EV/pembrolizumab monitoring with its extrapolation boundary.",
+      "changes": [
+        {
+          "file": "evidence.md",
+          "previous_lines": [
+            "| PD-1/PD-L1 component | Liver enzymes, creatinine and thyroid function at baseline and periodically; review bowel, respiratory, endocrine, skin and neurologic symptoms at each treatment encounter. | No dose reduction. Hold grade 2 pneumonitis; permanently stop grade 3–4. For recurrence/restart use the specific agent’s label table. Other organ events use the agent-specific table; endocrine replacement can be lasting. New dyspnea, persistent diarrhea, jaundice, severe weakness, chest pain or confusion requires urgent evaluation, including after treatment ends.[^14] |",
+            "| Induction EV/P | Review skin, neurologic, glucose and immune symptoms; full current label dose-hold extraction is outside this UTUC chapter's reviewed scope.[^1] |"
+          ],
+          "replacement_lines": [
+            "| Induction EV/P | Review skin, neurologic, glucose and immune symptoms; use the [advanced UC prescribing and monitoring reference](../../bladder/mUC/evidence.md#counseling-toxicity-and-monitoring), recognizing that UTUC induction-to-surgery is an extrapolation rather than a separately validated perioperative regimen.[^1] |"
+          ]
+        }
+      ]
+    }
+  ],
+  "historical_claims": [
+    {
+      "id": "duration-20261021-1",
+      "text": "| Coleman phase 2; N=57 | High-risk localized UTUC.[^2] | Split-dose GC for 4 planned cycles → surgery; exact calendar duration was not verified from the accessible abstract.[^7] | None; single-arm.[^2] | Pathologic response <ypT2N0.[^2] | Response 36/57 (63%; 95% CI 49–76); ypT0N0 11/57 (19%). Two-year PFS 89%, OS 93%; five-year PFS 72%, OS 79%.[^2]. DOR not applicable to pathologic response at surgery; subsequent durability described by PFS/OS.[^7] | Survival is single-arm with median follow-up 3.1 years; no proof of benefit versus surgery/adjuvant therapy.[^2] |",
+      "citation_numbers": [
+        2,
+        7
+      ],
+      "source_ids": [
+        "local-2",
+        "duration-20261021-7"
+      ],
+      "location": "Landmark evidence: intervention/comparator and outcomes cells",
+      "verified_at": "2026-10-21",
+      "scope": "New definition/duration wording only; unchanged quantitative claims retain original provenance",
+      "current_status": "superseded-by-independent-review",
+      "archived_at": "2026-10-21"
+    },
+    {
+      "id": "reviewer-fix-1-0-0",
+      "text": "| PD-1/PD-L1 component | Liver enzymes, creatinine and thyroid function at baseline and periodically; review bowel, respiratory, endocrine, skin and neurologic symptoms at each treatment encounter. | No dose reduction. Hold grade 2 pneumonitis; permanently stop grade 3–4. For recurrence/restart use the specific agent’s label table. Other organ events use the agent-specific table; endocrine replacement can be lasting. New dyspnea, persistent diarrhea, jaundice, severe weakness, chest pain or confusion requires urgent evaluation, including after treatment ends.[^14] |",
+      "source_ids": [
+        "handbook-20261021-nivo"
+      ],
+      "location": "§§1.10,2.1–2.3,5.1,14 urothelial studies; adjuvant and cisplatin/gemcitabine schedules",
+      "chapter_location": "evidence.md",
+      "verification": "reviewed-source-supported",
+      "limitations": [
+        "Independent review revision; source-specific access boundaries retained."
+      ],
+      "current_status": "superseded-by-independent-review",
+      "archived_at": "2026-10-21"
+    }
+  ],
+  "scoped_updates": [
+    {
+      "date": "2026-10-27",
+      "author_id": "/root/esmo_bladder_expansion",
+      "scope": "WUTSUP-02 congress evidence and counseling",
+      "sources": [
+        "wutsup-02-esmo2026"
+      ],
+      "access_limitations": [
+        "Conference abstract supports only reported analysis. No new prescribing approval inferred. Unchanged legacy claims not recertified.",
+        "Adjuvant dose/interval, graded toxicity rates, DOR and survival analysis denominator not specified. Did not reproduce exploratory HER2 numerical subgroup claims."
+      ]
+    }
+  ]
+}

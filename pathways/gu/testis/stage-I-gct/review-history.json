@@ -1,0 +1,297 @@
+[
+  {
+    "author_ids": [
+      "/root",
+      "/root/renal_other_author"
+    ],
+    "reviews": [
+      {
+        "role": "disease-specialist",
+        "reviewer_id": "/root/renal_other_specialist_review",
+        "status": "approved",
+        "content_hash": "e2a235f19c2aabfc9ead1ba3ef0dcab0dda2eb0b5d6b38e86aec1a87280f7a8d",
+        "reviewed_at": "2026-10-21T18:45:48.178141+00:00",
+        "scope": "Independent AI clinical review of this final chapter revision: new diagnosis/staging/workup, commercial-testing and practical prescribing/monitoring additions, paired clinic-phrase consistency, and relevant ledger entries. EAU 2026 testicular staging/diagnostic/follow-up text and eviQ BEP320/adjuvantBEP, EP1617, VIP318, TIP316 and carboplatin schedules as applicable; miRNA/teratoma limits and salvage/residual/survivorship boundaries. Read corrected content after coordinator resolutions. Existing legacy efficacy readouts, DOR audits and figures were inspected for context but are not all freshly source-recertified by this review. Cached primary text from October19\u201321 used; direct EAU web refresh on October21 returned an error. Original penile TIP efficacy/full safety and some legacy trial data remain abstract/access-limited as disclosed. No human specialist credential is implied.",
+        "checks": [
+          "Read chapter, paired phrase and source-audit; assessed clinical setting and adjacent-state boundaries.",
+          "Checked applicable risk/biomarker scope, regulatory versus guideline/off-label claims and current regimen selection boundaries.",
+          "Independently read supporting primary guideline/protocol/label passages for component doses, units, schedules, total course, clinically consequential monitoring and hold/stop thresholds.",
+          "Checked paired counseling for urgent symptoms, persistent toxicities and treatment-duration boundaries.",
+          "Reread coordinator corrections and their claim/source ledger revisions; no unresolved consequential finding within the stated scope."
+        ],
+        "findings": [
+          {
+            "id": "testis-stage-I-gct-stage-I-S0",
+            "severity": "major",
+            "status": "resolved",
+            "resolution": "Normalized markers after expected decline now define stage I; persistent/rising values prompt stage IS assessment, with nonmalignant-borderline caveat. EAU \u00a74.2/Table2 and \u00a75.3.2."
+          },
+          {
+            "id": "testis-stage-I-gct-stage-I-risk",
+            "severity": "major",
+            "status": "resolved",
+            "resolution": "Removed metastatic/salvage risk-model application from stage-I workup/phrase; brain assessment is setting-specific."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "archived_at": "2026-10-21T19:01:22.212538+00:00",
+    "record": {
+      "author_ids": [
+        "/root",
+        "/root/renal_other_author"
+      ],
+      "reviews": [
+        {
+          "role": "disease-specialist",
+          "reviewer_id": "/root/renal_other_specialist_review",
+          "status": "approved",
+          "content_hash": "e2a235f19c2aabfc9ead1ba3ef0dcab0dda2eb0b5d6b38e86aec1a87280f7a8d",
+          "reviewed_at": "2026-10-21T18:45:48.178141+00:00",
+          "scope": "Independent AI clinical review of this final chapter revision: new diagnosis/staging/workup, commercial-testing and practical prescribing/monitoring additions, paired clinic-phrase consistency, and relevant ledger entries. EAU 2026 testicular staging/diagnostic/follow-up text and eviQ BEP320/adjuvantBEP, EP1617, VIP318, TIP316 and carboplatin schedules as applicable; miRNA/teratoma limits and salvage/residual/survivorship boundaries. Read corrected content after coordinator resolutions. Existing legacy efficacy readouts, DOR audits and figures were inspected for context but are not all freshly source-recertified by this review. Cached primary text from October19\u201321 used; direct EAU web refresh on October21 returned an error. Original penile TIP efficacy/full safety and some legacy trial data remain abstract/access-limited as disclosed. No human specialist credential is implied.",
+          "checks": [
+            "Read chapter, paired phrase and source-audit; assessed clinical setting and adjacent-state boundaries.",
+            "Checked applicable risk/biomarker scope, regulatory versus guideline/off-label claims and current regimen selection boundaries.",
+            "Independently read supporting primary guideline/protocol/label passages for component doses, units, schedules, total course, clinically consequential monitoring and hold/stop thresholds.",
+            "Checked paired counseling for urgent symptoms, persistent toxicities and treatment-duration boundaries.",
+            "Reread coordinator corrections and their claim/source ledger revisions; no unresolved consequential finding within the stated scope."
+          ],
+          "findings": [
+            {
+              "id": "testis-stage-I-gct-stage-I-S0",
+              "severity": "major",
+              "status": "resolved",
+              "resolution": "Normalized markers after expected decline now define stage I; persistent/rising values prompt stage IS assessment, with nonmalignant-borderline caveat. EAU \u00a74.2/Table2 and \u00a75.3.2."
+            },
+            {
+              "id": "testis-stage-I-gct-stage-I-risk",
+              "severity": "major",
+              "status": "resolved",
+              "resolution": "Removed metastatic/salvage risk-model application from stage-I workup/phrase; brain assessment is setting-specific."
+            }
+          ]
+        },
+        {
+          "role": "journal-editor",
+          "reviewer_id": "/root/renal_other_editor_review",
+          "status": "approved",
+          "content_hash": "df230e7148fb305f354f5ecf5f8a95037ecec49c91b62f7ac6969a1b20cd4f20",
+          "reviewed_at": "2026-10-21T18:56:06.212497+00:00",
+          "scope": "Independent AI journal-editor review of complete clinical narrative/tables and paired clinic phrase, followed by rereading coordinator edits and documented resolutions for this final revision. Checked concise specialist utility, setting relevance, duplication, major qualifications, comparator naming, planned duration versus DOR and preservation of safety detail. This editorial approval does not replace the required independent specialist re-review of clinical consistency corrections, freshly verify every legacy statistic or imply human credentials.",
+          "checks": [
+            "Read the complete clinical narrative and paired phrase before proposing edits.",
+            "Sent specific duplicate/setting-consistency findings to coordinator without silently editing approved clinical files.",
+            "Reread revised passages and checked retained dosing, comparator, duration, monitoring and source citations.",
+            "Confirmed major editorial findings resolved; clinical changes must receive fresh specialist approval of this same hash."
+          ],
+          "findings": [
+            {
+              "id": "stage-i-followup-population",
+              "severity": "major",
+              "status": "resolved",
+              "resolution": "Post-BEP follow-up now explicitly links the post-adjuvant survivorship schedule instead of applying the NSGCT active-surveillance table; specialist re-review required."
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "author_ids": [
+      "/root",
+      "/root/renal_other_author"
+    ],
+    "reviews": [
+      {
+        "role": "disease-specialist",
+        "reviewer_id": "/root/renal_other_specialist_review",
+        "status": "approved",
+        "content_hash": "7641cb1149d3d10d2e28106375089225921ff352f7b5f295f1dfc9a4a697c73d",
+        "reviewed_at": "2026-10-21T19:01:22.213355+00:00",
+        "scope": "Independent AI clinical review of this final chapter revision: new diagnosis/staging/workup, commercial-testing and practical prescribing/monitoring additions, paired clinic-phrase consistency, and relevant ledger entries. EAU 2026 testicular staging/diagnostic/follow-up text and eviQ BEP320/adjuvantBEP, EP1617, VIP318, TIP316 and carboplatin schedules as applicable; miRNA/teratoma limits and salvage/residual/survivorship boundaries. Read corrected content after coordinator resolutions. Existing legacy efficacy readouts, DOR audits and figures were inspected for context but are not all freshly source-recertified by this review. Cached primary text from October19\u201321 used; direct EAU web refresh on October21 returned an error. Original penile TIP efficacy/full safety and some legacy trial data remain abstract/access-limited as disclosed. No human specialist credential is implied. Follow-up review of journal-editor and specialist corrections: read final post-adjuvant follow-up and relapse cell, paired phrase and revised claim ledger; independently read EAU follow-up Tables8\u201310 and disease-management \u00a7\u00a76.1.2.2/6.1.3.3 from cached primary full text. Confirmed separate post-adjuvant BEP schedule and expert relapse assessment respecting prior cisplatin; carboplatin relapse remains stage-adapted cisplatin assessment. Source-adjacent follow-up ref15 now matches its URL/location, and ref4 retains disease-management role.",
+        "checks": [
+          "Read chapter, paired phrase and source-audit; assessed clinical setting and adjacent-state boundaries.",
+          "Checked applicable risk/biomarker scope, regulatory versus guideline/off-label claims and current regimen selection boundaries.",
+          "Independently read supporting primary guideline/protocol/label passages for component doses, units, schedules, total course, clinically consequential monitoring and hold/stop thresholds.",
+          "Checked paired counseling for urgent symptoms, persistent toxicities and treatment-duration boundaries.",
+          "Reread coordinator corrections and their claim/source ledger revisions; no unresolved consequential finding within the stated scope.",
+          "Reread final changes after editorial review and independently checked correct surveillance population, prior-treatment relapse boundary and source target."
+        ],
+        "findings": [
+          {
+            "id": "testis-stage-I-gct-stage-I-S0",
+            "severity": "major",
+            "status": "resolved",
+            "resolution": "Normalized markers after expected decline now define stage I; persistent/rising values prompt stage IS assessment, with nonmalignant-borderline caveat. EAU \u00a74.2/Table2 and \u00a75.3.2."
+          },
+          {
+            "id": "testis-stage-I-gct-stage-I-risk",
+            "severity": "major",
+            "status": "resolved",
+            "resolution": "Removed metastatic/salvage risk-model application from stage-I workup/phrase; brain assessment is setting-specific."
+          },
+          {
+            "id": "testis-stage-I-gct-post-adjuvant-followup",
+            "severity": "major",
+            "status": "resolved",
+            "resolution": "Post-adjuvant BEP points to EAU Table10 rather than NSGCT active-surveillance Table9; new ref15 uses the correct follow-up URL and source passage."
+          },
+          {
+            "id": "testis-stage-I-gct-relapse-prior-BEP",
+            "severity": "major",
+            "status": "resolved",
+            "resolution": "Split relapse after adjuvant carboplatin from relapse after adjuvant BEP. Current row and phrase require expert salvage assessment after prior cisplatin, with interval/markers/resectability; EAU management \u00a7\u00a76.1.2.2/6.1.3.3."
+          }
+        ]
+      },
+      {
+        "role": "journal-editor",
+        "reviewer_id": "/root/renal_other_editor_review",
+        "status": "approved",
+        "content_hash": "df230e7148fb305f354f5ecf5f8a95037ecec49c91b62f7ac6969a1b20cd4f20",
+        "reviewed_at": "2026-10-21T18:56:06.212497+00:00",
+        "scope": "Independent AI journal-editor review of complete clinical narrative/tables and paired clinic phrase, followed by rereading coordinator edits and documented resolutions for this final revision. Checked concise specialist utility, setting relevance, duplication, major qualifications, comparator naming, planned duration versus DOR and preservation of safety detail. This editorial approval does not replace the required independent specialist re-review of clinical consistency corrections, freshly verify every legacy statistic or imply human credentials.",
+        "checks": [
+          "Read the complete clinical narrative and paired phrase before proposing edits.",
+          "Sent specific duplicate/setting-consistency findings to coordinator without silently editing approved clinical files.",
+          "Reread revised passages and checked retained dosing, comparator, duration, monitoring and source citations.",
+          "Confirmed major editorial findings resolved; clinical changes must receive fresh specialist approval of this same hash."
+        ],
+        "findings": [
+          {
+            "id": "stage-i-followup-population",
+            "severity": "major",
+            "status": "resolved",
+            "resolution": "Post-BEP follow-up now explicitly links the post-adjuvant survivorship schedule instead of applying the NSGCT active-surveillance table; specialist re-review required."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "author_ids": [
+      "/root",
+      "/root/renal_other_author"
+    ],
+    "reviews": [
+      {
+        "role": "disease-specialist",
+        "reviewer_id": "/root/renal_other_specialist_review",
+        "status": "approved",
+        "content_hash": "7641cb1149d3d10d2e28106375089225921ff352f7b5f295f1dfc9a4a697c73d",
+        "reviewed_at": "2026-10-21T19:01:22.213355+00:00",
+        "scope": "Independent AI clinical review of this final chapter revision: new diagnosis/staging/workup, commercial-testing and practical prescribing/monitoring additions, paired clinic-phrase consistency, and relevant ledger entries. EAU 2026 testicular staging/diagnostic/follow-up text and eviQ BEP320/adjuvantBEP, EP1617, VIP318, TIP316 and carboplatin schedules as applicable; miRNA/teratoma limits and salvage/residual/survivorship boundaries. Read corrected content after coordinator resolutions. Existing legacy efficacy readouts, DOR audits and figures were inspected for context but are not all freshly source-recertified by this review. Cached primary text from October19\u201321 used; direct EAU web refresh on October21 returned an error. Original penile TIP efficacy/full safety and some legacy trial data remain abstract/access-limited as disclosed. No human specialist credential is implied. Follow-up review of journal-editor and specialist corrections: read final post-adjuvant follow-up and relapse cell, paired phrase and revised claim ledger; independently read EAU follow-up Tables8\u201310 and disease-management \u00a7\u00a76.1.2.2/6.1.3.3 from cached primary full text. Confirmed separate post-adjuvant BEP schedule and expert relapse assessment respecting prior cisplatin; carboplatin relapse remains stage-adapted cisplatin assessment. Source-adjacent follow-up ref15 now matches its URL/location, and ref4 retains disease-management role.",
+        "checks": [
+          "Read chapter, paired phrase and source-audit; assessed clinical setting and adjacent-state boundaries.",
+          "Checked applicable risk/biomarker scope, regulatory versus guideline/off-label claims and current regimen selection boundaries.",
+          "Independently read supporting primary guideline/protocol/label passages for component doses, units, schedules, total course, clinically consequential monitoring and hold/stop thresholds.",
+          "Checked paired counseling for urgent symptoms, persistent toxicities and treatment-duration boundaries.",
+          "Reread coordinator corrections and their claim/source ledger revisions; no unresolved consequential finding within the stated scope.",
+          "Reread final changes after editorial review and independently checked correct surveillance population, prior-treatment relapse boundary and source target."
+        ],
+        "findings": [
+          {
+            "id": "testis-stage-I-gct-stage-I-S0",
+            "severity": "major",
+            "status": "resolved",
+            "resolution": "Normalized markers after expected decline now define stage I; persistent/rising values prompt stage IS assessment, with nonmalignant-borderline caveat. EAU \u00a74.2/Table2 and \u00a75.3.2."
+          },
+          {
+            "id": "testis-stage-I-gct-stage-I-risk",
+            "severity": "major",
+            "status": "resolved",
+            "resolution": "Removed metastatic/salvage risk-model application from stage-I workup/phrase; brain assessment is setting-specific."
+          },
+          {
+            "id": "testis-stage-I-gct-post-adjuvant-followup",
+            "severity": "major",
+            "status": "resolved",
+            "resolution": "Post-adjuvant BEP points to EAU Table10 rather than NSGCT active-surveillance Table9; new ref15 uses the correct follow-up URL and source passage."
+          },
+          {
+            "id": "testis-stage-I-gct-relapse-prior-BEP",
+            "severity": "major",
+            "status": "resolved",
+            "resolution": "Split relapse after adjuvant carboplatin from relapse after adjuvant BEP. Current row and phrase require expert salvage assessment after prior cisplatin, with interval/markers/resectability; EAU management \u00a7\u00a76.1.2.2/6.1.3.3."
+          }
+        ]
+      },
+      {
+        "role": "journal-editor",
+        "reviewer_id": "/root/renal_other_editor_review",
+        "status": "approved",
+        "content_hash": "7641cb1149d3d10d2e28106375089225921ff352f7b5f295f1dfc9a4a697c73d",
+        "reviewed_at": "2026-10-21T19:03:44.421605+00:00",
+        "scope": "Independent AI journal-editor review of complete clinical narrative/tables and paired clinic phrase, followed by rereading coordinator edits and documented resolutions for this final revision. Checked concise specialist utility, setting relevance, duplication, major qualifications, comparator naming, planned duration versus DOR and preservation of safety detail. This editorial approval does not replace the required independent specialist re-review of clinical consistency corrections, freshly verify every legacy statistic or imply human credentials. Follow-up editorial review reread the final post-adjuvant surveillance/relapse cell, new EAU follow-up source15, revised paired phrase and the two latest ledger revisions. The concise distinction between relapse after carboplatin and prior-BEP salvage preserves clinically important prior-cisplatin and relapse-interval qualifiers; current specialist approval matches this hash.",
+        "checks": [
+          "Read the complete clinical narrative and paired phrase before proposing edits.",
+          "Sent specific duplicate/setting-consistency findings to coordinator without silently editing approved clinical files.",
+          "Reread revised passages and checked retained dosing, comparator, duration, monitoring and source citations.",
+          "Confirmed major editorial findings resolved; clinical changes must receive fresh specialist approval of this same hash.",
+          "Reread final specialist-directed source-target and prior-treatment relapse corrections; checked phrase consistency and retained qualifiers."
+        ],
+        "findings": [
+          {
+            "id": "stage-i-followup-population",
+            "severity": "major",
+            "status": "resolved",
+            "resolution": "Post-BEP follow-up explicitly links the post-adjuvant survivorship schedule with source15 (EAU follow-up Tables8\u201310); current specialist approval confirms the same final hash."
+          },
+          {
+            "id": "stage-i-relapse-prior-exposure",
+            "severity": "major",
+            "status": "resolved",
+            "resolution": "Final row separates stage/risk-directed cisplatin after carboplatin from expert salvage reassessment after prior BEP; paired phrase retains prior cisplatin and relapse interval. Reread and accepted after independent specialist approval."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "reviews": [
+      {
+        "role": "disease-specialist",
+        "reviewer_id": "/root/specialist_oct26",
+        "status": "approved",
+        "content_hash": "84c6d792de482e595bf1b24fd410d61f1cf8761e5970a51fb316e5bb3db16629",
+        "reviewed_at": "2026-10-26T12:22:15.567856+00:00",
+        "preferences_revision": "2026-10-26.1",
+        "preferences_sha256": "cfb18da18532ca57537216bfdcd6054b4f745f8c45ebd3669f5981660c57addb",
+        "scope": "2026-10-26 generated-figure removal only. Reviewed evidence, paired phrase and audit diffs against baseline. Unchanged clinical claims not recertified.",
+        "checks": [
+          "EP-011 removal preserves numerical outcomes and clinical source citations in text/tables",
+          "Compared all three hashed files against baseline; only figure/caption removals, figure-only ledger removal and changelog changes",
+          "Clinical review dates and paired counseling unchanged"
+        ],
+        "findings": []
+      },
+      {
+        "role": "journal-editor",
+        "reviewer_id": "/root/editor_oct26",
+        "status": "approved",
+        "content_hash": "84c6d792de482e595bf1b24fd410d61f1cf8761e5970a51fb316e5bb3db16629",
+        "reviewed_at": "2026-10-26T12:23:10.572022+00:00",
+        "preferences_revision": "2026-10-26.1",
+        "preferences_sha256": "cfb18da18532ca57537216bfdcd6054b4f745f8c45ebd3669f5981660c57addb",
+        "scope": "Independent editorial review of 2026-10-26 figure removal against /tmp/handbook-oct26-baseline. Evidence, phrase and audit diffs read. Unchanged legacy clinical claims are not recertified.",
+        "checks": [
+          "EP-001 and EP-002 concise specialist presentation and restrained emphasis",
+          "EP-004, EP-005 and EP-011 numerical outcomes, comparator qualifications and citations retained after removal of generated figures",
+          "Clinical review dates unchanged for presentation-only edit",
+          "Paired phrase unchanged; figure-only audit removals limited to presentation descriptions",
+          "KEYNOTE subsection heading may remain as legacy anchor without a figure"
+        ],
+        "findings": []
+      }
+    ],
+    "author_ids": [
+      "/root",
+      "/root/duration_author_oct26",
+      "/root/mcrpc_author_oct26",
+      "/root/pet_author_oct26",
+      "/root/renal_other_author"
+    ]
+  }
+]

@@ -30,7 +30,8 @@
     const indexEl = document.getElementById("wiki-index");
     if (!input || !results || !indexEl) return;
     let index = [];
-    try { index = JSON.parse(indexEl.textContent || "[]"); } catch (e) { index = []; }
+    try { index = window.handbookSearchIndex || JSON.parse(indexEl.textContent || "[]"); } catch (e) { index = []; }
+    const root = window.handbookSearchIndex ? (indexEl.dataset.root || "") : "";
 
     function run() {
       const q = (input.value || "").trim().toLowerCase();
@@ -49,7 +50,7 @@
       }
       results.hidden = false;
       results.innerHTML = hits.map(function (h) {
-        return '<a href="' + h.href + '">' + escapeHtml(h.title) + "</a>";
+        return '<a href="' + root + h.href + '">' + escapeHtml(h.title) + "</a>";
       }).join("");
     }
 

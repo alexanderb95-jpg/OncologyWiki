@@ -1,0 +1,30 @@
+{
+  "review_date": "2026-10-21",
+  "scope": "Added landmark duration/DOR fields and explicit disease-state/scope headings; not full chapter recertification",
+  "sources": {
+    "2": {
+      "location": "PMC3038121 Methods Study design; Results",
+      "access": "full-text efetch"
+    }
+  },
+  "claims": [
+    {
+      "id": "duration-20261021-001",
+      "text": "| Smith 2009; N=1,468 | Randomized double-blind trial; nonmetastatic prostate cancer receiving ADT.[^2] | Denosumab 60 mg SC every 6 months during the 3-year study (extended from 2 years); trial duration is not an automatic clinical stopping rule.[^2][^3] | Matching placebo every 6 months during the same 3-year study.[^2] | Lumbar-spine BMD at 24 months +5.6% vs −1.0% with placebo; new vertebral fractures at 36 months 1.5% vs 3.9% with placebo, relative risk 0.38 (95% CI 0.19–0.78). BMD was primary; fracture incidence was a secondary endpoint. Not an OS trial; DOR is inapplicable to bone protection.[^2] |",
+      "source_ids": [
+        "local-2",
+        "local-2",
+        "local-3",
+        "local-2",
+        "local-2"
+      ],
+      "chapter_section": "Landmark evidence",
+      "verification": "verified",
+      "location": "[2] PMC3038121 Methods Study design; Results; [3] Existing source location; unchanged statement retained",
+      "limitations": [
+        "Scoped verification: new duration/DOR wording only; unchanged row outcomes retain prior review."
+      ]
+    }
+  ],
+  "access_notes": "PubMed XML retrieved as one batch; PMCID full-page attempted, then BioC/efetch; some JCO articles remained abstract-only. Registry v2 and current WELIREG PDF read. Unverified durations/median DOR remain explicitly unverified in tables."
+}

@@ -1,0 +1,1228 @@
+{
+  "schema_version": 1,
+  "setting_id": "gu/testis/stage-is-ii",
+  "searched_at": "2026-10-21",
+  "review_scope": "2026-10-21 diagnostic/staging/workup, testing and practical-prescribing additions; prior audited trial readouts retained. Independent specialist/editor review pending.",
+  "queries": [
+    {
+      "query": "PAPMET",
+      "source": "PubMed Entrez; Life Sciences Databases ncbi-entrez script",
+      "date": "2026-10-19",
+      "status": "retrieved"
+    },
+    {
+      "query": "KEYNOTE B61 pembrolizumab lenvatinib",
+      "source": "PubMed Entrez; Life Sciences Databases ncbi-entrez script",
+      "date": "2026-10-19",
+      "status": "retrieved"
+    },
+    {
+      "query": "SUNNIFORECAST",
+      "source": "PubMed Entrez; Life Sciences Databases ncbi-entrez script",
+      "date": "2026-10-19",
+      "status": "retrieved"
+    },
+    {
+      "query": "CONTACT-03[Title]",
+      "source": "PubMed Entrez; Life Sciences Databases ncbi-entrez script",
+      "date": "2026-10-19",
+      "status": "retrieved"
+    },
+    {
+      "query": "TiNivo-2[Title]",
+      "source": "PubMed Entrez; Life Sciences Databases ncbi-entrez script",
+      "date": "2026-10-19",
+      "status": "retrieved"
+    },
+    {
+      "query": "\"germ cell\" AND paclitaxel AND ifosfamide AND salvage AND (long-term OR second-line)",
+      "source": "PubMed Entrez; Life Sciences Databases ncbi-entrez script",
+      "date": "2026-10-19",
+      "status": "retrieved"
+    },
+    {
+      "query": "\"TIGER\" AND \"germ cell\"",
+      "source": "PubMed Entrez; Life Sciences Databases ncbi-entrez script",
+      "date": "2026-10-19",
+      "status": "retrieved"
+    },
+    {
+      "query": "\"Surgery in Early Metastatic Seminoma\"",
+      "source": "PubMed Entrez; Life Sciences Databases ncbi-entrez script",
+      "date": "2026-10-19",
+      "status": "retrieved"
+    },
+    {
+      "query": "\"TRISST\" AND randomized",
+      "source": "PubMed Entrez; Life Sciences Databases ncbi-entrez script",
+      "date": "2026-10-19",
+      "status": "retrieved"
+    },
+    {
+      "query": "testicular cancer survivorship cardiovascular ototoxicity follow-up guideline",
+      "source": "PubMed Entrez; Life Sciences Databases ncbi-entrez script",
+      "date": "2026-10-19",
+      "status": "empty"
+    },
+    {
+      "query": "paclitaxel ifosfamide cisplatin salvage germ cell long term",
+      "source": "PubMed Entrez; Life Sciences Databases ncbi-entrez script",
+      "date": "2026-10-19",
+      "status": "failed HTTP429, narrower query succeeded"
+    },
+    {
+      "query": "EAU 2026 RCC/testicular disease-management and follow-up chapters",
+      "source": "EAU official full-text guideline",
+      "date": "2026-10-19",
+      "status": "retrieved"
+    },
+    {
+      "query": "FDA renal cell carcinoma approvals2026; eviQ BEP/TIP",
+      "source": "Web search, source text and current manufacturer label",
+      "date": "2026-10-19",
+      "status": "retrieved"
+    },
+    {
+      "query": "EAU 2026 diagnostic/staging/genetics; current official prescribing information and eviQ setting-specific protocols",
+      "source": "Official full-text guidance and prescribing documents",
+      "date": "2026-10-21",
+      "status": "passages retrieved and read; no new trial efficacy estimates inferred"
+    }
+  ],
+  "sources": [
+    {
+      "id": "local-1",
+      "citation_number": 1,
+      "title": "EAU 2026 testicular staging and prognosis",
+      "url": "https://uroweb.org/guidelines/testicular-cancer/chapter/staging-amp-classification-systems",
+      "location": "§ 4.2 stage grouping; § 4.4/Table 3 IGCCCG",
+      "access": "guideline-full-text",
+      "retrieved_at": "2026-10-19"
+    },
+    {
+      "id": "local-2",
+      "citation_number": 2,
+      "title": "EAU 2026 testicular disease management",
+      "url": "https://uroweb.org/guidelines/testicular-cancer/chapter/disease-management",
+      "location": "§§ 6.2.1–6.2.2, 6.2.3 and 6.3 residual masses",
+      "access": "guideline-full-text",
+      "retrieved_at": "2026-10-19"
+    },
+    {
+      "id": "local-3",
+      "citation_number": 3,
+      "title": "Daneshmand et al. SEMS, JCO 2023",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/36913642/",
+      "location": "Abstract: Methods and Results",
+      "access": "abstract-only",
+      "retrieved_at": "2026-10-19",
+      "pmid": "36913642",
+      "doi": "10.1200/JCO.22.00624",
+      "retrieval_history": [
+        {
+          "date": "2026-10-21",
+          "location": "PubMed Methods/Results: one adjuvant chemotherapy; RPLND and salvage",
+          "access": "abstract-only"
+        }
+      ]
+    },
+    {
+      "id": "local-4",
+      "citation_number": 4,
+      "title": "eviQ 320 v9 metastatic testicular BEP",
+      "url": "https://www.eviq.org.au/medical-oncology/urogenital/testicular/320-testicular-germ-cell-metastatic-bep-bleomycin",
+      "location": "Treatment schedule; Clinical information; Dose modifications",
+      "access": "full-text",
+      "retrieved_at": "2026-10-19"
+    },
+    {
+      "id": "local-5",
+      "citation_number": 5,
+      "title": "EAU 2026 testicular follow-up",
+      "url": "https://uroweb.org/guidelines/testicular-cancer/chapter/followup-after-curative-therapy",
+      "location": "§ 7.1/Table 10; serum markers and individualization",
+      "access": "guideline-full-text",
+      "retrieved_at": "2026-10-19"
+    },
+    {
+      "id": "local-6",
+      "citation_number": 6,
+      "title": "EAU 2026 testicular diagnostic evaluation",
+      "url": "https://uroweb.org/guidelines/testicular-cancer/chapter/diagnostic-evaluation",
+      "location": "§ 5 serum markers and emerging miRNAs; recommendations",
+      "access": "guideline-full-text",
+      "retrieved_at": "2026-10-19"
+    },
+    {
+      "id": "handbook-gctstage-7",
+      "citation_number": 7,
+      "title": "EAU Testicular Cancer Guidelines 2026: staging and prognosis",
+      "url": "https://uroweb.org/guidelines/testicular-cancer/chapter/staging-amp-classification-systems",
+      "access": "full-text",
+      "retrieved_at": "2026-10-21",
+      "reviewed_at": "2026-10-21",
+      "location": "EAU Testicular2026 §4.4/Table3 IGCCCG: good/intermediate/poor criteria and immediately prechemotherapy markers."
+    },
+    {
+      "id": "handbook-gctdiag-8",
+      "citation_number": 8,
+      "title": "EAU Testicular Cancer Guidelines 2026: diagnostic evaluation",
+      "url": "https://uroweb.org/guidelines/testicular-cancer/chapter/diagnostic-evaluation",
+      "access": "full-text",
+      "retrieved_at": "2026-10-19",
+      "reviewed_at": "2026-10-21",
+      "location": "§§5.2–5.3,5.7: CT/MRI, tumor markers, miRNA limits, fertility and diagnostic recommendations"
+    },
+    {
+      "id": "handbook-bep-9",
+      "citation_number": 9,
+      "title": "eviQ 320 version 9: metastatic testicular BEP",
+      "url": "https://www.eviq.org.au/medical-oncology/urogenital/testicular/320-testicular-germ-cell-metastatic-bep-bleomycin",
+      "access": "full-text",
+      "retrieved_at": "2026-10-19",
+      "reviewed_at": "2026-10-21",
+      "location": "Treatment schedule; Clinical information: pulmonary, renal, hearing, neuropathy, blood tests, fertility; Dose modifications"
+    },
+    {
+      "id": "handbook-vip-10",
+      "citation_number": 10,
+      "title": "eviQ 318 version 10: metastatic testicular VIP",
+      "url": "https://www.eviq.org.au/medical-oncology/urogenital/testicular/318-testicular-germ-cell-metastatic-vip-etoposide",
+      "access": "full-text",
+      "retrieved_at": "2026-10-21",
+      "reviewed_at": "2026-10-21",
+      "location": "Treatment schedule; Clinical information; Dose modifications"
+    },
+    {
+      "id": "handbook-ep-11",
+      "citation_number": 11,
+      "title": "eviQ 1617: advanced/metastatic testicular EP",
+      "url": "https://www.eviq.org.au/medical-oncology/urogenital/testicular/1617-testicular-germ-cell-advanced-or-metastatic-e",
+      "access": "full-text",
+      "retrieved_at": "2026-10-21",
+      "reviewed_at": "2026-10-21",
+      "location": "Treatment schedule; Clinical information; Dose modifications"
+    }
+  ],
+  "claims": [
+    {
+      "id": "claim-001",
+      "text": "- Post-orchiectomy persistent/rising AFP or hCG without radiographic metastases (stage IS), or limited retroperitoneal nodal disease. Clinical N1 is ≤ 2 cm; N2 is > 2 to ≤ 5 cm or other N2 criteria. Stage grouping also depends on markers: high S2/S3 levels can make anatomically retroperitoneal-only disease stage III.[^1]",
+      "source_ids": [
+        "local-1"
+      ],
+      "location": "§ 4.2 stage grouping; § 4.4/Table 3 IGCCCG",
+      "chapter_section": "Who this applies to",
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "claim-002",
+      "text": "- Use serial marker kinetics and immediately prechemotherapy AFP, hCG and LDH. Do not label a stable minor isolated marker abnormality as progressive cancer without confirming the trend, clinical context and contralateral testis.[^1][^2]",
+      "source_ids": [
+        "local-1",
+        "local-2"
+      ],
+      "location": "§ 4.2 stage grouping; § 4.4/Table 3 IGCCCG; §§ 6.2.1–6.2.2, 6.2.3 and 6.3 residual masses",
+      "chapter_section": "Who this applies to",
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "claim-003",
+      "text": "| Unequivocal rising/persistently abnormal markers after orchiectomy, contralateral tumor excluded | Treat systemic GCT according to IGCCCG risk; repeat borderline stable values before escalation.[^1][^2] | Typically good-risk therapy when full criteria are met; do not assign risk from imaging alone.[^1][^2] |",
+      "source_ids": [
+        "local-1",
+        "local-2"
+      ],
+      "location": "§ 4.2 stage grouping; § 4.4/Table 3 IGCCCG; §§ 6.2.1–6.2.2, 6.2.3 and 6.3 residual masses",
+      "chapter_section": "Standard options",
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "claim-004",
+      "text": "| Seminoma, normal markers, equivocal nodes < 2 cm | Repeat staging in 6–8 weeks; confirm metastatic disease by growth, convincing distribution or biopsy before treatment.[^2] | Avoid treating a single equivocal small node as established stage II disease.[^2] |",
+      "source_ids": [
+        "local-2"
+      ],
+      "location": "§§ 6.2.1–6.2.2, 6.2.3 and 6.3 residual masses",
+      "chapter_section": "Standard options",
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "claim-005",
+      "text": "| Confirmed stage IIA/B seminoma | Cisplatin chemotherapy, usually BEP × 3 or EP × 4 if bleomycin contraindicated; alternatively radiation after radiation-oncology review.[^2] | EAU radiation doses: IIA 30 Gy, IIB 36 Gy. No randomized chemotherapy-versus-radiation trial establishes a universal preferred option; discuss relapse and late toxicity.[^2] |",
+      "source_ids": [
+        "local-2"
+      ],
+      "location": "§§ 6.2.1–6.2.2, 6.2.3 and 6.3 residual masses",
+      "chapter_section": "Standard options",
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "claim-006",
+      "text": "| Selected low-volume seminoma considering RPLND | High-volume center, preferably prospective study/cohort; discuss a higher chance of needing subsequent salvage treatment.[^2][^3] | SEMS enrolled nodes 1–3 cm; not an all-stage II substitute for chemotherapy.[^3] |",
+      "source_ids": [
+        "local-2",
+        "local-3"
+      ],
+      "location": "§§ 6.2.1–6.2.2, 6.2.3 and 6.3 residual masses; Abstract: Methods and Results",
+      "chapter_section": "Standard options",
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "claim-007",
+      "text": "| Marker-negative NSGCT, equivocal nodes < 2 cm | Repeat staging at approximately 6 weeks.[^2] | Persistent/progressive nodes enter the clinical stage II pathway.[^2] |",
+      "source_ids": [
+        "local-2"
+      ],
+      "location": "§§ 6.2.1–6.2.2, 6.2.3 and 6.3 residual masses",
+      "chapter_section": "Standard options",
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "claim-008",
+      "text": "| Confirmed marker-negative stage IIA NSGCT | Expert nerve-sparing RPLND; pathology then guides surveillance versus up to 2 cycles of adjuvant BEP/EP for appropriate pathologic stage II disease.[^2] | Teratoma-only disease is managed surgically; avoid unnecessary chemotherapy.[^2] |",
+      "source_ids": [
+        "local-2"
+      ],
+      "location": "§§ 6.2.1–6.2.2, 6.2.3 and 6.3 residual masses",
+      "chapter_section": "Standard options",
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "claim-009",
+      "text": "| Marker-positive low-volume NSGCT | Cisplatin chemotherapy by IGCCCG risk.[^1][^2] | Primary RPLND is not the routine strategy with elevated markers.[^2] |",
+      "source_ids": [
+        "local-1",
+        "local-2"
+      ],
+      "location": "§ 4.2 stage grouping; § 4.4/Table 3 IGCCCG; §§ 6.2.1–6.2.2, 6.2.3 and 6.3 residual masses",
+      "chapter_section": "Standard options",
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "claim-010",
+      "text": "| Good-risk NSGCT | Testis/retroperitoneal primary; no nonpulmonary visceral metastases; AFP < 1000 ng/mL, hCG < 5000 IU/L, LDH < 1.5 × ULN, all required.[^1] | BEP × 3; EP × 4 when bleomycin contraindicated.[^2] |",
+      "source_ids": [
+        "local-1",
+        "local-2"
+      ],
+      "location": "§ 4.2 stage grouping; § 4.4/Table 3 IGCCCG; §§ 6.2.1–6.2.2, 6.2.3 and 6.3 residual masses",
+      "chapter_section": "IGCCCG treatment gate",
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "claim-011",
+      "text": "| Intermediate NSGCT | Testis/retroperitoneal primary and no nonpulmonary visceral metastases, with AFP 1000–10000, hCG 5000–50000 or LDH 1.5–10 × ULN.[^1] | BEP × 4; VIP × 4 when bleomycin contraindicated.[^2] |",
+      "source_ids": [
+        "local-1",
+        "local-2"
+      ],
+      "location": "§ 4.2 stage grouping; § 4.4/Table 3 IGCCCG; §§ 6.2.1–6.2.2, 6.2.3 and 6.3 residual masses",
+      "chapter_section": "IGCCCG treatment gate",
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "claim-012",
+      "text": "| Poor-risk NSGCT | Mediastinal primary, nonpulmonary visceral metastasis, AFP > 10000, hCG > 50000 or LDH > 10 × ULN.[^1] | Expert-center BEP × 4/VIP × 4 assessment; marker decline may affect intensification.[^2] |",
+      "source_ids": [
+        "local-1",
+        "local-2"
+      ],
+      "location": "§ 4.2 stage grouping; § 4.4/Table 3 IGCCCG; §§ 6.2.1–6.2.2, 6.2.3 and 6.3 residual masses",
+      "chapter_section": "IGCCCG treatment gate",
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "claim-014",
+      "text": "BEP uses bleomycin 30000 IU on days 1, 8, 15, etoposide 100 mg/m² IV and cisplatin 20 mg/m² IV on days 1–5, every 21 days. Select 3 versus 4 cycles from risk. Confirm local supportive-care orders and units; fertility preservation is addressed before treatment.[^4]",
+      "source_ids": [
+        "local-4"
+      ],
+      "location": "Treatment schedule; Clinical information; Dose modifications",
+      "chapter_section": "Regimen anchor",
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "claim-015",
+      "text": "| Marker-negative NSGCT chosen for RPLND | RPLND → expert pathology → surveillance or adjuvant cisplatin-based therapy.[^2] | Postoperative marker elevation or disease beyond a surgical strategy prompts systemic reassessment.[^2] |",
+      "source_ids": [
+        "local-2"
+      ],
+      "location": "§§ 6.2.1–6.2.2, 6.2.3 and 6.3 residual masses",
+      "chapter_section": "Therapy sequencing",
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "claim-016",
+      "text": "| Chemotherapy for seminoma or NSGCT | Complete risk-appropriate therapy → marker and imaging restaging → histology-specific residual-mass pathway.[^2] | Seminoma PET and NSGCT resection rules are not interchangeable.[^2] |",
+      "source_ids": [
+        "local-2"
+      ],
+      "location": "§§ 6.2.1–6.2.2, 6.2.3 and 6.3 residual masses",
+      "chapter_section": "Therapy sequencing",
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "claim-017",
+      "text": "| Possible stage IS | Weekly markers; with stable values repeat staging 4–6 weeks after orchiectomy.[^2] | Unequivocal rise, failure to normalize appropriately or metastatic imaging changes prompt treatment.[^2] |",
+      "source_ids": [
+        "local-2"
+      ],
+      "location": "§§ 6.2.1–6.2.2, 6.2.3 and 6.3 residual masses",
+      "chapter_section": "Surveillance and treatment de-escalation",
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "claim-018",
+      "text": "| Equivocal small nodes | Seminoma 6–8 weeks; marker-negative NSGCT approximately 6 weeks.[^2] | Growth/persistent convincing disease changes the pathway.[^2] |",
+      "source_ids": [
+        "local-2"
+      ],
+      "location": "§§ 6.2.1–6.2.2, 6.2.3 and 6.3 residual masses",
+      "chapter_section": "Surveillance and treatment de-escalation",
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "claim-019",
+      "text": "| Complete remission after systemic/adjuvant treatment, excluding poor prognosis/no remission | EAU minimum markers/visits 4 times/year in years 1–2, 2 times/year in years 3–5; abdominopelvic CT/MRI 1–2 times in year 1, then at 24, 36, 60 months.[^5] | Poor-risk, incomplete-response and RPLND-alone patients need a tailored specialist schedule.[^5] |",
+      "source_ids": [
+        "local-5"
+      ],
+      "location": "§ 7.1/Table 10; serum markers and individualization",
+      "chapter_section": "Surveillance and treatment de-escalation",
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "claim-020",
+      "text": "| SEMS; N = 55 | Prospective single-arm phase II, pure seminoma and isolated retroperitoneal nodes 1–3 cm; expert open RPLND.[^3] | 2-year RFS 81%; 12 recurrences (22%); all recurrent patients disease-free after subsequent treatment at last follow-up; 2-year OS 100%.[^3] | No randomized comparator; OS does not mean surgery alone cured everyone.[^3] |",
+      "source_ids": [
+        "local-3"
+      ],
+      "location": "Abstract: Methods and Results",
+      "chapter_section": "Landmark evidence",
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "claim-021",
+      "text": "| Standard stage II guidance | EAU synthesizes chemotherapy/radiotherapy and marker-negative NSGCT surgery evidence.[^2] | BEP/EP and radiation are established stage IIA/B seminoma options; RPLND is a selected strategy with separate evidence.[^2] | No head-to-head randomized comparison of all choices; comparative percentages should not be assembled across dissimilar cohorts.[^2] |",
+      "source_ids": [
+        "local-2"
+      ],
+      "location": "§§ 6.2.1–6.2.2, 6.2.3 and 6.3 residual masses",
+      "chapter_section": "Landmark evidence",
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "claim-022",
+      "text": "| AFP | Required for histology/risk interpretation; a true AFP elevation is inconsistent with a pure seminoma treatment framework.[^1] | Confirm borderline values and alternative explanations before changing a curative plan.[^2][^5] |",
+      "source_ids": [
+        "local-1",
+        "local-2",
+        "local-5"
+      ],
+      "location": "§ 4.2 stage grouping; § 4.4/Table 3 IGCCCG; §§ 6.2.1–6.2.2, 6.2.3 and 6.3 residual masses; § 7.1/Table 10; serum markers and individualization",
+      "chapter_section": "Biomarkers",
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "claim-023",
+      "text": "| hCG and LDH | Trend/risk classification; immediately prechemotherapy values define IGCCCG.[^1] | Marker elevation must be interpreted alongside imaging and kinetics.[^1][^5] |",
+      "source_ids": [
+        "local-1",
+        "local-5"
+      ],
+      "location": "§ 4.2 stage grouping; § 4.4/Table 3 IGCCCG; § 7.1/Table 10; serum markers and individualization",
+      "chapter_section": "Biomarkers",
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "claim-024",
+      "text": "| miR-371 | Investigational response/diagnostic strategy.[^6] | Not a replacement for standard marker/imaging; miRNA is not expressed in teratoma.[^6] |",
+      "source_ids": [
+        "local-6"
+      ],
+      "location": "§ 5 serum markers and emerging miRNAs; recommendations",
+      "chapter_section": "Biomarkers",
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "claim-025",
+      "text": "| SEMS and related primary-RPLND cohorts | Can selected stage II seminoma reduce chemotherapy exposure while preserving cure and acceptable relapse burden?[^2][^3] | Published phase II; broader equivalence remains unproven.[^2][^3] |",
+      "source_ids": [
+        "local-2",
+        "local-3"
+      ],
+      "location": "§§ 6.2.1–6.2.2, 6.2.3 and 6.3 residual masses; Abstract: Methods and Results",
+      "chapter_section": "Upcoming research",
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "claim-026",
+      "text": "| PET-adapted chemotherapy and carboplatin/involved-node radiation programs | De-escalation of stage II seminoma treatment.[^2] | Phase II evidence summarized in EAU; not a general replacement for established cisplatin regimens.[^2] |",
+      "source_ids": [
+        "local-2"
+      ],
+      "location": "§§ 6.2.1–6.2.2, 6.2.3 and 6.3 residual masses",
+      "chapter_section": "Upcoming research",
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "claim-027",
+      "text": "| BEP/EP | Fertility, renal/electrolyte injury, neuropathy and hearing changes; bleomycin adds pulmonary injury risk. No new same-risk randomized BEP-versus-EP toxicity rates were verified in this focused review.[^4] |",
+      "source_ids": [
+        "local-4"
+      ],
+      "location": "Treatment schedule; Clinical information; Dose modifications",
+      "chapter_section": "Toxicity",
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "claim-028",
+      "text": "| Radiation | Discuss late second-malignancy and vascular risks and field-specific effects with radiation oncology; avoid importing historical rates into modern reduced-field treatment.[^2] |",
+      "source_ids": [
+        "local-2"
+      ],
+      "location": "§§ 6.2.1–6.2.2, 6.2.3 and 6.3 residual masses",
+      "chapter_section": "Toxicity",
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "claim-029",
+      "text": "| RPLND | SEMS short-term complications 7%; long-term complications included anejaculation in 3 patients and hernia in 1; single-arm, no randomized comparator.[^3] |",
+      "source_ids": [
+        "local-3"
+      ],
+      "location": "Abstract: Methods and Results",
+      "chapter_section": "Toxicity",
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "claim-030",
+      "text": "| BEP/EP | CBC, renal/liver tests, calcium/magnesium before cycles; hydration and antiemetics; assess hearing/neuropathy. Fertility preservation first.[^4] |",
+      "source_ids": [
+        "local-4"
+      ],
+      "location": "Treatment schedule; Clinical information; Dose modifications",
+      "chapter_section": "On-treatment monitoring",
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "claim-031",
+      "text": "| Bleomycin | Baseline pulmonary assessment; review cough/dyspnea and cumulative dose. New respiratory symptoms require evaluation before further dosing.[^4] |",
+      "source_ids": [
+        "local-4"
+      ],
+      "location": "Treatment schedule; Clinical information; Dose modifications",
+      "chapter_section": "On-treatment monitoring",
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "claim-032",
+      "text": "| Curative cisplatin regimen | Dose delays or reductions need experienced germ-cell review; generic renal-dose adjustments may compromise curative dose intensity.[^4] |",
+      "source_ids": [
+        "local-4"
+      ],
+      "location": "Treatment schedule; Clinical information; Dose modifications",
+      "chapter_section": "On-treatment monitoring",
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "claim-033",
+      "text": "| RPLND or radiation | Procedure-specific recovery, ejaculation/fertility counseling and survivorship handoff.[^2][^3] |",
+      "source_ids": [
+        "local-2",
+        "local-3"
+      ],
+      "location": "§§ 6.2.1–6.2.2, 6.2.3 and 6.3 residual masses; Abstract: Methods and Results",
+      "chapter_section": "On-treatment monitoring",
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "claim-034",
+      "text": "EAU 2026 testicular staging/prognosis, disease-management §§ 6.2.1–6.2.2 and follow-up Table 10 were retrieved. Exact NCCN proprietary wording/categories were not retrieved; the dosing anchor is an openly accessible specialist protocol.[^1][^2][^4][^5]",
+      "source_ids": [
+        "local-1",
+        "local-2",
+        "local-4",
+        "local-5"
+      ],
+      "location": "§ 4.2 stage grouping; § 4.4/Table 3 IGCCCG; §§ 6.2.1–6.2.2, 6.2.3 and 6.3 residual masses; Treatment schedule; Clinical information; Dose modifications; § 7.1/Table 10; serum markers and individualization",
+      "chapter_section": "Guideline references",
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "duration-20261021-001",
+      "text": "SEMS is a surgery-first recurrence-control study, so RFS and salvage need are more informative than RECIST DOR; guidance is not a randomized response-duration estimate.[^2][^3]",
+      "source_ids": [
+        "local-2",
+        "local-3"
+      ],
+      "chapter_section": "Landmark evidence",
+      "verification": "verified",
+      "location": "[2] Existing source location; unchanged statement retained; [3] PubMed Methods/Results: one adjuvant chemotherapy; RPLND and salvage",
+      "limitations": [
+        "Scoped verification: new duration/DOR wording only; unchanged row outcomes retain prior review."
+      ]
+    },
+    {
+      "id": "duration-20261021-002",
+      "text": "| SEMS; N=55 | Prospective single-arm phase II, pure seminoma and isolated retroperitoneal nodes1–3 cm; expert open RPLND.[^3] | One open RPLND; one patient received adjuvant chemotherapy, and salvage was used for relapse; no systemic maintenance course.[^3] | 2-year RFS81%;12recurrences(22%); all recurrent patients disease-free after subsequent treatment at last followup;2-year OS100%.[^3] | No randomized comparator; OS does not mean surgery alone cured everyone.[^3] |",
+      "source_ids": [
+        "local-3",
+        "local-3",
+        "local-3",
+        "local-3"
+      ],
+      "chapter_section": "Landmark evidence",
+      "verification": "verified",
+      "location": "[3] PubMed Methods/Results: one adjuvant chemotherapy; RPLND and salvage",
+      "limitations": [
+        "Scoped verification: new duration/DOR wording only; unchanged row outcomes retain prior review."
+      ]
+    },
+    {
+      "id": "duration-20261021-003",
+      "text": "| Standard stage II guidance | EAU synthesizes chemotherapy/radiotherapy and marker-negative NSGCT surgery evidence.[^2] | Standard chemotherapy uses BEP ×3 or EP ×4 for good-risk stage II disease; surgery/RT are finite local courses, selected by histology and stage.[^2] | BEP/EP and radiation are established stage IIA/B seminoma options; RPLND is a selected strategy with separate evidence.[^2] | No head-to-head randomized comparison of all choices; comparative percentages should not be assembled across dissimilar cohorts.[^2] |",
+      "source_ids": [
+        "local-2",
+        "local-2",
+        "local-2",
+        "local-2"
+      ],
+      "chapter_section": "Landmark evidence",
+      "verification": "verified",
+      "location": "[2] Existing source location; unchanged statement retained",
+      "limitations": [
+        "Scoped verification: new duration/DOR wording only; unchanged row outcomes retain prior review."
+      ]
+    },
+    {
+      "id": "handbook-20261021-2",
+      "text": "Anatomic stage uses TNM plus the post-orchiectomy/prechemotherapy serum-marker S category; EAU 2026 uses UICC ninth edition (2025). Do not substitute stage alone for the IGCCCG group used to select systemic treatment. [^7]",
+      "source_ids": [
+        "handbook-gctstage-7"
+      ],
+      "citation_numbers": [
+        7
+      ],
+      "location": "Clinical section; exact supporting source sections in source records",
+      "verification": "source-verified",
+      "limitations": []
+    },
+    {
+      "id": "handbook-20261021-6",
+      "text": "| Good-risk NSGCT | Testis/retroperitoneal primary, no nonpulmonary visceral metastases, AFP <1,000 ng/mL, hCG <5,000 IU/L and LDH <1.5×ULN; all required. [^7] |",
+      "source_ids": [
+        "handbook-gctstage-7"
+      ],
+      "citation_numbers": [
+        7
+      ],
+      "location": "Clinical section; exact supporting source sections in source records",
+      "verification": "source-verified",
+      "limitations": []
+    },
+    {
+      "id": "handbook-20261021-7",
+      "text": "| Intermediate-risk NSGCT | Testis/retroperitoneal primary and no nonpulmonary visceral metastases, with AFP 1,000–10,000 ng/mL, hCG 5,000–50,000 IU/L or LDH 1.5–10×ULN. [^7] |",
+      "source_ids": [
+        "handbook-gctstage-7"
+      ],
+      "citation_numbers": [
+        7
+      ],
+      "location": "Clinical section; exact supporting source sections in source records",
+      "verification": "source-verified",
+      "limitations": []
+    },
+    {
+      "id": "handbook-20261021-8",
+      "text": "| Poor-risk NSGCT | Any mediastinal primary, nonpulmonary visceral metastasis, AFP >10,000 ng/mL, hCG >50,000 IU/L or LDH >10×ULN. [^7] |",
+      "source_ids": [
+        "handbook-gctstage-7"
+      ],
+      "citation_numbers": [
+        7
+      ],
+      "location": "Clinical section; exact supporting source sections in source records",
+      "verification": "source-verified",
+      "limitations": []
+    },
+    {
+      "id": "handbook-20261021-9",
+      "text": "| Seminoma | AFP must be normal. Good risk: no nonpulmonary visceral metastases; intermediate risk: such metastases present. No poor-risk category. [^7] |",
+      "source_ids": [
+        "handbook-gctstage-7"
+      ],
+      "citation_numbers": [
+        7
+      ],
+      "location": "Clinical section; exact supporting source sections in source records",
+      "verification": "source-verified",
+      "limitations": []
+    },
+    {
+      "id": "handbook-20261021-16",
+      "text": "| Histology, testicular examination and ultrasound | Confirm seminoma versus NSGCT/mixed histology; significant AFP elevation with reported seminoma requires review for a nonseminomatous component. Bilateral ultrasound assesses the primary/contralateral testis. [^8] |",
+      "source_ids": [
+        "handbook-gctdiag-8"
+      ],
+      "citation_numbers": [
+        8
+      ],
+      "location": "Clinical section; exact supporting source sections in source records",
+      "verification": "source-verified",
+      "limitations": []
+    },
+    {
+      "id": "handbook-20261021-17",
+      "text": "| AFP, hCG and LDH | Before and after orchiectomy, accounting for half-lives (AFP 5–7 days; hCG 1–3 days), and immediately before chemotherapy for IGCCCG assignment. Normal markers do not exclude disease or teratoma. [^8][^7] |",
+      "source_ids": [
+        "handbook-gctdiag-8",
+        "handbook-gctstage-7"
+      ],
+      "citation_numbers": [
+        8,
+        7
+      ],
+      "location": "Clinical section; exact supporting source sections in source records",
+      "verification": "source-verified",
+      "limitations": []
+    },
+    {
+      "id": "handbook-20261021-18",
+      "text": "| Staging imaging | Contrast CT chest/abdomen/pelvis; abdominal/pelvic MRI if CT contrast is unsuitable. Brain MRI for neurologic symptoms, multiple lung metastases, high hCG or poor-risk disease. Do not use routine PET or bone scan for initial staging. [^8] |",
+      "source_ids": [
+        "handbook-gctdiag-8"
+      ],
+      "citation_numbers": [
+        8
+      ],
+      "location": "Clinical section; exact supporting source sections in source records",
+      "verification": "source-verified",
+      "limitations": []
+    },
+    {
+      "id": "handbook-20261021-19",
+      "text": "| Treatment fitness and fertility | Before chemotherapy: CBC, electrolytes/renal function, liver tests, calcium/magnesium; hearing/neuropathy review and baseline pulmonary assessment including DLCO if bleomycin planned. Discuss sperm banking before treatment. [^9][^8] |",
+      "source_ids": [
+        "handbook-bep-9",
+        "handbook-gctdiag-8"
+      ],
+      "citation_numbers": [
+        9,
+        8
+      ],
+      "location": "Clinical section; exact supporting source sections in source records",
+      "verification": "source-verified",
+      "limitations": []
+    },
+    {
+      "id": "handbook-20261021-26",
+      "text": "| Standard serum AFP, hCG and LDH assays | Diagnosis, stage/risk assessment and response/relapse evaluation; document laboratory units, ULN and marker trajectory. [^8][^7] | No branded commercial panel is required by the cited EAU pathway. Marker-negative disease and teratoma remain possible; investigate a discordant or stable borderline result before escalation. [^8][^7] |",
+      "source_ids": [
+        "handbook-gctdiag-8",
+        "handbook-gctstage-7"
+      ],
+      "citation_numbers": [
+        8,
+        7
+      ],
+      "location": "Clinical section; exact supporting source sections in source records",
+      "verification": "source-verified",
+      "limitations": []
+    },
+    {
+      "id": "handbook-20261021-27",
+      "text": "| miR-371a-3p / commercial miRNA testing | Promising detection of viable seminoma and nonseminomatous GCT; use within validation/research pathways rather than to independently omit established imaging, chemotherapy or residual-mass surgery. [^8] | EAU identifies unresolved laboratory standardization, availability and prognostic validation; teratoma does not express this marker. A negative result cannot exclude teratoma. [^8] |",
+      "source_ids": [
+        "handbook-gctdiag-8"
+      ],
+      "citation_numbers": [
+        8
+      ],
+      "location": "Clinical section; exact supporting source sections in source records",
+      "verification": "source-verified",
+      "limitations": []
+    },
+    {
+      "id": "handbook-20261021-34",
+      "text": "These are named clinical protocols, not claims that FDA has approved each combination as a distinct product. Choose one complete schedule; do not mix component days from different protocols. [^9][^10]",
+      "source_ids": [
+        "handbook-bep-9",
+        "handbook-vip-10"
+      ],
+      "citation_numbers": [
+        9,
+        10
+      ],
+      "location": "Clinical section; exact supporting source sections in source records",
+      "verification": "source-verified",
+      "limitations": []
+    },
+    {
+      "id": "handbook-20261021-38",
+      "text": "| BEP: good-risk disease | Bleomycin 30,000 IU (30 USP units) IV/IM days 1,8,15; etoposide 100 mg/m² IV and cisplatin 20 mg/m² IV days 1–5; repeat every 21 days ×3. [^9] | Intermediate/poor-risk disease uses ×4. Cisplatin hydration, multi-day antiemetics; consider primary G-CSF to preserve dose intensity. Pulmonary/renal/hearing precautions below. [^9] |",
+      "source_ids": [
+        "handbook-bep-9"
+      ],
+      "citation_numbers": [
+        9
+      ],
+      "location": "Clinical section; exact supporting source sections in source records",
+      "verification": "source-verified",
+      "limitations": []
+    },
+    {
+      "id": "handbook-20261021-39",
+      "text": "| EP: good risk when bleomycin is contraindicated | Etoposide 100 mg/m² IV + cisplatin 20 mg/m² IV days 1–5, every 21 days ×4. [^11] | This is a four-cycle regimen, not BEP ×3 with bleomycin simply omitted. Use cisplatin hydration, antiemetics and renal/hearing/neuropathy surveillance. [^11] |",
+      "source_ids": [
+        "handbook-ep-11"
+      ],
+      "citation_numbers": [
+        11
+      ],
+      "location": "Clinical section; exact supporting source sections in source records",
+      "verification": "source-verified",
+      "limitations": []
+    },
+    {
+      "id": "handbook-20261021-40",
+      "text": "| VIP: intermediate/poor risk when bleomycin is contraindicated | Etoposide 75 mg/m² IV, ifosfamide 1,200 mg/m² IV and cisplatin 20 mg/m² IV days 1–5, every 21 days ×4. [^10] | Mesna and hydration are mandatory protocol components; primary G-CSF (eviQ pegfilgrastim 6 mg SC day 6). Monitor mental status and urine/hematuria as well as marrow/renal toxicity. [^10] |",
+      "source_ids": [
+        "handbook-vip-10"
+      ],
+      "citation_numbers": [
+        10
+      ],
+      "location": "Clinical section; exact supporting source sections in source records",
+      "verification": "source-verified",
+      "limitations": []
+    },
+    {
+      "id": "handbook-20261021-49",
+      "text": "| Cisplatin/etoposide | CBC, electrolytes, eGFR, liver tests, calcium and magnesium at baseline and before each cycle. Use protocol hydration and multi-day antiemetics; assess fluid status. Obtain measured GFR when eGFR <60 mL/min/1.73 m² or unreliable, per protocol. [^9] | Report fever/infection immediately, inability to maintain fluids, reduced urine, tinnitus/hearing change or numbness. Cisplatin hearing loss and neuropathy can persist; avoid additional nephrotoxic medicines where possible. [^9] |",
+      "source_ids": [
+        "handbook-bep-9"
+      ],
+      "citation_numbers": [
+        9
+      ],
+      "location": "Clinical section; exact supporting source sections in source records",
+      "verification": "source-verified",
+      "limitations": []
+    },
+    {
+      "id": "handbook-20261021-50",
+      "text": "| Bleomycin | Baseline pulmonary evaluation including DLCO; check cumulative dose and new respiratory symptoms during therapy. Risk rises beyond 300,000 IU; eviQ ceiling is 400,000 IU. [^9] | New cough or breathlessness needs urgent evaluation for pulmonary injury before further bleomycin. Confirm whether orders use IU or USP units: 30,000 IU = 30 USP units, not 30 mg by weight. [^9] |",
+      "source_ids": [
+        "handbook-bep-9"
+      ],
+      "citation_numbers": [
+        9
+      ],
+      "location": "Clinical section; exact supporting source sections in source records",
+      "verification": "source-verified",
+      "limitations": []
+    },
+    {
+      "id": "handbook-20261021-51",
+      "text": "| Dose intensity / organ dysfunction | Do not automatically reduce or delay curative therapy using generic palliative thresholds. Renal/hepatic dysfunction, significant neuropathy or suspected pulmonary injury requires prompt expert GCT review and a regimen-specific decision. [^9] | Maintaining dose intensity matters, but serious toxicity must be assessed before further dosing. Discuss sperm banking, contraception and potential infertility before therapy. [^9] |",
+      "source_ids": [
+        "handbook-bep-9"
+      ],
+      "citation_numbers": [
+        9
+      ],
+      "location": "Clinical section; exact supporting source sections in source records",
+      "verification": "source-verified",
+      "limitations": []
+    },
+    {
+      "id": "handbook-20261021-55",
+      "text": "| Ifosfamide | Mesna/hydration, urine assessment and mental-status checks; new confusion or hematuria requires immediate treatment-team assessment before further ifosfamide. Review renal function and interacting sedatives/medicines. [^10] |",
+      "source_ids": [
+        "handbook-vip-10"
+      ],
+      "citation_numbers": [
+        10
+      ],
+      "location": "Clinical section; exact supporting source sections in source records",
+      "verification": "source-verified",
+      "limitations": []
+    },
+    {
+      "id": "handbook-20261021-60",
+      "text": "| BEP/EP | Fertility, renal/electrolyte injury, neuropathy and hearing changes; bleomycin adds pulmonary injury risk. No new same-risk randomized BEP-versus-EP toxicity rates were verified in this focused review.[^4] |",
+      "source_ids": [
+        "local-4"
+      ],
+      "citation_numbers": [
+        4
+      ],
+      "location": "Clinical section; exact supporting source sections in source records",
+      "verification": "source-verified",
+      "limitations": []
+    },
+    {
+      "id": "handbook-20261021-61",
+      "text": "| Radiation | Discuss late second-malignancy and vascular risks and field-specific effects with radiation oncology; avoid importing historical rates into modern reduced-field treatment.[^2] |",
+      "source_ids": [
+        "local-2"
+      ],
+      "citation_numbers": [
+        2
+      ],
+      "location": "Clinical section; exact supporting source sections in source records",
+      "verification": "source-verified",
+      "limitations": []
+    },
+    {
+      "id": "handbook-20261021-62",
+      "text": "| RPLND | SEMS short-term complications7%; long-term complications included anejaculation in3 patients and hernia in1; single-arm, no randomized comparator.[^3] |",
+      "source_ids": [
+        "local-3"
+      ],
+      "citation_numbers": [
+        3
+      ],
+      "location": "Clinical section; exact supporting source sections in source records",
+      "verification": "source-verified",
+      "limitations": []
+    },
+    {
+      "id": "handbook-20261021-68",
+      "text": "| BEP/EP | CBC, renal/liver tests, calcium/magnesium before cycles; hydration and antiemetics; assess hearing/neuropathy. Fertility preservation first.[^4] |",
+      "source_ids": [
+        "local-4"
+      ],
+      "citation_numbers": [
+        4
+      ],
+      "location": "Clinical section; exact supporting source sections in source records",
+      "verification": "source-verified",
+      "limitations": []
+    },
+    {
+      "id": "handbook-20261021-69",
+      "text": "| Bleomycin | Baseline pulmonary assessment; review cough/dyspnea and cumulative dose. New respiratory symptoms require evaluation before further dosing.[^4] |",
+      "source_ids": [
+        "local-4"
+      ],
+      "citation_numbers": [
+        4
+      ],
+      "location": "Clinical section; exact supporting source sections in source records",
+      "verification": "source-verified",
+      "limitations": []
+    },
+    {
+      "id": "handbook-20261021-70",
+      "text": "| Curative cisplatin regimen | Dose delays or reductions need experienced germ-cell review; generic renal-dose adjustments may compromise curative dose intensity.[^4] |",
+      "source_ids": [
+        "local-4"
+      ],
+      "citation_numbers": [
+        4
+      ],
+      "location": "Clinical section; exact supporting source sections in source records",
+      "verification": "source-verified",
+      "limitations": []
+    },
+    {
+      "id": "handbook-20261021-71",
+      "text": "| RPLND or radiation | Procedure-specific recovery, ejaculation/fertility counseling and survivorship handoff.[^2][^3] |",
+      "source_ids": [
+        "local-2",
+        "local-3"
+      ],
+      "citation_numbers": [
+        2,
+        3
+      ],
+      "location": "Clinical section; exact supporting source sections in source records",
+      "verification": "source-verified",
+      "limitations": []
+    },
+    {
+      "id": "reviewer-fix-1-0-0",
+      "text": "Assign the highest-risk feature; intermediate risk requires that no poor-risk criterion is present.[^7]",
+      "source_ids": [
+        "handbook-gctstage-7"
+      ],
+      "location": "EAU Testicular2026 §4.4/Table3 IGCCCG: good/intermediate/poor criteria and immediately prechemotherapy markers.",
+      "chapter_location": "evidence.md",
+      "verification": "reviewed-source-supported",
+      "limitations": [
+        "Independent review revision; source-specific access boundaries retained."
+      ]
+    },
+    {
+      "id": "reviewer-fix-2-0-0",
+      "text": "Use the [staging criteria](#staging-and-risk-classification) above. Good-risk disease: BEP ×3 or EP ×4 when bleomycin is contraindicated. Intermediate-risk seminoma or intermediate/poor-risk NSGCT: BEP ×4 or VIP ×4 when bleomycin is contraindicated; poor-risk disease needs expert-center assessment.[^1][^2]",
+      "source_ids": [
+        "local-1",
+        "local-2"
+      ],
+      "location": "§ 4.2 stage grouping; § 4.4/Table 3 IGCCCG; §§ 6.2.1–6.2.2, 6.2.3 and 6.3 residual masses",
+      "chapter_location": "evidence.md",
+      "verification": "reviewed-source-supported",
+      "limitations": [
+        "Independent review revision; source-specific access boundaries retained."
+      ]
+    }
+  ],
+  "readouts": [
+    {
+      "id": "sems-primary",
+      "trial": "SEMS",
+      "population": "Pure seminoma with 1–3 cm isolated retroperitoneal nodes",
+      "design": "Single-arm phase II",
+      "n": 55,
+      "intervention": "Open RPLND",
+      "comparator": "None",
+      "analysis": "Median follow-up 33 months",
+      "endpoint": "2-year RFS",
+      "result": "RFS 81%; 12 recurrences (22%); 2-year OS 100% with salvage treatment as needed",
+      "source_ids": [
+        "local-3"
+      ],
+      "location": "Abstract Results"
+    }
+  ],
+  "limitations": [
+    "SEMS is abstract-only; no randomized efficacy equivalence is claimed.",
+    "This page supplies a regimen anchor, not a pharmacy-ready hydration/antiemetic order set."
+  ],
+  "regimens": [
+    {
+      "id": "bep-five-day",
+      "name": "BEP (five-day cisplatin/etoposide)",
+      "population": "GCT risk-appropriate first-line therapy",
+      "dose": "Bleomycin 30000 IU on days 1, 8, 15; etoposide 100 mg/m² IV on days 1–5; cisplatin 20 mg/m² IV on days 1–5",
+      "schedule": "Every 21 days",
+      "duration": "3 cycles for good risk; 4 cycles for intermediate/poor risk",
+      "monitoring": "CBC, renal/liver function, Ca/Mg, pulmonary symptoms/cumulative dose, hearing, neuropathy",
+      "holds": "Curative dose modifications require high-volume germ-cell consultation; assess new pulmonary symptoms before further bleomycin",
+      "source_ids": [
+        "local-4"
+      ],
+      "location": "eviQ 320: Treatment schedule / Clinical information / Dose modifications"
+    },
+    {
+      "id": "handbook-prescribing-7",
+      "name": "BEP: good-risk disease",
+      "population": "stage-is-ii",
+      "dose": "Bleomycin 30,000 IU (30 USP units) IV/IM days 1,8,15; etoposide 100 mg/m² IV and cisplatin 20 mg/m² IV days 1–5; repeat every 21 days ×3. [^9]",
+      "schedule": "Bleomycin 30,000 IU (30 USP units) IV/IM days 1,8,15; etoposide 100 mg/m² IV and cisplatin 20 mg/m² IV days 1–5; repeat every 21 days ×3. [^9]",
+      "duration": "Bleomycin 30,000 IU (30 USP units) IV/IM days 1,8,15; etoposide 100 mg/m² IV and cisplatin 20 mg/m² IV days 1–5; repeat every 21 days ×3. [^9]",
+      "monitoring": "Intermediate/poor-risk disease uses ×4. Cisplatin hydration, multi-day antiemetics; consider primary G-CSF to preserve dose intensity. Pulmonary/renal/hearing precautions below. [^9]",
+      "holds": "Component-specific actions in Counseling, toxicity, and monitoring; follow cited full protocol/label.",
+      "source_ids": [
+        "handbook-bep-9"
+      ],
+      "location": "Approved drugs and regimens",
+      "verified_at": "2026-10-21"
+    },
+    {
+      "id": "handbook-prescribing-8",
+      "name": "EP: good risk when bleomycin is contraindicated",
+      "population": "stage-is-ii",
+      "dose": "Etoposide 100 mg/m² IV + cisplatin 20 mg/m² IV days 1–5, every 21 days ×4. [^11]",
+      "schedule": "Etoposide 100 mg/m² IV + cisplatin 20 mg/m² IV days 1–5, every 21 days ×4. [^11]",
+      "duration": "Etoposide 100 mg/m² IV + cisplatin 20 mg/m² IV days 1–5, every 21 days ×4. [^11]",
+      "monitoring": "This is a four-cycle regimen, not BEP ×3 with bleomycin simply omitted. Use cisplatin hydration, antiemetics and renal/hearing/neuropathy surveillance. [^11]",
+      "holds": "Component-specific actions in Counseling, toxicity, and monitoring; follow cited full protocol/label.",
+      "source_ids": [
+        "handbook-ep-11"
+      ],
+      "location": "Approved drugs and regimens",
+      "verified_at": "2026-10-21"
+    },
+    {
+      "id": "handbook-prescribing-9",
+      "name": "VIP: intermediate/poor risk when bleomycin is contraindicated",
+      "population": "stage-is-ii",
+      "dose": "Etoposide 75 mg/m² IV, ifosfamide 1,200 mg/m² IV and cisplatin 20 mg/m² IV days 1–5, every 21 days ×4. [^10]",
+      "schedule": "Etoposide 75 mg/m² IV, ifosfamide 1,200 mg/m² IV and cisplatin 20 mg/m² IV days 1–5, every 21 days ×4. [^10]",
+      "duration": "Etoposide 75 mg/m² IV, ifosfamide 1,200 mg/m² IV and cisplatin 20 mg/m² IV days 1–5, every 21 days ×4. [^10]",
+      "monitoring": "Mesna and hydration are mandatory protocol components; primary G-CSF (eviQ pegfilgrastim 6 mg SC day 6). Monitor mental status and urine/hematuria as well as marrow/renal toxicity. [^10]",
+      "holds": "Component-specific actions in Counseling, toxicity, and monitoring; follow cited full protocol/label.",
+      "source_ids": [
+        "handbook-vip-10"
+      ],
+      "location": "Approved drugs and regimens",
+      "verified_at": "2026-10-21"
+    }
+  ],
+  "scoped_updates": [
+    {
+      "date": "2026-10-21",
+      "scope": "Landmark planned intervention/comparator duration, DOR applicability/results, and disease-state definition",
+      "note": "Added finite local/chemotherapy course descriptions and distinguished recurrence control from DOR.",
+      "retrieval_log": "duration-ledger.json (chapter-local); supporting retrieval artifacts in Clinical/work/gu-durations-other-20261021",
+      "claims": [
+        {
+          "id": "duration-20261021-001",
+          "text": "SEMS is a surgery-first recurrence-control study, so RFS and salvage need are more informative than RECIST DOR; guidance is not a randomized response-duration estimate.[^2][^3]",
+          "source_ids": [
+            "local-2",
+            "local-3"
+          ],
+          "chapter_section": "Landmark evidence",
+          "verification": "verified",
+          "location": "[2] Existing source location; unchanged statement retained; [3] PubMed Methods/Results: one adjuvant chemotherapy; RPLND and salvage",
+          "limitations": [
+            "Scoped verification: new duration/DOR wording only; unchanged row outcomes retain prior review."
+          ]
+        },
+        {
+          "id": "duration-20261021-002",
+          "text": "| SEMS; N=55 | Prospective single-arm phase II, pure seminoma and isolated retroperitoneal nodes1–3 cm; expert open RPLND.[^3] | One open RPLND; one patient received adjuvant chemotherapy, and salvage was used for relapse; no systemic maintenance course.[^3] | 2-year RFS81%;12recurrences(22%); all recurrent patients disease-free after subsequent treatment at last followup;2-year OS100%.[^3] | No randomized comparator; OS does not mean surgery alone cured everyone.[^3] |",
+          "source_ids": [
+            "local-3",
+            "local-3",
+            "local-3",
+            "local-3"
+          ],
+          "chapter_section": "Landmark evidence",
+          "verification": "verified",
+          "location": "[3] PubMed Methods/Results: one adjuvant chemotherapy; RPLND and salvage",
+          "limitations": [
+            "Scoped verification: new duration/DOR wording only; unchanged row outcomes retain prior review."
+          ]
+        },
+        {
+          "id": "duration-20261021-003",
+          "text": "| Standard stage II guidance | EAU synthesizes chemotherapy/radiotherapy and marker-negative NSGCT surgery evidence.[^2] | Standard chemotherapy uses BEP ×3 or EP ×4 for good-risk stage II disease; surgery/RT are finite local courses, selected by histology and stage.[^2] | BEP/EP and radiation are established stage IIA/B seminoma options; RPLND is a selected strategy with separate evidence.[^2] | No head-to-head randomized comparison of all choices; comparative percentages should not be assembled across dissimilar cohorts.[^2] |",
+          "source_ids": [
+            "local-2",
+            "local-2",
+            "local-2",
+            "local-2"
+          ],
+          "chapter_section": "Landmark evidence",
+          "verification": "verified",
+          "location": "[2] Existing source location; unchanged statement retained",
+          "limitations": [
+            "Scoped verification: new duration/DOR wording only; unchanged row outcomes retain prior review."
+          ]
+        }
+      ],
+      "limitations": [
+        "Durations are planned protocol courses; approximate weeks include cycle recovery and are not observed time on treatment.",
+        "Absent DOR values are labeled by the actual retrieved source boundary; unreached estimates are distinguished from unavailable results.",
+        "Unchanged sections were not recertified."
+      ],
+      "source_locations": {
+        "3": {
+          "location": "PubMed Methods/Results: one adjuvant chemotherapy; RPLND and salvage",
+          "access": "abstract-only"
+        }
+      }
+    }
+  ],
+  "prior_review_scopes": [
+    "Review scope: Landmark treatment/response duration and explicit disease-state definition; unchanged sections retain their prior review."
+  ],
+  "revision_history": [
+    {
+      "date": "2026-10-21",
+      "reason": "Independent specialist review made the highest-risk-feature rule explicit for IGCCCG classification.",
+      "changes": [
+        {
+          "file": "evidence.md",
+          "previous_lines": [],
+          "replacement_lines": [
+            "Assign the highest-risk feature; intermediate risk requires that no poor-risk criterion is present.[^7]",
+            "Assign the highest-risk feature; intermediate risk requires no poor-risk criterion.[^1]"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-10-21",
+      "reason": "Independent journal editor consolidated duplicate IGCCCG criteria while retaining the anchored treatment-course summary.",
+      "changes": [
+        {
+          "file": "evidence.md",
+          "previous_lines": [
+            "Assign the highest-risk feature; intermediate risk requires no poor-risk criterion.[^1]",
+            "| Category | Definition to verify before therapy | Typical systemic course |",
+            "| Good-risk NSGCT | Testis/retroperitoneal primary; no nonpulmonary visceral metastases; AFP<1000ng/mL, hCG<5000 IU/L, LDH<1.5×ULN, all required.[^1] | BEP × 3; EP × 4 when bleomycin contraindicated.[^2] |",
+            "| Intermediate NSGCT | Testis/retroperitoneal primary and no nonpulmonary visceral metastases, with AFP1000–10000, hCG5000–50000 or LDH1.5–10×ULN.[^1] | BEP × 4; VIP × 4 when bleomycin contraindicated.[^2] |",
+            "| Poor-risk NSGCT | Mediastinal primary, nonpulmonary visceral metastasis, AFP>10000, hCG>50000 or LDH>10×ULN.[^1] | Expert-center BEP × 4/VIP × 4 assessment; marker decline may affect intensification.[^2] |",
+            "| Seminoma | Normal AFP; good risk without nonpulmonary visceral metastases, intermediate risk with them; no IGCCCG poor-risk category.[^1] | BEP × 3/EP × 4 for good risk; BEP × 4/VIP × 4 for intermediate risk.[^2] |"
+          ],
+          "replacement_lines": [
+            "Use the [staging criteria](#staging-and-risk-classification) above. Good-risk disease: BEP ×3 or EP ×4 when bleomycin is contraindicated. Intermediate-risk seminoma or intermediate/poor-risk NSGCT: BEP ×4 or VIP ×4 when bleomycin is contraindicated; poor-risk disease needs expert-center assessment.[^1][^2]"
+          ]
+        }
+      ]
+    }
+  ],
+  "historical_claims": [
+    {
+      "id": "claim-013",
+      "text": "| Seminoma | Normal AFP; good risk without nonpulmonary visceral metastases, intermediate risk with them; no IGCCCG poor-risk category.[^1] | BEP × 3/EP × 4 for good risk; BEP × 4/VIP × 4 for intermediate risk.[^2] |",
+      "source_ids": [
+        "local-1",
+        "local-2"
+      ],
+      "location": "§ 4.2 stage grouping; § 4.4/Table 3 IGCCCG; §§ 6.2.1–6.2.2, 6.2.3 and 6.3 residual masses",
+      "chapter_section": "IGCCCG treatment gate",
+      "verification": "verified",
+      "limitations": [],
+      "current_status": "superseded-by-independent-review",
+      "archived_at": "2026-10-21"
+    },
+    {
+      "id": "reviewer-fix-1-0-1",
+      "text": "Assign the highest-risk feature; intermediate risk requires no poor-risk criterion.[^1]",
+      "source_ids": [
+        "local-1"
+      ],
+      "location": "§ 4.2 stage grouping; § 4.4/Table 3 IGCCCG",
+      "chapter_location": "evidence.md",
+      "verification": "reviewed-source-supported",
+      "limitations": [
+        "Independent review revision; source-specific access boundaries retained."
+      ],
+      "current_status": "superseded-by-independent-review",
+      "archived_at": "2026-10-21"
+    }
+  ]
+}

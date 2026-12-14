@@ -1,0 +1,90 @@
+{
+  "review_date": "2026-10-21",
+  "scope": "Added landmark duration/DOR fields and explicit disease-state/scope headings; not full chapter recertification",
+  "sources": {
+    "1": {
+      "location": "PubMed Methods/Results: one carboplatin infusion; RT elapsed duration unavailable",
+      "access": "abstract-only"
+    },
+    "2": {
+      "location": "PMC7614664 Methods Study design; Abstract",
+      "access": "full-text BioC"
+    },
+    "3": {
+      "location": "PubMed Methods: one BEP course or RPLND",
+      "access": "abstract-only"
+    }
+  },
+  "claims": [
+    {
+      "id": "duration-20261021-001",
+      "text": "DOR is not applicable to these post-orchiectomy recurrence-prevention or surveillance comparisons; relapse-free outcomes and survival remain the relevant endpoints.[^1][^2][^3]",
+      "source_ids": [
+        "local-1",
+        "local-2",
+        "local-3"
+      ],
+      "chapter_section": "Landmark evidence",
+      "verification": "verified",
+      "location": "[1] PubMed Methods/Results: one carboplatin infusion; RT elapsed duration unavailable; [2] PMC7614664 Methods Study design; Abstract; [3] PubMed Methods: one BEP course or RPLND",
+      "limitations": [
+        "Scoped verification: new duration/DOR wording only; unchanged row outcomes retain prior review."
+      ]
+    },
+    {
+      "id": "duration-20261021-002",
+      "text": "| [TE19/EORTC 30982](https://pubmed.ncbi.nlm.nih.gov/21282539/), N=1,447 | Unselected stage I seminoma[^1] | Carboplatin AUC 7 as one infusion; one treatment course[^1] | One adjuvant radiotherapy course; fractionation/elapsed duration not specified in the retrieved updated abstract[^1] | Relapse-free rate[^1] | Five-year relapse-free rate 94.7% vs 96.0%; HR 1.25 (90% CI 0.83–1.89)[^1]. | Does not compare carboplatin with surveillance or prove survival benefit[^1]. |",
+      "source_ids": [
+        "local-1",
+        "local-1",
+        "local-1",
+        "local-1",
+        "local-1",
+        "local-1"
+      ],
+      "chapter_section": "Landmark evidence",
+      "verification": "verified",
+      "location": "[1] PubMed Methods/Results: one carboplatin infusion; RT elapsed duration unavailable",
+      "limitations": [
+        "Scoped verification: new duration/DOR wording only; unchanged row outcomes retain prior review."
+      ]
+    },
+    {
+      "id": "duration-20261021-003",
+      "text": "| [TRISST](https://pmc.ncbi.nlm.nih.gov/articles/PMC7614664/), N=669 | Stage I seminoma, normal AFP/hCG, no planned adjuvant therapy[^2] | MRI surveillance; reduced schedule is three scans at 6, 18 and 36 months (3 years)[^2] | CT surveillance; standard schedule is seven scans at 6, 12, 18, 24, 36, 48 and 60 months (5 years)[^2] | Advanced relapse[^2] | Six-year advanced relapse 0.6% MRI vs 2.6% CT; five-year OS ≥98% in every arm[^2]. | Imaging/surveillance trial, not adjuvant-treatment comparison[^2]. |",
+      "source_ids": [
+        "local-2",
+        "local-2",
+        "local-2",
+        "local-2",
+        "local-2",
+        "local-2"
+      ],
+      "chapter_section": "Landmark evidence",
+      "verification": "verified",
+      "location": "[2] PMC7614664 Methods Study design; Abstract",
+      "limitations": [
+        "Scoped verification: new duration/DOR wording only; unchanged row outcomes retain prior review."
+      ]
+    },
+    {
+      "id": "duration-20261021-004",
+      "text": "| [AH 01/94](https://pubmed.ncbi.nlm.nih.gov/18458040/), N=382 | Unselected stage I NSGCT[^3] | One BEP cycle, followed by surveillance; no maintenance course[^3] | One RPLND operation as the assigned strategy; further treatment duration is not specified in the retrieved abstract[^3] | Two-year recurrence-free survival[^3] | 99.46% vs 91.87%[^3]. | Does not compare either strategy with surveillance; RPLND outcomes vary by center expertise[^3]. |",
+      "source_ids": [
+        "local-3",
+        "local-3",
+        "local-3",
+        "local-3",
+        "local-3",
+        "local-3"
+      ],
+      "chapter_section": "Landmark evidence",
+      "verification": "verified",
+      "location": "[3] PubMed Methods: one BEP course or RPLND",
+      "limitations": [
+        "Scoped verification: new duration/DOR wording only; unchanged row outcomes retain prior review."
+      ]
+    }
+  ],
+  "access_notes": "PubMed XML retrieved as one batch; PMCID full-page attempted, then BioC/efetch; some JCO articles remained abstract-only. Registry v2 and current WELIREG PDF read. Unverified durations/median DOR remain explicitly unverified in tables."
+}

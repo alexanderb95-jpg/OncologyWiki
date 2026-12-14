@@ -1,0 +1,53 @@
+{
+  "author_ids": [
+    "/root/gu_conference_author"
+  ],
+  "reviews": [
+    {
+      "role": "disease-specialist",
+      "reviewer_id": "/root/esmo_specialist_review",
+      "status": "approved",
+      "content_hash": "1df503fea00fda1a1d0d92b0b792b282c288b64de19337281ec5f861062611da",
+      "reviewed_at": "2026-10-27T20:32:41.613986+00:00",
+      "scope": "PE-PE (ESMO 2026) research table, source 15, new dotphrase and matching source-audit claims only. Independently read LBA88 PDF page 1 Methods/Results. Conference-abstract boundary accepted. Unchanged legacy clinical material excluded.",
+      "checks": [
+        "EP-004 primary text retrieved and read independently, source locations and access boundaries checked",
+        "EP-005 named arms, endpoint, population and effect estimate directions verified",
+        "EP-006 planned duration distinguished from exposure; DOR correctly inapplicable",
+        "EP-009 no OS benefit inferred from MFS/RFS and no untested head-to-head equivalence",
+        "EP-010 separate reviewer execution independent of all clinical authors",
+        "EP-012 trial takeaways and applicability limits retained",
+        "EP-014 ESMO meeting/year and conference versus journal maturity explicit",
+        "No new FDA approval claimed; existing prescribing sections not recertified"
+      ],
+      "findings": [],
+      "preferences_revision": "2026-10-27.1",
+      "preferences_sha256": "b8b60fdee2f81ceae0b9c96e84c19d08922d0fb1154538ced376a806321f7658"
+    },
+    {
+      "role": "journal-editor",
+      "reviewer_id": "/root/conference_ui",
+      "status": "approved",
+      "content_hash": "1df503fea00fda1a1d0d92b0b792b282c288b64de19337281ec5f861062611da",
+      "reviewed_at": "2026-10-27T20:32:25.360224+00:00",
+      "preferences_revision": "2026-10-27.1",
+      "preferences_sha256": "b8b60fdee2f81ceae0b9c96e84c19d08922d0fb1154538ced376a806321f7658",
+      "scope": "PE-PE ESMO 2026 new evidence table, reference 15, paired emerging-evidence counseling and corresponding audit additions only. Preserved one-year planned pembrolizumab, MDT-alone comparator, phase II maturity, two deaths/no OS benefit and M1 NED eligibility distinction. All unchanged legacy clinical content excluded from recertification.",
+      "checks": [
+        "Read EP-001/002/004/005/006/009/010/012/014 in preference revision 2026-10-27.1.",
+        "Checked concise specialist framing, named comparator, planned treatment duration, endpoint names, toxicity and uncertainty preservation.",
+        "Checked conference-only versus concurrent journal publication labeling and no unsupported approval or guideline promotion.",
+        "Checked source adjacency, claim-to-source ledger locations/access limitations and mirrored new clinic counseling.",
+        "Reread relevant ESMO primary abstract text for editorial applicability boundaries (DASL LBA4, VOLGA LBA2 and PE-PE LBA88); quantitative clinical verification remains the independent specialist scope."
+      ],
+      "findings": [
+        {
+          "id": "editor-esmo-cell-citations",
+          "severity": "minor",
+          "status": "resolved",
+          "resolution": "Author added adjacent citations to population/intervention/comparator/endpoint cells and mirrored final table text in source-audit claims; reread corrected files."
+        }
+      ]
+    }
+  ]
+}

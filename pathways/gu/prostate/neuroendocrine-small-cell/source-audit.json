@@ -1,0 +1,1644 @@
+{
+  "sources": [
+    {
+      "id": "local-1",
+      "citation_number": 1,
+      "title": "EAU Prostate Cancer Guidelines 2026: treatment",
+      "url": "https://uroweb.org/guidelines/prostate-cancer/chapter/treatment",
+      "access": "guideline-full-text",
+      "retrieved_at": "2026-10-19",
+      "location": "Treatment §§6.7.9 NEPC, 6.7.10 monitoring, 6.7.12 palliation, 6.7.13 molecular testing",
+      "local_cache": "non-portable retrieval path omitted",
+      "local_cache_sha256": "3f00c0c041cc9d7a64e3e36d91e3c058011392ac97f68371036100a516cac2bc"
+    },
+    {
+      "id": "local-2",
+      "citation_number": 2,
+      "title": "Platinum-based chemotherapy for variant castrate-resistant prostate cancer.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/23649003/",
+      "pmid": "23649003",
+      "doi": "10.1158/1078-0432.CCR-12-3791",
+      "access": "full-text",
+      "retrieved_at": "2026-10-19",
+      "location": "Methods Treatment and Table 1 criteria; Results response/OS and toxicity",
+      "support_notes": "",
+      "local_cache": "non-portable retrieval path omitted",
+      "pmcid": "PMC3699964",
+      "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3699964/",
+      "full_text_attempted": true,
+      "local_full_text": "non-portable retrieval path omitted",
+      "local_cache_sha256": "437de297af175a6c044c310ed51750a25a2335e9e7c7694ae440abd5f80be639",
+      "local_full_text_sha256": "6176f03e6364eea9fdfa4201bbfac5dd3e308a6b7789b97321344992eaf60ccd"
+    },
+    {
+      "id": "local-3",
+      "citation_number": 3,
+      "title": "Cabazitaxel plus carboplatin for the treatment of men with metastatic castration-resistant prostate cancers: a randomised, open-label, phase 1-2 trial.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/31515154/",
+      "pmid": "31515154",
+      "doi": "10.1016/S1470-2045(19)30408-5",
+      "access": "full-text",
+      "retrieved_at": "2026-10-19",
+      "location": "Methods Procedures regimen, dose reductions, monitoring; Results Figure 2, Tables 2–3; exploratory AVPC-MS",
+      "support_notes": "",
+      "local_cache": "non-portable retrieval path omitted",
+      "pmcid": "PMC6858999",
+      "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6858999/",
+      "full_text_attempted": true,
+      "local_full_text": "non-portable retrieval path omitted",
+      "local_cache_sha256": "437de297af175a6c044c310ed51750a25a2335e9e7c7694ae440abd5f80be639",
+      "local_full_text_sha256": "3eefe984efa785207f690e992178a18cc764538c64514025a9e32a4128615115"
+    },
+    {
+      "id": "local-4",
+      "citation_number": 4,
+      "title": "Safety and Efficacy of Tarlatamab in Patients with Neuroendocrine Prostate Cancer: Results from the Phase 1b DeLLpro-300 Study.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40689871/",
+      "pmid": "40689871",
+      "doi": "10.1158/1078-0432.CCR-25-1211",
+      "access": "full-text",
+      "retrieved_at": "2026-10-19",
+      "location": "Results efficacy/Table 2 response-evaluable N=38; safety/CRS; retrospective DLL3 analysis",
+      "support_notes": "",
+      "local_cache": "non-portable retrieval path omitted",
+      "pmcid": "PMC12434391",
+      "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12434391/",
+      "full_text_attempted": true,
+      "local_full_text": "non-portable retrieval path omitted",
+      "local_cache_sha256": "1c34bbe30f4c55879ff36f25bf14ce7e6b059e37117d6cdb654cad70e99918e8",
+      "local_full_text_sha256": "61f023c17a098336500eb20b61db2c14a0de8959a4be6cb23ef402475b683705"
+    },
+    {
+      "id": "local-5",
+      "citation_number": 5,
+      "title": "NCT07111507 registry",
+      "url": "https://clinicaltrials.gov/study/NCT07111507",
+      "access": "registry-full-text",
+      "retrieved_at": "2026-10-19",
+      "location": "protocolSection: identificationModule, statusModule, armsInterventionsModule, eligibilityModule",
+      "support_notes": "Recruiting tarlatamab study; also returned completed NCT04702737 and broader extrapulmonary study; marketing-access flag not prostate indication",
+      "local_cache": "non-portable retrieval path omitted",
+      "local_cache_sha256": "d14511b4e82d488e27612ec89bf5917472b3bcd70ee74272f8fa047815be0d9b"
+    },
+    {
+      "id": "artera-short",
+      "title": "Artificial Intelligence Predictive Model for Hormone Therapy Use in Prostate Cancer.",
+      "pmid": "38320143",
+      "doi": "10.1056/evidoa2300023",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38320143/",
+      "source_year": 2023,
+      "access": "full-text",
+      "location": "Methods; Results Short-term ADT predictive model; Figure 2; Discussion limitations",
+      "retrieved_at": "2026-10-19",
+      "citation_number": 6
+    },
+    {
+      "id": "decipher-ir",
+      "title": "Genomic Classifier Performance in Intermediate-Risk Prostate Cancer: Results From NRG Oncology/RTOG 0126 Randomized Phase 3 Trial.",
+      "pmid": "37137444",
+      "doi": "10.1016/j.ijrobp.2023.04.010",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37137444/",
+      "source_year": 2023,
+      "access": "abstract-only; PMC/Europe PMC full-text attempts unsuccessful",
+      "location": "Abstract Methods/Results: 215 quality-controlled samples; RT dose randomization without ADT",
+      "retrieved_at": "2026-10-19",
+      "citation_number": 7
+    },
+    {
+      "id": "asco-genomics",
+      "title": "Germline and Somatic Genomic Testing for Metastatic Prostate Cancer: ASCO Guideline.",
+      "pmid": "39787437",
+      "doi": "10.1200/jco-24-02608",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/39787437/",
+      "source_year": 2025,
+      "access": "guideline-abstract; publisher full text unavailable",
+      "location": "Abstract Recommendations: both germline and somatic panels; repeat testing and prognostic-only boundary",
+      "retrieved_at": "2026-10-19",
+      "citation_number": 8
+    },
+    {
+      "id": "durations-eau-definitions",
+      "title": "EAU Prostate Cancer Guidelines 2026",
+      "url": "https://d56bochluxqnz.cloudfront.net/documents/full-guideline/EAU-EANM-ESTRO-ESUR-ISUP-SIOG-Guidelines-on-Prostate-Cancer-2026_2026-03-12-221052_zxex.pdf",
+      "location": "Table 4.3 p21; §§6.3.6.a p98, 6.4.2 p101, 6.6 pp120–129, 6.7.1/6.7.4 pp130–131, 6.7.9 p140 (printed pages)",
+      "access": "official full guideline PDF; chapter webpage unavailable",
+      "retrieved_at": "2026-10-21",
+      "citation_number": 9
+    },
+    {
+      "id": "durations-NCT04702737",
+      "title": "ClinicalTrials.gov NCT04702737",
+      "url": "https://clinicaltrials.gov/study/NCT04702737?tab=results",
+      "location": "Results treatment arm: step dosing then every 2 weeks until progression; do not replace published investigator DOR with differently defined central-review registry result",
+      "access": "primary trial registry, retrieved through API",
+      "retrieved_at": "2026-10-21",
+      "citation_number": 10
+    },
+    {
+      "id": "durations-pmid-23649003",
+      "title": "Aparicio AM et al. Platinum-based chemotherapy for variant castrate-resistant prostate cancer. Clinical Cancer Research 2013. [PMID 23649003](https://pubmed.ncbi.nlm.nih.gov/23649003/); [full text PMC3699964](https://pmc.ncbi.nlm.nih.gov/articles/PMC3699964/); [DOI 10.1158/1078-0432.CCR-12-3791](https://doi.org/10.1158/1078-0432.CCR-12-3791). Methods, Table 1, Results and toxicity; accessed 2026-10-19.",
+      "pmid": "23649003",
+      "doi": "10.1158/1078-0432.CCR-12-3791",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3699964/",
+      "citation_number": 2,
+      "access": "primary full text (PMC/BioC/efetch/Europe PMC)",
+      "location": "Methods/Procedures or abstract Methods for treatment schedule; Results/main-text response endpoints for DOR availability. Only newly added duration claims checked.",
+      "retrieved_at": "2026-10-21"
+    },
+    {
+      "id": "durations-pmid-31515154",
+      "title": "Corn PG et al. Cabazitaxel plus carboplatin randomized phase I–II trial. Lancet Oncology 2019. [PMID 31515154](https://pubmed.ncbi.nlm.nih.gov/31515154/); [full text PMC6858999](https://pmc.ncbi.nlm.nih.gov/articles/PMC6858999/); [DOI 10.1016/S1470-2045(19)30408-5](https://doi.org/10.1016/S1470-2045(19)30408-5). Methods procedures, Results, Figure 2, Tables 2–3 and exploratory molecular analyses; accessed 2026-10-19.",
+      "pmid": "31515154",
+      "doi": "10.1016/S1470-2045(19)30408-5",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6858999/",
+      "citation_number": 3,
+      "access": "primary full text (PMC/BioC/efetch/Europe PMC)",
+      "location": "Methods/Procedures or abstract Methods for treatment schedule; Results/main-text response endpoints for DOR availability. Only newly added duration claims checked.",
+      "retrieved_at": "2026-10-21"
+    },
+    {
+      "id": "durations-pmid-40689871",
+      "title": "Aggarwal R et al. DeLLpro-300. Clinical Cancer Research 2025. [PMID 40689871](https://pubmed.ncbi.nlm.nih.gov/40689871/); [full text PMC12434391](https://pmc.ncbi.nlm.nih.gov/articles/PMC12434391/); [DOI 10.1158/1078-0432.CCR-25-1211](https://doi.org/10.1158/1078-0432.CCR-25-1211). Results safety/efficacy, DLL3 exploratory analysis; accessed 2026-10-19.",
+      "pmid": "40689871",
+      "doi": "10.1158/1078-0432.CCR-25-1211",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12434391/",
+      "citation_number": 4,
+      "access": "primary full text (PMC/BioC/efetch/Europe PMC)",
+      "location": "Methods/Procedures or abstract Methods for treatment schedule; Results/main-text response endpoints for DOR availability. Only newly added duration claims checked.",
+      "retrieved_at": "2026-10-21"
+    },
+    {
+      "id": "durations-pmid-38320143",
+      "title": "[Artificial Intelligence Predictive Model for Hormone Therapy Use in Prostate Cancer. (2023). PMID 38320143](https://pubmed.ncbi.nlm.nih.gov/38320143/); [DOI 10.1056/evidoa2300023](https://doi.org/10.1056/evidoa2300023); [PMC full text](https://pmc.ncbi.nlm.nih.gov/articles/PMC11195914/). Methods; Results Short-term ADT predictive model; Figure 2; Discussion limitations; full-text, retrieved 2026-10-19.",
+      "pmid": "38320143",
+      "doi": "10.1056/EVIDoa2300023",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11195914/",
+      "citation_number": 6,
+      "access": "primary full text (PMC/BioC/efetch/Europe PMC)",
+      "location": "Methods/Procedures or abstract Methods for treatment schedule; Results/main-text response endpoints for DOR availability. Only newly added duration claims checked.",
+      "retrieved_at": "2026-10-21"
+    },
+    {
+      "id": "handbook-eau-clinical",
+      "title": "EAU Prostate Cancer Guidelines 2026",
+      "url": "https://d56bochluxqnz.cloudfront.net/documents/full-guideline/EAU-EANM-ESTRO-ESUR-ISUP-SIOG-Guidelines-on-Prostate-Cancer-2026_2026-03-12-221052_zxex.pdf",
+      "location": "Table 4.3; §§5.3.3–5.3.4, 5.8.5, 6.3, 6.4.2–6.4.7, 6.6, 6.7.1–6.7.9, 7.4.3–7.4.5; exact setting-specific passages read from full PDF",
+      "access": "primary full text",
+      "retrieved_at": "2026-10-21",
+      "citation_number": 11
+    },
+    {
+      "id": "handbook-orgovyx",
+      "title": "ORGOVYX US prescribing information",
+      "url": "https://www.orgovyx.com/content/pdfs/orgovyx-prescribing-information.pdf",
+      "location": "§§1–2, 5, 7, 12.3; oral ADT dosing, interruption, interactions and QT monitoring",
+      "access": "US regulatory prescribing information, full text",
+      "retrieved_at": "2026-10-21",
+      "citation_number": 12
+    },
+    {
+      "id": "handbook-jevtana",
+      "title": "JEVTANA US prescribing information",
+      "url": "https://products.sanofi.us/jevtana/jevtana.html",
+      "location": "§§1–2, 4–5, 7–8; post-docetaxel indication, dose, premedication, G-CSF, hepatic/count/neuropathy restrictions",
+      "access": "US regulatory prescribing information, full text",
+      "retrieved_at": "2026-10-21",
+      "citation_number": 13
+    },
+    {
+      "id": "handbook-docetaxel",
+      "title": "TAXOTERE US prescribing information",
+      "url": "https://products.sanofi.us/taxotere/taxotere.html",
+      "location": "§§1.3, 2.3, 2.6–2.7, 5.1–5.5, 7; CRPC dose, premedication, liver/count restrictions",
+      "access": "US regulatory prescribing information, full text",
+      "retrieved_at": "2026-10-21",
+      "citation_number": 14
+    },
+    {
+      "id": "handbook-cisplatin",
+      "title": "Cisplatin US prescribing information",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=508496cb-3441-46b3-a4fe-e0d440e6adc6",
+      "location": "§§2.1, 2.5, 5.1–5.6, 8.6; hydration/antiemetics, renal/neurologic/hearing/marrow monitoring; no prostate indication",
+      "citation_number": 15,
+      "access": "US regulatory prescribing information, full text",
+      "retrieved_at": "2026-10-21"
+    },
+    {
+      "id": "handbook-etoposide",
+      "title": "AVOPEF etoposide US prescribing information",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=acc1e443-ef7b-486f-a638-710a20e81059",
+      "location": "§§1–2, 5.1–5.5; no prostate indication; infusion duration, renal adjustment and CBC/albumin monitoring",
+      "citation_number": 16,
+      "access": "US regulatory prescribing information, full text",
+      "retrieved_at": "2026-10-21"
+    },
+    {
+      "id": "handbook-carboplatin",
+      "title": "Carboplatin US prescribing information",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=4c89cedc-e48b-445c-ad05-54dbe60e4fb0",
+      "location": "Dosage and Administration: renal impairment and Calvert formula; Warnings marrow suppression; no prostate indication",
+      "citation_number": 17,
+      "access": "US regulatory prescribing information, full text",
+      "retrieved_at": "2026-10-21"
+    },
+    {
+      "id": "esmo2026-keynote-365-nepc",
+      "citation_number": 18,
+      "title": "KEYNOTE-365 offers a randomized NEPC signal",
+      "url": "https://s3.eu-central-1.amazonaws.com/m-anage.com.storage.esmo/static/esmo2026_abstracts/2217RO.html.pdf",
+      "access": "primary-conference-abstract-full-text",
+      "retrieved_at": "2026-10-27",
+      "location": "Primary abstract Methods for central histology, amended randomization, endpoints, doses and caps. Results and Table 2217RO for all-treated versus measurable-disease denominators, DOR, rPFS, OS, toxicity and subgroup limitations.",
+      "limitations": [
+        "No concurrent cohort-I full report located in the targeted PubMed/web search. Conference abstract is the evidence source."
+      ]
+    }
+  ],
+  "queries": [
+    {
+      "query": "(small cell OR aggressive variant) prostate (carboplatin etoposide OR cabazitaxel carboplatin) clinical trial",
+      "source": "PubMed via Life Science Research / Life Sciences Databases ncbi-entrez skill",
+      "date": "2026-10-19",
+      "status": "success"
+    },
+    {
+      "query": "(cabazitaxel plus carboplatin OR platinum-based chemotherapy variant castrate resistant) prostate",
+      "source": "PubMed via Life Science Research / Life Sciences Databases ncbi-entrez skill",
+      "date": "2026-10-19",
+      "status": "success"
+    },
+    {
+      "query": "tarlatamab neuroendocrine prostate DeLLpro 300",
+      "source": "PubMed via Life Science Research / Life Sciences Databases ncbi-entrez skill",
+      "date": "2026-10-19",
+      "status": "success"
+    },
+    {
+      "query": "tarlatamab prostate",
+      "source": "ClinicalTrials.gov Life Science Research skill",
+      "date": "2026-10-19",
+      "status": "success"
+    },
+    {
+      "query": "EAU2026 neuroendocrine prostate cancer",
+      "source": "Official EAU direct retrieval",
+      "date": "2026-10-19",
+      "status": "success"
+    },
+    {
+      "query": "KEYNOTE-365 offers a randomized NEPC signal ESMO 2026 PubMed concurrent publication",
+      "source": "Original ESMO abstract PDF and targeted PubMed/web search",
+      "date": "2026-10-27",
+      "status": "primary abstract retrieved/read"
+    }
+  ],
+  "readouts": [
+    {
+      "id": "aparicio-avpc",
+      "trial": "Aparicio AVPC phase II",
+      "population": "Clinically defined metastatic AVPC, heterogeneous histology",
+      "design": "Single-arm sequential phase II",
+      "n": 120,
+      "intervention": "Docetaxel-carboplatin then cisplatin-etoposide at progression",
+      "comparator": "None",
+      "analysis": "113 evaluable frontline; 71 evaluable in the salvage four-cycle analysis",
+      "endpoint": "Response/time to progression",
+      "result": "Progression-free after 4 cycles 74/113 (65.4%) frontline CD and 24/71 (33.8%) salvage EP; median OS 16 months (95% CI 13.6–19.0). Not a head-to-head comparison.",
+      "source_ids": [
+        "local-2"
+      ],
+      "location": "Results efficacy"
+    },
+    {
+      "id": "corn-cabazi-carb",
+      "trial": "Cabazitaxel ± carboplatin",
+      "population": "Progressive mCRPC, not exclusively NEPC",
+      "design": "Randomized phase II",
+      "n": 160,
+      "intervention": "Cabazitaxel 25 mg/m² + carboplatin AUC 4 + prednisone/growth factor",
+      "comparator": "Cabazitaxel 25 mg/m² + prednisone/growth factor",
+      "analysis": "Median follow-up 31 months",
+      "endpoint": "Investigator PFS",
+      "result": "Median PFS 7.3 vs 4.5 months; HR 0.69 (95% CI 0.50–0.95), P=.018. OS 18.5 vs 17.3 months; HR 0.89 (95% CI 0.63–1.25), P=.50.",
+      "source_ids": [
+        "local-3"
+      ],
+      "location": "Results Figure 2"
+    },
+    {
+      "id": "dellpro300",
+      "trial": "DeLLpro-300",
+      "population": "Metastatic de novo/treatment-emergent NEPC defined by histologic/genomic/IHC criteria",
+      "design": "Open-label single-arm phase Ib",
+      "n": 40,
+      "intervention": "Tarlatamab",
+      "comparator": "None",
+      "analysis": "Response-evaluable N=38; DLL3 assessed retrospectively",
+      "endpoint": "Safety primary; ORR secondary",
+      "result": "ORR 10.5% (95% CI 2.9–24.8), median DOR 7.3 months; DLL3-positive ORR 22.2% vs 0% DLL3-negative/unknown (nonrandomized groups). CRS 82.5%, grade 3 CRS 5%, single-arm.",
+      "source_ids": [
+        "local-4"
+      ],
+      "location": "Results and response Table 2"
+    },
+    {
+      "id": "esmo2026-keynote-365-nepc",
+      "trial": "KEYNOTE-365 offers a randomized NEPC signal",
+      "population": "Randomized phase Ib/II cohort I, 70 treated patients. Centrally confirmed de novo or treatment-emergent metastatic NEPC, including mixed histology. Primary endpoints ORR and safety.[^18]",
+      "result": "In 70 treated patients with metastatic NEPC, pembrolizumab + carboplatin/etoposide versus chemotherapy alone produced median OS 10.2 versus 7.1 months, HR 0.33 (95% CI 0.17–0.63). ORR was 28% versus 15% and median DOR 5.9 versus 4.5 months.",
+      "interpretation": "A randomized prostate-specific signal strengthens the rationale for further immunochemotherapy trials in this rare phenotype.",
+      "limitations": "Phase Ib/II cohort with no formal hypothesis testing. The rPFS CI crossed 1. PD-L1 analyses were small and post hoc. This is not phase III confirmation or evidence of a new FDA indication.",
+      "source_ids": [
+        "esmo2026-keynote-365-nepc"
+      ],
+      "location": "Primary abstract Methods for central histology, amended randomization, endpoints, doses and caps. Results and Table 2217RO for all-treated versus measurable-disease denominators, DOR, rPFS, OS, toxicity and subgroup limitations."
+    }
+  ],
+  "regimens": [
+    {
+      "id": "cabazitaxel-carboplatin",
+      "name": "Cabazitaxel + carboplatin (randomized phase II regimen)",
+      "population": "mCRPC including AVPC; not pure NEPC only",
+      "dose": "Cabazitaxel 25 mg/m² IV + carboplatin AUC 4 IV; prednisone 5 mg PO twice daily; growth factor support",
+      "schedule": "Every 21 days",
+      "duration": "Up to 10 cycles or progression/unacceptable toxicity/withdrawal",
+      "monitoring": "CBC/metabolic panel/PSA every 3 weeks; CT/MRI and bone scan at baseline and every 2 cycles",
+      "holds": "Trial reductions: cabazitaxel 25→20 mg/m²; carboplatin AUC 4→3→2; no re-escalation. Exact laboratory hold cutoffs not extracted.",
+      "source_ids": [
+        "local-3"
+      ],
+      "location": "Methods Procedures"
+    },
+    {
+      "id": "docetaxel-carboplatin",
+      "name": "Docetaxel + carboplatin (Aparicio AVPC study)",
+      "population": "Single-arm clinical AVPC cohort, mixed histology",
+      "dose": "Docetaxel 75 mg/m² IV + carboplatin AUC 5 IV day 1",
+      "schedule": "Every 21 days",
+      "duration": "Until progression/toxicity; fixed universal maximum not verified",
+      "monitoring": "Evaluation after every 2 cycles; symptoms/imaging/markers; CBC and renal/metabolic assessment",
+      "holds": "Study discontinuation for >3-week delay or toxicity requiring >2 reductions; use the actual institutional order set",
+      "source_ids": [
+        "local-2"
+      ],
+      "location": "Methods Treatment and Assessment"
+    },
+    {
+      "id": "salvage-ep-aparicio",
+      "name": "Cisplatin + etoposide (Aparicio salvage protocol)",
+      "population": "After docetaxel-carboplatin progression; not a universal frontline NEPC order set",
+      "dose": "Etoposide 120 mg/m² IV + cisplatin 25 mg/m² IV daily on days 1–3",
+      "schedule": "Every 21 days",
+      "duration": "Until progression/unacceptable toxicity; median 4 cycles reported, not a prescribed maximum",
+      "monitoring": "Assessment after every 2 cycles; renal/metabolic/CBC and infection assessment",
+      "holds": "Exact dose-adjustment thresholds not extracted; selected order set requires renal/fitness review",
+      "source_ids": [
+        "local-2"
+      ],
+      "location": "Methods Treatment; Results EP administration"
+    },
+    {
+      "id": "handbook-regimen-4",
+      "name": "Platinum–etoposide — off-label prostate regimen",
+      "population": "Predominant small-cell/NEPC; EAU guidance is extrapolated in part from SCLC, without a prostate phase III standard.[^11]",
+      "dose": "Published prostate phase II salvage schedule: etoposide 120 mg/m² IV + cisplatin 25 mg/m² IV on days 1–3 every 21 days after docetaxel/carboplatin. This is the Aparicio protocol, not a universal first-line prescription.[^2]",
+      "duration": "At least 4 cycles if no progression in that protocol; evaluate every 2 cycles, stop for progression/unacceptable toxicity. Individualize platinum choice/dose for organ reserve.[^2]",
+      "monitoring": "See chapter Counseling, toxicity, and monitoring",
+      "source_ids": [
+        "handbook-eau-clinical",
+        "durations-pmid-23649003"
+      ],
+      "location": "Exact label/trial/guideline sections in linked source records"
+    },
+    {
+      "id": "handbook-regimen-5",
+      "name": "Docetaxel–carboplatin — off-label",
+      "population": "Aggressive-variant phenotype; not an assay-defined standard for every adenocarcinoma.[^11][^2]",
+      "dose": "Docetaxel 75 mg/m² IV + carboplatin AUC5 IV day 1 every 21 days in Aparicio phase II.[^2]",
+      "duration": "At least 4 cycles if responding/tolerating in the protocol, reassessment every 2 cycles; continue only while benefit/tolerability justify.[^2]",
+      "monitoring": "See chapter Counseling, toxicity, and monitoring",
+      "source_ids": [
+        "handbook-eau-clinical",
+        "durations-pmid-23649003"
+      ],
+      "location": "Exact label/trial/guideline sections in linked source records"
+    },
+    {
+      "id": "handbook-regimen-6",
+      "name": "Cabazitaxel–carboplatin — off-label",
+      "population": "Selected aggressive-variant/mCRPC after multidisciplinary discussion; randomized phase I–II evidence, not phase III or prostate-combination FDA approval.[^3]",
+      "dose": "Cabazitaxel 25 mg/m² IV + carboplatin AUC4 IV every 21 days + prednisone 5 mg PO twice daily and growth-factor support.[^3]",
+      "duration": "Up to 10 cycles or progression/toxicity; trial reductions cabazitaxel to 20 mg/m², carboplatin AUC4→3→2. Apply cabazitaxel hepatic/count constraints.[^3][^13]",
+      "monitoring": "See chapter Counseling, toxicity, and monitoring",
+      "source_ids": [
+        "durations-pmid-31515154",
+        "handbook-jevtana"
+      ],
+      "location": "Exact label/trial/guideline sections in linked source records"
+    }
+  ],
+  "limitations": [
+    "No prostate-specific comparative phase III standard for pure NEPC.",
+    "AVPC chemotherapy cohorts heterogeneous; do not label all NEPC.",
+    "Platinum-etoposide dose is explicitly a historic salvage protocol, not a generic preferred order.",
+    "Regimen-specific renal/hepatic adjustment and laboratory hold thresholds were not fully verified.",
+    "DLL3/tarlatamab investigational prostate evidence; no lung-indication extrapolation.",
+    "NCCN text not retrieved."
+  ],
+  "schema_version": 1,
+  "setting_id": "gu/prostate/neuroendocrine-small-cell",
+  "searched_at": "2026-10-21",
+  "review_scope": "2026-10-21 practical clinical chapter additions; independent review pending. Preserve earlier scoped claims and access limitations.",
+  "claims": [
+    {
+      "id": "evidence-line-13",
+      "text": "| De novo or treatment-emergent neuroendocrine prostate carcinoma (NEPC) | Obtain expert pathology review; document pure small-cell morphology, mixed adenocarcinoma/NEPC, or another neuroendocrine subtype. Treatment-emergent disease can arise after ADT/ARPI.[^1] |",
+      "source_ids": [
+        "local-1"
+      ],
+      "location": "local-1: Treatment §§6.7.9 NEPC, 6.7.10 monitoring, 6.7.12 palliation, 6.7.13 molecular testing",
+      "verification": "verified",
+      "limitations": [],
+      "chapter_location": "evidence.md:13",
+      "section": "Who this applies to"
+    },
+    {
+      "id": "evidence-line-14",
+      "text": "| Suspected lineage change | New liver/visceral disease, predominantly lytic bone lesions, bulky rapid progression, low PSA relative to burden or short hormonal response should prompt biopsy of an accessible progressing site.[^1][^2] |",
+      "source_ids": [
+        "local-1",
+        "local-2"
+      ],
+      "location": "local-1: Treatment §§6.7.9 NEPC, 6.7.10 monitoring, 6.7.12 palliation, 6.7.13 molecular testing; local-2: Methods Treatment and Table 1 criteria; Results response/OS and toxicity",
+      "verification": "verified",
+      "limitations": [],
+      "chapter_location": "evidence.md:14",
+      "section": "Who this applies to"
+    },
+    {
+      "id": "evidence-line-15",
+      "text": "| Aggressive-variant prostate cancer (AVPC) | A clinical/biological phenotype overlapping with NEPC, not a synonym for biopsy-proven small-cell carcinoma. The platinum studies included heterogeneous histology and clinical criteria.[^1][^2][^3] |",
+      "source_ids": [
+        "local-1",
+        "local-2",
+        "local-3"
+      ],
+      "location": "local-1: Treatment §§6.7.9 NEPC, 6.7.10 monitoring, 6.7.12 palliation, 6.7.13 molecular testing; local-2: Methods Treatment and Table 1 criteria; Results response/OS and toxicity; local-3: Methods Procedures regimen, dose reductions, monitoring; Results Figure 2, Tables 2–3; exploratory AVPC-MS",
+      "verification": "verified",
+      "limitations": [
+        "Evidence boundary or clinical interpretation is stated in the claim."
+      ],
+      "chapter_location": "evidence.md:15",
+      "section": "Who this applies to"
+    },
+    {
+      "id": "evidence-line-17",
+      "text": "Do not monitor this phenotype with PSA alone: symptoms, examination, laboratory changes and cross-sectional imaging are essential when PSA and tumor burden diverge.[^1][^2][^3]",
+      "source_ids": [
+        "local-1",
+        "local-2",
+        "local-3"
+      ],
+      "location": "local-1: Treatment §§6.7.9 NEPC, 6.7.10 monitoring, 6.7.12 palliation, 6.7.13 molecular testing; local-2: Methods Treatment and Table 1 criteria; Results response/OS and toxicity; local-3: Methods Procedures regimen, dose reductions, monitoring; Results Figure 2, Tables 2–3; exploratory AVPC-MS",
+      "verification": "verified",
+      "limitations": [],
+      "chapter_location": "evidence.md:17",
+      "section": "Who this applies to"
+    },
+    {
+      "id": "evidence-line-23",
+      "text": "| Predominant pure NEPC / small-cell disease | Platinum + etoposide; clinical trial when available. EAU notes that practice is informed by small-cell lung cancer protocols and lacks prostate-specific phase III comparative evidence.[^1] | Cisplatin versus carboplatin choice and dosing require the actual local regimen, renal function and fitness. The Aparicio study's salvage EP was etoposide 120 mg/m² + cisplatin 25 mg/m² on days 1–3 every 21 days; this is a studied salvage schedule, not a universal NEPC order set.[^2] |",
+      "source_ids": [
+        "local-1",
+        "local-2"
+      ],
+      "location": "local-1: Treatment §§6.7.9 NEPC, 6.7.10 monitoring, 6.7.12 palliation, 6.7.13 molecular testing; local-2: Methods Treatment and Table 1 criteria; Results response/OS and toxicity",
+      "verification": "verified",
+      "limitations": [
+        "Evidence boundary or clinical interpretation is stated in the claim."
+      ],
+      "chapter_location": "evidence.md:23",
+      "section": "Standard options"
+    },
+    {
+      "id": "evidence-line-24",
+      "text": "| Mixed / androgen-receptor-positive aggressive disease | Taxane–platinum is an option; select docetaxel or cabazitaxel according to prior exposure and clinical phenotype.[^1][^2][^3] | Aparicio frontline regimen: docetaxel 75 mg/m² + carboplatin AUC 5 day 1 every 21 days. Single-arm AVPC evidence; not a randomized comparison with EP.[^2] |",
+      "source_ids": [
+        "local-1",
+        "local-2",
+        "local-3"
+      ],
+      "location": "local-1: Treatment §§6.7.9 NEPC, 6.7.10 monitoring, 6.7.12 palliation, 6.7.13 molecular testing; local-2: Methods Treatment and Table 1 criteria; Results response/OS and toxicity; local-3: Methods Procedures regimen, dose reductions, monitoring; Results Figure 2, Tables 2–3; exploratory AVPC-MS",
+      "verification": "verified",
+      "limitations": [
+        "Evidence boundary or clinical interpretation is stated in the claim."
+      ],
+      "chapter_location": "evidence.md:24",
+      "section": "Standard options"
+    },
+    {
+      "id": "evidence-line-25",
+      "text": "| mCRPC with AVPC features / appropriate taxane candidate | Consider cabazitaxel + carboplatin in an experienced setting.[^3] | Randomized phase II regimen: cabazitaxel 25 mg/m² + carboplatin AUC 4 every 21 days, prednisone 5 mg twice daily and growth-factor support; up to 10 cycles. Trial dose reductions were cabazitaxel to 20 mg/m² and carboplatin to AUC 3 then 2.[^3] |",
+      "source_ids": [
+        "local-3"
+      ],
+      "location": "local-3: Methods Procedures regimen, dose reductions, monitoring; Results Figure 2, Tables 2–3; exploratory AVPC-MS",
+      "verification": "verified",
+      "limitations": [],
+      "chapter_location": "evidence.md:25",
+      "section": "Standard options"
+    },
+    {
+      "id": "evidence-line-26",
+      "text": "| Focal symptomatic disease | Palliative RT or local intervention according to the symptomatic site; suspected cord compression requires urgent imaging and multidisciplinary management.[^1] | Systemic response does not remove the need for urgent palliation of threatened function.[^1] |",
+      "source_ids": [
+        "local-1"
+      ],
+      "location": "local-1: Treatment §§6.7.9 NEPC, 6.7.10 monitoring, 6.7.12 palliation, 6.7.13 molecular testing",
+      "verification": "verified",
+      "limitations": [],
+      "chapter_location": "evidence.md:26",
+      "section": "Standard options"
+    },
+    {
+      "id": "evidence-line-28",
+      "text": "An immune checkpoint inhibitor added to platinum–etoposide is an extrapolated strategy mentioned in guidance, not a prostate-specific phase III survival standard. Discuss it as such; do not attach small-cell lung cancer outcome rates to prostate NEPC.[^1]",
+      "source_ids": [
+        "local-1"
+      ],
+      "location": "local-1: Treatment §§6.7.9 NEPC, 6.7.10 monitoring, 6.7.12 palliation, 6.7.13 molecular testing",
+      "verification": "verified",
+      "limitations": [
+        "Evidence boundary or clinical interpretation is stated in the claim."
+      ],
+      "chapter_location": "evidence.md:28",
+      "section": "Standard options"
+    },
+    {
+      "id": "evidence-line-34",
+      "text": "| Progression on ADT/ARPI with clinical discordance | Biopsy a progressing lesion → review morphology/AR and neuroendocrine phenotype → obtain molecular testing → discuss platinum-based therapy or a trial.[^1][^3] |",
+      "source_ids": [
+        "local-1",
+        "local-3"
+      ],
+      "location": "local-1: Treatment §§6.7.9 NEPC, 6.7.10 monitoring, 6.7.12 palliation, 6.7.13 molecular testing; local-3: Methods Procedures regimen, dose reductions, monitoring; Results Figure 2, Tables 2–3; exploratory AVPC-MS",
+      "verification": "verified",
+      "limitations": [],
+      "chapter_location": "evidence.md:34",
+      "section": "Therapy sequencing"
+    },
+    {
+      "id": "evidence-line-35",
+      "text": "| Mixed adenocarcinoma and NEPC | Document both components and testosterone status; maintain a plan for the androgen-sensitive component while treating the aggressive phenotype. Do not assume another ARPI will control biopsy-proven androgen-indifferent disease.[^1][^2] |",
+      "source_ids": [
+        "local-1",
+        "local-2"
+      ],
+      "location": "local-1: Treatment §§6.7.9 NEPC, 6.7.10 monitoring, 6.7.12 palliation, 6.7.13 molecular testing; local-2: Methods Treatment and Table 1 criteria; Results response/OS and toxicity",
+      "verification": "verified",
+      "limitations": [
+        "Evidence boundary or clinical interpretation is stated in the claim."
+      ],
+      "chapter_location": "evidence.md:35",
+      "section": "Therapy sequencing"
+    },
+    {
+      "id": "evidence-line-36",
+      "text": "| After platinum progression | Reassess tissue, fitness, prior taxane exposure, actionable alterations and trial options. Aparicio's sequential EP experience supports activity in some patients but does not establish a preferred second-line regimen or durable survival benefit.[^2] |",
+      "source_ids": [
+        "local-2"
+      ],
+      "location": "local-2: Methods Treatment and Table 1 criteria; Results response/OS and toxicity",
+      "verification": "verified",
+      "limitations": [],
+      "chapter_location": "evidence.md:36",
+      "section": "Therapy sequencing"
+    },
+    {
+      "id": "evidence-line-37",
+      "text": "| Considering DLL3-directed treatment | Investigational trial referral is appropriate when eligible; the prostate evidence is early-phase, not equivalent to an approved lung-cancer indication.[^4][^5] |",
+      "source_ids": [
+        "local-4",
+        "local-5"
+      ],
+      "location": "local-4: Results efficacy/Table 2 response-evaluable N=38; safety/CRS; retrospective DLL3 analysis; local-5: protocolSection: identificationModule, statusModule, armsInterventionsModule, eligibilityModule",
+      "verification": "verified",
+      "limitations": [],
+      "chapter_location": "evidence.md:37",
+      "section": "Therapy sequencing"
+    },
+    {
+      "id": "evidence-line-43",
+      "text": "| Cabazitaxel ± carboplatin | Trial CBC, metabolic panel and PSA every 3 weeks; CT/MRI and bone scan at baseline and after every 2 cycles.[^3] | Progression, unacceptable toxicity or withdrawal ended treatment. Up to 10 cycles was a trial maximum, not a requirement to deliver all 10.[^3] |",
+      "source_ids": [
+        "local-3"
+      ],
+      "location": "local-3: Methods Procedures regimen, dose reductions, monitoring; Results Figure 2, Tables 2–3; exploratory AVPC-MS",
+      "verification": "verified",
+      "limitations": [
+        "Evidence boundary or clinical interpretation is stated in the claim."
+      ],
+      "chapter_location": "evidence.md:43",
+      "section": "Surveillance and treatment de-escalation"
+    },
+    {
+      "id": "evidence-line-44",
+      "text": "| Docetaxel–carboplatin → salvage EP protocol | Reassess after every 2 cycles, including imaging, symptoms and tumor markers.[^2] | Stop/change for objective or symptomatic progression and unacceptable toxicity; PSA alone is insufficient in low-PSA disease.[^1][^2] |",
+      "source_ids": [
+        "local-1",
+        "local-2"
+      ],
+      "location": "local-1: Treatment §§6.7.9 NEPC, 6.7.10 monitoring, 6.7.12 palliation, 6.7.13 molecular testing; local-2: Methods Treatment and Table 1 criteria; Results response/OS and toxicity",
+      "verification": "verified",
+      "limitations": [],
+      "chapter_location": "evidence.md:44",
+      "section": "Surveillance and treatment de-escalation"
+    },
+    {
+      "id": "evidence-line-45",
+      "text": "| Treatment break or post-platinum observation | No validated intermittent-chemotherapy survival-equivalence strategy was established in these studies.[^2][^3] | Define an individualized reassessment interval based on recent disease tempo and recovery; new symptoms warrant earlier evaluation.[^1][^2] |",
+      "source_ids": [
+        "local-1",
+        "local-2",
+        "local-3"
+      ],
+      "location": "local-1: Treatment §§6.7.9 NEPC, 6.7.10 monitoring, 6.7.12 palliation, 6.7.13 molecular testing; local-2: Methods Treatment and Table 1 criteria; Results response/OS and toxicity; local-3: Methods Procedures regimen, dose reductions, monitoring; Results Figure 2, Tables 2–3; exploratory AVPC-MS",
+      "verification": "verified",
+      "limitations": [
+        "Evidence boundary or clinical interpretation is stated in the claim."
+      ],
+      "chapter_location": "evidence.md:45",
+      "section": "Surveillance and treatment de-escalation"
+    },
+    {
+      "id": "evidence-line-49",
+      "text": "The AVPC chemotherapy cohorts are not interchangeable with pure NEPC. Separate randomized PFS evidence from single-arm activity and exploratory biomarker findings.[^2][^3][^4]",
+      "source_ids": [
+        "local-2",
+        "local-3",
+        "local-4"
+      ],
+      "location": "local-2: Methods Treatment and Table 1 criteria; Results response/OS and toxicity; local-3: Methods Procedures regimen, dose reductions, monitoring; Results Figure 2, Tables 2–3; exploratory AVPC-MS; local-4: Results efficacy/Table 2 response-evaluable N=38; safety/CRS; retrospective DLL3 analysis",
+      "verification": "verified",
+      "limitations": [
+        "Evidence boundary or clinical interpretation is stated in the claim."
+      ],
+      "chapter_location": "evidence.md:49",
+      "section": "Landmark evidence"
+    },
+    {
+      "id": "evidence-line-54",
+      "text": "| Aparicio phase II, 120 enrolled; 113 evaluable for initial activity[^2] | Metastatic clinically defined AVPC; mixed histologies, including small-cell[^2] | Frontline docetaxel–carboplatin, then cisplatin–etoposide at progression[^2] | None; single-arm sequential cohorts[^2] | Response / time to progression[^2] | After 4 cycles, 74/113 (65.4%) progression free on docetaxel–carboplatin; 24/71 (33.8%) on salvage EP. Median OS 16 months (95% CI 13.6–19.0).[^2] | Different line-of-therapy denominators; the percentages do not compare the regimens' efficacy.[^2] |",
+      "source_ids": [
+        "local-2"
+      ],
+      "location": "local-2: Methods Treatment and Table 1 criteria; Results response/OS and toxicity",
+      "verification": "verified",
+      "limitations": [],
+      "chapter_location": "evidence.md:54",
+      "section": "Landmark evidence"
+    },
+    {
+      "id": "evidence-line-55",
+      "text": "| Corn et al. phase I–II; randomized phase II N=160[^3] | Progressive mCRPC, adenocarcinoma/small-cell/mixed permitted; not exclusively NEPC[^3] | Cabazitaxel + carboplatin (n=81)[^3] | Cabazitaxel alone (n=79)[^3] | Investigator-assessed PFS[^3] | Median PFS 7.3 vs 4.5 months; HR 0.69 (95% CI 0.50–0.95), P=0.018. OS 18.5 vs 17.3 months; HR 0.89 (95% CI 0.63–1.25), P=0.50.[^3] | Phase II PFS benefit; no overall OS benefit demonstrated. Molecular subgroup findings were exploratory.[^3] |",
+      "source_ids": [
+        "local-3"
+      ],
+      "location": "local-3: Methods Procedures regimen, dose reductions, monitoring; Results Figure 2, Tables 2–3; exploratory AVPC-MS",
+      "verification": "verified",
+      "limitations": [],
+      "chapter_location": "evidence.md:55",
+      "section": "Landmark evidence"
+    },
+    {
+      "id": "evidence-line-56",
+      "text": "| DeLLpro-300 phase Ib, N=40[^4] | Metastatic de novo or treatment-emergent NEPC defined by histologic, genomic or IHC criteria[^4] | Tarlatamab[^4] | None; single-arm[^4] | Safety; ORR secondary[^4] | ORR 10.5% (95% CI 2.9–24.8), median response duration 7.3 months. Retrospective DLL3-positive subgroup ORR 22.2% versus 0% in DLL3-negative/unknown groups; these are nonrandomized biomarker groups.[^4] | Preliminary activity; 40 enrolled, response-evaluable denominator differs. Not a proven prostate survival treatment.[^4] |",
+      "source_ids": [
+        "local-4"
+      ],
+      "location": "local-4: Results efficacy/Table 2 response-evaluable N=38; safety/CRS; retrospective DLL3 analysis",
+      "verification": "verified",
+      "limitations": [],
+      "chapter_location": "evidence.md:56",
+      "section": "Landmark evidence"
+    },
+    {
+      "id": "evidence-line-62",
+      "text": "| Morphology, neuroendocrine stains and AR expression | Establish phenotype on tissue with expert pathology[^1][^2] | Lineage-plasticity characterization[^3] | Distinguishes predominant NEPC from mixed/AR-driven disease[^1] | Serum chromogranin or IHC positivity alone did not predict platinum response in the Aparicio cohort.[^2] |",
+      "source_ids": [
+        "local-1",
+        "local-2",
+        "local-3"
+      ],
+      "location": "local-1: Treatment §§6.7.9 NEPC, 6.7.10 monitoring, 6.7.12 palliation, 6.7.13 molecular testing; local-2: Methods Treatment and Table 1 criteria; Results response/OS and toxicity; local-3: Methods Procedures regimen, dose reductions, monitoring; Results Figure 2, Tables 2–3; exploratory AVPC-MS",
+      "verification": "verified",
+      "limitations": [],
+      "chapter_location": "evidence.md:62",
+      "section": "Biomarkers"
+    },
+    {
+      "id": "evidence-line-63",
+      "text": "| TP53, RB1, PTEN | Clinical sequencing may detect alterations[^3] | AVPC molecular signature: abnormalities in ≥2 of these 3 tumor suppressors[^3] | Supports trial discussion and interpretation with morphology[^3] | Exploratory subgroup signal; not a validated stand-alone companion test for carboplatin benefit.[^3] |",
+      "source_ids": [
+        "local-3"
+      ],
+      "location": "local-3: Methods Procedures regimen, dose reductions, monitoring; Results Figure 2, Tables 2–3; exploratory AVPC-MS",
+      "verification": "verified",
+      "limitations": [
+        "Evidence boundary or clinical interpretation is stated in the claim."
+      ],
+      "chapter_location": "evidence.md:63",
+      "section": "Biomarkers"
+    },
+    {
+      "id": "evidence-line-64",
+      "text": "| HRR / BRCA, mismatch repair / MSI | Molecular testing remains relevant in advanced prostate cancer[^1] | Biomarker-directed trials in rare phenotypes[^1] | May identify another treatment/trial path[^1] | Do not assume efficacy or response rates from an adenocarcinoma trial in pure NEPC.[^1][^3] |",
+      "source_ids": [
+        "local-1",
+        "local-3"
+      ],
+      "location": "local-1: Treatment §§6.7.9 NEPC, 6.7.10 monitoring, 6.7.12 palliation, 6.7.13 molecular testing; local-3: Methods Procedures regimen, dose reductions, monitoring; Results Figure 2, Tables 2–3; exploratory AVPC-MS",
+      "verification": "verified",
+      "limitations": [
+        "Evidence boundary or clinical interpretation is stated in the claim."
+      ],
+      "chapter_location": "evidence.md:64",
+      "section": "Biomarkers"
+    },
+    {
+      "id": "evidence-line-65",
+      "text": "| DLL3 | Trial selection / research assay[^4][^5] | DLL3-directed T-cell engagers[^4] | Seek a trial if eligible[^5] | Retrospective IHC subgroup and small sample; no established prostate companion-diagnostic threshold.[^4] |",
+      "source_ids": [
+        "local-4",
+        "local-5"
+      ],
+      "location": "local-4: Results efficacy/Table 2 response-evaluable N=38; safety/CRS; retrospective DLL3 analysis; local-5: protocolSection: identificationModule, statusModule, armsInterventionsModule, eligibilityModule",
+      "verification": "verified",
+      "limitations": [],
+      "chapter_location": "evidence.md:65",
+      "section": "Biomarkers"
+    },
+    {
+      "id": "evidence-line-69",
+      "text": "DeLLpro-300 ([NCT04702737](https://clinicaltrials.gov/study/NCT04702737)) has peer-reviewed phase Ib results. A separate tarlatamab study, [NCT07111507](https://clinicaltrials.gov/study/NCT07111507), was recruiting on 2026-10-19. Verify the individual protocol's histology/molecular criteria, prior-treatment requirements and monitoring arrangements before referral.[^4][^5]",
+      "source_ids": [
+        "local-4",
+        "local-5"
+      ],
+      "location": "local-4: Results efficacy/Table 2 response-evaluable N=38; safety/CRS; retrospective DLL3 analysis; local-5: protocolSection: identificationModule, statusModule, armsInterventionsModule, eligibilityModule",
+      "verification": "verified",
+      "limitations": [],
+      "chapter_location": "evidence.md:69",
+      "section": "Upcoming research"
+    },
+    {
+      "id": "evidence-line-75",
+      "text": "| Cabazitaxel + carboplatin versus cabazitaxel alone | Grade 3–5 fatigue 20% vs 9%, anemia 23% vs 4%, neutropenia 16% vs 4%, thrombocytopenia 14% vs 1%; serious adverse events 40% vs 22%; toxicity discontinuation 12% vs 10%. No treatment-related deaths.[^3] | Added marrow suppression despite growth-factor support; discuss infection, bleeding, fatigue and transfusion needs.[^3] |",
+      "source_ids": [
+        "local-3"
+      ],
+      "location": "local-3: Methods Procedures regimen, dose reductions, monitoring; Results Figure 2, Tables 2–3; exploratory AVPC-MS",
+      "verification": "verified",
+      "limitations": [],
+      "chapter_location": "evidence.md:75",
+      "section": "Toxicity"
+    },
+    {
+      "id": "evidence-line-76",
+      "text": "| Docetaxel–carboplatin / salvage EP | Single-arm sequential study: grade 3 infection 8 patients and febrile neutropenia 3 patients; one death from neutropenic sepsis after EP. No comparable randomized overall grade ≥3 rate.[^2] | Do not portray platinum response as low-burden therapy; arrange a fever/urgent-assessment plan.[^2] |",
+      "source_ids": [
+        "local-2"
+      ],
+      "location": "local-2: Methods Treatment and Table 1 criteria; Results response/OS and toxicity",
+      "verification": "verified",
+      "limitations": [],
+      "chapter_location": "evidence.md:76",
+      "section": "Toxicity"
+    },
+    {
+      "id": "evidence-line-77",
+      "text": "| Tarlatamab, investigational | DeLLpro-300 single-arm: treatment-related CRS 82.5%, grade 3 CRS 5%; dysgeusia 42.5%, reduced appetite 40%. No randomized comparator.[^4] | Treatment requires protocol-specific step dosing and early CRS monitoring; fever, breathing difficulty or confusion need urgent assessment.[^4] |",
+      "source_ids": [
+        "local-4"
+      ],
+      "location": "local-4: Results efficacy/Table 2 response-evaluable N=38; safety/CRS; retrospective DLL3 analysis",
+      "verification": "verified",
+      "limitations": [],
+      "chapter_location": "evidence.md:77",
+      "section": "Toxicity"
+    },
+    {
+      "id": "evidence-line-83",
+      "text": "| Chemotherapy: cytopenias / infection | CBC before each cycle; growth-factor support was mandatory in the cabazitaxel trial. Fever during chemotherapy warrants urgent assessment; delay/reduce for toxicity using the actual regimen protocol.[^2][^3] |",
+      "source_ids": [
+        "local-2",
+        "local-3"
+      ],
+      "location": "local-2: Methods Treatment and Table 1 criteria; Results response/OS and toxicity; local-3: Methods Procedures regimen, dose reductions, monitoring; Results Figure 2, Tables 2–3; exploratory AVPC-MS",
+      "verification": "verified",
+      "limitations": [],
+      "chapter_location": "evidence.md:83",
+      "section": "Toxicity"
+    },
+    {
+      "id": "evidence-line-84",
+      "text": "| Platinum: renal/electrolyte and functional tolerance | Check renal function and metabolic panel before treatment/cycles; review hydration, neuropathy and functional decline. Comparable NEPC-specific renal/neurologic event rates were not verified; dosing must use the selected platinum protocol.[^2][^3] |",
+      "source_ids": [
+        "local-2",
+        "local-3"
+      ],
+      "location": "local-2: Methods Treatment and Table 1 criteria; Results response/OS and toxicity; local-3: Methods Procedures regimen, dose reductions, monitoring; Results Figure 2, Tables 2–3; exploratory AVPC-MS",
+      "verification": "verified",
+      "limitations": [
+        "Evidence boundary or clinical interpretation is stated in the claim."
+      ],
+      "chapter_location": "evidence.md:84",
+      "section": "Toxicity"
+    },
+    {
+      "id": "evidence-line-85",
+      "text": "| Cabazitaxel: diarrhea / fatigue | Ask about fluid intake, diarrhea and ability to perform daily activities; severe dehydration or intolerable symptoms requires assessment and a treatment hold/reduction.[^3] |",
+      "source_ids": [
+        "local-3"
+      ],
+      "location": "local-3: Methods Procedures regimen, dose reductions, monitoring; Results Figure 2, Tables 2–3; exploratory AVPC-MS",
+      "verification": "verified",
+      "limitations": [],
+      "chapter_location": "evidence.md:85",
+      "section": "Toxicity"
+    },
+    {
+      "id": "evidence-line-86",
+      "text": "| Suspected progression despite stable PSA | Use symptoms and scheduled imaging; reassess focal neurologic symptoms urgently. Do not wait for a PSA rise to evaluate visceral or spinal progression.[^1][^2][^3] |",
+      "source_ids": [
+        "local-1",
+        "local-2",
+        "local-3"
+      ],
+      "location": "local-1: Treatment §§6.7.9 NEPC, 6.7.10 monitoring, 6.7.12 palliation, 6.7.13 molecular testing; local-2: Methods Treatment and Table 1 criteria; Results response/OS and toxicity; local-3: Methods Procedures regimen, dose reductions, monitoring; Results Figure 2, Tables 2–3; exploratory AVPC-MS",
+      "verification": "verified",
+      "limitations": [],
+      "chapter_location": "evidence.md:86",
+      "section": "Toxicity"
+    },
+    {
+      "id": "evidence-line-90",
+      "text": "EAU 2026 treatment §6.7.9 explicitly identifies the absence of a comparative phase III NEPC standard and the need for biopsy when transformation is suspected. NCCN text was not retrieved; this page does not assign an NCCN regimen category or import SCLC efficacy estimates.[^1]",
+      "source_ids": [
+        "local-1"
+      ],
+      "location": "local-1: Treatment §§6.7.9 NEPC, 6.7.10 monitoring, 6.7.12 palliation, 6.7.13 molecular testing",
+      "verification": "verified",
+      "limitations": [
+        "Evidence boundary or clinical interpretation is stated in the claim."
+      ],
+      "chapter_location": "evidence.md:90",
+      "section": "Guideline references"
+    },
+    {
+      "id": "dotphrase-line-3",
+      "text": "- Counseling: Clinical concern for *** (de novo small-cell / treatment-emergent NEPC / mixed disease / AVPC). Biopsy site/date ***, morphology ***, AR/NE staining ***, PSA relative to burden ***, symptoms ***, prior ADT/ARPI/taxane ***.[^1][^2]",
+      "source_ids": [
+        "local-1",
+        "local-2"
+      ],
+      "location": "local-1: Treatment §§6.7.9 NEPC, 6.7.10 monitoring, 6.7.12 palliation, 6.7.13 molecular testing; local-2: Methods Treatment and Table 1 criteria; Results response/OS and toxicity",
+      "verification": "verified",
+      "limitations": [],
+      "chapter_location": "dotphrase.md:3",
+      "section": "Header"
+    },
+    {
+      "id": "dotphrase-line-4",
+      "text": "- Counseling: Platinum-based treatment is commonly used; a prostate-specific phase III standard and preferred post-platinum sequence are not established. Pure NEPC, mixed tumors and clinically defined AVPC are not interchangeable.[^1][^2][^3]",
+      "source_ids": [
+        "local-1",
+        "local-2",
+        "local-3"
+      ],
+      "location": "local-1: Treatment §§6.7.9 NEPC, 6.7.10 monitoring, 6.7.12 palliation, 6.7.13 molecular testing; local-2: Methods Treatment and Table 1 criteria; Results response/OS and toxicity; local-3: Methods Procedures regimen, dose reductions, monitoring; Results Figure 2, Tables 2–3; exploratory AVPC-MS",
+      "verification": "verified",
+      "limitations": [
+        "Evidence boundary or clinical interpretation is stated in the claim."
+      ],
+      "chapter_location": "dotphrase.md:4",
+      "section": "Header"
+    },
+    {
+      "id": "dotphrase-line-5",
+      "text": "- Counseling: In the randomized phase II mCRPC trial, cabazitaxel + carboplatin yielded median PFS 7.3 months versus 4.5 months with cabazitaxel alone (HR 0.69, 95% CI 0.50–0.95); OS was not significantly improved. Grade 3–5 anemia was 23% versus 4%, neutropenia 16% versus 4%, thrombocytopenia 14% versus 1%, and fatigue 20% versus 9%, respectively.[^3]",
+      "source_ids": [
+        "local-3"
+      ],
+      "location": "local-3: Methods Procedures regimen, dose reductions, monitoring; Results Figure 2, Tables 2–3; exploratory AVPC-MS",
+      "verification": "verified",
+      "limitations": [],
+      "chapter_location": "dotphrase.md:5",
+      "section": "Header"
+    },
+    {
+      "id": "dotphrase-line-6",
+      "text": "- Decision: *** (platinum–etoposide / taxane–platinum / trial / symptom-focused treatment); histology and prior-exposure rationale ***. Actual regimen, doses, renal adjustment, growth-factor/antiemetic plan and reassessment date: ***.[^1][^2][^3]",
+      "source_ids": [
+        "local-1",
+        "local-2",
+        "local-3"
+      ],
+      "location": "local-1: Treatment §§6.7.9 NEPC, 6.7.10 monitoring, 6.7.12 palliation, 6.7.13 molecular testing; local-2: Methods Treatment and Table 1 criteria; Results response/OS and toxicity; local-3: Methods Procedures regimen, dose reductions, monitoring; Results Figure 2, Tables 2–3; exploratory AVPC-MS",
+      "verification": "verified",
+      "limitations": [],
+      "chapter_location": "dotphrase.md:6",
+      "section": "Header"
+    },
+    {
+      "id": "dotphrase-line-7",
+      "text": "- Molecular/trial review: ***. DLL3-directed tarlatamab has preliminary single-arm NEPC activity (ORR 10.5%; no randomized comparator); discuss trial eligibility rather than extrapolating a lung-cancer indication.[^4][^5]",
+      "source_ids": [
+        "local-4",
+        "local-5"
+      ],
+      "location": "local-4: Results efficacy/Table 2 response-evaluable N=38; safety/CRS; retrospective DLL3 analysis; local-5: protocolSection: identificationModule, statusModule, armsInterventionsModule, eligibilityModule",
+      "verification": "verified",
+      "limitations": [],
+      "chapter_location": "dotphrase.md:7",
+      "section": "Header"
+    },
+    {
+      "id": "dotphrase-line-8",
+      "text": "- Monitoring: CBC and chemistry before each cycle; imaging approximately every 2 cycles as in the platinum trials. Disease response will include symptoms and scans because PSA may underestimate burden.[^1][^2][^3]",
+      "source_ids": [
+        "local-1",
+        "local-2",
+        "local-3"
+      ],
+      "location": "local-1: Treatment §§6.7.9 NEPC, 6.7.10 monitoring, 6.7.12 palliation, 6.7.13 molecular testing; local-2: Methods Treatment and Table 1 criteria; Results response/OS and toxicity; local-3: Methods Procedures regimen, dose reductions, monitoring; Results Figure 2, Tables 2–3; exploratory AVPC-MS",
+      "verification": "verified",
+      "limitations": [],
+      "chapter_location": "dotphrase.md:8",
+      "section": "Header"
+    },
+    {
+      "id": "dotphrase-line-9",
+      "text": "- Counseling: Fever, bleeding, severe diarrhea/dehydration or new neurologic symptoms require urgent contact/assessment. Review neuropathy, renal/metabolic function and fatigue before each cycle. Next visit ***, next imaging ***.[^1][^2][^3]",
+      "source_ids": [
+        "local-1",
+        "local-2",
+        "local-3"
+      ],
+      "location": "local-1: Treatment §§6.7.9 NEPC, 6.7.10 monitoring, 6.7.12 palliation, 6.7.13 molecular testing; local-2: Methods Treatment and Table 1 criteria; Results response/OS and toxicity; local-3: Methods Procedures regimen, dose reductions, monitoring; Results Figure 2, Tables 2–3; exploratory AVPC-MS",
+      "verification": "verified",
+      "limitations": [],
+      "chapter_location": "dotphrase.md:9",
+      "section": "Header"
+    },
+    {
+      "id": "commercial-evidence.md-71",
+      "text": "Decipher/Artera localized adenocarcinoma risk models do not answer whether a progressing lesion has transformed to small-cell/neuroendocrine cancer. Clinical interpretation: pursue the morphology-directed work-up in this chapter rather than substituting a favorable archival prostate risk score.[^6][^7]",
+      "source_ids": [
+        "artera-short",
+        "decipher-ir"
+      ],
+      "location": "Methods; Results Short-term ADT predictive model; Figure 2; Discussion limitations; Abstract Methods/Results: 215 quality-controlled samples; RT dose randomization without ADT",
+      "verification": "verified",
+      "chapter_location": "evidence.md:71",
+      "section": "Biomarkers",
+      "limitations": [
+        "Scoped clinical interpretation; preserve the source-specific access and study-design limitations."
+      ]
+    },
+    {
+      "id": "commercial-evidence.md-73",
+      "text": "Metastatic somatic sequencing and germline testing remain relevant for actionable alterations and family risk. Consider new tissue or ctDNA after a substantial clinical change or uninformative prior test; genomic results and histologic transformation address different questions.[^8]",
+      "source_ids": [
+        "asco-genomics"
+      ],
+      "location": "Abstract Recommendations: both germline and somatic panels; repeat testing and prognostic-only boundary",
+      "verification": "verified",
+      "chapter_location": "evidence.md:73",
+      "section": "Biomarkers",
+      "limitations": [
+        "Scoped clinical interpretation; preserve the source-specific access and study-design limitations."
+      ]
+    },
+    {
+      "id": "commercial-dotphrase.md-10",
+      "text": "- Commercial testing: Archival localized-risk classifiers were not used to exclude neuroendocrine transformation. Histologic assessment and metastatic germline/somatic testing were discussed as distinct evaluations.[^8][^6]",
+      "source_ids": [
+        "artera-short",
+        "asco-genomics"
+      ],
+      "location": "Methods; Results Short-term ADT predictive model; Figure 2; Discussion limitations; Abstract Recommendations: both germline and somatic panels; repeat testing and prognostic-only boundary",
+      "verification": "verified",
+      "chapter_location": "dotphrase.md:10",
+      "section": "Header",
+      "limitations": [
+        "Scoped clinical interpretation; preserve the source-specific access and study-design limitations."
+      ]
+    },
+    {
+      "id": "duration-20261021-aparicio-phase",
+      "text": "Both regimens q3 weeks; at least 4 cycles in absence of progression; no uniform fixed upper total in Methods (initial CD median 4, range 1–12).[^2] None; sequential single-arm treatment.[^2] RECIST DOR not supplied in the retrieved full text; four-cycle disease control is not DOR.[^2]",
+      "source_ids": [
+        "local-2",
+        "durations-pmid-23649003"
+      ],
+      "section": "Landmark evidence",
+      "chapter_location": "evidence.md: Landmark evidence row Aparicio phase",
+      "location": "Source-specific Methods/Procedures, regulatory label Clinical Studies, or named registry Results outcome; see source records",
+      "verification": "verified-with-limitations",
+      "limitations": [
+        "Only added duration/DOR content was checked; preexisting table outcomes are outside this scoped audit.",
+        "No DOR value is inferred from PFS or time on treatment."
+      ]
+    },
+    {
+      "id": "duration-20261021-corn-et-al",
+      "text": "q3 weeks, up to 10 cycles or progression/toxicity/withdrawal; prednisone and growth-factor support.[^3] Cabazitaxel q3 weeks, same maximum 10 cycles/stopping rules and support.[^3] RECIST DOR not supplied in retrieved full text; PFS includes patients without objective response.[^3]",
+      "source_ids": [
+        "local-3",
+        "durations-pmid-31515154"
+      ],
+      "section": "Landmark evidence",
+      "chapter_location": "evidence.md: Landmark evidence row Corn et al.",
+      "location": "Source-specific Methods/Procedures, regulatory label Clinical Studies, or named registry Results outcome; see source records",
+      "verification": "verified-with-limitations",
+      "limitations": [
+        "Only added duration/DOR content was checked; preexisting table outcomes are outside this scoped audit.",
+        "No DOR value is inferred from PFS or time on treatment."
+      ]
+    },
+    {
+      "id": "duration-20261021-dellpro-300",
+      "text": "1 mg C1D1, 100 mg C1D8/C1D15 then q2 weeks; no fixed cycle cap. Registry specifies until progression; publication permitted continuation after radiographic progression.[^4][^10] None; no randomized comparator.[^4]",
+      "source_ids": [
+        "local-4",
+        "durations-NCT04702737",
+        "durations-pmid-40689871"
+      ],
+      "section": "Landmark evidence",
+      "chapter_location": "evidence.md: Landmark evidence row DeLLpro-300",
+      "location": "Source-specific Methods/Procedures, regulatory label Clinical Studies, or named registry Results outcome; see source records",
+      "verification": "verified",
+      "limitations": [
+        "Only added duration/DOR content was checked; preexisting table outcomes are outside this scoped audit.",
+        "No DOR value is inferred from PFS or time on treatment."
+      ]
+    },
+    {
+      "id": "definition-20261021",
+      "text": "Prostate neuroendocrine carcinoma may be de novo or treatment emergent, pure or mixed with adenocarcinoma. Aggressive-variant clinical criteria overlap with this pathology but do not themselves diagnose small-cell carcinoma.",
+      "source_ids": [
+        "durations-eau-definitions"
+      ],
+      "section": "Who this applies to",
+      "chapter_location": "evidence.md: Disease-state definition/reference scope",
+      "location": "EAU 2026 sections specified in source record",
+      "verification": "verified",
+      "limitations": [
+        "Risk/eligibility classifications are not interchangeable across trials."
+      ]
+    },
+    {
+      "id": "duration-counseling-20261021",
+      "text": "- Treatment duration: Reassess chemotherapy benefit and toxicity each cycle; Corn et al. capped cabazitaxel ± carboplatin at ten 3-week cycles, whereas Aparicio used at least four cycles if no progression. Tarlatamab remains a trial-based prostate option; its reported median DOR of 7.3 months is responder-specific and does not define a planned stopping date.[^2][^3][^4]",
+      "source_ids": [
+        "local-2",
+        "local-3",
+        "local-4",
+        "durations-pmid-23649003",
+        "durations-pmid-31515154",
+        "durations-pmid-40689871"
+      ],
+      "section": "Paired counseling",
+      "chapter_location": "dotphrase.md: Treatment duration/Duration interpretation",
+      "location": "Same trial Methods and source limitations as the evidence-page duration review",
+      "verification": "verified",
+      "limitations": [
+        "No duration-of-response estimate is used as a mandatory stopping date."
+      ]
+    },
+    {
+      "id": "handbook-final-0",
+      "text": "| De novo or treatment-emergent neuroendocrine prostate carcinoma (NEPC) | Obtain expert pathology review; document pure small-cell morphology, mixed adenocarcinoma/NEPC, or another neuroendocrine subtype. Treatment-emergent disease can arise after ADT/ARPI.[^1] |",
+      "source_ids": [
+        "local-1"
+      ],
+      "location": "Treatment §§6.7.9 NEPC, 6.7.10 monitoring, 6.7.12 palliation, 6.7.13 molecular testing",
+      "chapter_location": "evidence.md:21",
+      "section": "Staging and risk classification",
+      "verification": "source-scope-retained",
+      "limitations": [
+        "Preserve source-specific access and prior audit scope; mixed clinical interpretation is not an independent review approval."
+      ]
+    },
+    {
+      "id": "handbook-final-1",
+      "text": "| Suspected lineage change | New liver/visceral disease, predominantly lytic bone lesions, bulky rapid progression, low PSA relative to burden or short hormonal response should prompt biopsy of an accessible progressing site.[^1][^2] |",
+      "source_ids": [
+        "local-1",
+        "durations-pmid-23649003"
+      ],
+      "location": "Treatment §§6.7.9 NEPC, 6.7.10 monitoring, 6.7.12 palliation, 6.7.13 molecular testing; Methods/Procedures or abstract Methods for treatment schedule; Results/main-text response endpoints for DOR availability. Only newly added duration claims checked.",
+      "chapter_location": "evidence.md:22",
+      "section": "Staging and risk classification",
+      "verification": "source-scope-retained",
+      "limitations": [
+        "Preserve source-specific access and prior audit scope; mixed clinical interpretation is not an independent review approval."
+      ]
+    },
+    {
+      "id": "handbook-final-2",
+      "text": "| Aggressive-variant prostate cancer (AVPC) | A clinical/biological phenotype overlapping with NEPC, not a synonym for biopsy-proven small-cell carcinoma. The platinum studies included heterogeneous histology and clinical criteria.[^1][^2][^3] |",
+      "source_ids": [
+        "local-1",
+        "durations-pmid-23649003",
+        "durations-pmid-31515154"
+      ],
+      "location": "Treatment §§6.7.9 NEPC, 6.7.10 monitoring, 6.7.12 palliation, 6.7.13 molecular testing; Methods/Procedures or abstract Methods for treatment schedule; Results/main-text response endpoints for DOR availability. Only newly added duration claims checked.; Methods/Procedures or abstract Methods for treatment schedule; Results/main-text response endpoints for DOR availability. Only newly added duration claims checked.",
+      "chapter_location": "evidence.md:23",
+      "section": "Staging and risk classification",
+      "verification": "source-scope-retained",
+      "limitations": [
+        "Preserve source-specific access and prior audit scope; mixed clinical interpretation is not an independent review approval."
+      ]
+    },
+    {
+      "id": "handbook-final-3",
+      "text": "Do not monitor this phenotype with PSA alone: symptoms, examination, laboratory changes and cross-sectional imaging are essential when PSA and tumor burden diverge.[^1][^2][^3]",
+      "source_ids": [
+        "local-1",
+        "durations-pmid-23649003",
+        "durations-pmid-31515154"
+      ],
+      "location": "Treatment §§6.7.9 NEPC, 6.7.10 monitoring, 6.7.12 palliation, 6.7.13 molecular testing; Methods/Procedures or abstract Methods for treatment schedule; Results/main-text response endpoints for DOR availability. Only newly added duration claims checked.; Methods/Procedures or abstract Methods for treatment schedule; Results/main-text response endpoints for DOR availability. Only newly added duration claims checked.",
+      "chapter_location": "evidence.md:25",
+      "section": "Staging and risk classification",
+      "verification": "source-scope-retained",
+      "limitations": [
+        "Preserve source-specific access and prior audit scope; mixed clinical interpretation is not an independent review approval."
+      ]
+    },
+    {
+      "id": "handbook-final-4",
+      "text": "Report anatomic disease extent and whether de novo, treatment-emergent or mixed histology. Aggressive-variant clinical features are not interchangeable with tissue-confirmed small-cell carcinoma; adenocarcinoma grade/risk classifiers do not define this phenotype.[^11]",
+      "source_ids": [
+        "handbook-eau-clinical"
+      ],
+      "location": "Table 4.3; §§5.3.3–5.3.4, 5.8.5, 6.3, 6.4.2–6.4.7, 6.6, 6.7.1–6.7.9, 7.4.3–7.4.5; exact setting-specific passages read from full PDF",
+      "chapter_location": "evidence.md:27",
+      "section": "Staging and risk classification",
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "handbook-final-5",
+      "text": "| New tissue biopsy and pathology review[^11] | New liver/visceral lesions, lytic disease, bulky progression or discordantly low PSA on ARPI should prompt phenotype assessment; confirm suspected NEPC on tissue.[^11] | Separate predominant NEPC from mixed AR-driven disease before choosing platinum-etoposide versus taxane/platinum.[^11] |",
+      "source_ids": [
+        "handbook-eau-clinical"
+      ],
+      "location": "Table 4.3; §§5.3.3–5.3.4, 5.8.5, 6.3, 6.4.2–6.4.7, 6.6, 6.7.1–6.7.9, 7.4.3–7.4.5; exact setting-specific passages read from full PDF",
+      "chapter_location": "evidence.md:33",
+      "section": "Workup",
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "handbook-final-6",
+      "text": "| Burden, organ reserve and genomics[^11] | Image measurable disease and assess performance status, marrow, renal/liver function; somatic/germline testing remains relevant.[^11] | Do not follow PSA alone; renal/marrow reserve determines platinum/taxane feasibility and trial options.[^11] |",
+      "source_ids": [
+        "handbook-eau-clinical"
+      ],
+      "location": "Table 4.3; §§5.3.3–5.3.4, 5.8.5, 6.3, 6.4.2–6.4.7, 6.6, 6.7.1–6.7.9, 7.4.3–7.4.5; exact setting-specific passages read from full PDF",
+      "chapter_location": "evidence.md:34",
+      "section": "Workup",
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "handbook-final-7",
+      "text": "Before ADT, assess cardiovascular/metabolic health, medications, fracture risk/DXA, sexual function and fertility priorities. Obtain PSA/testosterone, creatinine, liver tests, glucose/HbA1c and lipids; ECG before ADT, cardiology assessment for established cardiovascular disease.[^11]",
+      "source_ids": [
+        "handbook-eau-clinical"
+      ],
+      "location": "Table 4.3; §§5.3.3–5.3.4, 5.8.5, 6.3, 6.4.2–6.4.7, 6.6, 6.7.1–6.7.9, 7.4.3–7.4.5; exact setting-specific passages read from full PDF",
+      "chapter_location": "evidence.md:36",
+      "section": "Workup",
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "handbook-final-8",
+      "text": "| Decipher / Artera localized models | These models are not validated selectors for this chapter’s treatment question; do not use an archival favorable score to justify treatment omission.[^11] | Use disease-state criteria, pathology, kinetics and the relevant trial population; localized prognostic assays are not substitutes for staging.[^11] |",
+      "source_ids": [
+        "handbook-eau-clinical"
+      ],
+      "location": "Table 4.3; §§5.3.3–5.3.4, 5.8.5, 6.3, 6.4.2–6.4.7, 6.6, 6.7.1–6.7.9, 7.4.3–7.4.5; exact setting-specific passages read from full PDF",
+      "chapter_location": "evidence.md:42",
+      "section": "Commercial tests",
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "handbook-final-10",
+      "text": "Decipher/Artera localized adenocarcinoma risk models do not answer whether a progressing lesion has transformed to small-cell/neuroendocrine cancer. Clinical interpretation: pursue the morphology-directed work-up in this chapter rather than substituting a favorable archival prostate risk score.[^6][^7]",
+      "source_ids": [
+        "durations-pmid-38320143",
+        "decipher-ir"
+      ],
+      "location": "Methods/Procedures or abstract Methods for treatment schedule; Results/main-text response endpoints for DOR availability. Only newly added duration claims checked.; Abstract Methods/Results: 215 quality-controlled samples; RT dose randomization without ADT",
+      "chapter_location": "evidence.md:49",
+      "section": "Commercial tests",
+      "verification": "source-scope-retained",
+      "limitations": [
+        "Preserve source-specific access and prior audit scope; mixed clinical interpretation is not an independent review approval."
+      ]
+    },
+    {
+      "id": "handbook-final-11",
+      "text": "Metastatic somatic sequencing and germline testing remain relevant for actionable alterations and family risk. Consider new tissue or ctDNA after a substantial clinical change or uninformative prior test; genomic results and histologic transformation address different questions.[^8]",
+      "source_ids": [
+        "asco-genomics"
+      ],
+      "location": "Abstract Recommendations: both germline and somatic panels; repeat testing and prognostic-only boundary",
+      "chapter_location": "evidence.md:51",
+      "section": "Commercial tests",
+      "verification": "source-scope-retained",
+      "limitations": [
+        "Preserve source-specific access and prior audit scope; mixed clinical interpretation is not an independent review approval."
+      ]
+    },
+    {
+      "id": "handbook-final-12",
+      "text": "| Platinum–etoposide — off-label prostate regimen | Predominant small-cell/NEPC; EAU guidance is extrapolated in part from SCLC, without a prostate phase III standard.[^11] | Published prostate phase II salvage schedule: etoposide 120 mg/m² IV + cisplatin 25 mg/m² IV on days 1–3 every 21 days after docetaxel/carboplatin. This is the Aparicio protocol, not a universal first-line prescription.[^2] | At least 4 cycles if no progression in that protocol; evaluate every 2 cycles, stop for progression/unacceptable toxicity. Individualize platinum choice/dose for organ reserve.[^2] |",
+      "source_ids": [
+        "handbook-eau-clinical",
+        "durations-pmid-23649003"
+      ],
+      "location": "Table 4.3; §§5.3.3–5.3.4, 5.8.5, 6.3, 6.4.2–6.4.7, 6.6, 6.7.1–6.7.9, 7.4.3–7.4.5; exact setting-specific passages read from full PDF; Methods/Procedures or abstract Methods for treatment schedule; Results/main-text response endpoints for DOR availability. Only newly added duration claims checked.",
+      "chapter_location": "evidence.md:79",
+      "section": "Approved drugs and regimens",
+      "verification": "source-scope-retained",
+      "limitations": [
+        "Preserve source-specific access and prior audit scope; mixed clinical interpretation is not an independent review approval."
+      ]
+    },
+    {
+      "id": "handbook-final-13",
+      "text": "| Docetaxel–carboplatin — off-label | Aggressive-variant phenotype; not an assay-defined standard for every adenocarcinoma.[^11][^2] | Docetaxel 75 mg/m² IV + carboplatin AUC5 IV day 1 every 21 days in Aparicio phase II.[^2] | At least 4 cycles if responding/tolerating in the protocol, reassessment every 2 cycles; continue only while benefit/tolerability justify.[^2] |",
+      "source_ids": [
+        "handbook-eau-clinical",
+        "durations-pmid-23649003"
+      ],
+      "location": "Table 4.3; §§5.3.3–5.3.4, 5.8.5, 6.3, 6.4.2–6.4.7, 6.6, 6.7.1–6.7.9, 7.4.3–7.4.5; exact setting-specific passages read from full PDF; Methods/Procedures or abstract Methods for treatment schedule; Results/main-text response endpoints for DOR availability. Only newly added duration claims checked.",
+      "chapter_location": "evidence.md:80",
+      "section": "Approved drugs and regimens",
+      "verification": "source-scope-retained",
+      "limitations": [
+        "Preserve source-specific access and prior audit scope; mixed clinical interpretation is not an independent review approval."
+      ]
+    },
+    {
+      "id": "handbook-final-14",
+      "text": "| Cabazitaxel–carboplatin — off-label | Selected aggressive-variant/mCRPC after multidisciplinary discussion; randomized phase I–II evidence, not phase III or prostate-combination FDA approval.[^3] | Cabazitaxel 25 mg/m² IV + carboplatin AUC4 IV every 21 days + prednisone 5 mg PO twice daily and growth-factor support.[^3] | Up to 10 cycles or progression/toxicity; trial reductions cabazitaxel to 20 mg/m², carboplatin AUC4→3→2. Apply cabazitaxel hepatic/count constraints.[^3][^13] |",
+      "source_ids": [
+        "durations-pmid-31515154",
+        "handbook-jevtana"
+      ],
+      "location": "Methods/Procedures or abstract Methods for treatment schedule; Results/main-text response endpoints for DOR availability. Only newly added duration claims checked.; §§1–2, 4–5, 7–8; post-docetaxel indication, dose, premedication, G-CSF, hepatic/count/neuropathy restrictions",
+      "chapter_location": "evidence.md:81",
+      "section": "Approved drugs and regimens",
+      "verification": "source-scope-retained",
+      "limitations": [
+        "Preserve source-specific access and prior audit scope; mixed clinical interpretation is not an independent review approval."
+      ]
+    },
+    {
+      "id": "handbook-final-15",
+      "text": "The platinum combinations above are guideline-supported/off-label for prostate NEPC. Approval of an individual drug in lung cancer does not establish a prostate indication. DLL3-directed tarlatamab remains a prostate investigational/expanded-access discussion in this chapter; do not substitute SCLC efficacy or monitoring estimates for prostate trial data.[^4][^5][^11]",
+      "source_ids": [
+        "durations-pmid-40689871",
+        "local-5",
+        "handbook-eau-clinical"
+      ],
+      "location": "Methods/Procedures or abstract Methods for treatment schedule; Results/main-text response endpoints for DOR availability. Only newly added duration claims checked.; protocolSection: identificationModule, statusModule, armsInterventionsModule, eligibilityModule; Table 4.3; §§5.3.3–5.3.4, 5.8.5, 6.3, 6.4.2–6.4.7, 6.6, 6.7.1–6.7.9, 7.4.3–7.4.5; exact setting-specific passages read from full PDF",
+      "chapter_location": "evidence.md:85",
+      "section": "Approved drugs and regimens",
+      "verification": "source-scope-retained",
+      "limitations": [
+        "Preserve source-specific access and prior audit scope; mixed clinical interpretation is not an independent review approval."
+      ]
+    },
+    {
+      "id": "handbook-final-16",
+      "text": "| ADT[^11] | PSA/testosterone, creatinine, liver/metabolic tests every 3–6 months; baseline glucose/HbA1c, lipids, ECG and DXA. Review cardiovascular disease, falls, mood, fatigue and sexual function. DXA at least every 2 years if no bone-protective drug.[^11] | Explain hot flushes, sexual dysfunction, bone/muscle loss and delayed testosterone recovery after finite therapy. Correct electrolytes; consider ECG/electrolyte monitoring with QT risk. New weakness, sensory loss or urinary retention requires urgent assessment; do not wait for PSA review.[^11][^12] |",
+      "source_ids": [
+        "handbook-eau-clinical",
+        "handbook-orgovyx"
+      ],
+      "location": "Table 4.3; §§5.3.3–5.3.4, 5.8.5, 6.3, 6.4.2–6.4.7, 6.6, 6.7.1–6.7.9, 7.4.3–7.4.5; exact setting-specific passages read from full PDF; §§1–2, 5, 7, 12.3; oral ADT dosing, interruption, interactions and QT monitoring",
+      "chapter_location": "evidence.md:91",
+      "section": "Counseling, toxicity, and monitoring",
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "handbook-final-17",
+      "text": "| Docetaxel[^14] | CBC and bilirubin/AST/ALT/ALP before cycles; assess neuropathy, fluid retention and infection. Avoid if bilirubin >ULN or AST/ALT >1.5×ULN with ALP >2.5×ULN; do not administer with ANC <1,500/mm³.[^14] | Dexamethasone premedication required; CRPC with prednisone uses 8 mg PO at 12, 3 and 1 hour before infusion. Other regimens use the label 3-day schedule. Febrile/prolonged severe neutropenia or significant toxicity may require reduction 75→60 mg/m²; severe neuropathy warrants discontinuation. Fever, dyspnea or infusion reaction requires prompt action.[^14] |",
+      "source_ids": [
+        "handbook-docetaxel"
+      ],
+      "location": "§§1.3, 2.3, 2.6–2.7, 5.1–5.5, 7; CRPC dose, premedication, liver/count restrictions",
+      "chapter_location": "evidence.md:97",
+      "section": "Counseling, toxicity, and monitoring",
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "handbook-final-18",
+      "text": "| Platinum-containing combinations[^2][^3] | CBC/chemistry before cycles; assess renal function, neuropathy, hearing and hydration needs for cisplatin. In Corn, CBC/metabolic panels every 3 weeks and imaging after every 2 cycles; growth factor required.[^2][^3] | Use treatment-specific renal/marrow adjustments; worsening neuropathy or organ toxicity prompts hold/reassessment. Explain infection, cytopenia, fatigue and potentially lasting neuropathy/hearing effects; report fever or reduced urine promptly.[^2][^3][^15][^16][^17] |",
+      "source_ids": [
+        "durations-pmid-23649003",
+        "durations-pmid-31515154",
+        "handbook-cisplatin",
+        "handbook-etoposide",
+        "handbook-carboplatin"
+      ],
+      "location": "Methods/Procedures or abstract Methods for treatment schedule; Results/main-text response endpoints for DOR availability. Only newly added duration claims checked.; Methods/Procedures or abstract Methods for treatment schedule; Results/main-text response endpoints for DOR availability. Only newly added duration claims checked.; §§2.1, 2.5, 5.1–5.6, 8.6; hydration/antiemetics, renal/neurologic/hearing/marrow monitoring; no prostate indication; §§1–2, 5.1–5.5; no prostate indication; infusion duration, renal adjustment and CBC/albumin monitoring; Dosage and Administration: renal impairment and Calvert formula; Warnings marrow suppression; no prostate indication",
+      "chapter_location": "evidence.md:98",
+      "section": "Counseling, toxicity, and monitoring",
+      "verification": "source-scope-retained",
+      "limitations": [
+        "Preserve source-specific access and prior audit scope; mixed clinical interpretation is not an independent review approval."
+      ]
+    },
+    {
+      "id": "handbook-final-19",
+      "text": "| Cabazitaxel + carboplatin versus cabazitaxel alone | Grade 3–5 fatigue 20% vs 9%, anemia 23% vs 4%, neutropenia 16% vs 4%, thrombocytopenia 14% vs 1%; serious adverse events 40% vs 22%; toxicity discontinuation 12% vs 10%. No treatment-related deaths.[^3] | Added marrow suppression despite growth-factor support; discuss infection, bleeding, fatigue and transfusion needs.[^3] |",
+      "source_ids": [
+        "durations-pmid-31515154"
+      ],
+      "location": "Methods/Procedures or abstract Methods for treatment schedule; Results/main-text response endpoints for DOR availability. Only newly added duration claims checked.",
+      "chapter_location": "evidence.md:103",
+      "section": "Counseling, toxicity, and monitoring",
+      "verification": "source-scope-retained",
+      "limitations": [
+        "Preserve source-specific access and prior audit scope; mixed clinical interpretation is not an independent review approval."
+      ]
+    },
+    {
+      "id": "handbook-final-20",
+      "text": "| Docetaxel–carboplatin / salvage EP | Single-arm sequential study: grade 3 infection 8 patients and febrile neutropenia 3 patients; one death from neutropenic sepsis after EP. No comparable randomized overall grade ≥3 rate.[^2] | Do not portray platinum response as low-burden therapy; arrange a fever/urgent-assessment plan.[^2] |",
+      "source_ids": [
+        "durations-pmid-23649003"
+      ],
+      "location": "Methods/Procedures or abstract Methods for treatment schedule; Results/main-text response endpoints for DOR availability. Only newly added duration claims checked.",
+      "chapter_location": "evidence.md:104",
+      "section": "Counseling, toxicity, and monitoring",
+      "verification": "source-scope-retained",
+      "limitations": [
+        "Preserve source-specific access and prior audit scope; mixed clinical interpretation is not an independent review approval."
+      ]
+    },
+    {
+      "id": "handbook-final-21",
+      "text": "| Tarlatamab, investigational | DeLLpro-300 single-arm: treatment-related CRS 82.5%, grade 3 CRS 5%; dysgeusia 42.5%, reduced appetite 40%. No randomized comparator.[^4] | Treatment requires protocol-specific step dosing and early CRS monitoring; fever, breathing difficulty or confusion need urgent assessment.[^4] |",
+      "source_ids": [
+        "durations-pmid-40689871"
+      ],
+      "location": "Methods/Procedures or abstract Methods for treatment schedule; Results/main-text response endpoints for DOR availability. Only newly added duration claims checked.",
+      "chapter_location": "evidence.md:105",
+      "section": "Counseling, toxicity, and monitoring",
+      "verification": "source-scope-retained",
+      "limitations": [
+        "Preserve source-specific access and prior audit scope; mixed clinical interpretation is not an independent review approval."
+      ]
+    },
+    {
+      "id": "handbook-final-22",
+      "text": "| Chemotherapy: cytopenias / infection | CBC before each cycle; growth-factor support was mandatory in the cabazitaxel trial. Fever during chemotherapy warrants urgent assessment; delay/reduce for toxicity using the actual regimen protocol.[^2][^3] |",
+      "source_ids": [
+        "durations-pmid-23649003",
+        "durations-pmid-31515154"
+      ],
+      "location": "Methods/Procedures or abstract Methods for treatment schedule; Results/main-text response endpoints for DOR availability. Only newly added duration claims checked.; Methods/Procedures or abstract Methods for treatment schedule; Results/main-text response endpoints for DOR availability. Only newly added duration claims checked.",
+      "chapter_location": "evidence.md:111",
+      "section": "Counseling, toxicity, and monitoring",
+      "verification": "source-scope-retained",
+      "limitations": [
+        "Preserve source-specific access and prior audit scope; mixed clinical interpretation is not an independent review approval."
+      ]
+    },
+    {
+      "id": "handbook-final-23",
+      "text": "| Platinum: renal/electrolyte and functional tolerance | Check renal function and metabolic panel before treatment/cycles; review hydration, neuropathy and functional decline. Comparable NEPC-specific renal/neurologic event rates were not verified; dosing must use the selected platinum protocol.[^2][^3] |",
+      "source_ids": [
+        "durations-pmid-23649003",
+        "durations-pmid-31515154"
+      ],
+      "location": "Methods/Procedures or abstract Methods for treatment schedule; Results/main-text response endpoints for DOR availability. Only newly added duration claims checked.; Methods/Procedures or abstract Methods for treatment schedule; Results/main-text response endpoints for DOR availability. Only newly added duration claims checked.",
+      "chapter_location": "evidence.md:112",
+      "section": "Counseling, toxicity, and monitoring",
+      "verification": "source-scope-retained",
+      "limitations": [
+        "Preserve source-specific access and prior audit scope; mixed clinical interpretation is not an independent review approval."
+      ]
+    },
+    {
+      "id": "handbook-final-24",
+      "text": "| Cabazitaxel: diarrhea / fatigue | Ask about fluid intake, diarrhea and ability to perform daily activities; severe dehydration or intolerable symptoms requires assessment and a treatment hold/reduction.[^3] |",
+      "source_ids": [
+        "durations-pmid-31515154"
+      ],
+      "location": "Methods/Procedures or abstract Methods for treatment schedule; Results/main-text response endpoints for DOR availability. Only newly added duration claims checked.",
+      "chapter_location": "evidence.md:113",
+      "section": "Counseling, toxicity, and monitoring",
+      "verification": "source-scope-retained",
+      "limitations": [
+        "Preserve source-specific access and prior audit scope; mixed clinical interpretation is not an independent review approval."
+      ]
+    },
+    {
+      "id": "handbook-final-25",
+      "text": "| Suspected progression despite stable PSA | Use symptoms and scheduled imaging; reassess focal neurologic symptoms urgently. Do not wait for a PSA rise to evaluate visceral or spinal progression.[^1][^2][^3] |",
+      "source_ids": [
+        "local-1",
+        "durations-pmid-23649003",
+        "durations-pmid-31515154"
+      ],
+      "location": "Treatment §§6.7.9 NEPC, 6.7.10 monitoring, 6.7.12 palliation, 6.7.13 molecular testing; Methods/Procedures or abstract Methods for treatment schedule; Results/main-text response endpoints for DOR availability. Only newly added duration claims checked.; Methods/Procedures or abstract Methods for treatment schedule; Results/main-text response endpoints for DOR availability. Only newly added duration claims checked.",
+      "chapter_location": "evidence.md:114",
+      "section": "Counseling, toxicity, and monitoring",
+      "verification": "source-scope-retained",
+      "limitations": [
+        "Preserve source-specific access and prior audit scope; mixed clinical interpretation is not an independent review approval."
+      ]
+    },
+    {
+      "id": "handbook-final-26",
+      "text": "| Cisplatin | Provide hydration and preventive antiemetics; check creatinine/CrCl, BUN and electrolytes, including magnesium, and assess neuropathy/hearing. Renal impairment or cumulative neuro/ototoxicity requires reduction or an alternative; these safety instructions do not create a prostate FDA indication.[^15] |",
+      "source_ids": [
+        "handbook-cisplatin"
+      ],
+      "location": "§§2.1, 2.5, 5.1–5.6, 8.6; hydration/antiemetics, renal/neurologic/hearing/marrow monitoring; no prostate indication",
+      "chapter_location": "evidence.md:121",
+      "section": "Counseling, toxicity, and monitoring",
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "handbook-final-27",
+      "text": "| Carboplatin | AUC dosing uses the Calvert formula: total mg = target AUC × (GFR +25), not mg/m². Renal impairment increases exposure/myelosuppression; reassess renal function and counts before cycles.[^17] |",
+      "source_ids": [
+        "handbook-carboplatin"
+      ],
+      "location": "Dosage and Administration: renal impairment and Calvert formula; Warnings marrow suppression; no prostate indication",
+      "chapter_location": "evidence.md:122",
+      "section": "Counseling, toxicity, and monitoring",
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "handbook-final-28",
+      "text": "| Etoposide | Infuse over 30–60 minutes, not rapid IV injection; check CBC/differential and albumin before administration. Renal impairment requires dose adjustment; the current label provides reduced doses for CrCl 15–50 and no established dose below 15 mL/min. Hold severe cytopenia/infusion reactions and use a regimen-specific protocol rather than copying lung-cancer doses unmodified.[^16] |",
+      "source_ids": [
+        "handbook-etoposide"
+      ],
+      "location": "§§1–2, 5.1–5.5; no prostate indication; infusion duration, renal adjustment and CBC/albumin monitoring",
+      "chapter_location": "evidence.md:123",
+      "section": "Counseling, toxicity, and monitoring",
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "reviewer-fix-1-0-1",
+      "text": "| Germline / somatic panels | For established metastatic disease, assess HRR and MMR alterations using appropriate tissue or ctDNA and germline testing.[^11] | Actionable variants and hereditary risk are separate from confirmation of histologic transformation.[^11] |",
+      "source_ids": [
+        "handbook-eau-clinical",
+        "handbook-eau-clinical"
+      ],
+      "location": "Table 4.3; §§5.3.3–5.3.4, 5.8.5, 6.3, 6.4.2–6.4.7, 6.6, 6.7.1–6.7.9, 7.4.3–7.4.5; exact setting-specific passages read from full PDF; Table 4.3; §§5.3.3–5.3.4, 5.8.5, 6.3, 6.4.2–6.4.7, 6.6, 6.7.1–6.7.9, 7.4.3–7.4.5; exact setting-specific passages read from full PDF",
+      "chapter_location": "evidence.md",
+      "verification": "reviewed-source-supported",
+      "limitations": [
+        "Independent review revision; source-specific access boundaries retained."
+      ]
+    },
+    {
+      "id": "reviewer-fix-1-1-0",
+      "text": "- Prescribing/monitoring: selected regimen ***, regulatory status ***, component dose/schedule ***, planned stop date/rule ***, baseline safety checks ***, next monitoring ***.[^11]",
+      "source_ids": [
+        "handbook-eau-clinical"
+      ],
+      "location": "Table 4.3; §§5.3.3–5.3.4, 5.8.5, 6.3, 6.4.2–6.4.7, 6.6, 6.7.1–6.7.9, 7.4.3–7.4.5; exact setting-specific passages read from full PDF",
+      "chapter_location": "dotphrase.md",
+      "verification": "reviewed-source-supported",
+      "limitations": [
+        "Independent review revision; source-specific access boundaries retained."
+      ]
+    },
+    {
+      "id": "esmo2026-keynote-365-nepc-evidence.md-66",
+      "text": "Adding an immune checkpoint inhibitor to platinum–etoposide is not a prostate-specific phase III survival standard. KEYNOTE-365 cohort I now provides a small randomized prostate-specific signal, summarized below, without formal hypothesis testing. Do not substitute small-cell lung cancer outcome estimates.[^1][^18]",
+      "source_ids": [
+        "esmo2026-keynote-365-nepc"
+      ],
+      "location": "Primary abstract Methods for central histology, amended randomization, endpoints, doses and caps. Results and Table 2217RO for all-treated versus measurable-disease denominators, DOR, rPFS, OS, toxicity and subgroup limitations.",
+      "chapter_location": "evidence.md:66",
+      "section": "KEYNOTE-365 cohort I (ESMO 2026)",
+      "verification": "verified-primary-abstract",
+      "limitations": [
+        "Independent specialist and editor review pending."
+      ]
+    },
+    {
+      "id": "esmo2026-keynote-365-nepc-evidence.md-160",
+      "text": "| Randomized phase Ib/II cohort I, 70 treated patients. Centrally confirmed de novo or treatment-emergent metastatic NEPC, including mixed histology. Primary endpoints ORR and safety.[^18] | Pembrolizumab 200 mg every 3 weeks for ≤35 cycles + carboplatin AUC5 every 3 weeks and etoposide 100 mg/m² days 1–3 every 3 weeks for 4–6 cycles, versus the same chemotherapy alone.[^18] | ORR 28% (10/36) versus 15% (4/27), response-evaluable denominators. Median DOR 5.9 versus 4.5 months. rPFS 5.1 versus 4.0 months, HR 0.66 (95% CI 0.36–1.21). OS 10.2 versus 7.1 months, HR 0.33 (0.17–0.63). Grade 3–5 treatment-related AEs 63% versus 80%.[^18] | Prostate-specific randomized activity signal, not phase III confirmation. No formal hypothesis testing. PD-L1 subgroup analyses were post hoc and small, insufficient to establish a predictive selection rule. Lower observed severe toxicity does not prove the combination is safer.[^18] |",
+      "source_ids": [
+        "esmo2026-keynote-365-nepc"
+      ],
+      "location": "Primary abstract Methods for central histology, amended randomization, endpoints, doses and caps. Results and Table 2217RO for all-treated versus measurable-disease denominators, DOR, rPFS, OS, toxicity and subgroup limitations.",
+      "chapter_location": "evidence.md:160",
+      "section": "KEYNOTE-365 cohort I (ESMO 2026)",
+      "verification": "verified-primary-abstract",
+      "limitations": [
+        "Independent specialist and editor review pending."
+      ]
+    },
+    {
+      "id": "esmo2026-keynote-365-nepc-dotphrase.md-16",
+      "text": "- KEYNOTE-365 cohort I discussed as preliminary NEPC evidence. Pembrolizumab plus carboplatin/etoposide had promising outcomes versus chemotherapy alone, but only 70 patients were treated and no formal hypothesis test was performed. Median response duration was 5.9 versus 4.5 months, distinct from overall survival. Trial access and uncertainty reviewed.[^18]",
+      "source_ids": [
+        "esmo2026-keynote-365-nepc"
+      ],
+      "location": "Primary abstract Methods for central histology, amended randomization, endpoints, doses and caps. Results and Table 2217RO for all-treated versus measurable-disease denominators, DOR, rPFS, OS, toxicity and subgroup limitations.",
+      "chapter_location": "dotphrase.md:16",
+      "section": "KEYNOTE-365 cohort I (ESMO 2026)",
+      "verification": "verified-primary-abstract",
+      "limitations": [
+        "Independent specialist and editor review pending."
+      ]
+    }
+  ],
+  "revision_history": [
+    {
+      "date": "2026-10-21",
+      "reason": "Independent journal-editor review consolidated repeated prose and paired counseling while retaining setting-specific guidance, source limits and prescribing details.",
+      "changes": [
+        {
+          "file": "evidence.md",
+          "previous_lines": [
+            "Review scope: 2026-10-21 new diagnosis/staging/workup organization, commercial-test decision context, prescribing and monitoring additions; prior clinical text retained with its existing source-specific limitations. Independent review pending; no blanket recertification of legacy outcomes.",
+            "| Germline / somatic panels | For established metastatic disease, assess HRR and MMR alterations using appropriate tissue or ctDNA and germline testing.[^11] | Actionable variants and hereditary risk are separate from MDT curability, selection among nmCRPC ARPIs, or confirmation of histologic transformation.[^11] |"
+          ],
+          "replacement_lines": [
+            "Review scope: 2026-10-21 new diagnosis/staging/workup organization, commercial-test decision context, prescribing and monitoring additions; prior clinical text retained with its existing source-specific limitations. Independent review status is recorded separately; no blanket recertification of legacy outcomes.",
+            "| Germline / somatic panels | For established metastatic disease, assess HRR and MMR alterations using appropriate tissue or ctDNA and germline testing.[^11] | Actionable variants and hereditary risk are separate from confirmation of histologic transformation.[^11] |"
+          ]
+        },
+        {
+          "file": "dotphrase.md",
+          "previous_lines": [
+            "- Disease-state review: diagnosis ***, stage/imaging ***, risk group ***, workup completed ***, and commercial-test question/result ***; testing interpreted within the validated setting.[^11]",
+            "- Prescribing/monitoring: selected regimen ***, regulatory status ***, component dose/schedule ***, planned stop date/rule ***, baseline safety checks ***, next monitoring ***. Discussed common burdens, urgent toxicity symptoms and persistent functional effects using the chapter’s regimen-specific counseling.[^11]"
+          ],
+          "replacement_lines": [
+            "- Prescribing/monitoring: selected regimen ***, regulatory status ***, component dose/schedule ***, planned stop date/rule ***, baseline safety checks ***, next monitoring ***.[^11]"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-10-27",
+      "reason": "Scoped ESMO 2026 addition; all unchanged source scopes retained.",
+      "scope": "KEYNOTE-365 cohort I (ESMO 2026)"
+    }
+  ],
+  "historical_claims": [
+    {
+      "id": "handbook-final-9",
+      "text": "| Germline / somatic panels | For established metastatic disease, assess HRR and MMR alterations using appropriate tissue or ctDNA and germline testing.[^11] | Actionable variants and hereditary risk are separate from MDT curability, selection among nmCRPC ARPIs, or confirmation of histologic transformation.[^11] |",
+      "source_ids": [
+        "handbook-eau-clinical"
+      ],
+      "location": "Table 4.3; §§5.3.3–5.3.4, 5.8.5, 6.3, 6.4.2–6.4.7, 6.6, 6.7.1–6.7.9, 7.4.3–7.4.5; exact setting-specific passages read from full PDF",
+      "chapter_location": "evidence.md:43",
+      "section": "Commercial tests",
+      "verification": "verified",
+      "limitations": [],
+      "current_status": "superseded-by-independent-review",
+      "archived_at": "2026-10-21"
+    }
+  ],
+  "presentation_revisions": [
+    {
+      "date": "2026-10-26",
+      "scope": "Landmark table takeaways condensed from existing cited outcomes/clinical selection text. Original source-verification scope retained; not a new re-extraction of legacy evidence.",
+      "row_mappings": [
+        {
+          "original": "| Aparicio phase II, 120 enrolled; 113 evaluable for initial activity[^2] | Metastatic clinically defined AVPC; mixed histologies, including small-cell[^2] | Frontline docetaxel–carboplatin, then cisplatin–etoposide at progression[^2] Both regimens q3 weeks; at least 4 cycles in absence of progression; no uniform fixed upper total in Methods (initial CD median 4, range 1–12).[^2] | None; single-arm sequential cohorts[^2] None; sequential single-arm treatment.[^2] | Response / time to progression[^2] | After 4 cycles, 74/113 (65.4%) progression free on docetaxel–carboplatin; 24/71 (33.8%) on salvage EP. Median OS 16 months (95% CI 13.6–19.0).[^2] RECIST DOR not supplied in the retrieved full text; four-cycle disease control is not DOR.[^2] | Different line-of-therapy denominators; the percentages do not compare the regimens' efficacy.[^2] |",
+          "reorganized": "| Aparicio phase II, 120 enrolled; 113 evaluable for initial activity[^2] | Metastatic clinically defined AVPC; mixed histologies, including small-cell[^2] | Frontline docetaxel–carboplatin, then cisplatin–etoposide at progression[^2] Both regimens q3 weeks; at least 4 cycles in absence of progression; no uniform fixed upper total in Methods (initial CD median 4, range 1–12).[^2] | None; single-arm sequential cohorts[^2] None; sequential single-arm treatment.[^2] | Response / time to progression[^2] | After 4 cycles, 74/113 (65.4%) progression free on docetaxel–carboplatin; 24/71 (33.8%) on salvage EP. Median OS 16 months (95% CI 13.6–19.0).[^2] RECIST DOR not supplied in the retrieved full text; four-cycle disease control is not DOR.[^2] | Supports a platinum-based approach in selected aggressive-variant disease, without a randomized comparison between the sequential regimens.[^2] Different line-of-therapy denominators; the percentages do not compare the regimens' efficacy.[^2] |"
+        }
+      ]
+    }
+  ]
+}

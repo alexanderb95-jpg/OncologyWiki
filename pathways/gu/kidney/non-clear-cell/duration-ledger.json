@@ -1,0 +1,142 @@
+{
+  "review_date": "2026-10-21",
+  "scope": "Added landmark duration/DOR fields and explicit disease-state/scope headings; not full chapter recertification",
+  "sources": {
+    "2": {
+      "location": "PMC8687736 Methods: Procedures/Outcomes; Results (DOR not supplied)",
+      "access": "full-text BioC"
+    },
+    "3": {
+      "location": "PMC11575905 Methods/Results (DOR not supplied)",
+      "access": "full-text BioC"
+    },
+    "4": {
+      "location": "PubMed Methods",
+      "access": "abstract-only; no PMCID"
+    },
+    "5": {
+      "location": "PubMed Methods/Results: median DOR19.5",
+      "access": "abstract-only; no PMCID"
+    },
+    "14": {
+      "location": "Primary PDF pp797–803 Study procedures/Results; no DOR supplied",
+      "access": "full-text institutional repository"
+    },
+    "15": {
+      "location": "ArmsInterventionsModule: maintenance until progression",
+      "access": "registry API"
+    },
+    "16": {
+      "location": "Publisher primary Table2: DOR19.3vs18.4; Methods regimen",
+      "access": "indexed full-text; direct fetch403"
+    },
+    "17": {
+      "location": "DescriptionModule brief summary treatment stopping rules",
+      "access": "registry API"
+    }
+  },
+  "claims": [
+    {
+      "id": "duration-20261021-001",
+      "text": "| PAPMET/SWOG S1500, primary | 152 randomized; 147 eligible; metastatic papillary RCC, ≤1 prior systemic therapy excluding VEGF/MET agents.[^2] | Cabozantinib 60 mg daily (44 eligible), continued until radiographic progression, clinical deterioration or unacceptable toxicity; no fixed course.[^2] | Sunitinib 50 mg daily, 4 weeks on/2 off (46 eligible), with the same progression/deterioration/toxicity stopping rule; savolitinib/crizotinib arms stopped for futility.[^2] | PFS.[^2] | Median PFS 9.0 vs 5.6 months; HR 0.60 (95% CI 0.37–0.97); ORR 23% vs 4% with sunitinib. Median DOR is not supplied in the retrieved primary report.[^2] | Papillary-specific randomized phase II; not an IO-combination comparison.[^2] |",
+      "source_ids": [
+        "local-2",
+        "local-2",
+        "local-2",
+        "local-2",
+        "local-2",
+        "local-2"
+      ],
+      "chapter_section": "Landmark evidence",
+      "verification": "verified",
+      "location": "[2] PMC8687736 Methods: Procedures/Outcomes; Results (DOR not supplied)",
+      "limitations": [
+        "Scoped verification: new duration/DOR wording only; unchanged row outcomes retain prior review."
+      ]
+    },
+    {
+      "id": "duration-20261021-002",
+      "text": "| PAPMET, final OS | Same trial; updated OS readout.[^3] | Cabozantinib 60 mg daily until progression, clinical deterioration or unacceptable toxicity.[^2][^3] | Sunitinib 50 mg daily, 4 weeks on/2 off, with the same stopping rule.[^2][^3] | OS secondary update.[^3] | Median OS 21.5 vs 17.3 months; HR 0.83 (95% CI 0.51–1.36), P=.46; no significant OS benefit. Median DOR is not supplied in this final OS report.[^3] | Retain separately from the positive primary PFS result.[^3] |",
+      "source_ids": [
+        "local-3",
+        "local-2",
+        "local-3",
+        "local-2",
+        "local-3",
+        "local-3",
+        "local-3",
+        "local-3"
+      ],
+      "chapter_section": "Landmark evidence",
+      "verification": "verified",
+      "location": "[2] PMC8687736 Methods: Procedures/Outcomes; Results (DOR not supplied); [3] PMC11575905 Methods/Results (DOR not supplied)",
+      "limitations": [
+        "Scoped verification: new duration/DOR wording only; unchanged row outcomes retain prior review."
+      ]
+    },
+    {
+      "id": "duration-20261021-003",
+      "text": "| KEYNOTE-B61, 2025 update | 158 previously untreated advanced nccRCC; single-arm phase II; median follow-up 22.8 months.[^5] | Pembrolizumab 400 mg IV every 6 weeks for ≤18 cycles (approximately 2 years) + lenvatinib 20 mg daily; stop earlier for progression, unacceptable toxicity or withdrawal. Lenvatinib may continue beyond 2 years.[^4][^5] | None; single-arm.[^5] | ORR by blinded central review.[^5] | ORR 51% (95% CI 43–59); median response duration 19.5 months among responders.[^5] | Histology-mixed cohort; cannot establish superiority to cabozantinib or dual ICI.[^5] |",
+      "source_ids": [
+        "local-5",
+        "local-4",
+        "local-5",
+        "local-5",
+        "local-5",
+        "local-5",
+        "local-5"
+      ],
+      "chapter_section": "Landmark evidence",
+      "verification": "verified",
+      "location": "[4] PubMed Methods; [5] PubMed Methods/Results: median DOR19.5",
+      "limitations": [
+        "Scoped verification: new duration/DOR wording only; unchanged row outcomes retain prior review."
+      ]
+    },
+    {
+      "id": "duration-20261021-004",
+      "text": "| SUNNIFORECAST, 2025 publication | 309 untreated advanced nccRCC; randomized phase II, central pathology review.[^6] | Nivolumab 3 mg/kg + ipilimumab 1 mg/kg every 3 weeks ×4 → nivolumab 240 mg every 2 weeks or 480 mg every 4 weeks until progression (157); no fixed maintenance cap in the retrieved registry.[^6][^14][^15] | Investigator-selected approved standard care (152); duration follows the chosen regimen, with no uniform fixed course.[^6][^14] | 12-month OS rate.[^6] | 12-month OS 78% vs 68% (P=.026); median OS 33.2 vs 25.2 months, HR 0.81 (95% CI 0.61–1.099); PFS HR 0.99 (0.77–1.28); ORR 32.8% vs 19.3%. Median DOR is not supplied in the retrieved full primary report.[^6][^14] | Heterogeneous comparator; published numbers differ from the EAU web summary. This page uses the primary publication.[^1][^6] |",
+      "source_ids": [
+        "local-6",
+        "local-6",
+        "local-14",
+        "local-15",
+        "local-6",
+        "local-14",
+        "local-6",
+        "local-6",
+        "local-14",
+        "local-1",
+        "local-6"
+      ],
+      "chapter_section": "Landmark evidence",
+      "verification": "verified",
+      "location": "[1] Existing source location; unchanged statement retained; [6] Existing source location; unchanged statement retained; [14] Primary PDF pp797–803 Study procedures/Results; no DOR supplied; [15] ArmsInterventionsModule: maintenance until progression",
+      "limitations": [
+        "Scoped verification: new duration/DOR wording only; unchanged row outcomes retain prior review."
+      ]
+    },
+    {
+      "id": "duration-20261021-005",
+      "text": "| Bevacizumab/erlotinib, 2025 | 43 HLRCC-associated and 40 sporadic papillary RCC; nonrandomized separate cohorts.[^7] | Bevacizumab 10 mg/kg IV every 2 weeks + erlotinib 150 mg daily in 28-day cycles until progression, intolerable toxicity or another protocol withdrawal criterion; no fixed course.[^7][^16][^17] | None; single-arm cohorts.[^7] | Response.[^7] | HLRCC: ORR 72% (95% CI 57–83), median PFS 21.1 months; sporadic papillary: ORR 35% (22–51), median PFS 8.9 months. Median DOR among responders: 19.3 months (95% CI 12.9–35.9) in HLRCC versus 18.4 (13.8–49.7) in sporadic papillary RCC; separate single-arm populations, not randomized comparators.[^7][^16] | These are different populations, not comparative treatment arms.[^7] |",
+      "source_ids": [
+        "local-7",
+        "local-7",
+        "local-16",
+        "local-17",
+        "local-7",
+        "local-7",
+        "local-7",
+        "local-16",
+        "local-7"
+      ],
+      "chapter_section": "Landmark evidence",
+      "verification": "verified",
+      "location": "[7] Existing source location; unchanged statement retained; [16] Publisher primary Table2: DOR19.3vs18.4; Methods regimen; [17] DescriptionModule brief summary treatment stopping rules",
+      "limitations": [
+        "Scoped verification: new duration/DOR wording only; unchanged row outcomes retain prior review."
+      ]
+    }
+  ],
+  "access_notes": "PubMed XML retrieved as one batch; PMCID full-page attempted, then BioC/efetch; some JCO articles remained abstract-only. Registry v2 and current WELIREG PDF read. Unverified durations/median DOR remain explicitly unverified in tables."
+}

@@ -1,0 +1,88 @@
+{
+  "review_date": "2026-10-21",
+  "scope": "Added landmark duration/DOR fields and explicit disease-state/scope headings; not full chapter recertification",
+  "sources": {
+    "2": {
+      "location": "PMC11017728 Methods: Procedures; Results and Table2 DOR",
+      "access": "full-text efetch"
+    },
+    "3": {
+      "location": "PMC12208211 Methods Procedures; Results DOR and exposure",
+      "access": "full-text efetch"
+    },
+    "6": {
+      "location": "WELIREG §2.1,§6.1 LITESPARK-011,§14.2 Table17/following paragraph",
+      "access": "full-text label"
+    },
+    "9": {
+      "location": "DescriptionModule and ArmsInterventionsModule: 2-year nivolumab cap",
+      "access": "registry API"
+    },
+    "10": {
+      "location": "Slide12; IA2 2025-04-09 cutoff",
+      "access": "primary congress PDF"
+    }
+  },
+  "claims": [
+    {
+      "id": "duration-20261021-001",
+      "text": "| CONTACT-03; N=522 | RCC progressed on/after previous ICI.[^2] | Atezolizumab 1200 mg IV every 3 weeks + cabozantinib 60 mg daily until unacceptable toxicity or loss of clinical benefit; no fixed course; treatment beyond progression allowed.[^2] | Cabozantinib 60 mg daily with the same stopping rule and allowance beyond progression.[^2] | PFS and OS.[^2] | PFS 10.6 vs 10.8 months; HR 1.03 (95% CI 0.83–1.28). OS HR 0.94 (0.70–1.27); no benefit. Median DOR (central review; responders) 12.7 months (95% CI 10.5–17.4) vs 14.8 (11.3–20.0) with cabozantinib alone.[^2] | Broad post-ICI evidence; not a dedicated post-adjuvant trial.[^2] |",
+      "source_ids": [
+        "local-2",
+        "local-2",
+        "local-2",
+        "local-2",
+        "local-2",
+        "local-2"
+      ],
+      "chapter_section": "Landmark evidence",
+      "verification": "verified",
+      "location": "[2] PMC11017728 Methods: Procedures; Results and Table2 DOR",
+      "limitations": [
+        "Scoped verification: new duration/DOR wording only; unchanged row outcomes retain prior review."
+      ]
+    },
+    {
+      "id": "duration-20261021-002",
+      "text": "| TiNivo-2; N=343 | Advanced RCC after 1–2 prior lines including ICI.[^3] | Tivozanib 0.89 mg daily, days 1–21 of each 28-day cycle, + nivolumab 480 mg every 4 weeks; until progression/unacceptable toxicity, with nivolumab capped at 2 years and tivozanib allowed beyond that cap.[^3][^9] | Tivozanib 1.34 mg daily, days 1–21 every 28 days, until progression/unacceptable toxicity or withdrawal; no fixed cap.[^3][^9] | PFS.[^3] | 5.7 vs 7.4 months; HR 1.10 (95% CI 0.84–1.43), P=.49. Median DOR 15.8 months (95% CI 9.63–not reached) vs not reached (7.39–not reached) with tivozanib; immature. Median observed treatment duration 6.3 vs 7.4 months, not the planned treatment limit.[^3] | Different tivozanib doses by arm; does not support routine ICI rechallenge.[^3] |",
+      "source_ids": [
+        "local-3",
+        "local-3",
+        "local-9",
+        "local-3",
+        "local-9",
+        "local-3",
+        "local-3",
+        "local-3"
+      ],
+      "chapter_section": "Landmark evidence",
+      "verification": "verified",
+      "location": "[3] PMC12208211 Methods Procedures; Results DOR and exposure; [9] DescriptionModule and ArmsInterventionsModule: 2-year nivolumab cap",
+      "limitations": [
+        "Scoped verification: new duration/DOR wording only; unchanged row outcomes retain prior review."
+      ]
+    },
+    {
+      "id": "duration-20261021-003",
+      "text": "| LITESPARK-011; N=747 | Advanced ccRCC after PD-(L)1; included recurrence within 6 months after adjuvant PD1.[^4] | Belzutifan 120 mg + lenvatinib 20 mg daily until progression or unacceptable toxicity; no fixed course.[^4][^6] | Cabozantinib 60 mg daily until progression or unacceptable toxicity.[^6] | PFS and OS.[^4] | Median PFS 14.6 vs 10.6 months; HR 0.74 (95% CI 0.61–0.89). Final OS 33.7 vs 28.6 months; HR 0.85 (0.70–1.03), not statistically significant; ORR 53% vs 40%. Earlier congress IA2 median DOR was 23.0 vs 12.3 months among responders (April 9, 2025 cutoff; congress-only).[^10] At the label final analysis, 122/195 (63%) combination responders had DOR ≥12 months; comparator DOR and median DOR are not supplied in this label. Belzutifan median exposure was 15.8 months (not a stopping rule).[^4][^6] | Current US post-PD1 option; no separate adjuvant-relapse efficacy estimate is supplied by the FDA announcement.[^4] |",
+      "source_ids": [
+        "local-4",
+        "local-4",
+        "local-6",
+        "local-6",
+        "local-4",
+        "local-10",
+        "local-4",
+        "local-6",
+        "local-4"
+      ],
+      "chapter_section": "Landmark evidence",
+      "verification": "verified",
+      "location": "[4] Existing source location; unchanged statement retained; [6] WELIREG §2.1,§6.1 LITESPARK-011,§14.2 Table17/following paragraph; [10] Slide12; IA2 2025-04-09 cutoff",
+      "limitations": [
+        "Scoped verification: new duration/DOR wording only; unchanged row outcomes retain prior review."
+      ]
+    }
+  ],
+  "access_notes": "PubMed XML retrieved as one batch; PMCID full-page attempted, then BioC/efetch; some JCO articles remained abstract-only. Registry v2 and current WELIREG PDF read. Unverified durations/median DOR remain explicitly unverified in tables."
+}
