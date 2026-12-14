@@ -494,10 +494,6 @@ ALGORITHM_LINE = re.compile(r"^(?P<indent> *)(?P<marker>\? |- )?(?P<text>\S.*)$"
 ALGORITHM_TRIAL = re.compile(r"\{([^{}]+)\}")
 
 
-def _normalize_label(text: str) -> str:
-    return re.sub(r"[^a-z0-9]", "", text.lower())
-
-
 def _section_text(block: str, heading: str) -> str:
     match = re.search(r"^## " + re.escape(heading) + r"\s*$(.*?)(?=^## |\Z)", block, re.M | re.S)
     return match.group(1) if match else ""
@@ -516,7 +512,7 @@ def parse_algorithm(lines: list[str], block: str) -> tuple[str, list[dict]]:
     stack: list[tuple[int, dict]] = []
     sources = _section_text(block, "Sources")
     source_numbers = set(re.findall(r"^(\d+)\.\s", sources, re.M))
-    evidence_text = _normalize_label(_section_text(block, "Landmark evidence") + sources)
+    evidence_text = (_section_text(block, "Landmark evidence") + "\n" + sources).lower()
     for raw in lines:
         if not raw.strip():
             continue
@@ -533,7 +529,9 @@ def parse_algorithm(lines: list[str], block: str) -> tuple[str, list[dict]]:
         kind = {"?": "decision", "-": "branch"}.get(marker, "action")
         text = match.group("text").strip()
         for trial in ALGORITHM_TRIAL.findall(text):
-            if _normalize_label(trial) not in evidence_text:
+            chars = re.findall(r"[a-z0-9]", trial.lower())
+            pattern = r"(?<![a-z0-9])" + r"[^a-z0-9]*".join(chars) + r"(?![a-z0-9])"
+            if not chars or not re.search(pattern, evidence_text):
                 raise ValueError(f"Algorithm trial label {{{trial}}} is not in Landmark evidence or Sources")
         for number in FOOTNOTE_MARKER.findall(text):
             if number not in source_numbers:

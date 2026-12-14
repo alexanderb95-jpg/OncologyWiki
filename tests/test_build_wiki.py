@@ -348,6 +348,12 @@ Status: current
         text = self.ALGORITHM_CHAPTER.replace("{LAURA}", "{ADAURA}")
         with self.assertRaisesRegex(ValueError, "ADAURA"):
             wiki.md_block_to_html(text)
+        # A trial name inside a longer one (LAURA in FLAURA) is not a match.
+        text = self.ALGORITHM_CHAPTER.replace("PACIFIC and LAURA tables", "PACIFIC and FLAURA tables").replace("2. LAURA source", "2. FLAURA source")
+        with self.assertRaisesRegex(ValueError, "LAURA"):
+            wiki.md_block_to_html(text)
+        # Case, spacing and hyphens are ignored.
+        wiki.md_block_to_html(self.ALGORITHM_CHAPTER.replace("{PACIFIC}", "{pacific}").replace("PACIFIC and", "PACI-FIC and"))
 
     def test_algorithm_rejects_unknown_citation_and_bad_indent(self) -> None:
         with self.assertRaisesRegex(ValueError, r"\[\^7\]"):
