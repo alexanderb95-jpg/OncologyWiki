@@ -567,15 +567,21 @@ def _algorithm_step_html(step: str, link_trials: bool) -> str:
 
 
 def render_algorithm(title: str, roots: list[dict], link_trials: bool = True, key_html: str | None = None) -> str:
-    def node_html(node: dict) -> str:
+    def node_html(node: dict, caption: str = "") -> str:
+        # A condition leading to a single step is drawn as a caption over that step.
+        if node["kind"] == "branch" and len(node["children"]) == 1:
+            return node_html(node["children"][0], md_inline(node["steps"][0]))
         boxes = "".join(
             f'<div class="algo-node algo-{node["kind"]}">{_algorithm_step_html(step, link_trials)}</div>'
             for step in node["steps"]
         )
+        chain = f'<div class="algo-chain">{boxes}</div>'
+        if caption:
+            chain = f'<div class="algo-captioned"><span class="algo-when">{caption}</span>{chain}</div>'
         children = ""
         if node["children"]:
             children = "<ul>" + "".join(node_html(child) for child in node["children"]) + "</ul>"
-        return f'<li><div class="algo-chain">{boxes}</div>{children}</li>'
+        return f"<li>{chain}{children}</li>"
 
     tree = "<ul>" + "".join(node_html(root) for root in roots) + "</ul>"
     return (
@@ -1277,7 +1283,7 @@ def render_lung_home(articles: list[Article]) -> str:
             body += render_algorithm(title, roots, link_trials=False, key_html=(
                 'Red labels name the supporting trial. Citations and reviewed evidence are in <a href="../'
                 + reference.href + '#treatment-selection-and-sequencing">' + html.escape(reference.title)
-                + '</a> and each setting chapter.'))
+                + '</a> and each setting chapter.')).replace('href="#ref-', 'href="../' + reference.href + '#ref-')
     body += ''.join(cards)
     body += '<p class="meta">Each chapter records its source-review scope and remaining evidence limits. Guideline-reference reconciliation is tracked in the coverage map.</p>'
     return wiki_shell('Lung cancer', body, depth=1, active=None, nav_html=build_nav(articles, None, 1), search_json=search_index_json(articles, 1))
@@ -1666,26 +1672,27 @@ body {
 .algorithm figcaption { font-family: var(--sans); font-weight: 650; font-size: 0.92rem; margin: 0 0 0.4rem; }
 .algo-scroll { overflow-x: auto; -webkit-overflow-scrolling: touch; padding-bottom: 0.3rem; }
 .algo-tree { display: inline-block; min-width: 100%; }
-.algo-tree ul { display: flex; justify-content: center; margin: 0; padding: 16px 0 0; position: relative; }
-.algo-tree > ul { padding-top: 0; }
-.algo-tree li { list-style: none; position: relative; padding: 16px 5px 0; text-align: center; display: flex; flex-direction: column; align-items: center; flex: 1 1 0; min-width: 8.5rem; }
-.algo-tree li::before, .algo-tree li::after { content: ""; position: absolute; top: 0; right: 50%; width: 50%; height: 16px; border-top: 2px solid #9aa4b2; }
-.algo-tree li::after { right: auto; left: 50%; border-left: 2px solid #9aa4b2; }
-.algo-tree li:only-child::before, .algo-tree li:only-child::after { display: none; }
-.algo-tree li:only-child { padding-top: 0; }
-.algo-tree li:first-child::before, .algo-tree li:last-child::after { border: 0 none; }
-.algo-tree li:last-child::before { border-right: 2px solid #9aa4b2; border-radius: 0 6px 0 0; }
-.algo-tree li:first-child::after { border-radius: 6px 0 0 0; }
-.algo-tree > ul > li::before, .algo-tree > ul > li::after { display: none; }
-.algo-tree > ul > li { padding-top: 0; }
-.algo-tree ul ul::before { content: ""; position: absolute; top: 0; left: 50%; height: 16px; border-left: 2px solid #9aa4b2; }
-.algo-chain { display: flex; flex-direction: column; align-items: center; }
-.algo-node { font-family: var(--sans); font-size: 0.78rem; line-height: 1.3; max-width: 13rem; padding: 0.35rem 0.55rem; border: 1.5px solid #4b5563; border-radius: 6px; background: #fff; }
-.algo-node + .algo-node { margin-top: 14px; position: relative; }
-.algo-node + .algo-node::before { content: ""; position: absolute; top: -15px; left: 50%; height: 13px; border-left: 2px solid #9aa4b2; }
-.algo-decision { border-color: #1e3a8a; background: #eef3ff; border-radius: 14px; font-weight: 650; }
-.algo-branch { border: 0; background: #eef0f3; border-radius: 999px; font-size: 0.74rem; color: #374151; }
+.algo-tree ul { display: flex; flex-direction: column; justify-content: center; margin: 0; padding: 0 0 0 16px; position: relative; }
+.algo-tree > ul { padding-left: 0; gap: 0.5rem; }
+.algo-tree li { list-style: none; display: flex; flex-direction: row; align-items: center; position: relative; padding: 3px 0 3px 16px; }
+.algo-tree > ul > li { padding-left: 0; }
+.algo-tree ul ul > li::before { content: ""; position: absolute; left: 0; top: 50%; width: 16px; border-top: 2px solid #9aa4b2; }
+.algo-tree ul ul > li::after { content: ""; position: absolute; left: 0; top: 0; bottom: 0; border-left: 2px solid #9aa4b2; }
+.algo-tree ul ul > li:first-child::after { top: 50%; }
+.algo-tree ul ul > li:last-child::after { bottom: 50%; }
+.algo-tree ul ul > li:only-child::after { display: none; }
+.algo-tree ul ul::before { content: ""; position: absolute; left: 0; top: 50%; width: 16px; border-top: 2px solid #9aa4b2; }
+.algo-chain { display: flex; flex-direction: row; align-items: center; flex: 0 0 auto; }
+.algo-node { font-family: var(--sans); font-size: 0.76rem; line-height: 1.28; width: max-content; max-width: 10.5rem; padding: 0.3rem 0.5rem; border: 1.5px solid #4b5563; border-radius: 6px; background: #fff; text-align: center; }
+.algo-node + .algo-node { margin-left: 18px; position: relative; }
+.algo-node + .algo-node::before { content: ""; position: absolute; left: -19px; top: 50%; width: 15px; border-top: 2px solid #9aa4b2; }
+.algo-node + .algo-node::after { content: ""; position: absolute; left: -7px; top: calc(50% - 4px); border: 4px solid transparent; border-left: 5px solid #9aa4b2; border-right: 0; }
+.algo-decision { border-color: #1e3a8a; background: #eef3ff; border-radius: 14px; font-weight: 650; max-width: 9rem; }
+.algo-branch { border: 0; background: #eef0f3; border-radius: 999px; font-size: 0.72rem; color: #374151; max-width: 8rem; }
+.algo-captioned { display: flex; flex-direction: column; align-items: flex-start; flex: 0 0 auto; }
+.algo-when { font-family: var(--sans); font-size: 0.7rem; color: #374151; background: #eef0f3; border-radius: 999px; padding: 0.1rem 0.5rem; margin: 0 0 0.2rem; max-width: 10.5rem; }
 .algo-label { display: block; }
+sup.cite + sup.cite::before { content: ","; }
 .algo-trial { display: block; margin-top: 0.2rem; color: #c81e1e; font-weight: 650; font-size: 0.74rem; }
 .algo-trial a { color: inherit; }
 .algo-key { font-family: var(--sans); font-size: 0.72rem; color: #6b7280; margin: 0.35rem 0 0; }

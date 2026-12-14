@@ -338,7 +338,7 @@ Status: current
         page = wiki.md_block_to_html(self.ALGORITHM_CHAPTER)
         self.assertIn('<figure class="algorithm"', page)
         self.assertIn('class="algo-node algo-decision"', page)
-        self.assertIn('class="algo-node algo-branch"', page)
+        self.assertIn('<span class="algo-when">No driver</span>', page)
         self.assertIn('<a href="#landmark-evidence">PACIFIC</a>', page)
         self.assertIn('href="#ref-2"', page)
         self.assertEqual(page.count('class="algo-node algo-action"'), 4)
