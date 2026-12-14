@@ -1,8 +1,8 @@
 {
   "topic": "EV+P duration and dosing in la/mUC",
   "smartphrase": ".evpdose",
-  "last_refresh": "2026-12-07",
-  "next_due": "2027-06-07",
+  "last_refresh": "2026-12-14",
+  "next_due": "2027-06-14",
   "calendar_event_id": "fqla3tcr22rk0mm25cm24ehb20",
   "calendar_event_summary": "Refresh EV+P mUC duration/dosing evidence (.evpdose)",
   "calendar_html": "https://www.google.com/calendar/event?eid=ZnFsYTN0Y3IyMnJrMG1tMjVjbTI0ZWhiMjBfMjAyNzAzMDEgYWxleGFuZGVyYjk1QG0",
@@ -17,7 +17,10 @@
     "42521985",
     "42727307",
     "42717277",
-    "42782889"
+    "42782889",
+    "42437411",
+    "43147390",
+    "43146554"
   ],
   "congress_ids": [
     "JCO.2026.44.16_suppl.4507",
@@ -25,5 +28,5 @@
     "JCO.2026.44.16_suppl.4565",
     "JCO.2026.44.7_suppl.696"
   ],
-  "notes": "No randomized 3-vs-6-cycle EV+P trial in mUC as of 2026-12-07. DISCUS (platinum then avelumab) is not an EV+P duration trial. New since 2026-09-01: PMID 40460988 (EV-302 2.5-y Ann Oncol), 42727307 (Flatiron rwToT), 42717277 (EV+P exposure-response), 42782889 (Alberta start-dose RWE)."
+  "notes": "No randomized 3-vs-6-cycle EV+P trial in mUC as of 2026-12-14. DISCUS (platinum then avelumab) is not an EV+P duration trial. IMPROEV (NCT07221942) is recruiting as a single-arm 6-cycle EV+P then pembrolizumab maintenance study. New since 2026-12-07: PMID 43147390 (Otani age/start-dose, Target Oncol); PMID 42437411 (GUARDIANS duration RWE, missed at prior snapshot); PMID 43146554 (Miyake initial RDI/dose omission, Int J Urol) is indexed but PubMed has no abstract and Wiley full text was not retrieved, so no numbers were carried. EV-302 3.5-year CR-conversion table remains congress-only (ASCO 2026 #4507)."
 }
