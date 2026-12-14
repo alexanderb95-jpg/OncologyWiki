@@ -1,0 +1,2941 @@
+{
+ "schema_version": 1,
+ "setting_id": "lung/nsclc/egfr",
+ "searched_at": "2026-12-13",
+ "cutoff": "2026-12-13",
+ "author_agent_id": null,
+ "author_execution_id": "claude-author-egfr-20261213",
+ "author_session_id": null,
+ "author_role": "clinical AUTHOR only (Claude subagent; no separate agent id exposed)",
+ "preferences_revision": "2026-12-13.1",
+ "preferences_sha256": "d35e3f021225b9e4c92eb49e3b6bb616de53e3855047b3f8a5d08efe983f2022",
+ "review_scope": "New author draft for advanced EGFR-mutant NSCLC built from current DailyMed labels, FDA notices and the withdrawn accelerated approval list, primary publications (abstracts or open full text as stated per source), sponsor release, trade press for zipalertinib status and current registries. Every number rechecked against saved source text before audit build. Revised after independent disease-specialist REQUEST CHANGES at 4b66055d (specialist then approved e5562921) and journal-editor REQUEST CHANGES at e5562921; each item verified against source before applying. | 2026-12-14 status-only pass (claude-author-lung-status-pass-20261214): header Status line replaced after independent approval; Changelog line added; no clinical content changed; review dates unchanged. | 2026-12-14 status correction pass (claude-author-lung-status-pass-20261214, second pass): Status line reworded to name separate AI review agents, the latest approval date and the open-finding state; review-status limitations items updated to the approved state, source-access items kept; first-pass Changelog bullet revised in place; no clinical content changed. | 2026-12-14 third pass (claude-author-lung-status-pass-20261214, after round-2 reviews): publication_status set to approved-ai-review with publication_status_note; no clinical content changed. | 2026-12-14 algorithm pass (EP-016): added a treatment-algorithm figure as the first item under Treatment selection and sequencing, restating the existing sequencing table and chapter text with the same citations; each node was checked against its table row, chapter text and cited source entries; no table row, source, number or label status changed; independent review pending. 2026-12-14 algorithm qualifier revision after independent specialist and editor review (CNS wording clarified; accelerated approval attached to sunvozertinib only).",
+ "review_response": [
+  {
+   "finding": "ed-01 (major) comparators in dotphrase",
+   "status": "applied",
+   "note": "PAPILLON and MARIPOSA-2 comparator carboplatin-pemetrexed per Rybrevant 14.2/14.3."
+  },
+  {
+   "finding": "ed-02 FLAURA2 dotphrase",
+   "status": "applied",
+   "note": "Tagrisso 14.4: 4 cycles then osimertinib plus pemetrexed maintenance; comparator osimertinib alone."
+  },
+  {
+   "finding": "ed-03 MARIPOSA second-line PFS",
+   "status": "applied",
+   "note": "Hayashi 2026 abstract verified: among participants who started first subsequent therapy; initiation of first subsequent therapy to investigator-assessed second progression or death; 8.4 vs 5.3 mo, HR 0.72, nominal p=0.02. 'Exploratory' is the author's label for a nominal post hoc comparison."
+  },
+  {
+   "finding": "ed-04 consolidate counseling bullets",
+   "status": "applied-modified",
+   "note": "Checked deleted bullets: all OS/PFS/grade>=3 numbers remain in Treatment selection and Landmark tables; MARIPOSA toxicity-pattern qualifier (skin, VTE, infusion) was unique and was kept in the new bullet with source 29."
+  },
+  {
+   "finding": "ed-05 ILD boundary",
+   "status": "applied",
+   "note": "Staging shortened; Eligibility keeps exact current registry wording for FLAURA2, MARIPOSA (updated to registry text) and PAPILLON."
+  },
+  {
+   "finding": "ed-06 platinum duration",
+   "status": "applied",
+   "note": "Tagrisso 14.4 investigator choice cisplatin or carboplatin x4; Rybrevant carboplatin up to 12 weeks."
+  },
+  {
+   "finding": "ed-07 FLAURA2 surveillance row",
+   "status": "applied",
+   "note": "No FLAURA2 assessment interval found in Tagrisso 14.4."
+  },
+  {
+   "finding": "ed-08 until progression",
+   "status": "applied-modified",
+   "note": "Label wording used: FLAURA2 until intolerance or investigator-judged loss of clinical benefit; AURA3 until intolerance, progression or loss of benefit; PAPILLON until progression or unacceptable toxicity."
+  },
+  {
+   "finding": "ed-09 FLAURA takeaway",
+   "status": "applied",
+   "note": "As proposed."
+  },
+  {
+   "finding": "ed-10 sunvozertinib follow-up",
+   "status": "applied",
+   "note": "Zegfrovy 2.3: withhold if ILD or ulcerative keratitis suspected; permanently discontinue if confirmed."
+  },
+  {
+   "finding": "ed-11 IV with chemotherapy schedule",
+   "status": "applied",
+   "note": "Rybrevant 2.3: weekly x4 weeks 1-4, q3w from week 7."
+  },
+  {
+   "finding": "specialist residual UNICORN",
+   "status": "applied",
+   "note": "Methods: osimertinib as first EGFR inhibitor."
+  },
+  {
+   "finding": "specialist residual IMpower150 attribution",
+   "status": "applied",
+   "note": "'as reported by the KEYNOTE-789 Discussion [^36]'."
+  },
+  {
+   "finding": "egfr-omit-pd1-then-osimertinib (major)",
+   "status": "applied-modified",
+   "note": "Schoenfeld 2019 Ann Oncol abstract (PMID 30847464) verified: 6/41 (15%), 5/21 (24%) within 3 months, 0/29 reverse sequence, 0/27 afatinib or erlotinib, median onset 20 days. Added to Workup (source 65) and dotphrase Decision. 'Single-center' not adopted: the abstract does not state center count and lists MSKCC and University of Michigan affiliations; labeled retrospective record review."
+  },
+  {
+   "finding": "MARIPOSA intracranial subset",
+   "status": "applied-modified",
+   "note": "Rybrevant IV 14.1 Table 19: 367/858 with baseline intracranial lesions by BICR (modified RECIST); label calls analyses pre-specified and does not state measurable or nonmeasurable, so wording says not restricted to measurable lesions. FLAURA and FLAURA2 kept as measurable."
+  },
+  {
+   "finding": "UNICORN",
+   "status": "applied",
+   "note": "Abstract verified: group A n=44 ORR 60%; G719X 47%; L861Q 80%; n=60 cohort included compound and de novo T790M; exon 20 insertions excluded."
+  },
+  {
+   "finding": "FLAURA2 ILD exclusion",
+   "status": "applied",
+   "note": "NCT04035486 current registry text verified; applied in Staging and Eligibility."
+  },
+  {
+   "finding": "Dotphrase VTE line",
+   "status": "applied",
+   "note": "Rybrevant 2.7 / Lazcluze label and PALOMA-3 (Faspro 6.1) verified."
+  },
+  {
+   "finding": "SC amivantamab with chemotherapy, switch, missed dose",
+   "status": "applied",
+   "note": "Faspro 2.3 Table 5, 2.1 switch text, 2.7 missed-dose windows verified."
+  },
+  {
+   "finding": "IV premedication",
+   "status": "applied",
+   "note": "Rybrevant IV 2.5 Table 5 verified, including restart after prolonged interruption."
+  },
+  {
+   "finding": "IMpower150 only 10 patients with prior osimertinib",
+   "status": "kept-with-location",
+   "note": "Stated in KEYNOTE-789 full text Discussion (PMC11608596, source 36); location added."
+  },
+  {
+   "finding": "Erlotinib label",
+   "status": "applied",
+   "note": "DailyMed setid a3b2d622-b4d5-4819-862b-f8fd3adcec6f v1 section 1.1 read; limitations of use added (source 66)."
+  },
+  {
+   "finding": "WU-KONG1B testing",
+   "status": "applied",
+   "note": "Zegfrovy 14: prospective local or central laboratory testing."
+  }
+ ],
+ "sources": [
+  {
+   "id": "s1",
+   "citation_number": 1,
+   "title": "NCI PDQ Non-Small Cell Lung Cancer Treatment, Health Professional Version (Latest Updates to This Summary 10/27/2026)",
+   "url": "https://www.cancer.gov/types/lung/hp/non-small-cell-lung-treatment-pdq",
+   "location": "Molecular features (EGFR frequency by smoking status); Stage Information (AJCC version 9; evaluation of brain metastasis); stage I to III targeted therapy pointers. Full text read 2026-12-13.",
+   "access": "full text read (public)",
+   "retrieved_at": "2026-12-13"
+  },
+  {
+   "id": "s2",
+   "citation_number": 2,
+   "title": "TAGRISSO (osimertinib) US prescribing information, DailyMed setid 5e81b4a7-b971-45e1-9c31-29cea8c87ce7, SPL version 37 published 25 Sep 2026 (effective 14 Sep 2026)",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=5e81b4a7-b971-45e1-9c31-29cea8c87ce7",
+   "location": "Sections 1, 2.1 to 2.5, 5.1 to 5.9, 6.1 (FLAURA, FLAURA2), 7, 8, 14.3 to 14.5. Retrieved 2026-12-13.",
+   "access": "label sections read as listed (public SPL XML)",
+   "retrieved_at": "2026-12-13",
+   "label_published_date": "SPL version 37 published 25 Sep 2026 (effective 14 Sep 2026)"
+  },
+  {
+   "id": "s3",
+   "citation_number": 3,
+   "title": "RYBREVANT (amivantamab-vmjw) IV US prescribing information, DailyMed setid 1466c070-9f97-4fa4-a955-6a6b59981fb8, SPL version 17 published 13 Jul 2026 (effective 11 Nov 2025)",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=1466c070-9f97-4fa4-a955-6a6b59981fb8",
+   "location": "Sections 1, 2.1 to 2.8, 5.1 to 5.6, 6.1, 8, 14.1 to 14.4. Retrieved 2026-12-13.",
+   "access": "label sections read as listed (public SPL XML)",
+   "retrieved_at": "2026-12-13",
+   "label_published_date": "SPL version 17 published 13 Jul 2026 (effective 11 Nov 2025)"
+  },
+  {
+   "id": "s4",
+   "citation_number": 4,
+   "title": "RYBREVANT FASPRO (amivantamab and hyaluronidase-lpuj) US prescribing information, DailyMed setid 9e58b045-e352-4f62-99bf-77fae1bebc69, SPL version 7 published 9 Nov 2026 (effective 5 Nov 2026)",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=9e58b045-e352-4f62-99bf-77fae1bebc69",
+   "location": "Sections 1, 2.1 to 2.7, 5.1 to 5.3, 6.1 (PALOMA-3), 12.3. Retrieved 2026-12-13.",
+   "access": "label sections read as listed (public SPL XML)",
+   "retrieved_at": "2026-12-13",
+   "label_published_date": "SPL version 7 published 9 Nov 2026 (effective 5 Nov 2026)"
+  },
+  {
+   "id": "s5",
+   "citation_number": 5,
+   "title": "LAZCLUZE (lazertinib) US prescribing information, DailyMed setid c417f9ee-2027-4ed5-92ad-3c19266de16c, SPL version 7 published 23 Nov 2026 (effective 18 Nov 2026)",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=c417f9ee-2027-4ed5-92ad-3c19266de16c",
+   "location": "Sections 1, 2.1 to 2.5, 5.1 to 5.6, 7, 8.2, 8.3, 8.6, 8.7. Retrieved 2026-12-13.",
+   "access": "label sections read as listed (public SPL XML)",
+   "retrieved_at": "2026-12-13",
+   "label_published_date": "SPL version 7 published 23 Nov 2026 (effective 18 Nov 2026)"
+  },
+  {
+   "id": "s6",
+   "citation_number": 6,
+   "title": "DATROWAY (datopotamab deruxtecan-dlnk) US prescribing information, DailyMed setid 2950227c-6230-4ca4-a135-46e44d9424a0, SPL version 18 published 3 Jun 2026 (effective 27 May 2026)",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=2950227c-6230-4ca4-a135-46e44d9424a0",
+   "location": "Sections 1.1, 2.1 to 2.5, 5.1 to 5.3, 6.1 (EGFR-mutated NSCLC), 14.1. Retrieved 2026-12-13.",
+   "access": "full label text read (public SPL XML)",
+   "retrieved_at": "2026-12-13",
+   "label_published_date": "SPL version 18 published 3 Jun 2026 (effective 27 May 2026)"
+  },
+  {
+   "id": "s7",
+   "citation_number": 7,
+   "title": "ZEGFROVY (sunvozertinib) US prescribing information, DailyMed setid 349fa84e-1fdb-4976-b1bb-689b80eac8ad, SPL version 1 published 23 Oct 2026 (effective 16 Sep 2026)",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=349fa84e-1fdb-4976-b1bb-689b80eac8ad",
+   "location": "Sections 1, 2.1 to 2.4, 5.1 to 5.5, 6.1, 7, 8.2, 8.3, 12.2, 14. Retrieved 2026-12-13.",
+   "access": "label sections read as listed (public SPL XML)",
+   "retrieved_at": "2026-12-13",
+   "label_published_date": "SPL version 1 published 23 Oct 2026 (effective 16 Sep 2026)"
+  },
+  {
+   "id": "s8",
+   "citation_number": 8,
+   "title": "GILOTRIF (afatinib) US prescribing information, DailyMed setid fd638e5e-8032-e7ca-0179-95e96ab5d387, SPL version 20 published 19 Nov 2025 (effective 13 Nov 2025)",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=fd638e5e-8032-e7ca-0179-95e96ab5d387",
+   "location": "Sections 1, 2.1, 2.2, 14.1 (uncommon mutation pooled analysis, Table 6). Retrieved 2026-12-13.",
+   "access": "label sections read as listed (public SPL XML)",
+   "retrieved_at": "2026-12-13",
+   "label_published_date": "SPL version 20 published 19 Nov 2025 (effective 13 Nov 2025)"
+  },
+  {
+   "id": "s9",
+   "citation_number": 9,
+   "title": "IRESSA (gefitinib) US prescribing information, DailyMed setid 827d60e8-7e07-41b7-c28b-49ef1c4a5a41, SPL version 19, effective 28 Feb 2023",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=827d60e8-7e07-41b7-c28b-49ef1c4a5a41",
+   "location": "Section 1 only. Retrieved 2026-12-13.",
+   "access": "label section 1 read (public SPL XML)",
+   "retrieved_at": "2026-12-13",
+   "label_published_date": "SPL version 19, effective 28 Feb 2023"
+  },
+  {
+   "id": "s10",
+   "citation_number": 10,
+   "title": "VIZIMPRO (dacomitinib) US prescribing information, DailyMed setid 4ab27d2f-e385-4e9c-b324-fa69c10b855a, SPL version 9, effective 23 Jun 2026",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=4ab27d2f-e385-4e9c-b324-fa69c10b855a",
+   "location": "Section 1 only. Retrieved 2026-12-13.",
+   "access": "label section 1 read (public SPL XML)",
+   "retrieved_at": "2026-12-13",
+   "label_published_date": "SPL version 9, effective 23 Jun 2026"
+  },
+  {
+   "id": "s11",
+   "citation_number": 11,
+   "title": "CYRAMZA (ramucirumab) US prescribing information, DailyMed setid c6080942-dee6-423e-b688-1272c2ae90d4, SPL version 48, effective 9 Jun 2026",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=c6080942-dee6-423e-b688-1272c2ae90d4",
+   "location": "Section 1 (EGFR indication with erlotinib) and 14 (RELAY PFS). Retrieved 2026-12-13.",
+   "access": "label sections read as listed (public SPL XML)",
+   "retrieved_at": "2026-12-13",
+   "label_published_date": "SPL version 48, effective 9 Jun 2026"
+  },
+  {
+   "id": "s12",
+   "citation_number": 12,
+   "title": "FDA. Withdrawn cancer accelerated approvals (content current as of 10/05/2026)",
+   "url": "https://www.fda.gov/drugs/cancer-approvals/withdrawn-cancer-accelerated-approvals",
+   "location": "Exkivity (mobocertinib) row and footnote defining withdrawal date. Retrieved 2026-12-13.",
+   "access": "page read (public)",
+   "retrieved_at": "2026-12-13"
+  },
+  {
+   "id": "s13",
+   "citation_number": 13,
+   "title": "FDA grants accelerated approval to datopotamab deruxtecan-dlnk for EGFR-mutated non-small cell lung cancer. FDA notice, 23 June 2025",
+   "url": "https://www.fda.gov/drugs/cancer-approvals/fda-grants-accelerated-approval-datopotamab-deruxtecan-dlnk-egfr-mutated-non-small-cell-lung-cancer",
+   "location": "Full notice. Retrieved 2026-12-13.",
+   "access": "full text read (public)",
+   "retrieved_at": "2026-12-13"
+  },
+  {
+   "id": "s14",
+   "citation_number": 14,
+   "title": "FDA grants accelerated approval to sunvozertinib for metastatic NSCLC with EGFR exon 20 insertion mutations. FDA notice, 2 July 2025",
+   "url": "https://www.fda.gov/drugs/cancer-approvals/fda-grants-accelerated-approval-sunvozertinib-metastatic-non-small-cell-lung-cancer-egfr-exon-20",
+   "location": "Full notice including companion diagnostic. Retrieved 2026-12-13.",
+   "access": "full text read (public)",
+   "retrieved_at": "2026-12-13"
+  },
+  {
+   "id": "s15",
+   "citation_number": 15,
+   "title": "FDA approves amivantamab and hyaluronidase-lpuj for subcutaneous injection. FDA notice, 17 December 2025",
+   "url": "https://www.fda.gov/drugs/cancer-approvals/fda-approves-amivantamab-and-hyaluronidase-lpuj-subcutaneous-injection",
+   "location": "Full notice. Retrieved 2026-12-13.",
+   "access": "full text read (public)",
+   "retrieved_at": "2026-12-13"
+  },
+  {
+   "id": "s16",
+   "citation_number": 16,
+   "title": "FDA approves lazertinib with amivantamab-vmjw for non-small lung cancer. FDA notice, 19 August 2024",
+   "url": "https://www.fda.gov/drugs/cancer-approvals/fda-approves-lazertinib-amivantamab-vmjw-non-small-lung-cancer",
+   "location": "Full notice. Retrieved 2026-12-13.",
+   "access": "full text read (public)",
+   "retrieved_at": "2026-12-13"
+  },
+  {
+   "id": "s17",
+   "citation_number": 17,
+   "title": "FDA approves amivantamab-vmjw with carboplatin and pemetrexed for NSCLC with EGFR exon 19 deletions or L858R mutations. FDA notice, 19 September 2024",
+   "url": "https://www.fda.gov/drugs/cancer-approvals/fda-approves-amivantamab-vmjw-carboplatin-and-pemetrexed-non-small-cell-lung-cancer-egfr-exon-19",
+   "location": "Full notice. Retrieved 2026-12-13.",
+   "access": "full text read (public)",
+   "retrieved_at": "2026-12-13"
+  },
+  {
+   "id": "s18",
+   "citation_number": 18,
+   "title": "FDA approves osimertinib with chemotherapy for EGFR-mutated non-small cell lung cancer. FDA notice, 16 February 2024",
+   "url": "https://www.fda.gov/drugs/cancer-approvals/fda-approves-osimertinib-chemotherapy-egfr-mutated-non-small-cell-lung-cancer",
+   "location": "Full notice. Retrieved 2026-12-13.",
+   "access": "full text read (public)",
+   "retrieved_at": "2026-12-13"
+  },
+  {
+   "id": "s19",
+   "citation_number": 19,
+   "title": "FDA. Oncology (Cancer)/Hematologic Malignancies Approval Notifications",
+   "url": "https://www.fda.gov/drugs/cancer-approvals/oncology-cancerhematologic-malignancies-approval-notifications",
+   "location": ", list page searched for lung and EGFR agents; plus DailyMed SPL name searches for zipalertinib, savolitinib, patritumab, ivonescimab, sacituzumab tirumotecan and mobocertinib (zero results each). Retrieved 2026-12-13.",
+   "access": "page read (public)",
+   "retrieved_at": "2026-12-13"
+  },
+  {
+   "id": "s20",
+   "citation_number": 20,
+   "title": "Daiichi Sankyo and Merck. Patritumab deruxtecan BLA for previously treated EGFR-mutated NSCLC voluntarily withdrawn. Press release, 29 May 2025",
+   "url": "https://www.merck.com/news/patritumab-deruxtecan-biologics-license-application-for-patients-with-previously-treated-locally-advanced-or-metastatic-egfr-mutated-non-small-cell-lung-cancer-voluntarily-withdrawn/",
+   "location": "Full release (sponsor source, not peer reviewed). Retrieved 2026-12-13.",
+   "access": "full text read (public)",
+   "retrieved_at": "2026-12-13"
+  },
+  {
+   "id": "s21",
+   "citation_number": 21,
+   "title": "OncLive. FDA accepts NDA for zipalertinib in locally advanced or metastatic EGFR exon 20 NSCLC. 28 April 2026",
+   "url": "https://www.onclive.com/view/fda-accepts-nda-for-zipalertinib-in-locally-advanced-or-metastatic-egfr-exon-20-nsclc",
+   "location": "Trade press, secondary; regulatory status only; article read. Sponsor release on Business Wire returned HTTP 403 and the Taiho page did not download. The 13 November 2026 frontline NDA item (https://www.onclive.com/view/nda-submission-completed-for-zipalertinib-plus-chemotherapy-in-frontline-egfr-exon-20-insertion) was seen only as a search-result summary. Retrieved 2026-12-13.",
+   "access": "secondary trade press (article read); regulatory status only",
+   "retrieved_at": "2026-12-13"
+  },
+  {
+   "id": "s22",
+   "citation_number": 22,
+   "title": "Soria JC, et al. Osimertinib in untreated EGFR-mutated advanced non-small-cell lung cancer. N Engl J Med 2018;378:113-125. PMID 29151359",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/29151359/",
+   "location": "Abstract only. Retrieved 2026-12-13.",
+   "access": "abstract only (PubMed)",
+   "retrieved_at": "2026-12-13"
+  },
+  {
+   "id": "s23",
+   "citation_number": 23,
+   "title": "Ramalingam SS, et al. Overall survival with osimertinib in untreated, EGFR-mutated advanced NSCLC. N Engl J Med 2020;382:41-50. PMID 31751012",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/31751012/",
+   "location": "Abstract only. Retrieved 2026-12-13.",
+   "access": "abstract only (PubMed)",
+   "retrieved_at": "2026-12-13"
+  },
+  {
+   "id": "s24",
+   "citation_number": 24,
+   "title": "Reungwetwattana T, et al. CNS response to osimertinib versus standard EGFR-TKIs in untreated EGFR-mutated advanced NSCLC. J Clin Oncol 2018 (online ahead of print, JCO2018783118). PMID 30153097",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/30153097/",
+   "location": "Abstract only. Retrieved 2026-12-13.",
+   "access": "abstract only (PubMed)",
+   "retrieved_at": "2026-12-13"
+  },
+  {
+   "id": "s25",
+   "citation_number": 25,
+   "title": "Planchard D, et al. Osimertinib with or without chemotherapy in EGFR-mutated advanced NSCLC. N Engl J Med 2023;389:1935-1948. PMID 37937763",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/37937763/",
+   "location": "Abstract only. Retrieved 2026-12-13.",
+   "access": "abstract only (PubMed)",
+   "retrieved_at": "2026-12-13"
+  },
+  {
+   "id": "s26",
+   "citation_number": 26,
+   "title": "Jänne PA, et al. Survival with osimertinib plus chemotherapy in EGFR-mutated advanced NSCLC. N Engl J Med 2026;394:27-38. PMID 41104938",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41104938/",
+   "location": "Abstract only. Retrieved 2026-12-13.",
+   "access": "abstract only (PubMed)",
+   "retrieved_at": "2026-12-13"
+  },
+  {
+   "id": "s27",
+   "citation_number": 27,
+   "title": "Planchard D, et al. Long-term safety of first-line osimertinib plus platinum-pemetrexed in EGFR-mutated advanced NSCLC: FLAURA2. Lung Cancer 2026;222:109588. PMID 42728193",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42728193/",
+   "location": "Abstract only. Retrieved 2026-12-13.",
+   "access": "abstract only (PubMed)",
+   "retrieved_at": "2026-12-13"
+  },
+  {
+   "id": "s28",
+   "citation_number": 28,
+   "title": "Cho BC, et al. Amivantamab plus lazertinib in previously untreated EGFR-mutated advanced NSCLC. N Engl J Med 2024;391:1486-1498. PMID 38924756",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/38924756/",
+   "location": "Abstract only. Retrieved 2026-12-13.",
+   "access": "abstract only (PubMed)",
+   "retrieved_at": "2026-12-13"
+  },
+  {
+   "id": "s29",
+   "citation_number": 29,
+   "title": "Yang JC, et al. Overall survival with amivantamab-lazertinib in EGFR-mutated advanced NSCLC. N Engl J Med 2025;393:1681-1693. PMID 40923797",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/40923797/",
+   "location": "Abstract only. Retrieved 2026-12-13.",
+   "access": "abstract only (PubMed)",
+   "retrieved_at": "2026-12-13"
+  },
+  {
+   "id": "s30",
+   "citation_number": 30,
+   "title": "Cho BC, et al. Enhanced versus standard dermatologic management with amivantamab-lazertinib in EGFR-mutated advanced NSCLC: the COCOON global randomized controlled trial. J Thorac Oncol 2025;20:1517-1530. PMID 40923969",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/40923969/",
+   "location": "Abstract only; registry NCT06120140 status read. Retrieved 2026-12-13.",
+   "access": "abstract only (PubMed)",
+   "retrieved_at": "2026-12-13"
+  },
+  {
+   "id": "s31",
+   "citation_number": 31,
+   "title": "Leighl NB, et al. Subcutaneous versus intravenous amivantamab, both in combination with lazertinib, in refractory EGFR-mutated NSCLC: PALOMA-3. J Clin Oncol 2024;42:3593-3605. PMC11469630",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11469630/",
+   "location": "Open-access full text: Abstract, Results. Retrieved 2026-12-13.",
+   "access": "full text read (public)",
+   "retrieved_at": "2026-12-13"
+  },
+  {
+   "id": "s32",
+   "citation_number": 32,
+   "title": "Passaro A, et al. Amivantamab plus chemotherapy with and without lazertinib in EGFR-mutant advanced NSCLC after progression on osimertinib: MARIPOSA-2. Ann Oncol 2024;35:77-90. PMID 37879444",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/37879444/",
+   "location": "Abstract only. Retrieved 2026-12-13.",
+   "access": "abstract only (PubMed)",
+   "retrieved_at": "2026-12-13"
+  },
+  {
+   "id": "s33",
+   "citation_number": 33,
+   "title": "Zhou C, et al. Amivantamab plus chemotherapy in NSCLC with EGFR exon 20 insertions. N Engl J Med 2023;389:2039-2051. PMID 37870976",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/37870976/",
+   "location": "Abstract only. Retrieved 2026-12-13.",
+   "access": "abstract only (PubMed)",
+   "retrieved_at": "2026-12-13"
+  },
+  {
+   "id": "s34",
+   "citation_number": 34,
+   "title": "Yang JC, et al. Phase II dose-randomized study of sunvozertinib in platinum-pretreated NSCLC with EGFR exon 20 insertion mutations (WU-KONG1B). J Clin Oncol 2025;43:3198-3208. PMID 40923280",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/40923280/",
+   "location": "Abstract only. Retrieved 2026-12-13.",
+   "access": "abstract only (PubMed)",
+   "retrieved_at": "2026-12-13"
+  },
+  {
+   "id": "s35",
+   "citation_number": 35,
+   "title": "Mok TS, et al. Osimertinib or platinum-pemetrexed in EGFR T790M-positive lung cancer. N Engl J Med 2017;376:629-640. PMID 27959700",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/27959700/",
+   "location": "Abstract only. Retrieved 2026-12-13.",
+   "access": "abstract only (PubMed)",
+   "retrieved_at": "2026-12-13"
+  },
+  {
+   "id": "s36",
+   "citation_number": 36,
+   "title": "Yang JC, et al. Phase III KEYNOTE-789 study of pemetrexed and platinum with or without pembrolizumab for TKI-resistant, EGFR-mutant, metastatic nonsquamous NSCLC. J Clin Oncol 2024;42:4029-4039. PMC11608596",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11608596/",
+   "location": "Open-access full text: Methods, Results, Table 1, Discussion. Retrieved 2026-12-13.",
+   "access": "full text read (public)",
+   "retrieved_at": "2026-12-13"
+  },
+  {
+   "id": "s37",
+   "citation_number": 37,
+   "title": "Mok T, et al. Nivolumab plus chemotherapy in EGFR-mutated metastatic NSCLC after progression on EGFR TKIs: CheckMate 722. J Clin Oncol 2024;42:1252-1264. PMC11095864",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11095864/",
+   "location": "Open-access full text: Abstract, Methods, Discussion. Retrieved 2026-12-13.",
+   "access": "full text read (public)",
+   "retrieved_at": "2026-12-13"
+  },
+  {
+   "id": "s38",
+   "citation_number": 38,
+   "title": "Reck M, et al. Atezolizumab plus bevacizumab and chemotherapy in NSCLC (IMpower150): key subgroup analyses of patients with EGFR mutations or baseline liver metastases. Lancet Respir Med 2019;7:387-401. PMID 30922878",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/30922878/",
+   "location": "Abstract only. Retrieved 2026-12-13.",
+   "access": "abstract only (PubMed)",
+   "retrieved_at": "2026-12-13"
+  },
+  {
+   "id": "s39",
+   "citation_number": 39,
+   "title": "Nogami N, et al. IMpower150 final exploratory analyses in key NSCLC subgroups with EGFR mutations or metastases in the liver or brain. J Thorac Oncol 2022;17:309-323. PMID 34626838",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/34626838/",
+   "location": "Abstract only. Retrieved 2026-12-13.",
+   "access": "abstract only (PubMed)",
+   "retrieved_at": "2026-12-13"
+  },
+  {
+   "id": "s40",
+   "citation_number": 40,
+   "title": "Ahn MJ, et al. A pooled analysis of datopotamab deruxtecan in patients with EGFR-mutated NSCLC. J Thorac Oncol 2025;20:1669-1682. PMID 40516821",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/40516821/",
+   "location": "Abstract only. Retrieved 2026-12-13.",
+   "access": "abstract only (PubMed)",
+   "retrieved_at": "2026-12-13"
+  },
+  {
+   "id": "s41",
+   "citation_number": 41,
+   "title": "Yu HA, et al. HERTHENA-Lung01, a phase II trial of patritumab deruxtecan in EGFR-mutated NSCLC after EGFR TKI and platinum chemotherapy. J Clin Oncol 2023;41:5363-5375. PMID 37689979",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/37689979/",
+   "location": "Abstract only. Retrieved 2026-12-13.",
+   "access": "abstract only (PubMed)",
+   "retrieved_at": "2026-12-13"
+  },
+  {
+   "id": "s42",
+   "citation_number": 42,
+   "title": "de Marinis F, et al. Savolitinib plus osimertinib in EGFR-mutated advanced NSCLC with MET overexpression and/or amplification after osimertinib: SAVANNAH. Ann Oncol 2025;36:920-933. PMID 40461383",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/40461383/",
+   "location": "Abstract only. Retrieved 2026-12-13.",
+   "access": "abstract only (PubMed)",
+   "retrieved_at": "2026-12-13"
+  },
+  {
+   "id": "s43",
+   "citation_number": 43,
+   "title": "Fang W, et al. Sacituzumab tirumotecan in EGFR-TKI-resistant, EGFR-mutated advanced NSCLC. N Engl J Med 2026;394:13-26. PMID 41124220",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41124220/",
+   "location": "Abstract only. Retrieved 2026-12-13.",
+   "access": "abstract only (PubMed)",
+   "retrieved_at": "2026-12-13"
+  },
+  {
+   "id": "s44",
+   "citation_number": 44,
+   "title": "Le X, et al. Ivonescimab plus chemotherapy versus placebo plus chemotherapy in advanced EGFR-mutated NSCLC after EGFR TKI (HARMONi). Lancet Oncol 2026;27:1094-1109. PMID 42636833",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42636833/",
+   "location": "Abstract only. Retrieved 2026-12-13.",
+   "access": "abstract only (PubMed)",
+   "retrieved_at": "2026-12-13"
+  },
+  {
+   "id": "s45",
+   "citation_number": 45,
+   "title": "HARMONi-A Study Investigators. Bispecific antibody ivonescimab added to chemotherapy in EGFR-variant NSCLC: the HARMONi-A randomized clinical trial. JAMA 2026;336:306-314. PMID 42307937",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42307937/",
+   "location": "Abstract only (PMC record returned front matter only). Retrieved 2026-12-13.",
+   "access": "abstract only (PubMed)",
+   "retrieved_at": "2026-12-13"
+  },
+  {
+   "id": "s46",
+   "citation_number": 46,
+   "title": "Chmielecki J, et al. Candidate mechanisms of acquired resistance to first-line osimertinib in EGFR-mutated advanced NSCLC. Nat Commun 2023;14:1070. PMC9971254",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9971254/",
+   "location": "Open-access full text. Retrieved 2026-12-13.",
+   "access": "full text read (public)",
+   "retrieved_at": "2026-12-13"
+  },
+  {
+   "id": "s47",
+   "citation_number": 47,
+   "title": "Hayashi H, et al. Long-term impact of first-line amivantamab plus lazertinib versus osimertinib on mechanisms of acquired resistance in MARIPOSA. J Thorac Oncol 2026;21:103894. PMID 42061572",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42061572/",
+   "location": "Abstract only. Retrieved 2026-12-13.",
+   "access": "abstract only (PubMed)",
+   "retrieved_at": "2026-12-13"
+  },
+  {
+   "id": "s48",
+   "citation_number": 48,
+   "title": "Marcoux N, et al. EGFR-mutant adenocarcinomas that transform to small-cell lung cancer and other neuroendocrine carcinomas: clinical outcomes. J Clin Oncol 2019;37:278-285. PMID 30550363",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/30550363/",
+   "location": "Abstract only (PMC body not returned). Retrieved 2026-12-13.",
+   "access": "abstract only (PubMed)",
+   "retrieved_at": "2026-12-13"
+  },
+  {
+   "id": "s49",
+   "citation_number": 49,
+   "title": "Yang JCH, et al. Osimertinib in patients with EGFR mutation-positive NSCLC and leptomeningeal metastases: the BLOOM study. J Clin Oncol 2020;38:538-547. PMC7030895",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7030895/",
+   "location": "Open-access full text: Abstract, Results, Discussion. Retrieved 2026-12-13.",
+   "access": "full text read (public)",
+   "retrieved_at": "2026-12-13"
+  },
+  {
+   "id": "s50",
+   "citation_number": 50,
+   "title": "Yang JC, et al. Clinical activity of afatinib in advanced NSCLC harbouring uncommon EGFR mutations: combined post-hoc analysis of LUX-Lung 2, 3 and 6. Lancet Oncol 2015;16:830-838. PMID 26051236",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/26051236/",
+   "location": "Abstract only. Retrieved 2026-12-13.",
+   "access": "abstract only (PubMed)",
+   "retrieved_at": "2026-12-13"
+  },
+  {
+   "id": "s51",
+   "citation_number": 51,
+   "title": "Cho JH, et al. Osimertinib for NSCLC harboring uncommon EGFR mutations: KCSG-LU15-09. J Clin Oncol 2020;38:488-495. PMID 31825714",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/31825714/",
+   "location": "Abstract only (PMC body not returned). Retrieved 2026-12-13.",
+   "access": "abstract only (PubMed)",
+   "retrieved_at": "2026-12-13"
+  },
+  {
+   "id": "s52",
+   "citation_number": 52,
+   "title": "Bar J, et al. Uncommon EGFR mutations: international case series on efficacy of osimertinib in first line (UNICORN). J Thorac Oncol 2023;18:169-180. PMID 36307041",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/36307041/",
+   "location": "Abstract only. Retrieved 2026-12-13.",
+   "access": "abstract only (PubMed)",
+   "retrieved_at": "2026-12-13"
+  },
+  {
+   "id": "s53",
+   "citation_number": 53,
+   "title": "Lindeman NI, et al. Updated molecular testing guideline for the selection of lung cancer patients for treatment with targeted TKIs: CAP/IASLC/AMP. J Mol Diagn 2018;20:129-159. PMID 29398453",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/29398453/",
+   "location": "Abstract only. Retrieved 2026-12-13.",
+   "access": "abstract only (PubMed)",
+   "retrieved_at": "2026-12-13"
+  },
+  {
+   "id": "s54",
+   "citation_number": 54,
+   "title": "Rolfo C, et al. Liquid biopsy for advanced NSCLC: a consensus statement from the IASLC. J Thorac Oncol 2021;16:1647-1662. PMID 34246791",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/34246791/",
+   "location": "Abstract only. Retrieved 2026-12-13.",
+   "access": "abstract only (PubMed)",
+   "retrieved_at": "2026-12-13"
+  },
+  {
+   "id": "s55",
+   "citation_number": 55,
+   "title": "ClinicalTrials.gov NCT04487080 (MARIPOSA), current record, last update posted 4 Nov 2026",
+   "url": "https://clinicaltrials.gov/study/NCT04487080",
+   "location": "Status, eligibility. Current registry eligibility, not historical. Retrieved 2026-12-13.",
+   "access": "registry record read (current version, public API JSON)",
+   "retrieved_at": "2026-12-13"
+  },
+  {
+   "id": "s56",
+   "citation_number": 56,
+   "title": "ClinicalTrials.gov NCT04035486 (FLAURA2), current record, last update posted 3 Dec 2026",
+   "url": "https://clinicaltrials.gov/study/NCT04035486",
+   "location": "Status, eligibility. Retrieved 2026-12-13.",
+   "access": "registry record read (current version, public API JSON)",
+   "retrieved_at": "2026-12-13"
+  },
+  {
+   "id": "s57",
+   "citation_number": 57,
+   "title": "ClinicalTrials.gov NCT04988295 (MARIPOSA-2), current record, last update posted 4 Nov 2026",
+   "url": "https://clinicaltrials.gov/study/NCT04988295",
+   "location": "Status, eligibility. Retrieved 2026-12-13.",
+   "access": "registry record read (current version, public API JSON)",
+   "retrieved_at": "2026-12-13"
+  },
+  {
+   "id": "s58",
+   "citation_number": 58,
+   "title": "ClinicalTrials.gov NCT04538664 (PAPILLON), current record, last update posted 3 Nov 2026",
+   "url": "https://clinicaltrials.gov/study/NCT04538664",
+   "location": "Status, eligibility. Retrieved 2026-12-13.",
+   "access": "registry record read (current version, public API JSON)",
+   "retrieved_at": "2026-12-13"
+  },
+  {
+   "id": "s59",
+   "citation_number": 59,
+   "title": "ClinicalTrials.gov NCT05261399 (SAFFRON), last update posted 3 Dec 2026",
+   "url": "https://clinicaltrials.gov/study/NCT05261399",
+   "location": "Status, primary outcome. Retrieved 2026-12-13.",
+   "access": "registry record read (current version, public API JSON)",
+   "retrieved_at": "2026-12-13"
+  },
+  {
+   "id": "s60",
+   "citation_number": 60,
+   "title": "ClinicalTrials.gov NCT06417814 (TROPION-Lung15), last update posted 15 Oct 2026",
+   "url": "https://clinicaltrials.gov/study/NCT06417814",
+   "location": "Status, arms, primary outcome. Retrieved 2026-12-13.",
+   "access": "registry record read (current version, public API JSON)",
+   "retrieved_at": "2026-12-13"
+  },
+  {
+   "id": "s61",
+   "citation_number": 61,
+   "title": "ClinicalTrials.gov NCT06350097 (TROPION-Lung14), last update posted 26 Aug 2026",
+   "url": "https://clinicaltrials.gov/study/NCT06350097",
+   "location": "Status, primary outcome. Retrieved 2026-12-13.",
+   "access": "registry record read (current version, public API JSON)",
+   "retrieved_at": "2026-12-13"
+  },
+  {
+   "id": "s62",
+   "citation_number": 62,
+   "title": "ClinicalTrials.gov NCT05973773 (REZILIENT3), last update posted 3 Nov 2026",
+   "url": "https://clinicaltrials.gov/study/NCT05973773",
+   "location": "Status, primary outcomes. Retrieved 2026-12-13.",
+   "access": "registry record read (current version, public API JSON)",
+   "retrieved_at": "2026-12-13"
+  },
+  {
+   "id": "s63",
+   "citation_number": 63,
+   "title": "ClinicalTrials.gov NCT05338970 (HERTHENA-Lung02), last update posted 27 Aug 2026",
+   "url": "https://clinicaltrials.gov/study/NCT05338970",
+   "location": "Status, arms, primary outcome. Retrieved 2026-12-13.",
+   "access": "registry record read (current version, public API JSON)",
+   "retrieved_at": "2026-12-13"
+  },
+  {
+   "id": "s64",
+   "citation_number": 64,
+   "title": "ClinicalTrials.gov NCT02296125 (FLAURA), current record, last update posted 21 Apr 2026",
+   "url": "https://clinicaltrials.gov/study/NCT02296125",
+   "location": "Status, eligibility. Current registry eligibility, not historical. Retrieved 2026-12-13.",
+   "access": "registry record read (current version, public API JSON)",
+   "retrieved_at": "2026-12-13"
+  },
+  {
+   "id": "s65",
+   "citation_number": 65,
+   "title": "Schoenfeld AJ, et al. Severe immune-related adverse events are common with sequential PD-(L)1 blockade and osimertinib. Ann Oncol 2019;30:839-844. PMID 30847464",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/30847464/",
+   "location": "Abstract only. Retrieved 2026-12-13.",
+   "access": "abstract only (PubMed)",
+   "retrieved_at": "2026-12-13"
+  },
+  {
+   "id": "s66",
+   "citation_number": 66,
+   "title": "Erlotinib tablets (Camber Pharmaceuticals) US prescribing information, DailyMed setid a3b2d622-b4d5-4819-862b-f8fd3adcec6f, SPL version 1, effective 26 Jun 2024",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=a3b2d622-b4d5-4819-862b-f8fd3adcec6f",
+   "location": "Section 1.1 including limitations of use. Retrieved 2026-12-13.",
+   "access": "full label text read (public SPL XML)",
+   "retrieved_at": "2026-12-13",
+   "label_published_date": "SPL version 1, effective 26 Jun 2024"
+  }
+ ],
+ "claims": [
+  {
+   "id": "evidence-line-11",
+   "file": "evidence.md",
+   "section": "Disease-state definition",
+   "source_line": 11,
+   "text": "- Scope: locally advanced NSCLC not amenable to curative-intent therapy, or metastatic or recurrent NSCLC, with an activating EGFR mutation, from first systemic therapy through resistance. FLAURA2 enrolled clinical stage IIIB to IVB or recurrent disease not amenable to curative surgery or radiotherapy; MARIPOSA required disease not amenable to curative therapy including resection or chemoradiation. [^55][^56]",
+   "source_ids": [
+    "s55",
+    "s56"
+   ],
+   "location": "[55] Status, eligibility. Current registry eligibility, not historical. Retrieved 2026-12-13.; [56] Status, eligibility. Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-12",
+   "file": "evidence.md",
+   "section": "Disease-state definition",
+   "source_line": 12,
+   "text": "- Out of scope, pointer only: adjuvant osimertinib after resection (ADAURA) belongs to the early-stage and resectable chapters; osimertinib after chemoradiation for unresectable stage III (LAURA) belongs to the unresectable stage III chapter. [^1][^2]",
+   "source_ids": [
+    "s1",
+    "s2"
+   ],
+   "location": "[1] Molecular features (EGFR frequency by smoking status); Stage Information (AJCC version 9; evaluation of brain metastasis); stage I to III targeted therapy point; [2] Sections 1, 2.1 to 2.5, 5.1 to 5.9, 6.1 (FLAURA, FLAURA2), 7, 8, 14.3 to 14.5. Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-13",
+   "file": "evidence.md",
+   "section": "Disease-state definition",
+   "source_line": 13,
+   "text": "- Record separately for every patient: variant class (exon 19 deletion, L858R, uncommon point mutation, compound mutation, exon 20 insertion), histology, CNS status, each prior EGFR inhibitor and chemotherapy with dates and best response, and whether each stopped for progression or intolerance. MARIPOSA-2 required progression on osimertinib as the most recent line; KEYNOTE-789 and CheckMate 722 enrolled mixed first-generation and osimertinib exposure. [^36][^37][^57]",
+   "source_ids": [
+    "s36",
+    "s37",
+    "s57"
+   ],
+   "location": "[36] Open-access full text: Methods, Results, Table 1, Discussion. Retrieved 2026-12-13.; [37] Open-access full text: Abstract, Methods, Discussion. Retrieved 2026-12-13.; [57] Status, eligibility. Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-14",
+   "file": "evidence.md",
+   "section": "Disease-state definition",
+   "source_line": 14,
+   "text": "- Label wording differs by setting: osimertinib monotherapy is labeled for metastatic disease, osimertinib with chemotherapy and amivantamab with lazertinib for locally advanced or metastatic disease, and the T790M indication for metastatic disease after an EGFR TKI. [^2][^3][^5]",
+   "source_ids": [
+    "s2",
+    "s3",
+    "s5"
+   ],
+   "location": "[2] Sections 1, 2.1 to 2.5, 5.1 to 5.9, 6.1 (FLAURA, FLAURA2), 7, 8, 14.3 to 14.5. Retrieved 2026-12-13.; [3] Sections 1, 2.1 to 2.8, 5.1 to 5.6, 6.1, 8, 14.1 to 14.4. Retrieved 2026-12-13.; [5] Sections 1, 2.1 to 2.5, 5.1 to 5.6, 7, 8.2, 8.3, 8.6, 8.7. Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-18",
+   "file": "evidence.md",
+   "section": "Diagnosis",
+   "source_line": 18,
+   "text": "- EGFR exon 19 deletions or L858R were found in 52% of never-smoker, 15% of former-smoker and 6% of current-smoker lung adenocarcinomas in a 2,142-specimen series, so smoking history should not gate testing. [^1]",
+   "source_ids": [
+    "s1"
+   ],
+   "location": "[1] Molecular features (EGFR frequency by smoking status); Stage Information (AJCC version 9; evaluation of brain metastasis); stage I to III targeted therapy point",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-19",
+   "file": "evidence.md",
+   "section": "Diagnosis",
+   "source_line": 19,
+   "text": "- Variant class drives the drug: the osimertinib, amivantamab-lazertinib, dacomitinib and gefitinib first-line indications cover exon 19 deletion or L858R only. Afatinib is labeled for non-resistant EGFR mutations, which includes S768I, L861Q and G719X. Exon 20 insertions have separate indications. [^2][^5][^8][^9][^10]",
+   "source_ids": [
+    "s2",
+    "s5",
+    "s8",
+    "s9",
+    "s10"
+   ],
+   "location": "[2] Sections 1, 2.1 to 2.5, 5.1 to 5.9, 6.1 (FLAURA, FLAURA2), 7, 8, 14.3 to 14.5. Retrieved 2026-12-13.; [5] Sections 1, 2.1 to 2.5, 5.1 to 5.6, 7, 8.2, 8.3, 8.6, 8.7. Retrieved 2026-12-13.; [8] Sections 1, 2.1, 2.2, 14.1 (uncommon mutation pooled analysis, Table 6). Retrieved 2026-12-13.; [9] Section 1 only. Retrieved 2026-12-13.; [10] Section 1 only. Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-20",
+   "file": "evidence.md",
+   "section": "Diagnosis",
+   "source_line": 20,
+   "text": "- Compound mutations: FLAURA2 allowed exon 19 deletion or L858R alone or with other EGFR mutations, including T790M; 0.7% had both exon 19 deletion and L858R. FLAURA included 5 patients (<1%) with concomitant de novo T790M. [^2][^56]",
+   "source_ids": [
+    "s2",
+    "s56"
+   ],
+   "location": "[2] Sections 1, 2.1 to 2.5, 5.1 to 5.9, 6.1 (FLAURA, FLAURA2), 7, 8, 14.3 to 14.5. Retrieved 2026-12-13.; [56] Status, eligibility. Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-21",
+   "file": "evidence.md",
+   "section": "Diagnosis",
+   "source_line": 21,
+   "text": "- Small cell or neuroendocrine histology at diagnosis or progression is a different disease course; in a 67-patient series, 9 had de novo small cell or mixed histology and all genotyped transformed tumors kept the founder EGFR mutation. [^48]",
+   "source_ids": [
+    "s48"
+   ],
+   "location": "[48] Abstract only (PMC body not returned). Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-25",
+   "file": "evidence.md",
+   "section": "Staging and risk classification",
+   "source_line": 25,
+   "text": "- Stage by AJCC version 9 TNM; EGFR status does not change anatomic stage. [^1]",
+   "source_ids": [
+    "s1"
+   ],
+   "location": "[1] Molecular features (EGFR frequency by smoking status); Stage Information (AJCC version 9; evaluation of brain metastasis); stage I to III targeted therapy point",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-26",
+   "file": "evidence.md",
+   "section": "Staging and risk classification",
+   "source_line": 26,
+   "text": "- Brain metastases are common and influence regimen choice: 41% of MARIPOSA patients had prior brain metastases, 45% in MARIPOSA-2 and 23% in PAPILLON; 14% of FLAURA2 patients had measurable CNS lesions on mandatory baseline scans. [^2][^3]",
+   "source_ids": [
+    "s2",
+    "s3"
+   ],
+   "location": "[2] Sections 1, 2.1 to 2.5, 5.1 to 5.9, 6.1 (FLAURA, FLAURA2), 7, 8, 14.3 to 14.5. Retrieved 2026-12-13.; [3] Sections 1, 2.1 to 2.8, 5.1 to 5.6, 6.1, 8, 14.1 to 14.4. Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-27",
+   "file": "evidence.md",
+   "section": "Staging and risk classification",
+   "source_line": 27,
+   "text": "- Performance status: FLAURA, FLAURA2, MARIPOSA, MARIPOSA-2 and PAPILLON enrolled WHO or ECOG 0 to 1 only; use in poorer performance status is outside the randomized evidence. [^2][^3][^56][^57][^58]",
+   "source_ids": [
+    "s2",
+    "s3",
+    "s56",
+    "s57",
+    "s58"
+   ],
+   "location": "[2] Sections 1, 2.1 to 2.5, 5.1 to 5.9, 6.1 (FLAURA, FLAURA2), 7, 8, 14.3 to 14.5. Retrieved 2026-12-13.; [3] Sections 1, 2.1 to 2.8, 5.1 to 5.6, 6.1, 8, 14.1 to 14.4. Retrieved 2026-12-13.; [56] Status, eligibility. Retrieved 2026-12-13.; [57] Status, eligibility. Retrieved 2026-12-13.; [58] Status, eligibility. Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-28",
+   "file": "evidence.md",
+   "section": "Staging and risk classification",
+   "source_line": 28,
+   "text": "- Prior ILD is an eligibility boundary: FLAURA2, MARIPOSA and PAPILLON excluded ILD history (exact current registry wording under Eligibility and analyzed subsets); osimertinib trials excluded baseline QTc >470 ms. [^2][^55][^56][^58]",
+   "source_ids": [
+    "s2",
+    "s55",
+    "s56",
+    "s58"
+   ],
+   "location": "[2] Sections 1, 2.1 to 2.5, 5.1 to 5.9, 6.1 (FLAURA, FLAURA2), 7, 8, 14.3 to 14.5. Retrieved 2026-12-13.; [55] Status, eligibility. Current registry eligibility, not historical. Retrieved 2026-12-13.; [56] Status, eligibility. Retrieved 2026-12-13.; [58] Status, eligibility. Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-32",
+   "file": "evidence.md",
+   "section": "Workup",
+   "source_line": 32,
+   "text": "- Obtain tissue adequate for histology, PD-L1 and broad molecular testing; CAP/IASLC/AMP recommends against immunohistochemistry for EGFR testing and supports cell-free DNA to rule in targetable mutations when tissue is limited. [^53]",
+   "source_ids": [
+    "s53"
+   ],
+   "location": "[53] Abstract only. Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-33",
+   "file": "evidence.md",
+   "section": "Workup",
+   "source_line": 33,
+   "text": "- Brain MRI at baseline: FLAURA did not mandate brain scans unless clinically indicated, whereas FLAURA2 reviewed baseline brain scans in all patients and MARIPOSA-2 performed baseline and serial brain MRI in all patients. NCI PDQ cites a 332-patient randomized preoperative study in which MRI showed a nonsignificant trend toward higher detection than CT (P = .069). [^1][^2][^3][^24]",
+   "source_ids": [
+    "s1",
+    "s2",
+    "s3",
+    "s24"
+   ],
+   "location": "[1] Molecular features (EGFR frequency by smoking status); Stage Information (AJCC version 9; evaluation of brain metastasis); stage I to III targeted therapy point; [2] Sections 1, 2.1 to 2.5, 5.1 to 5.9, 6.1 (FLAURA, FLAURA2), 7, 8, 14.3 to 14.5. Retrieved 2026-12-13.; [3] Sections 1, 2.1 to 2.8, 5.1 to 5.6, 6.1, 8, 14.1 to 14.4. Retrieved 2026-12-13.; [24] Abstract only. Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-34",
+   "file": "evidence.md",
+   "section": "Workup",
+   "source_line": 34,
+   "text": "- Prior PD-(L)1 blockade before osimertinib: in a retrospective record review (Schoenfeld 2019; number of centers not stated in the abstract), severe (grade 3 to 4) immune-related adverse events occurred in 15% (6/41) of patients given osimertinib after PD-(L)1 blockade, 24% (5/21) when osimertinib started within 3 months, 13% (1/8) at more than 3 to 12 months and 0/12 after more than 12 months. None occurred with osimertinib followed by PD-(L)1 blockade (0/29) or with afatinib or erlotinib after PD-(L)1 blockade (0/27). Median onset was 20 days after osimertinib; all affected patients needed steroids and most were hospitalized. When feasible, await EGFR results before first-line PD-(L)1 blockade in nonsquamous disease; if PD-(L)1 blockade was given recently, record the last dose date and counsel before osimertinib. [^65]",
+   "source_ids": [
+    "s65"
+   ],
+   "location": "[65] Abstract only. Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-35",
+   "file": "evidence.md",
+   "section": "Workup",
+   "source_line": 35,
+   "text": "- Before osimertinib: CBC with differential in all; LVEF in patients with cardiac risk factors for monotherapy and in all patients for the chemotherapy combination; ECG and electrolytes if congenital long QT, heart failure, electrolyte abnormality or QT-prolonging drugs. [^2]",
+   "source_ids": [
+    "s2"
+   ],
+   "location": "[2] Sections 1, 2.1 to 2.5, 5.1 to 5.9, 6.1 (FLAURA, FLAURA2), 7, 8, 14.3 to 14.5. Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-36",
+   "file": "evidence.md",
+   "section": "Workup",
+   "source_line": 36,
+   "text": "- Before amivantamab-lazertinib: liver tests (ALT, AST, bilirubin), plan for prophylactic anticoagulation for the first 4 months, and the dermatologic prophylaxis kit from day 1. [^3][^5]",
+   "source_ids": [
+    "s3",
+    "s5"
+   ],
+   "location": "[3] Sections 1, 2.1 to 2.8, 5.1 to 5.6, 6.1, 8, 14.1 to 14.4. Retrieved 2026-12-13.; [5] Sections 1, 2.1 to 2.5, 5.1 to 5.6, 7, 8.2, 8.3, 8.6, 8.7. Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-37",
+   "file": "evidence.md",
+   "section": "Workup",
+   "source_line": 37,
+   "text": "- Before datopotamab deruxtecan: ophthalmic examination including visual acuity, slit lamp with fluorescein, intraocular pressure and fundoscopy. [^6]",
+   "source_ids": [
+    "s6"
+   ],
+   "location": "[6] Sections 1.1, 2.1 to 2.5, 5.1 to 5.3, 6.1 (EGFR-mutated NSCLC), 14.1. Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-38",
+   "file": "evidence.md",
+   "section": "Workup",
+   "source_line": 38,
+   "text": "- Reconcile interactions: strong CYP3A inducers (osimertinib, lazertinib, sunvozertinib), strong CYP3A inhibitors and hormonal contraceptives (sunvozertinib), QT-prolonging drugs (osimertinib), sensitive CYP3A4, BCRP and P-gp substrates (lazertinib, osimertinib, sunvozertinib). [^2][^5][^7]",
+   "source_ids": [
+    "s2",
+    "s5",
+    "s7"
+   ],
+   "location": "[2] Sections 1, 2.1 to 2.5, 5.1 to 5.9, 6.1 (FLAURA, FLAURA2), 7, 8, 14.3 to 14.5. Retrieved 2026-12-13.; [5] Sections 1, 2.1 to 2.5, 5.1 to 5.6, 7, 8.2, 8.3, 8.6, 8.7. Retrieved 2026-12-13.; [7] Sections 1, 2.1 to 2.4, 5.1 to 5.5, 6.1, 7, 8.2, 8.3, 12.2, 14. Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-39",
+   "file": "evidence.md",
+   "section": "Workup",
+   "source_line": 39,
+   "text": "- Verify pregnancy status for all agents and plan contraception per agent (see Approved drugs). [^2][^3][^5][^6][^7]",
+   "source_ids": [
+    "s2",
+    "s3",
+    "s5",
+    "s6",
+    "s7"
+   ],
+   "location": "[2] Sections 1, 2.1 to 2.5, 5.1 to 5.9, 6.1 (FLAURA, FLAURA2), 7, 8, 14.3 to 14.5. Retrieved 2026-12-13.; [3] Sections 1, 2.1 to 2.8, 5.1 to 5.6, 6.1, 8, 14.1 to 14.4. Retrieved 2026-12-13.; [5] Sections 1, 2.1 to 2.5, 5.1 to 5.6, 7, 8.2, 8.3, 8.6, 8.7. Retrieved 2026-12-13.; [6] Sections 1.1, 2.1 to 2.5, 5.1 to 5.3, 6.1 (EGFR-mutated NSCLC), 14.1. Retrieved 2026-12-13.; [7] Sections 1, 2.1 to 2.4, 5.1 to 5.5, 6.1, 7, 8.2, 8.3, 12.2, 14. Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-45",
+   "file": "evidence.md",
+   "section": "Commercial tests",
+   "source_line": 45,
+   "text": "| Tissue NGS panel including EGFR at diagnosis of advanced nonsquamous NSCLC | Classical, uncommon, compound or exon 20 insertion mutation? | CAP/IASLC/AMP 2018 recommends molecular testing for targeted therapy selection, allows cytology specimens and recommends against EGFR immunohistochemistry [^53] | Assign variant class before first-line therapy. FDA companion tests are listed by FDA; the labels state the specimen type each indication allows [^2][^3][^53] |",
+   "source_ids": [
+    "s2",
+    "s3",
+    "s53"
+   ],
+   "location": "[2] Sections 1, 2.1 to 2.5, 5.1 to 5.9, 6.1 (FLAURA, FLAURA2), 7, 8, 14.3 to 14.5. Retrieved 2026-12-13.; [3] Sections 1, 2.1 to 2.8, 5.1 to 5.6, 6.1, 8, 14.1 to 14.4. Retrieved 2026-12-13.; [53] Abstract only. Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-46",
+   "file": "evidence.md",
+   "section": "Commercial tests",
+   "source_line": 46,
+   "text": "| Plasma cfDNA NGS at diagnosis | Faster or tissue-sparing detection | IASLC 2021 consensus: plasma ctDNA is the most studied liquid biopsy analyte and first entered practice for EGFR in NSCLC; CAP/IASLC/AMP supports cfDNA to rule in targetable mutations [^53][^54] | Osimertinib and amivantamab-lazertinib labels accept plasma or tumor. The lazertinib label instructs tissue testing if plasma is negative [^2][^3][^5] |",
+   "source_ids": [
+    "s2",
+    "s3",
+    "s5",
+    "s53",
+    "s54"
+   ],
+   "location": "[2] Sections 1, 2.1 to 2.5, 5.1 to 5.9, 6.1 (FLAURA, FLAURA2), 7, 8, 14.3 to 14.5. Retrieved 2026-12-13.; [3] Sections 1, 2.1 to 2.8, 5.1 to 5.6, 6.1, 8, 14.1 to 14.4. Retrieved 2026-12-13.; [5] Sections 1, 2.1 to 2.5, 5.1 to 5.6, 7, 8.2, 8.3, 8.6, 8.7. Retrieved 2026-12-13.; [53] Abstract only. Retrieved 2026-12-13.; [54] Abstract only. Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-47",
+   "file": "evidence.md",
+   "section": "Commercial tests",
+   "source_line": 47,
+   "text": "| Exon 20 insertion companion test (tissue) | Sunvozertinib eligibility | FDA approved the Oncomine Dx Express Test as companion diagnostic with sunvozertinib on 2 July 2025. WU-KONG1B enrolled by prospective local or central laboratory testing; on retrospective testing of 85 tumors, 68% were positive, 2.4% negative and 29% gave no result [^7][^14] | The label indication requires an FDA-approved test; the efficacy population was selected by local or central testing, and about 3 in 10 archived samples gave no companion-test result [^7] |",
+   "source_ids": [
+    "s7",
+    "s14"
+   ],
+   "location": "[7] Sections 1, 2.1 to 2.4, 5.1 to 5.5, 6.1, 7, 8.2, 8.3, 12.2, 14. Retrieved 2026-12-13.; [14] Full notice including companion diagnostic. Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-48",
+   "file": "evidence.md",
+   "section": "Commercial tests",
+   "source_line": 48,
+   "text": "| Plasma testing for exon 20 insertion | Amivantamab eligibility | In CHRYSALIS, 62 of 78 locally positive patients (79%) had the insertion confirmed in plasma by Guardant360 CDx; 21% were not detected [^3] | One in five locally confirmed insertions was not detected in plasma, so a negative plasma result does not exclude the insertion [^3] |",
+   "source_ids": [
+    "s3"
+   ],
+   "location": "[3] Sections 1, 2.1 to 2.8, 5.1 to 5.6, 6.1, 8, 14.1 to 14.4. Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-49",
+   "file": "evidence.md",
+   "section": "Commercial tests",
+   "source_line": 49,
+   "text": "| Resistance NGS at progression on osimertinib (plasma or tissue) | On-target, bypass or histologic change | FLAURA ctDNA: no acquired T790M; MET amplification 16% (n=17) and EGFR C797S 6% (n=7). MARIPOSA ctDNA: MET amplification 3.4% vs 13.1% and secondary EGFR mutations 1.4% vs 7.6% with amivantamab-lazertinib vs osimertinib [^46][^47] | Identifies MET-driven resistance for trials or off-label combinations; plasma cannot show small cell transformation, so rebiopsy tissue when transformation is suspected [^42][^46][^48] |",
+   "source_ids": [
+    "s42",
+    "s46",
+    "s47",
+    "s48"
+   ],
+   "location": "[42] Abstract only. Retrieved 2026-12-13.; [46] Open-access full text. Retrieved 2026-12-13.; [47] Abstract only. Retrieved 2026-12-13.; [48] Abstract only (PMC body not returned). Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-50",
+   "file": "evidence.md",
+   "section": "Commercial tests",
+   "source_line": 50,
+   "text": "| MET IHC and FISH after osimertinib | MET overexpression or amplification | SAVANNAH primary efficacy population required MET IHC 3+ in ≥90% of cells and/or FISH ≥10 copies [^42] | Use to select patients for MET-directed trials; savolitinib has no US label [^19][^42][^59] |",
+   "source_ids": [
+    "s19",
+    "s42",
+    "s59"
+   ],
+   "location": "[19] , list page searched for lung and EGFR agents; plus DailyMed SPL name searches for zipalertinib, savolitinib, patritumab, ivonescimab, sacituzumab tirumotecan a; [42] Abstract only. Retrieved 2026-12-13.; [59] Status, primary outcome. Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-51",
+   "file": "evidence.md",
+   "section": "Commercial tests",
+   "source_line": 51,
+   "text": "| PD-L1 IHC | Immunotherapy eligibility | KEYNOTE-789 enrolled regardless of PD-L1 and showed no significant benefit of adding pembrolizumab to chemotherapy after EGFR TKI [^36] | KEYNOTE-789 stratified by PD-L1 TPS and was negative overall; PD-L1 testing does not select EGFR-mutant patients for immunotherapy in the retrieved trials [^36][^37] |",
+   "source_ids": [
+    "s36",
+    "s37"
+   ],
+   "location": "[36] Open-access full text: Methods, Results, Table 1, Discussion. Retrieved 2026-12-13.; [37] Open-access full text: Abstract, Methods, Discussion. Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-52",
+   "file": "evidence.md",
+   "section": "Commercial tests",
+   "source_line": 52,
+   "text": "| T790M testing after first- or second-generation TKI (legacy) | Osimertinib eligibility | Osimertinib is labeled for T790M-positive metastatic NSCLC after EGFR TKI, by plasma or tumor test; CAP/IASLC/AMP recommends assays with 5% sensitivity for T790M [^2][^53] | Applies only to patients who started on gefitinib, erlotinib, afatinib or dacomitinib; first-line osimertinib resistance did not involve T790M in FLAURA [^2][^46] |",
+   "source_ids": [
+    "s2",
+    "s46",
+    "s53"
+   ],
+   "location": "[2] Sections 1, 2.1 to 2.5, 5.1 to 5.9, 6.1 (FLAURA, FLAURA2), 7, 8, 14.3 to 14.5. Retrieved 2026-12-13.; [46] Open-access full text. Retrieved 2026-12-13.; [53] Abstract only. Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-59",
+   "file": "evidence.md",
+   "section": "Treatment selection and sequencing",
+   "source_line": 59,
+   "text": "| Exon 19 deletion or L858R, first line | Osimertinib; osimertinib plus platinum-pemetrexed; amivantamab plus lazertinib (all FDA-labeled) [^2][^3][^5] | FLAURA: osimertinib vs gefitinib or erlotinib, OS 38.6 vs 31.8 months (HR 0.80). FLAURA2: adding platinum-pemetrexed, OS 47.5 vs 37.6 months (HR 0.77) with grade ≥3 events 70% vs 34%. MARIPOSA: amivantamab-lazertinib vs osimertinib, OS HR 0.75 (3-year OS 60% vs 51%) with grade ≥3 events 80% vs 52%. No trial compares FLAURA2 with MARIPOSA; choose by toxicity tolerance, infusion burden, CNS disease and preference [^23][^26][^29] |",
+   "source_ids": [
+    "s2",
+    "s3",
+    "s5",
+    "s23",
+    "s26",
+    "s29"
+   ],
+   "location": "[2] Sections 1, 2.1 to 2.5, 5.1 to 5.9, 6.1 (FLAURA, FLAURA2), 7, 8, 14.3 to 14.5. Retrieved 2026-12-13.; [3] Sections 1, 2.1 to 2.8, 5.1 to 5.6, 6.1, 8, 14.1 to 14.4. Retrieved 2026-12-13.; [5] Sections 1, 2.1 to 2.5, 5.1 to 5.6, 7, 8.2, 8.3, 8.6, 8.7. Retrieved 2026-12-13.; [23] Abstract only. Retrieved 2026-12-13.; [26] Abstract only. Retrieved 2026-12-13.; [29] Abstract only. Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-60",
+   "file": "evidence.md",
+   "section": "Treatment selection and sequencing",
+   "source_line": 60,
+   "text": "| First line, nonsquamous vs squamous | Osimertinib-chemotherapy studied in nonsquamous disease only [^56] | FLAURA2 required nonsquamous histology (mixed histology allowed); pemetrexed is not used in squamous NSCLC [^56] |",
+   "source_ids": [
+    "s56"
+   ],
+   "location": "[56] Status, eligibility. Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-61",
+   "file": "evidence.md",
+   "section": "Treatment selection and sequencing",
+   "source_line": 61,
+   "text": "| First line, brain metastases | Any labeled first-line option; all three have prospective intracranial data [^2][^3] | CNS ORR by BICR in patients with measurable CNS lesions: FLAURA 77% vs 63% (n=22 vs 19), FLAURA2 80% vs 76% (n=40 vs 38, complete 48% vs 16%). MARIPOSA intracranial ORR 68% vs 69% (n=180 vs 187) in patients with baseline intracranial lesions by BICR (modified RECIST; the label does not restrict this subset to measurable lesions). Pre-specified exploratory subsets with different denominators; not powered for CNS comparisons [^2][^3] |",
+   "source_ids": [
+    "s2",
+    "s3"
+   ],
+   "location": "[2] Sections 1, 2.1 to 2.5, 5.1 to 5.9, 6.1 (FLAURA, FLAURA2), 7, 8, 14.3 to 14.5. Retrieved 2026-12-13.; [3] Sections 1, 2.1 to 2.8, 5.1 to 5.6, 6.1, 8, 14.1 to 14.4. Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-62",
+   "file": "evidence.md",
+   "section": "Treatment selection and sequencing",
+   "source_line": 62,
+   "text": "| Earlier-generation TKIs | Gefitinib, erlotinib, afatinib, dacomitinib; erlotinib plus ramucirumab (RELAY) [^8][^9][^10][^11][^66] | Context only: erlotinib or gefitinib was the inferior FLAURA comparator. Erlotinib label: exon 19 deletion or L858R; safety and efficacy not established for other EGFR mutations; not recommended with platinum-based chemotherapy [^66]. RELAY PFS 19.4 vs 12.4 months (HR 0.59) for ramucirumab-erlotinib vs placebo-erlotinib, without a comparison to osimertinib [^11][^23] |",
+   "source_ids": [
+    "s8",
+    "s9",
+    "s10",
+    "s11",
+    "s23",
+    "s66"
+   ],
+   "location": "[8] Sections 1, 2.1, 2.2, 14.1 (uncommon mutation pooled analysis, Table 6). Retrieved 2026-12-13.; [9] Section 1 only. Retrieved 2026-12-13.; [10] Section 1 only. Retrieved 2026-12-13.; [11] Section 1 (EGFR indication with erlotinib) and 14 (RELAY PFS). Retrieved 2026-12-13.; [23] Abstract only. Retrieved 2026-12-13.; [66] Section 1.1 including limitations of use. Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-63",
+   "file": "evidence.md",
+   "section": "Treatment selection and sequencing",
+   "source_line": 63,
+   "text": "| Uncommon mutations (G719X, L861Q, S768I) | Afatinib (FDA-labeled for non-resistant EGFR mutations); osimertinib off-label [^8][^51] | Afatinib label: 21 confirmed responses among 32 non-resistant uncommon mutations. Osimertinib phase 2 (KCSG-LU15-09): ORR 50% (18/36), median PFS 8.2 months; UNICORN (retrospective, osimertinib as first EGFR inhibitor, exon 20 insertions excluded): ORR 60% in group A without concurrent common mutations or T790M (n=44), 47% for G719X and 80% for L861Q; the full cohort (n=60, ORR 61%) included compound mutations with common mutations and de novo T790M. No randomized comparison [^8][^51][^52] |",
+   "source_ids": [
+    "s8",
+    "s51",
+    "s52"
+   ],
+   "location": "[8] Sections 1, 2.1, 2.2, 14.1 (uncommon mutation pooled analysis, Table 6). Retrieved 2026-12-13.; [51] Abstract only (PMC body not returned). Retrieved 2026-12-13.; [52] Abstract only. Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-64",
+   "file": "evidence.md",
+   "section": "Treatment selection and sequencing",
+   "source_line": 64,
+   "text": "| Compound with exon 19 deletion or L858R | Treat as classical; FLAURA2 and FLAURA allowed co-occurring EGFR mutations [^2][^56] | Small numbers; no separate efficacy estimate [^2] |",
+   "source_ids": [
+    "s2",
+    "s56"
+   ],
+   "location": "[2] Sections 1, 2.1 to 2.5, 5.1 to 5.9, 6.1 (FLAURA, FLAURA2), 7, 8, 14.3 to 14.5. Retrieved 2026-12-13.; [56] Status, eligibility. Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-65",
+   "file": "evidence.md",
+   "section": "Treatment selection and sequencing",
+   "source_line": 65,
+   "text": "| Exon 20 insertion, first line | Amivantamab plus carboplatin-pemetrexed (FDA-labeled) [^3] | PAPILLON PFS 11.4 vs 6.7 months (HR 0.40) vs chemotherapy; interim OS HR 0.67 (95% CI 0.42 to 1.09) at 33% maturity with crossover [^3][^33] |",
+   "source_ids": [
+    "s3",
+    "s33"
+   ],
+   "location": "[3] Sections 1, 2.1 to 2.8, 5.1 to 5.6, 6.1, 8, 14.1 to 14.4. Retrieved 2026-12-13.; [33] Abstract only. Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-66",
+   "file": "evidence.md",
+   "section": "Treatment selection and sequencing",
+   "source_line": 66,
+   "text": "| Exon 20 insertion after platinum | Amivantamab monotherapy or sunvozertinib (accelerated approval) [^3][^7] | Single-arm: amivantamab ORR 40% (n=81); sunvozertinib ORR 46% (n=85; 14% prior amivantamab). Mobocertinib withdrawn; zipalertinib not FDA-approved (PDUFA date 27 February 2027) [^3][^7][^12][^21] |",
+   "source_ids": [
+    "s3",
+    "s7",
+    "s12",
+    "s21"
+   ],
+   "location": "[3] Sections 1, 2.1 to 2.8, 5.1 to 5.6, 6.1, 8, 14.1 to 14.4. Retrieved 2026-12-13.; [7] Sections 1, 2.1 to 2.4, 5.1 to 5.5, 6.1, 7, 8.2, 8.3, 12.2, 14. Retrieved 2026-12-13.; [12] Exkivity (mobocertinib) row and footnote defining withdrawal date. Retrieved 2026-12-13.; [21] Trade press, secondary; regulatory status only; article read. Sponsor release on Business Wire returned HTTP 403 and the Taiho page did not download. The 13 Nov",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-67",
+   "file": "evidence.md",
+   "section": "Treatment selection and sequencing",
+   "source_line": 67,
+   "text": "| Progression on osimertinib, any first-line pattern | Amivantamab plus carboplatin-pemetrexed (FDA-labeled after any EGFR TKI) or platinum-pemetrexed [^3] | MARIPOSA-2: PFS 6.3 vs 4.2 months (HR 0.48); OS at second interim 17.7 vs 15.3 months (HR 0.73, 95% CI 0.54 to 0.99), not statistically significant. The lazertinib-containing arm is not FDA-approved [^3][^32] |",
+   "source_ids": [
+    "s3",
+    "s32"
+   ],
+   "location": "[3] Sections 1, 2.1 to 2.8, 5.1 to 5.6, 6.1, 8, 14.1 to 14.4. Retrieved 2026-12-13.; [32] Abstract only. Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-68",
+   "file": "evidence.md",
+   "section": "Treatment selection and sequencing",
+   "source_line": 68,
+   "text": "| Progression on amivantamab-lazertinib | Platinum-pemetrexed; evidence boundary | MARIPOSA-2 enrolled post-osimertinib patients only, so amivantamab-chemotherapy after first-line amivantamab is untested. In MARIPOSA, among patients who started a subsequent therapy, PFS on that therapy (start of second-line therapy to investigator-assessed second progression or death) was 8.4 months after first-line amivantamab-lazertinib vs 5.3 months after first-line osimertinib (HR 0.72, nominal P = .02; exploratory) [^47][^57] |",
+   "source_ids": [
+    "s47",
+    "s57"
+   ],
+   "location": "[47] Abstract only. Retrieved 2026-12-13.; [57] Status, eligibility. Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-69",
+   "file": "evidence.md",
+   "section": "Treatment selection and sequencing",
+   "source_line": 69,
+   "text": "| Progression on osimertinib plus chemotherapy | Evidence boundary | No randomized trial in the retrieved sources enrolled patients after FLAURA2-type first-line therapy; MARIPOSA-2 required osimertinib monotherapy as the most recent line [^57] |",
+   "source_ids": [
+    "s57"
+   ],
+   "location": "[57] Status, eligibility. Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-70",
+   "file": "evidence.md",
+   "section": "Treatment selection and sequencing",
+   "source_line": 70,
+   "text": "| After EGFR therapy and platinum chemotherapy | Datopotamab deruxtecan (accelerated approval) [^6] | Pooled single-arm ORR 45% (n=114, 84% prior osimertinib), median DOR 6.5 months; investigator ORR 34% in TROPION-Lung05 [^6] |",
+   "source_ids": [
+    "s6"
+   ],
+   "location": "[6] Sections 1.1, 2.1 to 2.5, 5.1 to 5.3, 6.1 (EGFR-mutated NSCLC), 14.1. Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-71",
+   "file": "evidence.md",
+   "section": "Treatment selection and sequencing",
+   "source_line": 71,
+   "text": "| Immunotherapy after TKI | Not recommended outside trials | KEYNOTE-789 (pembrolizumab) and CheckMate 722 (nivolumab) added to chemotherapy did not significantly improve PFS or OS. IMpower150 atezolizumab-bevacizumab-chemotherapy subgroup OS signals are exploratory and predate osimertinib-first sequencing [^36][^37][^38][^39] |",
+   "source_ids": [
+    "s36",
+    "s37",
+    "s38",
+    "s39"
+   ],
+   "location": "[36] Open-access full text: Methods, Results, Table 1, Discussion. Retrieved 2026-12-13.; [37] Open-access full text: Abstract, Methods, Discussion. Retrieved 2026-12-13.; [38] Abstract only. Retrieved 2026-12-13.; [39] Abstract only. Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-72",
+   "file": "evidence.md",
+   "section": "Treatment selection and sequencing",
+   "source_line": 72,
+   "text": "| CNS-only progression on osimertinib | Evidence boundary | No randomized source retrieved for local therapy with continued TKI; BLOOM osimertinib 160 mg in leptomeningeal disease is single-arm and uses a dose above the label [^2][^49] |",
+   "source_ids": [
+    "s2",
+    "s49"
+   ],
+   "location": "[2] Sections 1, 2.1 to 2.5, 5.1 to 5.9, 6.1 (FLAURA, FLAURA2), 7, 8, 14.3 to 14.5. Retrieved 2026-12-13.; [49] Open-access full text: Abstract, Results, Discussion. Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-73",
+   "file": "evidence.md",
+   "section": "Treatment selection and sequencing",
+   "source_line": 73,
+   "text": "| Small cell transformation | Platinum-etoposide or taxane; checkpoint inhibitor without response in series [^48] | Retrospective series (n=67): median 17.8 months to transformation; 0/17 responded to immunotherapy; median OS 10.9 months from transformation [^48] |",
+   "source_ids": [
+    "s48"
+   ],
+   "location": "[48] Abstract only (PMC body not returned). Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-74",
+   "file": "evidence.md",
+   "section": "Treatment selection and sequencing",
+   "source_line": 74,
+   "text": "| MET amplification or overexpression after osimertinib | Clinical trial; savolitinib-osimertinib investigational [^42] | SAVANNAH ORR 56.3% (investigator) in 80 patients with IHC 3+ ≥90% and/or FISH ≥10; SAFFRON phase 3 completed primary data collection July 2026 with no posted results [^42][^59] |",
+   "source_ids": [
+    "s42",
+    "s59"
+   ],
+   "location": "[42] Abstract only. Retrieved 2026-12-13.; [59] Status, primary outcome. Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-75",
+   "file": "evidence.md",
+   "section": "Treatment selection and sequencing",
+   "source_line": 75,
+   "text": "| Progression on first- or second-generation TKI, T790M-positive | Osimertinib (FDA-labeled) [^2] | AURA3: PFS 10.1 vs 4.4 months (HR 0.30) vs platinum-pemetrexed; OS 26.8 vs 22.5 months (HR 0.87, not significant) with 71% crossover [^2][^35] |",
+   "source_ids": [
+    "s2",
+    "s35"
+   ],
+   "location": "[2] Sections 1, 2.1 to 2.5, 5.1 to 5.9, 6.1 (FLAURA, FLAURA2), 7, 8, 14.3 to 14.5. Retrieved 2026-12-13.; [35] Abstract only. Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-79",
+   "file": "evidence.md",
+   "section": "Approved drugs and regimens",
+   "source_line": 79,
+   "text": "All regimens continue until progression or unacceptable toxicity, except the platinum agent (cisplatin or carboplatin for 4 cycles with osimertinib-pemetrexed; carboplatin up to 12 weeks with amivantamab). No EGFR regimen has a fixed total duration. [^2][^3][^4][^5][^6][^7]",
+   "source_ids": [
+    "s2",
+    "s3",
+    "s4",
+    "s5",
+    "s6",
+    "s7"
+   ],
+   "location": "[2] Sections 1, 2.1 to 2.5, 5.1 to 5.9, 6.1 (FLAURA, FLAURA2), 7, 8, 14.3 to 14.5. Retrieved 2026-12-13.; [3] Sections 1, 2.1 to 2.8, 5.1 to 5.6, 6.1, 8, 14.1 to 14.4. Retrieved 2026-12-13.; [4] Sections 1, 2.1 to 2.7, 5.1 to 5.3, 6.1 (PALOMA-3), 12.3. Retrieved 2026-12-13.; [5] Sections 1, 2.1 to 2.5, 5.1 to 5.6, 7, 8.2, 8.3, 8.6, 8.7. Retrieved 2026-12-13.; [6] Sections 1.1, 2.1 to 2.5, 5.1 to 5.3, 6.1 (EGFR-mutated NSCLC), 14.1. Retrieved 2026-12-13.; [7] Sections 1, 2.1 to 2.4, 5.1 to 5.5, 6.1, 7, 8.2, 8.3, 12.2, 14. Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-83",
+   "file": "evidence.md",
+   "section": "Approved drugs and regimens",
+   "source_line": 83,
+   "text": "| Osimertinib monotherapy. First line, metastatic NSCLC with exon 19 deletion or L858R by FDA-approved test (plasma or tumor). Also metastatic T790M-positive NSCLC after an EGFR TKI | 80 mg daily with or without food; may disperse in 60 mL water or give by nasogastric tube. Missed dose: skip [^2] | 40 mg. No dose for CrCl <15 or severe hepatic impairment; no adjustment for CrCl 15 to 89 or mild to moderate hepatic impairment [^2] | Avoid strong CYP3A4 inducers; if unavoidable, 160 mg daily and return to 80 mg 3 weeks after stopping the inducer. Monitor BCRP and P-gp substrates; avoid QT drugs with torsade risk. Contraception 6 weeks (female) and 4 months (male); no breastfeeding for 2 weeks [^2] |",
+   "source_ids": [
+    "s2"
+   ],
+   "location": "[2] Sections 1, 2.1 to 2.5, 5.1 to 5.9, 6.1 (FLAURA, FLAURA2), 7, 8, 14.3 to 14.5. Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-84",
+   "file": "evidence.md",
+   "section": "Approved drugs and regimens",
+   "source_line": 84,
+   "text": "| Osimertinib plus pemetrexed and cisplatin or carboplatin. First line, locally advanced or metastatic, exon 19 deletion or L858R; FDA approval 16 February 2024 [^18] | Osimertinib 80 mg daily with pemetrexed 500 mg/m² and cisplatin 75 mg/m² or carboplatin AUC 5 on day 1 every 21 days for 4 cycles, then osimertinib plus pemetrexed every 3 weeks [^2] | Modify any component; pemetrexed and platinum per their labels [^2] | As above; LVEF at baseline and during treatment in all patients [^2] |",
+   "source_ids": [
+    "s2",
+    "s18"
+   ],
+   "location": "[2] Sections 1, 2.1 to 2.5, 5.1 to 5.9, 6.1 (FLAURA, FLAURA2), 7, 8, 14.3 to 14.5. Retrieved 2026-12-13.; [18] Full notice. Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-85",
+   "file": "evidence.md",
+   "section": "Approved drugs and regimens",
+   "source_line": 85,
+   "text": "| Amivantamab IV plus lazertinib. First line, locally advanced or metastatic, exon 19 deletion or L858R by FDA-approved test (tumor or plasma); FDA approval 19 August 2024 [^16] | Amivantamab <80 kg 1,050 mg, ≥80 kg 1,400 mg weekly weeks 1 to 5 (week 1 split day 1 and 2), then every 2 weeks from week 7; lazertinib 240 mg daily before the infusion. Peripheral line weeks 1 and 2 [^3][^5] | Amivantamab reductions by weight tier (for example 1,050 to 700 to 350 mg, then stop); lazertinib 160 then 80 mg, then stop. Reduce amivantamab first. Lazertinib not studied at eGFR <30 or severe hepatic impairment [^3][^5] | Avoid strong and moderate CYP3A4 inducers with lazertinib; lazertinib is a weak CYP3A4 and BCRP inhibitor. Contraception 3 months after amivantamab (female) and 3 weeks after lazertinib (female and male); no breastfeeding for 3 months after amivantamab [^3][^5] |",
+   "source_ids": [
+    "s3",
+    "s5",
+    "s16"
+   ],
+   "location": "[3] Sections 1, 2.1 to 2.8, 5.1 to 5.6, 6.1, 8, 14.1 to 14.4. Retrieved 2026-12-13.; [5] Sections 1, 2.1 to 2.5, 5.1 to 5.6, 7, 8.2, 8.3, 8.6, 8.7. Retrieved 2026-12-13.; [16] Full notice. Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-86",
+   "file": "evidence.md",
+   "section": "Approved drugs and regimens",
+   "source_line": 86,
+   "text": "| Amivantamab SC (Rybrevant Faspro) plus lazertinib. Same first-line indication; FDA approval for all IV amivantamab indications 17 December 2025 | <80 kg 1,600 mg, ≥80 kg 2,240 mg weekly weeks 1 to 4, then every 2 weeks, or every 4 weeks at 3,520 or 4,640 mg from week 5. Abdominal injection over about 5 minutes; observe 2 to 4 hours after the first dose. Missed dose: within 24 hours during weeks 1 to 4, within 7 days from week 5 [^4][^15] | Do not substitute for IV amivantamab. Patients on IV every 2 weeks may switch to SC every 2 or every 4 weeks at the next scheduled dose on or after week 5; IV every 3 weeks may switch to SC every 3 weeks on or after week 4 [^4] | As for IV amivantamab [^4] |",
+   "source_ids": [
+    "s4",
+    "s15"
+   ],
+   "location": "[4] Sections 1, 2.1 to 2.7, 5.1 to 5.3, 6.1 (PALOMA-3), 12.3. Retrieved 2026-12-13.; [15] Full notice. Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-87",
+   "file": "evidence.md",
+   "section": "Approved drugs and regimens",
+   "source_line": 87,
+   "text": "| Amivantamab IV or SC plus carboplatin and pemetrexed. After progression on or after an EGFR TKI (exon 19 deletion or L858R; FDA approval 19 September 2024 [^17]), and first line for exon 20 insertion by FDA-approved test | IV: <80 kg 1,400 mg weekly weeks 1 to 4 then 1,750 mg every 3 weeks from week 7; ≥80 kg 1,750 then 2,100 mg. Carboplatin AUC 5 every 3 weeks up to 12 weeks; pemetrexed 500 mg/m² every 3 weeks. Order: pemetrexed, carboplatin, amivantamab [^3]. SC: <80 kg 1,600 mg week 1, then 2,400 mg weekly weeks 2 to 3, then every 3 weeks from week 4; ≥80 kg 2,240 mg, then 3,360 mg. SC missed dose: within 24 hours during weeks 1 to 3, within 7 days from week 4 [^4] | Amivantamab weight-tier reductions as above [^3] | As above [^3][^4] |",
+   "source_ids": [
+    "s3",
+    "s4",
+    "s17"
+   ],
+   "location": "[3] Sections 1, 2.1 to 2.8, 5.1 to 5.6, 6.1, 8, 14.1 to 14.4. Retrieved 2026-12-13.; [4] Sections 1, 2.1 to 2.7, 5.1 to 5.3, 6.1 (PALOMA-3), 12.3. Retrieved 2026-12-13.; [17] Full notice. Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-88",
+   "file": "evidence.md",
+   "section": "Approved drugs and regimens",
+   "source_line": 88,
+   "text": "| Amivantamab monotherapy. Exon 20 insertion after platinum chemotherapy, by FDA-approved test | IV 1,050 or 1,400 mg by weight, weekly then every 2 weeks; SC every 2 or 4 weeks [^3][^4] | As above [^3] | As above [^3] |",
+   "source_ids": [
+    "s3",
+    "s4"
+   ],
+   "location": "[3] Sections 1, 2.1 to 2.8, 5.1 to 5.6, 6.1, 8, 14.1 to 14.4. Retrieved 2026-12-13.; [4] Sections 1, 2.1 to 2.7, 5.1 to 5.3, 6.1 (PALOMA-3), 12.3. Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-89",
+   "file": "evidence.md",
+   "section": "Approved drugs and regimens",
+   "source_line": 89,
+   "text": "| Sunvozertinib. Exon 20 insertion after platinum chemotherapy, by FDA-approved test; accelerated approval 2 July 2025 | 200 mg daily with food; missed dose taken if within 12 hours; vomited dose not repeated [^7][^14] | 150 mg, then stop. With an unavoidable strong CYP3A inhibitor 150 mg; with an unavoidable strong or moderate inducer 400 mg [^7] | Avoid hormonal contraceptives (CYP3A4 induction); nonhormonal contraception and no breastfeeding for 2 weeks; monitor P-gp and BCRP substrates. Use alcohol-free emollients [^7] |",
+   "source_ids": [
+    "s7",
+    "s14"
+   ],
+   "location": "[7] Sections 1, 2.1 to 2.4, 5.1 to 5.5, 6.1, 7, 8.2, 8.3, 12.2, 14. Retrieved 2026-12-13.; [14] Full notice including companion diagnostic. Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-90",
+   "file": "evidence.md",
+   "section": "Approved drugs and regimens",
+   "source_line": 90,
+   "text": "| Datopotamab deruxtecan. Locally advanced or metastatic EGFR-mutated NSCLC after EGFR-directed therapy and platinum chemotherapy; accelerated approval 23 June 2025 | 6 mg/kg IV (max 540 mg) every 3 weeks; first infusion 90 minutes. Premedicate with antihistamine, antipyretic and 5-HT3 antagonist (with or without steroid); dexamethasone mouthwash four times daily; preservative-free eye drops at least four times daily; ice chips during infusion [^6][^13] | 4 mg/kg then 3 mg/kg, then stop; do not re-escalate [^6] | Contraception 7 months after the last dose (female) and 4 months (male partner of a female of reproductive potential) [^6] |",
+   "source_ids": [
+    "s6",
+    "s13"
+   ],
+   "location": "[6] Sections 1.1, 2.1 to 2.5, 5.1 to 5.3, 6.1 (EGFR-mutated NSCLC), 14.1. Retrieved 2026-12-13.; [13] Full notice. Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-91",
+   "file": "evidence.md",
+   "section": "Approved drugs and regimens",
+   "source_line": 91,
+   "text": "| Afatinib. First line, metastatic NSCLC with non-resistant EGFR mutations by FDA-approved test | 40 mg daily at least 1 hour before or 2 hours after a meal [^8] | Per label section 2.3 and 2.4 (severe renal impairment) [^8] | Per label [^8] |",
+   "source_ids": [
+    "s8"
+   ],
+   "location": "[8] Sections 1, 2.1, 2.2, 14.1 (uncommon mutation pooled analysis, Table 6). Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-93",
+   "file": "evidence.md",
+   "section": "Approved drugs and regimens",
+   "source_line": 93,
+   "text": "- Lazertinib monotherapy and the amivantamab-lazertinib-chemotherapy MARIPOSA-2 regimen are not FDA-approved. [^2][^3][^32]",
+   "source_ids": [
+    "s2",
+    "s3",
+    "s32"
+   ],
+   "location": "[2] Sections 1, 2.1 to 2.5, 5.1 to 5.9, 6.1 (FLAURA, FLAURA2), 7, 8, 14.3 to 14.5. Retrieved 2026-12-13.; [3] Sections 1, 2.1 to 2.8, 5.1 to 5.6, 6.1, 8, 14.1 to 14.4. Retrieved 2026-12-13.; [32] Abstract only. Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-94",
+   "file": "evidence.md",
+   "section": "Approved drugs and regimens",
+   "source_line": 94,
+   "text": "- Withdrawn or unapproved in the US: mobocertinib accelerated approval for exon 20 insertion (approved 15 September 2021, withdrawal date 15 July 2024 on the FDA list current 5 October 2026); patritumab deruxtecan BLA voluntarily withdrawn 29 May 2025 after HERTHENA-Lung02 OS was not significant; savolitinib, zipalertinib, ivonescimab and sacituzumab tirumotecan have no DailyMed US label (searched 13 December 2026). [^12][^20][^21][^19]",
+   "source_ids": [
+    "s12",
+    "s19",
+    "s20",
+    "s21"
+   ],
+   "location": "[12] Exkivity (mobocertinib) row and footnote defining withdrawal date. Retrieved 2026-12-13.; [19] , list page searched for lung and EGFR agents; plus DailyMed SPL name searches for zipalertinib, savolitinib, patritumab, ivonescimab, sacituzumab tirumotecan a; [20] Full release (sponsor source, not peer reviewed). Retrieved 2026-12-13.; [21] Trade press, secondary; regulatory status only; article read. Sponsor release on Business Wire returned HTTP 403 and the Taiho page did not download. The 13 Nov",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-98",
+   "file": "evidence.md",
+   "section": "Counseling, toxicity, and monitoring",
+   "source_line": 98,
+   "text": "- Benefit framing: treatment aims for prolonged disease control, not cure. First-line benefit figures come from randomized trials with active comparators; post-platinum exon 20 and datopotamab figures are single-arm. [^2][^3][^6][^7]",
+   "source_ids": [
+    "s2",
+    "s3",
+    "s6",
+    "s7"
+   ],
+   "location": "[2] Sections 1, 2.1 to 2.5, 5.1 to 5.9, 6.1 (FLAURA, FLAURA2), 7, 8, 14.3 to 14.5. Retrieved 2026-12-13.; [3] Sections 1, 2.1 to 2.8, 5.1 to 5.6, 6.1, 8, 14.1 to 14.4. Retrieved 2026-12-13.; [6] Sections 1.1, 2.1 to 2.5, 5.1 to 5.3, 6.1 (EGFR-mutated NSCLC), 14.1. Retrieved 2026-12-13.; [7] Sections 1, 2.1 to 2.4, 5.1 to 5.5, 6.1, 7, 8.2, 8.3, 12.2, 14. Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-99",
+   "file": "evidence.md",
+   "section": "Counseling, toxicity, and monitoring",
+   "source_line": 99,
+   "text": "- First-line OS, PFS and grade ≥3 rates with named comparators are in Treatment selection and Landmark evidence. FLAURA2 adds 24-month PFS 57% vs 41% with osimertinib alone; in a post hoc analysis grade ≥3 related events were most frequent during induction (43%) and fell during pemetrexed maintenance (25%) and osimertinib-only periods (14%). In MARIPOSA the excess grade ≥3 events with amivantamab-lazertinib were particularly skin, VTE and infusion-related events. [^25][^26][^27][^29]",
+   "source_ids": [
+    "s25",
+    "s26",
+    "s27",
+    "s29"
+   ],
+   "location": "[25] Abstract only. Retrieved 2026-12-13.; [26] Abstract only. Retrieved 2026-12-13.; [27] Abstract only. Retrieved 2026-12-13.; [29] Abstract only. Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-103",
+   "file": "evidence.md",
+   "section": "Counseling, toxicity, and monitoring",
+   "source_line": 103,
+   "text": "| Osimertinib (FLAURA n=279, label; NEJM 2020) | Serious 4% (label); grade ≥3 42% vs 47% with gefitinib or erlotinib [^2][^23] | 13% [^2] | Diarrhea 58%, stomatitis 32%; ILD 3.9%; QTc >500 ms 1.1%; keratitis 0.4%. Pooled monotherapy (n=1,813): ILD 4% (0.4% fatal), cardiomyopathy 3.8% [^2] |",
+   "source_ids": [
+    "s2",
+    "s23"
+   ],
+   "location": "[2] Sections 1, 2.1 to 2.5, 5.1 to 5.9, 6.1 (FLAURA, FLAURA2), 7, 8, 14.3 to 14.5. Retrieved 2026-12-13.; [23] Abstract only. Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-104",
+   "file": "evidence.md",
+   "section": "Counseling, toxicity, and monitoring",
+   "source_line": 104,
+   "text": "| Osimertinib plus platinum-pemetrexed (FLAURA2 n=276, label; NEJM 2026) | Serious 38%, fatal 7% (label); grade ≥3 70% vs 34% with osimertinib alone [^2][^26] | Osimertinib 11% (label); 12% vs 7% (NEJM) [^2][^26] | Rash 49%, diarrhea 43%, stomatitis 31%; ILD 3.3%; cardiomyopathy 9% (1.1% fatal); LVEF fall ≥10 points to <50% in 8%; QTc rise >60 ms 10.5% [^2] |",
+   "source_ids": [
+    "s2",
+    "s26"
+   ],
+   "location": "[2] Sections 1, 2.1 to 2.5, 5.1 to 5.9, 6.1 (FLAURA, FLAURA2), 7, 8, 14.3 to 14.5. Retrieved 2026-12-13.; [26] Abstract only. Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-105",
+   "file": "evidence.md",
+   "section": "Counseling, toxicity, and monitoring",
+   "source_line": 105,
+   "text": "| Amivantamab IV plus lazertinib (MARIPOSA n=421, label; NEJM 2025) | Serious 49%, fatal 7% (label); grade ≥3 80% vs 52% with osimertinib [^3][^29] | Amivantamab 34% [^3] | Rash 86% (grade 3 26%); infusion reactions 63% (grade 3 5%, grade 4 1%); VTE 36% (grade 3 10%, 2 fatal); hepatotoxicity 49% (grade 3 9.3%); ocular 16%; ILD 3.1% [^3][^5] |",
+   "source_ids": [
+    "s3",
+    "s5",
+    "s29"
+   ],
+   "location": "[3] Sections 1, 2.1 to 2.8, 5.1 to 5.6, 6.1, 8, 14.1 to 14.4. Retrieved 2026-12-13.; [5] Sections 1, 2.1 to 2.5, 5.1 to 5.6, 7, 8.2, 8.3, 8.6, 8.7. Retrieved 2026-12-13.; [29] Abstract only. Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-106",
+   "file": "evidence.md",
+   "section": "Counseling, toxicity, and monitoring",
+   "source_line": 106,
+   "text": "| Amivantamab SC plus lazertinib (PALOMA-3 n=206, post-osimertinib and platinum) | Serious 33%; fatal 5% [^4] | 13% [^4] | Administration reactions 13% vs 66% infusion reactions with IV; VTE 11% overall, 7% with and 17% without prophylactic anticoagulation; ILD 6% (1.9% fatal); rash 80% [^4][^15][^31] |",
+   "source_ids": [
+    "s4",
+    "s15",
+    "s31"
+   ],
+   "location": "[4] Sections 1, 2.1 to 2.7, 5.1 to 5.3, 6.1 (PALOMA-3), 12.3. Retrieved 2026-12-13.; [15] Full notice. Retrieved 2026-12-13.; [31] Open-access full text: Abstract, Results. Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-107",
+   "file": "evidence.md",
+   "section": "Counseling, toxicity, and monitoring",
+   "source_line": 107,
+   "text": "| Amivantamab plus carboplatin-pemetrexed (MARIPOSA-2 n=130; PAPILLON n=151; label) | Serious 32% and 37%; fatal 2.3% and 4.6% [^3] | Amivantamab 11% in each [^3] | Pooled n=281: infusion reactions 50%, rash 82% (grade 3 15%), ocular 16%, ILD 2.1% [^3] |",
+   "source_ids": [
+    "s3"
+   ],
+   "location": "[3] Sections 1, 2.1 to 2.8, 5.1 to 5.6, 6.1, 8, 14.1 to 14.4. Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-108",
+   "file": "evidence.md",
+   "section": "Counseling, toxicity, and monitoring",
+   "source_line": 108,
+   "text": "| Amivantamab monotherapy (CHRYSALIS exon 20 safety population n=129; single-agent warnings population n=302, label) | Serious 30% (n=129) [^3] | 11% (n=129) [^3] | n=129: rash 84%, infusion reactions 64%, paronychia 50%. n=302: infusion reactions 66% (65% at week 1 day 1, 0.4% at week 2), rash 74%, ILD 3.3% [^3] |",
+   "source_ids": [
+    "s3"
+   ],
+   "location": "[3] Sections 1, 2.1 to 2.8, 5.1 to 5.6, 6.1, 8, 14.1 to 14.4. Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-109",
+   "file": "evidence.md",
+   "section": "Counseling, toxicity, and monitoring",
+   "source_line": 109,
+   "text": "| Sunvozertinib (WU-KONG1B, label; single-arm) | Serious 41%, fatal 2.2% [^7] | 8% [^7] | Diarrhea 73% (grade 3 2.5%); nausea or vomiting 43%; dermatologic 68%; ocular 13%; ILD 1.7% [^7] |",
+   "source_ids": [
+    "s7"
+   ],
+   "location": "[7] Sections 1, 2.1 to 2.4, 5.1 to 5.5, 6.1, 7, 8.2, 8.3, 12.2, 14. Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-110",
+   "file": "evidence.md",
+   "section": "Counseling, toxicity, and monitoring",
+   "source_line": 110,
+   "text": "| Datopotamab deruxtecan (EGFR-mutated n=125, label; single-arm) | Serious 26%, fatal 1.6% [^6] | 8% [^6] | NSCLC pooled (n=484): ILD 7% with 1.7% fatal. All-tumor pooled (n=1,365): stomatitis 63% (grade 3 8%), ocular 38% [^6] |",
+   "source_ids": [
+    "s6"
+   ],
+   "location": "[6] Sections 1.1, 2.1 to 2.5, 5.1 to 5.3, 6.1 (EGFR-mutated NSCLC), 14.1. Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-112",
+   "file": "evidence.md",
+   "section": "Counseling, toxicity, and monitoring",
+   "source_line": 112,
+   "text": "These safety rates come from separate populations and definitions (label adverse reactions, any-cause adverse events); compare within a row's comparator only. [^2][^3][^6][^7]",
+   "source_ids": [
+    "s2",
+    "s3",
+    "s6",
+    "s7"
+   ],
+   "location": "[2] Sections 1, 2.1 to 2.5, 5.1 to 5.9, 6.1 (FLAURA, FLAURA2), 7, 8, 14.3 to 14.5. Retrieved 2026-12-13.; [3] Sections 1, 2.1 to 2.8, 5.1 to 5.6, 6.1, 8, 14.1 to 14.4. Retrieved 2026-12-13.; [6] Sections 1.1, 2.1 to 2.5, 5.1 to 5.3, 6.1 (EGFR-mutated NSCLC), 14.1. Retrieved 2026-12-13.; [7] Sections 1, 2.1 to 2.4, 5.1 to 5.5, 6.1, 7, 8.2, 8.3, 12.2, 14. Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-114",
+   "file": "evidence.md",
+   "section": "Counseling, toxicity, and monitoring",
+   "source_line": 114,
+   "text": "- VTE prophylaxis with amivantamab-lazertinib: give prophylactic anticoagulation for the first 4 months; vitamin K antagonists are not recommended. PALOMA-3 used a direct oral anticoagulant or low-molecular-weight heparin. [^3][^4][^5]",
+   "source_ids": [
+    "s3",
+    "s4",
+    "s5"
+   ],
+   "location": "[3] Sections 1, 2.1 to 2.8, 5.1 to 5.6, 6.1, 8, 14.1 to 14.4. Retrieved 2026-12-13.; [4] Sections 1, 2.1 to 2.7, 5.1 to 5.3, 6.1 (PALOMA-3), 12.3. Retrieved 2026-12-13.; [5] Sections 1, 2.1 to 2.5, 5.1 to 5.6, 7, 8.2, 8.3, 8.6, 8.7. Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-115",
+   "file": "evidence.md",
+   "section": "Counseling, toxicity, and monitoring",
+   "source_line": 115,
+   "text": "- Dermatologic prophylaxis from day 1 of any amivantamab regimen: doxycycline or minocycline 100 mg twice daily for 12 weeks, then clindamycin 1% scalp lotion daily for the next 9 months, chlorhexidine 4% hand and foot wash daily, ceramide-based moisturizer, sun protection during and for 2 months after. COCOON (randomized, n=201): grade ≥2 dermatologic events by week 12 in 42% vs 75% with standard care (OR 0.24). [^3][^30]",
+   "source_ids": [
+    "s3",
+    "s30"
+   ],
+   "location": "[3] Sections 1, 2.1 to 2.8, 5.1 to 5.6, 6.1, 8, 14.1 to 14.4. Retrieved 2026-12-13.; [30] Abstract only; registry NCT06120140 status read. Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-116",
+   "file": "evidence.md",
+   "section": "Counseling, toxicity, and monitoring",
+   "source_line": 116,
+   "text": "- Infusion reactions: premedicate before every amivantamab dose. IV initial split dose: dexamethasone 8 mg by mouth twice daily on week 1 days −2 and −1 and one dose 1 hour before on day 1; on day 1 dexamethasone 20 mg IV, diphenhydramine 25 to 50 mg and acetaminophen 650 to 1,000 mg; on day 2 dexamethasone 10 mg IV with diphenhydramine and acetaminophen; every later infusion diphenhydramine and acetaminophen, with optional dexamethasone 10 mg IV. After prolonged dose interruptions, restart the week 1 day 1 IV dexamethasone, diphenhydramine and acetaminophen. SC requires a glucocorticoid at the first dose only, then antihistamine and antipyretic at every dose. [^3][^4]",
+   "source_ids": [
+    "s3",
+    "s4"
+   ],
+   "location": "[3] Sections 1, 2.1 to 2.8, 5.1 to 5.6, 6.1, 8, 14.1 to 14.4. Retrieved 2026-12-13.; [4] Sections 1, 2.1 to 2.7, 5.1 to 5.3, 6.1 (PALOMA-3), 12.3. Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-122",
+   "file": "evidence.md",
+   "section": "Counseling, toxicity, and monitoring",
+   "source_line": 122,
+   "text": "| Osimertinib (alone or with chemotherapy) | CBC with differential before and periodically; LVEF at baseline and during treatment (all patients with chemotherapy; risk factors with monotherapy); ECG and electrolytes periodically if QT risk; CPK if muscle symptoms [^2] | Any-grade ILD in patients without recent chemoradiation: stop permanently. QTc >500 ms on two ECGs: hold until <481 ms, resume 40 mg; QTc with life-threatening arrhythmia: stop. Symptomatic heart failure: stop. Grade ≥3 other: hold up to 3 weeks. Eye pain or red eye: ophthalmology. Suspected aplastic anemia or SJS/TEN: hold [^2] |",
+   "source_ids": [
+    "s2"
+   ],
+   "location": "[2] Sections 1, 2.1 to 2.5, 5.1 to 5.9, 6.1 (FLAURA, FLAURA2), 7, 8, 14.3 to 14.5. Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-123",
+   "file": "evidence.md",
+   "section": "Counseling, toxicity, and monitoring",
+   "source_line": 123,
+   "text": "| Amivantamab (IV or SC) with lazertinib | Liver tests before and during lazertinib; VTE symptoms, especially months 1 to 4 (median onset 84 days); skin review every visit; eye symptoms [^3][^5] | Grade 1 to 2 infusion reaction: interrupt and resume at 50% rate; grade 4 or anaphylaxis: stop amivantamab. Suspected ILD: hold both; confirmed: stop both. Grade 2 to 3 VTE: hold, anticoagulate, resume same dose; grade 4 or recurrent on therapeutic anticoagulation: stop amivantamab, may continue lazertinib. Grade 3 rash: hold both, resume amivantamab reduced. Grade 3 to 4 hepatotoxicity: hold both [^3][^5] |",
+   "source_ids": [
+    "s3",
+    "s5"
+   ],
+   "location": "[3] Sections 1, 2.1 to 2.8, 5.1 to 5.6, 6.1, 8, 14.1 to 14.4. Retrieved 2026-12-13.; [5] Sections 1, 2.1 to 2.5, 5.1 to 5.6, 7, 8.2, 8.3, 8.6, 8.7. Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-124",
+   "file": "evidence.md",
+   "section": "Counseling, toxicity, and monitoring",
+   "source_line": 124,
+   "text": "| Amivantamab with carboplatin-pemetrexed | CBC each cycle; skin and infusion reactions as above [^3] | Same amivantamab rules; chemotherapy per component labels [^3] |",
+   "source_ids": [
+    "s3"
+   ],
+   "location": "[3] Sections 1, 2.1 to 2.8, 5.1 to 5.6, 6.1, 8, 14.1 to 14.4. Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-125",
+   "file": "evidence.md",
+   "section": "Counseling, toxicity, and monitoring",
+   "source_line": 125,
+   "text": "| Sunvozertinib | Diarrhea, nausea and skin symptoms; eye symptoms [^7] | Grade 2 to 3 diarrhea: hold, loperamide, resume same dose first time; grade 4: hold, resume lower if resolved within 3 weeks. Suspected ILD: hold; confirmed: stop. Suspected ulcerative keratitis: hold; confirmed: stop. Stop contact lenses until eyes reviewed [^7] |",
+   "source_ids": [
+    "s7"
+   ],
+   "location": "[7] Sections 1, 2.1 to 2.4, 5.1 to 5.5, 6.1, 7, 8.2, 8.3, 12.2, 14. Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-126",
+   "file": "evidence.md",
+   "section": "Counseling, toxicity, and monitoring",
+   "source_line": 126,
+   "text": "| Datopotamab deruxtecan | Visual acuity and slit lamp every 3 cycles; oral mucosa; respiratory symptoms; observe at least 1 hour after the first two infusions [^6] | Asymptomatic grade 1 ILD: hold until resolved; symptomatic grade ≥2 ILD: stop and give steroids. Confluent keratitis or 3-line acuity loss: hold. Grade 3 stomatitis: hold, resume reduced; grade 4: stop. Grade 3 to 4 infusion reaction: stop [^6] |",
+   "source_ids": [
+    "s6"
+   ],
+   "location": "[6] Sections 1.1, 2.1 to 2.5, 5.1 to 5.3, 6.1 (EGFR-mutated NSCLC), 14.1. Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-128",
+   "file": "evidence.md",
+   "section": "Counseling, toxicity, and monitoring",
+   "source_line": 128,
+   "text": "- Urgent contact: new or worse cough, breathlessness or fever (ILD); leg swelling, chest pain or sudden breathlessness (VTE, amivantamab-lazertinib); severe or spreading rash or blistering; eye pain, redness or vision change; palpitations or fainting; yellow skin or dark urine; diarrhea not controlled by loperamide; severe mouth sores (datopotamab). [^2][^3][^5][^6][^7]",
+   "source_ids": [
+    "s2",
+    "s3",
+    "s5",
+    "s6",
+    "s7"
+   ],
+   "location": "[2] Sections 1, 2.1 to 2.5, 5.1 to 5.9, 6.1 (FLAURA, FLAURA2), 7, 8, 14.3 to 14.5. Retrieved 2026-12-13.; [3] Sections 1, 2.1 to 2.8, 5.1 to 5.6, 6.1, 8, 14.1 to 14.4. Retrieved 2026-12-13.; [5] Sections 1, 2.1 to 2.5, 5.1 to 5.6, 7, 8.2, 8.3, 8.6, 8.7. Retrieved 2026-12-13.; [6] Sections 1.1, 2.1 to 2.5, 5.1 to 5.3, 6.1 (EGFR-mutated NSCLC), 14.1. Retrieved 2026-12-13.; [7] Sections 1, 2.1 to 2.4, 5.1 to 5.5, 6.1, 7, 8.2, 8.3, 12.2, 14. Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-129",
+   "file": "evidence.md",
+   "section": "Counseling, toxicity, and monitoring",
+   "source_line": 129,
+   "text": "- Effects that shape daily life: nail toxicity occurred in 71% with amivantamab-lazertinib (grade 3 or 4 in 11%) vs 34% with osimertinib in MARIPOSA; any-grade ILD on osimertinib ends osimertinib permanently outside the post-chemoradiation setting. [^2][^3]",
+   "source_ids": [
+    "s2",
+    "s3"
+   ],
+   "location": "[2] Sections 1, 2.1 to 2.5, 5.1 to 5.9, 6.1 (FLAURA, FLAURA2), 7, 8, 14.3 to 14.5. Retrieved 2026-12-13.; [3] Sections 1, 2.1 to 2.8, 5.1 to 5.6, 6.1, 8, 14.1 to 14.4. Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-135",
+   "file": "evidence.md",
+   "section": "Surveillance and treatment de-escalation",
+   "source_line": 135,
+   "text": "| MARIPOSA | Tumor assessment every 8 weeks for 30 months, then every 12 weeks until progression [^3] |",
+   "source_ids": [
+    "s3"
+   ],
+   "location": "[3] Sections 1, 2.1 to 2.8, 5.1 to 5.6, 6.1, 8, 14.1 to 14.4. Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-136",
+   "file": "evidence.md",
+   "section": "Surveillance and treatment de-escalation",
+   "source_line": 136,
+   "text": "| MARIPOSA-2 | Every 6 weeks for the first 12 months, then every 12 weeks; serial brain MRI in all patients [^3] |",
+   "source_ids": [
+    "s3"
+   ],
+   "location": "[3] Sections 1, 2.1 to 2.8, 5.1 to 5.6, 6.1, 8, 14.1 to 14.4. Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-137",
+   "file": "evidence.md",
+   "section": "Surveillance and treatment de-escalation",
+   "source_line": 137,
+   "text": "| FLAURA2 | Assessment interval not stated in the label sections retrieved; baseline brain scans in all patients were reviewed by BICR [^2] |",
+   "source_ids": [
+    "s2"
+   ],
+   "location": "[2] Sections 1, 2.1 to 2.5, 5.1 to 5.9, 6.1 (FLAURA, FLAURA2), 7, 8, 14.3 to 14.5. Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-139",
+   "file": "evidence.md",
+   "section": "Surveillance and treatment de-escalation",
+   "source_line": 139,
+   "text": "- These are trial assessment schedules, not a validated surveillance cadence. Include brain MRI at a comparable interval when CNS disease was present, and image early for new neurologic or respiratory symptoms. [^2][^3]",
+   "source_ids": [
+    "s2",
+    "s3"
+   ],
+   "location": "[2] Sections 1, 2.1 to 2.5, 5.1 to 5.9, 6.1 (FLAURA, FLAURA2), 7, 8, 14.3 to 14.5. Retrieved 2026-12-13.; [3] Sections 1, 2.1 to 2.8, 5.1 to 5.6, 6.1, 8, 14.1 to 14.4. Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-140",
+   "file": "evidence.md",
+   "section": "Surveillance and treatment de-escalation",
+   "source_line": 140,
+   "text": "- De-escalation: in FLAURA2, carboplatin or cisplatin stops after 4 cycles; pemetrexed maintenance and osimertinib continue. No trial supports stopping a TKI after complete response or ctDNA clearance. [^2][^25]",
+   "source_ids": [
+    "s2",
+    "s25"
+   ],
+   "location": "[2] Sections 1, 2.1 to 2.5, 5.1 to 5.9, 6.1 (FLAURA, FLAURA2), 7, 8, 14.3 to 14.5. Retrieved 2026-12-13.; [25] Abstract only. Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-141",
+   "file": "evidence.md",
+   "section": "Surveillance and treatment de-escalation",
+   "source_line": 141,
+   "text": "- Anticoagulant prophylaxis with amivantamab-lazertinib may be stopped after 4 months if there are no signs of VTE; oral antibiotic prophylaxis stops at 12 weeks and scalp clindamycin after a further 9 months. [^3][^5]",
+   "source_ids": [
+    "s3",
+    "s5"
+   ],
+   "location": "[3] Sections 1, 2.1 to 2.8, 5.1 to 5.6, 6.1, 8, 14.1 to 14.4. Retrieved 2026-12-13.; [5] Sections 1, 2.1 to 2.5, 5.1 to 5.6, 7, 8.2, 8.3, 8.6, 8.7. Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-148",
+   "file": "evidence.md",
+   "section": "Landmark evidence",
+   "source_line": 148,
+   "text": "| FLAURA | Untreated advanced exon 19 deletion or L858R, WHO PS 0 to 1, stable CNS metastases allowed | 556 randomized (279 vs 277) | Osimertinib 80 mg daily until progression | Gefitinib 250 mg or erlotinib 150 mg daily | Investigator PFS 18.9 vs 10.2 months, HR 0.46 (0.37 to 0.57). OS 38.6 vs 31.8 months, HR 0.80 (0.64 to 1.00), P = .046 [^2][^22][^23] | Label DOR 17.6 (13.8 to 22.0) vs 9.6 (8.3 to 11.1) months [^2] | Grade ≥3 42% vs 47% [^23] | Osimertinib monotherapy remains a labeled first-line option with OS benefit over gefitinib or erlotinib; 47% of control patients receiving later therapy got osimertinib first [^2] |",
+   "source_ids": [
+    "s2",
+    "s22",
+    "s23"
+   ],
+   "location": "[2] Sections 1, 2.1 to 2.5, 5.1 to 5.9, 6.1 (FLAURA, FLAURA2), 7, 8, 14.3 to 14.5. Retrieved 2026-12-13.; [22] Abstract only. Retrieved 2026-12-13.; [23] Abstract only. Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-149",
+   "file": "evidence.md",
+   "section": "Landmark evidence",
+   "source_line": 149,
+   "text": "| FLAURA2 | Untreated advanced nonsquamous, exon 19 deletion or L858R, WHO PS 0 to 1 | 557 randomized (279 vs 278) | Osimertinib plus pemetrexed and platinum for 4 cycles, then osimertinib plus pemetrexed maintenance, until intolerance or investigator-judged loss of clinical benefit | Osimertinib alone | Investigator PFS 25.5 vs 16.7 months, HR 0.62 (0.49 to 0.79). Final OS 47.5 vs 37.6 months, HR 0.77 (0.61 to 0.96), P = .02 [^2][^25][^26] | Label DOR 24.9 (22.1 to NE) vs 17.9 (15.2 to 20.9) months [^2] | Grade ≥3 70% vs 34%; serious 38%, fatal 7% in combination arm [^2][^26] | OS gain with chemotherapy-related toxicity; nonsquamous only; 64% Asian [^2][^56] |",
+   "source_ids": [
+    "s2",
+    "s25",
+    "s26",
+    "s56"
+   ],
+   "location": "[2] Sections 1, 2.1 to 2.5, 5.1 to 5.9, 6.1 (FLAURA, FLAURA2), 7, 8, 14.3 to 14.5. Retrieved 2026-12-13.; [25] Abstract only. Retrieved 2026-12-13.; [26] Abstract only. Retrieved 2026-12-13.; [56] Status, eligibility. Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-150",
+   "file": "evidence.md",
+   "section": "Landmark evidence",
+   "source_line": 150,
+   "text": "| MARIPOSA | Untreated locally advanced or metastatic exon 19 deletion or L858R by local test; stable or asymptomatic brain metastases allowed; ILD excluded | 858 in the two compared arms (429 vs 429); 216 lazertinib-alone arm not used for efficacy | Amivantamab IV plus lazertinib 240 mg until progression | Osimertinib 80 mg daily (blinded) | BICR PFS 23.7 vs 16.6 months, HR 0.70 (0.58 to 0.85). OS HR 0.75 (0.61 to 0.92), median NR vs 36.7 months; 3-year OS 60% vs 51% [^3][^28][^29] | DOR 25.8 (20.1 to NE) vs 16.7 (14.8 to 18.5) months in confirmed responders; median OS follow-up 37.8 months [^3][^29] | Grade ≥3 80% vs 52%; VTE 36%, infusion reactions 63% [^3][^29] | OS gain with more toxicity and IV burden; the current label adds 4-month anticoagulant prophylaxis and dermatologic prophylaxis, and COCOON tested skin prophylaxis separately [^3][^30] |",
+   "source_ids": [
+    "s3",
+    "s28",
+    "s29",
+    "s30"
+   ],
+   "location": "[3] Sections 1, 2.1 to 2.8, 5.1 to 5.6, 6.1, 8, 14.1 to 14.4. Retrieved 2026-12-13.; [28] Abstract only. Retrieved 2026-12-13.; [29] Abstract only. Retrieved 2026-12-13.; [30] Abstract only; registry NCT06120140 status read. Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-151",
+   "file": "evidence.md",
+   "section": "Landmark evidence",
+   "source_line": 151,
+   "text": "| MARIPOSA-2 | Progression on osimertinib as most recent line (first or second line), ECOG 0 to 1, stable brain metastases allowed | 394 in the labeled comparison (131 vs 263); 263 in the amivantamab-lazertinib-chemotherapy arm not labeled | Amivantamab plus carboplatin (up to 12 weeks) and pemetrexed until progression | Carboplatin-pemetrexed | BICR PFS 6.3 vs 4.2 months, HR 0.48 (0.36 to 0.64). OS second interim 17.7 vs 15.3 months, HR 0.73 (0.54 to 0.99), not statistically significant [^3][^32] | DOR 6.9 (5.5 to NE) vs 5.6 (4.2 to 9.6) months; intracranial PFS 12.5 vs 8.3 months [^3][^32] | Serious 32%, fatal 2.3% (label) [^3] | Only randomized post-osimertinib regimen with FDA label; enrolled before amivantamab-lazertinib first line [^3][^57] |",
+   "source_ids": [
+    "s3",
+    "s32",
+    "s57"
+   ],
+   "location": "[3] Sections 1, 2.1 to 2.8, 5.1 to 5.6, 6.1, 8, 14.1 to 14.4. Retrieved 2026-12-13.; [32] Abstract only. Retrieved 2026-12-13.; [57] Status, eligibility. Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-152",
+   "file": "evidence.md",
+   "section": "Landmark evidence",
+   "source_line": 152,
+   "text": "| PAPILLON | Untreated exon 20 insertion, ECOG 0 to 1, treated stable brain metastases allowed, ILD excluded | 308 (153 vs 155) | Amivantamab plus carboplatin (up to 12 weeks) and pemetrexed until progression or unacceptable toxicity | Carboplatin-pemetrexed; crossover to amivantamab allowed | BICR PFS 11.4 vs 6.7 months, HR 0.40 (0.30 to 0.53). Interim OS HR 0.67 (0.42 to 1.09) [^3][^33] | DOR 10.1 (8.5 to 13.9) vs 5.6 (4.4 to 6.9) months [^3] | Serious 37%, fatal 4.6% [^3] | Standard first line for exon 20 insertion; 48% of chemotherapy patients crossed over [^3] |",
+   "source_ids": [
+    "s3",
+    "s33"
+   ],
+   "location": "[3] Sections 1, 2.1 to 2.8, 5.1 to 5.6, 6.1, 8, 14.1 to 14.4. Retrieved 2026-12-13.; [33] Abstract only. Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-153",
+   "file": "evidence.md",
+   "section": "Landmark evidence",
+   "source_line": 153,
+   "text": "| AURA3 (legacy) | T790M-positive after first-line EGFR TKI | 419 (279 vs 140) | Osimertinib 80 mg daily until intolerance, progression or investigator-judged loss of benefit | Platinum-pemetrexed up to 6 cycles with optional pemetrexed maintenance | PFS 10.1 vs 4.4 months, HR 0.30 (0.23 to 0.41). OS 26.8 vs 22.5 months, HR 0.87 (0.67 to 1.12) [^2][^35] | DOR 11.0 vs 4.2 months [^2] | Grade ≥3 23% vs 47% [^35] | Applies only after earlier-generation TKIs; 71% crossover [^2] |",
+   "source_ids": [
+    "s2",
+    "s35"
+   ],
+   "location": "[2] Sections 1, 2.1 to 2.5, 5.1 to 5.9, 6.1 (FLAURA, FLAURA2), 7, 8, 14.3 to 14.5. Retrieved 2026-12-13.; [35] Abstract only. Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-160",
+   "file": "evidence.md",
+   "section": "Landmark evidence",
+   "source_line": 160,
+   "text": "| KEYNOTE-789 | Stage IV nonsquamous exon 19 deletion or L858R after EGFR TKI; prior first- or second-line osimertinib in 48.2% | 492 | Pembrolizumab 200 mg every 3 weeks up to 35 cycles plus pemetrexed-platinum 4 cycles then pemetrexed, vs placebo plus same chemotherapy | PFS 5.6 vs 5.5 months, HR 0.80 (0.65 to 0.97), P = .0122 (not significant at its threshold); OS 15.9 vs 14.7 months, HR 0.84 (0.69 to 1.02) [^36] | Negative; do not add PD-1 to chemotherapy after TKI [^36] |",
+   "source_ids": [
+    "s36"
+   ],
+   "location": "[36] Open-access full text: Methods, Results, Table 1, Discussion. Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-161",
+   "file": "evidence.md",
+   "section": "Landmark evidence",
+   "source_line": 161,
+   "text": "| CheckMate 722 | EGFR-mutated metastatic NSCLC after EGFR TKI (T790M-negative after earlier-generation TKI, or after osimertinib); prior osimertinib 22.2% vs 24.0% | 294 | Nivolumab plus platinum doublet vs platinum doublet | PFS 5.6 vs 5.4 months, HR 0.75 (0.56 to 1.00), P = .0528; OS 19.4 vs 15.9 months; grade 3 to 4 related events 44.7% vs 29.4% [^37] | Negative primary endpoint; post hoc subgroup trends only [^37] |",
+   "source_ids": [
+    "s37"
+   ],
+   "location": "[37] Open-access full text: Abstract, Methods, Discussion. Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-162",
+   "file": "evidence.md",
+   "section": "Landmark evidence",
+   "source_line": 162,
+   "text": "| IMpower150 EGFR subgroup | Chemotherapy-naive metastatic nonsquamous, enrolled March 2015 to December 2016; EGFR-positive subgroup includes TKI-pretreated patients, and only 10 patients had prior osimertinib, as reported by the KEYNOTE-789 Discussion [^36] | 124 EGFR-positive of 1,202 | Atezolizumab-bevacizumab-carboplatin-paclitaxel vs bevacizumab-carboplatin-paclitaxel | Sensitizing EGFR, final OS HR 0.60 (0.31 to 1.14); prior TKI HR 0.74 (0.38 to 1.46); atezolizumab without bevacizumab HR 1.0 [^38][^39] | Exploratory subgroup in a pre-osimertinib era; not a basis for routine use [^36][^38][^39] |",
+   "source_ids": [
+    "s36",
+    "s38",
+    "s39"
+   ],
+   "location": "[36] Open-access full text: Methods, Results, Table 1, Discussion. Retrieved 2026-12-13.; [38] Abstract only. Retrieved 2026-12-13.; [39] Abstract only. Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-163",
+   "file": "evidence.md",
+   "section": "Landmark evidence",
+   "source_line": 163,
+   "text": "| HARMONi (ivonescimab, not FDA-approved) | Nonsquamous after third-generation EGFR TKI, Asia, Europe, North America | 438 | Ivonescimab 20 mg/kg plus carboplatin-pemetrexed vs placebo plus same | PFS 6.8 vs 4.4 months, HR 0.52 (0.41 to 0.66); OS 16.8 vs 14.0 months, HR 0.79 (0.62 to 1.01) [^44] | PFS positive, OS not significant; contrasts with China-only HARMONi-A OS HR 0.74 (0.58 to 0.95) [^44][^45] |",
+   "source_ids": [
+    "s44",
+    "s45"
+   ],
+   "location": "[44] Abstract only. Retrieved 2026-12-13.; [45] Abstract only (PMC record returned front matter only). Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-164",
+   "file": "evidence.md",
+   "section": "Landmark evidence",
+   "source_line": 164,
+   "text": "| HERTHENA-Lung02 (patritumab deruxtecan) | After third-generation EGFR TKI | Not reported in retrieved source | Patritumab deruxtecan vs platinum-pemetrexed | PFS significant; OS not significant (topline, sponsor release) [^20][^63] | BLA withdrawn; the phase 2 HERTHENA-Lung01 ORR 29.8% (n=225) did not translate into OS [^20][^41] |",
+   "source_ids": [
+    "s20",
+    "s41",
+    "s63"
+   ],
+   "location": "[20] Full release (sponsor source, not peer reviewed). Retrieved 2026-12-13.; [41] Abstract only. Retrieved 2026-12-13.; [63] Status, arms, primary outcome. Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-170",
+   "file": "evidence.md",
+   "section": "Landmark evidence",
+   "source_line": 170,
+   "text": "| TROPION-Lung05 and TROPION-Lung01 EGFR pool (label) | After EGFR-directed therapy and platinum, 114 (84% prior osimertinib, 57% three or more lines) | Datopotamab deruxtecan 6 mg/kg every 3 weeks | BICR ORR 45% (35 to 54); DOR 6.5 months (4.2 to 8.4); investigator ORR 34% in TROPION-Lung05 [^6] | Accelerated approval. JTO pooled exploratory analysis (n=117): PFS 5.8 and OS 15.6 months, no comparator [^6][^40] |",
+   "source_ids": [
+    "s6",
+    "s40"
+   ],
+   "location": "[6] Sections 1.1, 2.1 to 2.5, 5.1 to 5.3, 6.1 (EGFR-mutated NSCLC), 14.1. Retrieved 2026-12-13.; [40] Abstract only. Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-171",
+   "file": "evidence.md",
+   "section": "Landmark evidence",
+   "source_line": 171,
+   "text": "| CHRYSALIS (label) | Exon 20 insertion after platinum, 81 | Amivantamab monotherapy | ORR 40% (29 to 51); DOR 11.1 months (6.9 to NE) [^3] | Single-arm; 46% prior immunotherapy [^3] |",
+   "source_ids": [
+    "s3"
+   ],
+   "location": "[3] Sections 1, 2.1 to 2.8, 5.1 to 5.6, 6.1, 8, 14.1 to 14.4. Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-172",
+   "file": "evidence.md",
+   "section": "Landmark evidence",
+   "source_line": 172,
+   "text": "| WU-KONG1B (label and JCO) | Exon 20 insertion after platinum, 85 at 200 mg | Sunvozertinib 200 mg daily | ORR 46% (35 to 57); DOR 11.1 months (8.2 to NE) [^7][^34] | Accelerated approval; grade ≥3 related diarrhea 2.2% at 200 mg vs 18% at 300 mg [^34] |",
+   "source_ids": [
+    "s7",
+    "s34"
+   ],
+   "location": "[7] Sections 1, 2.1 to 2.4, 5.1 to 5.5, 6.1, 7, 8.2, 8.3, 12.2, 14. Retrieved 2026-12-13.; [34] Abstract only. Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-173",
+   "file": "evidence.md",
+   "section": "Landmark evidence",
+   "source_line": 173,
+   "text": "| Afatinib LUX-Lung 2, 3 and 6 post hoc | TKI-naive uncommon mutations, 75 | Afatinib | Point mutations or duplications: ORR 71.1% (27/38), PFS 10.7 months. De novo T790M ORR 14.3%; exon 20 insertion ORR 8.7% [^50] | Post hoc; supports afatinib for G719X, L861Q, S768I, not exon 20 insertion [^8][^50] |",
+   "source_ids": [
+    "s8",
+    "s50"
+   ],
+   "location": "[8] Sections 1, 2.1, 2.2, 14.1 (uncommon mutation pooled analysis, Table 6). Retrieved 2026-12-13.; [50] Abstract only. Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-174",
+   "file": "evidence.md",
+   "section": "Landmark evidence",
+   "source_line": 174,
+   "text": "| KCSG-LU15-09 | Uncommon mutations excluding exon 20 insertion and T790M, 36 evaluable; 61% first line | Osimertinib 80 mg | ORR 50% (33 to 67); PFS 8.2 months; DOR 11.2 months [^51] | Single-arm Korean phase 2; off-label [^51] |",
+   "source_ids": [
+    "s51"
+   ],
+   "location": "[51] Abstract only (PMC body not returned). Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-175",
+   "file": "evidence.md",
+   "section": "Landmark evidence",
+   "source_line": 175,
+   "text": "| SAVANNAH | Post-osimertinib, MET IHC 3+ ≥90% and/or FISH ≥10, 80 | Savolitinib 300 mg twice daily plus osimertinib | Investigator ORR 56.3% (44.7 to 67.3); BICR ORR 55.0%; BICR DOR 9.9 months [^42] | Phase 2; no US label; peripheral edema 46% [^42] |",
+   "source_ids": [
+    "s42"
+   ],
+   "location": "[42] Abstract only. Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-176",
+   "file": "evidence.md",
+   "section": "Landmark evidence",
+   "source_line": 176,
+   "text": "| OptiTROP-Lung04 | Nonsquamous after EGFR TKI, China, 376 | Sacituzumab tirumotecan vs platinum-pemetrexed | PFS 8.3 vs 4.3 months, HR 0.49 (0.39 to 0.62); OS HR 0.60 (0.44 to 0.82) [^43] | Randomized OS benefit but China-only and no US label [^43] |",
+   "source_ids": [
+    "s43"
+   ],
+   "location": "[43] Abstract only. Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-177",
+   "file": "evidence.md",
+   "section": "Landmark evidence",
+   "source_line": 177,
+   "text": "| BLOOM | Leptomeningeal metastases after EGFR TKI, 41 | Osimertinib 160 mg daily | BICR leptomeningeal ORR 62% (45 to 78); DOR 15.2 months; OS 11.0 months [^49] | Single-arm; dose above the label [^2][^49] |",
+   "source_ids": [
+    "s2",
+    "s49"
+   ],
+   "location": "[2] Sections 1, 2.1 to 2.5, 5.1 to 5.9, 6.1 (FLAURA, FLAURA2), 7, 8, 14.3 to 14.5. Retrieved 2026-12-13.; [49] Open-access full text: Abstract, Results, Discussion. Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-178",
+   "file": "evidence.md",
+   "section": "Landmark evidence",
+   "source_line": 178,
+   "text": "| FLAURA CNS subset | Untreated with measurable or nonmeasurable CNS lesions, 128 | Osimertinib vs gefitinib or erlotinib | CNS PFS HR 0.48 (0.26 to 0.86), nominal [^24] | Brain scans not mandated; exploratory [^24] |",
+   "source_ids": [
+    "s24"
+   ],
+   "location": "[24] Abstract only. Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-182",
+   "file": "evidence.md",
+   "section": "Landmark evidence",
+   "source_line": 182,
+   "text": "- FLAURA: locally advanced or metastatic adenocarcinoma not amenable to curative surgery or radiotherapy, exon 19 deletion or L858R, WHO PS 0 to 1; symptomatic unstable brain metastases excluded unless definitively treated, off steroids and neurologically stable for 2 weeks (current registry text); 7% had prior neoadjuvant or adjuvant chemotherapy. The labeled CNS subset is 41 patients with measurable lesions among 200 with baseline scans. [^2][^24][^64]",
+   "source_ids": [
+    "s2",
+    "s24",
+    "s64"
+   ],
+   "location": "[2] Sections 1, 2.1 to 2.5, 5.1 to 5.9, 6.1 (FLAURA, FLAURA2), 7, 8, 14.3 to 14.5. Retrieved 2026-12-13.; [24] Abstract only. Retrieved 2026-12-13.; [64] Status, eligibility. Current registry eligibility, not historical. Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-183",
+   "file": "evidence.md",
+   "section": "Landmark evidence",
+   "source_line": 183,
+   "text": "- FLAURA2: current registry eligibility requires nonsquamous histology (mixed allowed), untreated advanced disease and WHO PS 0 to 1, and excludes any history of ILD or drug-induced ILD, radiation pneumonitis requiring steroids, or active ILD (current registry text); 96% had central cobas v2 confirmation. Enrollment-era protocol versions were not retrieved. [^2][^56]",
+   "source_ids": [
+    "s2",
+    "s56"
+   ],
+   "location": "[2] Sections 1, 2.1 to 2.5, 5.1 to 5.9, 6.1 (FLAURA, FLAURA2), 7, 8, 14.3 to 14.5. Retrieved 2026-12-13.; [56] Status, eligibility. Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-184",
+   "file": "evidence.md",
+   "section": "Landmark evidence",
+   "source_line": 184,
+   "text": "- MARIPOSA: the efficacy comparison is 858 patients in two arms; the lazertinib-alone arm (n=216) is excluded. Current registry text allows prior adjuvant or neoadjuvant therapy for stage I to II disease if more than 12 months before advanced disease, and excludes active or past leptomeningeal disease and active or past ILD/pneumonitis, including drug-induced or radiation ILD/pneumonitis. Retrospective cobas testing was evaluable in 544 of 858 (63%), with 3% negative. [^3][^28][^55]",
+   "source_ids": [
+    "s3",
+    "s28",
+    "s55"
+   ],
+   "location": "[3] Sections 1, 2.1 to 2.8, 5.1 to 5.6, 6.1, 8, 14.1 to 14.4. Retrieved 2026-12-13.; [28] Abstract only. Retrieved 2026-12-13.; [55] Status, eligibility. Current registry eligibility, not historical. Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-185",
+   "file": "evidence.md",
+   "section": "Landmark evidence",
+   "source_line": 185,
+   "text": "- MARIPOSA-2: osimertinib monotherapy as the most recent line, either first line or after an earlier-generation TKI; randomization stratified by osimertinib line. The labeled comparison is amivantamab-chemotherapy (n=131) vs chemotherapy (n=263); the modified lazertinib arm is separate and changed mid-study to start lazertinib after carboplatin. [^3][^32][^57]",
+   "source_ids": [
+    "s3",
+    "s32",
+    "s57"
+   ],
+   "location": "[3] Sections 1, 2.1 to 2.8, 5.1 to 5.6, 6.1, 8, 14.1 to 14.4. Retrieved 2026-12-13.; [32] Abstract only. Retrieved 2026-12-13.; [57] Status, eligibility. Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-186",
+   "file": "evidence.md",
+   "section": "Landmark evidence",
+   "source_line": 186,
+   "text": "- PAPILLON: untreated exon 20 insertion, ECOG 0 to 1, brain metastases eligible after definitive treatment and 2 weeks off steroids, ILD, drug-induced ILD or radiation pneumonitis history excluded (current registry text). [^3][^58]",
+   "source_ids": [
+    "s3",
+    "s58"
+   ],
+   "location": "[3] Sections 1, 2.1 to 2.8, 5.1 to 5.6, 6.1, 8, 14.1 to 14.4. Retrieved 2026-12-13.; [58] Status, eligibility. Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-187",
+   "file": "evidence.md",
+   "section": "Landmark evidence",
+   "source_line": 187,
+   "text": "- Datopotamab deruxtecan: label pool of 114 combines 77 from single-arm TROPION-Lung05 and 37 EGFR-mutated patients from the docetaxel-controlled TROPION-Lung01; the JTO pool of 117 overlaps and must not be added. Both excluded steroid-requiring ILD, ongoing ILD, significant corneal disease and untreated symptomatic brain metastases. [^6][^40]",
+   "source_ids": [
+    "s6",
+    "s40"
+   ],
+   "location": "[6] Sections 1.1, 2.1 to 2.5, 5.1 to 5.3, 6.1 (EGFR-mutated NSCLC), 14.1. Retrieved 2026-12-13.; [40] Abstract only. Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-188",
+   "file": "evidence.md",
+   "section": "Landmark evidence",
+   "source_line": 188,
+   "text": "- KEYNOTE-789 and CheckMate 722 enrolled mixed earlier-generation and osimertinib exposure; their results cannot be separated cleanly for post-first-line-osimertinib patients. [^36][^37]",
+   "source_ids": [
+    "s36",
+    "s37"
+   ],
+   "location": "[36] Open-access full text: Methods, Results, Table 1, Discussion. Retrieved 2026-12-13.; [37] Open-access full text: Abstract, Methods, Discussion. Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-189",
+   "file": "evidence.md",
+   "section": "Landmark evidence",
+   "source_line": 189,
+   "text": "- Gaps: enrollment-era protocols and supplements for FLAURA2, MARIPOSA, MARIPOSA-2 and PAPILLON were not retrieved; current registry eligibility is not historical eligibility. NEJM primary reports were read as abstracts only. HERTHENA-Lung02 full results and MARIPOSA-2 final OS were not retrieved. [^26][^29][^55][^56][^57][^58][^63]",
+   "source_ids": [
+    "s26",
+    "s29",
+    "s55",
+    "s56",
+    "s57",
+    "s58",
+    "s63"
+   ],
+   "location": "[26] Abstract only. Retrieved 2026-12-13.; [29] Abstract only. Retrieved 2026-12-13.; [55] Status, eligibility. Current registry eligibility, not historical. Retrieved 2026-12-13.; [56] Status, eligibility. Retrieved 2026-12-13.; [57] Status, eligibility. Retrieved 2026-12-13.; [58] Status, eligibility. Retrieved 2026-12-13.; [63] Status, arms, primary outcome. Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-195",
+   "file": "evidence.md",
+   "section": "Upcoming research",
+   "source_line": 195,
+   "text": "| SAFFRON, NCT05261399 | Phase 3, savolitinib plus osimertinib vs platinum doublet after osimertinib in MET-overexpressed or amplified disease; PFS | Active, not recruiting; primary completion July 2026 (actual); no posted results in retrieved record [^59] |",
+   "source_ids": [
+    "s59"
+   ],
+   "location": "[59] Status, primary outcome. Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-196",
+   "file": "evidence.md",
+   "section": "Upcoming research",
+   "source_line": 196,
+   "text": "| TROPION-Lung15, NCT06417814 | Phase 3, datopotamab deruxtecan with or without osimertinib vs platinum doublet after osimertinib; PFS | Active, not recruiting; estimated primary completion January 2027 [^60] |",
+   "source_ids": [
+    "s60"
+   ],
+   "location": "[60] Status, arms, primary outcome. Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-197",
+   "file": "evidence.md",
+   "section": "Upcoming research",
+   "source_line": 197,
+   "text": "| TROPION-Lung14, NCT06350097 | Phase 3, first-line osimertinib with or without datopotamab deruxtecan | Recruiting; estimated primary completion March 2028 [^61] |",
+   "source_ids": [
+    "s61"
+   ],
+   "location": "[61] Status, primary outcome. Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-198",
+   "file": "evidence.md",
+   "section": "Upcoming research",
+   "source_line": 198,
+   "text": "| REZILIENT3, NCT05973773 | Phase 3, first-line zipalertinib plus chemotherapy for exon 20 insertion; PFS | Active, not recruiting; estimated primary completion May 2027. A frontline NDA submission under Real-Time Oncology Review was reported in a 13 November 2026 trade-press headline (article not read); no FDA acceptance found. Monotherapy NDA after platinum has PDUFA date 27 February 2027 [^21][^62] |",
+   "source_ids": [
+    "s21",
+    "s62"
+   ],
+   "location": "[21] Trade press, secondary; regulatory status only; article read. Sponsor release on Business Wire returned HTTP 403 and the Taiho page did not download. The 13 Nov; [62] Status, primary outcomes. Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-199",
+   "file": "evidence.md",
+   "section": "Upcoming research",
+   "source_line": 199,
+   "text": "| HERTHENA-Lung02, NCT05338970 | Phase 3, patritumab deruxtecan vs platinum-pemetrexed after third-generation TKI | Primary completion May 2024; OS not significant; BLA withdrawn [^20][^63] |",
+   "source_ids": [
+    "s20",
+    "s63"
+   ],
+   "location": "[20] Full release (sponsor source, not peer reviewed). Retrieved 2026-12-13.; [63] Status, arms, primary outcome. Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-200",
+   "file": "evidence.md",
+   "section": "Upcoming research",
+   "source_line": 200,
+   "text": "| PALOMA-3 and COCOON | Subcutaneous amivantamab and dermatologic prophylaxis | Practice-informing and reflected in the current labels; COCOON registry primary completion estimated May 2027 [^4][^30][^31] |",
+   "source_ids": [
+    "s4",
+    "s30",
+    "s31"
+   ],
+   "location": "[4] Sections 1, 2.1 to 2.7, 5.1 to 5.3, 6.1 (PALOMA-3), 12.3. Retrieved 2026-12-13.; [30] Abstract only; registry NCT06120140 status read. Retrieved 2026-12-13.; [31] Open-access full text: Abstract, Results. Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-209",
+   "file": "evidence.md",
+   "section": "Guideline references",
+   "source_line": 209,
+   "text": "- CAP/IASLC/AMP 2018 molecular testing guideline and the IASLC 2021 liquid biopsy consensus (abstracts) inform testing. NCI PDQ (latest updates 27 October 2026) was used for staging, EGFR frequency and brain imaging evidence only. ESMO and ASCO EGFR recommendations were not reviewed. [^1][^53][^54]",
+   "source_ids": [
+    "s1",
+    "s53",
+    "s54"
+   ],
+   "location": "[1] Molecular features (EGFR frequency by smoking status); Stage Information (AJCC version 9; evaluation of brain metastasis); stage I to III targeted therapy point; [53] Abstract only. Retrieved 2026-12-13.; [54] Abstract only. Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "dotphrase-line-2",
+   "file": "dotphrase.md",
+   "section": "Counseling",
+   "source_line": 2,
+   "text": "- Counseling. Advanced EGFR-mutant NSCLC; treatment aims at long disease control, and the trials report survival medians, not cure. First line for exon 19 deletion or L858R: compared with gefitinib or erlotinib, osimertinib gave median survival of about 39 vs 32 months. Adding 4 cycles of platinum plus pemetrexed, then pemetrexed maintenance, to osimertinib gave median survival of about 48 vs 38 months with osimertinib alone, with grade 3 or higher side effects in about 70 in 100 vs 34 in 100. Amivantamab plus lazertinib vs osimertinib: alive at 3 years about 60 in 100 vs 51 in 100, with grade 3 or higher side effects in about 80 in 100 vs 52 in 100 (skin, blood clots, infusion reactions). No trial compares the two combinations. Exon 20 insertion: amivantamab plus carboplatin-pemetrexed delayed progression compared with carboplatin-pemetrexed alone (median about 11 vs 7 months). After osimertinib: amivantamab plus carboplatin-pemetrexed delayed progression compared with carboplatin-pemetrexed alone (about 6 vs 4 months) without a significant survival gain so far; adding immunotherapy to chemotherapy did not help in two randomized trials. [^2][^3][^23][^26][^29][^36][^37]",
+   "source_ids": [
+    "s2",
+    "s3",
+    "s23",
+    "s26",
+    "s29",
+    "s36",
+    "s37"
+   ],
+   "location": "Mirrors evidence.md; sources as cited",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "dotphrase-line-3",
+   "file": "dotphrase.md",
+   "section": "Decision",
+   "source_line": 3,
+   "text": "- Decision. Variant and assay, specimen, date *** (exon 19 deletion, L858R, uncommon G719X/L861Q/S768I, compound, exon 20 insertion). Histology, and small cell change at progression ***. Brain MRI result ***. Prior EGFR drugs, chemotherapy and immunotherapy with dates, best response and reason stopped ***. Chosen regimen and label status (FDA-labeled, accelerated approval, off-label, trial) ***. Sunvozertinib and datopotamab deruxtecan are accelerated approvals; mobocertinib was withdrawn; zipalertinib, patritumab deruxtecan, savolitinib, ivonescimab and sacituzumab tirumotecan are not FDA-approved. Before first-line immunotherapy in nonsquamous disease, await EGFR results when feasible. Last PD-(L)1 inhibitor dose date ***; if recent, counseled that severe immune side effects occurred in 24 in 100 when osimertinib started within 3 months of PD-(L)1 blockade (retrospective series) ***. [^2][^3][^6][^7][^12][^19][^20][^21][^65]",
+   "source_ids": [
+    "s2",
+    "s3",
+    "s6",
+    "s7",
+    "s12",
+    "s19",
+    "s20",
+    "s21",
+    "s65"
+   ],
+   "location": "Mirrors evidence.md; sources as cited",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "dotphrase-line-4",
+   "file": "dotphrase.md",
+   "section": "Labs/NGS",
+   "source_line": 4,
+   "text": "- Labs/NGS. Tissue NGS ***; plasma may rule in, retest tissue if plasma negative ***. At progression: plasma or tissue NGS (MET amplification, C797S, other) and tissue rebiopsy if small cell change suspected ***. Baseline: CBC with differential; LVEF if osimertinib with chemotherapy or cardiac risk factors; ECG and electrolytes if QT risk (osimertinib); liver tests (lazertinib); eye exam with slit lamp and pressure (datopotamab deruxtecan); pregnancy test where relevant. [^2][^3][^5][^6][^46][^48][^53]",
+   "source_ids": [
+    "s2",
+    "s3",
+    "s5",
+    "s6",
+    "s46",
+    "s48",
+    "s53"
+   ],
+   "location": "Mirrors evidence.md; sources as cited",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "dotphrase-line-5",
+   "file": "dotphrase.md",
+   "section": "Meds",
+   "source_line": 5,
+   "text": "- Meds. Regimen and dose ***. Osimertinib 80 mg daily, skip missed dose; 160 mg only with an unavoidable strong CYP3A4 inducer. Lazertinib 240 mg daily before amivantamab; missed dose within 12 hours. Amivantamab IV by weight, 1,050 or 1,400 mg weekly weeks 1 to 5 then every 2 weeks (with chemotherapy 1,400 or 1,750 mg weekly weeks 1 to 4, then 1,750 or 2,100 mg every 3 weeks from week 7), or SC per label. IV week 1 premedication: dexamethasone 8 mg by mouth twice daily on days −2 and −1 and 8 mg 1 hour before on day 1; day 1 dexamethasone 20 mg IV, day 2 dexamethasone 10 mg IV; diphenhydramine and acetaminophen before every dose; repeat week 1 day 1 premedication after a prolonged interruption. With amivantamab: doxycycline or minocycline 100 mg twice daily for 12 weeks, then clindamycin 1% scalp lotion for 9 months, chlorhexidine 4% hand and foot wash, ceramide moisturizer, sun protection; with lazertinib, anticoagulant prophylaxis for the first 4 months per label (vitamin K antagonists not recommended); DOAC or LMWH as used in PALOMA-3; agent and dose ***. Sunvozertinib 200 mg daily with food. Datopotamab deruxtecan 6 mg/kg every 3 weeks with steroid mouthwash four times daily and preservative-free eye drops. Interaction review (CYP3A inducers and inhibitors, QT drugs, hormonal contraceptives with sunvozertinib) ***. [^2][^3][^4][^5][^6][^7][^31]",
+   "source_ids": [
+    "s2",
+    "s3",
+    "s4",
+    "s5",
+    "s6",
+    "s7",
+    "s31"
+   ],
+   "location": "Mirrors evidence.md; sources as cited",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "dotphrase-line-6",
+   "file": "dotphrase.md",
+   "section": "Safety",
+   "source_line": 6,
+   "text": "- Safety. Call for new cough, breathlessness or fever; leg swelling, chest pain or sudden breathlessness; severe or blistering rash; eye pain, redness or vision change; palpitations or fainting; yellow skin or dark urine; diarrhea not controlled by loperamide; severe mouth sores. Contraception and breastfeeding interval per drug *** (osimertinib 6 weeks female, 4 months male; amivantamab 3 months; lazertinib 3 weeks; sunvozertinib 2 weeks, nonhormonal; datopotamab deruxtecan 7 months female, 4 months male). [^2][^3][^5][^6][^7]",
+   "source_ids": [
+    "s2",
+    "s3",
+    "s5",
+    "s6",
+    "s7"
+   ],
+   "location": "Mirrors evidence.md; sources as cited",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "dotphrase-line-7",
+   "file": "dotphrase.md",
+   "section": "Follow-up",
+   "source_line": 7,
+   "text": "- Follow-up. Osimertinib: CBC periodically, LVEF during treatment with chemotherapy, ECG if QT risk; stop for any ILD; hold for QTc over 500 ms on 2 ECGs, resume 40 mg when under 481 ms. Amivantamab-lazertinib: liver tests, skin and nail review each visit, clot symptoms especially months 1 to 4; reduce amivantamab first when a dose reduction is needed. Sunvozertinib: review diarrhea, skin and eye symptoms each visit; hold for suspected ILD or ulcerative keratitis and stop if confirmed. Datopotamab deruxtecan: eye exam every 3 cycles, stop for grade 2 or higher ILD. Imaging about every 6 to 8 weeks initially with brain MRI if CNS disease, as in the trials ***. Continue while effective and tolerated; platinum stops after 4 cycles with osimertinib-pemetrexed, and carboplatin after 12 weeks with amivantamab-pemetrexed. [^2][^3][^5][^6][^7]",
+   "source_ids": [
+    "s2",
+    "s3",
+    "s5",
+    "s6",
+    "s7"
+   ],
+   "location": "Mirrors evidence.md; sources as cited",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "algo-1",
+   "file": "evidence.md",
+   "section": "Treatment selection and sequencing",
+   "source_line": 56,
+   "text": "Advanced EGFR-mutant NSCLC: first line through resistance. Algorithm nodes: Adjuvant or post-CRT osimertinib: see stage chapters; Osimertinib (FDA-labeled) (FLAURA); Amivantamab-carboplatin-pemetrexed (labeled) or platinum-pemetrexed (MARIPOSA-2); After TKI and platinum: datopotamab deruxtecan (accelerated) (TROPION-Lung05); Clinical trial; savolitinib-osimertinib investigational (SAVANNAH); Platinum-etoposide or taxane; Checkpoint inhibitor: not recommended outside trials (KEYNOTE-789, CheckMate 722); Osimertinib + platinum-pemetrexed, nonsquamous only (labeled) (FLAURA2); Progression: no randomized data (evidence boundary); Amivantamab + lazertinib (labeled) (MARIPOSA); Progression: platinum-pemetrexed; amivantamab-chemo untested here; Afatinib (labeled) or osimertinib (off label) (KCSG-LU15-09, UNICORN); Amivantamab + carboplatin-pemetrexed (labeled) (PAPILLON); After platinum: amivantamab or sunvozertinib (accelerated) (CHRYSALIS, WU-KONG1B); Osimertinib (labeled) (AURA3). Revised 2026-12-14 after independent review: CNS wording clarified; accelerated approval attached to sunvozertinib only.",
+   "source_ids": [
+    "s1",
+    "s2",
+    "s3",
+    "s5",
+    "s6",
+    "s7",
+    "s8",
+    "s23",
+    "s26",
+    "s29",
+    "s32",
+    "s33",
+    "s35",
+    "s36",
+    "s37",
+    "s42",
+    "s47",
+    "s48",
+    "s51",
+    "s52",
+    "s56",
+    "s57"
+   ],
+   "location": "Algorithm restates sequencing table rows; see cited source locations",
+   "verification": "author-source-checked-review-pending"
+  }
+ ],
+ "readouts": [
+  {
+   "id": "flaura",
+   "trial": "FLAURA (NCT02296125)",
+   "n": "556 (279 vs 277)",
+   "population": "Untreated locally advanced or metastatic exon 19 deletion or L858R, WHO PS 0-1, stable CNS metastases allowed",
+   "design": "Phase 3, double-blind randomized",
+   "intervention": "Osimertinib 80 mg daily",
+   "comparator": "Gefitinib 250 mg or erlotinib 150 mg daily",
+   "endpoint": "Investigator PFS; OS key secondary",
+   "result": "PFS 18.9 vs 10.2 mo, HR 0.46 (0.37-0.57); OS 38.6 vs 31.8 mo, HR 0.80 (0.64-1.00), P=0.046; ORR 77% vs 69%; DOR 17.6 vs 9.6 mo; grade>=3 AEs 42% vs 47% (OS paper)",
+   "source_ids": [
+    "s2",
+    "s22",
+    "s23",
+    "s64"
+   ],
+   "location": "Tagrisso USPI 14.3 Tables; NEJM 2018 and 2020 abstracts",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "flaura2",
+   "trial": "FLAURA2 (NCT04035486)",
+   "n": "557 (279 vs 278); safety 276 vs 275",
+   "population": "Untreated advanced nonsquamous exon 19 deletion or L858R, WHO PS 0-1",
+   "design": "Phase 3, open-label randomized",
+   "intervention": "Osimertinib + pemetrexed + cisplatin/carboplatin x4, then osimertinib + pemetrexed",
+   "comparator": "Osimertinib alone",
+   "endpoint": "Investigator PFS; OS",
+   "result": "PFS 25.5 vs 16.7 mo, HR 0.62 (0.49-0.79); final OS 47.5 vs 37.6 mo, HR 0.77 (0.61-0.96), P=0.02; grade>=3 AEs 70% vs 34%; DOR 24.9 vs 17.9 mo; CNS ORR 80% vs 76% (n=40 vs 38)",
+   "source_ids": [
+    "s2",
+    "s25",
+    "s26",
+    "s27",
+    "s56"
+   ],
+   "location": "Tagrisso USPI 14.4, 6.1; NEJM 2023 and 2026 abstracts; Lung Cancer 2026 abstract",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "mariposa",
+   "trial": "MARIPOSA (NCT04487080)",
+   "n": "1074 randomized 2:2:1; comparison 429 vs 429; safety 421 vs 428",
+   "population": "Untreated locally advanced or metastatic exon 19 deletion or L858R, ECOG 0-1, ILD and leptomeningeal history excluded",
+   "design": "Phase 3 randomized; osimertinib arm double-blind with lazertinib-alone arm",
+   "intervention": "Amivantamab IV + lazertinib 240 mg",
+   "comparator": "Osimertinib 80 mg",
+   "endpoint": "BICR PFS; OS key secondary",
+   "result": "PFS 23.7 vs 16.6 mo, HR 0.70 (0.58-0.85); OS HR 0.75 (0.61-0.92), 3-yr OS 60% vs 51%, median follow-up 37.8 mo; grade>=3 AEs 80% vs 52%; DOR 25.8 vs 16.7 mo",
+   "source_ids": [
+    "s3",
+    "s5",
+    "s28",
+    "s29",
+    "s55"
+   ],
+   "location": "Rybrevant USPI 14.1, 6.1; NEJM 2024 and 2025 abstracts",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "mariposa2",
+   "trial": "MARIPOSA-2 (NCT04988295)",
+   "n": "657 randomized 2:2:1; labeled comparison 131 vs 263",
+   "population": "Progression on osimertinib monotherapy as most recent line, ECOG 0-1",
+   "design": "Phase 3 open-label randomized",
+   "intervention": "Amivantamab + carboplatin (up to 12 wk) + pemetrexed",
+   "comparator": "Carboplatin + pemetrexed",
+   "endpoint": "BICR PFS (dual primary)",
+   "result": "PFS 6.3 vs 4.2 mo, HR 0.48 (0.36-0.64); OS second interim 17.7 vs 15.3 mo, HR 0.73 (0.54-0.99), not statistically significant; ORR 53% vs 29% (label); intracranial PFS 12.5 vs 8.3 mo; lazertinib-chemotherapy arm PFS 8.3 mo, HR 0.44, regimen modified, not labeled",
+   "source_ids": [
+    "s3",
+    "s32",
+    "s57"
+   ],
+   "location": "Rybrevant USPI 14.2; Ann Oncol 2024 abstract",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "papillon",
+   "trial": "PAPILLON (NCT04538664)",
+   "n": "308 (153 vs 155)",
+   "population": "Untreated exon 20 insertion, ECOG 0-1, ILD history excluded",
+   "design": "Phase 3 open-label randomized, crossover allowed",
+   "intervention": "Amivantamab + carboplatin + pemetrexed",
+   "comparator": "Carboplatin + pemetrexed",
+   "endpoint": "BICR PFS",
+   "result": "PFS 11.4 vs 6.7 mo, HR 0.40 (0.30-0.53); interim OS HR 0.67 (0.42-1.09) at 33% maturity; 48% crossover; DOR 10.1 vs 5.6 mo",
+   "source_ids": [
+    "s3",
+    "s33",
+    "s58"
+   ],
+   "location": "Rybrevant USPI 14.3; NEJM 2023 abstract",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "aura3",
+   "trial": "AURA3",
+   "n": "419 (279 vs 140)",
+   "population": "T790M-positive after first-line EGFR TKI",
+   "design": "Phase 3 open-label randomized 2:1",
+   "intervention": "Osimertinib 80 mg",
+   "comparator": "Platinum-pemetrexed up to 6 cycles",
+   "endpoint": "Investigator PFS",
+   "result": "PFS 10.1 vs 4.4 mo, HR 0.30 (0.23-0.41); OS 26.8 vs 22.5 mo, HR 0.87 (0.67-1.12), 71% crossover; grade>=3 AEs 23% vs 47%",
+   "source_ids": [
+    "s2",
+    "s35"
+   ],
+   "location": "Tagrisso USPI 14.5; NEJM 2017 abstract",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "keynote789",
+   "trial": "KEYNOTE-789",
+   "n": "492",
+   "population": "Stage IV nonsquamous exon 19 deletion or L858R after EGFR TKI; prior osimertinib 48.2%",
+   "design": "Phase 3 double-blind randomized",
+   "intervention": "Pembrolizumab up to 35 cycles + pemetrexed-platinum x4 then pemetrexed",
+   "comparator": "Placebo + same chemotherapy",
+   "endpoint": "PFS and OS",
+   "result": "PFS 5.6 vs 5.5 mo, HR 0.80 (0.65-0.97), P=0.0122 (not significant); OS 15.9 vs 14.7 mo, HR 0.84 (0.69-1.02)",
+   "source_ids": [
+    "s36"
+   ],
+   "location": "JCO 2024 PMC full text Methods, Results, Table 1, Discussion",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "checkmate722",
+   "trial": "CheckMate 722",
+   "n": "294",
+   "population": "EGFR-mutated metastatic NSCLC after EGFR TKI; prior osimertinib 22.2% vs 24.0%",
+   "design": "Phase 3 open-label randomized",
+   "intervention": "Nivolumab + platinum doublet",
+   "comparator": "Platinum doublet",
+   "endpoint": "PFS",
+   "result": "PFS 5.6 vs 5.4 mo, HR 0.75 (0.56-1.00), P=0.0528; grade 3-4 TRAEs 44.7% vs 29.4%",
+   "source_ids": [
+    "s37"
+   ],
+   "location": "JCO 2024 PMC full text",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "impower150-egfr",
+   "trial": "IMpower150 EGFR subgroup",
+   "n": "124 EGFR-positive of 1202",
+   "population": "Chemotherapy-naive metastatic nonsquamous, enrolled 2015-2016",
+   "design": "Exploratory subgroup of phase 3",
+   "intervention": "Atezolizumab + bevacizumab + carboplatin-paclitaxel",
+   "comparator": "Bevacizumab + carboplatin-paclitaxel",
+   "endpoint": "OS (exploratory)",
+   "result": "Sensitizing EGFR final OS HR 0.60 (0.31-1.14); prior TKI HR 0.74 (0.38-1.46); ACP vs BCP HR 1.0",
+   "source_ids": [
+    "s38",
+    "s39"
+   ],
+   "location": "Lancet Respir Med 2019 and JTO 2022 abstracts",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "harmoni",
+   "trial": "HARMONi (NCT06396065)",
+   "n": "438",
+   "population": "Nonsquamous EGFR-mutated after third-generation EGFR TKI; Asia, Europe, North America",
+   "design": "Phase 3 double-blind randomized",
+   "intervention": "Ivonescimab 20 mg/kg + carboplatin-pemetrexed",
+   "comparator": "Placebo + same",
+   "endpoint": "BICR PFS and OS",
+   "result": "PFS 6.8 vs 4.4 mo, HR 0.52 (0.41-0.66); OS 16.8 vs 14.0 mo, HR 0.79 (0.62-1.01); not FDA-approved",
+   "source_ids": [
+    "s44",
+    "s19"
+   ],
+   "location": "Lancet Oncol 2026 abstract",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "dato-pool",
+   "trial": "TROPION-Lung05 + TROPION-Lung01 EGFR pool",
+   "n": "114 (77 + 37)",
+   "population": "EGFR-mutated after EGFR-directed therapy and platinum; 84% prior osimertinib",
+   "design": "Pooled single-arm efficacy",
+   "intervention": "Datopotamab deruxtecan 6 mg/kg q3w",
+   "comparator": "None",
+   "endpoint": "BICR ORR, DOR",
+   "result": "ORR 45% (35-54); DOR 6.5 mo (4.2-8.4); TL05 investigator ORR 34%",
+   "source_ids": [
+    "s6",
+    "s13",
+    "s40"
+   ],
+   "location": "Datroway USPI 14.1; FDA notice; JTO pooled abstract (n=117, overlapping)",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "chrysalis",
+   "trial": "CHRYSALIS exon 20 cohort",
+   "n": "81 efficacy; 129 safety",
+   "population": "Exon 20 insertion after platinum",
+   "design": "Single-arm",
+   "intervention": "Amivantamab monotherapy",
+   "comparator": "None",
+   "endpoint": "ORR, DOR",
+   "result": "ORR 40% (29-51); DOR 11.1 mo (6.9-NE)",
+   "source_ids": [
+    "s3"
+   ],
+   "location": "Rybrevant USPI 14.4, 6.1",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "wukong1b",
+   "trial": "WU-KONG1B",
+   "n": "85 efficacy at 200 mg",
+   "population": "Exon 20 insertion after platinum",
+   "design": "Phase 2 dose-randomized, single-arm efficacy",
+   "intervention": "Sunvozertinib 200 mg daily",
+   "comparator": "None",
+   "endpoint": "ORR, DOR",
+   "result": "ORR 46% (35-57); DOR 11.1 mo (8.2-NE); grade>=3 related diarrhea 2.2% at 200 mg vs 18% at 300 mg",
+   "source_ids": [
+    "s7",
+    "s14",
+    "s34"
+   ],
+   "location": "Zegfrovy USPI 14; FDA notice; JCO 2025 abstract",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "savannah",
+   "trial": "SAVANNAH",
+   "n": "80 (primary efficacy population)",
+   "population": "Post-osimertinib, MET IHC3+ >=90% and/or FISH10+",
+   "design": "Phase 2 single-arm",
+   "intervention": "Savolitinib 300 mg BID + osimertinib",
+   "comparator": "None",
+   "endpoint": "ORR",
+   "result": "Investigator ORR 56.3% (44.7-67.3); BICR ORR 55.0%; BICR DOR 9.9 mo; peripheral edema 46%",
+   "source_ids": [
+    "s42"
+   ],
+   "location": "Ann Oncol 2025 abstract",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "optitrop-lung04",
+   "trial": "OptiTROP-Lung04 (NCT05870319)",
+   "n": "376",
+   "population": "Nonsquamous after EGFR TKI, China",
+   "design": "Phase 3 randomized",
+   "intervention": "Sacituzumab tirumotecan",
+   "comparator": "Platinum-pemetrexed",
+   "endpoint": "PFS",
+   "result": "PFS 8.3 vs 4.3 mo, HR 0.49 (0.39-0.62); OS HR 0.60 (0.44-0.82); not FDA-approved",
+   "source_ids": [
+    "s43",
+    "s19"
+   ],
+   "location": "NEJM 2026 abstract",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "cocoon",
+   "trial": "COCOON (NCT06120140)",
+   "n": "201 (99 vs 102)",
+   "population": "Untreated EGFR-mutant advanced NSCLC on amivantamab IV + lazertinib",
+   "design": "Phase 2 randomized",
+   "intervention": "Enhanced dermatologic prophylaxis",
+   "comparator": "Standard dermatologic care",
+   "endpoint": "Grade>=2 dermatologic AEs by week 12",
+   "result": "42% vs 75%; OR 0.24 (0.13-0.45)",
+   "source_ids": [
+    "s30"
+   ],
+   "location": "JTO 2025 abstract",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "paloma3",
+   "trial": "PALOMA-3",
+   "n": "206 SC vs 210 IV",
+   "population": "After osimertinib and platinum",
+   "design": "Phase 3 randomized PK noninferiority",
+   "intervention": "Amivantamab SC + lazertinib",
+   "comparator": "Amivantamab IV + lazertinib",
+   "endpoint": "Ctrough, AUC",
+   "result": "Administration reactions 13% vs IV infusion reactions 66%; VTE 7% with vs 17% without prophylaxis (SC); ORR 30% vs 33%; PFS 6.1 vs 4.3 mo",
+   "source_ids": [
+    "s4",
+    "s15",
+    "s31"
+   ],
+   "location": "Rybrevant Faspro USPI 6.1, 5.x; FDA notice; JCO 2024 PMC full text",
+   "verification": "author-source-checked-review-pending"
+  }
+ ],
+ "regimens": [
+  {
+   "id": "osimertinib",
+   "name": "osimertinib",
+   "population": "First line exon 19 del/L858R (metastatic); T790M after EGFR TKI",
+   "dose": "80 mg daily",
+   "schedule": "Oral, with or without food; dispersible in water or via NG tube",
+   "missed_dose": "Skip; take next scheduled dose",
+   "duration": "Until progression or unacceptable toxicity",
+   "reductions": "40 mg; 160 mg with unavoidable strong CYP3A4 inducer",
+   "monitoring": "CBC with differential; LVEF (all with chemotherapy, cardiac risk monotherapy); ECG and electrolytes if QT risk; CPK if muscle symptoms",
+   "safety": "ILD 4% (0.4% fatal); QTc>500 ms 1.1%; cardiomyopathy 3.8%; keratitis 0.6% (monotherapy pool n=1813)",
+   "source_ids": [
+    "s2"
+   ],
+   "location": "Tagrisso USPI 2.1-2.5, 5, 7, 8",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "osimertinib-chemo",
+   "name": "osimertinib + pemetrexed + cisplatin/carboplatin",
+   "population": "First line locally advanced or metastatic exon 19 del/L858R",
+   "dose": "Osimertinib 80 mg daily; pemetrexed 500 mg/m2; cisplatin 75 mg/m2 or carboplatin AUC 5",
+   "schedule": "Day 1 every 21 days x4, then osimertinib + pemetrexed q3w",
+   "missed_dose": "Osimertinib: skip",
+   "duration": "Platinum 4 cycles; others until progression",
+   "reductions": "Per component labels; osimertinib 40 mg",
+   "monitoring": "LVEF baseline and during treatment; CBC",
+   "safety": "FLAURA2: serious 38%, fatal 7%, cardiomyopathy 9%, ILD 3.3%",
+   "source_ids": [
+    "s2"
+   ],
+   "location": "Tagrisso USPI 2.2, 5, 6.1",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "amivantamab-lazertinib",
+   "name": "amivantamab IV/SC + lazertinib",
+   "population": "First line locally advanced or metastatic exon 19 del/L858R",
+   "dose": "Amivantamab IV 1050 mg (<80 kg) or 1400 mg; SC 1600/2240 mg q2w or 3520/4640 mg q4w; lazertinib 240 mg daily",
+   "schedule": "IV weekly weeks 1-5 (week 1 split), then q2w from week 7; SC weekly weeks 1-4 then q2w or q4w from week 5",
+   "missed_dose": "Lazertinib within 12 h; vomited dose not repeated",
+   "duration": "Until progression or unacceptable toxicity",
+   "reductions": "Amivantamab by weight tier (1050-700-350); lazertinib 160-80 mg; reduce amivantamab first",
+   "monitoring": "LFTs; VTE symptoms; skin; eye; ILD symptoms",
+   "safety": "MARIPOSA: IRR 63%, VTE 36%, rash 86%, hepatotoxicity 49%, ILD 3.1%, serious 49%, fatal 7%; 4-month anticoagulant prophylaxis; dermatologic prophylaxis",
+   "source_ids": [
+    "s3",
+    "s4",
+    "s5"
+   ],
+   "location": "Rybrevant USPI 2, 5, 6.1; Rybrevant Faspro USPI 2; Lazcluze USPI 2, 5, 8",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "amivantamab-chemo",
+   "name": "amivantamab + carboplatin + pemetrexed",
+   "population": "After EGFR TKI (exon 19 del/L858R); first line exon 20 insertion",
+   "dose": "IV <80 kg 1400 mg weekly x4 then 1750 mg q3w from week 7; >=80 kg 1750 then 2100 mg. SC <80 kg 1600 mg week 1, 2400 mg weeks 2-3, then q3w from week 4; >=80 kg 2240 then 3360 mg. Carboplatin AUC 5; pemetrexed 500 mg/m2",
+   "schedule": "q3w; order pemetrexed, carboplatin, amivantamab",
+   "missed_dose": "SC: within 24 h in weeks 1-3, within 7 days from week 4 (Faspro 2.7)",
+   "duration": "Carboplatin up to 12 weeks; others until progression",
+   "reductions": "Weight-tier amivantamab reductions",
+   "monitoring": "CBC; skin; IRR; ILD",
+   "safety": "Pooled n=281: IRR 50%, rash 82%, ILD 2.1%; MARIPOSA-2 serious 32%; PAPILLON serious 37%",
+   "source_ids": [
+    "s3",
+    "s4"
+   ],
+   "location": "Rybrevant USPI 2.3, 5, 6.1",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "sunvozertinib",
+   "name": "sunvozertinib",
+   "population": "Exon 20 insertion after platinum (accelerated approval)",
+   "dose": "200 mg daily",
+   "schedule": "Oral with food",
+   "missed_dose": "Take if within 12 h; vomited dose not repeated",
+   "duration": "Until progression or unacceptable toxicity",
+   "reductions": "150 mg then stop; 150 mg with strong CYP3A inhibitor; 400 mg with strong/moderate inducer",
+   "monitoring": "GI, skin, eye, ILD symptoms",
+   "safety": "Diarrhea 73% (grade 3 2.5%); ILD 1.7%; serious 41%; fatal 2.2%; nonhormonal contraception 2 weeks",
+   "source_ids": [
+    "s7",
+    "s14"
+   ],
+   "location": "Zegfrovy USPI 2, 5, 6.1, 7, 8",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "datopotamab-deruxtecan",
+   "name": "datopotamab deruxtecan",
+   "population": "EGFR-mutated after EGFR-directed therapy and platinum (accelerated approval)",
+   "dose": "6 mg/kg IV (max 540 mg)",
+   "schedule": "q3w; first infusion 90 min",
+   "missed_dose": "Not applicable (infusion)",
+   "duration": "Until progression or unacceptable toxicity",
+   "reductions": "4 mg/kg then 3 mg/kg then stop",
+   "monitoring": "Ophthalmic exam baseline, end, acuity and slit lamp every 3 cycles; ILD symptoms; stomatitis",
+   "safety": "NSCLC pool ILD 7% (1.7% fatal); EGFR n=125 serious 26%, fatal 1.6%",
+   "source_ids": [
+    "s6",
+    "s13"
+   ],
+   "location": "Datroway USPI 2, 5, 6.1, 8",
+   "verification": "author-source-checked-review-pending"
+  }
+ ],
+ "eligibility_review": [
+  {
+   "trials": [
+    "FLAURA",
+    "FLAURA2",
+    "MARIPOSA",
+    "MARIPOSA-2",
+    "PAPILLON",
+    "AURA3",
+    "KEYNOTE-789",
+    "CheckMate 722",
+    "IMpower150",
+    "TROPION-Lung05/01 pool",
+    "CHRYSALIS",
+    "WU-KONG1B",
+    "SAVANNAH"
+   ],
+   "source_ids": [
+    "s2",
+    "s3",
+    "s6",
+    "s7",
+    "s24",
+    "s32",
+    "s36",
+    "s37",
+    "s39",
+    "s42",
+    "s55",
+    "s56",
+    "s57",
+    "s58",
+    "s64"
+   ],
+   "parent_eligibility": "FLAURA: locally advanced/metastatic adenocarcinoma, exon 19 del or L858R, WHO 0-1, stable treated CNS allowed (registry, USPI 14.3). FLAURA2: nonsquamous, untreated, WHO 0-1; any history of ILD or drug-induced ILD, radiation pneumonitis requiring steroids, or active ILD excluded (current registry text). MARIPOSA: treatment-naive advanced disease, prior adjuvant/neoadjuvant for stage I-II allowed if >12 months; active or past ILD/pneumonitis including drug-induced or radiation, active or past leptomeningeal disease, and symptomatic brain metastases excluded (current registry text). MARIPOSA-2: progression on osimertinib monotherapy as most recent line (first or second line), ECOG 0-1, treated brain metastases allowed (registry). PAPILLON: untreated exon 20 insertion, ECOG 0-1, ILD excluded, treated stable brain metastases allowed (registry). Dato pool: prior EGFR-directed therapy and platinum; steroid-requiring or ongoing ILD, significant corneal disease, untreated symptomatic brain metastases excluded (USPI 14.1).",
+   "enrolled_vs_analyzed": "MARIPOSA efficacy uses 858 of 1074 (lazertinib-alone arm excluded); cobas retrospective evaluable in 544/858. MARIPOSA-2 labeled comparison 131 vs 263 of 657; lazertinib-chemotherapy arm modified mid-study. FLAURA CNS: 200 with BICR scans, 128 with CNS lesions, 41 measurable. FLAURA2 CNS measurable 78/557. Dato label pool 114 (77 TL05 + 37 TL01 EGFR); JTO pool 117 overlaps and is not additive; safety n=125 adds TROPION-PanTumor01. CHRYSALIS efficacy 81, safety 129, warnings population 302. KEYNOTE-789 and CheckMate 722 mix earlier-generation and osimertinib exposure.",
+   "protocol_version_gaps": "Enrollment-era protocols and supplements not retrieved for any trial; registry text is the current version and may include later amendments. NEJM primary reports read as abstracts only. MARIPOSA-2 final OS and HERTHENA-Lung02 full results not retrieved."
+  }
+ ],
+ "limitations": [
+  "No separate second-review subagent was run by the author. Approved 2026-12-14 at hash 93a59d36 by separate AI disease-specialist and journal-editor review agents (not human specialist sign-off); no findings remain open.",
+  "NCCN not used (license restriction); ESMO and ASCO EGFR guidance not reviewed.",
+  "Most primary publications read as abstracts; full text only for KEYNOTE-789, CheckMate 722, PALOMA-3, BLOOM and Chmielecki (PMC).",
+  "Registry eligibility is current, not enrollment-era; protocols and supplements not retrieved.",
+  "Zipalertinib status from secondary trade press; frontline NDA item seen only as a search-result summary.",
+  "Gefitinib and dacomitinib labels read for section 1 only; erlotinib label not retrieved (context only).",
+  "Cross-trial comparisons are descriptive; no trial compares FLAURA2 with MARIPOSA."
+ ],
+ "guideline_coverage": {
+  "nccn": "license-restricted-not-used-by-ai",
+  "version": null,
+  "bibliography_reconciled": false,
+  "note": "No NCCN text was opened or used by this AI author; no NCCN reconciliation or category claimed. Pending human/licensed review.",
+  "other": {
+   "cap_iaslc_amp_2018": "abstract read; testing scope",
+   "iaslc_liquid_biopsy_2021": "abstract read",
+   "nci_pdq": "full text read (latest updates 10/27/2026); staging, EGFR frequency, brain imaging",
+   "esmo": "not reviewed",
+   "asco": "not reviewed"
+  }
+ },
+ "coordinator_notices": {
+  "read": "docs/lung-reviews/specialist/COORDINATOR_NOTICES.md CURRENT-001 to CURRENT-004 read",
+  "applicable": "none EGFR-specific (lurbinectedin, neladalkib, zidesamtinib, HER2)"
+ },
+ "publication_status": "approved-ai-review",
+ "publication_status_note": "Approved by separate AI disease-specialist and journal-editor review agents; see review.json for the approved content hash."
+}

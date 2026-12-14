@@ -4,7 +4,7 @@ Last reviewed: 2026-12-13
 Next review: 2027-03-13
 Owner: Alex
 Purpose: Specialist decision support for testing, first-line choice, sequencing, prescribing and monitoring in advanced ROS1 fusion-positive NSCLC
-Status: Approved 2026-12-13 by separate AI disease-specialist and journal-editor review agents (not human specialist sign-off); remaining minor findings are listed in the chapter review record. NCCN reconciliation is pending licensed human review. Source-access limits are stated in Guideline references and in each Sources entry.
+Status: Approved 2026-12-14 by separate AI disease-specialist and journal-editor review agents (not human specialist sign-off); remaining minor findings are listed in the chapter review record. NCCN reconciliation is pending licensed human review. Source-access limits are stated in Guideline references and in each Sources entry.
 
 ## Disease-state definition
 
@@ -48,6 +48,33 @@ Status: Approved 2026-12-13 by separate AI disease-specialist and journal-editor
 | PD-L1 IHC | Immunotherapy eligibility | ROS1 ORR with PD-1/PD-L1 monotherapy was 17% in 7 registry patients [^16] | PD-L1 does not override a ROS1 fusion in first-line selection; the registry authors advise targeted therapy and chemotherapy before single-agent immunotherapy [^16] |
 
 ## Treatment selection and sequencing
+
+```algorithm
+title: Advanced ROS1-positive NSCLC: first line through resistance
+? Prior ROS1 TKI
+  - None (prior chemotherapy allowed)
+    ? Brain metastases favor a CNS-active agent
+      Repotrectinib (labeled; CNS-active) {TRIDENT-1}[^2][^8]
+      Taletrectinib (labeled; CNS-active) {TRUST-I}{TRUST-II}[^3][^9]
+      Entrectinib (labeled; CNS-active) {Entrectinib integrated}[^4][^13]
+      Crizotinib (labeled; low CSF levels) {PROFILE 1001}[^5][^11]
+  - One first-generation TKI (crizotinib or entrectinib)
+    ? Resistance NGS first when feasible
+      Repotrectinib, taletrectinib or zidesamtinib (labeled) {TRIDENT-1}{TRUST-I}{ARROS-1}[^2][^3][^6]
+      Lorlatinib (off label) {Lorlatinib phase 1 to 2}[^14]
+  - Repotrectinib, taletrectinib, lorlatinib, or ≥2 TKIs
+    Zidesamtinib (labeled after any ROS1 TKI) {ARROS-1}[^6]
+    Repotrectinib or taletrectinib if not yet given[^2][^3]
+    Clinical trial or histology-appropriate chemotherapy[^20]
+  - Resistance mechanism at progression
+    G2032R: repotrectinib, taletrectinib or zidesamtinib[^6][^8][^9]
+    Other on-target or bypass alteration: clinical trial[^17][^21]
+    Small cell transformation: rebiopsy, treat new histology[^18]
+  - CNS-only or limited progression
+    Local therapy + continue TKI, or new CNS-active TKI[^8][^9][^13]
+  - ROS1 TKI options exhausted
+    Platinum doublet (pemetrexed if nonsquamous) or trial[^20]
+```
 
 No randomized trial has compared ROS1 TKIs with each other or with chemotherapy, and all ORR, DOR and PFS values below come from single-arm cohorts with different eligibility and cutoffs. Randomized comparisons against crizotinib are ongoing. [^8][^9][^28][^29][^30]
 
@@ -206,3 +233,4 @@ See paired [clinic phrase](dotphrase.md).
 - 2026-12-13 (Claude author revision after disease-specialist review at hash 20ca23df): TKI-naïve cohorts relabeled with prior-chemotherapy shares; post-next-generation-TKI options reworded; L2086F, Chen 2016, PDQ, lorlatinib G2032R and TRIDENT-1 imaging wording corrected; missed-dose, QTc and sun-protection rules and fatal adverse-reaction rates added; zidesamtinib approval wording based on the label. Repotrectinib post-entrectinib 2/9 kept (in NEJM Results text). Publication still held.
 - 2026-12-13 (Claude author pass): Rebuilt from re-retrieved current labels, FDA notices, primary publications and registries. NCCN text excluded on license grounds; reconciliation pending licensed human review. Added testing detail, branch-point sequencing, resistance, chemotherapy and immunotherapy boundaries, and a seven-row landmark table with CIs, DOR and follow-up. Corrected earlier-draft items: zidesamtinib interaction scope, crizotinib CBC monitoring, entrectinib companion-test and plasma wording, taletrectinib ILD grading. Author source review only; publication held pending independent reviews.
 - 2026-12-13 (Codex author draft): Initial source-linked molecular chapter and paired clinic phrase.
+- 2026-12-14: Added the treatment-algorithm figure (EP-016), restating the sequencing table; no clinical content changed. Independent review pending.

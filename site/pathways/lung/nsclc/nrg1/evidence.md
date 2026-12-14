@@ -52,6 +52,30 @@ Status: Approved 2026-12-14 by separate AI disease-specialist and journal-editor
 
 ## Treatment selection and sequencing
 
+```algorithm
+title: Advanced NRG1 fusion-positive NSCLC
+? Prior systemic therapy
+  - None (fusion known first)
+    Histology-appropriate platinum-based therapy or trial[^1][^8][^11]
+    Zenocutuzumab off label: author suggestion to discuss[^1][^8]
+  - Progression on or after platinum ± IO
+    Zenocutuzumab 750 mg IV every 2 weeks (accelerated) {eNRGy}[^1][^8]
+  - Prior therapy stopped for intolerance only
+    Zenocutuzumab outside literal label wording[^1][^8][^10]
+  - Prior afatinib or other HER-directed TKI
+    Zenocutuzumab remains an option {eNRGy}[^1][^8]
+  - Progression on zenocutuzumab
+    Trial; unused chemotherapy; afatinib off label[^11][^16][^19][^20][^21]
+  - Brain metastases
+    ? Stable and asymptomatic?
+      - Yes, stable at least 1 month
+        Zenocutuzumab can be considered[^9][^10]
+      - Symptomatic, unstable or leptomeningeal
+        Local therapy first; no zenocutuzumab data[^9][^10]
+  - Another known driver present
+    Treat the established driver per its pathway[^8][^33]
+```
+
 No randomized trial has been done in NRG1 fusion-positive NSCLC. All zenocutuzumab, afatinib and seribantumab results below are non-randomized (single-arm trials, a registry, retrospective series or case series), use different assessors and analysis sets, and cannot be ranked. [^1][^8][^11][^17]
 
 | Branch point | Options | Evidence and boundary |
@@ -209,3 +233,4 @@ See paired [clinic phrase](dotphrase.md).
 - 2026-12-14 (Claude author revision after journal-editor approval with minors at hash cb2849a3): ORR counseling reworded as confirmed response; abbreviations expanded at first use; first-line zenocutuzumab labeled handbook-author suggestion with untreated-subset gap; Yan ICI series balanced (subgroup, conclusion, registry contrast; inconsistent 61.5% flagged); label vs NEJM DOR difference flagged; afatinib squamous exception, LVEF label conflict and LVEF modality carried into the phrase; time-to-response interpretation corrected. Each item checked against the saved source. Publication still held.
 - 2026-12-14 (Claude author revision after disease-specialist review at hash 8cbd02b3): added HER3-trial eligibility exclusions (prior anti-HER3 antibody, topoisomerase-I agents, active brain metastases; HMBD-001 prior HER3-directed or pan-HER TKI and not recruiting) to sequencing, Upcoming research and phrase; removed unsupported "later cut"; PFS assessor marked unspecified; interruption, breastfeeding, organ-function and LVEF label-inconsistency wording corrected; CNS and C-CAT denominators scoped to all tumor types; afatinib real-world comparator cohort added; MSK detection series qualified; phrase cohort qualifier added. Wording for C-CAT and MSK adapted to the source. Each item rechecked against the retrieved source. Publication still held.
 - 2026-12-14 (Claude author draft): New chapter built from the current Bizengri label (May 2026), FDA approval notice and accelerated-approval lists, FDA CDx list, eNRGy NEJM author manuscript and design paper, registries, and detection and epidemiology series. NCCN text excluded on license grounds. Author source review only; publication held pending independent reviews.
+- 2026-12-14: Added the treatment-algorithm figure (EP-016), restating the sequencing table; no clinical content changed. Independent review pending.

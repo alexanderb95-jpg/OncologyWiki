@@ -51,6 +51,37 @@ Status: Approved 2026-12-14 by separate AI disease-specialist and journal-editor
 
 ## Treatment selection and sequencing
 
+```algorithm
+title: Metastatic NSCLC, first line without an actionable driver
+? Actionable driver on testing
+  - EGFR, ALK, ROS1, BRAF, MET, RET, NTRK, HER2 TKD
+    See the matching biomarker chapter
+  - None (KRAS G12C first line stays here)
+    ? PD-L1 and performance status
+      - TPS 50% or more, ECOG 0–1
+        Pembrolizumab alone {KEYNOTE-024}[^1][^24]
+        Cemiplimab alone (22C3 TPS or SP263 TC 50% or more) {EMPOWER-Lung 1}[^5][^38]
+        Atezolizumab alone (SP142 high) {IMpower110}[^3][^32]
+        Chemo-IO if high burden or pace (author suggestion)[^1][^3][^5]
+      - TPS 1% to 49%
+        Prefer chemo-IO by histology (pembrolizumab alone labeled) {KEYNOTE-042}[^1][^26]
+      - TPS under 1%
+        Chemo-IO by histology, or nivolumab-ipilimumab + 2 cycles chemo {CheckMate 9LA}[^6][^44]
+      - ECOG 2 or platinum-unsuitable
+        Atezolizumab alone (studied, not labeled for this group) {IPSOS}[^54]
+        Pembrolizumab alone if TPS 1% or more (labeled)[^1]
+? Chemo-IO partner by histology
+  - Nonsquamous
+    Pembrolizumab + pemetrexed-platinum {KEYNOTE-189}[^1][^28]
+    Atezolizumab + bevacizumab + carboplatin-paclitaxel {IMpower150}[^3][^36]
+    Atezolizumab + carboplatin-nab-paclitaxel {IMpower130}[^3][^33]
+  - Squamous
+    Pembrolizumab + carboplatin-(nab-)paclitaxel {KEYNOTE-407}[^1][^30]
+  - Either histology
+    Cemiplimab + platinum doublet {EMPOWER-Lung 3}[^5][^40]
+    Durvalumab-tremelimumab + chemo {POSEIDON}[^9][^45]
+```
+
 - Squamous vs non-squamous decides the chemotherapy partner; PD-L1 decides whether chemotherapy is needed at all. All rows below are cross-trial positioning by the author; no trial compared these IO regimens with each other except where named. [^1][^3][^5][^6][^9]
 
 <!-- .cross_trial -->
@@ -291,3 +322,4 @@ See paired [clinic phrase](dotphrase.md).
 - 2026-12-14: Author revision after independent specialist review (requested changes at hash 0c23efc1; 1 critical, 3 major, 8 minor). Each item rechecked against its source: nivolumab-ipilimumab without chemotherapy restricted to 28-8 PD-L1 ≥1% per Opdivo §1.5 (PD-L1 <1%, non-squamous and squamous rows; CheckMate 227 <1% labelled exploratory and unlabeled); Keytruda squamous combination carries no EGFR/ALK restriction (scope, workup, drug table); HER2 TKD non-squamous routed to HER2 chapter with Hernexeos and Hyrnuo §1 quoted (no prior-therapy requirement), separated from KRAS G12C; IPSOS marked as trial evidence, not label, in the phrase; CheckMate 227 discontinuation denominator; KEYNOTE-189 immune-mediated AE category; EMPOWER-Lung 1 DOR population; regimen-specific duration and 2-year stopping wording in phrase; pemetrexed below 45 mL/min wording; squamous testing author suggestion; HARMONi-2 OS news-only statement. Logged in integrity ledger. Publication held pending re-review.
 - 2026-12-14: Author revision after independent journal-editor review (requested changes at hash e5fa92b7; 1 major, 11 minor). Each item rechecked against saved sources: comparator, population and citation named beside every sequencing-table anchor, exploratory subgroups and CIs including 1 marked, Arbour as adjusted HR; KEYNOTE-024, EMPOWER-Lung 1 and 3 medians vs 5-year rates labelled, EMPOWER-Lung 1 712/565 at 5 years; CheckMate 9LA subgroup wording; KEYNOTE-042, POSEIDON squamous and CheckMate 227 safety-population qualifiers; ipilimumab pneumonitis cross-pool caveat; phrase KEYNOTE-598 toxicity, osimertinib-sequence comparator and chemotherapy-first option, KEYNOTE-042 exploratory qualifier, any-cause adverse events, label permanent-stop list; CheckMate 153 exploratory ITT; HARMONi-6 toxicity adapted to show both the 2026 interim OS report (69% vs 59%, hemorrhage 3% vs 1%) and the 2025 primary report (64% vs 54%, treatment-related hemorrhage 2% vs 1%); OptiTROP-Lung06 toxicity; per-trial citations; abbreviations. Logged in integrity ledger. Publication held pending re-review.
 - 2026-12-14: Status line replaced in two passes after independent approval; the corrected line names separate AI review agents (not human sign-off), the approval date and the open-finding state, and points to where source-access limits are stated; leftover "draft" status wording changed to "chapter" (lines 12, 14, 208); review-status items in the source-audit limitations updated to the approved state. No clinical content changed.
+- 2026-12-14: Added the treatment-algorithm figure (EP-016), restating the sequencing table; no clinical content changed. Revised after independent specialist and editor review to restore qualifiers (title matches scope; SP263 added for cemiplimab; labeled pembrolizumab option for ECOG 2 added). Independent review pending.

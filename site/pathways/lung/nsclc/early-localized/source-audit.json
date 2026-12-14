@@ -9,7 +9,7 @@
   "author_role": "clinical AUTHOR only (Claude subagent; no separate agent id exposed); does not approve",
   "preferences_revision": "2026-12-13.1",
   "preferences_sha256": "d35e3f021225b9e4c92eb49e3b6bb616de53e3855047b3f8a5d08efe983f2022",
-  "review_scope": "Author revision after journal-editor review at hash def128bb (EL-ED-01 to 12; 4 major, 8 minor), each rechecked against author-retrieved sources (Opdivo 1.4, Imfinzi 1.1, CAP 2018 abstract, Travis 2016 abstract PMID 27107787, Goldstraw 2007 and Detterbeck 2009 abstracts with full-text attempts returning 403, ADAURA JCO full text, Alecensa 14.1, OncLive). Prior: Author revision after specialist finding EL-SPEC-08 (major) at hash 7ef7fb25: exact-4.0 cm boundary, rechecked against PDQ AJCC 9 T2a definition and Keytruda 1.2, Opdivo 1.3/1.4, Imfinzi 1.1, Alecensa 1.1 wording. Prior: Author revision after independent disease-specialist review at hash b3cbe28c (REQUESTED CHANGES: EL-SPEC-01 critical, EL-SPEC-02 major, EL-SPEC-03 to 06 minor) and the coordinator scope addendum. Each finding rechecked against author-retrieved sources (Opdivo and Imfinzi SPL XML, Keytruda SPL section 1.2 and 14, Rami-Porta 2015 abstract, PDQ T2 definitions, IMpower010/ALINA/PEARLS registry eligibility, OncLive re-fetch, Crossref record for abstract 2511O, CALGB 9633 and I-SABR abstracts, Alecensa 8.3). Earlier scope: New author draft (no prior version) for node-negative stage I to IIA NSCLC: local therapy (lobectomy, sublobar resection, SBRT), adjuvant therapy after resection (osimertinib, alectinib, pembrolizumab, atezolizumab, cisplatin-based chemotherapy) with AJCC 7 to 8/9 crosswalk, and surveillance. Built 2026-12-14 from current DailyMed SPL XML, FDA notices/letter/lists, PubMed abstracts including Methods, open PMC full texts (CALGB 140503, STARS/ROSEL, revised STARS, RTOG 0236, LUSTRE, I-SABR, ADAURA JCO incl. Table 1 image) and ClinicalTrials.gov API v2. Author source-first self-check only; no independent reviewer used; publication held. | 2026-12-14 status-only pass (claude-author-lung-status-pass-20261214): header Status line replaced after independent approval; Changelog line added; no clinical content changed; review dates unchanged. | 2026-12-14 status correction pass (claude-author-lung-status-pass-20261214, second pass): Status line reworded to name separate AI review agents, the latest approval date and the open-finding state; review-status limitations items updated to the approved state, source-access items kept; first-pass Changelog bullet revised in place; no clinical content changed. | 2026-12-14 third pass (claude-author-lung-status-pass-20261214, after round-2 reviews): publication_status set to approved-ai-review with publication_status_note; no clinical content changed.",
+  "review_scope": "Author revision after journal-editor review at hash def128bb (EL-ED-01 to 12; 4 major, 8 minor), each rechecked against author-retrieved sources (Opdivo 1.4, Imfinzi 1.1, CAP 2018 abstract, Travis 2016 abstract PMID 27107787, Goldstraw 2007 and Detterbeck 2009 abstracts with full-text attempts returning 403, ADAURA JCO full text, Alecensa 14.1, OncLive). Prior: Author revision after specialist finding EL-SPEC-08 (major) at hash 7ef7fb25: exact-4.0 cm boundary, rechecked against PDQ AJCC 9 T2a definition and Keytruda 1.2, Opdivo 1.3/1.4, Imfinzi 1.1, Alecensa 1.1 wording. Prior: Author revision after independent disease-specialist review at hash b3cbe28c (REQUESTED CHANGES: EL-SPEC-01 critical, EL-SPEC-02 major, EL-SPEC-03 to 06 minor) and the coordinator scope addendum. Each finding rechecked against author-retrieved sources (Opdivo and Imfinzi SPL XML, Keytruda SPL section 1.2 and 14, Rami-Porta 2015 abstract, PDQ T2 definitions, IMpower010/ALINA/PEARLS registry eligibility, OncLive re-fetch, Crossref record for abstract 2511O, CALGB 9633 and I-SABR abstracts, Alecensa 8.3). Earlier scope: New author draft (no prior version) for node-negative stage I to IIA NSCLC: local therapy (lobectomy, sublobar resection, SBRT), adjuvant therapy after resection (osimertinib, alectinib, pembrolizumab, atezolizumab, cisplatin-based chemotherapy) with AJCC 7 to 8/9 crosswalk, and surveillance. Built 2026-12-14 from current DailyMed SPL XML, FDA notices/letter/lists, PubMed abstracts including Methods, open PMC full texts (CALGB 140503, STARS/ROSEL, revised STARS, RTOG 0236, LUSTRE, I-SABR, ADAURA JCO incl. Table 1 image) and ClinicalTrials.gov API v2. Author source-first self-check only; no independent reviewer used; publication held. | 2026-12-14 status-only pass (claude-author-lung-status-pass-20261214): header Status line replaced after independent approval; Changelog line added; no clinical content changed; review dates unchanged. | 2026-12-14 status correction pass (claude-author-lung-status-pass-20261214, second pass): Status line reworded to name separate AI review agents, the latest approval date and the open-finding state; review-status limitations items updated to the approved state, source-access items kept; first-pass Changelog bullet revised in place; no clinical content changed. | 2026-12-14 third pass (claude-author-lung-status-pass-20261214, after round-2 reviews): publication_status set to approved-ai-review with publication_status_note; no clinical content changed. | 2026-12-14 algorithm pass (claude-author-lung-algorithm-20261214): added the EP-016 treatment-algorithm figure at the top of Treatment selection and sequencing, restating the chapter's sequencing rows with their existing citations; no clinical content changed; review dates unchanged; independent review pending. 2026-12-14 algorithm qualifier revision after independent specialist and editor review (cisplatin step marked consider, benefit uncertain).",
   "sources": [
     {
       "id": "s1",
@@ -2133,6 +2133,37 @@
         "s44"
       ],
       "location": "[3] Sections 1.1, 2, 5, 6.1 (ALINA, Table 4), 8.2, 8.3, 14.1 (Table 10). | [6] Sections 1.2, 2, 5.1, 6.1 (KEYNOTE-091), 8.2, 8.3, 14.2 (Table 76). | [44] Abstract only (recommendations).",
+      "verification": "author-source-checked-review-pending"
+    },
+    {
+      "id": "algo-1",
+      "file": "evidence.md",
+      "section": "Treatment selection and sequencing",
+      "text": "Early-stage node-negative NSCLC: Operability and tumor; Operable, peripheral, 2 cm or less, CTR above 0.5; Segmentectomy or sublobar resection (JCOG0802; CALGB 140503); Operable, ground-glass-dominant, up to 3 cm; Segmentectomy (single arm) (JCOG1211); Operable, over 2 cm, not ground-glass-dominant; Lobectomy + systematic nodal evaluation; Operable cN0, 4 cm or more; Discuss neoadjuvant chemo-IO; see perioperative chapter; Inoperable or declines surgery; SBRT (RTOG 0236; CHISEL); Surveillance; no adjuvant standard after SBRT; Operable, asks for SBRT; Surgery remains default; SBRT after discussion or in trial (STARS/ROSEL); After resection: pathologic stage and driver; Stage IA, any driver; Observation (LACE); AJCC 8 IB or IIA, EGFR ex19del or L858R; Osimertinib 3 years, ± prior chemo (ADAURA); 4 cm or more, N0, ALK positive; Alectinib 2 years (ALINA); 4 cm or more, N0, no EGFR or ALK; Cisplatin chemo, off label -> Pembrolizumab up to 12 months (PEARLS); IB over 3 to under 4 cm, no driver; Observation; chemo only after discussion (LACE) Revised 2026-12-14 after independent review: cisplatin step marked consider, benefit uncertain.",
+      "source_ids": [
+        "s1",
+        "s2",
+        "s3",
+        "s6",
+        "s18",
+        "s20",
+        "s21",
+        "s22",
+        "s23",
+        "s24",
+        "s25",
+        "s27",
+        "s28",
+        "s30",
+        "s33",
+        "s40",
+        "s42",
+        "s43",
+        "s64",
+        "s65",
+        "s66"
+      ],
+      "location": "Algorithm restates sequencing table rows; see cited source locations",
       "verification": "author-source-checked-review-pending"
     }
   ],

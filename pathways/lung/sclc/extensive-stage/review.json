@@ -1,0 +1,373 @@
+{
+  "author_ids": [
+    "a0c578c2da50c4086",
+    "a3d2e4efb12faa7c9",
+    "a82925e740b73b050",
+    "a8915aeeea70c5f22",
+    "claude-author-essclc-20261213",
+    "claude-author-lung-algo-revision-20261214",
+    "claude-author-lung-status-pass-20261214"
+  ],
+  "reviews": [
+    {
+      "role": "disease-specialist",
+      "reviewer_id": "a48a4446605ca44ea",
+      "status": "approved",
+      "content_hash": "0227ca3618f25c37f36949bf8a995d291a985daa37082d06e4c0e4deb9c7ed9e",
+      "reviewed_at": "2026-12-14T07:52:24-05:00",
+      "preferences_revision": "2026-12-14.1",
+      "preferences_sha256": "ad427e7142994479a7b71690aeb295df1e053671c417507821075b7a1708ca63",
+      "scope": "Round 2: computed hash matches algo-r2-hashes.json. Re-read the full current algorithm block(s), every edit in algo_fix.py dict E for this chapter (old/new/note), the revised EP-016 changelog line and the algo claim (source_ids re-checked against every [^n]; trial labels re-checked against chapter text outside the block). Each new wording checked against the chapter table/landmark/methods text it restates (IMforte row: atezolizumab-carboplatin-etoposide induction, no CNS metastases; maintenance until progression). Build not run by reviewer (it writes site files; reviewer is limited to this one output file). Clinical label facts rely on the round-1 DailyMed reads: DailyMed Section 1 read 2026-12-14 for: zongertinib (setid d3fabf12), sevabertinib (d7a11334), neladalkib (cbfdd79a), zidesamtinib (3760e421), pralsetinib incl. boxed warning (16edd46e), telisotuzumab vedotin (bc04f980), amivantamab IV (1466c070), lurbinectedin incl. Recent Major Changes (632bb50c), tarlatamab (1e7b6163). Extracts saved under review-sources/algo-specialist-r1/. Relevant here: NELKARMI Section 1.",
+      "checks": [
+        "EP-016",
+        "EP-001",
+        "EP-012",
+        "fidelity-to-sequencing-table",
+        "label-status",
+        "trial-label-match",
+        "citation-adjacency",
+        "decision-changing-omissions"
+      ],
+      "findings": [],
+      "reviewed_at_original": "2026-12-14T23:58:00-05:00",
+      "reviewed_at_basis": "mtime of docs/lung-reviews/rounds/algo-specialist-r2.json"
+    },
+    {
+      "role": "journal-editor",
+      "reviewer_id": "a3cdaa2c6cfa27f31",
+      "status": "approved",
+      "content_hash": "0227ca3618f25c37f36949bf8a995d291a985daa37082d06e4c0e4deb9c7ed9e",
+      "reviewed_at": "2026-12-14T07:52:40-05:00",
+      "preferences_revision": "2026-12-14.1",
+      "preferences_sha256": "ad427e7142994479a7b71690aeb295df1e053671c417507821075b7a1708ca63",
+      "scope": "Round 2. Read algo_fix.py dict E (every old/new pair and note) and confirmed each new string is present once in evidence.md. Ran scripts/build_wiki.py (passed) and read the rebuilt left-to-right figure HTML for the changed nodes (captions, trial labels, citations). Read the revised EP-016 changelog line and algo-1 claim; script check confirmed algo-1/algo-2 source_ids equal the algorithm's cited set and every id has a source entry. Each edited node compared with the unchanged sequencing table row it restates. Round-1 scope also applied: Read REVIEW_BRIEF.md, ALGORITHM_BRIEF.md, EDITORIAL_PREFERENCES.md (rev 2026-12-14.1) and handbook-feedback SKILL.md. Ran scripts/build_wiki.py (passed: 60 articles, trial labels and citations validated) and read the rendered algorithm HTML (figure/ul tree, trial links, cite links). Read this chapter's algorithm block in full, the full '## Treatment selection and sequencing' table and notes, the changelog line, the algo-1 claim and review_scope tail in source-audit.json; script check confirmed algo-1 source_ids exactly equal the set of [^n] cited in the algorithm. Spot-checked dot phrase lines where a node could conflict. All rows read; dot phrase maintenance lines read. External check: DailyMed Zepzelca sec 1 (maintenance with atezolizumab only; monotherapy removed 09/2026; no CNS restriction in the label text). Content hash recomputed; matches coordinator algo-r1-hashes.json.",
+      "checks": [
+        "EP-016",
+        "EP-001",
+        "EP-002",
+        "EP-005",
+        "EP-006",
+        "EP-012",
+        "consistency with sequencing table and dot phrase",
+        "trial-label and citation adjacency",
+        "changelog and algo-1 audit claim accuracy",
+        "rendered HTML figure",
+        "content hash matched coordinator"
+      ],
+      "findings": [
+        {
+          "id": "ALG-ED-es-1",
+          "severity": "minor",
+          "location": "Algorithm / atezolizumab maintenance node",
+          "issue": "'Atezolizumab \u00b1 lurbinectedin maintenance (no CNS metastases)' attaches the CNS exclusion to atezolizumab alone too; the exclusion is IMforte eligibility, not label; maintenance duration 'until progression' absent.",
+          "source": "sequencing rows 'No progression after 4 cycles' and row 1",
+          "proposed_fix": "'Atezolizumab maintenance until progression; add lurbinectedin if no CNS metastases (IMforte eligibility)'.",
+          "status": "resolved",
+          "round2_note": "'Atezolizumab maintenance until progression, or with lurbinectedin if no CNS metastases (IMforte eligibility)'."
+        },
+        {
+          "id": "esclc-ed-14-ledger-location-precision",
+          "severity": "minor",
+          "status": "open",
+          "resolution": "source-audit location for [29] should add PMC6857609 Methods; non-blocking, apply at next edit.",
+          "carried_from": "a8ea477067f33c943"
+        }
+      ],
+      "reviewed_at_original": "2026-12-15T00:02:00-05:00",
+      "reviewed_at_basis": "mtime of docs/lung-reviews/rounds/algo-editor-r2.json"
+    }
+  ],
+  "prior_reviews": [
+    {
+      "superseded_at": "2026-12-14T03:07:14-05:00",
+      "reviews": [
+        {
+          "role": "disease-specialist",
+          "reviewer_id": "a87d999b19b33a8e3",
+          "status": "approved",
+          "content_hash": "c4120c9d734b6297b639b65172ea01485fe5256861add4a4f69c8676ba607e68",
+          "reviewed_at": "2026-12-14T00:13:56-05:00",
+          "preferences_revision": "2026-12-13.1",
+          "preferences_sha256": "d35e3f021225b9e4c92eb49e3b6bb616de53e3855047b3f8a5d08efe983f2022",
+          "scope": "Rounds 1-4 source-first. Own retrieval: DailyMed Tecentriq, Imfinzi, Imdelltra, Zepzelca, Cosela, Hycamtin labels; PMC full text IMpower133 updates (PMC8078320), CASPIAN 3-y (PMC9161394), G1T28-02 (PMC6857609), G1T28-05 (PMC8048941), ASTRUM-005 (PMC9516323), ESMO 2021 SCLC guideline (PMC9464246); PubMed abstracts incl. IMforte, Marcoux 2019, KEYNOTE-604, CheckMate 451, SKYSCRAPER-02. Final c4120c9d: hash recomputed; hunk diff; 18 previously verified strings unchanged; each new edit checked at source. Not read: trial protocols; MAVERICK beyond secondary coverage. NCCN not used (license prohibits AI use).",
+          "checks": [
+            "hash recomputed",
+            "label indications and dosing",
+            "brain-metastasis eligibility per trial",
+            "exploratory subgroup labelling",
+            "OS maturity",
+            "EP-001",
+            "EP-002",
+            "EP-004",
+            "EP-005",
+            "EP-006",
+            "EP-009",
+            "EP-010",
+            "EP-012",
+            "EP-015"
+          ],
+          "findings": [
+            {
+              "id": "ES-SPEC-01",
+              "severity": "minor",
+              "status": "resolved",
+              "resolution": "Resolved at 6dacc799; re-confirmed unchanged at c4120c9d."
+            },
+            {
+              "id": "ES-SPEC-02",
+              "severity": "minor",
+              "status": "resolved",
+              "resolution": "Resolved at 6dacc799; re-confirmed unchanged at c4120c9d."
+            },
+            {
+              "id": "ES-SPEC-03",
+              "severity": "minor",
+              "status": "resolved",
+              "resolution": "Resolved at 6dacc799; re-confirmed unchanged at c4120c9d."
+            },
+            {
+              "id": "ES-SPEC-04",
+              "severity": "minor",
+              "status": "resolved",
+              "resolution": "Resolved at 6dacc799; re-confirmed unchanged at c4120c9d."
+            },
+            {
+              "id": "ES-SPEC-05",
+              "severity": "minor",
+              "status": "resolved",
+              "resolution": "Resolved at 6dacc799; re-confirmed unchanged at c4120c9d."
+            },
+            {
+              "id": "ES-SPEC-06",
+              "severity": "minor",
+              "status": "resolved",
+              "resolution": "Resolved at 6dacc799; re-confirmed unchanged at c4120c9d."
+            },
+            {
+              "id": "ES-SPEC-07",
+              "severity": "minor",
+              "status": "resolved",
+              "resolution": "Resolved at 6dacc799; re-confirmed unchanged at c4120c9d."
+            },
+            {
+              "id": "ES-SPEC-08",
+              "severity": "minor",
+              "status": "resolved",
+              "resolution": "Resolved at 6dacc799; re-confirmed unchanged at c4120c9d."
+            },
+            {
+              "id": "ES-SPEC-09",
+              "severity": "minor",
+              "status": "resolved",
+              "resolution": "Resolved at 6dacc799; re-confirmed unchanged at c4120c9d."
+            },
+            {
+              "id": "ES-SPEC-10",
+              "severity": "minor",
+              "status": "resolved",
+              "resolution": "G1T28-05 neutropenia primary endpoints; G1T28-02 primary objective RP2D/safety (PMC6857609 Methods)."
+            },
+            {
+              "id": "ES-SPEC-11",
+              "severity": "minor",
+              "status": "resolved",
+              "resolution": "CASPIAN control-arm 57% six cycles and 8% PCI added from Imfinzi 6.1/14.2; false changelog statement corrected (INC-575)."
+            },
+            {
+              "id": "ES-SPEC-12",
+              "severity": "minor",
+              "status": "resolved",
+              "resolution": "'largest series' replaced with '67-patient retrospective series' (INC-576)."
+            }
+          ],
+          "reviewed_at_original": "2026-12-14T03:00:00-05:00",
+          "reviewed_at_basis": "mtime of latest saved round file docs/lung-reviews/rounds/es-sclc-specialist-r4.json"
+        },
+        {
+          "role": "journal-editor",
+          "reviewer_id": "aa9140eac705f405b",
+          "status": "approved",
+          "content_hash": "c4120c9d734b6297b639b65172ea01485fe5256861add4a4f69c8676ba607e68",
+          "reviewed_at": "2026-12-14T00:12:17-05:00",
+          "preferences_revision": "2026-12-13.1",
+          "preferences_sha256": "d35e3f021225b9e4c92eb49e3b6bb616de53e3855047b3f8a5d08efe983f2022",
+          "scope": "Round 1 full read with numerical spot checks against own retrieval of Imfinzi, Tecentriq and Cosela labels, PMC8078320, PMC9161394 and abstracts; rounds 2-3 diffs against reconstructed reviewed text, all source-audit claim texts matched in chapter (112/112), each resolution re-verified at source (PMC6857609, PMC8048941, Imfinzi 6.1/14.2, PMID 30550363). NCCN not used.",
+          "checks": [
+            "hash recomputed",
+            "full diff",
+            "claims text match",
+            "EP-001",
+            "EP-002",
+            "EP-005",
+            "EP-006",
+            "EP-009",
+            "EP-012",
+            "EP-015"
+          ],
+          "findings": [
+            {
+              "id": "esclc-ed-01",
+              "severity": "minor",
+              "status": "resolved",
+              "resolution": "Applied after source check (ed-01, 02, 03, 11 adapted to source wording)."
+            },
+            {
+              "id": "esclc-ed-02",
+              "severity": "minor",
+              "status": "resolved",
+              "resolution": "Applied after source check (ed-01, 02, 03, 11 adapted to source wording)."
+            },
+            {
+              "id": "esclc-ed-03",
+              "severity": "minor",
+              "status": "resolved",
+              "resolution": "Applied after source check (ed-01, 02, 03, 11 adapted to source wording)."
+            },
+            {
+              "id": "esclc-ed-04",
+              "severity": "minor",
+              "status": "resolved",
+              "resolution": "Applied after source check (ed-01, 02, 03, 11 adapted to source wording)."
+            },
+            {
+              "id": "esclc-ed-05",
+              "severity": "minor",
+              "status": "resolved",
+              "resolution": "Applied after source check (ed-01, 02, 03, 11 adapted to source wording)."
+            },
+            {
+              "id": "esclc-ed-06",
+              "severity": "minor",
+              "status": "resolved",
+              "resolution": "Applied after source check (ed-01, 02, 03, 11 adapted to source wording)."
+            },
+            {
+              "id": "esclc-ed-07",
+              "severity": "minor",
+              "status": "resolved",
+              "resolution": "Applied after source check (ed-01, 02, 03, 11 adapted to source wording)."
+            },
+            {
+              "id": "esclc-ed-08",
+              "severity": "minor",
+              "status": "resolved",
+              "resolution": "Applied after source check (ed-01, 02, 03, 11 adapted to source wording)."
+            },
+            {
+              "id": "esclc-ed-09",
+              "severity": "minor",
+              "status": "resolved",
+              "resolution": "Applied after source check (ed-01, 02, 03, 11 adapted to source wording)."
+            },
+            {
+              "id": "esclc-ed-10",
+              "severity": "minor",
+              "status": "resolved",
+              "resolution": "Applied after source check (ed-01, 02, 03, 11 adapted to source wording)."
+            },
+            {
+              "id": "esclc-ed-11",
+              "severity": "minor",
+              "status": "resolved",
+              "resolution": "Applied after source check (ed-01, 02, 03, 11 adapted to source wording)."
+            },
+            {
+              "id": "esclc-ed-12",
+              "severity": "minor",
+              "status": "resolved",
+              "resolution": "Applied after source check (ed-01, 02, 03, 11 adapted to source wording)."
+            },
+            {
+              "id": "esclc-ed-13",
+              "severity": "minor",
+              "status": "resolved",
+              "resolution": "Applied after source check (ed-01, 02, 03, 11 adapted to source wording)."
+            },
+            {
+              "id": "esclc-ed-14-ledger-location-precision",
+              "severity": "minor",
+              "status": "open",
+              "resolution": "source-audit location for [29] should add PMC6857609 Methods; non-blocking, apply at next edit."
+            }
+          ],
+          "reviewed_at_original": "2026-12-14T03:10:00-05:00",
+          "reviewed_at_basis": "mtime of latest saved round file docs/lung-reviews/rounds/es-sclc-editor-r2.json"
+        }
+      ],
+      "superseded_at_original": "2026-12-14T23:30:00-05:00"
+    },
+    {
+      "superseded_at": "2026-12-14T07:54:06-05:00",
+      "reviews": [
+        {
+          "role": "disease-specialist",
+          "reviewer_id": "a1a096fea752122dc",
+          "status": "approved",
+          "content_hash": "e2bdf84a3144dd82c42bf9ceab7a9052f9cb2314725cbceb9b8f694130a06394",
+          "reviewed_at": "2026-12-14T03:07:14-05:00",
+          "preferences_revision": "2026-12-13.1",
+          "preferences_sha256": "d35e3f021225b9e4c92eb49e3b6bb616de53e3855047b3f8a5d08efe983f2022",
+          "scope": "Status-only delta review (3 rounds) of the status-line and residual-status-wording passes against the pre-pass snapshot of the clinically approved content; unchanged clinical content not re-reviewed; NCCN not used. Delta re-review of status pass 3 across 20 lung chapters. I recomputed all 20 hashes, ran diff -r against after-pass2 and against the original pre-pass snapshot, and ran a structured JSON diff of every source-audit.json against after-pass2. I did word-level diffs of the two changed SCLC evidence files, a claim-text vs source-line check for all chapters, and a site/ link check for the two SCLC pages. I spot-checked the author's grep3_after.txt (286 lines; all non-changelog hits classified) and ran my own grep for chapter or review status wording outside changelogs in evidence, dotphrase and aud",
+          "checks": [
+            "review.json unchanged; snapshot hash == both review.json content_hash: 20/20",
+            "22 files changed vs pass 2: 20 source-audit.json + limited-stage and extensive-stage evidence.md",
+            "source-audit changes vs pass 2 limited to: publication_status held-pending-independent-review -> approved-ai-review (20), new publication_status_note (20), review_scope append with prior text kept (20), limited-stage limitations[6] and claims[2]/[25]/[49], extensive-stage claims[4]/[61]",
+            "evidence changes limited to the relapse-handoff links (limited 14, 56, 103; extensive 16, 114) and the matching changelog bullets; word diff shows only '(pending)' removed and link markup added; clinical meaning unchanged",
+            "claim texts match their lines verbatim in both SCLC chapters; the only claim/line mismatches anywhere are the met (17) and subsequent-therapy (5) offsets, which predate the pass",
+            "links resolve: pathways/lung/sclc/relapsed-refractory/evidence.md exists; site/lung/sclc/relapsed-refractory.html exists; built limited-stage page has 3 and extensive-stage page 2 relative links to it; the only remaining '(pending)' in the limited-stage site page is inside the changelog quote",
+            "limited-stage limitations[6] and changelog now match the chapter text",
+            "grep3_after spot-check: no live text describes a lung chapter's or review's status as draft or pending. The remaining hits are clinical (trial results pending, drug not approved, NGS pending, planned dose), NCCN reconciliation pending licensed review (accurate), historical changelog entries, or historical review_scope appends",
+            "cns: review.json still lists jlgk-margin-provenance as open (must be recorded as resolved)"
+          ],
+          "findings": [
+            {
+              "id": "SP2-ES-RELAPSE-PENDING",
+              "severity": "minor",
+              "status": "resolved",
+              "location": "evidence.md lines 16, 114; claims[4], [61]; changelog line 242",
+              "issue": "Resolved. Both lines now link ../relapsed-refractory/evidence.md and no longer say 'pending'. Claims match verbatim, and the site page links it twice.",
+              "source": "word diff; site/lung/sclc/extensive-stage.html",
+              "proposed_fix": "None.",
+              "resolution": "Resolved in pass 3: lines 16 and 114 link ../relapsed-refractory/evidence.md; confirmed by specialist and editor round 3."
+            }
+          ],
+          "reviewed_at_original": "2026-12-14T23:20:00-05:00",
+          "reviewed_at_basis": "status-line pass approval recorded by coordinator no later than mtime of rereview-spec.json (session scratchpad)"
+        },
+        {
+          "role": "journal-editor",
+          "reviewer_id": "a8ea477067f33c943",
+          "status": "approved",
+          "content_hash": "e2bdf84a3144dd82c42bf9ceab7a9052f9cb2314725cbceb9b8f694130a06394",
+          "reviewed_at": "2026-12-14T03:07:14-05:00",
+          "preferences_revision": "2026-12-13.1",
+          "preferences_sha256": "d35e3f021225b9e4c92eb49e3b6bb616de53e3855047b3f8a5d08efe983f2022",
+          "scope": "Status-only editorial delta review (3 rounds) of the status-line passes; rendered pages checked; unchanged clinical content not re-reviewed; NCCN not used. Read-only delta re-review of the third status pass across 20 lung chapters. I compared the current pathways/lung against the state I approved in round 2 (after-pass2) using my own diff -r and a field-level classifier. I checked the publication_status edits, the limited-stage and extensive-stage relapse-handoff links, the claims sync, the limitations[6] wording, the changelog bullets and review_scope appends, and the links on the rebuilt site pages (read only). I did not re-review unchanged clinical content. I did not open NCCN or docs/lung-reviews/rounds/. Outputs are under /Volumes/EXTERNAL_U",
+          "checks": [
+            "Hashes: I recomputed all 20 new hashes. The after-pass2 copy equals the hash I approved in round 2 in 20/20. review.json content_hash still equals the pre-pass snapshot in 20/20, so the new records must be written at the new hashes.",
+            "Changes: 22 files, matching the coordinator's count. In 20 source-audit.json files, publication_status changed from held-pending-independent-review to approved-ai-review, a publication_status_note was added (accurate, and it names AI agents) and review_scope was appended. Two evidence.md files changed (limited-stage lines 14, 56, 103 and 192; extensive-stage lines 16, 114 and 242). Their audit claims[].text values match the evidence lines word for word (limited-stage claims 2, 25 and 49; extensive-stage claims 4 and 61). limited-stage limitations[6] now names the linked lines accurately. No other field and no dotphrase changed.",
+            "Clinical meaning: the edits remove '(pending)' and add links to the same chapter the text already named. No number, regimen, criterion or recommendation changed. 'No clinical content changed' is accurate.",
+            "Links: 3 in limited-stage and 2 in extensive-stage. All resolve on the rebuilt pages to site/lung/sclc/relapsed-refractory.html and read naturally ('hands off to the relapsed SCLC chapter'). '(pending)' now appears only inside the limited-stage changelog bullet that describes this fix.",
+            "Broader sweep: a regex for any parenthesised or prefixed pending, planned, draft, forthcoming or not-yet chapter pointer, run over all 40 lung evidence and dotphrase files above their Changelog sections, found no hits. 'Author draft held' appears nowhere in pathways/lung or site/lung.",
+            "Line 7 status was unchanged in this pass and remains verified from round 2.",
+            "Recorded follow-up, not blocking: the per-claim verification value 'author-source-checked-review-pending' is a fixed schema value from the author brief. It records the author's own check, not the publication status.",
+            "Coordinator: when recording reviews at the new hashes, carry forward the still-open minor findings from the prior records (14 chapters). Record jlgk-margin-provenance as resolved, as you stated. Add the status-pass author IDs to author_ids.",
+            "Integrity ledger: in round 2 I approved limited-stage limitations[6] and reported no stale status wording while the '(pending)' relapse handoffs remained in limited-stage and extensive-stage. The specialist caught it; my review did not. I logged it as INC-833 (RC7, serious). Round 3 used a broader regex to confirm the fix."
+          ],
+          "findings": [
+            {
+              "id": "esclc-ed-14-ledger-location-precision",
+              "severity": "minor",
+              "status": "open",
+              "resolution": "source-audit location for [29] should add PMC6857609 Methods; non-blocking, apply at next edit.",
+              "carried_from": "aa9140eac705f405b"
+            }
+          ],
+          "reviewed_at_original": "2026-12-14T23:25:00-05:00",
+          "reviewed_at_basis": "status-line pass approval recorded by coordinator no later than mtime of rereview-spec.json (session scratchpad)"
+        }
+      ],
+      "superseded_at_original": "2026-12-14T23:50:00-05:00"
+    }
+  ]
+}

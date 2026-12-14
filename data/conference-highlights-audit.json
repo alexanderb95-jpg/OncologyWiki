@@ -1,11 +1,12 @@
 {
-  "review_scope": "Expanded GU issue with 21 selected reports, including an explicitly labeled October 2026 ENZARAD publication companion. Independent source and editorial reviews required for final content hash.",
+  "review_scope": "Expanded GU issue with 21 selected reports, including an explicitly labeled October 2026 ENZARAD publication companion. Independent source and editorial reviews required for final content hash. Lung scope added 2026-12-14: one ASCO 2025 lung issue (domain lung) with a single item, dellphi-304-asco-2025, integrated from data/lung-conference-draft.json and re-verified against the ASCO abstract, NEJM abstract, Imdelltra SPL version 8, the FDA approval notice, protocol 20210004 and the registry. GU issue and claims unchanged.",
   "retrieved_at": "2026-10-29",
   "author_ids": [
     "/root",
     "/root/esmo_prostate_expansion",
     "/root/esmo_bladder_expansion",
-    "/root/esmo_kidney_expansion"
+    "/root/esmo_kidney_expansion",
+    "claude-author-lung-conference-20261214"
   ],
   "claims": [
     {
@@ -695,6 +696,291 @@
           "access_limits": "Uncontrolled phase I; no randomized comparator, peer-reviewed full report, fixed total treatment cap, approval or standard-of-care inference."
         }
       ]
+    },
+    {
+      "item_id": "dellphi-304-asco-2025",
+      "fields": [
+        "summary",
+        "interpretation",
+        "limitations"
+      ],
+      "sources": [
+        {
+          "label": "Rudin et al. ASCO 2025 LBA8008, primary abstract (J Clin Oncol 2025;43[17 suppl])",
+          "url": "https://doi.org/10.1200/JCO.2025.43.17_suppl.LBA8008",
+          "retrieved_at": "2026-12-14",
+          "access_method": "Publisher page returned HTTP 403; publisher-deposited abstract and table read through the Crossref works API (api.crossref.org/works/10.1200/JCO.2025.43.17_suppl.LBA8008)",
+          "locations": "Abstract Methods (stratification), Results (N, follow-up, OS, PFS with CI, TRAE, CRS grades), table (OS/PFS medians, ORR and DOR with 95% CI) and table footnote * (topotecan 185, lurbinectedin 47, amrubicin 23)."
+        },
+        {
+          "label": "Mountzios et al. N Engl J Med 2025;393:349–61, PMID 40454646 (abstract read)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/40454646/",
+          "retrieved_at": "2026-12-14",
+          "access_method": "NCBI efetch XML; not in PMC (idconv); NEJM full text returned HTTP 403",
+          "locations": "Abstract Methods (open-label phase 3, second-line, comparator options, prespecified interim analysis, cutoff 29 January 2025) and Results (509 randomized, 254/255, OS medians with 95% CI, HR 0.60 with 95% CI, P<0.001; grade ≥3 AE 54% vs 80%); PubMed ArticleDate 2025-06-02."
+        },
+        {
+          "label": "Imdelltra US prescribing information, DailyMed SPL version 8 (published 25 September 2026)",
+          "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=1e7b6163-5d83-42ea-82c9-cf7620cdc782",
+          "retrieved_at": "2026-12-14",
+          "access_method": "DailyMed v2 SPL XML, setid 1e7b6163-5d83-42ea-82c9-cf7620cdc782, version 8, effectiveTime 20260911",
+          "locations": "Recent major changes (Indications and Usage 1, 11/2025); section 1 indication; section 14.1 DeLLphi-304 (schedule, until progression or unacceptable toxicity, comparator 73/18/9%, stratification, 100% extensive stage at baseline, 71% prior anti-PD-(L)1, Table 18); no accelerated-approval statement in the text."
+        },
+        {
+          "label": "FDA traditional approval notice for tarlatamab-dlle (19 November 2025)",
+          "url": "https://www.fda.gov/drugs/cancer-approvals/fda-grants-traditional-approval-tarlatamab-dlle-extensive-stage-small-cell-lung-cancer",
+          "retrieved_at": "2026-12-14",
+          "access_method": "Direct HTTPS fetch of FDA page (HTTP 200)",
+          "locations": "First paragraph: traditional approval 19 November 2025, indication, accelerated approval in 2024; efficacy paragraph (DeLLphi-304)."
+        },
+        {
+          "label": "DeLLphi-304 protocol 20210004, dated 19 July 2024 (ClinicalTrials.gov document)",
+          "url": "https://cdn.clinicaltrials.gov/large-docs/66/NCT05740566/Prot_000.pdf",
+          "retrieved_at": "2026-12-14",
+          "access_method": "PDF downloaded; text layer unreadable; pages 1, 2, 7–8 (contents), 58–62 and 114 read as rendered page images",
+          "locations": "Page 2 version table (Amendment 4, 19 July 2024; original 9 December 2022, amendments 1–3 2023); section 5.1 inclusion 104, 106, 107 (page 58); section 5.2 exclusion 238 with redacted treated-brain-metastasis criteria, 202, 203 (pages 59–60), 212, 237, 214, 215 (page 61), 240 (page 62); section 9.4.1.2 Primary Analysis and 9.4.1.3 Final Analysis (page 114)."
+        },
+        {
+          "label": "ClinicalTrials.gov registry record NCT05740566",
+          "url": "https://clinicaltrials.gov/study/NCT05740566",
+          "retrieved_at": "2026-12-14",
+          "access_method": "ClinicalTrials.gov API v2, full record including resultsSection",
+          "locations": "statusModule (start 2023-05-31; primary completion 2025-01-29; results first posted 2026-01-05); participantFlowModule group FG000 and preAssignmentDetails ('amrubicin [Japan only]'), recruitmentDetails (primary analysis DCO 29 January 2025); primary outcome OS analysis (HR 0.599, 95% CI 0.468–0.768, P<0.001); adverseEventsModule at-risk 252 tarlatamab vs 244 SOC; all secondary outcome measures reportingStatus NOT_POSTED."
+        },
+        {
+          "label": "Rudin et al. Ann Oncol 2026;37:1669–75, DeLLphi-304 extended follow-up (PMC13718749)",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13718749/",
+          "retrieved_at": "2026-12-14",
+          "access_method": "NCBI efetch PMC XML (accepted manuscript full text)",
+          "locations": "Abstract Results; Results 'Efficacy' paragraph 1 (cutoff 18 February 2026, 509 randomized 254/255, median OS follow-up 23.3 vs 22.8 months, stratified HR 0.62 (0.51–0.76), 12/24-month OS 55.9%/30.3% vs 39.0%/14.9%)."
+        }
+      ],
+      "claims": [
+        {
+          "fields": [
+            "status"
+          ],
+          "text": "ASCO 2025 LBA8008; phase 3 interim analysis; NEJM publication online 2 June 2025",
+          "source_ids": [
+            1,
+            2
+          ],
+          "location": "Abstract number LBA8008 (Crossref abstract); NEJM abstract Methods 'prespecified interim analysis'; PubMed ArticleDate 2025-06-02. Exact presentation day not established; concurrency with the meeting not asserted.",
+          "verification": "author-source-checked-review-pending"
+        },
+        {
+          "fields": [
+            "summary"
+          ],
+          "text": "509 randomized, phase 3 (open-label stated in limitations), one prior platinum-based regimen, ECOG 0–1, tarlatamab 254 vs topotecan/lurbinectedin/amrubicin 255",
+          "source_ids": [
+            1,
+            2,
+            5
+          ],
+          "location": "NEJM abstract Methods/Results; ASCO abstract Results; protocol inclusion 104 and 107 (page 58), exclusion 215 (page 61)",
+          "verification": "author-source-checked-review-pending"
+        },
+        {
+          "fields": [
+            "summary"
+          ],
+          "text": "Tarlatamab 1 mg C1D1, 10 mg days 8 and 15 and every 2 weeks, until progression or unacceptable toxicity",
+          "source_ids": [
+            3
+          ],
+          "location": "Imdelltra SPL section 14.1 DeLLphi-304 paragraph 1; same step-up in registry participant-flow group FG001",
+          "verification": "author-source-checked-review-pending"
+        },
+        {
+          "fields": [
+            "summary"
+          ],
+          "text": "Interim analysis (prespecified), cutoff 29 January 2025; median follow-up 11.2 vs 11.7 months",
+          "source_ids": [
+            2,
+            1,
+            6
+          ],
+          "location": "Cutoff from NEJM abstract Methods. Follow-up from ASCO abstract Results only; the ASCO abstract does not state a cutoff and calls the readout the 'primary analysis'. Registry recruitmentDetails gives primary-analysis DCO 29 January 2025, linking the two.",
+          "verification": "author-source-checked-review-pending"
+        },
+        {
+          "fields": [
+            "summary"
+          ],
+          "text": "OS 13.6 vs 8.3 months; HR 0.60 (0.47–0.77), P<0.001",
+          "source_ids": [
+            2,
+            1
+          ],
+          "location": "NEJM abstract Results; identical in ASCO abstract table, SPL Table 18 and registry primary outcome (HR 0.599, 0.468–0.768)",
+          "verification": "author-source-checked-review-pending"
+        },
+        {
+          "fields": [
+            "summary"
+          ],
+          "text": "Investigator-assessed PFS 4.2 vs 3.2 months, HR 0.72 (0.59–0.88)",
+          "source_ids": [
+            1,
+            2
+          ],
+          "location": "ASCO abstract Results and table; 'investigator-assessed' from NEJM abstract Methods",
+          "verification": "author-source-checked-review-pending"
+        },
+        {
+          "fields": [
+            "summary"
+          ],
+          "text": "ORR 35% vs 20%; median DOR 6.9 vs 5.5 months",
+          "source_ids": [
+            1
+          ],
+          "location": "ASCO abstract table (ORR 35 [29–41] vs 20 [16–26]; DOR 6.9 [4.5–12.4] vs 5.5 [4.2–5.7]). Responder counts not given in the abstract and not reconstructed.",
+          "verification": "author-source-checked-review-pending"
+        },
+        {
+          "fields": [
+            "summary"
+          ],
+          "text": "Grade ≥3 AE 54% vs 80%; grade 3 CRS with tarlatamab 1%",
+          "source_ids": [
+            2,
+            1
+          ],
+          "location": "NEJM abstract Results (any-cause grade ≥3 AE); ASCO abstract Results (CRS grade 1 42%, grade 2 13%, grade 3 1%). ASCO also reports grade ≥3 TRAE 27% vs 62% (not in reader text).",
+          "verification": "author-source-checked-review-pending"
+        },
+        {
+          "fields": [
+            "summary"
+          ],
+          "text": "With about 23 months' follow-up, OS HR 0.62 (0.51–0.76); 24-month OS 30.3% vs 14.9%; same cohort",
+          "source_ids": [
+            7
+          ],
+          "location": "PMC13718749 Results 'Efficacy' paragraph 1 and abstract: cutoff 18 February 2026, same 509 (254/255), median OS follow-up 23.3 vs 22.8 months. Matches pathways/lung/sclc/relapsed-refractory/evidence.md line 152.",
+          "verification": "author-source-checked-review-pending"
+        },
+        {
+          "fields": [
+            "interpretation"
+          ],
+          "text": "FDA traditional approval 19 November 2025 after 2024 accelerated approval; indication adults with ES-SCLC progressing on or after platinum-based chemotherapy",
+          "source_ids": [
+            4,
+            3
+          ],
+          "location": "FDA notice paragraph 1; SPL section 1 and recent major changes (Indications 11/2025); SPL text contains no accelerated-approval statement",
+          "verification": "author-source-checked-review-pending"
+        },
+        {
+          "fields": [
+            "interpretation"
+          ],
+          "text": "Protocol admitted recurrence after limited-stage treatment; label reports 100% extensive stage at baseline",
+          "source_ids": [
+            5,
+            3
+          ],
+          "location": "Protocol inclusion 104 bullets 2–3 (page 58; also adjuvant platinum–etoposide); SPL section 14.1 baseline characteristics",
+          "verification": "author-source-checked-review-pending"
+        },
+        {
+          "fields": [
+            "interpretation"
+          ],
+          "text": "Prior PD-(L)1 therapy required where first-line standard unless the patient was ineligible; 71% received it",
+          "source_ids": [
+            5,
+            3
+          ],
+          "location": "Protocol inclusion 104 bullet 4 (page 58): patients must have failed PD-(L)1 inhibitor as part of first-line treatment or be ineligible to receive it, in countries where it is first-line standard; SPL section 14.1 ('71% received prior anti-PD-(L)1 therapy')",
+          "verification": "author-source-checked-review-pending"
+        },
+        {
+          "fields": [
+            "interpretation"
+          ],
+          "text": "Prior tarlatamab, selective DLL3-pathway inhibitors and prior topotecan, lurbinectedin or amrubicin excluded",
+          "source_ids": [
+            5
+          ],
+          "location": "Protocol exclusion 237 (tarlatamab or any study SOC chemotherapy, or any tarlatamab trial) and 214 (any selective inhibitor of the DLL3 pathway), page 61. Wording kept to the protocol's 'selective inhibitor of the DLL3 pathway' rather than broader 'DLL3-directed therapy'.",
+          "verification": "author-source-checked-review-pending"
+        },
+        {
+          "fields": [
+            "limitations"
+          ],
+          "text": "Interim OS analysis served as the primary OS analysis; not the final analysis",
+          "source_ids": [
+            5,
+            1,
+            2
+          ],
+          "location": "Protocol section 9.4.1.2 (page 114): if the interim efficacy boundary is crossed, the interim analysis serves as the primary analysis of OS; section 9.4.1.3 defines a separate final analysis. NEJM calls the readout interim; ASCO calls it primary.",
+          "verification": "author-source-checked-review-pending"
+        },
+        {
+          "fields": [
+            "limitations"
+          ],
+          "text": "Comparator topotecan 185, lurbinectedin 47, amrubicin 23 of 255 (amrubicin Japan only); platinum rechallenge not an option",
+          "source_ids": [
+            1,
+            2,
+            6
+          ],
+          "location": "ASCO abstract table footnote *; comparator options in ASCO and NEJM abstract Methods; registry participant flow FG000 and preAssignmentDetails ('amrubicin [Japan only]'). The footnote does not label these counts as intended or treated; SPL gives 73/18/9%.",
+          "verification": "author-source-checked-review-pending"
+        },
+        {
+          "fields": [
+            "limitations"
+          ],
+          "text": "Exclusions: symptomatic CNS metastases, leptomeningeal disease, ILD/active pneumonitis, severe immune-mediated events on prior ICI, transformed NSCLC; untreated asymptomatic brain metastases allowed",
+          "source_ids": [
+            5
+          ],
+          "location": "Protocol exclusion 238, 202, 203 (pages 59–60), 212 (page 61), 240 (page 62). Treated-brain-metastasis criteria under 238 are redacted.",
+          "verification": "author-source-checked-review-pending"
+        },
+        {
+          "fields": [
+            "limitations"
+          ],
+          "text": "Eligibility from protocol Amendment 4 (July 2024); enrollment began May 2023",
+          "source_ids": [
+            5,
+            6
+          ],
+          "location": "Protocol page 2 version table (Amendment 4, 19 July 2024); registry startDateStruct 2023-05-31 and recruitmentDetails. Earlier protocol versions (original and amendments 1–3) were not retrieved or reviewed and are not imposed on earlier patients.",
+          "verification": "author-source-checked-review-pending"
+        }
+      ],
+      "eligibility_review": {
+        "parent_eligibility": "Protocol 20210004 Amendment 4 dated 19 July 2024 (page 2), sections 5.1–5.2 (pages 58–62).",
+        "enrolled": "509 randomized (254/255); SPL section 14.1: 100% extensive stage at baseline, 71% prior anti-PD-(L)1, 45% brain metastases, CFI <90 days 44%.",
+        "analyzed_subset": "OS, PFS, ORR, DOR reported for the randomized arms (254 vs 255). Safety population 252 tarlatamab vs 244 SOC (registry adverseEventsModule at-risk counts).",
+        "protocol_vs_enrollment": "Amendment 4 is dated within enrollment (start 31 May 2023); the original protocol and amendments 1–3 are listed on page 2 but were not retrieved, and later criteria are not imposed on earlier patients.",
+        "gaps": [
+          "Proportion enrolled after limited-stage recurrence or adjuvant platinum–etoposide not recovered.",
+          "Treated-brain-metastasis criteria redacted.",
+          "NEJM full text, supplement and Table 1 not read."
+        ]
+      },
+      "verification": "Primary abstract, journal abstract, current label, FDA notice, protocol pages 2, 58–62 and 114, registry record with posted results, and PMC13718749 full text read by the author. Numbers cross-checked against pathways/lung/sclc/relapsed-refractory/evidence.md lines 92, 151 and 152. Revised 2026-12-14 after independent specialist and editor review of hash 659a670c.",
+      "access_limits": "ASCO publisher page HTTP 403 (abstract read via Crossref deposit). NEJM full text and supplement HTTP 403; not in PMC. Protocol read as page images; treated-brain-metastasis criteria redacted; earlier protocol versions not retrieved. NCCN not used (license restriction).",
+      "author_execution_id": "claude-author-lung-conference-20261214",
+      "retrieved_at": "2026-12-14",
+      "registry_results": {
+        "results_first_posted": "2026-01-05",
+        "primary_outcome_os": "HR 0.599 (95% CI 0.468–0.768), P<0.001; median 13.6 (11.1–NA) vs 8.3 (7.0–10.2) months; primary-analysis DCO 29 January 2025",
+        "safety_population": "252 tarlatamab vs 244 SOC",
+        "secondary_outcomes": "All secondary outcome measures reportingStatus NOT_POSTED as of retrieval"
+      }
     }
   ]
 }

@@ -1,0 +1,3121 @@
+{
+ "schema_version": 1,
+ "setting_id": "lung/nsclc/resectable-perioperative",
+ "searched_at": "2026-12-14",
+ "cutoff": "2026-12-14",
+ "author_agent_id": null,
+ "author_execution_id": "claude-author-resectable-periop-20261214",
+ "author_session_id": null,
+ "author_role": "clinical author (subagent); not a reviewer",
+ "preferences_revision": "2026-12-13.1",
+ "preferences_sha256": "d35e3f021225b9e4c92eb49e3b6bb616de53e3855047b3f8a5d08efe983f2022",
+ "review_scope": "Revision after independent disease-specialist review (RP-SPEC-001 to 013 at hash 71567485; RP-SPEC-014 and 015 at hash 84367a64; RP-SPEC-016 not applicable to this chapter; journal-editor ED-RP-001 to 009 at hash 16b60b7f); each item rechecked against saved sources. Author source review of all evidence.md and dotphrase.md claims against DailyMed SPL XML, FDA pages and ODAC minutes, PubMed abstracts, PMC full texts and ClinicalTrials.gov API v2 records retrieved 2026-12-14. Independent specialist and editor review not performed. | 2026-12-14 status-only pass (claude-author-lung-status-pass-20261214): header Status line replaced after independent approval; Changelog line added; no clinical content changed; review dates unchanged. | 2026-12-14 status correction pass (claude-author-lung-status-pass-20261214, second pass): Status line reworded to name separate AI review agents, the latest approval date and the open-finding state; first-pass Changelog bullet revised in place; no clinical content changed. | 2026-12-14 third pass (claude-author-lung-status-pass-20261214, after round-2 reviews): publication_status set to approved-ai-review with publication_status_note; no clinical content changed. | 2026-12-14 algorithm pass (claude-author-lung-algorithm-20261214): added the EP-016 treatment-algorithm figure at the top of Treatment selection and sequencing, restating the chapter's sequencing rows with their existing citations; no clinical content changed; review dates unchanged; independent review pending. 2026-12-14 algorithm qualifier revision after independent specialist and editor review (adjuvant stage ranges per trial and label).",
+ "sources": [
+  {
+   "id": "s1",
+   "citation_number": 1,
+   "title": "NCI PDQ Non-Small Cell Lung Cancer Treatment, Health Professional Version (Latest Updates to This Summary 10/27/2026)",
+   "url": "https://www.cancer.gov/types/lung/hp/non-small-cell-lung-treatment-pdq",
+   "location": "Stage information (AJCC version 9 tables), staging evaluation (CT, FDG-PET, mediastinal biopsy, brain CT vs MRI). Full text read. Retrieved 2026-12-14.",
+   "access": "PDQ HTML retrieved and read",
+   "retrieved_at": "2026-12-14",
+   "label_published_date": null
+  },
+  {
+   "id": "s2",
+   "citation_number": 2,
+   "title": "Lindeman et al. Updated Molecular Testing Guideline for the Selection of Lung Cancer Patients for Treatment With Targeted Tyrosine Kinase Inhibitors: Guideline From the College of American Pathologists, the International Association for the Study of Lung Cancer, and the Association for Molecular Pathology. Arch Pathol Lab Med 2018;142:321-346. PMID 29355391",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/29355391/",
+   "location": "Abstract only. Retrieved 2026-12-14.",
+   "access": "PubMed abstract (including Methods) retrieved and read; full text not accessed",
+   "retrieved_at": "2026-12-14",
+   "label_published_date": null
+  },
+  {
+   "id": "s3",
+   "citation_number": 3,
+   "title": "OPDIVO (nivolumab) US prescribing information, DailyMed setid f570b9c4-6846-4de2-abfa-4d0a4ae4e394, published 28 Aug 2026",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=f570b9c4-6846-4de2-abfa-4d0a4ae4e394",
+   "location": "Sections 1.3 to 1.5, 2.2, 2.3, 5.1, 6.1 (CheckMate 816, CheckMate 77T), 8.3, 14.3, 14.4. Full SPL XML read. Retrieved 2026-12-14.",
+   "access": "full label SPL XML retrieved and read",
+   "retrieved_at": "2026-12-14",
+   "label_published_date": "28 Aug 2026"
+  },
+  {
+   "id": "s4",
+   "citation_number": 4,
+   "title": "OPDIVO QVANTIG (nivolumab and hyaluronidase-nvhy) US prescribing information, DailyMed setid 7f8c38fa-42f4-4387-9e8c-7a1c66855d8b, published 3 Aug 2026",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=7f8c38fa-42f4-4387-9e8c-7a1c66855d8b",
+   "location": "Sections 1.4 to 1.6, 2.3. Retrieved 2026-12-14.",
+   "access": "SPL XML retrieved; cited sections read",
+   "retrieved_at": "2026-12-14",
+   "label_published_date": "3 Aug 2026"
+  },
+  {
+   "id": "s5",
+   "citation_number": 5,
+   "title": "KEYTRUDA (pembrolizumab) US prescribing information, DailyMed setid 9333c79b-d487-4538-a9f0-71b91a02b287, published 2 Nov 2026",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=9333c79b-d487-4538-a9f0-71b91a02b287",
+   "location": "Sections 1.2, 2.2, 5.1, 6.1 (KEYNOTE-671, KEYNOTE-091), 8.5, 14.2. Full SPL XML read. Retrieved 2026-12-14.",
+   "access": "full label SPL XML retrieved and read",
+   "retrieved_at": "2026-12-14",
+   "label_published_date": "2 Nov 2026"
+  },
+  {
+   "id": "s6",
+   "citation_number": 6,
+   "title": "KEYTRUDA QLEX (pembrolizumab and berahyaluronidase alfa-pmph) US prescribing information, DailyMed setid 097d166f-b73b-41d3-9b37-7653cd2a0c41, published 2 Nov 2026",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=097d166f-b73b-41d3-9b37-7653cd2a0c41",
+   "location": "Sections 1.2, 2. Retrieved 2026-12-14.",
+   "access": "SPL XML retrieved; cited sections read",
+   "retrieved_at": "2026-12-14",
+   "label_published_date": "2 Nov 2026"
+  },
+  {
+   "id": "s7",
+   "citation_number": 7,
+   "title": "IMFINZI (durvalumab) US prescribing information, DailyMed setid 8baba4ea-2855-42fa-9bd9-5a7548d4cec3, published 27 Nov 2026",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=8baba4ea-2855-42fa-9bd9-5a7548d4cec3",
+   "location": "Sections 1.1, 2.2, 6.1 (AEGEAN), 8.3, 14.1. Full SPL XML read. Retrieved 2026-12-14.",
+   "access": "full label SPL XML retrieved and read",
+   "retrieved_at": "2026-12-14",
+   "label_published_date": "27 Nov 2026"
+  },
+  {
+   "id": "s8",
+   "citation_number": 8,
+   "title": "TECENTRIQ (atezolizumab) US prescribing information, DailyMed setid 6fa682c9-a312-4932-9831-f286908660ee, published 7 Dec 2026",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=6fa682c9-a312-4932-9831-f286908660ee",
+   "location": "Sections 1.1, 2.2, 5.1 (IMpower010 rates), 6.1, 8.3, 14.1. Full SPL XML read. Retrieved 2026-12-14.",
+   "access": "full label SPL XML retrieved and read",
+   "retrieved_at": "2026-12-14",
+   "label_published_date": "7 Dec 2026"
+  },
+  {
+   "id": "s9",
+   "citation_number": 9,
+   "title": "TECENTRIQ HYBREZA (atezolizumab and hyaluronidase-tqjs) US prescribing information, DailyMed setid a617b089-ce66-464b-987b-b45d029b4d6f, published 7 Dec 2026",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=a617b089-ce66-464b-987b-b45d029b4d6f",
+   "location": "Sections 1.1, 2.3. Retrieved 2026-12-14.",
+   "access": "SPL XML retrieved; cited sections read",
+   "retrieved_at": "2026-12-14",
+   "label_published_date": "7 Dec 2026"
+  },
+  {
+   "id": "s10",
+   "citation_number": 10,
+   "title": "TAGRISSO (osimertinib) US prescribing information, DailyMed setid 5e81b4a7-b971-45e1-9c31-29cea8c87ce7, published 25 Sep 2026",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=5e81b4a7-b971-45e1-9c31-29cea8c87ce7",
+   "location": "Sections 1, 2.1 to 2.5, 5.1 to 5.4, 6.1 (ADAURA), 7, 8.3, 14 (ADAURA). Full SPL XML read. Retrieved 2026-12-14.",
+   "access": "full label SPL XML retrieved and read",
+   "retrieved_at": "2026-12-14",
+   "label_published_date": "25 Sep 2026"
+  },
+  {
+   "id": "s11",
+   "citation_number": 11,
+   "title": "ALECENSA (alectinib) US prescribing information, DailyMed setid 42c49deb-713b-427a-9670-08af08adcffb, published 27 Aug 2026",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=42c49deb-713b-427a-9670-08af08adcffb",
+   "location": "Sections 1.1, 2.1 to 2.4, 5.1 to 5.7, 6.1 (ALINA), 8.3, 14.1. Full SPL XML read. Retrieved 2026-12-14.",
+   "access": "full label SPL XML retrieved and read",
+   "retrieved_at": "2026-12-14",
+   "label_published_date": "27 Aug 2026"
+  },
+  {
+   "id": "s12",
+   "citation_number": 12,
+   "title": "TEVIMBRA (tislelizumab-jsgr) US prescribing information, DailyMed setid 08ef1e3e-496f-4b0b-94ee-fbba3cc1985a, published 8 Oct 2026",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=08ef1e3e-496f-4b0b-94ee-fbba3cc1985a",
+   "location": "Section 1 (esophageal and gastric indications only). Retrieved 2026-12-14.",
+   "access": "SPL XML retrieved; cited sections read",
+   "retrieved_at": "2026-12-14",
+   "label_published_date": "8 Oct 2026"
+  },
+  {
+   "id": "s13",
+   "citation_number": 13,
+   "title": "LOQTORZI (toripalimab-tpzi) US prescribing information, DailyMed setid 82e7921a-1e84-4988-9799-0ad7d19b2a75, published 27 Jul 2026",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=82e7921a-1e84-4988-9799-0ad7d19b2a75",
+   "location": "Section 1 (nasopharyngeal carcinoma only). Retrieved 2026-12-14.",
+   "access": "SPL XML retrieved; cited sections read",
+   "retrieved_at": "2026-12-14",
+   "label_published_date": "27 Jul 2026"
+  },
+  {
+   "id": "s14",
+   "citation_number": 14,
+   "title": "Cisplatin for injection (WG Critical Care) US prescribing information, DailyMed setid 508496cb-3441-46b3-a4fe-e0d440e6adc6, published 6 Jul 2026",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=508496cb-3441-46b3-a4fe-e0d440e6adc6",
+   "location": "Section 1. One generic label reviewed. Retrieved 2026-12-14.",
+   "access": "SPL XML retrieved; cited sections read",
+   "retrieved_at": "2026-12-14",
+   "label_published_date": "6 Jul 2026"
+  },
+  {
+   "id": "s15",
+   "citation_number": 15,
+   "title": "Pemetrexed for injection (Dr. Reddy's) US prescribing information, DailyMed setid 9483f06f-d725-0928-32a7-63aa12426740, published 2 Dec 2026",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=9483f06f-d725-0928-32a7-63aa12426740",
+   "location": "Section 1 including limitation of use. Retrieved 2026-12-14.",
+   "access": "SPL XML retrieved; cited sections read",
+   "retrieved_at": "2026-12-14",
+   "label_published_date": "2 Dec 2026"
+  },
+  {
+   "id": "s16",
+   "citation_number": 16,
+   "title": "Vinorelbine injection (Sagent) US prescribing information, DailyMed setid 10a70995-e04d-4044-b1dc-c9aa27460397, published 25 Nov 2026",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=10a70995-e04d-4044-b1dc-c9aa27460397",
+   "location": "Section 1. Retrieved 2026-12-14.",
+   "access": "SPL XML retrieved; cited sections read",
+   "retrieved_at": "2026-12-14",
+   "label_published_date": "25 Nov 2026"
+  },
+  {
+   "id": "s17",
+   "citation_number": 17,
+   "title": "FDA. FDA approves neoadjuvant/adjuvant nivolumab for resectable non-small cell lung cancer (3 Oct 2024)",
+   "url": "https://www.fda.gov/drugs/resources-information-approved-drugs/fda-approves-neoadjuvantadjuvant-nivolumab-resectable-non-small-cell-lung-cancer",
+   "location": "Full notice. Retrieved 2026-12-14.",
+   "access": "FDA web page or PDF retrieved and read",
+   "retrieved_at": "2026-12-14",
+   "label_published_date": null
+  },
+  {
+   "id": "s18",
+   "citation_number": 18,
+   "title": "FDA. FDA approves neoadjuvant/adjuvant durvalumab for resectable non-small cell lung cancer (15 Aug 2024)",
+   "url": "https://www.fda.gov/drugs/resources-information-approved-drugs/fda-approves-neoadjuvantadjuvant-durvalumab-resectable-non-small-cell-lung-cancer",
+   "location": "Full notice. Retrieved 2026-12-14.",
+   "access": "FDA web page or PDF retrieved and read",
+   "retrieved_at": "2026-12-14",
+   "label_published_date": null
+  },
+  {
+   "id": "s19",
+   "citation_number": 19,
+   "title": "FDA. FDA approves pembrolizumab as adjuvant treatment for non-small cell lung cancer (26 Jan 2023)",
+   "url": "https://www.fda.gov/drugs/resources-information-approved-drugs/fda-approves-pembrolizumab-adjuvant-treatment-non-small-cell-lung-cancer",
+   "location": "Full notice. Retrieved 2026-12-14.",
+   "access": "FDA web page or PDF retrieved and read",
+   "retrieved_at": "2026-12-14",
+   "label_published_date": null
+  },
+  {
+   "id": "s20",
+   "citation_number": 20,
+   "title": "FDA. Final Summary Minutes of the Oncologic Drugs Advisory Committee Meeting, 25 July 2024 (AEGEAN; contribution of treatment phase)",
+   "url": "https://www.fda.gov/media/183248/download",
+   "location": "Question 1 discussion and Question 2 vote. Full PDF read. Retrieved 2026-12-14.",
+   "access": "FDA web page or PDF retrieved and read",
+   "retrieved_at": "2026-12-14",
+   "label_published_date": null
+  },
+  {
+   "id": "s21",
+   "citation_number": 21,
+   "title": "FDA List of Cleared or Approved Companion Diagnostic Devices (content current 3 Nov 2026)",
+   "url": "https://www.fda.gov/medical-devices/in-vitro-diagnostics/list-cleared-or-approved-companion-diagnostic-devices-in-vitro-and-imaging-tools",
+   "location": "Osimertinib, alectinib and atezolizumab NSCLC rows. Retrieved 2026-12-14.",
+   "access": "FDA web page or PDF retrieved and read",
+   "retrieved_at": "2026-12-14",
+   "label_published_date": null
+  },
+  {
+   "id": "s22",
+   "citation_number": 22,
+   "title": "FDA Withdrawn Cancer Accelerated Approvals (content current 5 Oct 2026)",
+   "url": "https://www.fda.gov/drugs/resources-information-approved-drugs/withdrawn-cancer-accelerated-approvals",
+   "location": "Full list checked for lung entries. Retrieved 2026-12-14.",
+   "access": "FDA web page or PDF retrieved and read",
+   "retrieved_at": "2026-12-14",
+   "label_published_date": null
+  },
+  {
+   "id": "s23",
+   "citation_number": 23,
+   "title": "Forde et al. Neoadjuvant Nivolumab plus Chemotherapy in Resectable Lung Cancer. N Engl J Med 2022;386:1973-1985. PMID 35403841; PMC9844511",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9844511/",
+   "location": "PMC full text: Methods, Results, Table 1 and footnotes, Table 2. Supplement not read. Retrieved 2026-12-14.",
+   "access": "PubMed abstract and PMC JATS XML retrieved and read",
+   "retrieved_at": "2026-12-14",
+   "label_published_date": null
+  },
+  {
+   "id": "s24",
+   "citation_number": 24,
+   "title": "Forde et al. Overall Survival with Neoadjuvant Nivolumab plus Chemotherapy in Lung Cancer. N Engl J Med 2025;393:741-752. PMID 40454642",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/40454642/",
+   "location": "Abstract only. Retrieved 2026-12-14.",
+   "access": "PubMed abstract (including Methods) retrieved and read; full text not accessed",
+   "retrieved_at": "2026-12-14",
+   "label_published_date": null
+  },
+  {
+   "id": "s25",
+   "citation_number": 25,
+   "title": "Cascone et al. Perioperative Nivolumab in Resectable Lung Cancer. N Engl J Med 2024;390:1756-1769. PMID 38749033",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/38749033/",
+   "location": "Abstract only. Retrieved 2026-12-14.",
+   "access": "PubMed abstract (including Methods) retrieved and read; full text not accessed",
+   "retrieved_at": "2026-12-14",
+   "label_published_date": null
+  },
+  {
+   "id": "s26",
+   "citation_number": 26,
+   "title": "Provencio et al. Clinical outcomes with perioperative nivolumab by nodal status in patients with stage III resectable NSCLC: phase 3 CheckMate 77T exploratory analysis. Nat Cancer 2026;7:169-181. PMID 41507539; PMC12858404",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41507539/",
+   "location": "Abstract read; PMC text retrieved. Retrieved 2026-12-14.",
+   "access": "PubMed abstract and PMC JATS XML retrieved and read",
+   "retrieved_at": "2026-12-14",
+   "label_published_date": null
+  },
+  {
+   "id": "s27",
+   "citation_number": 27,
+   "title": "Wakelee et al. Perioperative Pembrolizumab for Early-Stage Non-Small-Cell Lung Cancer. N Engl J Med 2023;389:491-503. PMID 37272513; PMC11074923",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11074923/",
+   "location": "PMC full text: Methods, Results, Table 1 with EGFR/ALK rows and footnotes. Retrieved 2026-12-14.",
+   "access": "PubMed abstract and PMC JATS XML retrieved and read",
+   "retrieved_at": "2026-12-14",
+   "label_published_date": null
+  },
+  {
+   "id": "s28",
+   "citation_number": 28,
+   "title": "Spicer et al. Neoadjuvant pembrolizumab plus chemotherapy followed by adjuvant pembrolizumab compared with neoadjuvant chemotherapy alone in patients with early-stage non-small-cell lung cancer (KEYNOTE-671): a randomised, double-blind, placebo-controlled, phase 3 trial. Lancet 2024;404:1240-1252. PMID 39288781; PMC11512588",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11512588/",
+   "location": "Abstract and PMC full text (Results, Discussion); Figure 2B (overall survival subgroup forest plot) image viewed. Retrieved 2026-12-14.",
+   "access": "PubMed abstract and PMC JATS XML retrieved and read",
+   "retrieved_at": "2026-12-14",
+   "label_published_date": null
+  },
+  {
+   "id": "s29",
+   "citation_number": 29,
+   "title": "Wakelee et al. Five-year outcomes of perioperative pembrolizumab for early-stage non-small-cell lung cancer from the randomized KEYNOTE-671 study. Ann Oncol 2026;37:1524-1536. PMID 42628840",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42628840/",
+   "location": "Abstract only. Retrieved 2026-12-14.",
+   "access": "PubMed abstract (including Methods) retrieved and read; full text not accessed",
+   "retrieved_at": "2026-12-14",
+   "label_published_date": null
+  },
+  {
+   "id": "s30",
+   "citation_number": 30,
+   "title": "Heymach et al. Perioperative Durvalumab for Resectable Non-Small-Cell Lung Cancer. N Engl J Med 2023;389:1672-1684. PMID 37870974",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/37870974/",
+   "location": "Abstract only. Retrieved 2026-12-14.",
+   "access": "PubMed abstract (including Methods) retrieved and read; full text not accessed",
+   "retrieved_at": "2026-12-14",
+   "label_published_date": null
+  },
+  {
+   "id": "s31",
+   "citation_number": 31,
+   "title": "Heymach et al. Perioperative Durvalumab for Resectable Non-Small Cell Lung Cancer: Updated Outcomes From the Phase III AEGEAN Trial. J Clin Oncol 2026;44:3406-3413. PMID 42664473; PMC13850801",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42664473/",
+   "location": "Abstract and PMC full text (Results, Table 1 footnotes, figure legends). Figure images not viewed; no claim depends on figure-only data. Retrieved 2026-12-14.",
+   "access": "PubMed abstract and PMC JATS XML retrieved and read",
+   "retrieved_at": "2026-12-14",
+   "label_published_date": null
+  },
+  {
+   "id": "s32",
+   "citation_number": 32,
+   "title": "Lu et al. Perioperative Toripalimab Plus Chemotherapy for Patients With Resectable Non-Small Cell Lung Cancer: The Neotorch Randomized Clinical Trial. JAMA 2024;331:201-211. PMID 38227033",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/38227033/",
+   "location": "Abstract only (PMC record has no body text). Retrieved 2026-12-14.",
+   "access": "PubMed abstract (including Methods) retrieved and read; full text not accessed",
+   "retrieved_at": "2026-12-14",
+   "label_published_date": null
+  },
+  {
+   "id": "s33",
+   "citation_number": 33,
+   "title": "Li et al. Final analysis of the Neotorch study: perioperative toripalimab in combination with chemotherapy for patients with stage Ⅱ/Ⅲ resectable non-small-cell lung cancer. Ann Oncol 2026;37:1644-1654. PMID 42933639",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42933639/",
+   "location": "Abstract only. Retrieved 2026-12-14.",
+   "access": "PubMed abstract (including Methods) retrieved and read; full text not accessed",
+   "retrieved_at": "2026-12-14",
+   "label_published_date": null
+  },
+  {
+   "id": "s34",
+   "citation_number": 34,
+   "title": "Yue et al. Perioperative tislelizumab plus neoadjuvant chemotherapy for patients with resectable non-small-cell lung cancer (RATIONALE-315): an interim analysis of a randomised clinical trial. Lancet Respir Med 2025;13:119-129. PMID 39581197",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/39581197/",
+   "location": "Abstract only. Retrieved 2026-12-14.",
+   "access": "PubMed abstract (including Methods) retrieved and read; full text not accessed",
+   "retrieved_at": "2026-12-14",
+   "label_published_date": null
+  },
+  {
+   "id": "s35",
+   "citation_number": 35,
+   "title": "Wang et al. Perioperative tislelizumab plus neoadjuvant chemotherapy for patients with resectable non-small-cell lung cancer: final analysis of the randomized RATIONALE-315 trial. Ann Oncol 2026;37:544-554. PMID 41344593",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41344593/",
+   "location": "Abstract only. Retrieved 2026-12-14.",
+   "access": "PubMed abstract (including Methods) retrieved and read; full text not accessed",
+   "retrieved_at": "2026-12-14",
+   "label_published_date": null
+  },
+  {
+   "id": "s36",
+   "citation_number": 36,
+   "title": "Felip et al. Adjuvant atezolizumab after adjuvant chemotherapy in resected stage IB-IIIA non-small-cell lung cancer (IMpower010): a randomised, multicentre, open-label, phase 3 trial. Lancet 2021;398:1344-1357. PMID 34555333",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/34555333/",
+   "location": "Abstract only. Retrieved 2026-12-14.",
+   "access": "PubMed abstract (including Methods) retrieved and read; full text not accessed",
+   "retrieved_at": "2026-12-14",
+   "label_published_date": null
+  },
+  {
+   "id": "s37",
+   "citation_number": 37,
+   "title": "Felip et al. Overall survival with adjuvant atezolizumab after chemotherapy in resected stage II-IIIA non-small-cell lung cancer (IMpower010): a randomised, multicentre, open-label, phase III trial. Ann Oncol 2023;34:907-919. PMID 37467930",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/37467930/",
+   "location": "Abstract only. Retrieved 2026-12-14.",
+   "access": "PubMed abstract (including Methods) retrieved and read; full text not accessed",
+   "retrieved_at": "2026-12-14",
+   "label_published_date": null
+  },
+  {
+   "id": "s38",
+   "citation_number": 38,
+   "title": "Felip et al. Five-Year Survival Outcomes With Atezolizumab After Chemotherapy in Resected Stage IB-IIIA Non-Small Cell Lung Cancer (IMpower010): An Open-Label, Randomized, Phase III Trial. J Clin Oncol 2025;43:2343-2349. PMID 40446184",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/40446184/",
+   "location": "Abstract only. Retrieved 2026-12-14.",
+   "access": "PubMed abstract (including Methods) retrieved and read; full text not accessed",
+   "retrieved_at": "2026-12-14",
+   "label_published_date": null
+  },
+  {
+   "id": "s39",
+   "citation_number": 39,
+   "title": "O'Brien et al. Pembrolizumab versus placebo as adjuvant therapy for completely resected stage IB-IIIA non-small-cell lung cancer (PEARLS/KEYNOTE-091): an interim analysis of a randomised, triple-blind, phase 3 trial. Lancet Oncol 2022;23:1274-1286. PMID 36108662",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/36108662/",
+   "location": "Abstract only. Retrieved 2026-12-14.",
+   "access": "PubMed abstract (including Methods) retrieved and read; full text not accessed",
+   "retrieved_at": "2026-12-14",
+   "label_published_date": null
+  },
+  {
+   "id": "s40",
+   "citation_number": 40,
+   "title": "Wu et al. Osimertinib in Resected EGFR-Mutated Non-Small-Cell Lung Cancer. N Engl J Med 2020;383:1711-1723. PMID 32955177",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/32955177/",
+   "location": "Abstract only. Retrieved 2026-12-14.",
+   "access": "PubMed abstract (including Methods) retrieved and read; full text not accessed",
+   "retrieved_at": "2026-12-14",
+   "label_published_date": null
+  },
+  {
+   "id": "s41",
+   "citation_number": 41,
+   "title": "Herbst et al. Adjuvant Osimertinib for Resected EGFR-Mutated Stage IB-IIIA Non-Small-Cell Lung Cancer: Updated Results From the Phase III Randomized ADAURA Trial. J Clin Oncol 2023;41:1830-1840. PMID 36720083; PMC10082285",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10082285/",
+   "location": "Abstract read; PMC text retrieved. Retrieved 2026-12-14.",
+   "access": "PubMed abstract and PMC JATS XML retrieved and read",
+   "retrieved_at": "2026-12-14",
+   "label_published_date": null
+  },
+  {
+   "id": "s42",
+   "citation_number": 42,
+   "title": "Tsuboi et al. Overall Survival with Osimertinib in Resected EGFR-Mutated NSCLC. N Engl J Med 2023;389:137-147. PMID 37272535",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/37272535/",
+   "location": "Abstract only. Retrieved 2026-12-14.",
+   "access": "PubMed abstract (including Methods) retrieved and read; full text not accessed",
+   "retrieved_at": "2026-12-14",
+   "label_published_date": null
+  },
+  {
+   "id": "s43",
+   "citation_number": 43,
+   "title": "Wu et al. Alectinib in Resected ALK-Positive Non-Small-Cell Lung Cancer. N Engl J Med 2024;390:1265-1276. PMID 38598794",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/38598794/",
+   "location": "Abstract only. Retrieved 2026-12-14.",
+   "access": "PubMed abstract (including Methods) retrieved and read; full text not accessed",
+   "retrieved_at": "2026-12-14",
+   "label_published_date": null
+  },
+  {
+   "id": "s44",
+   "citation_number": 44,
+   "title": "Dziadziuszko et al. Adjuvant alectinib versus chemotherapy in resected ALK-positive non-small-cell lung cancer (ALINA): health-related quality-of-life and safety outcomes from a randomised, open-label, phase 3 trial. Lancet Oncol 2026;27:1110-1119. PMID 42636834",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42636834/",
+   "location": "Abstract only. Retrieved 2026-12-14.",
+   "access": "PubMed abstract (including Methods) retrieved and read; full text not accessed",
+   "retrieved_at": "2026-12-14",
+   "label_published_date": null
+  },
+  {
+   "id": "s45",
+   "citation_number": 45,
+   "title": "Provencio et al. Perioperative Nivolumab and Chemotherapy in Stage III Non-Small-Cell Lung Cancer. N Engl J Med 2023;389:504-513. PMID 37379158",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/37379158/",
+   "location": "Abstract only. Retrieved 2026-12-14.",
+   "access": "PubMed abstract (including Methods) retrieved and read; full text not accessed",
+   "retrieved_at": "2026-12-14",
+   "label_published_date": null
+  },
+  {
+   "id": "s46",
+   "citation_number": 46,
+   "title": "Pignon et al. Lung adjuvant cisplatin evaluation: a pooled analysis by the LACE Collaborative Group. J Clin Oncol 2008;26:3552-9. PMID 18506026",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/18506026/",
+   "location": "Abstract only. Retrieved 2026-12-14.",
+   "access": "PubMed abstract (including Methods) retrieved and read; full text not accessed",
+   "retrieved_at": "2026-12-14",
+   "label_published_date": null
+  },
+  {
+   "id": "s47",
+   "citation_number": 47,
+   "title": "Kenmotsu et al. Five-Year Overall Survival Analysis of the JIPANG Study: Pemetrexed or Vinorelbine Plus Cisplatin for Resected Stage II-IIIA Nonsquamous Non-Small-Cell Lung Cancer. J Clin Oncol 2023;41:5242-5246. PMID 37656928",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/37656928/",
+   "location": "Abstract only. Retrieved 2026-12-14.",
+   "access": "PubMed abstract (including Methods) retrieved and read; full text not accessed",
+   "retrieved_at": "2026-12-14",
+   "label_published_date": null
+  },
+  {
+   "id": "s48",
+   "citation_number": 48,
+   "title": "NSCLC Meta-analysis Collaborative Group. Preoperative chemotherapy for non-small-cell lung cancer: a systematic review and meta-analysis of individual participant data. Lancet 2014;383:1561-71. PMID 24576776",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/24576776/",
+   "location": "Abstract only. Retrieved 2026-12-14.",
+   "access": "PubMed abstract (including Methods) retrieved and read; full text not accessed",
+   "retrieved_at": "2026-12-14",
+   "label_published_date": null
+  },
+  {
+   "id": "s49",
+   "citation_number": 49,
+   "title": "Le Péchoux et al. Postoperative radiotherapy versus no postoperative radiotherapy in patients with completely resected non-small-cell lung cancer and proven mediastinal N2 involvement (Lung ART): an open-label, randomised, phase 3 trial. Lancet Oncol 2022;23:104-114. PMID 34919827",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/34919827/",
+   "location": "Abstract only. Retrieved 2026-12-14.",
+   "access": "PubMed abstract (including Methods) retrieved and read; full text not accessed",
+   "retrieved_at": "2026-12-14",
+   "label_published_date": null
+  },
+  {
+   "id": "s50",
+   "citation_number": 50,
+   "title": "He et al. Neoadjuvant Osimertinib for Resectable EGFR-Mutated Non-Small Cell Lung Cancer. J Clin Oncol 2025;43:2875-2887. PMID 40454705; PMC12994480",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/40454705/",
+   "location": "Abstract read; PMC text retrieved. Retrieved 2026-12-14.",
+   "access": "PubMed abstract and PMC JATS XML retrieved and read",
+   "retrieved_at": "2026-12-14",
+   "label_published_date": null
+  },
+  {
+   "id": "s51",
+   "citation_number": 51,
+   "title": "Nuccio et al. Neoadjuvant vs perioperative chemo-immunotherapy according to pathological response in resectable non-small cell lung cancer: a reconstructed individual patient data meta-analysis. J Natl Cancer Inst 2025;117:2388-2393. PMID 40210599",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/40210599/",
+   "location": "Abstract only. Retrieved 2026-12-14.",
+   "access": "PubMed abstract (including Methods) retrieved and read; full text not accessed",
+   "retrieved_at": "2026-12-14",
+   "label_published_date": null
+  },
+  {
+   "id": "s52",
+   "citation_number": 52,
+   "title": "Singh et al. Management of Stage III Non-Small-Cell Lung Cancer: ASCO Guideline Rapid Recommendation Update. J Clin Oncol 2023;41:4430-4432. PMID 37471673",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/37471673/",
+   "location": "Abstract only; no recommendation text in the abstract. Retrieved 2026-12-14.",
+   "access": "PubMed abstract (including Methods) retrieved and read; full text not accessed",
+   "retrieved_at": "2026-12-14",
+   "label_published_date": null
+  },
+  {
+   "id": "s53",
+   "citation_number": 53,
+   "title": "CheckMate 816, NCT02998528, ClinicalTrials.gov (last update 6 Jan 2026)",
+   "url": "https://clinicaltrials.gov/study/NCT02998528",
+   "location": "Status, enrollment, eligibility. Current registry only. Retrieved 2026-12-14.",
+   "access": "ClinicalTrials.gov API v2 JSON retrieved and read (current record)",
+   "retrieved_at": "2026-12-14",
+   "label_published_date": null
+  },
+  {
+   "id": "s54",
+   "citation_number": 54,
+   "title": "CheckMate 77T, NCT04025879, ClinicalTrials.gov (last update 26 Aug 2026)",
+   "url": "https://clinicaltrials.gov/study/NCT04025879",
+   "location": "Status, eligibility. Current registry only. Retrieved 2026-12-14.",
+   "access": "ClinicalTrials.gov API v2 JSON retrieved and read (current record)",
+   "retrieved_at": "2026-12-14",
+   "label_published_date": null
+  },
+  {
+   "id": "s55",
+   "citation_number": 55,
+   "title": "KEYNOTE-671, NCT03425643, ClinicalTrials.gov (last update 20 Nov 2026)",
+   "url": "https://clinicaltrials.gov/study/NCT03425643",
+   "location": "Status, eligibility. Current registry only. Retrieved 2026-12-14.",
+   "access": "ClinicalTrials.gov API v2 JSON retrieved and read (current record)",
+   "retrieved_at": "2026-12-14",
+   "label_published_date": null
+  },
+  {
+   "id": "s56",
+   "citation_number": 56,
+   "title": "AEGEAN, NCT03800134, ClinicalTrials.gov (last update 11 Jun 2025)",
+   "url": "https://clinicaltrials.gov/study/NCT03800134",
+   "location": "Status, enrollment 825, eligibility including EGFR/ALK. Current registry only. Retrieved 2026-12-14.",
+   "access": "ClinicalTrials.gov API v2 JSON retrieved and read (current record)",
+   "retrieved_at": "2026-12-14",
+   "label_published_date": null
+  },
+  {
+   "id": "s57",
+   "citation_number": 57,
+   "title": "Neotorch, NCT04158440, ClinicalTrials.gov (last update 23 Jul 2026)",
+   "url": "https://clinicaltrials.gov/study/NCT04158440",
+   "location": "Status, eligibility. Current registry only. Retrieved 2026-12-14.",
+   "access": "ClinicalTrials.gov API v2 JSON retrieved and read (current record)",
+   "retrieved_at": "2026-12-14",
+   "label_published_date": null
+  },
+  {
+   "id": "s58",
+   "citation_number": 58,
+   "title": "RATIONALE-315, NCT04379635, ClinicalTrials.gov (last update 18 Mar 2026)",
+   "url": "https://clinicaltrials.gov/study/NCT04379635",
+   "location": "Status, eligibility. Current registry only. Retrieved 2026-12-14.",
+   "access": "ClinicalTrials.gov API v2 JSON retrieved and read (current record)",
+   "retrieved_at": "2026-12-14",
+   "label_published_date": null
+  },
+  {
+   "id": "s59",
+   "citation_number": 59,
+   "title": "IMpower010, NCT02486718, ClinicalTrials.gov (last update 30 Sep 2026)",
+   "url": "https://clinicaltrials.gov/study/NCT02486718",
+   "location": "Status, eligibility. Current registry only. Retrieved 2026-12-14.",
+   "access": "ClinicalTrials.gov API v2 JSON retrieved and read (current record)",
+   "retrieved_at": "2026-12-14",
+   "label_published_date": null
+  },
+  {
+   "id": "s60",
+   "citation_number": 60,
+   "title": "PEARLS/KEYNOTE-091, NCT02504372, ClinicalTrials.gov (last update 17 Nov 2026)",
+   "url": "https://clinicaltrials.gov/study/NCT02504372",
+   "location": "Status, eligibility. Current registry only. Retrieved 2026-12-14.",
+   "access": "ClinicalTrials.gov API v2 JSON retrieved and read (current record)",
+   "retrieved_at": "2026-12-14",
+   "label_published_date": null
+  },
+  {
+   "id": "s61",
+   "citation_number": 61,
+   "title": "ADAURA, NCT02511106, ClinicalTrials.gov (last update 11 Sep 2026)",
+   "url": "https://clinicaltrials.gov/study/NCT02511106",
+   "location": "Status, eligibility. Current registry only. Retrieved 2026-12-14.",
+   "access": "ClinicalTrials.gov API v2 JSON retrieved and read (current record)",
+   "retrieved_at": "2026-12-14",
+   "label_published_date": null
+  },
+  {
+   "id": "s62",
+   "citation_number": 62,
+   "title": "ALINA, NCT03456076, ClinicalTrials.gov (last update 14 Oct 2026)",
+   "url": "https://clinicaltrials.gov/study/NCT03456076",
+   "location": "Status, eligibility. Current registry only. Retrieved 2026-12-14.",
+   "access": "ClinicalTrials.gov API v2 JSON retrieved and read (current record)",
+   "retrieved_at": "2026-12-14",
+   "label_published_date": null
+  },
+  {
+   "id": "s63",
+   "citation_number": 63,
+   "title": "NADIM II, NCT03838159, ClinicalTrials.gov (last update 30 Apr 2026)",
+   "url": "https://clinicaltrials.gov/study/NCT03838159",
+   "location": "Status, eligibility. Current registry only. Retrieved 2026-12-14.",
+   "access": "ClinicalTrials.gov API v2 JSON retrieved and read (current record)",
+   "retrieved_at": "2026-12-14",
+   "label_published_date": null
+  },
+  {
+   "id": "s64",
+   "citation_number": 64,
+   "title": "NeoADAURA, NCT04351555, ClinicalTrials.gov (last update 8 Dec 2026)",
+   "url": "https://clinicaltrials.gov/study/NCT04351555",
+   "location": "Status, eligibility. Current registry only. Retrieved 2026-12-14.",
+   "access": "ClinicalTrials.gov API v2 JSON retrieved and read (current record)",
+   "retrieved_at": "2026-12-14",
+   "label_published_date": null
+  },
+  {
+   "id": "s65",
+   "citation_number": 65,
+   "title": "ADOPT-lung, NCT06284317, ClinicalTrials.gov (last update 23 Nov 2026)",
+   "url": "https://clinicaltrials.gov/study/NCT06284317",
+   "location": "Summary, arms, eligibility, status. Retrieved 2026-12-14.",
+   "access": "ClinicalTrials.gov API v2 JSON retrieved and read (current record)",
+   "retrieved_at": "2026-12-14",
+   "label_published_date": null
+  },
+  {
+   "id": "s66",
+   "citation_number": 66,
+   "title": "INSIGHT, NCT06498635, ClinicalTrials.gov (last update 11 Dec 2026)",
+   "url": "https://clinicaltrials.gov/study/NCT06498635",
+   "location": "Arms, eligibility, status. Retrieved 2026-12-14.",
+   "access": "ClinicalTrials.gov API v2 JSON retrieved and read (current record)",
+   "retrieved_at": "2026-12-14",
+   "label_published_date": null
+  },
+  {
+   "id": "s67",
+   "citation_number": 67,
+   "title": "ECTOP-1030, NCT07554846, ClinicalTrials.gov (last update 10 Sep 2026)",
+   "url": "https://clinicaltrials.gov/study/NCT07554846",
+   "location": "Arms, primary outcome, status. Retrieved 2026-12-14.",
+   "access": "ClinicalTrials.gov API v2 JSON retrieved and read (current record)",
+   "retrieved_at": "2026-12-14",
+   "label_published_date": null
+  },
+  {
+   "id": "s68",
+   "citation_number": 68,
+   "title": "INTerpath-002, NCT06077760, ClinicalTrials.gov (last update 17 Nov 2026)",
+   "url": "https://clinicaltrials.gov/study/NCT06077760",
+   "location": "Summary, arms, eligibility, status. Retrieved 2026-12-14.",
+   "access": "ClinicalTrials.gov API v2 JSON retrieved and read (current record)",
+   "retrieved_at": "2026-12-14",
+   "label_published_date": null
+  },
+  {
+   "id": "s69",
+   "citation_number": 69,
+   "title": "TroFuse-019, NCT06312137, ClinicalTrials.gov (last update 27 Nov 2026)",
+   "url": "https://clinicaltrials.gov/study/NCT06312137",
+   "location": "Summary, arms, eligibility, status. Retrieved 2026-12-14.",
+   "access": "ClinicalTrials.gov API v2 JSON retrieved and read (current record)",
+   "retrieved_at": "2026-12-14",
+   "label_published_date": null
+  },
+  {
+   "id": "s70",
+   "citation_number": 70,
+   "title": "KRASCENDO 3, NCT07541170, ClinicalTrials.gov (last update 7 Dec 2026)",
+   "url": "https://clinicaltrials.gov/study/NCT07541170",
+   "location": "Summary, arms, eligibility, status. Retrieved 2026-12-14.",
+   "access": "ClinicalTrials.gov API v2 JSON retrieved and read (current record)",
+   "retrieved_at": "2026-12-14",
+   "label_published_date": null
+  },
+  {
+   "id": "s71",
+   "citation_number": 71,
+   "title": "LIBRETTO-432, NCT04819100, ClinicalTrials.gov (last update 4 Mar 2026)",
+   "url": "https://clinicaltrials.gov/study/NCT04819100",
+   "location": "Summary, arms, eligibility, status. Retrieved 2026-12-14.",
+   "access": "ClinicalTrials.gov API v2 JSON retrieved and read (current record)",
+   "retrieved_at": "2026-12-14",
+   "label_published_date": null
+  }
+ ],
+ "claims": [
+  {
+   "id": "c1",
+   "file": "evidence.md",
+   "section": "Disease-state definition",
+   "source_line": 11,
+   "text": "- Scope: this chapter owns neoadjuvant and perioperative systemic therapy, and the adjuvant decisions that follow them, for every resectable NSCLC with a primary tumor ≥4 cm, any N1 to N2 involvement, or a T3 to T4 primary of any size. The size-and-node part is the label wording (\"tumors ≥4 cm or node positive\") of the nivolumab, pembrolizumab, durvalumab and adjuvant alectinib indications, and it includes operable node-negative T2b N0 (>4 to 5 cm). [^3][^5][^7][^11]",
+   "source_ids": [
+    "s3",
+    "s5",
+    "s7",
+    "s11"
+   ],
+   "location": "See cited source location fields",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "c2",
+   "file": "evidence.md",
+   "section": "Disease-state definition",
+   "source_line": 12,
+   "text": "- Boundary by TN descriptor, stated in AJCC version 9 (the edition PDQ and the sibling chapters use): any N1, N2a or N2b disease (version 9 stage IIA T1 N1 upward), or any primary ≥4 cm (T2b and larger, including N0), or any T3 or T4 N0 tumor under 4 cm (T category by invasion or separate nodule; version 9 stage IIB to IIIA), belongs here for the preoperative and perioperative decision (adjuvant-only routing is in the next bullet). A tumor of exactly 4.0 cm is T2a (stage IB) but meets the label's ≥4 cm wording. Of the neoadjuvant and perioperative trials, only CheckMate 816 enrolled by a ≥4 cm threshold (AJCC 7th stage IB ≥4 cm). CheckMate 77T required AJCC 8th stage IIA with tumor >4 cm; KEYNOTE-671 (stage II, IIIA, IIIB N2) and AEGEAN (stage IIA to select IIIB) enrolled by AJCC 8th stage group, and the labels (§14, §6.1) give no size cut for them; AJCC 8th tables were not retrieved, so whether a 4.0 cm N0 tumor qualified in those two trials is not confirmed here. [^3][^5][^7] Version 9 splits N2 into N2a (single station) and N2b (multiple stations). [^1][^3]",
+   "source_ids": [
+    "s1",
+    "s3",
+    "s5",
+    "s7"
+   ],
+   "location": "See cited source location fields",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "c3",
+   "file": "evidence.md",
+   "section": "Disease-state definition",
+   "source_line": 13,
+   "text": "- Label caveat for T3 to T4 N0 tumors under 4 cm: the IO labels' \"tumors ≥4 cm or node positive\" wording does not explicitly cover them, but CheckMate 77T (AJCC 8th IIA >4 cm to IIIB), KEYNOTE-671 (II, IIIA, IIIB N2) and AEGEAN (IIA to select IIIB) enrolled by stage group, which includes these tumors (Opdivo §14.4, Keytruda §14.2, Imfinzi §14.1). Record the T descriptor and how it was assigned, and document the label-applicability discussion. [^1][^3][^5][^7]",
+   "source_ids": [
+    "s1",
+    "s3",
+    "s5",
+    "s7"
+   ],
+   "location": "See cited source location fields",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "c4",
+   "file": "evidence.md",
+   "section": "Disease-state definition",
+   "source_line": 14,
+   "text": "- Routing (AJCC version 9): lung/nsclc/early-localized owns T1 to T2a N0 tumors under 4 cm, local therapy (surgery, stereotactic body radiotherapy [SBRT]) for any N0 tumor up to 5 cm, and adjuvant-only decisions after upfront resection of N0 tumors up to 5 cm, including T2b N0 and a T2a tumor of exactly 4.0 cm. The preoperative systemic-therapy decision for any resectable N0 tumor of 4.0 cm or more is made here, and adjuvant decisions after upfront resection of pT3 to T4 N0 or any pN1 to N2 disease stay here. N3 disease, and stage III disease that is unresectable or in a patient who is not a surgical candidate, belong to lung/nsclc/unresectable-stage-iii. Coverage gap: medically inoperable stage II NSCLC (T1 to T2 N1, or T3 N0) is outside the stated scope of all three chapters; this chapter adds no content for it. [^1][^23][^27][^30]",
+   "source_ids": [
+    "s1",
+    "s23",
+    "s27",
+    "s30"
+   ],
+   "location": "See cited source location fields",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "c5",
+   "file": "evidence.md",
+   "section": "Disease-state definition",
+   "source_line": 15,
+   "text": "- Resectability is a multidisciplinary surgical judgment. The pivotal trials defined it by investigator and surgical assessment, not by a shared anatomic rule: KEYNOTE-671 required resectability after surgical consultation; AEGEAN and NeoADAURA excluded IIIB N3 and stage IIIC to IV; CheckMate 77T enrolled IIIB only as T3 to T4 N2. [^3][^27][^56][^64]",
+   "source_ids": [
+    "s3",
+    "s27",
+    "s56",
+    "s64"
+   ],
+   "location": "See cited source location fields",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "c6",
+   "file": "evidence.md",
+   "section": "Disease-state definition",
+   "source_line": 16,
+   "text": "- Record separately: clinical stage with the edition used, histology, EGFR and ALK status with assay and specimen, PD-L1 tumor proportion score with assay, the systemic plan (neoadjuvant only, perioperative, or adjuvant), surgery date and margin status, pathologic response (pathologic complete response [pCR], major pathologic response [MPR]), pathologic stage, and each systemic agent with cycles given and reason stopped. Labels and trials are written around these variables. [^3][^5][^7][^8][^10][^11]",
+   "source_ids": [
+    "s3",
+    "s5",
+    "s7",
+    "s8",
+    "s10",
+    "s11"
+   ],
+   "location": "See cited source location fields",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "c7",
+   "file": "evidence.md",
+   "section": "Disease-state definition",
+   "source_line": 17,
+   "text": "- Stage editions differ across the evidence. CheckMate 816, IMpower010, KEYNOTE-091 and ALINA enrolled by AJCC 7th edition stage IB (≥4 cm) to IIIA. ADAURA enrolled AJCC 7th stage IB to IIIA with no 4 cm size cut (label and registry eligibility state stage only). CheckMate 77T, KEYNOTE-671, AEGEAN, Neotorch, NADIM II and NeoADAURA enrolled by AJCC 8th edition. [^3][^5][^8][^10][^11][^23][^27][^30][^32][^62][^63][^64]",
+   "source_ids": [
+    "s3",
+    "s5",
+    "s8",
+    "s10",
+    "s11",
+    "s23",
+    "s27",
+    "s30",
+    "s32",
+    "s62",
+    "s63",
+    "s64"
+   ],
+   "location": "See cited source location fields",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "c8",
+   "file": "evidence.md",
+   "section": "Disease-state definition",
+   "source_line": 18,
+   "text": "- Label wording differs by drug: nivolumab, pembrolizumab and durvalumab (neoadjuvant or perioperative) and adjuvant alectinib say \"tumors ≥4 cm or node positive\" (durvalumab: \"≥4 cm and/or node positive\"); adjuvant pembrolizumab says \"Stage IB (T2a ≥4 cm), II, or IIIA\"; adjuvant atezolizumab says \"stage II to IIIA\"; adjuvant osimertinib (§1.1) carries no stage or size wording. Map a patient to both the label wording and the trial edition before applying a result. [^3][^5][^7][^8][^10][^11]",
+   "source_ids": [
+    "s3",
+    "s5",
+    "s7",
+    "s8",
+    "s10",
+    "s11"
+   ],
+   "location": "See cited source location fields",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "c9",
+   "file": "evidence.md",
+   "section": "Diagnosis",
+   "source_line": 22,
+   "text": "- Confirm NSCLC and histologic subtype on tissue before neoadjuvant therapy. CheckMate 816 required histologic confirmation, KEYNOTE-671 pathologic confirmation and AEGEAN histologic or cytologic documentation; CheckMate 77T allowed suspected or histologically confirmed disease. Histology selects the chemotherapy partner (pemetrexed for nonsquamous only). [^3][^15][^27][^56]",
+   "source_ids": [
+    "s3",
+    "s15",
+    "s27",
+    "s56"
+   ],
+   "location": "See cited source location fields",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "c10",
+   "file": "evidence.md",
+   "section": "Diagnosis",
+   "source_line": 23,
+   "text": "- Pretreatment tissue must be adequate for PD-L1 and molecular testing: CheckMate 816 required tissue for PD-L1, KEYNOTE-671 required a sample for central PD-L1, and the current AEGEAN registry record requires tissue sufficient to confirm EGFR and ALK status (enrollment-era wording not verified). [^23][^27][^56]",
+   "source_ids": [
+    "s23",
+    "s27",
+    "s56"
+   ],
+   "location": "See cited source location fields",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "c11",
+   "file": "evidence.md",
+   "section": "Diagnosis",
+   "source_line": 24,
+   "text": "- CAP/IASLC/AMP permits cytology specimens for molecular testing and cell-free DNA to rule in targetable alterations when tissue is limited; immunohistochemistry (IHC) is an accepted alternative to FISH for ALK. [^2]",
+   "source_ids": [
+    "s2"
+   ],
+   "location": "See cited source location fields",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "c12",
+   "file": "evidence.md",
+   "section": "Staging and risk classification",
+   "source_line": 28,
+   "text": "- Stage by TNM and record the edition. The chapter boundary uses AJCC version 9 TN descriptors (as reproduced in NCI PDQ); the trials used AJCC 7th or 8th, so re-map the stage group before applying trial eligibility. [^1]",
+   "source_ids": [
+    "s1"
+   ],
+   "location": "See cited source location fields",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "c13",
+   "file": "evidence.md",
+   "section": "Staging and risk classification",
+   "source_line": 29,
+   "text": "- Mediastinal staging: biopsy mediastinal nodes larger than 1 cm on CT or positive on FDG-PET; a negative PET does not preclude biopsy of radiographically enlarged nodes; mediastinoscopy is needed when CT and PET disagree (PDQ evidence summary). N2 versus N3 status decides between this chapter and the unresectable stage III chapter. [^1]",
+   "source_ids": [
+    "s1"
+   ],
+   "location": "See cited source location fields",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "c14",
+   "file": "evidence.md",
+   "section": "Staging and risk classification",
+   "source_line": 30,
+   "text": "- Stage III disease dominated the neoadjuvant trials: 64% of CheckMate 816 patients had stage IIIA and 70% of KEYNOTE-671 patients had stage III disease. CheckMate 816 investigators reported greater benefit in stage IIIA than in stage IB or II (subgroup analysis). [^3][^5][^23]",
+   "source_ids": [
+    "s3",
+    "s5",
+    "s23"
+   ],
+   "location": "See cited source location fields",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "c15",
+   "file": "evidence.md",
+   "section": "Staging and risk classification",
+   "source_line": 31,
+   "text": "- Definitions (CheckMate 816 Methods): pCR is 0% residual viable tumor cells in the primary tumor and sampled lymph nodes; MPR is ≤10% residual viable tumor cells, both by blinded independent pathology review. Trial pCR and MPR rates are intention-to-treat: patients who did not undergo surgery or had no evaluable tissue counted as non-responders. [^23]",
+   "source_ids": [
+    "s23"
+   ],
+   "location": "See cited source location fields",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "c16",
+   "file": "evidence.md",
+   "section": "Staging and risk classification",
+   "source_line": 32,
+   "text": "- Pathologic response after neoadjuvant chemoimmunotherapy is prognostic, not a validated selection rule. In CheckMate 816 (exploratory), 5-year overall survival (OS) with nivolumab plus chemotherapy was 95.3% with pCR and 55.7% without pCR. [^24]",
+   "source_ids": [
+    "s24"
+   ],
+   "location": "See cited source location fields",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "c17",
+   "file": "evidence.md",
+   "section": "Workup",
+   "source_line": 36,
+   "text": "- Chest and upper abdomen CT including liver and adrenals, FDG-PET/CT, and invasive mediastinal staging per the rule above. [^1]",
+   "source_ids": [
+    "s1"
+   ],
+   "location": "See cited source location fields",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "c18",
+   "file": "evidence.md",
+   "section": "Workup",
+   "source_line": 37,
+   "text": "- Brain imaging: in a randomized study of 332 neurologically asymptomatic potentially operable patients, MRI showed a nonsignificant trend to higher preoperative detection than CT (P = .069). CheckMate 77T excluded brain metastases. [^1][^3]",
+   "source_ids": [
+    "s1",
+    "s3"
+   ],
+   "location": "See cited source location fields",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "c19",
+   "file": "evidence.md",
+   "section": "Workup",
+   "source_line": 38,
+   "text": "- EGFR and ALK testing before any neoadjuvant immunotherapy decision (see Commercial tests and Treatment selection). [^3][^7][^10][^11]",
+   "source_ids": [
+    "s3",
+    "s7",
+    "s10",
+    "s11"
+   ],
+   "location": "See cited source location fields",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "c20",
+   "file": "evidence.md",
+   "section": "Workup",
+   "source_line": 39,
+   "text": "- PD-L1 IHC on pretreatment tissue: it drives the adjuvant atezolizumab label (TC ≥1% by an FDA-authorized test) and stratified every perioperative trial, but it does not gate the neoadjuvant or perioperative labels. [^3][^5][^7][^8]",
+   "source_ids": [
+    "s3",
+    "s5",
+    "s7",
+    "s8"
+   ],
+   "location": "See cited source location fields",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "c21",
+   "file": "evidence.md",
+   "section": "Workup",
+   "source_line": 40,
+   "text": "- Immunotherapy screen: active autoimmune disease or conditions requiring systemic immunosuppression were exclusions in CheckMate 816, CheckMate 77T, KEYNOTE-671, AEGEAN, IMpower010 and KEYNOTE-091; interstitial lung disease or pneumonitis history excluded patients from CheckMate 77T, KEYNOTE-671 (if steroid-requiring), IMpower010 and KEYNOTE-091. Baseline liver enzymes, creatinine and thyroid function. [^3][^5][^7][^8]",
+   "source_ids": [
+    "s3",
+    "s5",
+    "s7",
+    "s8"
+   ],
+   "location": "See cited source location fields",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "c22",
+   "file": "evidence.md",
+   "section": "Workup",
+   "source_line": 41,
+   "text": "- Fitness for platinum: KEYNOTE-671 used cisplatin only; CheckMate 816, CheckMate 77T and AEGEAN permitted carboplatin regimens. Grade 2 or greater peripheral neuropathy excluded patients from CheckMate 816 and 77T. [^3][^5][^7]",
+   "source_ids": [
+    "s3",
+    "s5",
+    "s7"
+   ],
+   "location": "See cited source location fields",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "c23",
+   "file": "evidence.md",
+   "section": "Workup",
+   "source_line": 42,
+   "text": "- Pulmonary function and surgical risk assessment before committing to neoadjuvant therapy. In CheckMate 816, surgery was cancelled in 15.6% (nivolumab-chemotherapy) vs 20.7% (chemotherapy): progression 6.7% vs 9.5%, adverse events 1.1% vs 0.6%, other reasons (including refusal, unresectability and poor lung function) 7.8% vs 10.6%. [^23]",
+   "source_ids": [
+    "s23"
+   ],
+   "location": "See cited source location fields",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "c24",
+   "file": "evidence.md",
+   "section": "Commercial tests",
+   "source_line": 48,
+   "text": "| EGFR mutation test on tumor tissue (FDA-approved for osimertinib: cobas EGFR Mutation Test v2, FoundationOne CDx, others on the FDA list) before neoadjuvant therapy and on the resection specimen if not done | Exon 19 deletion or L858R present? | Tagrisso adjuvant indication requires exon 19 deletion or L858R by an FDA-approved test, with tumor tissue as the specimen for the adjuvant indication. ADAURA required central cobas tissue confirmation [^10][^21] | Positive: plan resection then adjuvant osimertinib for 3 years after chemotherapy if given; see Treatment selection before any neoadjuvant immunotherapy. Test tissue for the adjuvant decision [^10][^21] |",
+   "source_ids": [
+    "s10",
+    "s21"
+   ],
+   "location": "See cited source location fields",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "c25",
+   "file": "evidence.md",
+   "section": "Commercial tests",
+   "source_line": 49,
+   "text": "| ALK test on tumor tissue (VENTANA ALK (D5F3) CDx, FoundationOne CDx) | ALK rearrangement present? | Alecensa adjuvant indication requires an FDA-approved test on tumor tissue. ALINA required documented ALK-positive disease by an FDA-approved and CE-marked test [^11][^21][^62] | Positive: resection then adjuvant alectinib for 2 years in place of chemotherapy. FoundationOne Liquid CDx (plasma) is listed for alectinib but the adjuvant label specifies tissue [^11][^21] |",
+   "source_ids": [
+    "s11",
+    "s21",
+    "s62"
+   ],
+   "location": "See cited source location fields",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "c26",
+   "file": "evidence.md",
+   "section": "Commercial tests",
+   "source_line": 50,
+   "text": "| Broad next-generation sequencing (NGS) panel on tissue (includes EGFR, ALK, ROS1, RET, KRAS) | Other drivers relevant to adjuvant trials | CAP/IASLC/AMP recommends ROS1 testing for all adenocarcinoma patients and inclusion of ERBB2, MET, BRAF, KRAS and RET in NGS panels; the guideline addresses tyrosine kinase inhibitor (TKI) selection rather than resectable-stage sequencing [^2] | No FDA-approved adjuvant therapy exists for ROS1, RET, KRAS G12C or other drivers in this setting; they define trial eligibility (LIBRETTO-432, KRASCENDO 3) [^70][^71] |",
+   "source_ids": [
+    "s2",
+    "s70",
+    "s71"
+   ],
+   "location": "See cited source location fields",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "c27",
+   "file": "evidence.md",
+   "section": "Commercial tests",
+   "source_line": 51,
+   "text": "| PD-L1 IHC, VENTANA SP263 (FDA companion diagnostic for adjuvant atezolizumab, TC ≥1%) | Adjuvant atezolizumab eligibility | IMpower010 primary population was stage II to IIIA with TC ≥1% by SP263; label requires PD-L1 ≥1% of tumor cells by an FDA-authorized test [^8][^21] | TC <1%: atezolizumab not labeled. TC 1 to 49%: exploratory disease-free survival (DFS) HR 0.87 (0.60 to 1.26) in the label. KEYNOTE-671 and KEYNOTE-091 stratified with 22C3 but their labels have no PD-L1 threshold [^5][^8][^27] |",
+   "source_ids": [
+    "s5",
+    "s8",
+    "s21",
+    "s27"
+   ],
+   "location": "See cited source location fields",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "c28",
+   "file": "evidence.md",
+   "section": "Commercial tests",
+   "source_line": 52,
+   "text": "| Circulating tumor DNA (tumor-informed or other MRD assays) | Is there residual disease after neoadjuvant therapy or surgery? | CheckMate 816 exploratory: ctDNA clearance in 56% with nivolumab-chemotherapy vs 35% with chemotherapy (89 evaluable); 5-year OS 75.0% with presurgery clearance vs 52.6% without (nivolumab arm) [^23][^24] | Prognostic association only. No label or randomized trial retrieved uses ctDNA to choose or omit adjuvant therapy in this setting [^23][^24] |",
+   "source_ids": [
+    "s23",
+    "s24"
+   ],
+   "location": "See cited source location fields",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "c29",
+   "file": "evidence.md",
+   "section": "Treatment selection and sequencing",
+   "source_line": 56,
+   "text": "No trial has compared neoadjuvant-only chemoimmunotherapy (CheckMate 816) head to head with a perioperative regimen (CheckMate 77T, KEYNOTE-671, AEGEAN). The perioperative trials compared their regimen with chemotherapy plus placebo, and their labels state the trials were not designed to isolate the effect of each phase. [^3][^5][^7]",
+   "source_ids": [
+    "s3",
+    "s5",
+    "s7"
+   ],
+   "location": "See cited source location fields",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "c30",
+   "file": "evidence.md",
+   "section": "Treatment selection and sequencing",
+   "source_line": 60,
+   "text": "| EGFR and ALK negative (tested), resectable, platinum-fit, no autoimmune or interstitial lung disease (ILD) exclusion | Author synthesis (no cited source ranks these strategies): when the patient is a candidate, the author prefers neoadjuvant chemoimmunotherapy to upfront surgery: nivolumab plus platinum doublet for 3 cycles (CheckMate 816), or perioperative nivolumab (CheckMate 77T), pembrolizumab (KEYNOTE-671) or durvalumab (AEGEAN). Reasoning: randomized OS benefit over neoadjuvant chemotherapy alone (CheckMate 816; KEYNOTE-671) and an in vivo pathologic response assessment that is prognostic. No trial compared this with upfront surgery followed by adjuvant chemotherapy and immunotherapy (the IMpower010 or KEYNOTE-091 route). A randomized comparison favoring or matching the adjuvant route (ECTOP-1030 is testing perioperative vs adjuvant toripalimab), or evidence of harm from preoperative delay, would change this view [^3][^5][^7][^23][^24][^67] | All four are FDA-labeled for resectable tumors ≥4 cm or node positive. OS benefit is statistically significant for CheckMate 816 (HR 0.72) and KEYNOTE-671 (HR 0.72 at the second interim; 0.74 at 5 years); AEGEAN OS was not formally tested (HR 0.89, 0.70 to 1.14) and CheckMate 77T OS was immature at the label analysis. No randomized comparison between the regimens [^3][^5][^24][^28][^29][^31] |",
+   "source_ids": [
+    "s3",
+    "s5",
+    "s7",
+    "s23",
+    "s24",
+    "s28",
+    "s29",
+    "s31",
+    "s67"
+   ],
+   "location": "See cited source location fields",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "c31",
+   "file": "evidence.md",
+   "section": "Treatment selection and sequencing",
+   "source_line": 61,
+   "text": "| Neoadjuvant only vs perioperative (same patient as above) | Author synthesis: no head-to-head trial exists. A neoadjuvant-only course limits immunotherapy to 3 cycles and has mature OS; a perioperative course adds about 1 year of adjuvant immunotherapy with unquantified incremental benefit. Decide with the patient; document the rationale [^3][^20][^24] | Oncologic Drugs Advisory Committee (ODAC) (25 July 2024) agreed no additional trial was needed for durvalumab but noted unclear evidence for the adjuvant phase's contribution, and voted 11 to 0 that FDA should require within-trial assessment of each phase in new perioperative designs. A reconstructed-curve meta-analysis found no event-free survival (EFS) difference between neoadjuvant and perioperative strategies within pathologic-response subgroups; this is exploratory and cross-trial [^20][^51] |",
+   "source_ids": [
+    "s3",
+    "s20",
+    "s24",
+    "s51"
+   ],
+   "location": "See cited source location fields",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "c32",
+   "file": "evidence.md",
+   "section": "Treatment selection and sequencing",
+   "source_line": 62,
+   "text": "| EGFR exon 19 deletion or L858R | Resection, adjuvant chemotherapy when indicated, then osimertinib 80 mg daily for 3 years (FDA-labeled) [^10] | ADAURA OS HR 0.49 vs placebo. CheckMate 816 and 77T excluded EGFR mutations, AEGEAN excluded documented EGFR/ALK from efficacy analysis (62 patients), and the nivolumab perioperative and durvalumab labels exclude known EGFR mutations or ALK rearrangements. Neoadjuvant osimertinib (NeoADAURA) improved MPR but EFS is immature and it is not FDA-labeled [^3][^7][^10][^30][^42][^50] |",
+   "source_ids": [
+    "s3",
+    "s7",
+    "s10",
+    "s30",
+    "s42",
+    "s50"
+   ],
+   "location": "See cited source location fields",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "c33",
+   "file": "evidence.md",
+   "section": "Treatment selection and sequencing",
+   "source_line": 63,
+   "text": "| ALK rearrangement | Resection, then alectinib 600 mg twice daily for 2 years (FDA-labeled; comparator was platinum chemotherapy, so alectinib replaces adjuvant chemotherapy) [^11][^43] | ALINA DFS HR 0.24 vs chemotherapy; OS immature (2.3% deaths). Neoadjuvant ALK TKI: no phase 3 evidence retrieved [^11][^43] |",
+   "source_ids": [
+    "s11",
+    "s43"
+   ],
+   "location": "See cited source location fields",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "c34",
+   "file": "evidence.md",
+   "section": "Treatment selection and sequencing",
+   "source_line": 64,
+   "text": "| EGFR or ALK status unknown at decision point | Author synthesis: obtain the result before starting neoadjuvant immunotherapy; perioperative nivolumab and durvalumab labels require \"no known\" EGFR/ALK, and the targeted adjuvant labels need an FDA-approved test [^3][^7][^10][^11] | The KEYNOTE-671 label has no EGFR/ALK restriction, but 68.5% (pembrolizumab) and 63.5% (placebo) of randomized patients had unknown EGFR status. In the exploratory EGFR-mutant subgroup (n=33), EFS HR was 0.09 (0.01 to 0.74) with 1/14 vs 10/19 events (NEJM 2023 Figure 1B, first interim) and OS HR 0.24 (0.03 to 2.03) with 1/14 vs 5/19 deaths (Lancet 2024 Figure 2B, second interim); ALK-positive patients (n=21) are not plotted in either forest plot. The authors report OS benefit \"regardless of\" EGFR and ALK status, but with 11 and 6 events and intervals spanning one to two orders of magnitude this supports no EGFR-subgroup efficacy claim and no comparison with osimertinib [^5][^27][^28] |",
+   "source_ids": [
+    "s3",
+    "s5",
+    "s7",
+    "s10",
+    "s11",
+    "s27",
+    "s28"
+   ],
+   "location": "See cited source location fields",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "c35",
+   "file": "evidence.md",
+   "section": "Treatment selection and sequencing",
+   "source_line": 65,
+   "text": "| Proceeded to surgery first (pathologic stage II to IIIA, EGFR/ALK negative) | Cisplatin-based adjuvant doublet for up to 4 cycles, then atezolizumab for 1 year if PD-L1 TC ≥1% (stage II to IIIA) or pembrolizumab for up to 1 year (stage IB T2a ≥4 cm to IIIA, AJCC 7th) [^5][^8][^46] | LACE: cisplatin-based adjuvant OS HR 0.89 (0.82 to 0.96). IMpower010 OS in PD-L1 ≥1% stage II to IIIA: HR 0.77 (0.56 to 1.06) at 5 years; TC ≥50% OS HR 0.47 (0.28 to 0.77, unstratified). KEYNOTE-091 OS immature; label efficacy is reported for the chemotherapy-treated group (DFS HR 0.73) [^5][^38][^39][^46] |",
+   "source_ids": [
+    "s5",
+    "s8",
+    "s38",
+    "s39",
+    "s46"
+   ],
+   "location": "See cited source location fields",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "c36",
+   "file": "evidence.md",
+   "section": "Treatment selection and sequencing",
+   "source_line": 66,
+   "text": "| Adjuvant pembrolizumab without prior adjuvant chemotherapy | Not labeled; label requires prior platinum-based chemotherapy [^5][^19] | KEYNOTE-091 exploratory no-chemotherapy subgroup (n=167, 14%): DFS HR 1.25 (0.76 to 2.05) [^5][^19] |",
+   "source_ids": [
+    "s5",
+    "s19"
+   ],
+   "location": "See cited source location fields",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "c37",
+   "file": "evidence.md",
+   "section": "Treatment selection and sequencing",
+   "source_line": 67,
+   "text": "| Cisplatin-ineligible | Carboplatin-based neoadjuvant doublet with nivolumab (CheckMate 816 paclitaxel-carboplatin; CheckMate 77T) or durvalumab (AEGEAN carboplatin regimens) [^3][^7] | KEYNOTE-671 used cisplatin only, though the pembrolizumab label says \"platinum-containing chemotherapy\". IMpower010 required cisplatin eligibility. Evidence for adjuvant carboplatin is outside the retrieved trials [^5][^8][^27] |",
+   "source_ids": [
+    "s3",
+    "s5",
+    "s7",
+    "s8",
+    "s27"
+   ],
+   "location": "See cited source location fields",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "c38",
+   "file": "evidence.md",
+   "section": "Treatment selection and sequencing",
+   "source_line": 68,
+   "text": "| After neoadjuvant chemoimmunotherapy: pCR | Complete the labeled course (perioperative regimens) or observe (CheckMate 816 regimen) [^3][^5][^7] | Whether adjuvant immunotherapy adds benefit after pCR is untested; NCI INSIGHT (NCT06498635) randomizes durvalumab vs surveillance after pCR [^66] |",
+   "source_ids": [
+    "s3",
+    "s5",
+    "s7",
+    "s66"
+   ],
+   "location": "See cited source location fields",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "c39",
+   "file": "evidence.md",
+   "section": "Treatment selection and sequencing",
+   "source_line": 69,
+   "text": "| After neoadjuvant chemoimmunotherapy: residual disease (no pCR) | Complete the labeled perioperative course; consider a trial [^3][^5][^7] | CheckMate 816 no-pCR EFS HR 0.84 (0.61 to 1.17), exploratory. Intensification trials: TroFuse-019 (pembrolizumab with or without sacituzumab tirumotecan), KRASCENDO 3 (KRAS G12C, divarasib) [^23][^69][^70] |",
+   "source_ids": [
+    "s3",
+    "s5",
+    "s7",
+    "s23",
+    "s69",
+    "s70"
+   ],
+   "location": "See cited source location fields",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "c40",
+   "file": "evidence.md",
+   "section": "Treatment selection and sequencing",
+   "source_line": 70,
+   "text": "| Progression precluding surgery, or found unresectable at surgery | Manage per lung/nsclc/unresectable-stage-iii or the metastatic chapters [^3][^7] | Progression cancelled surgery in 6.7% vs 9.5% (CheckMate 816). The trials did not test a strategy after neoadjuvant progression [^23] |",
+   "source_ids": [
+    "s3",
+    "s7",
+    "s23"
+   ],
+   "location": "See cited source location fields",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "c41",
+   "file": "evidence.md",
+   "section": "Treatment selection and sequencing",
+   "source_line": 71,
+   "text": "| Severe immune-related toxicity during neoadjuvant phase | Proceed to surgery when fit; omit adjuvant immunotherapy per label stopping rules [^3][^5][^7] | Adverse reactions prevented surgery in 5.3% (nivolumab) vs 3.5% (CheckMate 77T), 6% vs 4.3% (KEYNOTE-671) and 1.7% vs 1% (AEGEAN), and prevented adjuvant treatment in 7% vs 2.8% and 7% vs 3.2% of resected patients in 77T and 671 [^3][^5][^7] |",
+   "source_ids": [
+    "s3",
+    "s5",
+    "s7"
+   ],
+   "location": "See cited source location fields",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "c42",
+   "file": "evidence.md",
+   "section": "Treatment selection and sequencing",
+   "source_line": 72,
+   "text": "| Resected pN2: postoperative radiotherapy | Not routine after complete resection [^49] | Lung ART: 3-year DFS 47% with postoperative radiotherapy (PORT) vs 44% without (HR 0.86, 0.68 to 1.08); late grade 3 to 4 cardiopulmonary toxicity 11% vs 5%. Enrolled 2007 to 2018; no immunotherapy-era PORT trial retrieved [^49] |",
+   "source_ids": [
+    "s49"
+   ],
+   "location": "See cited source location fields",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "c43",
+   "file": "evidence.md",
+   "section": "Treatment selection and sequencing",
+   "source_line": 73,
+   "text": "| China-only perioperative regimens (toripalimab, tislelizumab) | Not available on-label in the US: Loqtorzi and Tevimbra US labels carry no lung indication [^12][^13] | Neotorch and RATIONALE-315 enrolled only in China and report OS benefit; they add class evidence but do not create a US option [^33][^35] |",
+   "source_ids": [
+    "s12",
+    "s13",
+    "s33",
+    "s35"
+   ],
+   "location": "See cited source location fields",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "c44",
+   "file": "evidence.md",
+   "section": "Approved drugs and regimens",
+   "source_line": 77,
+   "text": "Chemotherapy partners are trial- and guideline-supported, not FDA-labeled for this setting: the cisplatin label reviewed lists testicular, ovarian and bladder cancer only, and the pemetrexed and vinorelbine labels cover locally advanced or metastatic NSCLC, not neoadjuvant or adjuvant use. An approval of the checkpoint inhibitor with \"platinum-doublet\" or \"platinum-containing\" chemotherapy covers the combination as labeled, not a separate chemotherapy approval. [^14][^15][^16]",
+   "source_ids": [
+    "s14",
+    "s15",
+    "s16"
+   ],
+   "location": "See cited source location fields",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "c45",
+   "file": "evidence.md",
+   "section": "Approved drugs and regimens",
+   "source_line": 81,
+   "text": "| Nivolumab (Opdivo), neoadjuvant only: with platinum-doublet chemotherapy, adults with resectable (tumors ≥4 cm or node positive) NSCLC. This indication carries no EGFR/ALK wording, although CheckMate 816 excluded known EGFR mutations or ALK translocations | 360 mg IV every 3 weeks with chemotherapy on the same day for 3 cycles. Subcutaneous Opdivo Qvantig: 900 mg/15,000 units every 3 weeks with chemotherapy on the same day for 3 cycles [^3][^4] | Paclitaxel-carboplatin (any histology), pemetrexed-cisplatin (nonsquamous), gemcitabine-cisplatin (squamous) [^3] | Optional postoperative chemotherapy and/or radiotherapy was allowed in CheckMate 816 [^23] |",
+   "source_ids": [
+    "s3",
+    "s4",
+    "s23"
+   ],
+   "location": "See cited source location fields",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "c46",
+   "file": "evidence.md",
+   "section": "Approved drugs and regimens",
+   "source_line": 82,
+   "text": "| Nivolumab, perioperative: with platinum-doublet chemotherapy as neoadjuvant treatment of resectable (tumors ≥4 cm or node positive) NSCLC with no known EGFR mutations or ALK rearrangements, then single-agent adjuvant nivolumab | Neoadjuvant 360 mg every 3 weeks with chemotherapy up to 4 cycles; adjuvant 480 mg every 4 weeks up to 13 cycles (about 1 year). Subcutaneous Opdivo Qvantig: 900 mg/15,000 units every 3 weeks, then 1,200 mg/20,000 units every 4 weeks up to 13 cycles [^3][^4] | CheckMate 77T: paclitaxel-carboplatin, pemetrexed with cisplatin or carboplatin (nonsquamous), docetaxel-cisplatin (squamous); adjuvant started within 90 days of surgery [^3] | FDA approval 3 October 2024 [^17] |",
+   "source_ids": [
+    "s3",
+    "s4",
+    "s17"
+   ],
+   "location": "See cited source location fields",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "c47",
+   "file": "evidence.md",
+   "section": "Approved drugs and regimens",
+   "source_line": 83,
+   "text": "| Pembrolizumab (Keytruda), perioperative: resectable (tumors ≥4 cm or node positive) NSCLC with platinum-containing chemotherapy as neoadjuvant treatment, then single-agent adjuvant. No EGFR/ALK or PD-L1 restriction in the indication | 200 mg every 3 weeks or 400 mg every 6 weeks, given before chemotherapy on the same day; neoadjuvant 12 weeks, adjuvant 39 weeks. Keytruda Qlex (subcutaneous) 395 mg/4,800 units every 3 weeks or 790 mg/9,600 units every 6 weeks with the same durations [^5][^6] | KEYNOTE-671: cisplatin 75 mg/m2 with pemetrexed 500 mg/m2 (nonsquamous) or gemcitabine 1,000 mg/m2 days 1 and 8 (squamous), 4 cycles; adjuvant started 4 to 12 weeks after surgery [^5][^27] | Surgery within 20 weeks of the first neoadjuvant dose per protocol [^27] |",
+   "source_ids": [
+    "s5",
+    "s6",
+    "s27"
+   ],
+   "location": "See cited source location fields",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "c48",
+   "file": "evidence.md",
+   "section": "Approved drugs and regimens",
+   "source_line": 84,
+   "text": "| Durvalumab (Imfinzi), perioperative: with platinum-containing chemotherapy as neoadjuvant treatment, then single-agent adjuvant, for resectable (tumors ≥4 cm and/or node positive) NSCLC with no known EGFR mutations or ALK rearrangements | ≥30 kg: 1,500 mg every 3 weeks with chemotherapy up to 4 cycles, given before chemotherapy; adjuvant 1,500 mg every 4 weeks up to 12 cycles. <30 kg: 20 mg/kg on the same schedules [^7] | AEGEAN: squamous, carboplatin-paclitaxel or cisplatin-gemcitabine; nonsquamous, pemetrexed with cisplatin or carboplatin. Carboplatin allowed from cycle 1 or as a switch for cisplatin intolerance [^7] | FDA approval 15 August 2024 after the ODAC discussion [^18][^20] |",
+   "source_ids": [
+    "s7",
+    "s18",
+    "s20"
+   ],
+   "location": "See cited source location fields",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "c49",
+   "file": "evidence.md",
+   "section": "Approved drugs and regimens",
+   "source_line": 85,
+   "text": "| Atezolizumab (Tecentriq), adjuvant: after resection and platinum-based chemotherapy, stage II to IIIA NSCLC with PD-L1 on ≥1% of tumor cells by an FDA-authorized test | 840 mg every 2 weeks, 1,200 mg every 3 weeks or 1,680 mg every 4 weeks for up to 1 year. Tecentriq Hybreza 1,875 mg/30,000 units subcutaneously every 3 weeks for up to 1 year [^8][^9] | IMpower010: 1 to 4 cycles of cisplatin-based adjuvant chemotherapy before randomization [^8][^36] | Trial staging AJCC 7th; open-label vs best supportive care [^8][^36] |",
+   "source_ids": [
+    "s8",
+    "s9",
+    "s36"
+   ],
+   "location": "See cited source location fields",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "c50",
+   "file": "evidence.md",
+   "section": "Approved drugs and regimens",
+   "source_line": 86,
+   "text": "| Pembrolizumab, adjuvant: single agent following resection and platinum-based chemotherapy for adults with stage IB (T2a ≥4 cm), II or IIIA NSCLC | 200 mg every 3 weeks or 400 mg every 6 weeks for up to 12 months; Keytruda Qlex at the subcutaneous doses above [^5][^6] | KEYNOTE-091: up to 4 cycles of adjuvant chemotherapy optional in the trial; 86% received it [^5] | FDA approval 26 January 2023, restricted to patients who received adjuvant platinum chemotherapy [^19] |",
+   "source_ids": [
+    "s5",
+    "s6",
+    "s19"
+   ],
+   "location": "See cited source location fields",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "c51",
+   "file": "evidence.md",
+   "section": "Approved drugs and regimens",
+   "source_line": 87,
+   "text": "| Osimertinib (Tagrisso), adjuvant: after tumor resection, EGFR exon 19 deletion or exon 21 L858R by an FDA-approved test | 80 mg orally once daily with or without food for a total of 3 years; missed dose not made up [^10] | Given after adjuvant chemotherapy when used (60% in ADAURA) [^10] | Avoid strong CYP3A4 inducers; if unavoidable, 160 mg daily, returning to 80 mg 3 weeks after stopping the inducer [^10] |",
+   "source_ids": [
+    "s10"
+   ],
+   "location": "See cited source location fields",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "c52",
+   "file": "evidence.md",
+   "section": "Approved drugs and regimens",
+   "source_line": 88,
+   "text": "| Alectinib (Alecensa), adjuvant: after tumor resection of ALK-positive NSCLC (tumors ≥4 cm or node positive) by an FDA-approved test | 600 mg orally twice daily with food for a total of 2 years; severe hepatic impairment (Child-Pugh C) 450 mg twice daily. Reductions 450 then 300 mg twice daily; stop if 300 mg not tolerated. Missed or vomited dose: take the next dose at the scheduled time [^11] | Replaces adjuvant chemotherapy (ALINA comparator) [^11] | FDA approval 18 April 2024 [^11] |",
+   "source_ids": [
+    "s11"
+   ],
+   "location": "See cited source location fields",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "c53",
+   "file": "evidence.md",
+   "section": "Approved drugs and regimens",
+   "source_line": 90,
+   "text": "- No checkpoint inhibitor in this table is an accelerated approval; the FDA withdrawn accelerated-approval list (current 5 October 2026) contains no resectable NSCLC indication. [^22]",
+   "source_ids": [
+    "s22"
+   ],
+   "location": "See cited source location fields",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "c54",
+   "file": "evidence.md",
+   "section": "Approved drugs and regimens",
+   "source_line": 91,
+   "text": "- Immunotherapy holds follow the label general rules: no dose reduction; withhold for grade 2 pneumonitis and grade 2 to 3 colitis, permanently discontinue for grade 3 to 4 pneumonitis, grade 4 colitis, myocarditis of grade 2 or higher, and inability to taper prednisone to 10 mg/day or less within 12 weeks (nivolumab label table). [^3]",
+   "source_ids": [
+    "s3"
+   ],
+   "location": "See cited source location fields",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "c55",
+   "file": "evidence.md",
+   "section": "Approved drugs and regimens",
+   "source_line": 92,
+   "text": "- Contraception after the last dose: nivolumab and atezolizumab 5 months, pembrolizumab 4 months, durvalumab 3 months; osimertinib 6 weeks (female) and 4 months (male); alectinib 5 weeks (female) and 3 months (male). [^3][^5][^7][^8][^10][^11]",
+   "source_ids": [
+    "s3",
+    "s5",
+    "s7",
+    "s8",
+    "s10",
+    "s11"
+   ],
+   "location": "See cited source location fields",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "c56",
+   "file": "evidence.md",
+   "section": "Counseling, toxicity, and monitoring",
+   "source_line": 96,
+   "text": "- Benefit framing with named comparators: neoadjuvant nivolumab plus chemotherapy vs chemotherapy alone, 5-year OS 65.4% vs 55.0% (CheckMate 816); perioperative pembrolizumab vs chemotherapy plus placebo, 5-year OS 64.6% vs 53.6% (KEYNOTE-671); osimertinib vs placebo after resection, 5-year OS 85% vs 73% in stage II to IIIA (primary population) and 88% vs 78% in stage IB to IIIA (ADAURA). Adjuvant alectinib vs platinum chemotherapy: 2-year DFS 93.8% vs 63.0% in stage II to IIIA and 93.6% vs 63.7% in the intention-to-treat (ITT) population (ALINA). [^24][^29][^42][^43]",
+   "source_ids": [
+    "s24",
+    "s29",
+    "s42",
+    "s43"
+   ],
+   "location": "See cited source location fields",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "c57",
+   "file": "evidence.md",
+   "section": "Counseling, toxicity, and monitoring",
+   "source_line": 97,
+   "text": "- Pathologic complete response is not a guarantee: patients without pCR still benefit from completing labeled therapy where applicable, and the trials did not test omission after pCR. [^24][^66]",
+   "source_ids": [
+    "s24",
+    "s66"
+   ],
+   "location": "See cited source location fields",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "c58",
+   "file": "evidence.md",
+   "section": "Counseling, toxicity, and monitoring",
+   "source_line": 98,
+   "text": "- Toxicity profiles differ by phase: chemotherapy toxicity dominates the neoadjuvant phase; immune-related endocrine, pulmonary and hepatic events persist into the adjuvant year. Hypothyroidism may be permanent and require lifelong replacement. [^3][^5][^8]",
+   "source_ids": [
+    "s3",
+    "s5",
+    "s8"
+   ],
+   "location": "See cited source location fields",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "c59",
+   "file": "evidence.md",
+   "section": "Counseling, toxicity, and monitoring",
+   "source_line": 99,
+   "text": "- Urgent symptoms to report: new cough or breathlessness, diarrhea or abdominal pain, yellow skin or dark urine, severe fatigue with dizziness or low blood pressure, chest pain or palpitations, muscle weakness, and new rash with blistering. For osimertinib also eye pain or redness; for alectinib unexplained muscle pain, slow pulse, and abdominal pain with vomiting (possible pancreatitis). [^3][^10][^11]",
+   "source_ids": [
+    "s3",
+    "s10",
+    "s11"
+   ],
+   "location": "See cited source location fields",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "c60",
+   "file": "evidence.md",
+   "section": "Counseling, toxicity, and monitoring",
+   "source_line": 103,
+   "text": "| Neoadjuvant nivolumab-chemotherapy (CheckMate 816 vs chemotherapy) | Grade 3 to 4 treatment-related AEs 33.5% vs 36.9%; serious adverse reactions 30% (nivolumab arm, label); no fatal adverse reactions with nivolumab-chemotherapy [^3][^23] | Treatment-related discontinuation 10.2% vs 9.7%; AE-related surgery cancellation 1.1% vs 0.6% [^23] | Nausea 38% vs 45%, constipation 34% vs 32%, rash 20% vs 7%, peripheral neuropathy 13% vs 6% [^3] |",
+   "source_ids": [
+    "s3",
+    "s23"
+   ],
+   "location": "See cited source location fields",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "c61",
+   "file": "evidence.md",
+   "section": "Counseling, toxicity, and monitoring",
+   "source_line": 104,
+   "text": "| Perioperative nivolumab (CheckMate 77T vs chemotherapy plus placebo) | Grade 3 to 4 treatment-related AEs 32.5% vs 25.2%; neoadjuvant serious adverse reactions 21%, fatal 2.2%; adjuvant serious adverse reactions 22% (nivolumab arm) [^3][^25] | Neoadjuvant permanent discontinuation 13%; adjuvant discontinuation 14% (pneumonitis 4.2%) (nivolumab arm) [^3] | Adjuvant serious pneumonitis/ILD 2.8% (nivolumab arm) [^3] |",
+   "source_ids": [
+    "s3",
+    "s25"
+   ],
+   "location": "See cited source location fields",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "c62",
+   "file": "evidence.md",
+   "section": "Counseling, toxicity, and monitoring",
+   "source_line": 105,
+   "text": "| Perioperative pembrolizumab (KEYNOTE-671 vs chemotherapy plus placebo) | Grade ≥3 treatment-related AEs across phases 44.9% vs 37.3%; treatment-related deaths 1.0% vs 0.8% [^27] | Neoadjuvant discontinuation of any drug 18%; adjuvant discontinuation 12% [^5] | Neoadjuvant serious pneumonia 4.8%, venous thromboembolism 3.3% (pembrolizumab arm) [^5] |",
+   "source_ids": [
+    "s5",
+    "s27"
+   ],
+   "location": "See cited source location fields",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "c63",
+   "file": "evidence.md",
+   "section": "Counseling, toxicity, and monitoring",
+   "source_line": 106,
+   "text": "| Perioperative durvalumab (AEGEAN vs chemotherapy plus placebo) | Maximum grade 3 to 4 AEs 42.4% vs 43.2%; adjuvant phase 15.4% vs 10.6% [^30][^31] | Neoadjuvant discontinuation of any drug 14%; adjuvant discontinuation 8% [^7] | Most common (≥20%): anemia, nausea, constipation, fatigue, musculoskeletal pain, rash [^18] |",
+   "source_ids": [
+    "s7",
+    "s18",
+    "s30",
+    "s31"
+   ],
+   "location": "See cited source location fields",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "c64",
+   "file": "evidence.md",
+   "section": "Counseling, toxicity, and monitoring",
+   "source_line": 107,
+   "text": "| Adjuvant atezolizumab (IMpower010 vs best supportive care) | Atezolizumab-related grade 3 to 4 AEs 10.7% (53/495) and grade 5 0.8% (4/495); label: fatal adverse reactions 1.8%, serious 18% [^8][^36][^37] | Discontinuation 18% (atezolizumab arm) [^8] | Hypothyroidism 17%, hyperthyroidism 6% (atezolizumab arm); pneumonitis 3.8% [^8] |",
+   "source_ids": [
+    "s8",
+    "s36",
+    "s37"
+   ],
+   "location": "See cited source location fields",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "c65",
+   "file": "evidence.md",
+   "section": "Counseling, toxicity, and monitoring",
+   "source_line": 108,
+   "text": "| Adjuvant pembrolizumab (KEYNOTE-091 vs placebo) | Grade ≥3 AEs 34% vs 26%; serious AEs 24% vs 15%; treatment-related deaths 4 (1%) vs 0 [^39] | Pneumonitis led to discontinuation in 4.5% (pembrolizumab arm) [^5] | Hypothyroidism 22%, hyperthyroidism 11%, pneumonitis 7% (pembrolizumab arm; the label lists these as exceptions to otherwise similar single-agent NSCLC experience); two fatal myocarditis cases [^5] |",
+   "source_ids": [
+    "s5",
+    "s39"
+   ],
+   "location": "See cited source location fields",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "c66",
+   "file": "evidence.md",
+   "section": "Counseling, toxicity, and monitoring",
+   "source_line": 109,
+   "text": "| Adjuvant osimertinib (ADAURA vs placebo) | Serious adverse reactions 16% (osimertinib arm) [^10] | Permanent discontinuation 11% (ILD 2.7%); dose reduction 9% [^10] | Diarrhea 47% vs 20%, rash 40% vs 19%, nail toxicity 37% vs 3.8%, stomatitis 32% vs 7%, dry skin 29% vs 7% [^10] |",
+   "source_ids": [
+    "s10"
+   ],
+   "location": "See cited source location fields",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "c67",
+   "file": "evidence.md",
+   "section": "Counseling, toxicity, and monitoring",
+   "source_line": 110,
+   "text": "| Adjuvant alectinib (ALINA vs platinum chemotherapy; median safety follow-up 24.8 vs 3.7 months) | Serious adverse reactions 13% (alectinib arm); serious treatment-related AEs 2% vs 7% [^11][^44] | Discontinuation due to AEs 5% vs 13%; dose reduction 26% (alectinib) [^11][^44] | Hepatotoxicity 61% (grade ≥3 4.7%), CPK elevation 77% (grade ≥3 6%), constipation 42% vs 25%, myalgia 34% vs 1.7%, edema 16% vs 1.7%, bradycardia 12% vs 0% [^11] |",
+   "source_ids": [
+    "s11",
+    "s44"
+   ],
+   "location": "See cited source location fields",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "c68",
+   "file": "evidence.md",
+   "section": "On-treatment monitoring",
+   "source_line": 116,
+   "text": "| Any PD-1/PD-L1 agent | Liver enzymes, creatinine and thyroid function at baseline and periodically; symptom review each cycle [^5] | Hypothyroidism 22% and pneumonitis 7% (KEYNOTE-091 pembrolizumab arm); 17% and 3.8% (IMpower010 atezolizumab arm) [^5][^8] | Withhold for grade 2 pneumonitis; permanently discontinue for grade 3 to 4 pneumonitis or grade 2 or higher myocarditis [^3] |",
+   "source_ids": [
+    "s3",
+    "s5",
+    "s8"
+   ],
+   "location": "See cited source location fields",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "c69",
+   "file": "evidence.md",
+   "section": "On-treatment monitoring",
+   "source_line": 117,
+   "text": "| Neoadjuvant chemoimmunotherapy before surgery | Restaging before surgery (AEGEAN: RECIST assessment on completion of neoadjuvant therapy; KEYNOTE-671: week 7 and week 13); surgical readiness [^5][^7] | Surgery delayed by adverse reactions in 4.5% vs 3.9% (77T), 3.1% vs 2.5% (671) and 4% vs 4% (AEGEAN), immunotherapy vs placebo arm among resected patients; no adjuvant treatment because of adverse reactions in 6.5% vs 5.8% of resected AEGEAN patients [^3][^5][^7] | Coordinate timing with the surgeon; KEYNOTE-671 protocol window for surgery was within 20 weeks of first dose [^27] |",
+   "source_ids": [
+    "s3",
+    "s5",
+    "s7",
+    "s27"
+   ],
+   "location": "See cited source location fields",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "c70",
+   "file": "evidence.md",
+   "section": "On-treatment monitoring",
+   "source_line": 118,
+   "text": "| Osimertinib | CBC with differential before starting, periodically during treatment and more often if indicated (aplastic anemia, §5.7); LVEF at baseline and during treatment if cardiac risk factors; ECG and electrolytes if long QT, heart failure, electrolyte abnormality or QT-prolonging drugs [^10] | ILD 3%; LVEF decrease ≥10 points and to <50% in 1.5% (5/325); QTcF >500 ms 0.6% in ADAURA [^10] | Withhold for respiratory symptoms; permanently discontinue for confirmed ILD (no recent chemoradiation). QTc >500 ms on 2 ECGs: withhold, resume 40 mg. Refer keratitis symptoms to ophthalmology [^10] |",
+   "source_ids": [
+    "s10"
+   ],
+   "location": "See cited source location fields",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "c71",
+   "file": "evidence.md",
+   "section": "On-treatment monitoring",
+   "source_line": 119,
+   "text": "| Alectinib | Liver tests every 2 weeks for 3 months then monthly; CPK every 2 weeks for the first month; heart rate and blood pressure regularly; triglycerides before and periodically [^11] | Hepatotoxicity 61%, CPK elevation 77%, bradycardia 12%, pneumonitis 2.3%, hemolytic anemia 3.1% in ALINA [^11] | Any treatment-related ILD: permanently discontinue. ALT/AST >5x ULN with bilirubin ≤2x ULN: withhold then reduce. ALT/AST >3x ULN with bilirubin >2x ULN: permanently discontinue. Triglycerides above 500 mg/dL: withhold until 500 mg/dL or lower [^11] |",
+   "source_ids": [
+    "s11"
+   ],
+   "location": "See cited source location fields",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "c72",
+   "file": "evidence.md",
+   "section": "On-treatment monitoring",
+   "source_line": 120,
+   "text": "| Platinum doublet | Blood counts, renal function, neuropathy and hearing per chemotherapy practice | Neutropenia grade 3 to 4 22% vs 27% (CheckMate 816 laboratory, nivolumab-chemotherapy vs chemotherapy) [^3] | Dose modify per chemotherapy label; neuropathy led to permanent discontinuation in 2.2% in the 77T neoadjuvant phase [^3] |",
+   "source_ids": [
+    "s3"
+   ],
+   "location": "See cited source location fields",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "c73",
+   "file": "evidence.md",
+   "section": "Surveillance and treatment de-escalation",
+   "source_line": 124,
+   "text": "Imaging schedules below are the trial schedules, quoted for context; they are not guideline-validated surveillance intervals. [^3][^5][^7][^8]",
+   "source_ids": [
+    "s3",
+    "s5",
+    "s7",
+    "s8"
+   ],
+   "location": "See cited source location fields",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "c74",
+   "file": "evidence.md",
+   "section": "Surveillance and treatment de-escalation",
+   "source_line": 128,
+   "text": "| CheckMate 816 | Within 14 days of surgery, then every 12 weeks for 2 years, every 6 months for 3 years, then yearly to 5 years [^3] |",
+   "source_ids": [
+    "s3"
+   ],
+   "location": "See cited source location fields",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "c75",
+   "file": "evidence.md",
+   "section": "Surveillance and treatment de-escalation",
+   "source_line": 129,
+   "text": "| CheckMate 77T | Every 12 weeks for 2 years, then every 24 weeks up to 5 years [^3] |",
+   "source_ids": [
+    "s3"
+   ],
+   "location": "See cited source location fields",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "c76",
+   "file": "evidence.md",
+   "section": "Surveillance and treatment de-escalation",
+   "source_line": 130,
+   "text": "| KEYNOTE-671 | Every 16 weeks through year 3 after adjuvant start, then every 6 months [^5] |",
+   "source_ids": [
+    "s5"
+   ],
+   "location": "See cited source location fields",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "c77",
+   "file": "evidence.md",
+   "section": "Surveillance and treatment de-escalation",
+   "source_line": 131,
+   "text": "| AEGEAN | 5 weeks after surgery, then every 12 weeks to week 48, every 24 weeks for about 4 years, then every 48 weeks [^7] |",
+   "source_ids": [
+    "s7"
+   ],
+   "location": "See cited source location fields",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "c78",
+   "file": "evidence.md",
+   "section": "Surveillance and treatment de-escalation",
+   "source_line": 132,
+   "text": "| KEYNOTE-091 | Every 12 weeks in year 1, every 6 months in years 2 to 3, then yearly through year 5 [^5] |",
+   "source_ids": [
+    "s5"
+   ],
+   "location": "See cited source location fields",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "c79",
+   "file": "evidence.md",
+   "section": "Surveillance and treatment de-escalation",
+   "source_line": 133,
+   "text": "| IMpower010 | Every 4 months in year 1, every 6 months to year 5, then yearly [^8] |",
+   "source_ids": [
+    "s8"
+   ],
+   "location": "See cited source location fields",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "c80",
+   "file": "evidence.md",
+   "section": "Surveillance and treatment de-escalation",
+   "source_line": 135,
+   "text": "- Stop rules are fixed by label: nivolumab adjuvant up to 13 cycles; pembrolizumab adjuvant 39 weeks after the perioperative course or up to 12 months alone; durvalumab up to 12 adjuvant cycles; atezolizumab up to 1 year; osimertinib 3 years; alectinib 2 years. No trial tested longer courses. [^3][^5][^7][^8][^10][^11]",
+   "source_ids": [
+    "s3",
+    "s5",
+    "s7",
+    "s8",
+    "s10",
+    "s11"
+   ],
+   "location": "See cited source location fields",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "c81",
+   "file": "evidence.md",
+   "section": "Surveillance and treatment de-escalation",
+   "source_line": 136,
+   "text": "- Brain recurrence: in ALINA exploratory relapse-site analysis, brain involvement at recurrence was 3.1% with alectinib vs 11% with chemotherapy; ADAURA central nervous system (CNS) DFS HR 0.24 vs placebo (stage II to IIIA). Neither trial established a brain MRI surveillance interval. [^11][^41]",
+   "source_ids": [
+    "s11",
+    "s41"
+   ],
+   "location": "See cited source location fields",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "c82",
+   "file": "evidence.md",
+   "section": "Surveillance and treatment de-escalation",
+   "source_line": 137,
+   "text": "- Recurrence ends the labeled adjuvant course (each label continues therapy until recurrence, unacceptable toxicity or the planned duration); later management belongs to the EGFR, ALK, metastatic first-line or unresectable stage III chapters. [^3][^5][^10][^11]",
+   "source_ids": [
+    "s3",
+    "s5",
+    "s10",
+    "s11"
+   ],
+   "location": "See cited source location fields",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "c83",
+   "file": "evidence.md",
+   "section": "Surveillance and treatment de-escalation",
+   "source_line": 138,
+   "text": "- De-escalation: omitting adjuvant immunotherapy after pCR, or replacing neoadjuvant chemoimmunotherapy with targeted therapy for drivers other than EGFR and ALK, remains investigational. [^66][^70][^71]",
+   "source_ids": [
+    "s66",
+    "s70",
+    "s71"
+   ],
+   "location": "See cited source location fields",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "c84",
+   "file": "evidence.md",
+   "section": "Landmark evidence",
+   "source_line": 147,
+   "text": "| CheckMate 816, phase 3, open-label (n=358 concurrently randomized) | Stage IB (≥4 cm) to IIIA, AJCC 7th; Eastern Cooperative Oncology Group performance status (ECOG) 0 to 1; known EGFR/ALK excluded | Nivolumab 360 mg + platinum doublet every 3 weeks x3, then surgery | Platinum doublet x3 | EFS (by blinded independent central review [BICR]) and pCR | EFS HR 0.63 (97.38% CI 0.43 to 0.91), median 31.6 vs 20.8 mo; pCR 24.0% vs 2.2%; final OS HR 0.72 (0.523 to 0.998), 5-year OS 65.4% vs 55.0% at median follow-up 68.4 mo [^23][^24] | No adjuvant immunotherapy; optional adjuvant chemotherapy or radiotherapy; 64% stage IIIA; 50% Asian [^3][^23] | Only neoadjuvant-only phase 3 with mature significant OS [^24] |",
+   "source_ids": [
+    "s3",
+    "s23",
+    "s24"
+   ],
+   "location": "See cited source location fields",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "c85",
+   "file": "evidence.md",
+   "section": "Landmark evidence",
+   "source_line": 148,
+   "text": "| CheckMate 77T, phase 3, double-blind (n=461) | Stage IIA (>4 cm) to IIIB (T3 to T4 N2), AJCC 8th; ECOG 0 to 1; EGFR mutations or known ALK excluded; brain metastases excluded | Nivolumab + platinum doublet x4, surgery, nivolumab 480 mg every 4 weeks x up to 13 | Placebo + chemotherapy x4, surgery, placebo | EFS (BICR) | EFS HR 0.58 (97.36% CI 0.42 to 0.81), 18-month EFS 70.2% vs 50.0%; pCR 25.3% vs 4.7%; MPR 35.4% vs 12.1%; OS immature [^3][^25] | Median follow-up 25.4 mo at primary analysis; not designed to isolate phase effect [^3][^25] | EFS benefit; OS pending [^3] |",
+   "source_ids": [
+    "s3",
+    "s25"
+   ],
+   "location": "See cited source location fields",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "c86",
+   "file": "evidence.md",
+   "section": "Landmark evidence",
+   "source_line": 149,
+   "text": "| KEYNOTE-671, phase 3, double-blind (n=797) | Stage II, IIIA, IIIB (N2), AJCC 8th; ECOG 0 to 1; PD-L1 any; EGFR/ALK not required (unknown in about two thirds) | Pembrolizumab + cisplatin doublet x4, surgery, pembrolizumab x up to 13 | Placebo + cisplatin doublet x4, surgery, placebo | EFS (investigator) and OS | 5-year EFS 49.9% vs 26.5% (HR 0.58, 0.48 to 0.69); 5-year OS 64.6% vs 53.6% (HR 0.74, 0.59 to 0.92); pCR 18.1% vs 4.0%; MPR 30.2% vs 11.0% [^27][^29] | Cisplatin only; 70% stage III; 31% East Asian [^5][^27] | Perioperative regimen with significant OS (HR 0.72 at second interim) and 5-year data [^28][^29] |",
+   "source_ids": [
+    "s5",
+    "s27",
+    "s28",
+    "s29"
+   ],
+   "location": "See cited source location fields",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "c87",
+   "file": "evidence.md",
+   "section": "Landmark evidence",
+   "source_line": 150,
+   "text": "| AEGEAN, phase 3, double-blind (n=802; modified intention-to-treat (mITT) 740) | Stage IIA to select IIIB (N2), AJCC 8th; WHO/ECOG 0 to 1; documented EGFR/ALK excluded from efficacy | Durvalumab 1,500 mg + platinum doublet x4, surgery, durvalumab every 4 weeks x12 | Placebo + chemotherapy x4, surgery, placebo | EFS (BICR) and pCR | EFS HR 0.68 (0.53 to 0.88), 12-month EFS 73.4% vs 64.5%; pCR 17.2% vs 4.3%; update EFS HR 0.69 (0.55 to 0.88); DFS HR 0.66 (0.47 to 0.92) did not cross the significance boundary at that interim (P = .0137 vs two-sided boundary .0123); OS HR 0.89 (0.70 to 1.14), not formally tested [^30][^31] | 62 patients with documented EGFR/ALK excluded from mITT; carboplatin allowed [^7][^30][^31] | EFS benefit; OS not formally tested; ODAC found adjuvant-phase contribution unclear [^20][^31] |",
+   "source_ids": [
+    "s7",
+    "s20",
+    "s30",
+    "s31"
+   ],
+   "location": "See cited source location fields",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "c88",
+   "file": "evidence.md",
+   "section": "Landmark evidence",
+   "source_line": 151,
+   "text": "| NADIM II, phase 2, open-label (n=86) | Resectable stage IIIA to IIIB; EGFR/ALK excluded; ECOG 0 to 1 | Nivolumab + chemotherapy, surgery, adjuvant nivolumab 6 months if R0 | Chemotherapy alone | pCR | pCR 37% vs 7%; surgery 93% vs 69%; 24-month OS 85.0% vs 63.6% (HR 0.43, 0.19 to 0.98) [^45] | Randomized phase 2 (57 vs 29); small [^45] | Hypothesis-supporting stage III data [^45] |",
+   "source_ids": [
+    "s45"
+   ],
+   "location": "See cited source location fields",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "c89",
+   "file": "evidence.md",
+   "section": "Landmark evidence",
+   "source_line": 153,
+   "text": "| Neotorch, phase 3, double-blind, China only (n=501) | Stage II to IIIB (N2), AJCC 8th; EGFR/ALK excluded for nonsquamous | Toripalimab + chemotherapy x3, surgery, 1 adjuvant cycle with chemotherapy, then toripalimab up to 13 cycles | Placebo on same schedule | EFS and MPR (stage III), then overall | Final: EFS HR 0.52 (0.39 to 0.68); MPR 47% vs 9%; OS HR 0.66 (0.49 to 0.89) at median 48.2 mo [^32][^33] | 92% male in the interim stage III set; no US lung indication for toripalimab [^13][^32] | Class supporting evidence; not a US option [^13][^33] |",
+   "source_ids": [
+    "s13",
+    "s32",
+    "s33"
+   ],
+   "location": "See cited source location fields",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "c90",
+   "file": "evidence.md",
+   "section": "Landmark evidence",
+   "source_line": 154,
+   "text": "| RATIONALE-315, phase 3, double-blind, China only (n=453) | Stage II to IIIA; EGFR/ALK excluded (registry); ECOG 0 to 1 | Tislelizumab 200 mg + chemotherapy, surgery, tislelizumab 400 mg every 6 weeks | Placebo + chemotherapy, placebo | EFS and MPR | Final: OS HR 0.65 (0.45 to 0.93), 36-month OS 79.3% vs 69.3%; EFS HR 0.58 (0.43 to 0.79); MPR 56% vs 15% (interim) [^34][^35] | 91% male; staging edition not confirmed in retrieved sources; no US lung indication [^12][^34][^58] | Class supporting evidence; not a US option [^12][^35] |",
+   "source_ids": [
+    "s12",
+    "s34",
+    "s35",
+    "s58"
+   ],
+   "location": "See cited source location fields",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "c91",
+   "file": "evidence.md",
+   "section": "Landmark evidence",
+   "source_line": 159,
+   "text": "| IMpower010, phase 3, open-label (n=1,005 randomized) | Resected stage IB (≥4 cm) to IIIA, AJCC 7th; after 1 to 4 cycles cisplatin-based chemotherapy; ECOG 0 to 1; EGFR/ALK not excluded | Atezolizumab 1,200 mg every 3 weeks x16 | Best supportive care | DFS, hierarchical: stage II to IIIA PD-L1 TC ≥1% first | DFS HR 0.66 (0.50 to 0.88) in II to IIIA TC ≥1% at the primary interim; final DFS HR 0.70 (0.55 to 0.91) at ≥5-year follow-up; 5-year OS HR 0.77 (0.56 to 1.06) in that group; TC ≥50% OS HR 0.47 (0.28 to 0.77, unstratified); ITT OS HR 0.97 (0.78 to 1.22) [^36][^38] | Open-label, no placebo; OS benefit not shown outside TC ≥50%; TC 1 to 49% DFS HR 0.87 (0.60 to 1.26), exploratory [^8][^38] | Strongest for TC ≥50%; weak for TC 1 to 49% [^8][^38] |",
+   "source_ids": [
+    "s8",
+    "s36",
+    "s38"
+   ],
+   "location": "See cited source location fields",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "c92",
+   "file": "evidence.md",
+   "section": "Landmark evidence",
+   "source_line": 160,
+   "text": "| PEARLS/KEYNOTE-091, phase 3, triple-blind (n=1,177) | Resected stage IB (T ≥4 cm) to IIIA, AJCC 7th; ECOG 0 to 1; any PD-L1; adjuvant chemotherapy optional | Pembrolizumab 200 mg every 3 weeks up to 18 cycles | Placebo | DFS overall and in TPS ≥50% | Overall DFS HR 0.76 (0.63 to 0.91), median 53.6 vs 42.0 mo; TPS ≥50% DFS HR 0.82 (0.57 to 1.18, not significant); with adjuvant chemotherapy (n=1,010) HR 0.73 (0.60 to 0.89); OS immature (42% of events) [^5][^39] | No-chemotherapy subgroup HR 1.25 (0.76 to 2.05); no later peer-reviewed update retrieved [^5][^39] | DFS-only evidence; label limited to post-chemotherapy use [^5] |",
+   "source_ids": [
+    "s5",
+    "s39"
+   ],
+   "location": "See cited source location fields",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "c93",
+   "file": "evidence.md",
+   "section": "Landmark evidence",
+   "source_line": 161,
+   "text": "| ADAURA, phase 3, double-blind (n=682) | Resected stage IB to IIIA, AJCC 7th; EGFR exon 19 deletion or L858R (central cobas); WHO PS 0 to 1; adjuvant chemotherapy allowed (60%) | Osimertinib 80 mg daily for 3 years | Placebo | DFS in stage II to IIIA | Primary analysis (2020): DFS HR 0.17 (99.06% CI 0.11 to 0.26) in II to IIIA. Updated analysis (2023): DFS HR 0.23 (95% CI 0.18 to 0.30), 4-year DFS 70% vs 29% (II to IIIA). Final OS (2023): 5-year OS 85% vs 73% (HR 0.49, 95.03% CI 0.33 to 0.73) in II to IIIA and 88% vs 78% overall [^40][^41][^42] | Placebo control; 60% had adjuvant chemotherapy; prior ILD and segmentectomy or wedge-only resection excluded [^10][^61] | Practice-establishing with OS benefit [^42] |",
+   "source_ids": [
+    "s10",
+    "s40",
+    "s41",
+    "s42",
+    "s61"
+   ],
+   "location": "See cited source location fields",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "c94",
+   "file": "evidence.md",
+   "section": "Landmark evidence",
+   "source_line": 162,
+   "text": "| ALINA, phase 3, open-label (n=257) | Resected stage IB (≥4 cm) to IIIA, AJCC 7th; ALK-positive; ECOG 0 to 1 | Alectinib 600 mg twice daily for 2 years | Platinum chemotherapy x4 | DFS in stage II to IIIA, then ITT | DFS HR 0.24 (0.13 to 0.45); 2-year DFS 93.8% vs 63.0% (II to IIIA); CNS DFS HR 0.22 (0.08 to 0.58); OS immature [^43] | Open-label; comparator active chemotherapy; pN2 needing PORT excluded [^43][^62] | Alectinib replaces adjuvant chemotherapy; OS pending [^11][^43] |",
+   "source_ids": [
+    "s11",
+    "s43",
+    "s62"
+   ],
+   "location": "See cited source location fields",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "c95",
+   "file": "evidence.md",
+   "section": "Landmark evidence",
+   "source_line": 163,
+   "text": "| LACE pooled analysis (5 trials, n=4,584) | Completely resected NSCLC, stage IA to III | Cisplatin-based adjuvant chemotherapy | Observation | OS | OS HR 0.89 (0.82 to 0.96); stage II HR 0.83 (0.73 to 0.95), stage III 0.83 (0.72 to 0.94), stage IA 1.40 (0.95 to 2.06) [^46] | Trials predate adjuvant immunotherapy and targeted therapy (published 2008) [^46] | Foundation of adjuvant platinum before adjuvant IO or osimertinib [^46] |",
+   "source_ids": [
+    "s46"
+   ],
+   "location": "See cited source location fields",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "c96",
+   "file": "evidence.md",
+   "section": "Landmark evidence",
+   "source_line": 164,
+   "text": "| JIPANG, phase 3 (n=783 eligible) | Resected stage II to IIIA nonsquamous | Pemetrexed-cisplatin | Vinorelbine-cisplatin | recurrence-free survival (RFS) | RFS HR 0.95 (0.79 to 1.14); OS HR 1.04 (0.81 to 1.34), 5-year OS 75.0% vs 75.6% [^47] | Nonsquamous only [^47] | Pemetrexed-cisplatin is an alternative nonsquamous adjuvant doublet [^47] |",
+   "source_ids": [
+    "s47"
+   ],
+   "location": "See cited source location fields",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "c97",
+   "file": "evidence.md",
+   "section": "Landmark evidence",
+   "source_line": 165,
+   "text": "| Preoperative chemotherapy IPD meta-analysis (15 trials, n=2,385) | Resectable NSCLC, mostly stage IB to IIIA | Preoperative chemotherapy | Surgery alone | OS | OS HR 0.87 (0.78 to 0.96); 5-year survival 45% vs 40% [^48] | Mostly stage IB to IIIA [^48] | Author cross-study comparison, not a randomized test: the OS HR (0.87) is similar in size to LACE adjuvant cisplatin (0.89) [^46][^48] |",
+   "source_ids": [
+    "s46",
+    "s48"
+   ],
+   "location": "See cited source location fields",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "c98",
+   "file": "evidence.md",
+   "section": "Landmark evidence",
+   "source_line": 167,
+   "text": "- CheckMate 77T nodal analysis (exploratory): in N2 disease, perioperative nivolumab vs neoadjuvant chemotherapy plus placebo: EFS HR 0.46 (0.30 to 0.70), 1-year EFS 70% vs 45%, pCR 22.0% vs 5.6%. [^26]",
+   "source_ids": [
+    "s26"
+   ],
+   "location": "See cited source location fields",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "c99",
+   "file": "evidence.md",
+   "section": "Landmark evidence",
+   "source_line": 168,
+   "text": "- NeoADAURA (EGFR, phase 3, n=358): MPR 26% with osimertinib plus chemotherapy, 25% with osimertinib alone, 2% with placebo plus chemotherapy; 12-month EFS 93%, 95% and 83% at 15% maturity. MPR is a surrogate; adjuvant osimertinib was offered to eligible patients after surgery. Not FDA-labeled. [^10][^50]",
+   "source_ids": [
+    "s10",
+    "s50"
+   ],
+   "location": "See cited source location fields",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "c100",
+   "file": "evidence.md",
+   "section": "Eligibility and analyzed subsets",
+   "source_line": 174,
+   "text": "| CheckMate 816 | AJCC 7th IB (≥4 cm) to IIIA; ECOG 0 to 1; measurable disease; tissue for PD-L1; known EGFR/ALK excluded; grade ≥2 neuropathy and autoimmune disease excluded [^3][^23][^53] | Registry enrollment 505 includes the closed nivolumab-ipilimumab arm; efficacy on 358 concurrently randomized. Stage case-report data: 1 IA, 2 stage IV [^23][^53] | Supplementary eligibility and protocol not read [^23] |",
+   "source_ids": [
+    "s3",
+    "s23",
+    "s53"
+   ],
+   "location": "See cited source location fields",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "c101",
+   "file": "evidence.md",
+   "section": "Eligibility and analyzed subsets",
+   "source_line": 175,
+   "text": "| CheckMate 77T | AJCC 8th IIA (>4 cm) to IIIB (T3 to T4 N2); ECOG 0 to 1; EGFR mutations, known ALK, brain metastases, ILD, autoimmune disease excluded [^3][^54] | n=461 ITT; adjuvant phase received by 142 vs 152 [^3] | Full paper paywalled; abstract and label only [^25] |",
+   "source_ids": [
+    "s3",
+    "s25",
+    "s54"
+   ],
+   "location": "See cited source location fields",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "c102",
+   "file": "evidence.md",
+   "section": "Eligibility and analyzed subsets",
+   "source_line": 176,
+   "text": "| KEYNOTE-671 | AJCC 8th II, IIIA, IIIB (N2); ECOG 0 to 1 within 10 days; central PD-L1 sample; EGFR/ALK testing not required [^27][^55] | n=797 ITT; EGFR mutation 33 and ALK 21 enrolled; status unknown in about two thirds [^27] | EGFR-mutant subgroup: see Treatment selection, row \"EGFR or ALK status unknown at decision point\" [^27][^28] |",
+   "source_ids": [
+    "s27",
+    "s28",
+    "s55"
+   ],
+   "location": "See cited source location fields",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "c103",
+   "file": "evidence.md",
+   "section": "Eligibility and analyzed subsets",
+   "source_line": 177,
+   "text": "| AEGEAN | AJCC 8th IIA to select IIIB (N2); WHO/ECOG 0 to 1; current registry requires tissue for EGFR/ALK and excludes documented EGFR/ALK [^7][^56] | 802 randomized; 62 with documented EGFR/ALK excluded, mITT 740; DFS in resected mITT subset 473 [^30][^31] | Timing of the EGFR/ALK protocol change relative to enrollment not verified; current registry wording is not historical eligibility [^56] |",
+   "source_ids": [
+    "s7",
+    "s30",
+    "s31",
+    "s56"
+   ],
+   "location": "See cited source location fields",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "c104",
+   "file": "evidence.md",
+   "section": "Eligibility and analyzed subsets",
+   "source_line": 178,
+   "text": "| Neotorch | AJCC 8th II to IIIB (N2); ECOG 0 to 1; known EGFR/ALK excluded, testing required for nonsquamous; China [^57] | 501 randomized; interim on 404 stage III, final on all 501 [^32][^33] | Full text not read |",
+   "source_ids": [
+    "s32",
+    "s33",
+    "s57"
+   ],
+   "location": "See cited source location fields",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "c105",
+   "file": "evidence.md",
+   "section": "Eligibility and analyzed subsets",
+   "source_line": 179,
+   "text": "| RATIONALE-315 | Stage II to IIIA; ECOG 0 to 1; known EGFR/ALK excluded; China [^34][^58] | 453 randomized, ITT [^34] | Staging edition not confirmed |",
+   "source_ids": [
+    "s34",
+    "s58"
+   ],
+   "location": "See cited source location fields",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "c106",
+   "file": "evidence.md",
+   "section": "Eligibility and analyzed subsets",
+   "source_line": 180,
+   "text": "| IMpower010 | AJCC 7th IB (≥4 cm) to IIIA; ECOG 0 to 1; cisplatin-eligible; 1 to 4 cycles chemotherapy before randomization [^8][^36][^59] | 1,280 enrolled, 1,005 randomized; primary analysis 476 (II to IIIA, SP263 TC ≥1%); EGFR/ALK patients included (TC ≥50% without EGFR/ALK, n=209, reported separately) [^36][^38] | Label applies TC ≥1% without EGFR/ALK exclusion [^8] |",
+   "source_ids": [
+    "s8",
+    "s36",
+    "s38",
+    "s59"
+   ],
+   "location": "See cited source location fields",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "c107",
+   "file": "evidence.md",
+   "section": "Eligibility and analyzed subsets",
+   "source_line": 181,
+   "text": "| KEYNOTE-091 | AJCC 7th IB (T ≥4 cm) to IIIA, R0; ECOG 0 to 1; no neoadjuvant therapy; chemotherapy optional [^5][^39][^60] | 1,177 ITT; label efficacy on 1,010 with adjuvant chemotherapy [^5] | OS final not retrieved |",
+   "source_ids": [
+    "s5",
+    "s39",
+    "s60"
+   ],
+   "location": "See cited source location fields",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "c108",
+   "file": "evidence.md",
+   "section": "Eligibility and analyzed subsets",
+   "source_line": 182,
+   "text": "| ADAURA | AJCC 7th IB to IIIA; central cobas exon 19 deletion or L858R; WHO PS 0 to 1; predominantly nonsquamous; segmentectomy or wedge only excluded [^10][^61] | 682 ITT; primary stage II to IIIA n=470 [^10] | None material for the labeled use |",
+   "source_ids": [
+    "s10",
+    "s61"
+   ],
+   "location": "See cited source location fields",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "c109",
+   "file": "evidence.md",
+   "section": "Eligibility and analyzed subsets",
+   "source_line": 183,
+   "text": "| ALINA | AJCC 7th IB (≥4 cm) to IIIA, 4 to 12 weeks after resection; ALK by FDA-approved test; ECOG 0 to 1; pN2 needing PORT excluded [^11][^44][^62] | 257 ITT; stage II to IIIA n=231 [^11] | OS immature |",
+   "source_ids": [
+    "s11",
+    "s44",
+    "s62"
+   ],
+   "location": "See cited source location fields",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "c110",
+   "file": "evidence.md",
+   "section": "Eligibility and analyzed subsets",
+   "source_line": 184,
+   "text": "| NADIM II | AJCC 8th stage IIIA (registry); paper reports IIIA to IIIB; EGFR/ALK excluded; ECOG 0 to 1 [^45][^63] | 86 randomized [^45] | Registry and paper stage wording differ |",
+   "source_ids": [
+    "s45",
+    "s63"
+   ],
+   "location": "See cited source location fields",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "c111",
+   "file": "evidence.md",
+   "section": "Eligibility and analyzed subsets",
+   "source_line": 185,
+   "text": "| NeoADAURA | AJCC 8th II to IIIB (N2) nonsquamous; ECOG 0 to 1; exon 19 deletion or L858R [^64] | 358 randomized 1:1:1 [^50] | EFS immature |",
+   "source_ids": [
+    "s50",
+    "s64"
+   ],
+   "location": "See cited source location fields",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "c112",
+   "file": "evidence.md",
+   "section": "Upcoming research",
+   "source_line": 191,
+   "text": "| ADOPT-lung (NCT06284317) | Does adjuvant durvalumab add benefit after neoadjuvant durvalumab-chemotherapy and R0/R1 resection? | Phase 3, adjuvant durvalumab vs observation; stage IIB to IIIB (N2) (TNM 8th), EGFR/ALK negative; recruiting [^65] |",
+   "source_ids": [
+    "s65"
+   ],
+   "location": "See cited source location fields",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "c113",
+   "file": "evidence.md",
+   "section": "Upcoming research",
+   "source_line": 192,
+   "text": "| INSIGHT (NCT06498635) | Can adjuvant immunotherapy be omitted after pCR? | Phase 3, durvalumab x12 vs active surveillance after pCR following neoadjuvant chemoimmunotherapy; recruiting [^66] |",
+   "source_ids": [
+    "s66"
+   ],
+   "location": "See cited source location fields",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "c114",
+   "file": "evidence.md",
+   "section": "Upcoming research",
+   "source_line": 193,
+   "text": "| ECTOP-1030 (NCT07554846) | Perioperative vs neoadjuvant-only vs adjuvant-only immunotherapy | Phase 3 three-arm toripalimab trial, stage II to IIIA, China; recruiting [^67] |",
+   "source_ids": [
+    "s67"
+   ],
+   "location": "See cited source location fields",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "c115",
+   "file": "evidence.md",
+   "section": "Upcoming research",
+   "source_line": 194,
+   "text": "| INTerpath-002 (NCT06077760) | Individualized neoantigen mRNA therapy (intismeran autogene) added to adjuvant pembrolizumab | Phase 3 vs placebo plus pembrolizumab after complete resection, pathologic stage II to IIIB (N2); active, not recruiting [^68] |",
+   "source_ids": [
+    "s68"
+   ],
+   "location": "See cited source location fields",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "c116",
+   "file": "evidence.md",
+   "section": "Upcoming research",
+   "source_line": 195,
+   "text": "| TroFuse-019 (NCT06312137) | Adjuvant intensification after no pCR | Phase 3 pembrolizumab with or without sacituzumab tirumotecan after neoadjuvant pembrolizumab-chemotherapy; recruiting [^69] |",
+   "source_ids": [
+    "s69"
+   ],
+   "location": "See cited source location fields",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "c117",
+   "file": "evidence.md",
+   "section": "Upcoming research",
+   "source_line": 196,
+   "text": "| KRASCENDO 3 (NCT07541170) | Adjuvant KRAS G12C inhibitor after no pCR | Phase 3 divarasib vs investigator-choice pembrolizumab, nivolumab or observation, resected KRAS G12C stage II to IIIB without pCR after neoadjuvant chemoimmunotherapy; recruiting [^70] |",
+   "source_ids": [
+    "s70"
+   ],
+   "location": "See cited source location fields",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "c118",
+   "file": "evidence.md",
+   "section": "Upcoming research",
+   "source_line": 197,
+   "text": "| LIBRETTO-432 (NCT04819100) | Adjuvant RET inhibition | Phase 3 selpercatinib vs placebo after definitive surgery or radiotherapy, stage IB to IIIA RET fusion; active, not recruiting [^71] |",
+   "source_ids": [
+    "s71"
+   ],
+   "location": "See cited source location fields",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "c119",
+   "file": "evidence.md",
+   "section": "Upcoming research",
+   "source_line": 198,
+   "text": "| NeoADAURA follow-up (NCT04351555) | Does neoadjuvant osimertinib improve EFS and OS? | EFS secondary, immature at 15% maturity; active, not recruiting [^50][^64] |",
+   "source_ids": [
+    "s50",
+    "s64"
+   ],
+   "location": "See cited source location fields",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "c120",
+   "file": "evidence.md",
+   "section": "Epic phrase",
+   "source_line": 202,
+   "text": "See paired `dotphrase.md` (trigger `#nsclc_resectable_periop`). It mirrors the comparator-named benefit figures, EGFR/ALK gate, stopping rules and urgent-symptom counseling above. [^3][^5][^10][^11][^24][^29]",
+   "source_ids": [
+    "s3",
+    "s5",
+    "s10",
+    "s11",
+    "s24",
+    "s29"
+   ],
+   "location": "See cited source location fields",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "c121",
+   "file": "evidence.md",
+   "section": "Guideline references",
+   "source_line": 207,
+   "text": "- NCI PDQ Non-Small Cell Lung Cancer Treatment, Health Professional Version (latest updates 27 October 2026): staging workup evidence used. [^1]",
+   "source_ids": [
+    "s1"
+   ],
+   "location": "See cited source location fields",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "c122",
+   "file": "evidence.md",
+   "section": "Guideline references",
+   "source_line": 208,
+   "text": "- CAP/IASLC/AMP molecular testing guideline 2018: abstract read; testing scope only. [^2]",
+   "source_ids": [
+    "s2"
+   ],
+   "location": "See cited source location fields",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "c123",
+   "file": "evidence.md",
+   "section": "Guideline references",
+   "source_line": 209,
+   "text": "- ASCO Management of Stage III NSCLC Rapid Recommendation Update 2023: identified; abstract contains no recommendation text and the full guideline was not reviewed, so no ASCO recommendation is cited in this chapter. [^52]",
+   "source_ids": [
+    "s52"
+   ],
+   "location": "See cited source location fields",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "c124",
+   "file": "dotphrase.md",
+   "section": "Epic trigger",
+   "source_line": 2,
+   "text": "- Counseling. Resectable NSCLC, T*** N*** (AJCC version 9), tumor ≥4 cm, node positive, or T3 to T4; goal is cure. Discussed systemic therapy with surgery. Nivolumab plus chemotherapy for 3 cycles before surgery vs chemotherapy alone: 5-year survival about 65 vs 55 in 100 (CheckMate 816). Pembrolizumab with chemotherapy before surgery and pembrolizumab after vs chemotherapy plus placebo: 5-year survival about 65 vs 54 in 100 (KEYNOTE-671). Perioperative nivolumab or durvalumab vs chemotherapy plus placebo: lower risk of cancer returning (event-free survival hazard ratio 0.58 and 0.68); survival benefit not yet shown. No trial has compared 3 cycles before surgery alone with treatment before and after surgery. Complete tumor clearance (no viable tumor in the resected lung and nodes), counting everyone who started treatment, is more likely with immunotherapy (about 17 to 25 in 100 vs 2 to 5 in 100 with chemotherapy alone) but does not guarantee cure. If EGFR exon 19 deletion or L858R: osimertinib after surgery vs placebo, 5-year survival about 85 vs 73 in 100 in stage II to IIIA (ADAURA). If ALK-positive: alectinib after surgery vs chemotherapy, 2-year disease-free about 94 vs 63 in 100 in stage II to IIIA (ALINA); survival data immature. [^3][^5][^7][^23][^24][^29][^42][^43]",
+   "source_ids": [
+    "s3",
+    "s5",
+    "s7",
+    "s23",
+    "s24",
+    "s29",
+    "s42",
+    "s43"
+   ],
+   "location": "See cited source location fields",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "c125",
+   "file": "dotphrase.md",
+   "section": "Epic trigger",
+   "source_line": 3,
+   "text": "- Decision. Multidisciplinary resectability decision and who made it ***. Plan: neoadjuvant nivolumab-chemotherapy x3 / perioperative nivolumab, pembrolizumab or durvalumab / surgery first then adjuvant chemotherapy then atezolizumab (stage II to IIIA, PD-L1 TC ≥1% by SP263) or pembrolizumab (stage IB T2a ≥4 cm to IIIA, after platinum chemotherapy) / adjuvant osimertinib 3 years / adjuvant alectinib 2 years ***. Rationale, including choice between neoadjuvant-only and perioperative (author view: no head-to-head data) ***. EGFR and ALK results before any immunotherapy ***. Autoimmune disease, interstitial lung disease or immunosuppression (trial exclusions) ***. [^3][^5][^7][^8][^10][^11][^20]",
+   "source_ids": [
+    "s3",
+    "s5",
+    "s7",
+    "s8",
+    "s10",
+    "s11",
+    "s20"
+   ],
+   "location": "See cited source location fields",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "c126",
+   "file": "dotphrase.md",
+   "section": "Epic trigger",
+   "source_line": 4,
+   "text": "- Labs/NGS. Tissue EGFR (exon 19 deletion, L858R) and ALK by FDA-approved test, broad NGS, PD-L1 TPS and assay ***. Mediastinal staging (EBUS or mediastinoscopy) result ***. Brain MRI ***. PET/CT ***. Baseline CBC, CMP with liver tests, creatinine, TSH ***. Osimertinib: CBC with differential at baseline and periodically; LVEF if cardiac risk factors; ECG and electrolytes if QT risk. Alectinib: liver tests every 2 weeks for 3 months then monthly, CPK every 2 weeks in month 1, triglycerides at baseline. [^1][^2][^5][^10][^11][^21]",
+   "source_ids": [
+    "s1",
+    "s2",
+    "s5",
+    "s10",
+    "s11",
+    "s21"
+   ],
+   "location": "See cited source location fields",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "c127",
+   "file": "dotphrase.md",
+   "section": "Epic trigger",
+   "source_line": 5,
+   "text": "- Meds. Agent, dose, cycle *** of ***. Nivolumab 360 mg IV (or Qvantig 900 mg/15,000 units SC) every 3 weeks with platinum doublet x3 (neoadjuvant only) or up to x4, then 480 mg every 4 weeks up to 13 cycles. Pembrolizumab 200 mg every 3 weeks or 400 mg every 6 weeks with cisplatin doublet for 12 weeks, then 39 weeks adjuvant; adjuvant-only up to 12 months. Durvalumab 1,500 mg every 3 weeks with chemotherapy up to x4, then every 4 weeks up to 12 cycles. Atezolizumab 1,200 mg every 3 weeks (or 840 mg every 2 weeks, 1,680 mg every 4 weeks) up to 1 year. Osimertinib 80 mg daily for 3 years; missed dose not made up; avoid strong CYP3A4 inducers. Alectinib 600 mg twice daily with food for 2 years. Chemotherapy partners are off-label in this setting ***. [^3][^5][^7][^8][^10][^11][^14][^15]",
+   "source_ids": [
+    "s3",
+    "s5",
+    "s7",
+    "s8",
+    "s10",
+    "s11",
+    "s14",
+    "s15"
+   ],
+   "location": "See cited source location fields",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "c128",
+   "file": "dotphrase.md",
+   "section": "Epic trigger",
+   "source_line": 6,
+   "text": "- Safety. Call for new cough or breathlessness, diarrhea or abdominal pain, yellow skin or dark urine, severe fatigue or dizziness, chest pain or palpitations, muscle weakness, or blistering rash; osimertinib: eye pain or redness; alectinib: unexplained muscle pain, slow pulse. Immune side effects can start after treatment ends; thyroid underactivity may be permanent. Side effects prevented surgery in about 2 to 6 in 100 with perioperative immunotherapy vs 1 to 4 in 100 with chemotherapy plus placebo. Contraception after last dose: nivolumab or atezolizumab 5 months, pembrolizumab 4 months, durvalumab 3 months, osimertinib 6 weeks (women) or 4 months (men), alectinib 5 weeks (women) or 3 months (men) ***. [^3][^5][^7][^8][^10][^11]",
+   "source_ids": [
+    "s3",
+    "s5",
+    "s7",
+    "s8",
+    "s10",
+    "s11"
+   ],
+   "location": "See cited source location fields",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "c129",
+   "file": "dotphrase.md",
+   "section": "Epic trigger",
+   "source_line": 7,
+   "text": "- Follow-up. Restage before surgery ***. Surgery date, margin, pathologic response (pathologic complete response or major pathologic response) and pathologic stage ***. Thyroid, liver and kidney tests periodically during immunotherapy per label ***. CT chest about every 3 to 4 months for 2 years, then about every 6 months to year 5, as in the trials (not guideline-validated) ***. Stop at the labeled duration; omitting adjuvant immunotherapy after pCR is being tested (INSIGHT), not standard. [^3][^5][^7][^8][^66]",
+   "source_ids": [
+    "s3",
+    "s5",
+    "s7",
+    "s8",
+    "s66"
+   ],
+   "location": "See cited source location fields",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "algo-1",
+   "file": "evidence.md",
+   "section": "Treatment selection and sequencing",
+   "text": "Resectable NSCLC (tumor 4 cm or more, or node positive): EGFR and ALK result before treatment; Unknown; Obtain result before neoadjuvant immunotherapy; EGFR ex19del or L858R; Surgery -> Adjuvant chemo if indicated -> Osimertinib 3 years (ADAURA); ALK rearrangement; Surgery -> Alectinib 2 years, replaces chemo (ALINA); EGFR and ALK negative, platinum-fit; Neoadjuvant chemo-IO preferred (author synthesis) or surgery first; Neoadjuvant only; Nivolumab + platinum doublet x3 -> Surgery (CheckMate 816); Perioperative; Nivolumab + chemo up to 4 -> Surgery -> Nivolumab up to 13 cycles (CheckMate 77T); Pembrolizumab + cisplatin doublet x4 -> Surgery -> Pembrolizumab 39 weeks (KEYNOTE-671); Durvalumab + chemo up to 4 -> Surgery -> Durvalumab up to 12 cycles (AEGEAN); Cisplatin-ineligible; Carboplatin doublet with nivolumab or durvalumab (CheckMate 816; AEGEAN); Surgery first, pathologic II–IIIA; Cisplatin doublet up to 4 -> Atezolizumab 1 year if PD-L1 TC 1% or more (IMpower010); Cisplatin doublet up to 4 -> Pembrolizumab up to 1 year (PEARLS); PORT not routine for resected pN2 (Lung ART); After neoadjuvant chemo-IO; pCR or residual disease; Complete the labeled course; observe after CheckMate 816 regimen; Progression precluding surgery; Manage per stage III or metastatic chapters Revised 2026-12-14 after independent review: adjuvant stage ranges per trial and label.",
+   "source_ids": [
+    "s3",
+    "s5",
+    "s7",
+    "s8",
+    "s10",
+    "s11",
+    "s23",
+    "s24",
+    "s27",
+    "s39",
+    "s42",
+    "s43",
+    "s46",
+    "s49"
+   ],
+   "location": "Algorithm restates sequencing table rows; see cited source locations",
+   "verification": "author-source-checked-review-pending"
+  }
+ ],
+ "readouts": [
+  {
+   "trial": "CheckMate 816",
+   "n": 358,
+   "population": "Resectable stage IB (>=4 cm) to IIIA, AJCC 7th; ECOG 0-1; known EGFR/ALK excluded",
+   "design": "Phase 3 open-label",
+   "intervention": "Nivolumab 360 mg + platinum doublet q3w x3",
+   "comparator": "Platinum doublet x3",
+   "endpoint": "EFS (BICR), pCR; OS",
+   "result": "EFS HR 0.63 (97.38% CI 0.43-0.91), median 31.6 vs 20.8 mo; pCR 24.0% vs 2.2%; final OS HR 0.72 (95% CI 0.523-0.998), 5-y OS 65.4% vs 55.0%",
+   "source_ids": [
+    "s3",
+    "s23",
+    "s24"
+   ],
+   "location": "Opdivo USPI 14.3; NEJM 2022 Results; NEJM 2025 abstract",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "trial": "CheckMate 77T",
+   "n": 461,
+   "population": "Stage IIA (>4 cm) to IIIB (T3-4 N2), AJCC 8th; EGFR/known ALK excluded",
+   "design": "Phase 3 double-blind",
+   "intervention": "Nivolumab + chemo x4, surgery, nivolumab 480 mg q4w up to 13",
+   "comparator": "Placebo + chemo, surgery, placebo",
+   "endpoint": "EFS (BICR)",
+   "result": "EFS HR 0.58 (97.36% CI 0.42-0.81); 18-mo EFS 70.2% vs 50.0%; pCR 25.3% vs 4.7%; OS immature",
+   "source_ids": [
+    "s3",
+    "s25"
+   ],
+   "location": "Opdivo USPI 14.4; NEJM 2024 abstract",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "trial": "KEYNOTE-671",
+   "n": 797,
+   "population": "Stage II, IIIA, IIIB (N2), AJCC 8th; EGFR/ALK not required",
+   "design": "Phase 3 double-blind",
+   "intervention": "Pembrolizumab + cisplatin doublet x4, surgery, pembrolizumab up to 13",
+   "comparator": "Placebo + cisplatin doublet, surgery, placebo",
+   "endpoint": "EFS, OS",
+   "result": "OS HR 0.72 (0.56-0.93); 5-y OS 64.6% vs 53.6% (HR 0.74, 0.59-0.92); 5-y EFS 49.9% vs 26.5% (HR 0.58, 0.48-0.69); pCR 18.1% vs 4.0%; exploratory EGFR-mutant EFS HR 0.09 (0.01-0.74), 1/14 vs 10/19 events (NEJM Figure 1B image) and OS HR 0.24 (0.03-2.03), 1/14 vs 5/19 deaths (Lancet 2024 Figure 2B image); ALK-positive not plotted",
+   "source_ids": [
+    "s5",
+    "s27",
+    "s28",
+    "s29"
+   ],
+   "location": "Keytruda USPI 14.2; NEJM 2023; Lancet 2024 and Ann Oncol 2026 abstracts",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "trial": "AEGEAN",
+   "n": 802,
+   "population": "Stage IIA to select IIIB (N2), AJCC 8th; mITT 740 excludes documented EGFR/ALK",
+   "design": "Phase 3 double-blind",
+   "intervention": "Durvalumab 1,500 mg + chemo x4, surgery, durvalumab q4w x12",
+   "comparator": "Placebo + chemo, surgery, placebo",
+   "endpoint": "EFS (BICR), pCR",
+   "result": "EFS HR 0.68 (0.53-0.88); pCR 17.2% vs 4.3%; update DFS HR 0.66 (0.47-0.92) not significant at interim (P=.0137 vs boundary .0123); updated OS HR 0.89 (0.70-1.14), not formally tested",
+   "source_ids": [
+    "s7",
+    "s30",
+    "s31"
+   ],
+   "location": "Imfinzi USPI 14.1; NEJM 2023 abstract; JCO 2026",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "trial": "Neotorch (China only)",
+   "n": 501,
+   "population": "Stage II-IIIB (N2), AJCC 8th; EGFR/ALK excluded for nonsquamous",
+   "design": "Phase 3 double-blind",
+   "intervention": "Toripalimab + chemo x3, surgery, 1 cycle + chemo, toripalimab up to 13",
+   "comparator": "Placebo, same schedule",
+   "endpoint": "EFS, MPR",
+   "result": "Final EFS HR 0.52 (0.39-0.68); MPR 47% vs 9%; OS HR 0.66 (0.49-0.89)",
+   "source_ids": [
+    "s32",
+    "s33",
+    "s57"
+   ],
+   "location": "JAMA 2024 and Ann Oncol 2026 abstracts",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "trial": "RATIONALE-315 (China only)",
+   "n": 453,
+   "population": "Stage II-IIIA; known EGFR/ALK excluded",
+   "design": "Phase 3 double-blind",
+   "intervention": "Tislelizumab + chemo, surgery, tislelizumab 400 mg q6w",
+   "comparator": "Placebo + chemo, placebo",
+   "endpoint": "EFS, MPR",
+   "result": "Final OS HR 0.65 (0.45-0.93); 36-mo OS 79.3% vs 69.3%; EFS HR 0.58 (0.43-0.79); MPR 56% vs 15%",
+   "source_ids": [
+    "s34",
+    "s35",
+    "s58"
+   ],
+   "location": "Lancet Respir Med 2025 and Ann Oncol 2026 abstracts",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "trial": "NADIM II",
+   "n": 86,
+   "population": "Resectable stage IIIA-IIIB; EGFR/ALK excluded",
+   "design": "Phase 2 open-label",
+   "intervention": "Nivolumab + chemo, surgery, adjuvant nivolumab 6 mo if R0",
+   "comparator": "Chemo alone",
+   "endpoint": "pCR",
+   "result": "pCR 37% vs 7%; 24-mo OS 85.0% vs 63.6% (HR 0.43, 0.19-0.98)",
+   "source_ids": [
+    "s45",
+    "s63"
+   ],
+   "location": "NEJM 2023 abstract",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "trial": "IMpower010",
+   "n": 1005,
+   "population": "Resected IB (>=4 cm)-IIIA, AJCC 7th, after cisplatin chemo; primary II-IIIA PD-L1 TC>=1% (n=476)",
+   "design": "Phase 3 open-label",
+   "intervention": "Atezolizumab 1,200 mg q3w x16",
+   "comparator": "Best supportive care",
+   "endpoint": "DFS",
+   "result": "Interim DFS HR 0.66 (0.50-0.88); final DFS HR 0.70 (0.55-0.91); 5-y OS HR 0.77 (0.56-1.06) in II-IIIA TC>=1%; TC>=50% OS HR 0.47 (0.28-0.77)",
+   "source_ids": [
+    "s8",
+    "s36",
+    "s37",
+    "s38"
+   ],
+   "location": "Tecentriq USPI 14.1; Lancet 2021, Ann Oncol 2023, JCO 2025 abstracts",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "trial": "PEARLS/KEYNOTE-091",
+   "n": 1177,
+   "population": "Resected IB (>=4 cm)-IIIA, AJCC 7th; chemo optional",
+   "design": "Phase 3 triple-blind",
+   "intervention": "Pembrolizumab 200 mg q3w up to 18 cycles",
+   "comparator": "Placebo",
+   "endpoint": "DFS",
+   "result": "Overall DFS HR 0.76 (0.63-0.91); with adjuvant chemo HR 0.73 (0.60-0.89); no chemo HR 1.25 (0.76-2.05); OS immature",
+   "source_ids": [
+    "s5",
+    "s39"
+   ],
+   "location": "Keytruda USPI 14.2; Lancet Oncol 2022 abstract",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "trial": "ADAURA",
+   "n": 682,
+   "population": "Resected IB-IIIA, AJCC 7th; EGFR exon 19 del or L858R",
+   "design": "Phase 3 double-blind",
+   "intervention": "Osimertinib 80 mg daily 3 y",
+   "comparator": "Placebo",
+   "endpoint": "DFS stage II-IIIA",
+   "result": "Primary DFS HR 0.17 (99.06% CI 0.11-0.26); 2023 update DFS HR 0.23 (0.18-0.30), 4-y DFS 70% vs 29%; 5-y OS 85% vs 73% (HR 0.49) stage II-IIIA; 88% vs 78% overall",
+   "source_ids": [
+    "s10",
+    "s40",
+    "s41",
+    "s42"
+   ],
+   "location": "Tagrisso USPI 14; NEJM 2020, JCO 2023, NEJM 2023 abstracts",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "trial": "ALINA",
+   "n": 257,
+   "population": "Resected IB (>=4 cm)-IIIA, AJCC 7th; ALK-positive",
+   "design": "Phase 3 open-label",
+   "intervention": "Alectinib 600 mg BID 2 y",
+   "comparator": "Platinum chemo x4",
+   "endpoint": "DFS stage II-IIIA then ITT",
+   "result": "DFS HR 0.24 (0.13-0.45); 2-y DFS 93.8% vs 63.0%; OS immature",
+   "source_ids": [
+    "s11",
+    "s43"
+   ],
+   "location": "Alecensa USPI 14.1; NEJM 2024 abstract",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "trial": "NeoADAURA",
+   "n": 358,
+   "population": "Resectable EGFR-mutated stage II-IIIB (N2), AJCC 8th, nonsquamous",
+   "design": "Phase 3",
+   "intervention": "Osimertinib + chemo; osimertinib alone",
+   "comparator": "Placebo + chemo",
+   "endpoint": "MPR",
+   "result": "MPR 26% and 25% vs 2%; EFS immature (15% maturity)",
+   "source_ids": [
+    "s50",
+    "s64"
+   ],
+   "location": "JCO 2025 abstract",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "trial": "LACE",
+   "n": 4584,
+   "population": "Completely resected NSCLC",
+   "design": "IPD pooled analysis of 5 trials",
+   "intervention": "Cisplatin-based adjuvant chemo",
+   "comparator": "Observation",
+   "endpoint": "OS",
+   "result": "HR 0.89 (0.82-0.96)",
+   "source_ids": [
+    "s46"
+   ],
+   "location": "JCO 2008 abstract",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "trial": "JIPANG",
+   "n": 783,
+   "population": "Resected II-IIIA nonsquamous",
+   "design": "Phase 3 open-label",
+   "intervention": "Pemetrexed-cisplatin",
+   "comparator": "Vinorelbine-cisplatin",
+   "endpoint": "RFS",
+   "result": "RFS HR 0.95 (0.79-1.14); OS HR 1.04 (0.81-1.34)",
+   "source_ids": [
+    "s47"
+   ],
+   "location": "JCO 2023 abstract",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "trial": "Preoperative chemotherapy IPD MA",
+   "n": 2385,
+   "population": "Resectable NSCLC (mostly IB-IIIA)",
+   "design": "IPD meta-analysis of 15 RCTs",
+   "intervention": "Preoperative chemo",
+   "comparator": "Surgery alone",
+   "endpoint": "OS",
+   "result": "HR 0.87 (0.78-0.96); 5-y 45% vs 40%",
+   "source_ids": [
+    "s48"
+   ],
+   "location": "Lancet 2014 abstract",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "trial": "Lung ART",
+   "n": 501,
+   "population": "Completely resected pN2",
+   "design": "Phase 3 open-label",
+   "intervention": "PORT",
+   "comparator": "No PORT",
+   "endpoint": "DFS",
+   "result": "3-y DFS 47% vs 44%, HR 0.86 (0.68-1.08)",
+   "source_ids": [
+    "s49"
+   ],
+   "location": "Lancet Oncol 2022 abstract",
+   "verification": "author-source-checked-review-pending"
+  }
+ ],
+ "regimens": [
+  {
+   "name": "Nivolumab + platinum doublet (neoadjuvant only)",
+   "population": "Resectable tumors >=4 cm or node positive",
+   "dose": "360 mg IV",
+   "schedule": "q3w with chemo same day",
+   "duration": "3 cycles",
+   "reductions": "No dose reduction; withhold/discontinue per immune-mediated AR table",
+   "monitoring": "Immune AR symptoms; LFTs, creatinine, thyroid",
+   "safety": "Serious ARs 30%; discontinuation 10%",
+   "source_ids": [
+    "s3"
+   ]
+  },
+  {
+   "name": "Nivolumab perioperative",
+   "population": "Resectable >=4 cm or node positive, no known EGFR/ALK",
+   "dose": "360 mg IV neoadjuvant; 480 mg IV adjuvant (SC Qvantig 900 mg/15,000 U then 1,200 mg/20,000 U)",
+   "schedule": "q3w x up to 4 with chemo; q4w adjuvant",
+   "duration": "Adjuvant up to 13 cycles",
+   "reductions": "No dose reduction",
+   "monitoring": "As above",
+   "safety": "Neoadjuvant serious ARs 21%, fatal 2.2%; adjuvant serious 22%",
+   "source_ids": [
+    "s3",
+    "s4"
+   ]
+  },
+  {
+   "name": "Pembrolizumab perioperative",
+   "population": "Resectable >=4 cm or node positive",
+   "dose": "200 mg q3w or 400 mg q6w IV (Qlex 395 mg/4,800 U q3w or 790 mg/9,600 U q6w)",
+   "schedule": "Before chemo same day",
+   "duration": "Neoadjuvant 12 weeks; adjuvant 39 weeks",
+   "reductions": "No dose reduction",
+   "monitoring": "Liver enzymes, creatinine, thyroid baseline and periodically",
+   "safety": "Neoadjuvant serious ARs 34%, fatal 1.3%; adjuvant serious 14%",
+   "source_ids": [
+    "s5",
+    "s6"
+   ]
+  },
+  {
+   "name": "Durvalumab perioperative",
+   "population": "Resectable >=4 cm and/or node positive, no known EGFR/ALK",
+   "dose": "1,500 mg IV (20 mg/kg if <30 kg)",
+   "schedule": "q3w with chemo up to 4 cycles, then q4w",
+   "duration": "Adjuvant up to 12 cycles",
+   "reductions": "No dose reduction",
+   "monitoring": "Immune AR monitoring",
+   "safety": "Neoadjuvant serious ARs 21%, fatal 2%; adjuvant serious 13%",
+   "source_ids": [
+    "s7"
+   ]
+  },
+  {
+   "name": "Atezolizumab adjuvant",
+   "population": "Stage II-IIIA after resection and platinum chemo, PD-L1 TC >=1%",
+   "dose": "840 mg q2w, 1,200 mg q3w or 1,680 mg q4w IV; Hybreza 1,875 mg/30,000 U SC q3w",
+   "schedule": "As listed",
+   "duration": "Up to 1 year",
+   "reductions": "No dose reduction",
+   "monitoring": "Immune AR monitoring",
+   "safety": "Fatal ARs 1.8%; serious 18%; discontinuation 18%",
+   "source_ids": [
+    "s8",
+    "s9"
+   ]
+  },
+  {
+   "name": "Pembrolizumab adjuvant",
+   "population": "Stage IB (T2a >=4 cm), II, IIIA after resection and platinum chemo",
+   "dose": "200 mg q3w or 400 mg q6w",
+   "schedule": "As listed",
+   "duration": "Up to 12 months",
+   "reductions": "No dose reduction",
+   "monitoring": "Thyroid, liver, creatinine",
+   "safety": "Hypothyroidism 22%, hyperthyroidism 11%, pneumonitis 7%",
+   "source_ids": [
+    "s5",
+    "s6"
+   ]
+  },
+  {
+   "name": "Osimertinib adjuvant",
+   "population": "Resected EGFR exon 19 del or L858R",
+   "dose": "80 mg orally daily (160 mg with unavoidable strong CYP3A4 inducer)",
+   "schedule": "Daily",
+   "duration": "3 years",
+   "reductions": "QTc >500 ms x2: withhold then 40 mg",
+   "monitoring": "CBC with differential; LVEF if cardiac risk; ECG/electrolytes if at risk",
+   "safety": "Discontinue for ILD; serious ARs 16%; discontinuation 11%",
+   "source_ids": [
+    "s10"
+   ]
+  },
+  {
+   "name": "Alectinib adjuvant",
+   "population": "Resected ALK-positive >=4 cm or node positive",
+   "dose": "600 mg orally twice daily with food (450 mg BID Child-Pugh C)",
+   "schedule": "Twice daily",
+   "duration": "2 years",
+   "reductions": "450 then 300 mg BID",
+   "monitoring": "LFTs q2w x3 mo then monthly; CPK q2w month 1; HR, BP; triglycerides",
+   "safety": "Discontinue for treatment-related ILD; serious ARs 13%",
+   "source_ids": [
+    "s11"
+   ]
+  }
+ ],
+ "eligibility_review": [
+  {
+   "trials": [
+    "CheckMate 816",
+    "CheckMate 77T",
+    "KEYNOTE-671",
+    "AEGEAN",
+    "Neotorch",
+    "RATIONALE-315",
+    "IMpower010",
+    "KEYNOTE-091",
+    "ADAURA",
+    "ALINA",
+    "NADIM II",
+    "NeoADAURA"
+   ],
+   "source_ids": [
+    "s3",
+    "s5",
+    "s7",
+    "s8",
+    "s10",
+    "s11",
+    "s23",
+    "s27",
+    "s30",
+    "s31",
+    "s32",
+    "s34",
+    "s36",
+    "s39",
+    "s45",
+    "s50",
+    "s53",
+    "s54",
+    "s55",
+    "s56",
+    "s57",
+    "s58",
+    "s59",
+    "s60",
+    "s61",
+    "s62",
+    "s63",
+    "s64"
+   ],
+   "parent_eligibility": "AJCC 7th IB (>=4 cm)-IIIA: CheckMate 816, IMpower010, KEYNOTE-091, ADAURA, ALINA. AJCC 8th: CheckMate 77T IIA (>4 cm)-IIIB (T3-4 N2); KEYNOTE-671 II-IIIB (N2); AEGEAN IIA-select IIIB (N2); Neotorch II-IIIB (N2); NeoADAURA II-IIIB (N2); NADIM II IIIA (registry; paper IIIA-IIIB). RATIONALE-315 II-IIIA, edition not confirmed. ECOG/WHO 0-1 in all. EGFR/ALK: excluded in CM816, 77T, Neotorch (nonsquamous testing), RATIONALE-315, NADIM II; AEGEAN excluded documented EGFR/ALK from mITT; KEYNOTE-671 did not require testing (EGFR unknown 68.5%/63.5%); IMpower010 and KEYNOTE-091 did not exclude.",
+   "enrolled_vs_analyzed": "CM816 registry 505 includes closed nivolumab-ipilimumab arm; efficacy 358. AEGEAN 802 randomized, mITT 740, resected DFS subset 473. Neotorch interim stage III 404 of 501. IMpower010 1,280 enrolled, 1,005 randomized, primary 476. KEYNOTE-091 label efficacy 1,010 with adjuvant chemo of 1,177. ADAURA primary II-IIIA 470 of 682. ALINA II-IIIA 231 of 257.",
+   "protocol_version_vs_enrollment": "Not certified. Historical protocols, amendments and supplements were not retrieved; current registry eligibility (notably AEGEAN EGFR/ALK wording) is not imposed on historical enrollees.",
+   "historical_protocol_gap": "Timing of AEGEAN EGFR/ALK exclusion amendment; NEJM supplements for CM816, 77T, AEGEAN, ADAURA and ALINA; RATIONALE-315 staging edition."
+  }
+ ],
+ "limitations": [
+  "NCCN NSCLC text not opened (license prohibits AI use); guideline reconciliation pending licensed human review.",
+  "Full texts and supplements of CheckMate 77T, AEGEAN 2023, ADAURA, ALINA, Neotorch, RATIONALE-315, KEYNOTE-091 and NADIM II not accessed; abstracts and labels used.",
+  "KEYNOTE-671 Figure 1B image (PMC11074923, nihms-1984791-f0001.jpg) and Lancet 2024 Figure 2B image (PMC11512588, nihms-2025902-f0003.jpg) were viewed for the EGFR subgroup; other PMC figure images were not viewed and no claim states that a value is unreported.",
+  "FDA approval notices for CheckMate 816 (March 2022), adjuvant atezolizumab (October 2021) and adjuvant osimertinib (December 2020) were not retrieved at the tried URLs; indications rely on current labels.",
+  "ASCO stage III guideline recommendation text not read; ESMO not reviewed.",
+  "KEYNOTE-091 final OS publication not found.",
+  "Neoadjuvant-only versus perioperative choice is author synthesis; no head-to-head trial."
+ ],
+ "specialist_review_response": [
+  {
+   "id": "RP-SPEC-001",
+   "status": "applied after source check"
+  },
+  {
+   "id": "RP-SPEC-002",
+   "status": "applied after source check"
+  },
+  {
+   "id": "RP-SPEC-003",
+   "status": "applied after source check"
+  },
+  {
+   "id": "RP-SPEC-004",
+   "status": "applied after source check"
+  },
+  {
+   "id": "RP-SPEC-005",
+   "status": "applied after source check"
+  },
+  {
+   "id": "RP-SPEC-006",
+   "status": "applied after source check"
+  },
+  {
+   "id": "RP-SPEC-007",
+   "status": "applied after source check"
+  },
+  {
+   "id": "RP-SPEC-008",
+   "status": "applied after source check"
+  },
+  {
+   "id": "RP-SPEC-009",
+   "status": "applied after source check"
+  },
+  {
+   "id": "RP-SPEC-010",
+   "status": "applied after source check"
+  },
+  {
+   "id": "RP-SPEC-011",
+   "status": "applied after source check"
+  },
+  {
+   "id": "RP-SPEC-012",
+   "status": "applied after source check"
+  },
+  {
+   "id": "RP-SPEC-013",
+   "status": "applied after source check"
+  },
+  {
+   "id": "RP-SPEC-014",
+   "status": "applied after source check"
+  },
+  {
+   "id": "RP-SPEC-015",
+   "status": "applied after source check"
+  },
+  {
+   "id": "ED-RP-001",
+   "status": "applied after source check"
+  },
+  {
+   "id": "ED-RP-002",
+   "status": "applied after source check"
+  },
+  {
+   "id": "ED-RP-003",
+   "status": "applied after source check"
+  },
+  {
+   "id": "ED-RP-004",
+   "status": "applied after source check"
+  },
+  {
+   "id": "ED-RP-005",
+   "status": "applied after source check"
+  },
+  {
+   "id": "ED-RP-006",
+   "status": "applied after source check"
+  },
+  {
+   "id": "ED-RP-007",
+   "status": "applied after source check"
+  },
+  {
+   "id": "ED-RP-008",
+   "status": "applied after source check"
+  },
+  {
+   "id": "ED-RP-009",
+   "status": "applied after source check"
+  }
+ ],
+ "guideline_coverage": {
+  "nccn": "license-restricted-not-used-by-ai",
+  "version": null,
+  "bibliography_reconciled": false,
+  "pdq": "used (latest updates 2026-10-27)",
+  "cap_iaslc_amp": "abstract only",
+  "asco": "identified; recommendation text not reviewed",
+  "esmo": "not reviewed"
+ },
+ "coordinator_notices": [
+  {
+   "id": "CURRENT-001",
+   "status": "not applicable to this chapter",
+   "note": "Concerns lurbinectedin and ALK/ROS1/HER2 advanced-disease agents; ALK chapter pointer to this chapter for adjuvant alectinib is consistent."
+  },
+  {
+   "id": "CURRENT-002",
+   "status": "not applicable to this chapter",
+   "note": "Concerns lurbinectedin and ALK/ROS1/HER2 advanced-disease agents; ALK chapter pointer to this chapter for adjuvant alectinib is consistent."
+  },
+  {
+   "id": "CURRENT-003",
+   "status": "not applicable to this chapter",
+   "note": "Concerns lurbinectedin and ALK/ROS1/HER2 advanced-disease agents; ALK chapter pointer to this chapter for adjuvant alectinib is consistent."
+  },
+  {
+   "id": "CURRENT-004",
+   "status": "not applicable to this chapter",
+   "note": "Concerns lurbinectedin and ALK/ROS1/HER2 advanced-disease agents; ALK chapter pointer to this chapter for adjuvant alectinib is consistent."
+  }
+ ],
+ "publication_status": "approved-ai-review",
+ "publication_status_note": "Approved by separate AI disease-specialist and journal-editor review agents; see review.json for the approved content hash."
+}

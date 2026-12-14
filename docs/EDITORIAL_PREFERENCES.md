@@ -1,6 +1,6 @@
 # Handbook editorial preferences
 
-Revision: 2026-12-13.1
+Revision: 2026-12-14.1
 
 This is the authoritative record of Alex's handbook preferences. It is agent workflow memory, not clinical evidence or model training. Apply active entries only within their scope. Read alongside the evidence rules; preferences never relax source verification or independent publication review.
 
@@ -24,6 +24,7 @@ This is the authoritative record of Alex's handbook preferences. It is agent wor
 | EP-014 | active | GU conference evidence and standalone Conference Highlights | 2026-10-27 | Survey the full GU conference program, including important negative trials, mature follow-up and clinically consequential early studies, rather than limiting coverage to the initially named studies. Keep highlights and corresponding chapters updated through the existing scheduled workflow. Include relevant ESMO/UroToday conference coverage in the appropriate clinical chapters and a separate Conference Highlights section. Use original, concise newsletter-style summaries with the clinical question, key result, interpretation, limitations and chapter links. Label meeting/year (e.g. ESMO 2026), distinguish congress-only from concurrently published evidence, and verify underlying primary abstracts/publications. Retain secondary coverage attribution and access limits. | Explicit owner request for a concise specialist conference overview outside the chapters. |
 
 | EP-015 | active | Lung cancer reference | 2026-12-13 | Build a comprehensive NSCLC and SCLC reference with detailed therapy sequencing, dedicated biomarker pathways and decision-linked landmark evidence. Include a separate lung conference area. Publish reviewed groups and retain visible remaining coverage. Use UroToday as a depth and navigation benchmark with original primary-source-linked writing. | Explicit lung handbook request and approved implementation plan. |
+| EP-016 | active | Every clinical setting chapter (lung first, then GU) | 2026-12-14 | Open "Treatment selection and sequencing" with a decision algorithm: decisions, regimens and the supporting trial named under each regimen, drawn as a tree. The algorithm restates only that chapter's sourced sequencing content, with adjacent citations; trial labels must match the chapter's landmark evidence. A decision algorithm is not an outcome figure, so EP-011 is unaffected. | Explicit owner request with an example lung flowchart. |
 
 ## Updating this record
 
@@ -48,3 +49,5 @@ The owner's latest explicit instruction supersedes conflicting preferences withi
 - 2026-10-27.2: EP-014 explicitly requires broader GU program coverage and scheduled upkeep of both the newsletter and clinical chapters.
 
 - 2026-12-13.1: Added EP-015 for the authorized lung reference expansion. GU and sarcoma clinical scope unchanged.
+
+- 2026-12-14.1: Added EP-016 treatment-algorithm figures. Applies to lung chapters now and GU chapters in a later pass; no clinical claims changed by this entry.

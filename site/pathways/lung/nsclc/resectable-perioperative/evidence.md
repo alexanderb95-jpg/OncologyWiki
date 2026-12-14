@@ -53,6 +53,36 @@ Status: Approved 2026-12-14 by separate AI disease-specialist and journal-editor
 
 ## Treatment selection and sequencing
 
+```algorithm
+title: Resectable NSCLC (tumor 4 cm or more, or node positive)
+? EGFR and ALK result before treatment
+  - Unknown
+    Obtain result before neoadjuvant immunotherapy[^3][^7][^10][^11]
+  - EGFR ex19del or L858R
+    Surgery -> Adjuvant chemo if indicated -> Osimertinib 3 years {ADAURA}[^10][^42]
+  - ALK rearrangement
+    Surgery -> Alectinib 2 years, replaces chemo {ALINA}[^11][^43]
+  - EGFR and ALK negative, platinum-fit
+    ? Neoadjuvant chemo-IO preferred (author synthesis) or surgery first
+      - Neoadjuvant only
+        Nivolumab + platinum doublet x3 -> Surgery {CheckMate 816}[^3][^23][^24]
+      - Perioperative
+        Nivolumab + chemo up to 4 -> Surgery -> Nivolumab up to 13 cycles {CheckMate 77T}[^3]
+        Pembrolizumab + cisplatin doublet x4 -> Surgery -> Pembrolizumab 39 weeks {KEYNOTE-671}[^5][^27]
+        Durvalumab + chemo up to 4 -> Surgery -> Durvalumab up to 12 cycles {AEGEAN}[^7]
+      - Cisplatin-ineligible
+        Carboplatin doublet with nivolumab or durvalumab {CheckMate 816}{AEGEAN}[^3][^7]
+      - Surgery first, EGFR/ALK negative
+        Cisplatin doublet up to 4 -> Atezolizumab 1 year if stage II–IIIA and PD-L1 TC 1% or more {IMpower010}[^8][^46]
+        Cisplatin doublet up to 4 -> Pembrolizumab up to 1 year if stage IB (4 cm or more) to IIIA, AJCC 7 {PEARLS}[^5][^39]
+        PORT not routine for resected pN2 {Lung ART}[^49]
+? After neoadjuvant chemo-IO
+  - pCR or residual disease
+    Complete the labeled course; observe after CheckMate 816 regimen[^3][^5][^7]
+  - Progression precluding surgery
+    Manage per stage III or metastatic chapters[^3][^7]
+```
+
 No trial has compared neoadjuvant-only chemoimmunotherapy (CheckMate 816) head to head with a perioperative regimen (CheckMate 77T, KEYNOTE-671, AEGEAN). The perioperative trials compared their regimen with chemotherapy plus placebo, and their labels state the trials were not designed to isolate the effect of each phase. [^3][^5][^7]
 
 | Branch point | Options | Evidence and boundary |
@@ -290,3 +320,4 @@ See paired `dotphrase.md` (trigger `#nsclc_resectable_periop`). It mirrors the c
 - 2026-12-14 (Claude author revision after delta re-review RP-SPEC-014 and 015): scope extended to T3 to T4 primaries of any size, with a version 9 stage IIB to IIIA boundary and a label-applicability caveat for T3 to T4 N0 under 4 cm; KEYNOTE-671 EGFR-mutant OS (Lancet 2024 Figure 2B, image viewed) added with its fragility, and source 28 updated to full text. An unsourced statement that AJCC 8th and version 9 share T and N cutoffs was removed.
 - 2026-12-14 (Claude author revision after disease-specialist review RP-SPEC-001 to 013): scope and title redefined by TN descriptor (tumor ≥4 cm or N1 to N2, including T2b N0; AJCC version 9 boundary) per coordinator decision; label wording separated by drug and ADAURA AJCC 7th IB without 4 cm cut; KEYNOTE-671 EGFR subgroup read from Figure 1B; pCR/MPR definitions and ITT counting; AEGEAN DFS non-significance; ADAURA analyses separated; IMpower010 final DFS; populations named for ADAURA and ALINA figures; comparators for surgery delay and AEGEAN no-adjuvant rate; Qvantig neoadjuvant-only dose; osimertinib periodic CBC; preoperative vs adjuvant comparison labeled as author cross-study. Each item checked against saved sources. Review dates unchanged (same review cycle).
 - 2026-12-14 (Claude author draft): Initial chapter for resectable stage II to IIIB NSCLC built from current DailyMed labels, FDA notices, ODAC minutes, PubMed abstracts, PMC full texts and ClinicalTrials.gov API v2. NCCN excluded on license grounds. Author source review only; publication held pending independent disease-specialist and journal-editor review.
+- 2026-12-14: Added the treatment-algorithm figure (EP-016), restating the sequencing table; no clinical content changed. Revised after independent specialist and editor review to restore qualifiers (adjuvant stage ranges per trial and label). Independent review pending.

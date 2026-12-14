@@ -9,7 +9,7 @@
  "author_role": "clinical AUTHOR only",
  "preferences_revision": "2026-12-13.1",
  "preferences_sha256": "d35e3f021225b9e4c92eb49e3b6bb616de53e3855047b3f8a5d08efe983f2022",
- "review_scope": "All content authored from sources retrieved in this execution: DailyMed full SPLs (atezolizumab IV and SC, durvalumab, lurbinectedin, trilaciclib, tarlatamab, etoposide, carboplatin, cisplatin, pembrolizumab and nivolumab checked for SCLC indications), FDA withdrawn and approval-notification pages, open PMC full texts (ESMO, ASTRO, IMpower133 update, CASPIAN 3-year, CheckMate 451, trilaciclib G1T28-05, TREASURE), PubMed abstracts for access-limited papers, ClinicalTrials.gov API v2 records. The approved limited-stage and ROS1 chapters were used for structure only. No independent second review performed by the author. | 2026-12-14 status-only pass (claude-author-lung-status-pass-20261214): header Status line replaced after independent approval; Changelog line added; no clinical content changed; review dates unchanged. | 2026-12-14 status correction pass (claude-author-lung-status-pass-20261214, second pass): Status line reworded to name separate AI review agents, the latest approval date and the open-finding state; review-status limitations items updated to the approved state, source-access items kept; first-pass Changelog bullet revised in place; no clinical content changed. | 2026-12-14 third pass (claude-author-lung-status-pass-20261214, after round-2 reviews): publication_status set to approved-ai-review with publication_status_note; relapse handoffs at evidence lines 16 and 114 now link to the relapsed/refractory SCLC chapter, \"pending\" removed; Changelog bullet updated; claims synced verbatim: evidence-line-16, evidence-line-114; no clinical content changed.",
+ "review_scope": "All content authored from sources retrieved in this execution: DailyMed full SPLs (atezolizumab IV and SC, durvalumab, lurbinectedin, trilaciclib, tarlatamab, etoposide, carboplatin, cisplatin, pembrolizumab and nivolumab checked for SCLC indications), FDA withdrawn and approval-notification pages, open PMC full texts (ESMO, ASTRO, IMpower133 update, CASPIAN 3-year, CheckMate 451, trilaciclib G1T28-05, TREASURE), PubMed abstracts for access-limited papers, ClinicalTrials.gov API v2 records. The approved limited-stage and ROS1 chapters were used for structure only. No independent second review performed by the author. | 2026-12-14 status-only pass (claude-author-lung-status-pass-20261214): header Status line replaced after independent approval; Changelog line added; no clinical content changed; review dates unchanged. | 2026-12-14 status correction pass (claude-author-lung-status-pass-20261214, second pass): Status line reworded to name separate AI review agents, the latest approval date and the open-finding state; review-status limitations items updated to the approved state, source-access items kept; first-pass Changelog bullet revised in place; no clinical content changed. | 2026-12-14 third pass (claude-author-lung-status-pass-20261214, after round-2 reviews): publication_status set to approved-ai-review with publication_status_note; relapse handoffs at evidence lines 16 and 114 now link to the relapsed/refractory SCLC chapter, \"pending\" removed; Changelog bullet updated; claims synced verbatim: evidence-line-16, evidence-line-114; no clinical content changed. | 2026-12-14 algorithm pass (claude-author-lung-algorithm-20261214): added the EP-016 treatment-algorithm figure at the top of Treatment selection and sequencing, restating the chapter's sequencing rows with their existing citations; no clinical content changed; review dates unchanged; independent review pending. 2026-12-14 algorithm qualifier revision after independent specialist and editor review (maintenance duration and CNS qualifier placement).",
  "sources": [
   {
    "id": "s1",
@@ -2120,6 +2120,30 @@
    "location": "[36] API v2 eligibility (LS and ES definitions), arms, status; last update 2026-11-27. | [42] API v2 title, status, primary outcome; last update 2026-12-08. | [43] API v2 title, status, primary outcome; last update 2026-10-14. | [44] API v2 title, status, primary outcome; last update 2026-12-01.",
    "verification": "author-source-checked-review-pending",
    "second_review": "Independent review pending. Not certified by author."
+  },
+  {
+   "id": "algo-1",
+   "file": "evidence.md",
+   "section": "Treatment selection and sequencing",
+   "text": "Extensive-stage SCLC, first line: Fit for chemoimmunotherapy?; ECOG 0–1, no IO contraindication; PD-L1 antibody; Atezolizumab (carboplatin only); Carboplatin–etoposide + atezolizumab x4 (IMpower133); Atezolizumab ± lurbinectedin maintenance (no CNS metastases) (IMforte); Durvalumab (either platinum); Platinum–etoposide + durvalumab x4 -> Durvalumab maintenance (CASPIAN); Untreated asymptomatic brain metastases; Durvalumab regimen studied; CNS treatment as needed (CASPIAN); ECOG 2 due to SCLC, or IO-ineligible; Platinum–etoposide x4–6; Autoimmune disease or paraneoplastic syndrome; Platinum–etoposide without immunotherapy; After first-line therapy; Response with residual thoracic disease; Individualize thoracic RT (CREST; TREASURE); Response, brain MRI negative; MRI surveillance or PCI (MAVERICK); Progression; Restage with brain MRI; see relapsed SCLC chapter Revised 2026-12-14 after independent review: maintenance duration and CNS qualifier placement.",
+   "source_ids": [
+    "s1",
+    "s2",
+    "s3",
+    "s5",
+    "s6",
+    "s8",
+    "s12",
+    "s14",
+    "s16",
+    "s19",
+    "s30",
+    "s31",
+    "s33",
+    "s34"
+   ],
+   "location": "Algorithm restates sequencing table rows; see cited source locations",
+   "verification": "author-source-checked-review-pending"
   }
  ],
  "readouts": [

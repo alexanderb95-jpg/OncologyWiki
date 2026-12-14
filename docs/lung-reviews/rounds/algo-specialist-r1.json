@@ -1,0 +1,548 @@
+[
+ {
+  "role": "disease-specialist",
+  "chapter": "lung/nsclc/alk",
+  "content_hash": "c843962036a65147871c17d1f95849ac30deea63d96bc0e0d3469f0d3fe1703b",
+  "status": "approved",
+  "scope": "Reviewed the fenced algorithm block(s) under Treatment selection and sequencing node by node against the chapter sequencing table and text (read in full), the 2026-12-14 EP-016 changelog line, and source-audit claim algo-1 (source_ids cross-checked against every [^n] in the block; trial labels checked against Landmark evidence/Sources). Clinical correctness checked from reviewer knowledge of the pivotal trials plus the label sections listed. Rest of chapter not re-reviewed (approved at prior hash). Label text read: DailyMed Section 1 read 2026-12-14 for: zongertinib (setid d3fabf12), sevabertinib (d7a11334), neladalkib (cbfdd79a), zidesamtinib (3760e421), pralsetinib incl. boxed warning (16edd46e), telisotuzumab vedotin (bc04f980), amivantamab IV (1466c070), lurbinectedin incl. Recent Major Changes (632bb50c), tarlatamab (1e7b6163). Extracts saved under review-sources/algo-specialist-r1/. Relevant here: NELKARMI Section 1.",
+  "checks": [
+   "EP-016",
+   "EP-001",
+   "EP-012",
+   "fidelity-to-sequencing-table",
+   "label-status",
+   "trial-label-match",
+   "citation-adjacency",
+   "decision-changing-omissions"
+  ],
+  "preferences_revision": "2026-12-14.1",
+  "preferences_sha256": "ad427e7142994479a7b71690aeb295df1e053671c417507821075b7a1708ca63",
+  "findings": [
+   {
+    "id": "ALG-SP-alk-1",
+    "severity": "minor",
+    "location": "Algorithm, node \"Lorlatinib ... {CROWN}\"",
+    "issue": "Algorithm faithful to the table, including both neladalkib label branches (alectinib-only; >=2 TKIs + platinum), which match the current NELKARMI Section 1. No correction needed; noted only that the intolerance-switch row is not drawn (not decision-changing).",
+    "source": "NELKARMI USPI Section 1 (DailyMed setid cbfdd79a, revised 11/2026); chapter sequencing table",
+    "proposed_fix": "Optional: add an \"Intolerance without progression -> label dose reduction, then switch TKI\" branch."
+   }
+  ]
+ },
+ {
+  "role": "disease-specialist",
+  "chapter": "lung/nsclc/braf",
+  "content_hash": "d6ecb626557295f4e704b18fea4d603d78710f67ddc943dae2988977ada7de15",
+  "status": "approved",
+  "scope": "Reviewed the fenced algorithm block(s) under Treatment selection and sequencing node by node against the chapter sequencing table and text (read in full), the 2026-12-14 EP-016 changelog line, and source-audit claim algo-1 (source_ids cross-checked against every [^n] in the block; trial labels checked against Landmark evidence/Sources). Clinical correctness checked from reviewer knowledge of the pivotal trials plus the label sections listed. Rest of chapter not re-reviewed (approved at prior hash). No additional label retrieval needed for this chapter beyond reviewer verification of trial designs; see shared label reads: DailyMed Section 1 read 2026-12-14 for: zongertinib (setid d3fabf12), sevabertinib (d7a11334), neladalkib (cbfdd79a), zidesamtinib (3760e421), pralsetinib incl. boxed warning (16edd46e), telisotuzumab vedotin (bc04f980), amivantamab IV (1466c070), lurbinectedin incl. Recent Major Changes (632bb50c), tarlatamab (1e7b6163). Extracts saved under review-sources/algo-specialist-r1/.",
+  "checks": [
+   "EP-016",
+   "EP-001",
+   "EP-012",
+   "fidelity-to-sequencing-table",
+   "label-status",
+   "trial-label-match",
+   "citation-adjacency",
+   "decision-changing-omissions"
+  ],
+  "preferences_revision": "2026-12-14.1",
+  "preferences_sha256": "ad427e7142994479a7b71690aeb295df1e053671c417507821075b7a1708ca63",
+  "findings": []
+ },
+ {
+  "role": "disease-specialist",
+  "chapter": "lung/nsclc/cns-oligometastatic-progression",
+  "content_hash": "6cf165658d6dd707b924ab2b257c5b2ae0aed299d172bb03450b1379fc81d5e8",
+  "status": "approved",
+  "scope": "Reviewed the fenced algorithm block(s) under Treatment selection and sequencing node by node against the chapter sequencing table and text (read in full), the 2026-12-14 EP-016 changelog line, and source-audit claim algo-1 (source_ids cross-checked against every [^n] in the block; trial labels checked against Landmark evidence/Sources). Clinical correctness checked from reviewer knowledge of the pivotal trials plus the label sections listed. Rest of chapter not re-reviewed (approved at prior hash). No additional label retrieval needed for this chapter beyond reviewer verification of trial designs; see shared label reads: DailyMed Section 1 read 2026-12-14 for: zongertinib (setid d3fabf12), sevabertinib (d7a11334), neladalkib (cbfdd79a), zidesamtinib (3760e421), pralsetinib incl. boxed warning (16edd46e), telisotuzumab vedotin (bc04f980), amivantamab IV (1466c070), lurbinectedin incl. Recent Major Changes (632bb50c), tarlatamab (1e7b6163). Extracts saved under review-sources/algo-specialist-r1/.",
+  "checks": [
+   "EP-016",
+   "EP-001",
+   "EP-012",
+   "fidelity-to-sequencing-table",
+   "label-status",
+   "trial-label-match",
+   "citation-adjacency",
+   "decision-changing-omissions"
+  ],
+  "preferences_revision": "2026-12-14.1",
+  "preferences_sha256": "ad427e7142994479a7b71690aeb295df1e053671c417507821075b7a1708ca63",
+  "findings": [
+   {
+    "id": "ALG-SP-cns-1",
+    "severity": "minor",
+    "location": "Algorithm, \"1 to 4, no systemic option\" node",
+    "issue": "N0574 enrolled 1 to 3 metastases; the 1-to-4 range comes from the ASCO-SNO-ASTRO guideline. Node also drops \"asymptomatic, unresected\".",
+    "source": "Chapter table row \"1 to 4 unresected brain metastases\" (N0574 for 1 to 3)[^24]",
+    "proposed_fix": "Label as \"1 to 4 (N0574: 1 to 3), asymptomatic, unresected\"."
+   },
+   {
+    "id": "ALG-SP-cns-2",
+    "severity": "minor",
+    "location": "Algorithm, HA-WBRT node",
+    "issue": "Drops \"no metastasis in the hippocampal-avoidance region\", a CC001 eligibility condition the table states.",
+    "source": "Chapter table WBRT row; CC001[^21]",
+    "proposed_fix": "Add \"no lesion in hippocampal avoidance zone\"."
+   },
+   {
+    "id": "ALG-SP-cns-3",
+    "severity": "minor",
+    "location": "Algorithm, CURB node",
+    "issue": "Drops \"5 or fewer progressing lesions\" and that the NSCLC result is a subgroup.",
+    "source": "Chapter table oligoprogression row[^16]",
+    "proposed_fix": "Add \"≤5 progressing lesions; NSCLC subgroup\"."
+   }
+  ]
+ },
+ {
+  "role": "disease-specialist",
+  "chapter": "lung/nsclc/early-localized",
+  "content_hash": "100160e01c561877c2c5a854f3569fba34346a879d906a74296eed5809ab5852",
+  "status": "approved",
+  "scope": "Reviewed the fenced algorithm block(s) under Treatment selection and sequencing node by node against the chapter sequencing table and text (read in full), the 2026-12-14 EP-016 changelog line, and source-audit claim algo-1 (source_ids cross-checked against every [^n] in the block; trial labels checked against Landmark evidence/Sources). Clinical correctness checked from reviewer knowledge of the pivotal trials plus the label sections listed. Rest of chapter not re-reviewed (approved at prior hash). No additional label retrieval needed for this chapter beyond reviewer verification of trial designs; see shared label reads: DailyMed Section 1 read 2026-12-14 for: zongertinib (setid d3fabf12), sevabertinib (d7a11334), neladalkib (cbfdd79a), zidesamtinib (3760e421), pralsetinib incl. boxed warning (16edd46e), telisotuzumab vedotin (bc04f980), amivantamab IV (1466c070), lurbinectedin incl. Recent Major Changes (632bb50c), tarlatamab (1e7b6163). Extracts saved under review-sources/algo-specialist-r1/.",
+  "checks": [
+   "EP-016",
+   "EP-001",
+   "EP-012",
+   "fidelity-to-sequencing-table",
+   "label-status",
+   "trial-label-match",
+   "citation-adjacency",
+   "decision-changing-omissions"
+  ],
+  "preferences_revision": "2026-12-14.1",
+  "preferences_sha256": "ad427e7142994479a7b71690aeb295df1e053671c417507821075b7a1708ca63",
+  "findings": [
+   {
+    "id": "ALG-SP-early-1",
+    "severity": "minor",
+    "location": "Algorithm, \"4 cm or more, N0, no EGFR or ALK\" chain",
+    "issue": "Chain \"Cisplatin chemo, off label -> Pembrolizumab\" reads as a mandatory step; the table says \"consider\" chemotherapy with \"benefit uncertain at this size\" (pembrolizumab label does require prior platinum chemotherapy).",
+    "source": "Chapter table row \"Resected tumor 4 cm or more, N0, no EGFR or ALK driver\"[^40][^42][^43][^6]",
+    "proposed_fix": "Reword: \"Consider cisplatin chemo (off label, benefit uncertain) -> Pembrolizumab up to 12 months\"."
+   },
+   {
+    "id": "ALG-SP-early-2",
+    "severity": "minor",
+    "location": "Algorithm, \"Operable cN0, 4 cm or more\" node",
+    "issue": "Drops the table qualifier that perioperative nivolumab and durvalumab labels require no known EGFR/ALK alteration; mitigated by the pointer to the perioperative chapter.",
+    "source": "Chapter table row \"Operable clinical N0 tumor 4 cm or more\"",
+    "proposed_fix": "Add \"if EGFR/ALK negative\" or \"test EGFR/ALK first\"."
+   }
+  ]
+ },
+ {
+  "role": "disease-specialist",
+  "chapter": "lung/nsclc/egfr",
+  "content_hash": "446cd5162f181469347bfca772a4f7024e98e97d4eeedbe1966f2ae2fb5c5dbe",
+  "status": "approved",
+  "scope": "Reviewed the fenced algorithm block(s) under Treatment selection and sequencing node by node against the chapter sequencing table and text (read in full), the 2026-12-14 EP-016 changelog line, and source-audit claim algo-1 (source_ids cross-checked against every [^n] in the block; trial labels checked against Landmark evidence/Sources). Clinical correctness checked from reviewer knowledge of the pivotal trials plus the label sections listed. Rest of chapter not re-reviewed (approved at prior hash). Label text read: DailyMed Section 1 read 2026-12-14 for: zongertinib (setid d3fabf12), sevabertinib (d7a11334), neladalkib (cbfdd79a), zidesamtinib (3760e421), pralsetinib incl. boxed warning (16edd46e), telisotuzumab vedotin (bc04f980), amivantamab IV (1466c070), lurbinectedin incl. Recent Major Changes (632bb50c), tarlatamab (1e7b6163). Extracts saved under review-sources/algo-specialist-r1/. Relevant here: RYBREVANT Section 1.",
+  "checks": [
+   "EP-016",
+   "EP-001",
+   "EP-012",
+   "fidelity-to-sequencing-table",
+   "label-status",
+   "trial-label-match",
+   "citation-adjacency",
+   "decision-changing-omissions"
+  ],
+  "preferences_revision": "2026-12-14.1",
+  "preferences_sha256": "ad427e7142994479a7b71690aeb295df1e053671c417507821075b7a1708ca63",
+  "findings": [
+   {
+    "id": "ALG-SP-egfr-1",
+    "severity": "minor",
+    "location": "Algorithm, exon 20 \"After platinum: amivantamab or sunvozertinib (accelerated)\"",
+    "issue": "The parenthetical reads as applying to both drugs. Current RYBREVANT Section 1.4 (single agent, exon 20 after platinum) carries no accelerated-approval statement; only sunvozertinib is accelerated. The chapter table row has the same ambiguity (outside this pass, flag for author).",
+    "source": "RYBREVANT IV USPI Section 1.4 (DailyMed setid 1466c070)",
+    "proposed_fix": "\"Amivantamab (labeled) or sunvozertinib (accelerated)\"; align table row wording."
+   }
+  ]
+ },
+ {
+  "role": "disease-specialist",
+  "chapter": "lung/nsclc/her2",
+  "content_hash": "ab006c79ea96584d021c41ce4bb2fc982b0e2136fc4a1f3ea19f8c497e36e0dc",
+  "status": "approved",
+  "scope": "Reviewed the fenced algorithm block(s) under Treatment selection and sequencing node by node against the chapter sequencing table and text (read in full), the 2026-12-14 EP-016 changelog line, and source-audit claim algo-1 (source_ids cross-checked against every [^n] in the block; trial labels checked against Landmark evidence/Sources). Clinical correctness checked from reviewer knowledge of the pivotal trials plus the label sections listed. Rest of chapter not re-reviewed (approved at prior hash). Label text read: DailyMed Section 1 read 2026-12-14 for: zongertinib (setid d3fabf12), sevabertinib (d7a11334), neladalkib (cbfdd79a), zidesamtinib (3760e421), pralsetinib incl. boxed warning (16edd46e), telisotuzumab vedotin (bc04f980), amivantamab IV (1466c070), lurbinectedin incl. Recent Major Changes (632bb50c), tarlatamab (1e7b6163). Extracts saved under review-sources/algo-specialist-r1/. Relevant here: zongertinib and sevabertinib Section 1 (first-line, nonsquamous, accelerated, no prior-therapy requirement: confirmed).",
+  "checks": [
+   "EP-016",
+   "EP-001",
+   "EP-012",
+   "fidelity-to-sequencing-table",
+   "label-status",
+   "trial-label-match",
+   "citation-adjacency",
+   "decision-changing-omissions"
+  ],
+  "preferences_revision": "2026-12-14.1",
+  "preferences_sha256": "ad427e7142994479a7b71690aeb295df1e053671c417507821075b7a1708ca63",
+  "findings": [
+   {
+    "id": "ALG-SP-her2-1",
+    "severity": "minor",
+    "location": "Algorithm, \"IHC 3+ without mutation\" node",
+    "issue": "Trial label names DESTINY-Lung01 only; the tumor-agnostic accelerated approval rests mainly on DESTINY-PanTumor02 (with DESTINY-Lung01 and CRC02). Acceptable as the lung-specific cohort the chapter cites.",
+    "source": "Chapter table HER2 IHC 3+ row[^1][^4]",
+    "proposed_fix": "Optional: add \"lung cohort\" to the label or the pan-tumor trial if listed in the chapter."
+   }
+  ]
+ },
+ {
+  "role": "disease-specialist",
+  "chapter": "lung/nsclc/kras",
+  "content_hash": "8e13c7c6b41fd201aced43c460388a237fa0168817574fa7e4b7f5a8e2420509",
+  "status": "approved",
+  "scope": "Reviewed the fenced algorithm block(s) under Treatment selection and sequencing node by node against the chapter sequencing table and text (read in full), the 2026-12-14 EP-016 changelog line, and source-audit claim algo-1 (source_ids cross-checked against every [^n] in the block; trial labels checked against Landmark evidence/Sources). Clinical correctness checked from reviewer knowledge of the pivotal trials plus the label sections listed. Rest of chapter not re-reviewed (approved at prior hash). No additional label retrieval needed for this chapter beyond reviewer verification of trial designs; see shared label reads: DailyMed Section 1 read 2026-12-14 for: zongertinib (setid d3fabf12), sevabertinib (d7a11334), neladalkib (cbfdd79a), zidesamtinib (3760e421), pralsetinib incl. boxed warning (16edd46e), telisotuzumab vedotin (bc04f980), amivantamab IV (1466c070), lurbinectedin incl. Recent Major Changes (632bb50c), tarlatamab (1e7b6163). Extracts saved under review-sources/algo-specialist-r1/.",
+  "checks": [
+   "EP-016",
+   "EP-001",
+   "EP-012",
+   "fidelity-to-sequencing-table",
+   "label-status",
+   "trial-label-match",
+   "citation-adjacency",
+   "decision-changing-omissions"
+  ],
+  "preferences_revision": "2026-12-14.1",
+  "preferences_sha256": "ad427e7142994479a7b71690aeb295df1e053671c417507821075b7a1708ca63",
+  "findings": []
+ },
+ {
+  "role": "disease-specialist",
+  "chapter": "lung/nsclc/met",
+  "content_hash": "e86095bb12fff6edc657eba9d172af1535f082604e562fe8a6f04b3f9083b60e",
+  "status": "changes-requested",
+  "scope": "Reviewed the fenced algorithm block(s) under Treatment selection and sequencing node by node against the chapter sequencing table and text (read in full), the 2026-12-14 EP-016 changelog line, and source-audit claim algo-1 (source_ids cross-checked against every [^n] in the block; trial labels checked against Landmark evidence/Sources). Clinical correctness checked from reviewer knowledge of the pivotal trials plus the label sections listed. Rest of chapter not re-reviewed (approved at prior hash). Label text read: DailyMed Section 1 read 2026-12-14 for: zongertinib (setid d3fabf12), sevabertinib (d7a11334), neladalkib (cbfdd79a), zidesamtinib (3760e421), pralsetinib incl. boxed warning (16edd46e), telisotuzumab vedotin (bc04f980), amivantamab IV (1466c070), lurbinectedin incl. Recent Major Changes (632bb50c), tarlatamab (1e7b6163). Extracts saved under review-sources/algo-specialist-r1/. Relevant here: EMRELIS Section 1.",
+  "checks": [
+   "EP-016",
+   "EP-001",
+   "EP-012",
+   "fidelity-to-sequencing-table",
+   "label-status",
+   "trial-label-match",
+   "citation-adjacency",
+   "decision-changing-omissions"
+  ],
+  "preferences_revision": "2026-12-14.1",
+  "preferences_sha256": "ad427e7142994479a7b71690aeb295df1e053671c417507821075b7a1708ca63",
+  "findings": [
+   {
+    "id": "ALG-SP-met-1",
+    "severity": "major",
+    "location": "Algorithm, final branch \"Nonsquamous c-Met overexpression, after prior therapy\"",
+    "issue": "The on-label population is HIGH c-Met overexpression (≥50% of tumor cells with strong 3+ staining by an FDA-approved test). The node drops \"high\" and the cut-off, which the chapter table keeps (\"high c-Met protein overexpression\"). A reader of the figure alone could treat intermediate (25 to 49%) overexpression as labeled; LUMINOSITY intermediate results did not support approval.",
+    "source": "EMRELIS USPI Section 1 (DailyMed setid bc04f980): \"high c-Met protein overexpression [≥50% of tumor cells with strong (3+) staining]\"; chapter table last row",
+    "proposed_fix": "Change to \"Nonsquamous, c-Met high (≥50% 3+), after prior therapy\"."
+   }
+  ]
+ },
+ {
+  "role": "disease-specialist",
+  "chapter": "lung/nsclc/metastatic-first-line",
+  "content_hash": "64f0c97051c3c15c4259593aab9b781b51f13a8c6230707e4371e98caf35c0a2",
+  "status": "approved",
+  "scope": "Reviewed the fenced algorithm block(s) under Treatment selection and sequencing node by node against the chapter sequencing table and text (read in full), the 2026-12-14 EP-016 changelog line, and source-audit claim algo-1 (source_ids cross-checked against every [^n] in the block; trial labels checked against Landmark evidence/Sources). Clinical correctness checked from reviewer knowledge of the pivotal trials plus the label sections listed. Rest of chapter not re-reviewed (approved at prior hash). No additional label retrieval needed for this chapter beyond reviewer verification of trial designs; see shared label reads: DailyMed Section 1 read 2026-12-14 for: zongertinib (setid d3fabf12), sevabertinib (d7a11334), neladalkib (cbfdd79a), zidesamtinib (3760e421), pralsetinib incl. boxed warning (16edd46e), telisotuzumab vedotin (bc04f980), amivantamab IV (1466c070), lurbinectedin incl. Recent Major Changes (632bb50c), tarlatamab (1e7b6163). Extracts saved under review-sources/algo-specialist-r1/.",
+  "checks": [
+   "EP-016",
+   "EP-001",
+   "EP-012",
+   "fidelity-to-sequencing-table",
+   "label-status",
+   "trial-label-match",
+   "citation-adjacency",
+   "decision-changing-omissions"
+  ],
+  "preferences_revision": "2026-12-14.1",
+  "preferences_sha256": "ad427e7142994479a7b71690aeb295df1e053671c417507821075b7a1708ca63",
+  "findings": [
+   {
+    "id": "ALG-SP-mfl-1",
+    "severity": "minor",
+    "location": "Algorithm, \"ECOG 2 or platinum-unsuitable\" node",
+    "issue": "Shows only atezolizumab (studied, not labeled); the table also lists labeled pembrolizumab monotherapy if TPS ≥1%.",
+    "source": "Chapter table ECOG 2 row[^1][^54]",
+    "proposed_fix": "Add \"pembrolizumab alone if TPS ≥1% (labeled)\"."
+   },
+   {
+    "id": "ALG-SP-mfl-2",
+    "severity": "minor",
+    "location": "Algorithm title",
+    "issue": "Title says \"without EGFR or ALK driver\" while the first decision routes all listed drivers out.",
+    "source": "Algorithm text",
+    "proposed_fix": "Retitle \"without an actionable driver\"."
+   }
+  ]
+ },
+ {
+  "role": "disease-specialist",
+  "chapter": "lung/nsclc/metastatic-subsequent-therapy",
+  "content_hash": "3be6e850c7b131bef12b3c54cb26c417bdbbb7ed5f5bc2bf557c1b14208e6a74",
+  "status": "approved",
+  "scope": "Reviewed the fenced algorithm block(s) under Treatment selection and sequencing node by node against the chapter sequencing table and text (read in full), the 2026-12-14 EP-016 changelog line, and source-audit claim algo-1 (source_ids cross-checked against every [^n] in the block; trial labels checked against Landmark evidence/Sources). Clinical correctness checked from reviewer knowledge of the pivotal trials plus the label sections listed. Rest of chapter not re-reviewed (approved at prior hash). No additional label retrieval needed for this chapter beyond reviewer verification of trial designs; see shared label reads: DailyMed Section 1 read 2026-12-14 for: zongertinib (setid d3fabf12), sevabertinib (d7a11334), neladalkib (cbfdd79a), zidesamtinib (3760e421), pralsetinib incl. boxed warning (16edd46e), telisotuzumab vedotin (bc04f980), amivantamab IV (1466c070), lurbinectedin incl. Recent Major Changes (632bb50c), tarlatamab (1e7b6163). Extracts saved under review-sources/algo-specialist-r1/.",
+  "checks": [
+   "EP-016",
+   "EP-001",
+   "EP-012",
+   "fidelity-to-sequencing-table",
+   "label-status",
+   "trial-label-match",
+   "citation-adjacency",
+   "decision-changing-omissions"
+  ],
+  "preferences_revision": "2026-12-14.1",
+  "preferences_sha256": "ad427e7142994479a7b71690aeb295df1e053671c417507821075b7a1708ca63",
+  "findings": []
+ },
+ {
+  "role": "disease-specialist",
+  "chapter": "lung/nsclc/nrg1",
+  "content_hash": "84ccbaf84e11ba7d766be10ba249e195193f310dd0a7bd90f556fda6064491a8",
+  "status": "approved",
+  "scope": "Reviewed the fenced algorithm block(s) under Treatment selection and sequencing node by node against the chapter sequencing table and text (read in full), the 2026-12-14 EP-016 changelog line, and source-audit claim algo-1 (source_ids cross-checked against every [^n] in the block; trial labels checked against Landmark evidence/Sources). Clinical correctness checked from reviewer knowledge of the pivotal trials plus the label sections listed. Rest of chapter not re-reviewed (approved at prior hash). No additional label retrieval needed for this chapter beyond reviewer verification of trial designs; see shared label reads: DailyMed Section 1 read 2026-12-14 for: zongertinib (setid d3fabf12), sevabertinib (d7a11334), neladalkib (cbfdd79a), zidesamtinib (3760e421), pralsetinib incl. boxed warning (16edd46e), telisotuzumab vedotin (bc04f980), amivantamab IV (1466c070), lurbinectedin incl. Recent Major Changes (632bb50c), tarlatamab (1e7b6163). Extracts saved under review-sources/algo-specialist-r1/.",
+  "checks": [
+   "EP-016",
+   "EP-001",
+   "EP-012",
+   "fidelity-to-sequencing-table",
+   "label-status",
+   "trial-label-match",
+   "citation-adjacency",
+   "decision-changing-omissions"
+  ],
+  "preferences_revision": "2026-12-14.1",
+  "preferences_sha256": "ad427e7142994479a7b71690aeb295df1e053671c417507821075b7a1708ca63",
+  "findings": []
+ },
+ {
+  "role": "disease-specialist",
+  "chapter": "lung/nsclc/ntrk",
+  "content_hash": "c3f14ac290e66f62830867593f8e59385237b610f1e9c2fc3da651c70c387ae5",
+  "status": "approved",
+  "scope": "Reviewed the fenced algorithm block(s) under Treatment selection and sequencing node by node against the chapter sequencing table and text (read in full), the 2026-12-14 EP-016 changelog line, and source-audit claim algo-1 (source_ids cross-checked against every [^n] in the block; trial labels checked against Landmark evidence/Sources). Clinical correctness checked from reviewer knowledge of the pivotal trials plus the label sections listed. Rest of chapter not re-reviewed (approved at prior hash). No additional label retrieval needed for this chapter beyond reviewer verification of trial designs; see shared label reads: DailyMed Section 1 read 2026-12-14 for: zongertinib (setid d3fabf12), sevabertinib (d7a11334), neladalkib (cbfdd79a), zidesamtinib (3760e421), pralsetinib incl. boxed warning (16edd46e), telisotuzumab vedotin (bc04f980), amivantamab IV (1466c070), lurbinectedin incl. Recent Major Changes (632bb50c), tarlatamab (1e7b6163). Extracts saved under review-sources/algo-specialist-r1/.",
+  "checks": [
+   "EP-016",
+   "EP-001",
+   "EP-012",
+   "fidelity-to-sequencing-table",
+   "label-status",
+   "trial-label-match",
+   "citation-adjacency",
+   "decision-changing-omissions"
+  ],
+  "preferences_revision": "2026-12-14.1",
+  "preferences_sha256": "ad427e7142994479a7b71690aeb295df1e053671c417507821075b7a1708ca63",
+  "findings": []
+ },
+ {
+  "role": "disease-specialist",
+  "chapter": "lung/nsclc/resectable-perioperative",
+  "content_hash": "2cad1ba9c4a33d0bb6b6b9112f851033b1f4ac83eb0cf952276e2c8bb2c54e5a",
+  "status": "approved",
+  "scope": "Reviewed the fenced algorithm block(s) under Treatment selection and sequencing node by node against the chapter sequencing table and text (read in full), the 2026-12-14 EP-016 changelog line, and source-audit claim algo-1 (source_ids cross-checked against every [^n] in the block; trial labels checked against Landmark evidence/Sources). Clinical correctness checked from reviewer knowledge of the pivotal trials plus the label sections listed. Rest of chapter not re-reviewed (approved at prior hash). No additional label retrieval needed for this chapter beyond reviewer verification of trial designs; see shared label reads: DailyMed Section 1 read 2026-12-14 for: zongertinib (setid d3fabf12), sevabertinib (d7a11334), neladalkib (cbfdd79a), zidesamtinib (3760e421), pralsetinib incl. boxed warning (16edd46e), telisotuzumab vedotin (bc04f980), amivantamab IV (1466c070), lurbinectedin incl. Recent Major Changes (632bb50c), tarlatamab (1e7b6163). Extracts saved under review-sources/algo-specialist-r1/.",
+  "checks": [
+   "EP-016",
+   "EP-001",
+   "EP-012",
+   "fidelity-to-sequencing-table",
+   "label-status",
+   "trial-label-match",
+   "citation-adjacency",
+   "decision-changing-omissions"
+  ],
+  "preferences_revision": "2026-12-14.1",
+  "preferences_sha256": "ad427e7142994479a7b71690aeb295df1e053671c417507821075b7a1708ca63",
+  "findings": [
+   {
+    "id": "ALG-SP-periop-1",
+    "severity": "minor",
+    "location": "Algorithm, \"Surgery first, pathologic II–IIIA\" PEARLS chain",
+    "issue": "Matches the table, but pembrolizumab adjuvant label also covers stage IB (T2a ≥4 cm, AJCC 7) and \"platinum-based\" (not cisplatin-only) chemotherapy.",
+    "source": "Chapter table surgery-first row (\"stage IB T2a ≥4 cm to IIIA, AJCC 7th\")[^5]",
+    "proposed_fix": "Optional: \"Platinum doublet -> Pembrolizumab up to 1 year (IB ≥4 cm–IIIA)\"."
+   }
+  ]
+ },
+ {
+  "role": "disease-specialist",
+  "chapter": "lung/nsclc/ret",
+  "content_hash": "bf3dd620b78e496292b4ea4f0fe4598d28c7c2a0599bbc02ffea23a8731c1f61",
+  "status": "approved",
+  "scope": "Reviewed the fenced algorithm block(s) under Treatment selection and sequencing node by node against the chapter sequencing table and text (read in full), the 2026-12-14 EP-016 changelog line, and source-audit claim algo-1 (source_ids cross-checked against every [^n] in the block; trial labels checked against Landmark evidence/Sources). Clinical correctness checked from reviewer knowledge of the pivotal trials plus the label sections listed. Rest of chapter not re-reviewed (approved at prior hash). Label text read: DailyMed Section 1 read 2026-12-14 for: zongertinib (setid d3fabf12), sevabertinib (d7a11334), neladalkib (cbfdd79a), zidesamtinib (3760e421), pralsetinib incl. boxed warning (16edd46e), telisotuzumab vedotin (bc04f980), amivantamab IV (1466c070), lurbinectedin incl. Recent Major Changes (632bb50c), tarlatamab (1e7b6163). Extracts saved under review-sources/algo-specialist-r1/. Relevant here: GAVRETO boxed warning and 1.1 metastatic indication (confirmed).",
+  "checks": [
+   "EP-016",
+   "EP-001",
+   "EP-012",
+   "fidelity-to-sequencing-table",
+   "label-status",
+   "trial-label-match",
+   "citation-adjacency",
+   "decision-changing-omissions"
+  ],
+  "preferences_revision": "2026-12-14.1",
+  "preferences_sha256": "ad427e7142994479a7b71690aeb295df1e053671c417507821075b7a1708ca63",
+  "findings": []
+ },
+ {
+  "role": "disease-specialist",
+  "chapter": "lung/nsclc/ros1",
+  "content_hash": "d560590928c02875afc3b9d724ec8df8c25ce714cc5589bd348e2c61a42529b6",
+  "status": "approved",
+  "scope": "Reviewed the fenced algorithm block(s) under Treatment selection and sequencing node by node against the chapter sequencing table and text (read in full), the 2026-12-14 EP-016 changelog line, and source-audit claim algo-1 (source_ids cross-checked against every [^n] in the block; trial labels checked against Landmark evidence/Sources). Clinical correctness checked from reviewer knowledge of the pivotal trials plus the label sections listed. Rest of chapter not re-reviewed (approved at prior hash). Label text read: DailyMed Section 1 read 2026-12-14 for: zongertinib (setid d3fabf12), sevabertinib (d7a11334), neladalkib (cbfdd79a), zidesamtinib (3760e421), pralsetinib incl. boxed warning (16edd46e), telisotuzumab vedotin (bc04f980), amivantamab IV (1466c070), lurbinectedin incl. Recent Major Changes (632bb50c), tarlatamab (1e7b6163). Extracts saved under review-sources/algo-specialist-r1/. Relevant here: JIDEYTRO Section 1 (prior ROS1 kinase inhibitor; confirmed).",
+  "checks": [
+   "EP-016",
+   "EP-001",
+   "EP-012",
+   "fidelity-to-sequencing-table",
+   "label-status",
+   "trial-label-match",
+   "citation-adjacency",
+   "decision-changing-omissions"
+  ],
+  "preferences_revision": "2026-12-14.1",
+  "preferences_sha256": "ad427e7142994479a7b71690aeb295df1e053671c417507821075b7a1708ca63",
+  "findings": []
+ },
+ {
+  "role": "disease-specialist",
+  "chapter": "lung/nsclc/unresectable-stage-iii",
+  "content_hash": "e22ceeb1b925ac95a4c9c2978907b7eaab5ad7a505b683d5ee898369042dd82f",
+  "status": "approved",
+  "scope": "Reviewed the fenced algorithm block(s) under Treatment selection and sequencing node by node against the chapter sequencing table and text (read in full), the 2026-12-14 EP-016 changelog line, and source-audit claim algo-1 (source_ids cross-checked against every [^n] in the block; trial labels checked against Landmark evidence/Sources). Clinical correctness checked from reviewer knowledge of the pivotal trials plus the label sections listed. Rest of chapter not re-reviewed (approved at prior hash). No additional label retrieval needed for this chapter beyond reviewer verification of trial designs; see shared label reads: DailyMed Section 1 read 2026-12-14 for: zongertinib (setid d3fabf12), sevabertinib (d7a11334), neladalkib (cbfdd79a), zidesamtinib (3760e421), pralsetinib incl. boxed warning (16edd46e), telisotuzumab vedotin (bc04f980), amivantamab IV (1466c070), lurbinectedin incl. Recent Major Changes (632bb50c), tarlatamab (1e7b6163). Extracts saved under review-sources/algo-specialist-r1/.",
+  "checks": [
+   "EP-016",
+   "EP-001",
+   "EP-012",
+   "fidelity-to-sequencing-table",
+   "label-status",
+   "trial-label-match",
+   "citation-adjacency",
+   "decision-changing-omissions"
+  ],
+  "preferences_revision": "2026-12-14.1",
+  "preferences_sha256": "ad427e7142994479a7b71690aeb295df1e053671c417507821075b7a1708ca63",
+  "findings": []
+ },
+ {
+  "role": "disease-specialist",
+  "chapter": "lung/reference/diagnosis-staging-testing",
+  "content_hash": "ee7081f0aa844a907dd63d2e452189539f12ac4d252c74fbe69a29c3e6908cd5",
+  "status": "approved",
+  "scope": "Reviewed the fenced algorithm block(s) under Treatment selection and sequencing node by node against the chapter sequencing table and text (read in full), the 2026-12-14 EP-016 changelog line, and source-audit claim algo-1 and algo-2 (source_ids cross-checked against every [^n] in the block; trial labels checked against Landmark evidence/Sources). Clinical correctness checked from reviewer knowledge of the pivotal trials plus the label sections listed. Rest of chapter not re-reviewed (approved at prior hash). Also compared sources [^60]–[^77] (evidence.md lines and source-audit entries) field by field with the setting-chapter originals named in each entry: all 18 match (only added field is copied_from). No additional label retrieval needed for this chapter beyond reviewer verification of trial designs; see shared label reads: DailyMed Section 1 read 2026-12-14 for: zongertinib (setid d3fabf12), sevabertinib (d7a11334), neladalkib (cbfdd79a), zidesamtinib (3760e421), pralsetinib incl. boxed warning (16edd46e), telisotuzumab vedotin (bc04f980), amivantamab IV (1466c070), lurbinectedin incl. Recent Major Changes (632bb50c), tarlatamab (1e7b6163). Extracts saved under review-sources/algo-specialist-r1/.",
+  "checks": [
+   "EP-016",
+   "EP-001",
+   "EP-012",
+   "fidelity-to-sequencing-table",
+   "label-status",
+   "trial-label-match",
+   "citation-adjacency",
+   "decision-changing-omissions"
+  ],
+  "preferences_revision": "2026-12-14.1",
+  "preferences_sha256": "ad427e7142994479a7b71690aeb295df1e053671c417507821075b7a1708ca63",
+  "findings": [
+   {
+    "id": "ALG-SP-dxref-1",
+    "severity": "minor",
+    "location": "Master algorithm, ES-SCLC node",
+    "issue": "Drops that atezolizumab is labeled/studied with carboplatin only (IMpower133); durvalumab with either platinum.",
+    "source": "extensive-stage chapter table \"Cisplatin preferred\" row",
+    "proposed_fix": "\"Carboplatin–etoposide + atezolizumab, or platinum–etoposide + durvalumab\"."
+   },
+   {
+    "id": "ALG-SP-dxref-2",
+    "severity": "minor",
+    "location": "Master algorithm, surgery-first adjuvant node",
+    "issue": "Atezolizumab label requires stage II–IIIA as well as PD-L1 ≥1%; stage qualifier lost.",
+    "source": "resectable-perioperative chapter surgery-first row; source [^68]",
+    "proposed_fix": "\"Atezolizumab (II–IIIA, PD-L1 ≥1%)\"."
+   },
+   {
+    "id": "ALG-SP-dxref-3",
+    "severity": "minor",
+    "location": "Master algorithm, stage I node",
+    "issue": "Segmentectomy criterion drops consolidation-to-tumor ratio >0.5 (JCOG0802) and the ground-glass-dominant JCOG1211 route; pointer to early-stage chapter mitigates.",
+    "source": "early-localized chapter table rows 1–2; source [^64]",
+    "proposed_fix": "\"segmentectomy if peripheral ≤2 cm (CTR >0.5)\"."
+   },
+   {
+    "id": "ALG-SP-dxref-4",
+    "severity": "minor",
+    "location": "Changelog",
+    "issue": "New EP-016 line appended at the bottom while the log otherwise runs newest-first.",
+    "source": "evidence.md ## Changelog",
+    "proposed_fix": "Move the line to the top."
+   }
+  ]
+ },
+ {
+  "role": "disease-specialist",
+  "chapter": "lung/sclc/extensive-stage",
+  "content_hash": "ab625c4103b5234d10020f851cefc2bfbb10a62295be9566bb7b60e015c361a7",
+  "status": "approved",
+  "scope": "Reviewed the fenced algorithm block(s) under Treatment selection and sequencing node by node against the chapter sequencing table and text (read in full), the 2026-12-14 EP-016 changelog line, and source-audit claim algo-1 (source_ids cross-checked against every [^n] in the block; trial labels checked against Landmark evidence/Sources). Clinical correctness checked from reviewer knowledge of the pivotal trials plus the label sections listed. Rest of chapter not re-reviewed (approved at prior hash). No additional label retrieval needed for this chapter beyond reviewer verification of trial designs; see shared label reads: DailyMed Section 1 read 2026-12-14 for: zongertinib (setid d3fabf12), sevabertinib (d7a11334), neladalkib (cbfdd79a), zidesamtinib (3760e421), pralsetinib incl. boxed warning (16edd46e), telisotuzumab vedotin (bc04f980), amivantamab IV (1466c070), lurbinectedin incl. Recent Major Changes (632bb50c), tarlatamab (1e7b6163). Extracts saved under review-sources/algo-specialist-r1/.",
+  "checks": [
+   "EP-016",
+   "EP-001",
+   "EP-012",
+   "fidelity-to-sequencing-table",
+   "label-status",
+   "trial-label-match",
+   "citation-adjacency",
+   "decision-changing-omissions"
+  ],
+  "preferences_revision": "2026-12-14.1",
+  "preferences_sha256": "ad427e7142994479a7b71690aeb295df1e053671c417507821075b7a1708ca63",
+  "findings": []
+ },
+ {
+  "role": "disease-specialist",
+  "chapter": "lung/sclc/limited-stage",
+  "content_hash": "ba4647a9b032cb2ae1c47dafade0c8244363e8c4d76faa5fd771ce2dbc7e6431",
+  "status": "approved",
+  "scope": "Reviewed the fenced algorithm block(s) under Treatment selection and sequencing node by node against the chapter sequencing table and text (read in full), the 2026-12-14 EP-016 changelog line, and source-audit claim algo-1 (source_ids cross-checked against every [^n] in the block; trial labels checked against Landmark evidence/Sources). Clinical correctness checked from reviewer knowledge of the pivotal trials plus the label sections listed. Rest of chapter not re-reviewed (approved at prior hash). No additional label retrieval needed for this chapter beyond reviewer verification of trial designs; see shared label reads: DailyMed Section 1 read 2026-12-14 for: zongertinib (setid d3fabf12), sevabertinib (d7a11334), neladalkib (cbfdd79a), zidesamtinib (3760e421), pralsetinib incl. boxed warning (16edd46e), telisotuzumab vedotin (bc04f980), amivantamab IV (1466c070), lurbinectedin incl. Recent Major Changes (632bb50c), tarlatamab (1e7b6163). Extracts saved under review-sources/algo-specialist-r1/.",
+  "checks": [
+   "EP-016",
+   "EP-001",
+   "EP-012",
+   "fidelity-to-sequencing-table",
+   "label-status",
+   "trial-label-match",
+   "citation-adjacency",
+   "decision-changing-omissions"
+  ],
+  "preferences_revision": "2026-12-14.1",
+  "preferences_sha256": "ad427e7142994479a7b71690aeb295df1e053671c417507821075b7a1708ca63",
+  "findings": []
+ },
+ {
+  "role": "disease-specialist",
+  "chapter": "lung/sclc/relapsed-refractory",
+  "content_hash": "9bf627cb619ff3801216178399816e0ac62024f6358d9b4d81c1726f1ba27fe3",
+  "status": "approved",
+  "scope": "Reviewed the fenced algorithm block(s) under Treatment selection and sequencing node by node against the chapter sequencing table and text (read in full), the 2026-12-14 EP-016 changelog line, and source-audit claim algo-1 (source_ids cross-checked against every [^n] in the block; trial labels checked against Landmark evidence/Sources). Clinical correctness checked from reviewer knowledge of the pivotal trials plus the label sections listed. Rest of chapter not re-reviewed (approved at prior hash). Label text read: DailyMed Section 1 read 2026-12-14 for: zongertinib (setid d3fabf12), sevabertinib (d7a11334), neladalkib (cbfdd79a), zidesamtinib (3760e421), pralsetinib incl. boxed warning (16edd46e), telisotuzumab vedotin (bc04f980), amivantamab IV (1466c070), lurbinectedin incl. Recent Major Changes (632bb50c), tarlatamab (1e7b6163). Extracts saved under review-sources/algo-specialist-r1/. Relevant here: ZEPZELCA Recent Major Changes (monotherapy indication removed 09/2026) and IMDELLTRA Section 1 (confirmed).",
+  "checks": [
+   "EP-016",
+   "EP-001",
+   "EP-012",
+   "fidelity-to-sequencing-table",
+   "label-status",
+   "trial-label-match",
+   "citation-adjacency",
+   "decision-changing-omissions"
+  ],
+  "preferences_revision": "2026-12-14.1",
+  "preferences_sha256": "ad427e7142994479a7b71690aeb295df1e053671c417507821075b7a1708ca63",
+  "findings": [
+   {
+    "id": "ALG-SP-rr-1",
+    "severity": "minor",
+    "location": "Algorithm",
+    "issue": "Omits the table row \"Third line and beyond after topotecan or rechallenge: tarlatamab if not yet given\" (label not line-limited).",
+    "source": "Chapter table last row; IMDELLTRA Section 1",
+    "proposed_fix": "Add branch under \"Not a candidate\"/after chemotherapy: \"Tarlatamab if not yet given and now a candidate\"."
+   }
+  ]
+ }
+]

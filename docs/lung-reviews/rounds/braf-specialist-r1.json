@@ -1,0 +1,31 @@
+{
+  "chapter": "lung/nsclc/braf",
+  "round": 1,
+  "role": "disease-specialist",
+  "reviewer_id": "af984d4250fb76662",
+  "reviewed_at": "2026-12-13T21:20:00-05:00",
+  "content_hash": "5dd4d1c412a7e5eaccfaa84e74229212a70b257a289c67cf8056e71d734241d6",
+  "status": "changes-requested",
+  "open_major": [
+    "braf-ds-01-binimetinib-perm-dc",
+    "braf-ds-02-lvef-thresholds",
+    "braf-ds-03-v600e-after-chemo-io-start"
+  ],
+  "minor": [
+    "braf-ds-04-pharos-pretreated-orr",
+    "braf-ds-05-qtc-recurrence",
+    "braf-ds-06-visual-term",
+    "braf-ds-07-dotphrase-discontinuation",
+    "braf-ds-08-front-braf-most",
+    "braf-ds-09-warfarin-encorafenib",
+    "braf-ds-10-ctdna-population",
+    "braf-ds-11-cns-indirect",
+    "braf-ds-12-subsequent-braf-mek"
+  ],
+  "unverified_by_reviewer": [
+    "cohort B grade 3-4 AEs 49% / discontinuation 12% (full text not retrieved)",
+    "IMMUNOTARGET 17/18 V600E split"
+  ],
+  "preferences_revision": "2026-12-13.1",
+  "preferences_sha256": "d35e3f021225b9e4c92eb49e3b6bb616de53e3855047b3f8a5d08efe983f2022"
+}

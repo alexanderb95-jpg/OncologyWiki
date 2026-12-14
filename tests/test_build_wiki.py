@@ -318,3 +318,47 @@ Status: current
         self.assertIn('href="#ref-1"', page)
         self.assertIn('id="ref-1"', page)
         self.assertIn('<sup class="cite">', page)
+
+    ALGORITHM_CHAPTER = (
+        "## Treatment selection and sequencing\n\n"
+        "```algorithm\n"
+        "title: Unresectable stage III\n"
+        "Concurrent chemoradiation\n"
+        "  ? EGFR or ALK driver?\n"
+        "    - No driver\n"
+        "      Durvalumab 12 months {PACIFIC}[^1]\n"
+        "    - EGFR ex19del/L858R\n"
+        "      Osimertinib -> Until progression {LAURA}[^2]\n"
+        "```\n\n"
+        "## Landmark evidence\n\nPACIFIC and LAURA tables.\n\n"
+        "## Sources\n\n1. PACIFIC source.\n2. LAURA source.\n"
+    )
+
+    def test_algorithm_renders_tree_with_trial_labels_and_citations(self) -> None:
+        page = wiki.md_block_to_html(self.ALGORITHM_CHAPTER)
+        self.assertIn('<figure class="algorithm"', page)
+        self.assertIn('class="algo-node algo-decision"', page)
+        self.assertIn('<span class="algo-when">No driver</span>', page)
+        self.assertIn('<a href="#landmark-evidence">PACIFIC</a>', page)
+        self.assertIn('href="#ref-2"', page)
+        self.assertEqual(page.count('class="algo-node algo-action"'), 4)
+        self.assertNotIn("```", page)
+
+    def test_algorithm_rejects_trial_missing_from_landmark_evidence(self) -> None:
+        text = self.ALGORITHM_CHAPTER.replace("{LAURA}", "{ADAURA}")
+        with self.assertRaisesRegex(ValueError, "ADAURA"):
+            wiki.md_block_to_html(text)
+        # A trial name inside a longer one (LAURA in FLAURA) is not a match.
+        text = self.ALGORITHM_CHAPTER.replace("PACIFIC and LAURA tables", "PACIFIC and FLAURA tables").replace("2. LAURA source", "2. FLAURA source")
+        with self.assertRaisesRegex(ValueError, "LAURA"):
+            wiki.md_block_to_html(text)
+        # Case, spacing and hyphens are ignored.
+        wiki.md_block_to_html(self.ALGORITHM_CHAPTER.replace("{PACIFIC}", "{pacific}").replace("PACIFIC and", "PACI-FIC and"))
+
+    def test_algorithm_rejects_unknown_citation_and_bad_indent(self) -> None:
+        with self.assertRaisesRegex(ValueError, r"\[\^7\]"):
+            wiki.md_block_to_html(self.ALGORITHM_CHAPTER.replace("[^2]", "[^7]"))
+        with self.assertRaisesRegex(ValueError, "indent"):
+            wiki.md_block_to_html(self.ALGORITHM_CHAPTER.replace("  ? EGFR", "   ? EGFR"))
+        with self.assertRaisesRegex(ValueError, "Unclosed"):
+            wiki.md_block_to_html("```algorithm\ntitle: x\nA\n")

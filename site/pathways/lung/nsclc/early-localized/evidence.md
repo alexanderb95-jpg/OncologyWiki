@@ -58,6 +58,35 @@ Status: Approved 2026-12-14 by separate AI disease-specialist and journal-editor
 
 ## Treatment selection and sequencing
 
+```algorithm
+title: Early-stage node-negative NSCLC
+? Operability and tumor
+  - Operable, peripheral, 2 cm or less, CTR above 0.5
+    Segmentectomy or sublobar resection {JCOG0802}{CALGB 140503}[^18][^20]
+  - Operable, ground-glass-dominant, up to 3 cm
+    Segmentectomy (single arm) {JCOG1211}[^21]
+  - Operable, over 2 cm, not ground-glass-dominant
+    Lobectomy + systematic nodal evaluation[^18][^21]
+  - Operable cN0, 4 cm or more
+    Discuss neoadjuvant chemo-IO; see perioperative chapter[^6][^65][^66]
+  - Inoperable or declines surgery
+    SBRT {RTOG 0236}{CHISEL}[^24][^25][^28]
+      Surveillance; no adjuvant standard after SBRT[^27][^64]
+  - Operable, asks for SBRT
+    Surgery remains default; SBRT after discussion or in trial {STARS/ROSEL}[^22][^23][^28]
+? After resection: pathologic stage and driver
+  - Stage IA, any driver
+    Observation {LACE}[^1][^40]
+  - AJCC 8 IB or IIA, EGFR ex19del or L858R
+    Osimertinib 3 years, ± prior chemo {ADAURA}[^2][^30]
+  - 4 cm or more, N0, ALK positive
+    Alectinib 2 years {ALINA}[^3][^33]
+  - 4 cm or more, N0, no EGFR or ALK
+    Consider cisplatin chemo (off label; benefit uncertain)[^40][^43] -> Pembrolizumab up to 12 months {PEARLS}[^6]
+  - IB over 3 to under 4 cm, no driver
+    Observation; chemo only after discussion {LACE}[^40][^42][^43]
+```
+
 | Branch point | Options | Evidence and boundary |
 |---|---|---|
 | Operable, peripheral, 2 cm or less, consolidation-to-tumor ratio above 0.5 | Segmentectomy is an alternative to lobectomy (JCOG0802); sublobar resection including wedge after intraoperative N0 confirmation (CALGB 140503) [^18][^20] | JCOG0802 segmentectomy vs lobectomy: 5-year OS 94.3% vs 91.1%, HR 0.663 (0.474 to 0.927); local relapse 10.5% vs 5.4%. CALGB 140503 sublobar vs lobar: DFS HR 1.01 (90% CI 0.83 to 1.24); 59.1% of sublobar procedures were wedges. Both enrolled 2 cm or less only [^18][^20] |
@@ -256,3 +285,4 @@ See paired [clinic phrase](dotphrase.md).
 - 2026-12-14 (Claude author revision after specialist finding EL-SPEC-08 at hash 7ef7fb25, rechecked against the PDQ T2a definition and the Keytruda, Opdivo, Imfinzi and Alecensa section 1 wording): a tumor of exactly 4.0 cm is T2a (stage IB) but meets every "≥4 cm" label; scope, edition-trap bullet, staging table (IB split at 4.0 cm), preoperative row, resected-IB row and the clinic phrase corrected. Publication still held.
 - 2026-12-14 (Claude author revision after disease-specialist review at hash b3cbe28c, findings EL-SPEC-01 to 06, each rechecked against source): added the scope boundary in TN terms and the preoperative chemoimmunotherapy decision point for operable T2b N0 with label wording (nivolumab, pembrolizumab, durvalumab), routed to resectable-perioperative; added the AJCC 7 to 8 descriptor trap (main bronchus, whole-lung atelectasis) with the T3 N0 stage-group gap; added PEARLS final-analysis abstract record, time-triggered OS and chemotherapy-subgroup hazard ratios; qualified the CALGB 9633 4 cm signal and I-SABR; added alectinib male contraception. Publication still held.
 - 2026-12-14 (Claude author draft): New chapter for node-negative stage I to IIA NSCLC built from current DailyMed labels, FDA notices and lists, primary publications (abstracts and open full texts) and ClinicalTrials.gov API v2 records. AJCC 7 to 8/9 staging crosswalk applied to each adjuvant label. NCCN excluded on license grounds. Author source check only; publication held pending independent disease-specialist and journal-editor review.
+- 2026-12-14: Added the treatment-algorithm figure (EP-016), restating the sequencing table; no clinical content changed. Revised after independent specialist and editor review to restore qualifiers (cisplatin step marked consider, benefit uncertain). Independent review pending.

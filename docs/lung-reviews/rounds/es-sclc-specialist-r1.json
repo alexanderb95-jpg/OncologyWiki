@@ -1,0 +1,24 @@
+{
+  "chapter": "lung/sclc/extensive-stage",
+  "round": 1,
+  "role": "disease-specialist",
+  "reviewer_id": "a87d999b19b33a8e3",
+  "reviewed_at": "2026-12-14T00:20:00-05:00",
+  "content_hash": "801432838f810c7e601272d2b552ee1174b1a4df71b9d9f8f8a33e1fa0a662ce",
+  "status": "changes-requested",
+  "open_major": [
+    "ES-SPEC-01 IMpower133 PD-L1 subgroup misstated",
+    "ES-SPEC-02 IMpower133 brain-metastasis eligibility misstated (treated only)"
+  ],
+  "minor": [
+    "ES-SPEC-03",
+    "ES-SPEC-04",
+    "ES-SPEC-05",
+    "ES-SPEC-06",
+    "ES-SPEC-07",
+    "ES-SPEC-08",
+    "ES-SPEC-09"
+  ],
+  "preferences_revision": "2026-12-13.1",
+  "preferences_sha256": "d35e3f021225b9e4c92eb49e3b6bb616de53e3855047b3f8a5d08efe983f2022"
+}

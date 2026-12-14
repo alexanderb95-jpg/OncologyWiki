@@ -9,7 +9,7 @@
  "author_role": "clinical AUTHOR only (Claude subagent; no separate agent id exposed)",
  "preferences_revision": "2026-12-13.1",
  "preferences_sha256": "d35e3f021225b9e4c92eb49e3b6bb616de53e3855047b3f8a5d08efe983f2022",
- "review_scope": "New author draft for advanced EGFR-mutant NSCLC built from current DailyMed labels, FDA notices and the withdrawn accelerated approval list, primary publications (abstracts or open full text as stated per source), sponsor release, trade press for zipalertinib status and current registries. Every number rechecked against saved source text before audit build. Revised after independent disease-specialist REQUEST CHANGES at 4b66055d (specialist then approved e5562921) and journal-editor REQUEST CHANGES at e5562921; each item verified against source before applying. | 2026-12-14 status-only pass (claude-author-lung-status-pass-20261214): header Status line replaced after independent approval; Changelog line added; no clinical content changed; review dates unchanged. | 2026-12-14 status correction pass (claude-author-lung-status-pass-20261214, second pass): Status line reworded to name separate AI review agents, the latest approval date and the open-finding state; review-status limitations items updated to the approved state, source-access items kept; first-pass Changelog bullet revised in place; no clinical content changed. | 2026-12-14 third pass (claude-author-lung-status-pass-20261214, after round-2 reviews): publication_status set to approved-ai-review with publication_status_note; no clinical content changed.",
+ "review_scope": "New author draft for advanced EGFR-mutant NSCLC built from current DailyMed labels, FDA notices and the withdrawn accelerated approval list, primary publications (abstracts or open full text as stated per source), sponsor release, trade press for zipalertinib status and current registries. Every number rechecked against saved source text before audit build. Revised after independent disease-specialist REQUEST CHANGES at 4b66055d (specialist then approved e5562921) and journal-editor REQUEST CHANGES at e5562921; each item verified against source before applying. | 2026-12-14 status-only pass (claude-author-lung-status-pass-20261214): header Status line replaced after independent approval; Changelog line added; no clinical content changed; review dates unchanged. | 2026-12-14 status correction pass (claude-author-lung-status-pass-20261214, second pass): Status line reworded to name separate AI review agents, the latest approval date and the open-finding state; review-status limitations items updated to the approved state, source-access items kept; first-pass Changelog bullet revised in place; no clinical content changed. | 2026-12-14 third pass (claude-author-lung-status-pass-20261214, after round-2 reviews): publication_status set to approved-ai-review with publication_status_note; no clinical content changed. | 2026-12-14 algorithm pass (EP-016): added a treatment-algorithm figure as the first item under Treatment selection and sequencing, restating the existing sequencing table and chapter text with the same citations; each node was checked against its table row, chapter text and cited source entries; no table row, source, number or label status changed; independent review pending. 2026-12-14 algorithm qualifier revision after independent specialist and editor review (CNS wording clarified; accelerated approval attached to sunvozertinib only).",
  "review_response": [
   {
    "finding": "ed-01 (major) comparators in dotphrase",
@@ -2427,6 +2427,39 @@
     "s7"
    ],
    "location": "Mirrors evidence.md; sources as cited",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "algo-1",
+   "file": "evidence.md",
+   "section": "Treatment selection and sequencing",
+   "source_line": 56,
+   "text": "Advanced EGFR-mutant NSCLC: first line through resistance. Algorithm nodes: Adjuvant or post-CRT osimertinib: see stage chapters; Osimertinib (FDA-labeled) (FLAURA); Amivantamab-carboplatin-pemetrexed (labeled) or platinum-pemetrexed (MARIPOSA-2); After TKI and platinum: datopotamab deruxtecan (accelerated) (TROPION-Lung05); Clinical trial; savolitinib-osimertinib investigational (SAVANNAH); Platinum-etoposide or taxane; Checkpoint inhibitor: not recommended outside trials (KEYNOTE-789, CheckMate 722); Osimertinib + platinum-pemetrexed, nonsquamous only (labeled) (FLAURA2); Progression: no randomized data (evidence boundary); Amivantamab + lazertinib (labeled) (MARIPOSA); Progression: platinum-pemetrexed; amivantamab-chemo untested here; Afatinib (labeled) or osimertinib (off label) (KCSG-LU15-09, UNICORN); Amivantamab + carboplatin-pemetrexed (labeled) (PAPILLON); After platinum: amivantamab or sunvozertinib (accelerated) (CHRYSALIS, WU-KONG1B); Osimertinib (labeled) (AURA3). Revised 2026-12-14 after independent review: CNS wording clarified; accelerated approval attached to sunvozertinib only.",
+   "source_ids": [
+    "s1",
+    "s2",
+    "s3",
+    "s5",
+    "s6",
+    "s7",
+    "s8",
+    "s23",
+    "s26",
+    "s29",
+    "s32",
+    "s33",
+    "s35",
+    "s36",
+    "s37",
+    "s42",
+    "s47",
+    "s48",
+    "s51",
+    "s52",
+    "s56",
+    "s57"
+   ],
+   "location": "Algorithm restates sequencing table rows; see cited source locations",
    "verification": "author-source-checked-review-pending"
   }
  ],

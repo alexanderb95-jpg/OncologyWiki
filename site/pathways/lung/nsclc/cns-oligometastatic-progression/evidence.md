@@ -4,7 +4,7 @@ Last reviewed: 2026-12-14
 Next review: 2027-03-14
 Owner: Alex
 Purpose: Specialist decision support for metastatic NSCLC when CNS disease or a limited metastatic burden changes management: systemic central nervous system (CNS) activity versus upfront stereotactic radiosurgery (SRS) or whole-brain radiotherapy (WBRT), hippocampal-avoidance WBRT (HA-WBRT) with memantine, steroids, leptomeningeal disease, local consolidative therapy for oligometastatic disease, local therapy for oligoprogression, and radiation necrosis
-Status: Approved 2026-12-14 by separate AI disease-specialist and journal-editor review agents (not human specialist sign-off); no findings remain open. NCCN reconciliation is pending licensed human review. Source-access limits are stated in Guideline references and in each Sources entry.
+Status: Approved 2026-12-14 by separate AI disease-specialist and journal-editor review agents (not human specialist sign-off); remaining minor findings are listed in the chapter review record. NCCN reconciliation is pending licensed human review. Source-access limits are stated in Guideline references and in each Sources entry.
 
 ## Disease-state definition
 
@@ -42,6 +42,38 @@ Status: Approved 2026-12-14 by separate AI disease-specialist and journal-editor
 - PD-L1 and tumor genotype matter here only through the systemic backbone: in the single-arm Yale trial, pembrolizumab produced brain metastasis responses only in the PD-L1 1% or higher cohort (11 of 37) and none in the PD-L1 below 1% or unevaluable cohort. [^31] Driver testing and resistance testing route to the driver chapters.
 
 ## Treatment selection and sequencing
+
+```algorithm
+title: Brain metastases, oligometastatic and oligoprogressive NSCLC
+? Brain metastases
+  - Symptomatic, any genotype
+    Upfront local therapy; neurosurgery if mass effect or over 4 cm[^4][^5]
+  - Asymptomatic, CNS-active systemic option
+    Multidisciplinary decision on deferring local therapy; randomized data EGFR only {STARLET}[^4][^5][^33]
+  - 1 to 4, asymptomatic, no systemic option
+    SRS alone; for 1 to 3, not SRS + WBRT {N0574}[^4][^24]
+  - 5 to 10 (up to 20 in one trial)
+    SRS (conditional) {JLGK0901}{Aizer}[^6][^26][^54]
+  - WBRT needed, survival 4 months or more
+    HA-WBRT + memantine {CC001}[^4][^21]
+  - Not SRS or surgery candidate (best supported at 60+, exploratory)
+    Supportive care with dexamethasone {QUARTZ}[^27]
+  - Resected metastasis
+    Cavity SRS {N107C}[^28][^29]
+  - Leptomeningeal, KPS 60 or more
+    Proton craniospinal RT where available {pCSI}[^35]
+? Extracranial limited disease
+  - Synchronous, EGFR-mutant, no brain metastases
+    TKI ± RT to all sites; trial used first-generation TKI, primary comparison not significant, Expression of Concern {SINDAS}[^12][^56]
+  - 3 or fewer residual sites after IO induction
+    Adding LCT did not improve PFS or OS {NRG-LU002}[^14]
+  - Residual after chemo or TKI, pre-IO
+    LCT may be discussed {Gomez}{Iyengar}[^8][^13]
+  - Oligoprogression (5 or fewer lesions), driver-negative, mostly post-IO
+    SBRT to progressing sites + continue SOC {CURB}[^16]
+  - Oligoprogression on a TKI
+    Local therapy, continue same TKI (retrospective)[^18]
+```
 
 | Branch point | Option supported by retrieved evidence | Evidence level and comparator | Evidence boundary |
 |---|---|---|---|
@@ -269,3 +301,4 @@ See paired [clinic phrase](dotphrase.md).
 - 2026-12-14: Author revision after independent specialist review (requested changes at hash 3546ee36; 5 major, 8 minor). Each item rechecked against saved or freshly retrieved sources: CURB OS statement (manuscript Results, supplementary figure S3 not viewed) and salvage SBRT; Aizer JAMA 2026 added (abstract; registry NSCLC 87 of 196, sponsor Brigham and Women's, 42% 6-month completion); SINDAS protocol-specified 6-month PFS not significant, Expression of Concern and Correction added; QUARTZ margin, age interaction and KPS distribution; NRG-LU002 relabelled as residual disease after IO-based induction with upfront-at-diagnosis evidence gap; CURB AE denominators; Goldberg brain DOR; Levin schedule; N0574 and CC001 endpoint definitions; Gomez and Iyengar site limits; Arbour single-agent scope; pCSI registry eligibility; Vecht qualifier in phrase. Also removed unverified 'single institution/center' for the pCSI trial. Ledger entries logged.
 - 2026-12-14: Author revision after independent journal-editor review (requested changes at hash 003dd0c5; 2 major, 11 minor) plus the specialist's open QUARTZ minor. Rechecked against saved sources: SINDAS 6-month PFS arm order corrected to 99.1% with RT plus TKI vs 95.2% with TKI alone, OS led with full-text 17.6 months (abstract 17.4) in every carrier; Epic phrase gains QUARTZ and pCSI counseling (PMC5082599, PMID 40906462); SRS, WBRT and HA-WBRT defined in Purpose and abbreviation list extended; ASTRO/ESTRO 5-site definition moved into the oligometastatic definitions; NRG-LU002 wording changed to 'not confirmed' with population; Arbour comparator named; TRIC framed as a retrospective mixed-histology association needing multidisciplinary review; STARLET radionecrosis attributed to the SRS arm; bevacizumab qualifier in phrase; brain/LMD landmark table now states primary-endpoint alpha and median follow-up where reported; QUARTZ takeaway limited to the significant age interaction (KPS P=0.096 not significant). Ten ledger entries logged (INC-812 to INC-821).
 - 2026-12-14: Status line replaced in two passes after independent approval; the corrected line names separate AI review agents (not human sign-off), the approval date and the open-finding state, and points to where source-access limits are stated; JLGK0901 landmark row: the OS non-inferiority margin (upper 95% CI of HR 1.30) was confirmed in the PubMed abstract Methods (PMID 24621620) and kept; its source-audit location was re-sourced to that sentence; leftover "draft" status wording changed to "chapter" (lines 16, 200); review-status items in the source-audit limitations updated to the approved state. No clinical sentence changed.
+- 2026-12-14: Added the treatment-algorithm figure (EP-016), restating the sequencing table; no clinical content changed. Revised after independent specialist and editor review to restore qualifiers (STARLET limited to EGFR; N0574 limited to 1 to 3; QUARTZ age cut-off marked exploratory; SINDAS boundaries and Expression of Concern added; CURB lesion limit added). Independent review pending.

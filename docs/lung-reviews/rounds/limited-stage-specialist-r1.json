@@ -1,0 +1,24 @@
+{
+  "chapter": "lung/sclc/limited-stage",
+  "round": 1,
+  "role": "disease-specialist",
+  "reviewer_id": "ab5a4b7369130b789",
+  "reviewed_at": "2026-12-13T21:05:00-05:00",
+  "content_hash": "af6671d7cdcde3d55a03f9c8d3e704422a54d528042da3720770c3e6e228e9f4",
+  "status": "approved",
+  "note": "Approved with 10 minor findings; integrating them changes the hash, so final-hash re-review is required.",
+  "preferences_revision": "2026-12-13.1",
+  "preferences_sha256": "d35e3f021225b9e4c92eb49e3b6bb616de53e3855047b3f8a5d08efe983f2022",
+  "finding_ids": [
+    "lssclc-spec-01-pneumonitis-defs",
+    "lssclc-spec-02-pfs-ci-attribution",
+    "lssclc-spec-03-protocol-amendment",
+    "lssclc-spec-04-brain-imaging-eligibility",
+    "lssclc-spec-05-astro-pci-qualifier",
+    "lssclc-spec-06-maverick-endpoint",
+    "lssclc-spec-07-calgb-eligibility",
+    "lssclc-spec-08-dellphi306-inference",
+    "lssclc-spec-09-fatal-ar-comparator",
+    "lssclc-spec-10-omissions"
+  ]
+}

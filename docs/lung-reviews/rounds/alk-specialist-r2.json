@@ -1,0 +1,18 @@
+{
+  "chapter": "lung/nsclc/alk",
+  "round": 2,
+  "role": "disease-specialist",
+  "reviewer_id": "a6fb279889f4743e6",
+  "content_hash": "7ffc67afa34a452a6b2ac2396bd1af153f66e32d17968f8ecd3cdc4ece4a8992",
+  "status": "approved",
+  "reviewed_at": "2026-12-14T01:20:00-05:00",
+  "residual_minor": [
+    "alk-spec-06 lines 62-63 order wording",
+    "alk-spec-08 line 140 takeaway qualifier",
+    "alk-spec-14 dotphrase inducer scope"
+  ],
+  "dismissed": [
+    "alk-spec-05 reviewer error INC-559"
+  ],
+  "human_action": "alk-spec-12 erratum PMID 30614467"
+}

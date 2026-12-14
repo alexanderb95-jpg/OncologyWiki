@@ -4,7 +4,7 @@ Last reviewed: 2026-12-14
 Next review: 2027-03-14
 Owner: Alex
 Purpose: Specialist decision support for testing, first-line choice, sequencing after osimertinib, prescribing and monitoring in advanced EGFR-mutant NSCLC
-Status: Approved 2026-12-14 by separate AI disease-specialist and journal-editor review agents (not human specialist sign-off); no findings remain open. NCCN reconciliation is pending licensed human review. Source-access limits are stated in Guideline references and in each Sources entry.
+Status: Approved 2026-12-14 by separate AI disease-specialist and journal-editor review agents (not human specialist sign-off); remaining minor findings are listed in the chapter review record. NCCN reconciliation is pending licensed human review. Source-access limits are stated in Guideline references and in each Sources entry.
 
 ## Disease-state definition
 
@@ -52,6 +52,35 @@ Status: Approved 2026-12-14 by separate AI disease-specialist and journal-editor
 | T790M testing after first- or second-generation TKI (legacy) | Osimertinib eligibility | Osimertinib is labeled for T790M-positive metastatic NSCLC after EGFR TKI, by plasma or tumor test; CAP/IASLC/AMP recommends assays with 5% sensitivity for T790M [^2][^53] | Applies only to patients who started on gefitinib, erlotinib, afatinib or dacomitinib; first-line osimertinib resistance did not involve T790M in FLAURA [^2][^46] |
 
 ## Treatment selection and sequencing
+
+```algorithm
+title: Advanced EGFR-mutant NSCLC: first line through resistance
+? EGFR variant class
+  - Resected or post-chemoradiation stage III (pointer)
+    Adjuvant or post-CRT osimertinib: see stage chapters[^1][^2]
+  - Exon 19 del or L858R ± compound (any CNS status)
+    Osimertinib (FDA-labeled) {FLAURA}[^2][^23]
+      ? Progression on osimertinib
+        - Any pattern
+          Amivantamab-carboplatin-pemetrexed (labeled) or platinum-pemetrexed {MARIPOSA-2}[^3][^32]
+            After TKI and platinum: datopotamab deruxtecan (accelerated) {TROPION-Lung05}[^6]
+        - MET amplification or overexpression
+          Clinical trial; savolitinib-osimertinib investigational {SAVANNAH}[^42]
+        - Small cell transformation
+          Platinum-etoposide or taxane[^48]
+        Checkpoint inhibitor: not recommended outside trials {KEYNOTE-789}{CheckMate 722}[^36][^37]
+    Osimertinib + platinum-pemetrexed, nonsquamous only (labeled) {FLAURA2}[^2][^26][^56]
+      Progression: no randomized data (evidence boundary)[^57]
+    Amivantamab + lazertinib (labeled) {MARIPOSA}[^3][^5][^29]
+      Progression: platinum-pemetrexed; amivantamab-chemo untested here[^47][^57]
+  - Uncommon: G719X, L861Q, S768I
+    Afatinib (labeled) or osimertinib (off label) {KCSG-LU15-09}{UNICORN}[^8][^51][^52]
+  - Exon 20 insertion
+    Amivantamab + carboplatin-pemetrexed (labeled) {PAPILLON}[^3][^33]
+      After platinum: amivantamab alone, or sunvozertinib (accelerated approval) {CHRYSALIS}{WU-KONG1B}[^3][^7]
+  - T790M after first- or second-generation TKI
+    Osimertinib (labeled) {AURA3}[^2][^35]
+```
 
 <!-- .cross_trial -->
 | Branch point | Options | Evidence and boundary |
@@ -283,3 +312,4 @@ See paired [clinic phrase](dotphrase.md).
 - 2026-12-13: Author revision after independent disease-specialist request for changes at 4b66055d. Added sequential PD-(L)1 then osimertinib severe irAE warning (Schoenfeld 2019, abstract); corrected MARIPOSA intracranial subset wording, FLAURA2 ILD exclusion and WU-KONG1B testing (local or central); added UNICORN group A and per-variant results, SC amivantamab chemotherapy schedule, switch and missed-dose rules, full IV premedication doses and restart rule, erlotinib label limitations, and the IMpower150 prior-osimertinib source location. Still held pending independent review.
 - 2026-12-14: Author revision after independent journal-editor request for changes at e5562921 (disease specialist approved that hash). Named comparators in the paired phrase; consolidated first-line counseling bullets without losing FLAURA2 24-month PFS, post hoc toxicity timing or the MARIPOSA toxicity pattern; qualified MARIPOSA second-line PFS population and endpoint; corrected platinum duration (cisplatin or carboplatin); stated treatment duration per label in FLAURA2, PAPILLON and AURA3 rows; shortened ILD boundary with exact wording kept under Eligibility; UNICORN described as osimertinib as first EGFR inhibitor; IMpower150 prior-osimertinib count attributed to KEYNOTE-789. Still held pending independent review.
 - 2026-12-14: Status line replaced in two passes after independent approval; the corrected line names separate AI review agents (not human sign-off), the approval date and the open-finding state, and points to where source-access limits are stated; review-status items in the source-audit limitations updated to the approved state. No clinical content changed.
+- 2026-12-14: Added the treatment-algorithm figure (EP-016), restating the sequencing table; no clinical content changed. Revised after independent specialist and editor review to restore qualifiers (CNS wording clarified; accelerated approval attached to sunvozertinib only). Independent review pending.

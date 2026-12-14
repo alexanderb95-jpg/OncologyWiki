@@ -1,0 +1,277 @@
+{
+  "author_ids": [
+    "a0b8e7c1b9f4f89bd",
+    "a3d2e4efb12faa7c9",
+    "a82925e740b73b050",
+    "a8915aeeea70c5f22",
+    "claude-author-lung-algo-revision-20261214",
+    "claude-author-lung-status-pass-20261214",
+    "gu-clinic-lung-her2-author-20261214"
+  ],
+  "reviews": [
+    {
+      "role": "disease-specialist",
+      "reviewer_id": "a48a4446605ca44ea",
+      "status": "approved",
+      "content_hash": "ab006c79ea96584d021c41ce4bb2fc982b0e2136fc4a1f3ea19f8c497e36e0dc",
+      "reviewed_at": "2026-12-14T07:52:24-05:00",
+      "preferences_revision": "2026-12-14.1",
+      "preferences_sha256": "ad427e7142994479a7b71690aeb295df1e053671c417507821075b7a1708ca63",
+      "scope": "Unchanged since round 1 (hash computed and equal to round-1 hash and algo-r2-hashes.json). Round-1 verdict and findings carried forward at the same hash. Round-1 scope: Reviewed the fenced algorithm block(s) under Treatment selection and sequencing node by node against the chapter sequencing table and text (read in full), the 2026-12-14 EP-016 changelog line, and source-audit claim algo-1 (source_ids cross-checked against every [^n] in the block; trial labels checked against Landmark evidence/Sources). Clinical correctness checked from reviewer knowledge of the pivotal trials plus the label sections listed. Rest of chapter not re-reviewed (approved at prior hash). Label text read: DailyMed Section 1 read 2026-12-14 for: zongertinib (setid d3fabf12), sevabertinib (d7a11334), neladalkib (cbfdd79a), zidesamtinib (3760e421), pralsetinib incl. boxed warning (16edd46e), telisotuzumab vedotin (bc04f980), amivantamab IV (1466c070), lurbinectedin incl. Recent Major Changes (632bb50c), tarlatamab (1e7b6163). Extracts saved under review-sources/algo-specialist-r1/. Relevant here: zongertinib and sevabertinib Section 1 (first-line, nonsquamous, accelerated, no prior-therapy requirement: confirmed).",
+      "checks": [
+        "EP-016",
+        "EP-001",
+        "EP-012",
+        "fidelity-to-sequencing-table",
+        "label-status",
+        "trial-label-match",
+        "citation-adjacency",
+        "decision-changing-omissions"
+      ],
+      "findings": [
+        {
+          "id": "ALG-SP-her2-1",
+          "severity": "minor",
+          "location": "Algorithm, \"IHC 3+ without mutation\" node",
+          "issue": "Trial label names DESTINY-Lung01 only; the tumor-agnostic accelerated approval rests mainly on DESTINY-PanTumor02 (with DESTINY-Lung01 and CRC02). Acceptable as the lung-specific cohort the chapter cites.",
+          "source": "Chapter table HER2 IHC 3+ row[^1][^4]",
+          "proposed_fix": "Optional: add \"lung cohort\" to the label or the pan-tumor trial if listed in the chapter.",
+          "status": "open",
+          "resolution": "open (chapter unchanged)"
+        }
+      ],
+      "reviewed_at_original": "2026-12-14T23:58:00-05:00",
+      "reviewed_at_basis": "mtime of docs/lung-reviews/rounds/algo-specialist-r2.json"
+    },
+    {
+      "role": "journal-editor",
+      "reviewer_id": "a3cdaa2c6cfa27f31",
+      "status": "approved",
+      "content_hash": "ab006c79ea96584d021c41ce4bb2fc982b0e2136fc4a1f3ea19f8c497e36e0dc",
+      "reviewed_at": "2026-12-14T07:52:40-05:00",
+      "preferences_revision": "2026-12-14.1",
+      "preferences_sha256": "ad427e7142994479a7b71690aeb295df1e053671c417507821075b7a1708ca63",
+      "scope": "Unchanged since round 1: recomputed hash equals the round-1 and round-2 coordinator hashes, so the round-1 journal-editor verdict and findings are carried forward at the same hash. Rebuilt site and confirmed the figure still renders under the new left-to-right layout. Round-1 scope: Read REVIEW_BRIEF.md, ALGORITHM_BRIEF.md, EDITORIAL_PREFERENCES.md (rev 2026-12-14.1) and handbook-feedback SKILL.md. Ran scripts/build_wiki.py (passed: 60 articles, trial labels and citations validated) and read the rendered algorithm HTML (figure/ul tree, trial links, cite links). Read this chapter's algorithm block in full, the full '## Treatment selection and sequencing' table and notes, the changelog line, the algo-1 claim and review_scope tail in source-audit.json; script check confirmed algo-1 source_ids exactly equal the set of [^n] cited in the algorithm. Spot-checked dot phrase lines where a node could conflict. All HER2 rows read. External check: DailyMed Hernexeos setid d3fabf12 sec 1 (no prior-therapy requirement, nonsquamous, TKD; RMC 2/2026) supports the first-line zongertinib node. Content hash recomputed; matches coordinator algo-r1-hashes.json.",
+      "checks": [
+        "EP-016",
+        "EP-001",
+        "EP-002",
+        "EP-005",
+        "EP-006",
+        "EP-012",
+        "consistency with sequencing table and dot phrase",
+        "trial-label and citation adjacency",
+        "changelog and algo-1 audit claim accuracy",
+        "rendered HTML figure",
+        "content hash matched coordinator"
+      ],
+      "findings": [
+        {
+          "id": "her2-ed-14-row-header-scope",
+          "severity": "minor",
+          "status": "open",
+          "resolution": "Optional: say the exclusion is from the current registry and is the only ADC exclusion. Recorded as open follow-up.",
+          "carried_from": "a8ea477067f33c943"
+        }
+      ],
+      "reviewed_at_original": "2026-12-15T00:02:00-05:00",
+      "reviewed_at_basis": "mtime of docs/lung-reviews/rounds/algo-editor-r2.json"
+    }
+  ],
+  "prior_reviews": [
+    {
+      "superseded_at": "2026-12-14T03:07:14-05:00",
+      "reviews": [
+        {
+          "role": "disease-specialist",
+          "reviewer_id": "a26ce8490340ac0ac",
+          "status": "approved",
+          "content_hash": "4c77a9418606d3a06313c0cc8df7149ad079357b68fd1165a536deb234d6355b",
+          "reviewed_at": "2026-12-14T01:39:18-05:00",
+          "preferences_revision": "2026-12-13.1",
+          "preferences_sha256": "d35e3f021225b9e4c92eb49e3b6bb616de53e3855047b3f8a5d08efe983f2022",
+          "scope": "Round 1 source-first: Enhertu v28, Hernexeos v7, Hyrnuo v10 SPL XML; FDA AA ongoing/verified/withdrawn lists, CDx list and approval notices; PMC XML for DESTINY-Lung01/02, Janne CNS analysis, DESTINY-PanTumor02, DESTINY-Lung06 design (PMC13750221); 24 PubMed abstracts; 6 CT.gov records; DESTINY-Lung04 secondary reports (OncLive, ASCO Post; no peer-reviewed paper). Rounds 2-5 mechanical diffs vs private snapshots with each change re-verified, including PMC10617843 Figure 1 and Table 1 images and NCT04644237. Not read: NEJM/JCO supplements and protocols, DESTINY-Lung02 final paper. NCCN not used (license prohibits AI use).",
+          "checks": [
+            "hash recomputed",
+            "label holds for all three agents",
+            "AA status and CDx",
+            "analysis sets and doses",
+            "DESTINY-Lung04 maturity and congress-only status",
+            "enrollment-era eligibility",
+            "EP-001",
+            "EP-004",
+            "EP-005",
+            "EP-006",
+            "EP-009",
+            "EP-012",
+            "EP-015"
+          ],
+          "findings": [
+            {
+              "id": "her2-dl04-os-maturity-dose",
+              "severity": "major",
+              "status": "resolved",
+              "resolution": "First interim OS (46.9% maturity, no formal testing), dose, cutoff and follow-up added from secondary reports."
+            },
+            {
+              "id": "her2-tki-lvef-holds",
+              "severity": "major",
+              "status": "resolved",
+              "resolution": "Full LVEF rows for zongertinib and sevabertinib from label Table 2."
+            },
+            {
+              "id": "her2-seva-hepatic-stop",
+              "severity": "major",
+              "status": "resolved",
+              "resolution": "Sevabertinib Hy's-law stop and bilirubin holds added."
+            },
+            {
+              "id": "her2-dl02-prior-her2-tki",
+              "severity": "major",
+              "status": "resolved",
+              "resolution": "False 'not characterized' claim corrected from PMC10617843 Figure 1; registry exclusion cited."
+            },
+            {
+              "id": "her2-minor-r1-r4",
+              "severity": "minor",
+              "status": "resolved",
+              "resolution": "Other holds, grapefruit, Group D platinum, post-ADC wording, Li denominator, CNS criteria, non-TKD dose, DL06 threshold, pooled ILD wording, Arcila assay, CNS registry note, row-62 header."
+            },
+            {
+              "id": "her2-ihc0-most",
+              "severity": "minor",
+              "status": "dismissed-with-evidence",
+              "resolution": "Withdrawn as reviewer error: PMC9066448 Discussion states 'majority' (INC-674)."
+            }
+          ],
+          "reviewed_at_original": "2026-12-14T13:20:00-05:00",
+          "reviewed_at_basis": "mtime of latest saved round file docs/lung-reviews/rounds/her2-specialist-r4.json"
+        },
+        {
+          "role": "journal-editor",
+          "reviewer_id": "a04406833aa3b2821",
+          "status": "approved",
+          "content_hash": "4c77a9418606d3a06313c0cc8df7149ad079357b68fd1165a536deb234d6355b",
+          "reviewed_at": "2026-12-14T01:41:30-05:00",
+          "preferences_revision": "2026-12-13.1",
+          "preferences_sha256": "d35e3f021225b9e4c92eb49e3b6bb616de53e3855047b3f8a5d08efe983f2022",
+          "scope": "Round 1 full read with >30 numbers spot-checked against own retrieval (three labels, OncLive and ASCO Post, JCO DESTINY-Lung02, NEJM abstracts, CT.gov arms); all matched. Rounds 2-3 diffs vs private snapshots with each change re-verified, including PMC10617843 Figure 1 image viewed directly and NCT04644237. NCCN not used.",
+          "checks": [
+            "hash recomputed",
+            "comparator for quantified counseling",
+            "DESTINY-Lung04 hedging and causal wording",
+            "citation adjacency",
+            "abbreviations",
+            "evidence-dotphrase consistency",
+            "EP-001",
+            "EP-002",
+            "EP-004",
+            "EP-005",
+            "EP-006",
+            "EP-009",
+            "EP-010",
+            "EP-012",
+            "EP-015"
+          ],
+          "findings": [
+            {
+              "id": "her2-ed-01-dl04-os-causal",
+              "severity": "major",
+              "status": "resolved",
+              "resolution": "OS imbalance attributed to investigators as a possibility."
+            },
+            {
+              "id": "her2-ed-02-dl04-ild-comparator",
+              "severity": "major",
+              "status": "resolved",
+              "resolution": "ILD 20.8% vs 2.3% in both files."
+            },
+            {
+              "id": "her2-ed-03-to-12",
+              "severity": "minor",
+              "status": "resolved",
+              "resolution": "Prior-HER2 scope, male contraception, zongertinib ILD phrase, CNS exclusivity, BCRP action, nonsquamous boundary, citation adjacency, DESTINY-Lung04 comparator/PFS2/deaths, abbreviations, DOR plain language."
+            },
+            {
+              "id": "her2-ed-13-reviewer-error-figure1",
+              "severity": "major",
+              "status": "resolved",
+              "resolution": "Editor's own reviewer error (INC-723); corrected text verified against Figure 1."
+            },
+            {
+              "id": "her2-ed-14-row-header-scope",
+              "severity": "minor",
+              "status": "open",
+              "resolution": "Optional: say the exclusion is from the current registry and is the only ADC exclusion. Recorded as open follow-up."
+            }
+          ],
+          "reviewed_at_original": "2026-12-14T13:10:00-05:00",
+          "reviewed_at_basis": "mtime of latest saved round file docs/lung-reviews/rounds/her2-editor-r3.json"
+        }
+      ],
+      "superseded_at_original": "2026-12-14T23:30:00-05:00"
+    },
+    {
+      "superseded_at": "2026-12-14T07:54:06-05:00",
+      "reviews": [
+        {
+          "role": "disease-specialist",
+          "reviewer_id": "a1a096fea752122dc",
+          "status": "approved",
+          "content_hash": "09b4b1faa04076a2564b0f8ce41e81ae84e83bba77e182c087524e9988cd3dae",
+          "reviewed_at": "2026-12-14T03:07:14-05:00",
+          "preferences_revision": "2026-12-13.1",
+          "preferences_sha256": "d35e3f021225b9e4c92eb49e3b6bb616de53e3855047b3f8a5d08efe983f2022",
+          "scope": "Status-only delta review (3 rounds) of the status-line and residual-status-wording passes against the pre-pass snapshot of the clinically approved content; unchanged clinical content not re-reviewed; NCCN not used. Delta re-review of status pass 3 across 20 lung chapters. I recomputed all 20 hashes, ran diff -r against after-pass2 and against the original pre-pass snapshot, and ran a structured JSON diff of every source-audit.json against after-pass2. I did word-level diffs of the two changed SCLC evidence files, a claim-text vs source-line check for all chapters, and a site/ link check for the two SCLC pages. I spot-checked the author's grep3_after.txt (286 lines; all non-changelog hits classified) and ran my own grep for chapter or review status wording outside changelogs in evidence, dotphrase and aud",
+          "checks": [
+            "review.json unchanged; snapshot hash == both review.json content_hash: 20/20",
+            "22 files changed vs pass 2: 20 source-audit.json + limited-stage and extensive-stage evidence.md",
+            "source-audit changes vs pass 2 limited to: publication_status held-pending-independent-review -> approved-ai-review (20), new publication_status_note (20), review_scope append with prior text kept (20), limited-stage limitations[6] and claims[2]/[25]/[49], extensive-stage claims[4]/[61]",
+            "evidence changes limited to the relapse-handoff links (limited 14, 56, 103; extensive 16, 114) and the matching changelog bullets; word diff shows only '(pending)' removed and link markup added; clinical meaning unchanged",
+            "claim texts match their lines verbatim in both SCLC chapters; the only claim/line mismatches anywhere are the met (17) and subsequent-therapy (5) offsets, which predate the pass",
+            "links resolve: pathways/lung/sclc/relapsed-refractory/evidence.md exists; site/lung/sclc/relapsed-refractory.html exists; built limited-stage page has 3 and extensive-stage page 2 relative links to it; the only remaining '(pending)' in the limited-stage site page is inside the changelog quote",
+            "limited-stage limitations[6] and changelog now match the chapter text",
+            "grep3_after spot-check: no live text describes a lung chapter's or review's status as draft or pending. The remaining hits are clinical (trial results pending, drug not approved, NGS pending, planned dose), NCCN reconciliation pending licensed review (accurate), historical changelog entries, or historical review_scope appends",
+            "cns: review.json still lists jlgk-margin-provenance as open (must be recorded as resolved)"
+          ],
+          "findings": [],
+          "reviewed_at_original": "2026-12-14T23:20:00-05:00",
+          "reviewed_at_basis": "status-line pass approval recorded by coordinator no later than mtime of rereview-spec.json (session scratchpad)"
+        },
+        {
+          "role": "journal-editor",
+          "reviewer_id": "a8ea477067f33c943",
+          "status": "approved",
+          "content_hash": "09b4b1faa04076a2564b0f8ce41e81ae84e83bba77e182c087524e9988cd3dae",
+          "reviewed_at": "2026-12-14T03:07:14-05:00",
+          "preferences_revision": "2026-12-13.1",
+          "preferences_sha256": "d35e3f021225b9e4c92eb49e3b6bb616de53e3855047b3f8a5d08efe983f2022",
+          "scope": "Status-only editorial delta review (3 rounds) of the status-line passes; rendered pages checked; unchanged clinical content not re-reviewed; NCCN not used. Read-only delta re-review of the third status pass across 20 lung chapters. I compared the current pathways/lung against the state I approved in round 2 (after-pass2) using my own diff -r and a field-level classifier. I checked the publication_status edits, the limited-stage and extensive-stage relapse-handoff links, the claims sync, the limitations[6] wording, the changelog bullets and review_scope appends, and the links on the rebuilt site pages (read only). I did not re-review unchanged clinical content. I did not open NCCN or docs/lung-reviews/rounds/. Outputs are under /Volumes/EXTERNAL_U",
+          "checks": [
+            "Hashes: I recomputed all 20 new hashes. The after-pass2 copy equals the hash I approved in round 2 in 20/20. review.json content_hash still equals the pre-pass snapshot in 20/20, so the new records must be written at the new hashes.",
+            "Changes: 22 files, matching the coordinator's count. In 20 source-audit.json files, publication_status changed from held-pending-independent-review to approved-ai-review, a publication_status_note was added (accurate, and it names AI agents) and review_scope was appended. Two evidence.md files changed (limited-stage lines 14, 56, 103 and 192; extensive-stage lines 16, 114 and 242). Their audit claims[].text values match the evidence lines word for word (limited-stage claims 2, 25 and 49; extensive-stage claims 4 and 61). limited-stage limitations[6] now names the linked lines accurately. No other field and no dotphrase changed.",
+            "Clinical meaning: the edits remove '(pending)' and add links to the same chapter the text already named. No number, regimen, criterion or recommendation changed. 'No clinical content changed' is accurate.",
+            "Links: 3 in limited-stage and 2 in extensive-stage. All resolve on the rebuilt pages to site/lung/sclc/relapsed-refractory.html and read naturally ('hands off to the relapsed SCLC chapter'). '(pending)' now appears only inside the limited-stage changelog bullet that describes this fix.",
+            "Broader sweep: a regex for any parenthesised or prefixed pending, planned, draft, forthcoming or not-yet chapter pointer, run over all 40 lung evidence and dotphrase files above their Changelog sections, found no hits. 'Author draft held' appears nowhere in pathways/lung or site/lung.",
+            "Line 7 status was unchanged in this pass and remains verified from round 2.",
+            "Recorded follow-up, not blocking: the per-claim verification value 'author-source-checked-review-pending' is a fixed schema value from the author brief. It records the author's own check, not the publication status.",
+            "Coordinator: when recording reviews at the new hashes, carry forward the still-open minor findings from the prior records (14 chapters). Record jlgk-margin-provenance as resolved, as you stated. Add the status-pass author IDs to author_ids.",
+            "Integrity ledger: in round 2 I approved limited-stage limitations[6] and reported no stale status wording while the '(pending)' relapse handoffs remained in limited-stage and extensive-stage. The specialist caught it; my review did not. I logged it as INC-833 (RC7, serious). Round 3 used a broader regex to confirm the fix."
+          ],
+          "findings": [
+            {
+              "id": "her2-ed-14-row-header-scope",
+              "severity": "minor",
+              "status": "open",
+              "resolution": "Optional: say the exclusion is from the current registry and is the only ADC exclusion. Recorded as open follow-up.",
+              "carried_from": "a04406833aa3b2821"
+            }
+          ],
+          "reviewed_at_original": "2026-12-14T23:25:00-05:00",
+          "reviewed_at_basis": "status-line pass approval recorded by coordinator no later than mtime of rereview-spec.json (session scratchpad)"
+        }
+      ],
+      "superseded_at_original": "2026-12-14T23:50:00-05:00"
+    }
+  ]
+}

@@ -9,7 +9,7 @@
  "author_role": "clinical AUTHOR only",
  "preferences_revision": "2026-12-13.1",
  "preferences_sha256": "d35e3f021225b9e4c92eb49e3b6bb616de53e3855047b3f8a5d08efe983f2022",
- "review_scope": "All content authored from sources retrieved in this execution: DailyMed full SPLs (tarlatamab, lurbinectedin, topotecan capsules, Hycamtin injection, generic topotecan, trilaciclib, etoposide, doxorubicin, temozolomide; DailyMed searched for ifinatamab, serplulimab and amrubicin with no US label), FDA withdrawn/ongoing/verified accelerated approval pages and notification list, FDA tarlatamab notices, DeLLphi-304 posted protocol eligibility pages, open PMC full texts (DeLLphi-304 extended, IDeate-Lung01, temozolomide-veliparib, ESMO 2021), PubMed abstracts for access-limited papers, ClinicalTrials.gov API v2 records. The extensive-stage chapter was used for structure only. No independent second review performed by the author. | 2026-12-14 status-only pass (claude-author-lung-status-pass-20261214): header Status line replaced after independent approval; Changelog line added; no clinical content changed; review dates unchanged. | 2026-12-14 status correction pass (claude-author-lung-status-pass-20261214, second pass): Status line reworded to name separate AI review agents, the latest approval date and the open-finding state; review-status limitations items updated to the approved state, source-access items kept; first-pass Changelog bullet revised in place; no clinical content changed. | 2026-12-14 third pass (claude-author-lung-status-pass-20261214, after round-2 reviews): publication_status set to approved-ai-review with publication_status_note; no clinical content changed.",
+ "review_scope": "All content authored from sources retrieved in this execution: DailyMed full SPLs (tarlatamab, lurbinectedin, topotecan capsules, Hycamtin injection, generic topotecan, trilaciclib, etoposide, doxorubicin, temozolomide; DailyMed searched for ifinatamab, serplulimab and amrubicin with no US label), FDA withdrawn/ongoing/verified accelerated approval pages and notification list, FDA tarlatamab notices, DeLLphi-304 posted protocol eligibility pages, open PMC full texts (DeLLphi-304 extended, IDeate-Lung01, temozolomide-veliparib, ESMO 2021), PubMed abstracts for access-limited papers, ClinicalTrials.gov API v2 records. The extensive-stage chapter was used for structure only. No independent second review performed by the author. | 2026-12-14 status-only pass (claude-author-lung-status-pass-20261214): header Status line replaced after independent approval; Changelog line added; no clinical content changed; review dates unchanged. | 2026-12-14 status correction pass (claude-author-lung-status-pass-20261214, second pass): Status line reworded to name separate AI review agents, the latest approval date and the open-finding state; review-status limitations items updated to the approved state, source-access items kept; first-pass Changelog bullet revised in place; no clinical content changed. | 2026-12-14 third pass (claude-author-lung-status-pass-20261214, after round-2 reviews): publication_status set to approved-ai-review with publication_status_note; no clinical content changed. | 2026-12-14 algorithm pass (claude-author-lung-algorithm-20261214): added the EP-016 treatment-algorithm figure at the top of Treatment selection and sequencing, restating the chapter's sequencing rows with their existing citations; no clinical content changed; review dates unchanged; independent review pending. 2026-12-14 algorithm qualifier revision after independent specialist and editor review (third-line tarlatamab row added).",
  "sources": [
   {
    "id": "s1",
@@ -2112,6 +2112,33 @@
     "s46"
    ],
    "location": "[42] API v2 arms, interventions, primary outcome, status; last update 2026-08-06.; [44] API v2 arms, eligibility (prior tarlatamab), status; last update 2026-10-20.; [46] API v2 arms, primary outcome, status; last update 2026-01-05.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "algo-1",
+   "file": "evidence.md",
+   "section": "Treatment selection and sequencing",
+   "text": "Relapsed or refractory SCLC: CNS status at relapse; Symptomatic brain or leptomeningeal disease; CNS-directed treatment first; Untreated asymptomatic brain metastases; Tarlatamab studied; individualize local therapy (DeLLphi-304); Tarlatamab candidate (ECOG 0–1, can follow monitoring); Yes, CFI under 90 days; Tarlatamab (DeLLphi-304); Yes, CFI 90 days or more; Discuss tarlatamab vs carboplatin–etoposide rechallenge (DeLLphi-304; Baize); Not a candidate; Topotecan, platinum rechallenge if sensitive, or trial (von Pawel; O'Brien); Lurbinectedin alone only off label (LAGOON); After tarlatamab; Progression; Screen for a trial first -> Topotecan or platinum rechallenge; Permanently stopped for toxicity; No rechallenge; chemotherapy or trial; Prior PD-(L)1 therapy: no checkpoint monotherapy outside a trial Revised 2026-12-14 after independent review: third-line tarlatamab row added.",
+   "source_ids": [
+    "s1",
+    "s3",
+    "s4",
+    "s10",
+    "s15",
+    "s17",
+    "s18",
+    "s19",
+    "s20",
+    "s22",
+    "s27",
+    "s32",
+    "s37",
+    "s39",
+    "s42",
+    "s44",
+    "s16"
+   ],
+   "location": "Algorithm restates sequencing table rows; see cited source locations",
    "verification": "author-source-checked-review-pending"
   }
  ],

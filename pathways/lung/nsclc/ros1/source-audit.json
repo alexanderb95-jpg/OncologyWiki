@@ -1,0 +1,2036 @@
+{
+ "schema_version": 1,
+ "setting_id": "lung/nsclc/ros1",
+ "searched_at": "2026-12-13",
+ "cutoff": "2026-12-13",
+ "author_agent_id": null,
+ "author_execution_id": "claude-author-ros1-20261213",
+ "author_session_id": null,
+ "author_role": "clinical AUTHOR only (Claude subagent; no separate agent id exposed)",
+ "preferences_revision": "2026-12-13.1",
+ "preferences_sha256": "d35e3f021225b9e4c92eb49e3b6bb616de53e3855047b3f8a5d08efe983f2022",
+ "review_scope": "Author revision after specialist approval at 2951dabc with minors S12-S13 and journal-editor findings E1-E8, each rechecked against source; earlier revision after disease-specialist review (hash 20ca23df); each finding rechecked against source. Chapter content built from re-retrieved current labels, FDA notices and lists, primary publications and current registries. | 2026-12-14 status-only pass (claude-author-lung-status-pass-20261214): header Status line replaced after independent approval; Changelog line added; no clinical content changed; review dates unchanged. | 2026-12-14 status correction pass (claude-author-lung-status-pass-20261214, second pass): Status line reworded to name separate AI review agents, the latest approval date and the open-finding state; review-status limitations items updated to the approved state, source-access items kept; first-pass Changelog bullet revised in place; no clinical content changed. | 2026-12-14 third pass (claude-author-lung-status-pass-20261214, after round-2 reviews): publication_status set to approved-ai-review with publication_status_note; no clinical content changed. | 2026-12-14 algorithm pass (EP-016): added a treatment-algorithm figure as the first item under Treatment selection and sequencing, restating the existing sequencing table and chapter text with the same citations; each node was checked against its table row, chapter text and cited source entries; no table row, source, number or label status changed; independent review pending.",
+ "sources": [
+  {
+   "id": "s1",
+   "citation_number": 1,
+   "title": "NCI PDQ Non-Small Cell Lung Cancer Treatment, Health Professional Version (Latest Updates to This Summary 10/27/2026)",
+   "url": "https://www.cancer.gov/types/lung/hp/non-small-cell-lung-treatment-pdq",
+   "location": "Stage Information (AJCC version 9 tables; Evaluation of brain metastasis); Molecular features; ROS1-directed therapy. Full text read 2026-12-13.",
+   "access": "full text read (public)",
+   "retrieved_at": "2026-12-13"
+  },
+  {
+   "id": "s2",
+   "citation_number": 2,
+   "title": "AUGTYRO (repotrectinib) US prescribing information, DailyMed setid fb526827-40ba-4462-94cf-179ae3b0cb8a, SPL version 6 published 11 Aug 2026; label revised 06/2024",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=fb526827-40ba-4462-94cf-179ae3b0cb8a",
+   "location": "Sections 1, 2.1 to 2.6, 5.1 to 5.7, 6.1, 7, 8.2, 8.6, 8.7, 14.1. Retrieved 2026-12-13.",
+   "access": "full label XML retrieved and read",
+   "retrieved_at": "2026-12-13",
+   "label_published_date": "2026-08-11 (SPL v6; label text revised 06/2024)"
+  },
+  {
+   "id": "s3",
+   "citation_number": 3,
+   "title": "IBTROZI (taletrectinib) US prescribing information, DailyMed setid 51ac8e52-3269-4102-8dc8-dba22d82128c, SPL version 5 published 24 Sep 2026",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=51ac8e52-3269-4102-8dc8-dba22d82128c",
+   "location": "Sections 1, 2.1 to 2.4, 5.1 to 5.7, 6.1, 7, 8, 12.3, 14.1. Retrieved 2026-12-13.",
+   "access": "full label XML retrieved and read",
+   "retrieved_at": "2026-12-13",
+   "label_published_date": "2026-09-24 (SPL v5; effective 2026-09-21)"
+  },
+  {
+   "id": "s4",
+   "citation_number": 4,
+   "title": "ROZLYTREK (entrectinib) US prescribing information, DailyMed setid c7c71b0c-2549-4495-86b6-c2807fa54908, SPL version 20 published 4 Dec 2026",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=c7c71b0c-2549-4495-86b6-c2807fa54908",
+   "location": "Sections 1.1, 2.1, 2.2, 2.5, 2.7, 2.8, 5.1 to 5.8, 6.1, 7, 8.2, 8.3, 8.6, 8.7, 14.1. Retrieved 2026-12-13.",
+   "access": "full label XML retrieved and read",
+   "retrieved_at": "2026-12-13",
+   "label_published_date": "2026-12-04 (SPL v20; effective 2026-11-13)"
+  },
+  {
+   "id": "s5",
+   "citation_number": 5,
+   "title": "XALKORI (crizotinib) US prescribing information, DailyMed setid 2a51b0de-47d6-455e-a94c-d2c737b04ff7, SPL version 47 published 2 Nov 2026",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=2a51b0de-47d6-455e-a94c-d2c737b04ff7",
+   "location": "Sections 1.1, 2.1 to 2.3, 2.6 to 2.9, 5.1 to 5.7, 7, 8, 14.1 (Study 3, PROFILE 1001). Retrieved 2026-12-13.",
+   "access": "full label XML retrieved and read",
+   "retrieved_at": "2026-12-13",
+   "label_published_date": "2026-11-02 (SPL v47; effective 2026-10-29)"
+  },
+  {
+   "id": "s6",
+   "citation_number": 6,
+   "title": "JIDEYTRO (zidesamtinib) US prescribing information, DailyMed setid 3760e421-b523-4d9b-e063-6394a90ab94b, SPL version 6 published 16 Nov 2026",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=3760e421-b523-4d9b-e063-6394a90ab94b",
+   "location": "Sections 1, 2.1 to 2.3, 5.1 to 5.7, 6.1 (Tables 3 and 4), 7.1, 8.2, 8.6, 8.7, 14.1 (Table 5). Retrieved 2026-12-13.",
+   "access": "full label XML retrieved and read",
+   "retrieved_at": "2026-12-13",
+   "label_published_date": "2026-11-16 (SPL v6; effective 2026-11-01)"
+  },
+  {
+   "id": "s7",
+   "citation_number": 7,
+   "title": "FDA approves zidesamtinib for ROS1-positive non-small cell lung cancer. FDA notice, 22 July 2026 (content current 24 July 2026)",
+   "url": "https://www.fda.gov/drugs/cancer-approvals/fda-approves-zidesamtinib-ros1-positive-non-small-cell-lung-cancer",
+   "location": "Indication and ARROS-1 paragraphs. Retrieved 2026-12-13.",
+   "access": "full notice read",
+   "retrieved_at": "2026-12-13"
+  },
+  {
+   "id": "s8",
+   "citation_number": 8,
+   "title": "Drilon A, et al. Repotrectinib in ROS1 fusion-positive non-small-cell lung cancer. N Engl J Med 2024;390:118-131. DOI 10.1056/NEJMoa2302299; PMC11702311",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11702311/",
+   "location": "Author manuscript full text: Methods, Results, Discussion. Supplement not retrieved. Retrieved 2026-12-13.",
+   "access": "author-manuscript full text read; supplement not retrieved",
+   "retrieved_at": "2026-12-13"
+  },
+  {
+   "id": "s9",
+   "citation_number": 9,
+   "title": "Pérol M, et al. Taletrectinib in ROS1+ non-small cell lung cancer: TRUST. J Clin Oncol 2025;43:1920-1929. DOI 10.1200/JCO-25-00275; PMC12118623",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12118623/",
+   "location": "Open-access full text: Methods, Results, Tables 1 to 3, Figure 1, Discussion. Retrieved 2026-12-13.",
+   "access": "open-access full text read; online appendix not retrieved",
+   "retrieved_at": "2026-12-13"
+  },
+  {
+   "id": "s10",
+   "citation_number": 10,
+   "title": "Shaw AT, et al. Crizotinib in ROS1-rearranged non-small-cell lung cancer. N Engl J Med 2014;371:1963-1971. PMID 25264305",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/25264305/",
+   "location": "Abstract only. Retrieved 2026-12-13.",
+   "access": "abstract only",
+   "retrieved_at": "2026-12-13"
+  },
+  {
+   "id": "s11",
+   "citation_number": 11,
+   "title": "Shaw AT, et al. Crizotinib in ROS1-rearranged advanced NSCLC: updated results, including overall survival, from PROFILE 1001. Ann Oncol 2019;30:1121-1126. PMID 30980071",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/30980071/",
+   "location": "Abstract only. Retrieved 2026-12-13.",
+   "access": "abstract only",
+   "retrieved_at": "2026-12-13"
+  },
+  {
+   "id": "s12",
+   "citation_number": 12,
+   "title": "Drilon A, et al. Entrectinib in ROS1 fusion-positive non-small-cell lung cancer: integrated analysis of three phase 1-2 trials. Lancet Oncol 2020;21:261-270. PMID 31838015",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/31838015/",
+   "location": "Abstract only. Retrieved 2026-12-13.",
+   "access": "abstract only",
+   "retrieved_at": "2026-12-13"
+  },
+  {
+   "id": "s13",
+   "citation_number": 13,
+   "title": "Drilon A, et al. Long-term efficacy and safety of entrectinib in ROS1 fusion-positive NSCLC. JTO Clin Res Rep 2022;3:100332. PMID 35663414; PMC9160474",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9160474/",
+   "location": "Open-access full text: Methods, Results, Table 1, Table 3, safety. Retrieved 2026-12-13.",
+   "access": "open-access full text read; supplement not retrieved",
+   "retrieved_at": "2026-12-13"
+  },
+  {
+   "id": "s14",
+   "citation_number": 14,
+   "title": "Shaw AT, et al. Lorlatinib in advanced ROS1-positive non-small-cell lung cancer: a multicentre, open-label, single-arm, phase 1-2 trial. Lancet Oncol 2019;20:1691-1701. PMID 31669155",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/31669155/",
+   "location": "Abstract only. Retrieved 2026-12-13.",
+   "access": "abstract only",
+   "retrieved_at": "2026-12-13"
+  },
+  {
+   "id": "s15",
+   "citation_number": 15,
+   "title": "LORBRENA (lorlatinib) US prescribing information, DailyMed setid 2b34d62d-e02a-4af3-bc0d-1571dd4ee76d, published 29 Jun 2026",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=2b34d62d-e02a-4af3-bc0d-1571dd4ee76d",
+   "location": "Section 1 only (ALK indication). Retrieved 2026-12-13.",
+   "access": "label section 1 only",
+   "retrieved_at": "2026-12-13",
+   "label_published_date": "2026-06-29"
+  },
+  {
+   "id": "s16",
+   "citation_number": 16,
+   "title": "Mazieres J, et al. Immune checkpoint inhibitors for patients with advanced lung cancer and oncogenic driver alterations: results from the IMMUNOTARGET registry. Ann Oncol 2019;30:1321-1328. PMID 31125062",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/31125062/",
+   "location": "Abstract only. Retrieved 2026-12-13.",
+   "access": "abstract only",
+   "retrieved_at": "2026-12-13"
+  },
+  {
+   "id": "s17",
+   "citation_number": 17,
+   "title": "Lin JJ, et al. Spectrum of mechanisms of resistance to crizotinib and lorlatinib in ROS1 fusion-positive lung cancer. Clin Cancer Res 2021;27:2899-2909. PMID 33685866",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/33685866/",
+   "location": "Abstract only. Retrieved 2026-12-13.",
+   "access": "abstract only",
+   "retrieved_at": "2026-12-13"
+  },
+  {
+   "id": "s18",
+   "citation_number": 18,
+   "title": "Lin JJ, et al. Small cell transformation of ROS1 fusion-positive lung cancer resistant to ROS1 inhibition. NPJ Precis Oncol 2020;4:21. PMID 32802958",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/32802958/",
+   "location": "Abstract only. Retrieved 2026-12-13.",
+   "access": "abstract only",
+   "retrieved_at": "2026-12-13"
+  },
+  {
+   "id": "s19",
+   "citation_number": 19,
+   "title": "Benayed R, et al. High yield of RNA sequencing for targetable kinase fusions in lung adenocarcinomas with no mitogenic driver alteration detected by DNA sequencing and low tumor mutation burden. Clin Cancer Res 2019;25:4712-4722. PMID 31028088",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/31028088/",
+   "location": "Abstract only. Retrieved 2026-12-13.",
+   "access": "abstract only",
+   "retrieved_at": "2026-12-13"
+  },
+  {
+   "id": "s20",
+   "citation_number": 20,
+   "title": "Chen YF, et al. Efficacy of pemetrexed-based chemotherapy in patients with ROS1 fusion-positive lung adenocarcinoma compared with in patients harboring other driver mutations in East Asian populations. J Thorac Oncol 2016;11:1140-1152. PMID 27094798",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/27094798/",
+   "location": "Abstract only. Retrieved 2026-12-13.",
+   "access": "abstract only",
+   "retrieved_at": "2026-12-13"
+  },
+  {
+   "id": "s21",
+   "citation_number": 21,
+   "title": "Rubio-Perez J, et al. Type II ROS1 inhibition overcomes type I inhibitor resistance in ROS1 fusion-positive lung cancers: a phase II trial of cabozantinib. Clin Cancer Res 2026 (online ahead of print 5 Oct 2026). PMID 42832369",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42832369/",
+   "location": "Abstract only. Retrieved 2026-12-13.",
+   "access": "abstract only",
+   "retrieved_at": "2026-12-13"
+  },
+  {
+   "id": "s22",
+   "citation_number": 22,
+   "title": "FDA List of Cleared or Approved Companion Diagnostic Devices (content current 3 Nov 2026)",
+   "url": "https://www.fda.gov/medical-devices/in-vitro-diagnostics/list-cleared-or-approved-companion-diagnostic-devices-in-vitro-and-imaging-tools",
+   "location": "ROS1 rows. Retrieved 2026-12-13.",
+   "access": "ROS1 rows of public list read",
+   "retrieved_at": "2026-12-13"
+  },
+  {
+   "id": "s23",
+   "citation_number": 23,
+   "title": "FDA Withdrawn Cancer Accelerated Approvals (content current 5 Oct 2026)",
+   "url": "https://www.fda.gov/drugs/resources-information-approved-drugs/withdrawn-cancer-accelerated-approvals",
+   "location": "Full list checked for ROS1 agents. Retrieved 2026-12-13.",
+   "access": "public list read in full",
+   "retrieved_at": "2026-12-13"
+  },
+  {
+   "id": "s24",
+   "citation_number": 24,
+   "title": "ARROS-1, NCT05118789, ClinicalTrials.gov (last update 25 Nov 2026)",
+   "url": "https://clinicaltrials.gov/study/NCT05118789",
+   "location": "Status, arms, eligibility. Current registry only. Retrieved 2026-12-13.",
+   "access": "current registry JSON read",
+   "retrieved_at": "2026-12-13"
+  },
+  {
+   "id": "s25",
+   "citation_number": 25,
+   "title": "TRUST-II, NCT04919811, ClinicalTrials.gov (last update 7 Jan 2026)",
+   "url": "https://clinicaltrials.gov/study/NCT04919811",
+   "location": "Status, eligibility. Current registry only. Retrieved 2026-12-13.",
+   "access": "current registry JSON read",
+   "retrieved_at": "2026-12-13"
+  },
+  {
+   "id": "s26",
+   "citation_number": 26,
+   "title": "TRUST-I, NCT04395677, ClinicalTrials.gov (last update 6 Feb 2026)",
+   "url": "https://clinicaltrials.gov/study/NCT04395677",
+   "location": "Status, eligibility. Current registry only. Retrieved 2026-12-13.",
+   "access": "current registry JSON read",
+   "retrieved_at": "2026-12-13"
+  },
+  {
+   "id": "s27",
+   "citation_number": 27,
+   "title": "TRIDENT-1, NCT03093116, ClinicalTrials.gov (last update 27 May 2026)",
+   "url": "https://clinicaltrials.gov/study/NCT03093116",
+   "location": "Status, eligibility. Current registry only. Retrieved 2026-12-13.",
+   "access": "current registry JSON read",
+   "retrieved_at": "2026-12-13"
+  },
+  {
+   "id": "s28",
+   "citation_number": 28,
+   "title": "NCT06140836, repotrectinib vs crizotinib, ClinicalTrials.gov",
+   "url": "https://clinicaltrials.gov/study/NCT06140836",
+   "location": "Status, primary outcome. Retrieved 2026-12-13.",
+   "access": "current registry JSON read",
+   "retrieved_at": "2026-12-13"
+  },
+  {
+   "id": "s29",
+   "citation_number": 29,
+   "title": "NCT04603807, entrectinib vs crizotinib, ClinicalTrials.gov",
+   "url": "https://clinicaltrials.gov/study/NCT04603807",
+   "location": "Status, primary outcome. Retrieved 2026-12-13.",
+   "access": "current registry JSON read",
+   "retrieved_at": "2026-12-13"
+  },
+  {
+   "id": "s30",
+   "citation_number": 30,
+   "title": "NCT06564324, taletrectinib vs crizotinib, ClinicalTrials.gov (last update 13 Apr 2026)",
+   "url": "https://clinicaltrials.gov/study/NCT06564324",
+   "location": "Status, arms, eligibility. Retrieved 2026-12-13.",
+   "access": "current registry JSON read",
+   "retrieved_at": "2026-12-13"
+  },
+  {
+   "id": "s31",
+   "citation_number": 31,
+   "title": "TRUST-IV, NCT07154706, ClinicalTrials.gov",
+   "url": "https://clinicaltrials.gov/study/NCT07154706",
+   "location": "Status, primary outcome. Retrieved 2026-12-13.",
+   "access": "current registry JSON read",
+   "retrieved_at": "2026-12-13"
+  },
+  {
+   "id": "s32",
+   "citation_number": 32,
+   "title": "Lindeman NI, et al. Updated molecular testing guideline for the selection of lung cancer patients for treatment with targeted tyrosine kinase inhibitors (CAP/IASLC/AMP). Arch Pathol Lab Med 2018;142:321-346. PMID 29355391",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/29355391/",
+   "location": "Abstract only. Retrieved 2026-12-13.",
+   "access": "abstract only",
+   "retrieved_at": "2026-12-13"
+  }
+ ],
+ "claims": [
+  {
+   "id": "evidence-line-11",
+   "file": "evidence.md",
+   "section": "Disease-state definition",
+   "source_line": 11,
+   "text": "- Scope: locally advanced (not amenable to curative-intent therapy) or metastatic NSCLC with a ROS1 gene fusion, from first systemic therapy through resistance. Resected or definitively treatable disease follows the stage-specific pathway; adjuvant ROS1 inhibition is investigational. [^31]",
+   "source_ids": [
+    "s31"
+   ],
+   "location": "[31] Status, primary outcome. Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-12",
+   "file": "evidence.md",
+   "section": "Disease-state definition",
+   "source_line": 12,
+   "text": "- Record separately: histology, stage, CNS status at baseline, ROS1 assay and fusion partner, and each prior ROS1 inhibitor, chemotherapy and immunotherapy with dates, best response, and whether it stopped for progression or intolerance. Trial cohorts were defined by prior ROS1 TKI and prior chemotherapy, not by line number. [^2][^3][^6][^8][^9]",
+   "source_ids": [
+    "s2",
+    "s3",
+    "s6",
+    "s8",
+    "s9"
+   ],
+   "location": "[2] Sections 1, 2.1 to 2.6, 5.1 to 5.7, 6.1, 7, 8.2, 8.6, 8.7, 14.1. Retrieved 2026-12-13. | [3] Sections 1, 2.1 to 2.4, 5.1 to 5.7, 6.1, 7, 8, 12.3, 14.1. Retrieved 2026-12-13. | [6] Sections 1, 2.1 to 2.3, 5.1 to 5.7, 6.1 (Tables 3 and 4), 7.1, 8.2, 8.6, 8.7, 14.1 (Table 5). Retrieved 2026-12-13. | [8] Author manuscript full text: Methods, Results, Discussion. Supplement not retrieved. Retrieved 2026-12-13. | [9] Open-access full text: Methods, Results, Tables 1 to 3, Figure 1, Discussion. Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-13",
+   "file": "evidence.md",
+   "section": "Disease-state definition",
+   "source_line": 13,
+   "text": "- Label wording differs: crizotinib and entrectinib are labeled for metastatic disease detected by an FDA-approved test; repotrectinib and taletrectinib for locally advanced or metastatic disease without an FDA-approved test; zidesamtinib for locally advanced or metastatic disease after a prior ROS1 kinase inhibitor. [^2][^3][^4][^5][^6]",
+   "source_ids": [
+    "s2",
+    "s3",
+    "s4",
+    "s5",
+    "s6"
+   ],
+   "location": "[2] Sections 1, 2.1 to 2.6, 5.1 to 5.7, 6.1, 7, 8.2, 8.6, 8.7, 14.1. Retrieved 2026-12-13. | [3] Sections 1, 2.1 to 2.4, 5.1 to 5.7, 6.1, 7, 8, 12.3, 14.1. Retrieved 2026-12-13. | [4] Sections 1.1, 2.1, 2.2, 2.5, 2.7, 2.8, 5.1 to 5.8, 6.1, 7, 8.2, 8.3, 8.6, 8.7, 14.1. Retrieved 2026-12-13. | [5] Sections 1.1, 2.1 to 2.3, 2.6 to 2.9, 5.1 to 5.7, 7, 8, 14.1 (Study 3, PROFILE 1001). Retrieved 2026-12-13. | [6] Sections 1, 2.1 to 2.3, 5.1 to 5.7, 6.1 (Tables 3 and 4), 7.1, 8.2, 8.6, 8.7, 14.1 (Table 5). Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-17",
+   "file": "evidence.md",
+   "section": "Diagnosis",
+   "source_line": 17,
+   "text": "- ROS1 fusions occur in up to 2% of NSCLC. Fusion partners vary; PROFILE 1001 identified 7 partners among 30 tested tumors. [^1][^10]",
+   "source_ids": [
+    "s1",
+    "s10"
+   ],
+   "location": "[1] Stage Information (AJCC version 9 tables; Evaluation of brain metastasis); Molecular features; ROS1-directed therapy. Full text read 2026-12-13. | [10] Abstract only. Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-18",
+   "file": "evidence.md",
+   "section": "Diagnosis",
+   "source_line": 18,
+   "text": "- Establish NSCLC histology on tissue or cytology. CAP/IASLC/AMP permits cytology specimens for molecular testing and cell-free DNA to rule in targetable alterations when tissue is limited or hard to obtain. [^32]",
+   "source_ids": [
+    "s32"
+   ],
+   "location": "[32] Abstract only. Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-19",
+   "file": "evidence.md",
+   "section": "Diagnosis",
+   "source_line": 19,
+   "text": "- Fusion partner did not correlate with crizotinib response or survival in PROFILE 1001, so the partner is documented but does not select the drug. [^10][^11]",
+   "source_ids": [
+    "s10",
+    "s11"
+   ],
+   "location": "[10] Abstract only. Retrieved 2026-12-13. | [11] Abstract only. Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-20",
+   "file": "evidence.md",
+   "section": "Diagnosis",
+   "source_line": 20,
+   "text": "- An isolated ROS1 point mutation or copy-number change is not a fusion and is outside this chapter's evidence. Pivotal trials enrolled fusions detected by local NGS, RT-PCR, FISH, or IHC (TRUST only), with central NGS confirmation of local FISH results in TRIDENT-1. [^2][^3][^6][^8]",
+   "source_ids": [
+    "s2",
+    "s3",
+    "s6",
+    "s8"
+   ],
+   "location": "[2] Sections 1, 2.1 to 2.6, 5.1 to 5.7, 6.1, 7, 8.2, 8.6, 8.7, 14.1. Retrieved 2026-12-13. | [3] Sections 1, 2.1 to 2.4, 5.1 to 5.7, 6.1, 7, 8, 12.3, 14.1. Retrieved 2026-12-13. | [6] Sections 1, 2.1 to 2.3, 5.1 to 5.7, 6.1 (Tables 3 and 4), 7.1, 8.2, 8.6, 8.7, 14.1 (Table 5). Retrieved 2026-12-13. | [8] Author manuscript full text: Methods, Results, Discussion. Supplement not retrieved. Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-24",
+   "file": "evidence.md",
+   "section": "Staging and risk classification",
+   "source_line": 24,
+   "text": "- Stage by AJCC version 9 TNM; molecular status does not change anatomic stage. [^1]",
+   "source_ids": [
+    "s1"
+   ],
+   "location": "[1] Stage Information (AJCC version 9 tables; Evaluation of brain metastasis); Molecular features; ROS1-directed therapy. Full text read 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-25",
+   "file": "evidence.md",
+   "section": "Staging and risk classification",
+   "source_line": 25,
+   "text": "- Brain MRI matters for drug choice: baseline CNS metastases were present in 24% of TKI-naïve and 46% of one-TKI-pretreated TRIDENT-1 patients, 23.1% and 48.7% in the pooled TRUST cohorts, and 49% of the ARROS-1 pretreated population. [^6][^8][^9]",
+   "source_ids": [
+    "s6",
+    "s8",
+    "s9"
+   ],
+   "location": "[6] Sections 1, 2.1 to 2.3, 5.1 to 5.7, 6.1 (Tables 3 and 4), 7.1, 8.2, 8.6, 8.7, 14.1 (Table 5). Retrieved 2026-12-13. | [8] Author manuscript full text: Methods, Results, Discussion. Supplement not retrieved. Retrieved 2026-12-13. | [9] Open-access full text: Methods, Results, Tables 1 to 3, Figure 1, Discussion. Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-26",
+   "file": "evidence.md",
+   "section": "Staging and risk classification",
+   "source_line": 26,
+   "text": "- In the entrectinib long-term analysis, patients with baseline CNS metastases had shorter median PFS (11.8 vs 21.1 months) than those without; this is a prognostic association in one single-arm dataset, not a treatment comparison. [^13]",
+   "source_ids": [
+    "s13"
+   ],
+   "location": "[13] Open-access full text: Methods, Results, Table 1, Table 3, safety. Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-27",
+   "file": "evidence.md",
+   "section": "Staging and risk classification",
+   "source_line": 27,
+   "text": "- Performance status: TRIDENT-1, TRUST and ARROS-1 enrolled ECOG 0 to 1 only; the entrectinib and lorlatinib studies allowed ECOG 0 to 2. Use in poorer performance status is outside the trial evidence. [^3][^6][^8][^12][^14]",
+   "source_ids": [
+    "s3",
+    "s6",
+    "s8",
+    "s12",
+    "s14"
+   ],
+   "location": "[3] Sections 1, 2.1 to 2.4, 5.1 to 5.7, 6.1, 7, 8, 12.3, 14.1. Retrieved 2026-12-13. | [6] Sections 1, 2.1 to 2.3, 5.1 to 5.7, 6.1 (Tables 3 and 4), 7.1, 8.2, 8.6, 8.7, 14.1 (Table 5). Retrieved 2026-12-13. | [8] Author manuscript full text: Methods, Results, Discussion. Supplement not retrieved. Retrieved 2026-12-13. | [12] Abstract only. Retrieved 2026-12-13. | [14] Abstract only. Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-31",
+   "file": "evidence.md",
+   "section": "Workup",
+   "source_line": 31,
+   "text": "- Obtain tissue adequate for histology, PD-L1 and broad molecular testing; CAP/IASLC/AMP recommends ROS1 testing for all patients with lung adenocarcinoma. [^32]",
+   "source_ids": [
+    "s32"
+   ],
+   "location": "[32] Abstract only. Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-32",
+   "file": "evidence.md",
+   "section": "Workup",
+   "source_line": 32,
+   "text": "- Baseline gadolinium brain MRI (required in TRUST) and chest/abdomen/pelvis CT. Evidence comparing brain MRI with CT comes from 332 potentially operable, neurologically asymptomatic patients only (nonsignificant trend favoring MRI, P = .069). [^1][^9]",
+   "source_ids": [
+    "s1",
+    "s9"
+   ],
+   "location": "[1] Stage Information (AJCC version 9 tables; Evaluation of brain metastasis); Molecular features; ROS1-directed therapy. Full text read 2026-12-13. | [9] Open-access full text: Methods, Results, Tables 1 to 3, Figure 1, Discussion. Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-33",
+   "file": "evidence.md",
+   "section": "Workup",
+   "source_line": 33,
+   "text": "- Before starting, per label: liver tests with bilirubin and uric acid (repotrectinib); liver tests, electrolytes, ECG and uric acid (taletrectinib); LVEF, QRS and QTc, electrolytes and uric acid (entrectinib); CPK, ECG, electrolytes, lipase and amylase (zidesamtinib); liver tests and CBC with differential on the crizotinib monitoring schedule. [^2][^3][^4][^5][^6]",
+   "source_ids": [
+    "s2",
+    "s3",
+    "s4",
+    "s5",
+    "s6"
+   ],
+   "location": "[2] Sections 1, 2.1 to 2.6, 5.1 to 5.7, 6.1, 7, 8.2, 8.6, 8.7, 14.1. Retrieved 2026-12-13. | [3] Sections 1, 2.1 to 2.4, 5.1 to 5.7, 6.1, 7, 8, 12.3, 14.1. Retrieved 2026-12-13. | [4] Sections 1.1, 2.1, 2.2, 2.5, 2.7, 2.8, 5.1 to 5.8, 6.1, 7, 8.2, 8.3, 8.6, 8.7, 14.1. Retrieved 2026-12-13. | [5] Sections 1.1, 2.1 to 2.3, 2.6 to 2.9, 5.1 to 5.7, 7, 8, 14.1 (Study 3, PROFILE 1001). Retrieved 2026-12-13. | [6] Sections 1, 2.1 to 2.3, 5.1 to 5.7, 6.1 (Tables 3 and 4), 7.1, 8.2, 8.6, 8.7, 14.1 (Table 5). Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-34",
+   "file": "evidence.md",
+   "section": "Workup",
+   "source_line": 34,
+   "text": "- Reconcile drug interactions before prescribing: CYP3A inhibitors/inducers for all five; P-gp inhibitors, sensitive CYP3A substrates and hormonal contraceptives (repotrectinib); PPIs, H2 blockers and QT-prolonging drugs (taletrectinib); QRS/QT-prolonging drugs (entrectinib); bradycardic and QT-prolonging drugs (crizotinib). [^2][^3][^4][^5][^6]",
+   "source_ids": [
+    "s2",
+    "s3",
+    "s4",
+    "s5",
+    "s6"
+   ],
+   "location": "[2] Sections 1, 2.1 to 2.6, 5.1 to 5.7, 6.1, 7, 8.2, 8.6, 8.7, 14.1. Retrieved 2026-12-13. | [3] Sections 1, 2.1 to 2.4, 5.1 to 5.7, 6.1, 7, 8, 12.3, 14.1. Retrieved 2026-12-13. | [4] Sections 1.1, 2.1, 2.2, 2.5, 2.7, 2.8, 5.1 to 5.8, 6.1, 7, 8.2, 8.3, 8.6, 8.7, 14.1. Retrieved 2026-12-13. | [5] Sections 1.1, 2.1 to 2.3, 2.6 to 2.9, 5.1 to 5.7, 7, 8, 14.1 (Study 3, PROFILE 1001). Retrieved 2026-12-13. | [6] Sections 1, 2.1 to 2.3, 5.1 to 5.7, 6.1 (Tables 3 and 4), 7.1, 8.2, 8.6, 8.7, 14.1 (Table 5). Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-35",
+   "file": "evidence.md",
+   "section": "Workup",
+   "source_line": 35,
+   "text": "- Verify pregnancy status where applicable and plan contraception per agent (see Approved drugs). [^2][^3][^4][^5][^6]",
+   "source_ids": [
+    "s2",
+    "s3",
+    "s4",
+    "s5",
+    "s6"
+   ],
+   "location": "[2] Sections 1, 2.1 to 2.6, 5.1 to 5.7, 6.1, 7, 8.2, 8.6, 8.7, 14.1. Retrieved 2026-12-13. | [3] Sections 1, 2.1 to 2.4, 5.1 to 5.7, 6.1, 7, 8, 12.3, 14.1. Retrieved 2026-12-13. | [4] Sections 1.1, 2.1, 2.2, 2.5, 2.7, 2.8, 5.1 to 5.8, 6.1, 7, 8.2, 8.3, 8.6, 8.7, 14.1. Retrieved 2026-12-13. | [5] Sections 1.1, 2.1 to 2.3, 2.6 to 2.9, 5.1 to 5.7, 7, 8, 14.1 (Study 3, PROFILE 1001). Retrieved 2026-12-13. | [6] Sections 1, 2.1 to 2.3, 5.1 to 5.7, 6.1 (Tables 3 and 4), 7.1, 8.2, 8.6, 8.7, 14.1 (Table 5). Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-41",
+   "file": "evidence.md",
+   "section": "Commercial tests",
+   "source_line": 41,
+   "text": "| Tissue NGS panel including ROS1 at diagnosis of advanced adenocarcinoma | Is there an actionable ROS1 fusion? | CAP/IASLC/AMP 2018 recommends ROS1 testing for all adenocarcinoma patients and NGS panels that cover additional genes [^32] | A positive fusion directs first-line ROS1 TKI therapy with a labeled agent. For immunotherapy, see the PD-L1 row [^2][^3][^4][^5] |",
+   "source_ids": [
+    "s2",
+    "s3",
+    "s4",
+    "s5",
+    "s32"
+   ],
+   "location": "[2] Sections 1, 2.1 to 2.6, 5.1 to 5.7, 6.1, 7, 8.2, 8.6, 8.7, 14.1. Retrieved 2026-12-13. | [3] Sections 1, 2.1 to 2.4, 5.1 to 5.7, 6.1, 7, 8, 12.3, 14.1. Retrieved 2026-12-13. | [4] Sections 1.1, 2.1, 2.2, 2.5, 2.7, 2.8, 5.1 to 5.8, 6.1, 7, 8.2, 8.3, 8.6, 8.7, 14.1. Retrieved 2026-12-13. | [5] Sections 1.1, 2.1 to 2.3, 2.6 to 2.9, 5.1 to 5.7, 7, 8, 14.1 (Study 3, PROFILE 1001). Retrieved 2026-12-13. | [32] Abstract only. Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-42",
+   "file": "evidence.md",
+   "section": "Commercial tests",
+   "source_line": 42,
+   "text": "| RNA-based NGS, or RNA after DNA-negative NGS | Was a fusion missed? | MSK series: targeted RNAseq of 254 DNA-driver-negative lung adenocarcinomas found a previously undetected alteration in 14% (36/254); fusions were enriched with TMB ≤5 mut/Mb [^19] | Request RNA fusion testing when DNA NGS finds no driver, especially with low TMB. The series is a single-center detection study, not an outcome comparison [^19] |",
+   "source_ids": [
+    "s19"
+   ],
+   "location": "[19] Abstract only. Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-43",
+   "file": "evidence.md",
+   "section": "Commercial tests",
+   "source_line": 43,
+   "text": "| Break-apart FISH | Fusion present by cytogenetics | PROFILE 1001 selected by FISH (≥15% of ≥50 nuclei) in 96% of patients; partners were identified separately by NGS or RT-PCR [^5][^10] | FISH does not name the partner or co-alterations; confirm by NGS when tissue allows. TRIDENT-1 required central NGS confirmation of local FISH results [^2][^10] |",
+   "source_ids": [
+    "s2",
+    "s5",
+    "s10"
+   ],
+   "location": "[2] Sections 1, 2.1 to 2.6, 5.1 to 5.7, 6.1, 7, 8.2, 8.6, 8.7, 14.1. Retrieved 2026-12-13. | [5] Sections 1.1, 2.1 to 2.3, 2.6 to 2.9, 5.1 to 5.7, 7, 8, 14.1 (Study 3, PROFILE 1001). Retrieved 2026-12-13. | [10] Abstract only. Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-44",
+   "file": "evidence.md",
+   "section": "Commercial tests",
+   "source_line": 44,
+   "text": "| ROS1 IHC | Screening | CAP/IASLC/AMP lists IHC as an alternative to FISH for ROS1 testing; TRUST accepted local IHC [^3][^32] | The retrieved guideline abstract does not state confirmation rules for a positive IHC; confirm with a molecular assay before treatment when feasible [^32] |",
+   "source_ids": [
+    "s3",
+    "s32"
+   ],
+   "location": "[3] Sections 1, 2.1 to 2.4, 5.1 to 5.7, 6.1, 7, 8, 12.3, 14.1. Retrieved 2026-12-13. | [32] Abstract only. Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-45",
+   "file": "evidence.md",
+   "section": "Commercial tests",
+   "source_line": 45,
+   "text": "| Plasma cfDNA NGS (for example FoundationOne Liquid CDx) | Fusion detection when tissue is limited or the patient cannot be biopsied | CAP/IASLC/AMP supports cfDNA to rule in targetable alterations when tissue is limited. FoundationOne Liquid CDx is an FDA plasma companion diagnostic for entrectinib; the entrectinib label allows plasma only when tissue is unavailable [^4][^22][^32] | Plasma is a rule-in test: a negative plasma result should prompt tissue testing rather than exclude a fusion [^4][^32] |",
+   "source_ids": [
+    "s4",
+    "s22",
+    "s32"
+   ],
+   "location": "[4] Sections 1.1, 2.1, 2.2, 2.5, 2.7, 2.8, 5.1 to 5.8, 6.1, 7, 8.2, 8.3, 8.6, 8.7, 14.1. Retrieved 2026-12-13. | [22] ROS1 rows. Retrieved 2026-12-13. | [32] Abstract only. Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-46",
+   "file": "evidence.md",
+   "section": "Commercial tests",
+   "source_line": 46,
+   "text": "| FDA companion diagnostics | Label-required test | Crizotinib: Oncomine Dx Target Test (tissue). Entrectinib: FoundationOne CDx (tissue) and FoundationOne Liquid CDx (plasma). No FDA-approved test exists for repotrectinib or taletrectinib selection [^2][^3][^22] | A validated laboratory-developed NGS result is clinically actionable; label wording matters for payer documentation [^2][^3][^4][^5] |",
+   "source_ids": [
+    "s2",
+    "s3",
+    "s4",
+    "s5",
+    "s22"
+   ],
+   "location": "[2] Sections 1, 2.1 to 2.6, 5.1 to 5.7, 6.1, 7, 8.2, 8.6, 8.7, 14.1. Retrieved 2026-12-13. | [3] Sections 1, 2.1 to 2.4, 5.1 to 5.7, 6.1, 7, 8, 12.3, 14.1. Retrieved 2026-12-13. | [4] Sections 1.1, 2.1, 2.2, 2.5, 2.7, 2.8, 5.1 to 5.8, 6.1, 7, 8.2, 8.3, 8.6, 8.7, 14.1. Retrieved 2026-12-13. | [5] Sections 1.1, 2.1 to 2.3, 2.6 to 2.9, 5.1 to 5.7, 7, 8, 14.1 (Study 3, PROFILE 1001). Retrieved 2026-12-13. | [22] ROS1 rows. Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-47",
+   "file": "evidence.md",
+   "section": "Commercial tests",
+   "source_line": 47,
+   "text": "| Resistance NGS at progression (plasma or tissue) | On-target mutation versus bypass versus histologic change | ROS1 mutations were found in 38% of post-crizotinib and 46% of post-lorlatinib tissue biopsies; G2032R in about one third [^17]. In TRIDENT-1 post-progression ctDNA, no emergent ROS1 mutation was seen in 14 TKI-naïve patients; 6 of 43 pretreated patients had one (5 G2032R) [^8] | G2032R supports repotrectinib, taletrectinib or zidesamtinib. Because plasma is a rule-in test, rebiopsy tissue when plasma is negative or transformation is suspected; only tissue shows small cell transformation [^6][^8][^9][^17][^18][^32] |",
+   "source_ids": [
+    "s6",
+    "s8",
+    "s9",
+    "s17",
+    "s18",
+    "s32"
+   ],
+   "location": "[6] Sections 1, 2.1 to 2.3, 5.1 to 5.7, 6.1 (Tables 3 and 4), 7.1, 8.2, 8.6, 8.7, 14.1 (Table 5). Retrieved 2026-12-13. | [8] Author manuscript full text: Methods, Results, Discussion. Supplement not retrieved. Retrieved 2026-12-13. | [9] Open-access full text: Methods, Results, Tables 1 to 3, Figure 1, Discussion. Retrieved 2026-12-13. | [17] Abstract only. Retrieved 2026-12-13. | [18] Abstract only. Retrieved 2026-12-13. | [32] Abstract only. Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-48",
+   "file": "evidence.md",
+   "section": "Commercial tests",
+   "source_line": 48,
+   "text": "| PD-L1 IHC | Immunotherapy eligibility | ROS1 ORR with PD-1/PD-L1 monotherapy was 17% in 7 registry patients [^16] | PD-L1 does not override a ROS1 fusion in first-line selection; the registry authors advise targeted therapy and chemotherapy before single-agent immunotherapy [^16] |",
+   "source_ids": [
+    "s16"
+   ],
+   "location": "[16] Abstract only. Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-52",
+   "file": "evidence.md",
+   "section": "Treatment selection and sequencing",
+   "source_line": 52,
+   "text": "No randomized trial has compared ROS1 TKIs with each other or with chemotherapy, and all ORR, DOR and PFS values below come from single-arm cohorts with different eligibility and cutoffs. Randomized comparisons against crizotinib are ongoing. [^8][^9][^28][^29][^30]",
+   "source_ids": [
+    "s8",
+    "s9",
+    "s28",
+    "s29",
+    "s30"
+   ],
+   "location": "[8] Author manuscript full text: Methods, Results, Discussion. Supplement not retrieved. Retrieved 2026-12-13. | [9] Open-access full text: Methods, Results, Tables 1 to 3, Figure 1, Discussion. Retrieved 2026-12-13. | [28] Status, primary outcome. Retrieved 2026-12-13. | [29] Status, primary outcome. Retrieved 2026-12-13. | [30] Status, arms, eligibility. Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-56",
+   "file": "evidence.md",
+   "section": "Treatment selection and sequencing",
+   "source_line": 56,
+   "text": "| ROS1 TKI-naïve (prior chemotherapy allowed) | Repotrectinib, taletrectinib, entrectinib or crizotinib (all FDA-labeled). Choose by CNS disease, toxicity profile, food and interaction constraints. Zidesamtinib is not labeled first line [^2][^3][^4][^5][^6] | Single-arm ORR in ROS1 TKI-naïve cohorts: repotrectinib 79% (n=71; 28% prior chemotherapy with or without immunotherapy), taletrectinib 88.8% (n=160 pooled; 20% prior chemotherapy), entrectinib 68% (n=168; 63% at least one prior metastatic-line treatment), crizotinib 72% (n=53; label cohort of 50 had 80% prior platinum and 14% no prior systemic therapy). Median PFS 35.7, 45.6, 15.7 and 19.3 months. Differences in prior chemotherapy, CNS disease and follow-up preclude ranking; randomized trials versus crizotinib are pending [^5][^8][^9][^11][^13][^28][^30] |",
+   "source_ids": [
+    "s2",
+    "s3",
+    "s4",
+    "s5",
+    "s6",
+    "s8",
+    "s9",
+    "s11",
+    "s13",
+    "s28",
+    "s30"
+   ],
+   "location": "[2] Sections 1, 2.1 to 2.6, 5.1 to 5.7, 6.1, 7, 8.2, 8.6, 8.7, 14.1. Retrieved 2026-12-13. | [3] Sections 1, 2.1 to 2.4, 5.1 to 5.7, 6.1, 7, 8, 12.3, 14.1. Retrieved 2026-12-13. | [4] Sections 1.1, 2.1, 2.2, 2.5, 2.7, 2.8, 5.1 to 5.8, 6.1, 7, 8.2, 8.3, 8.6, 8.7, 14.1. Retrieved 2026-12-13. | [5] Sections 1.1, 2.1 to 2.3, 2.6 to 2.9, 5.1 to 5.7, 7, 8, 14.1 (Study 3, PROFILE 1001). Retrieved 2026-12-13. | [6] Sections 1, 2.1 to 2.3, 5.1 to 5.7, 6.1 (Tables 3 and 4), 7.1, 8.2, 8.6, 8.7, 14.1 (Table 5). Retrieved 2026-12-13. | [8] Author manuscript full text: Methods, Results, Discussion. Supplement not retrieved. Retrieved 2026-12-13. | [9] Open-access full text: Methods, Results, Tables 1 to 3, Figure 1, Discussion. Retrieved 2026-12-13. | [11] Abstract only. Retrieved 2026-12-13. | [13] Open-access full text: Methods, Results, Table 1, Table 3, safety. Retrieved 2026-12-13. | [28] Status, primary outcome. Retrieved 2026-12-13. | [30] Status, arms, eligibility. Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-57",
+   "file": "evidence.md",
+   "section": "Treatment selection and sequencing",
+   "source_line": 57,
+   "text": "| TKI-naïve with brain metastases | Favor a CNS-active agent: repotrectinib, taletrectinib or entrectinib [^8][^9][^13] | Intracranial ORR: repotrectinib 8/9, taletrectinib 13/17 (76.5%), entrectinib 20/25 (80%) in measurable CNS disease. Crizotinib achieves low cerebrospinal fluid concentrations per the TRIDENT-1 authors [^8][^9][^13] |",
+   "source_ids": [
+    "s8",
+    "s9",
+    "s13"
+   ],
+   "location": "[8] Author manuscript full text: Methods, Results, Discussion. Supplement not retrieved. Retrieved 2026-12-13. | [9] Open-access full text: Methods, Results, Tables 1 to 3, Figure 1, Discussion. Retrieved 2026-12-13. | [13] Open-access full text: Methods, Results, Table 1, Table 3, safety. Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-58",
+   "file": "evidence.md",
+   "section": "Treatment selection and sequencing",
+   "source_line": 58,
+   "text": "| Fusion found during first-line chemotherapy with or without immunotherapy | Plan a switch to a ROS1 TKI; timing (immediately or after the current cycles) is a clinical judgment [^2][^3] | No ROS1 data on timing. Labels do not restrict use by prior chemotherapy; 28% of TRIDENT-1 TKI-naïve patients had prior chemotherapy and/or immunotherapy, and TRUST TKI-naïve patients with prior chemotherapy had ORR 87.5% (n=32) [^2][^9] |",
+   "source_ids": [
+    "s2",
+    "s3",
+    "s9"
+   ],
+   "location": "[2] Sections 1, 2.1 to 2.6, 5.1 to 5.7, 6.1, 7, 8.2, 8.6, 8.7, 14.1. Retrieved 2026-12-13. | [3] Sections 1, 2.1 to 2.4, 5.1 to 5.7, 6.1, 7, 8, 12.3, 14.1. Retrieved 2026-12-13. | [9] Open-access full text: Methods, Results, Tables 1 to 3, Figure 1, Discussion. Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-59",
+   "file": "evidence.md",
+   "section": "Treatment selection and sequencing",
+   "source_line": 59,
+   "text": "| Progression after one first-generation TKI (crizotinib or entrectinib) | Repotrectinib, taletrectinib or zidesamtinib (labeled); lorlatinib is off-label with phase 1 to 2 data. Resistance NGS first when feasible [^2][^3][^6][^14][^15] | ORR: repotrectinib 38% (n=56, no prior chemotherapy or immunotherapy); taletrectinib 55.8% (n=113, over 90% post-crizotinib); zidesamtinib 49% (n=59, one prior TKI); lorlatinib 35% (n=40, post-crizotinib only). After entrectinib the data are small: repotrectinib 2/9 (22%) and taletrectinib 8/10 responded [^6][^8][^9][^14] |",
+   "source_ids": [
+    "s2",
+    "s3",
+    "s6",
+    "s8",
+    "s9",
+    "s14",
+    "s15"
+   ],
+   "location": "[2] Sections 1, 2.1 to 2.6, 5.1 to 5.7, 6.1, 7, 8.2, 8.6, 8.7, 14.1. Retrieved 2026-12-13. | [3] Sections 1, 2.1 to 2.4, 5.1 to 5.7, 6.1, 7, 8, 12.3, 14.1. Retrieved 2026-12-13. | [6] Sections 1, 2.1 to 2.3, 5.1 to 5.7, 6.1 (Tables 3 and 4), 7.1, 8.2, 8.6, 8.7, 14.1 (Table 5). Retrieved 2026-12-13. | [8] Author manuscript full text: Methods, Results, Discussion. Supplement not retrieved. Retrieved 2026-12-13. | [9] Open-access full text: Methods, Results, Tables 1 to 3, Figure 1, Discussion. Retrieved 2026-12-13. | [14] Abstract only. Retrieved 2026-12-13. | [15] Section 1 only (ALK indication). Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-60",
+   "file": "evidence.md",
+   "section": "Treatment selection and sequencing",
+   "source_line": 60,
+   "text": "| Progression after repotrectinib, taletrectinib, lorlatinib or two or more TKIs | Zidesamtinib (labeled after any prior ROS1 kinase inhibitor); repotrectinib or taletrectinib if not previously given (labels carry no line restriction); otherwise a clinical trial or histology-appropriate chemotherapy [^2][^3][^6][^20] | ARROS-1 ORR 38% (95% CI 26 to 52) in 58 patients with two or more prior ROS1 TKIs, 93% of whom had lorlatinib, repotrectinib and/or taletrectinib; results are not reported separately by prior next-generation agent. TRIDENT-1 two-TKI-pretreated, chemotherapy-naïve cohort: ORR 28% (n=18). No data address switching between repotrectinib and taletrectinib [^6][^8] |",
+   "source_ids": [
+    "s2",
+    "s3",
+    "s6",
+    "s8",
+    "s20"
+   ],
+   "location": "[2] Sections 1, 2.1 to 2.6, 5.1 to 5.7, 6.1, 7, 8.2, 8.6, 8.7, 14.1. Retrieved 2026-12-13. | [3] Sections 1, 2.1 to 2.4, 5.1 to 5.7, 6.1, 7, 8, 12.3, 14.1. Retrieved 2026-12-13. | [6] Sections 1, 2.1 to 2.3, 5.1 to 5.7, 6.1 (Tables 3 and 4), 7.1, 8.2, 8.6, 8.7, 14.1 (Table 5). Retrieved 2026-12-13. | [8] Author manuscript full text: Methods, Results, Discussion. Supplement not retrieved. Retrieved 2026-12-13. | [20] Abstract only. Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-61",
+   "file": "evidence.md",
+   "section": "Treatment selection and sequencing",
+   "source_line": 61,
+   "text": "| G2032R solvent-front mutation | Repotrectinib, taletrectinib or zidesamtinib [^6][^8][^9] | Response: repotrectinib 10/17 (59%), taletrectinib 8/13 (61.5%), zidesamtinib 14/26 (54%). Crizotinib, entrectinib and lorlatinib have not shown substantial G2032R activity [^6][^8][^9] |",
+   "source_ids": [
+    "s6",
+    "s8",
+    "s9"
+   ],
+   "location": "[6] Sections 1, 2.1 to 2.3, 5.1 to 5.7, 6.1 (Tables 3 and 4), 7.1, 8.2, 8.6, 8.7, 14.1 (Table 5). Retrieved 2026-12-13. | [8] Author manuscript full text: Methods, Results, Discussion. Supplement not retrieved. Retrieved 2026-12-13. | [9] Open-access full text: Methods, Results, Tables 1 to 3, Figure 1, Discussion. Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-62",
+   "file": "evidence.md",
+   "section": "Treatment selection and sequencing",
+   "source_line": 62,
+   "text": "| Other on-target mutations (L2086F, D2033N, compound) | Clinical trial | L2086F was refractory to lorlatinib in Ba/F3 models; steric interference with crizotinib and entrectinib was predicted by structural modeling only. Cabozantinib produced responses in 3/7 pretreated patients in a phase 2 study (investigational, off-label) [^17][^21] |",
+   "source_ids": [
+    "s17",
+    "s21"
+   ],
+   "location": "[17] Abstract only. Retrieved 2026-12-13. | [21] Abstract only. Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-63",
+   "file": "evidence.md",
+   "section": "Treatment selection and sequencing",
+   "source_line": 63,
+   "text": "| Bypass or ROS1-independent resistance (MET amplification, KRAS, NRAS, MAP2K1) | Clinical trial; histology-appropriate chemotherapy [^17][^20] | Each found in about 4% of post-lorlatinib biopsies. No prospective ROS1 trial of a bypass-directed combination was identified [^17] |",
+   "source_ids": [
+    "s17",
+    "s20"
+   ],
+   "location": "[17] Abstract only. Retrieved 2026-12-13. | [20] Abstract only. Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-64",
+   "file": "evidence.md",
+   "section": "Treatment selection and sequencing",
+   "source_line": 64,
+   "text": "| Small cell transformation | Tissue rebiopsy; manage by the new histology within multidisciplinary review | One autopsy series of a single patient showed SCLC transformation with RB1/TP53 inactivation and loss of ROS1 fusion expression after sequential ROS1 TKIs. Frequency in ROS1 disease is unknown; do not import EGFR rates [^18] |",
+   "source_ids": [
+    "s18"
+   ],
+   "location": "[18] Abstract only. Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-65",
+   "file": "evidence.md",
+   "section": "Treatment selection and sequencing",
+   "source_line": 65,
+   "text": "| Intolerance without progression | Dose reduce per label first; if intolerable, switch to another ROS1 TKI with a different toxicity profile | No prospective ROS1 intolerance-switch cohort. Toxicity profiles differ (neurologic for repotrectinib and entrectinib, hepatic and gastrointestinal for taletrectinib, edema and neuropathy for zidesamtinib), but comparisons are cross-trial. Post-intolerance efficacy cannot be inferred from post-progression ORR [^2][^3][^4][^6][^9] |",
+   "source_ids": [
+    "s2",
+    "s3",
+    "s4",
+    "s6",
+    "s9"
+   ],
+   "location": "[2] Sections 1, 2.1 to 2.6, 5.1 to 5.7, 6.1, 7, 8.2, 8.6, 8.7, 14.1. Retrieved 2026-12-13. | [3] Sections 1, 2.1 to 2.4, 5.1 to 5.7, 6.1, 7, 8, 12.3, 14.1. Retrieved 2026-12-13. | [4] Sections 1.1, 2.1, 2.2, 2.5, 2.7, 2.8, 5.1 to 5.8, 6.1, 7, 8.2, 8.3, 8.6, 8.7, 14.1. Retrieved 2026-12-13. | [6] Sections 1, 2.1 to 2.3, 5.1 to 5.7, 6.1 (Tables 3 and 4), 7.1, 8.2, 8.6, 8.7, 14.1 (Table 5). Retrieved 2026-12-13. | [9] Open-access full text: Methods, Results, Tables 1 to 3, Figure 1, Discussion. Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-66",
+   "file": "evidence.md",
+   "section": "Treatment selection and sequencing",
+   "source_line": 66,
+   "text": "| CNS-only or limited progression on a ROS1 TKI | Multidisciplinary review of local therapy (for example SRS) while continuing the TKI, or switch to a CNS-active TKI not previously given [^8][^9][^13] | The pivotal ROS1 studies did not test local therapy or treatment beyond progression. Entrectinib after CNS-only progression on crizotinib: 2/18 responded, intracranial 1/7 [^6][^8][^9][^13] |",
+   "source_ids": [
+    "s6",
+    "s8",
+    "s9",
+    "s13"
+   ],
+   "location": "[6] Sections 1, 2.1 to 2.3, 5.1 to 5.7, 6.1 (Tables 3 and 4), 7.1, 8.2, 8.6, 8.7, 14.1 (Table 5). Retrieved 2026-12-13. | [8] Author manuscript full text: Methods, Results, Discussion. Supplement not retrieved. Retrieved 2026-12-13. | [9] Open-access full text: Methods, Results, Tables 1 to 3, Figure 1, Discussion. Retrieved 2026-12-13. | [13] Open-access full text: Methods, Results, Table 1, Table 3, safety. Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-67",
+   "file": "evidence.md",
+   "section": "Treatment selection and sequencing",
+   "source_line": 67,
+   "text": "| ROS1 TKI options exhausted or broad progression | Histology-appropriate platinum doublet (pemetrexed-based for nonsquamous) or a trial [^20] | Retrospective East Asian series: pemetrexed-based ORR 57.9% in 19 ROS1 patients, before modern TKI sequencing [^20]. PD-1/PD-L1 monotherapy ORR 17% in 7 ROS1 patients (IMMUNOTARGET, retrospective). No prospective data for chemoimmunotherapy after ROS1 TKIs were identified [^16][^20] |",
+   "source_ids": [
+    "s16",
+    "s20"
+   ],
+   "location": "[16] Abstract only. Retrieved 2026-12-13. | [20] Abstract only. Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-71",
+   "file": "evidence.md",
+   "section": "Approved drugs and regimens",
+   "source_line": 71,
+   "text": "All agents are continuous oral monotherapy until progression or unacceptable toxicity, with no fixed duration. None is approved in combination. [^2][^3][^4][^5][^6]",
+   "source_ids": [
+    "s2",
+    "s3",
+    "s4",
+    "s5",
+    "s6"
+   ],
+   "location": "[2] Sections 1, 2.1 to 2.6, 5.1 to 5.7, 6.1, 7, 8.2, 8.6, 8.7, 14.1. Retrieved 2026-12-13. | [3] Sections 1, 2.1 to 2.4, 5.1 to 5.7, 6.1, 7, 8, 12.3, 14.1. Retrieved 2026-12-13. | [4] Sections 1.1, 2.1, 2.2, 2.5, 2.7, 2.8, 5.1 to 5.8, 6.1, 7, 8.2, 8.3, 8.6, 8.7, 14.1. Retrieved 2026-12-13. | [5] Sections 1.1, 2.1 to 2.3, 2.6 to 2.9, 5.1 to 5.7, 7, 8, 14.1 (Study 3, PROFILE 1001). Retrieved 2026-12-13. | [6] Sections 1, 2.1 to 2.3, 5.1 to 5.7, 6.1 (Tables 3 and 4), 7.1, 8.2, 8.6, 8.7, 14.1 (Table 5). Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-75",
+   "file": "evidence.md",
+   "section": "Approved drugs and regimens",
+   "source_line": 75,
+   "text": "| Repotrectinib. Adults with locally advanced or metastatic ROS1-positive NSCLC; no FDA-approved test available | 160 mg once daily for 14 days, then 160 mg twice daily, with or without food. Missed or vomited dose: skip [^2] | 120 then 80 mg at the current schedule. Dose not established for eGFR <30 or moderate/severe hepatic impairment [^2] | Avoid strong/moderate CYP3A inhibitors (stop 3 to 5 half-lives before starting), P-gp inhibitors, strong/moderate CYP3A inducers, sensitive CYP3A substrates and hormonal contraceptives. Nonhormonal contraception for 2 months (female) and 4 months (male partner) after the last dose; no breastfeeding for 10 days [^2] |",
+   "source_ids": [
+    "s2"
+   ],
+   "location": "[2] Sections 1, 2.1 to 2.6, 5.1 to 5.7, 6.1, 7, 8.2, 8.6, 8.7, 14.1. Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-76",
+   "file": "evidence.md",
+   "section": "Approved drugs and regimens",
+   "source_line": 76,
+   "text": "| Taletrectinib. Adults with locally advanced or metastatic ROS1-positive NSCLC; no FDA-approved test available | 600 mg once daily on an empty stomach, no food 2 hours before and after; avoid grapefruit; sun protection. Missed dose or vomiting: take the next dose at its scheduled time the following day. Sun protection during treatment and for at least 5 days after stopping [^3] | 400 then 200 mg daily; stop if 200 mg is not tolerated. Effects of moderate/severe hepatic impairment or eGFR <30 are unknown [^3] | Avoid strong/moderate CYP3A inhibitors and inducers, PPIs, H2 blockers and QT-prolonging drugs; separate antacids by 2 hours. Food increases AUC 1.5-fold. Contraception and no breastfeeding for 3 weeks [^3] |",
+   "source_ids": [
+    "s3"
+   ],
+   "location": "[3] Sections 1, 2.1 to 2.4, 5.1 to 5.7, 6.1, 7, 8, 12.3, 14.1. Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-77",
+   "file": "evidence.md",
+   "section": "Approved drugs and regimens",
+   "source_line": 77,
+   "text": "| Entrectinib. Adults with metastatic ROS1-positive NSCLC detected by an FDA-approved test | 600 mg once daily with or without food. Missed dose: make up unless the next dose is due within 12 hours; vomiting immediately after a dose: repeat it [^4] | 400 then 200 mg daily. If a moderate or strong CYP3A inhibitor is unavoidable, 200 or 100 mg daily for 14 days or less. Not studied at CrCl <30; moderate/severe hepatic impairment effect unknown [^4] | Avoid strong/moderate CYP3A inhibitors, inducers, grapefruit and QRS/QT-prolonging drugs. Contraception 5 weeks (female), 3 months (male partner); no breastfeeding for 7 days [^4] |",
+   "source_ids": [
+    "s4"
+   ],
+   "location": "[4] Sections 1.1, 2.1, 2.2, 2.5, 2.7, 2.8, 5.1 to 5.8, 6.1, 7, 8.2, 8.3, 8.6, 8.7, 14.1. Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-78",
+   "file": "evidence.md",
+   "section": "Approved drugs and regimens",
+   "source_line": 78,
+   "text": "| Crizotinib. Adults with metastatic ROS1-positive NSCLC detected by an FDA-approved test | 250 mg twice daily. Missed dose: make up unless the next dose is due within 6 hours; vomiting: no extra dose [^5] | 200 mg twice daily, then 250 mg once daily. Moderate hepatic impairment starts at 200 mg twice daily; severe hepatic impairment or CrCl <30 without dialysis at 250 mg daily [^5] | Avoid strong CYP3A inhibitors (or reduce to 250 mg daily) and inducers, sensitive CYP3A substrates, QT-prolonging and bradycardic drugs. Contraception 45 days (female); condoms 90 days (male); no breastfeeding for 45 days [^5] |",
+   "source_ids": [
+    "s5"
+   ],
+   "location": "[5] Sections 1.1, 2.1 to 2.3, 2.6 to 2.9, 5.1 to 5.7, 7, 8, 14.1 (Study 3, PROFILE 1001). Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-79",
+   "file": "evidence.md",
+   "section": "Approved drugs and regimens",
+   "source_line": 79,
+   "text": "| Zidesamtinib. Adults with locally advanced or metastatic ROS1-positive NSCLC who received a prior ROS1 kinase inhibitor. Label section 1 carries no accelerated-approval statement; FDA approval 22 July 2026 | 100 mg once daily with or without food; swallow whole. Missed dose: take if within 12 hours of the scheduled time, otherwise skip; vomiting: no extra dose [^6][^7] | 75 then 50 mg daily; stop if 50 mg is not tolerated; do not re-escalate. Severe renal or hepatic impairment not characterized [^6] | Avoid strong/moderate CYP3A inhibitors and inducers. Contraception 6 months (female) and 3 months (male partner); no breastfeeding for 1 week [^6] |",
+   "source_ids": [
+    "s6",
+    "s7"
+   ],
+   "location": "[6] Sections 1, 2.1 to 2.3, 5.1 to 5.7, 6.1 (Tables 3 and 4), 7.1, 8.2, 8.6, 8.7, 14.1 (Table 5). Retrieved 2026-12-13. | [7] Indication and ARROS-1 paragraphs. Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-81",
+   "file": "evidence.md",
+   "section": "Approved drugs and regimens",
+   "source_line": 81,
+   "text": "Lorlatinib is labeled only for ALK-positive NSCLC, so ROS1 use is off-label and rests on phase 1 to 2 data. Cabozantinib for ROS1 resistance is investigational. No ROS1 drug appears on the FDA withdrawn accelerated-approval list (current 5 October 2026). [^14][^15][^21][^23]",
+   "source_ids": [
+    "s14",
+    "s15",
+    "s21",
+    "s23"
+   ],
+   "location": "[14] Abstract only. Retrieved 2026-12-13. | [15] Section 1 only (ALK indication). Retrieved 2026-12-13. | [21] Abstract only. Retrieved 2026-12-13. | [23] Full list checked for ROS1 agents. Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-85",
+   "file": "evidence.md",
+   "section": "Counseling, toxicity, and monitoring",
+   "source_line": 85,
+   "text": "- Benefit framing: treatment aims for prolonged disease control, not cure. All efficacy estimates are single-arm with no randomized comparator. [^8][^9][^11][^13]",
+   "source_ids": [
+    "s8",
+    "s9",
+    "s11",
+    "s13"
+   ],
+   "location": "[8] Author manuscript full text: Methods, Results, Discussion. Supplement not retrieved. Retrieved 2026-12-13. | [9] Open-access full text: Methods, Results, Tables 1 to 3, Figure 1, Discussion. Retrieved 2026-12-13. | [11] Abstract only. Retrieved 2026-12-13. | [13] Open-access full text: Methods, Results, Table 1, Table 3, safety. Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-86",
+   "file": "evidence.md",
+   "section": "Counseling, toxicity, and monitoring",
+   "source_line": 86,
+   "text": "- For response and PFS figures to quote, use the single-arm results in the ROS1 TKI-naïve and post-one-TKI rows of Treatment selection and sequencing. Prior chemotherapy, CNS disease and follow-up differ between cohorts, so the figures do not rank the drugs. [^5][^6][^8][^9][^11][^13]",
+   "source_ids": [
+    "s5",
+    "s6",
+    "s8",
+    "s9",
+    "s11",
+    "s13"
+   ],
+   "location": "[5] Sections 1.1, 2.1 to 2.3, 2.6 to 2.9, 5.1 to 5.7, 7, 8, 14.1 (Study 3, PROFILE 1001). Retrieved 2026-12-13. | [6] Sections 1, 2.1 to 2.3, 5.1 to 5.7, 6.1 (Tables 3 and 4), 7.1, 8.2, 8.6, 8.7, 14.1 (Table 5). Retrieved 2026-12-13. | [8] Author manuscript full text: Methods, Results, Discussion. Supplement not retrieved. Retrieved 2026-12-13. | [9] Open-access full text: Methods, Results, Tables 1 to 3, Figure 1, Discussion. Retrieved 2026-12-13. | [11] Abstract only. Retrieved 2026-12-13. | [13] Open-access full text: Methods, Results, Table 1, Table 3, safety. Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-90",
+   "file": "evidence.md",
+   "section": "Counseling, toxicity, and monitoring",
+   "source_line": 90,
+   "text": "| Repotrectinib (n=426, label and NEJM) | Serious 35%; fatal 3.5% (label); grade ≥3 treatment-emergent adverse events 29% (NEJM) [^2][^8] | 7%; dose reduction 38% [^2] | Dizziness 65% (grade 3 2.8%), ataxia 28%, cognitive impairment 25%, ALT 38% and AST 41%, myalgia 13%, ILD/pneumonitis 3.1%, fractures 2.3% [^2] |",
+   "source_ids": [
+    "s2",
+    "s8"
+   ],
+   "location": "[2] Sections 1, 2.1 to 2.6, 5.1 to 5.7, 6.1, 7, 8.2, 8.6, 8.7, 14.1. Retrieved 2026-12-13. | [8] Author manuscript full text: Methods, Results, Discussion. Supplement not retrieved. Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-91",
+   "file": "evidence.md",
+   "section": "Counseling, toxicity, and monitoring",
+   "source_line": 91,
+   "text": "| Taletrectinib (label NSCLC n=337; JCO pooled n=352) | Serious 31% and fatal 5% (18 patients) in the label NSCLC safety set (n=337); grade ≥3 treatment-emergent 51.4% and treatment-related 33.0% (JCO, n=352) [^3][^9] | 7%; dose reduction 29% [^3] | AST 88% (grade 3 to 4 10%), ALT 85% (13%), diarrhea 63.6%, nausea 46.3%, QTcF increase >60 ms 13%, QTcF >500 ms 2.6%, ILD 2.3%, fatal liver events 0.6% [^3][^9] |",
+   "source_ids": [
+    "s3",
+    "s9"
+   ],
+   "location": "[3] Sections 1, 2.1 to 2.4, 5.1 to 5.7, 6.1, 7, 8, 12.3, 14.1. Retrieved 2026-12-13. | [9] Open-access full text: Methods, Results, Tables 1 to 3, Figure 1, Discussion. Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-92",
+   "file": "evidence.md",
+   "section": "Counseling, toxicity, and monitoring",
+   "source_line": 92,
+   "text": "| Entrectinib (n=355, label) | Serious 39%; grade 3 to 4 60% [^4] | 9%; dose reduction 29% [^4] | Dizziness 38%, cognitive impairment 27%, vision changes 21%, fractures 5% of adults, CHF 3.4%, grade 3 to 4 weight increase 8% in the 2020 ROS1 analysis [^4][^12] |",
+   "source_ids": [
+    "s4",
+    "s12"
+   ],
+   "location": "[4] Sections 1.1, 2.1, 2.2, 2.5, 2.7, 2.8, 5.1 to 5.8, 6.1, 7, 8.2, 8.3, 8.6, 8.7, 14.1. Retrieved 2026-12-13. | [12] Abstract only. Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-93",
+   "file": "evidence.md",
+   "section": "Counseling, toxicity, and monitoring",
+   "source_line": 93,
+   "text": "| Crizotinib (NSCLC n=1719, label) | No grade ≥4 treatment-related events in the ROS1 PROFILE 1001 update [^11] | Transaminase discontinuation 1.0% [^5] | ALT >5 times ULN 11%, bradycardia 13%, ILD 2.9%, QTcF ≥500 ms 2.1%, grade 4 visual field defect 0.2% [^5] |",
+   "source_ids": [
+    "s5",
+    "s11"
+   ],
+   "location": "[5] Sections 1.1, 2.1 to 2.3, 2.6 to 2.9, 5.1 to 5.7, 7, 8, 14.1 (Study 3, PROFILE 1001). Retrieved 2026-12-13. | [11] Abstract only. Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-94",
+   "file": "evidence.md",
+   "section": "Counseling, toxicity, and monitoring",
+   "source_line": 94,
+   "text": "| Zidesamtinib (n=432 ARROS-1, label) | Serious 22%; fatal 2.3% [^6] | 2.3%; dose reduction 10% [^6] | Edema 38%, peripheral neuropathy 25%, CNS adverse reactions 25% (grade 3 to 4 2.5%), lipase increase 26% (grade 3 to 4 8%), CPK increase 37%, pneumonia 11% (grade 3 to 4 6%), ILD 1.8% [^6] |",
+   "source_ids": [
+    "s6"
+   ],
+   "location": "[6] Sections 1, 2.1 to 2.3, 5.1 to 5.7, 6.1 (Tables 3 and 4), 7.1, 8.2, 8.6, 8.7, 14.1 (Table 5). Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-96",
+   "file": "evidence.md",
+   "section": "Counseling, toxicity, and monitoring",
+   "source_line": 96,
+   "text": "These rates come from separate single-arm safety populations with different event definitions (label adverse reactions, treatment-emergent or treatment-related events); compare like with like only. [^2][^3][^4][^5][^6][^8][^9]",
+   "source_ids": [
+    "s2",
+    "s3",
+    "s4",
+    "s5",
+    "s6",
+    "s8",
+    "s9"
+   ],
+   "location": "[2] Sections 1, 2.1 to 2.6, 5.1 to 5.7, 6.1, 7, 8.2, 8.6, 8.7, 14.1. Retrieved 2026-12-13. | [3] Sections 1, 2.1 to 2.4, 5.1 to 5.7, 6.1, 7, 8, 12.3, 14.1. Retrieved 2026-12-13. | [4] Sections 1.1, 2.1, 2.2, 2.5, 2.7, 2.8, 5.1 to 5.8, 6.1, 7, 8.2, 8.3, 8.6, 8.7, 14.1. Retrieved 2026-12-13. | [5] Sections 1.1, 2.1 to 2.3, 2.6 to 2.9, 5.1 to 5.7, 7, 8, 14.1 (Study 3, PROFILE 1001). Retrieved 2026-12-13. | [6] Sections 1, 2.1 to 2.3, 5.1 to 5.7, 6.1 (Tables 3 and 4), 7.1, 8.2, 8.6, 8.7, 14.1 (Table 5). Retrieved 2026-12-13. | [8] Author manuscript full text: Methods, Results, Discussion. Supplement not retrieved. Retrieved 2026-12-13. | [9] Open-access full text: Methods, Results, Tables 1 to 3, Figure 1, Discussion. Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-102",
+   "file": "evidence.md",
+   "section": "On-treatment monitoring",
+   "source_line": 102,
+   "text": "| Repotrectinib | Liver tests every 2 weeks in month 1 then monthly; CPK every 2 weeks in month 1 and for muscle symptoms; uric acid at baseline and periodically [^2] | Dizziness, unsteadiness, memory or attention change: no driving; hold for intolerable grade 2, reduce for grade 3, stop for grade 4. Any suspected ILD: hold; confirmed ILD: stop permanently. ALT/AST >3 times ULN with bilirubin >1.5 times ULN: stop [^2] |",
+   "source_ids": [
+    "s2"
+   ],
+   "location": "[2] Sections 1, 2.1 to 2.6, 5.1 to 5.7, 6.1, 7, 8.2, 8.6, 8.7, 14.1. Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-103",
+   "file": "evidence.md",
+   "section": "On-treatment monitoring",
+   "source_line": 103,
+   "text": "| Taletrectinib | Liver tests every 2 weeks for 2 months then monthly; ECG and electrolytes at baseline and periodically; uric acid; CPK every 2 weeks in month 1 [^3] | Grade 3 or 4 transaminases: hold and resume reduced within 6 weeks. ALT/AST ≥3 times ULN with bilirubin ≥2 times ULN: stop. Suspected ILD: hold; grade 1 resume same dose, grade 2 reduce, grade 3 to 4 stop. QTc 481 to 500 ms: hold, correct electrolytes and drugs, same dose; QTc ≥501 ms or increase >60 ms: hold, then reduced dose; torsade or serious arrhythmia: stop [^3] |",
+   "source_ids": [
+    "s3"
+   ],
+   "location": "[3] Sections 1, 2.1 to 2.4, 5.1 to 5.7, 6.1, 7, 8, 12.3, 14.1. Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-104",
+   "file": "evidence.md",
+   "section": "On-treatment monitoring",
+   "source_line": 104,
+   "text": "| Entrectinib | Liver tests every 2 weeks in month 1 then monthly; QRS, QTc and electrolytes periodically by risk; uric acid; LVEF at baseline and if CHF symptoms [^4] | Dyspnea, edema, palpitations, syncope, confusion or vision change. QRS >120 ms or QTc >500 ms: hold. Ventricular tachycardia or Brugada: stop. Grade 4 CHF: stop [^4] |",
+   "source_ids": [
+    "s4"
+   ],
+   "location": "[4] Sections 1.1, 2.1, 2.2, 2.5, 2.7, 2.8, 5.1 to 5.8, 6.1, 7, 8.2, 8.3, 8.6, 8.7, 14.1. Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-105",
+   "file": "evidence.md",
+   "section": "On-treatment monitoring",
+   "source_line": 105,
+   "text": "| Crizotinib | Liver tests every 2 weeks for 2 months then monthly; CBC with differential weekly for month 1 then at least monthly; heart rate and blood pressure regularly; monthly visual symptom review; ECG and electrolytes if at QT risk [^5] | Drug-related ILD of any grade: stop permanently. New vision loss: urgent eye review; grade 3 to 4 ocular disorder without another cause: stop. Symptomatic bradycardia: hold and review concomitant drugs [^5] |",
+   "source_ids": [
+    "s5"
+   ],
+   "location": "[5] Sections 1.1, 2.1 to 2.3, 2.6 to 2.9, 5.1 to 5.7, 7, 8, 14.1 (Study 3, PROFILE 1001). Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-106",
+   "file": "evidence.md",
+   "section": "On-treatment monitoring",
+   "source_line": 106,
+   "text": "| Zidesamtinib | CPK every 2 weeks in month 1 then every 1 to 2 months; ECG, electrolytes, amylase and lipase periodically [^6] | Cognitive, mood or gait change. Suspected ILD: hold; grade 1 resume same dose and grade 2 reduced if resolved within 6 weeks; grade 3 to 4 stop. Grade 3 lipase: hold, resume reduced within 14 days. Grade 3 to 4 pancreatitis: stop. QTc 481 to 500 ms: hold, same dose; QTc ≥501 ms or increase >60 ms: hold, then reduced dose; torsade or serious arrhythmia: stop [^6] |",
+   "source_ids": [
+    "s6"
+   ],
+   "location": "[6] Sections 1, 2.1 to 2.3, 5.1 to 5.7, 6.1 (Tables 3 and 4), 7.1, 8.2, 8.6, 8.7, 14.1 (Table 5). Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-108",
+   "file": "evidence.md",
+   "section": "On-treatment monitoring",
+   "source_line": 108,
+   "text": "- Fractures are a class warning for repotrectinib, taletrectinib, entrectinib and zidesamtinib; evaluate new bone pain or reduced mobility promptly. [^2][^3][^4][^6]",
+   "source_ids": [
+    "s2",
+    "s3",
+    "s4",
+    "s6"
+   ],
+   "location": "[2] Sections 1, 2.1 to 2.6, 5.1 to 5.7, 6.1, 7, 8.2, 8.6, 8.7, 14.1. Retrieved 2026-12-13. | [3] Sections 1, 2.1 to 2.4, 5.1 to 5.7, 6.1, 7, 8, 12.3, 14.1. Retrieved 2026-12-13. | [4] Sections 1.1, 2.1, 2.2, 2.5, 2.7, 2.8, 5.1 to 5.8, 6.1, 7, 8.2, 8.3, 8.6, 8.7, 14.1. Retrieved 2026-12-13. | [6] Sections 1, 2.1 to 2.3, 5.1 to 5.7, 6.1 (Tables 3 and 4), 7.1, 8.2, 8.6, 8.7, 14.1 (Table 5). Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-109",
+   "file": "evidence.md",
+   "section": "On-treatment monitoring",
+   "source_line": 109,
+   "text": "- Urgent contact: new cough or breathlessness, fainting or palpitations, confusion or falls, sudden vision loss, jaundice or dark urine, severe muscle pain, or severe abdominal pain. [^2][^3][^4][^5][^6]",
+   "source_ids": [
+    "s2",
+    "s3",
+    "s4",
+    "s5",
+    "s6"
+   ],
+   "location": "[2] Sections 1, 2.1 to 2.6, 5.1 to 5.7, 6.1, 7, 8.2, 8.6, 8.7, 14.1. Retrieved 2026-12-13. | [3] Sections 1, 2.1 to 2.4, 5.1 to 5.7, 6.1, 7, 8, 12.3, 14.1. Retrieved 2026-12-13. | [4] Sections 1.1, 2.1, 2.2, 2.5, 2.7, 2.8, 5.1 to 5.8, 6.1, 7, 8.2, 8.3, 8.6, 8.7, 14.1. Retrieved 2026-12-13. | [5] Sections 1.1, 2.1 to 2.3, 2.6 to 2.9, 5.1 to 5.7, 7, 8, 14.1 (Study 3, PROFILE 1001). Retrieved 2026-12-13. | [6] Sections 1, 2.1 to 2.3, 5.1 to 5.7, 6.1 (Tables 3 and 4), 7.1, 8.2, 8.6, 8.7, 14.1 (Table 5). Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-110",
+   "file": "evidence.md",
+   "section": "On-treatment monitoring",
+   "source_line": 110,
+   "text": "- Persistent effects to discuss: dizziness, dysgeusia and peripheral neuropathy are common with repotrectinib and often lead to dose reduction; edema and peripheral neuropathy are the most common zidesamtinib adverse reactions. [^2][^6]",
+   "source_ids": [
+    "s2",
+    "s6"
+   ],
+   "location": "[2] Sections 1, 2.1 to 2.6, 5.1 to 5.7, 6.1, 7, 8.2, 8.6, 8.7, 14.1. Retrieved 2026-12-13. | [6] Sections 1, 2.1 to 2.3, 5.1 to 5.7, 6.1 (Tables 3 and 4), 7.1, 8.2, 8.6, 8.7, 14.1 (Table 5). Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-116",
+   "file": "evidence.md",
+   "section": "Surveillance and treatment de-escalation",
+   "source_line": 116,
+   "text": "| TRIDENT-1 | Tumor assessments at least every 8 weeks; all patients assessed for CNS lesions at baseline [^2] |",
+   "source_ids": [
+    "s2"
+   ],
+   "location": "[2] Sections 1, 2.1 to 2.6, 5.1 to 5.7, 6.1, 7, 8.2, 8.6, 8.7, 14.1. Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-117",
+   "file": "evidence.md",
+   "section": "Surveillance and treatment de-escalation",
+   "source_line": 117,
+   "text": "| TRUST-I/II | Every 6 weeks for 24 weeks, every 9 weeks for the following year, then every 12 weeks; brain MRI at the same cadence if baseline brain metastases [^3][^9] |",
+   "source_ids": [
+    "s3",
+    "s9"
+   ],
+   "location": "[3] Sections 1, 2.1 to 2.4, 5.1 to 5.7, 6.1, 7, 8, 12.3, 14.1. Retrieved 2026-12-13. | [9] Open-access full text: Methods, Results, Tables 1 to 3, Figure 1, Discussion. Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-118",
+   "file": "evidence.md",
+   "section": "Surveillance and treatment de-escalation",
+   "source_line": 118,
+   "text": "| ARROS-1 | Every 8 weeks for 18 months, then every 12 weeks [^6] |",
+   "source_ids": [
+    "s6"
+   ],
+   "location": "[6] Sections 1, 2.1 to 2.3, 5.1 to 5.7, 6.1 (Tables 3 and 4), 7.1, 8.2, 8.6, 8.7, 14.1 (Table 5). Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-119",
+   "file": "evidence.md",
+   "section": "Surveillance and treatment de-escalation",
+   "source_line": 119,
+   "text": "| PROFILE 1001 | Every 8 weeks for the first 60 weeks [^5] |",
+   "source_ids": [
+    "s5"
+   ],
+   "location": "[5] Sections 1.1, 2.1 to 2.3, 2.6 to 2.9, 5.1 to 5.7, 7, 8, 14.1 (Study 3, PROFILE 1001). Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-121",
+   "file": "evidence.md",
+   "section": "Surveillance and treatment de-escalation",
+   "source_line": 121,
+   "text": "- These are trial assessment schedules, not a validated surveillance cadence. Choose a comparable schedule with brain MRI when CNS disease was present, and image early for new neurologic or respiratory symptoms. [^2][^3][^6][^9]",
+   "source_ids": [
+    "s2",
+    "s3",
+    "s6",
+    "s9"
+   ],
+   "location": "[2] Sections 1, 2.1 to 2.6, 5.1 to 5.7, 6.1, 7, 8.2, 8.6, 8.7, 14.1. Retrieved 2026-12-13. | [3] Sections 1, 2.1 to 2.4, 5.1 to 5.7, 6.1, 7, 8, 12.3, 14.1. Retrieved 2026-12-13. | [6] Sections 1, 2.1 to 2.3, 5.1 to 5.7, 6.1 (Tables 3 and 4), 7.1, 8.2, 8.6, 8.7, 14.1 (Table 5). Retrieved 2026-12-13. | [9] Open-access full text: Methods, Results, Tables 1 to 3, Figure 1, Discussion. Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-122",
+   "file": "evidence.md",
+   "section": "Surveillance and treatment de-escalation",
+   "source_line": 122,
+   "text": "- Continue an effective TKI indefinitely; no study supports elective stopping after complete response, a fixed treatment duration or ctDNA-guided discontinuation. [^2][^3][^4][^5][^6]",
+   "source_ids": [
+    "s2",
+    "s3",
+    "s4",
+    "s5",
+    "s6"
+   ],
+   "location": "[2] Sections 1, 2.1 to 2.6, 5.1 to 5.7, 6.1, 7, 8.2, 8.6, 8.7, 14.1. Retrieved 2026-12-13. | [3] Sections 1, 2.1 to 2.4, 5.1 to 5.7, 6.1, 7, 8, 12.3, 14.1. Retrieved 2026-12-13. | [4] Sections 1.1, 2.1, 2.2, 2.5, 2.7, 2.8, 5.1 to 5.8, 6.1, 7, 8.2, 8.3, 8.6, 8.7, 14.1. Retrieved 2026-12-13. | [5] Sections 1.1, 2.1 to 2.3, 2.6 to 2.9, 5.1 to 5.7, 7, 8, 14.1 (Study 3, PROFILE 1001). Retrieved 2026-12-13. | [6] Sections 1, 2.1 to 2.3, 5.1 to 5.7, 6.1 (Tables 3 and 4), 7.1, 8.2, 8.6, 8.7, 14.1 (Table 5). Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-129",
+   "file": "evidence.md",
+   "section": "Landmark evidence",
+   "source_line": 129,
+   "text": "| PROFILE 1001 (crizotinib) | Advanced ROS1 NSCLC, ECOG 0 to 2; 80% prior platinum, 14% no prior systemic therapy (label n=50) | Label 50; updated 53 | 250 mg twice daily until progression | None (single-arm) | Label IRR ORR 66% (51 to 79). Updated ORR 72% (58 to 83), PFS 19.3 months (15.2 to 39.1), OS 51.4 months (29.3 to not reached) [^5][^11] | Label IRR DOR 18.3 months (12.7 to NR); updated DOR 24.7 months (15.2 to 45.3); median follow-up 62.6 months [^5][^11] | No grade ≥4 treatment-related events [^11] | Foundational benchmark; mostly pretreated with chemotherapy, FISH-selected, poor CNS coverage. Assessor-specific estimates differ [^5][^11] |",
+   "source_ids": [
+    "s5",
+    "s11"
+   ],
+   "location": "[5] Sections 1.1, 2.1 to 2.3, 2.6 to 2.9, 5.1 to 5.7, 7, 8, 14.1 (Study 3, PROFILE 1001). Retrieved 2026-12-13. | [11] Abstract only. Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-130",
+   "file": "evidence.md",
+   "section": "Landmark evidence",
+   "source_line": 130,
+   "text": "| Entrectinib integrated (ALKA, STARTRK-1, STARTRK-2) | ROS1 TKI-naïve, ECOG 0 to 2, prior chemotherapy allowed | 2020: 53. 2022 update: 168 (cutoff 31 Aug 2020). Label: 92 | 600 mg daily until progression | None (single-arm) | 2022 BICR ORR 68% (60.2 to 74.8), PFS 15.7 months (12.0 to 21.1), OS 47.8 months (44.1 to NE). Intracranial ORR 80% (59.3 to 93.2) in 25 [^13] | DOR 20.5 months (14.8 to 34.8); median survival follow-up 29.1 months [^13] | Grade 3 to 4 treatment-related 34% (n=134) [^12] | CNS-active first-line option. After CNS-only crizotinib progression only 2/18 responded. Label, 2020 and 2022 sets overlap; do not add them [^4][^12][^13] |",
+   "source_ids": [
+    "s4",
+    "s12",
+    "s13"
+   ],
+   "location": "[4] Sections 1.1, 2.1, 2.2, 2.5, 2.7, 2.8, 5.1 to 5.8, 6.1, 7, 8.2, 8.3, 8.6, 8.7, 14.1. Retrieved 2026-12-13. | [12] Abstract only. Retrieved 2026-12-13. | [13] Open-access full text: Methods, Results, Table 1, Table 3, safety. Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-131",
+   "file": "evidence.md",
+   "section": "Landmark evidence",
+   "source_line": 131,
+   "text": "| TRIDENT-1 (repotrectinib) | ECOG 0 to 1, asymptomatic CNS metastases allowed. Primary cohorts: TKI-naïve (prior chemotherapy allowed) and one prior TKI without chemotherapy or immunotherapy | 71 and 56 (cutoff 19 Dec 2022) | 160 mg daily for 14 days then twice daily until progression | None (single-arm) | ORR 79% (68 to 88) and 38% (25 to 52). PFS 35.7 months (27.4 to NE) and 9.0 months (6.8 to 19.6). G2032R ORR 59% (33 to 82), n=17 [^8] | DOR 34.1 months (25.6 to NE) and 14.8 months (7.6 to NE); median follow-up 24.0 and 21.5 months [^8] | Grade ≥3 treatment-emergent adverse events 29% (n=426); treatment-related dizziness 58% [^8] | First-line option with CNS and G2032R activity. Pretreated cohort excluded prior chemotherapy; one TKI plus chemotherapy ORR 42% (n=26) [^8] |",
+   "source_ids": [
+    "s8"
+   ],
+   "location": "[8] Author manuscript full text: Methods, Results, Discussion. Supplement not retrieved. Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-132",
+   "file": "evidence.md",
+   "section": "Landmark evidence",
+   "source_line": 132,
+   "text": "| TRUST-I and TRUST-II pooled (taletrectinib) | ECOG 0 to 1, stable CNS metastases allowed, up to one prior chemotherapy line; pretreated cohorts after one TKI (crizotinib or entrectinib) | 160 TKI-naïve and 113 pretreated (cutoff 7 June 2024). Label: 157 and 113 | 600 mg daily until progression | None (single-arm) | ORR 88.8% (82.8 to 93.2) and 55.8% (46.1 to 65.1). PFS 45.6 months (29.0 to NR) and 9.7 months (7.4 to 12.0). G2032R ORR 61.5% (31.6 to 86.1), n=13 [^9] | DOR 44.2 months (30.4 to NR) and 16.6 months (10.6 to 27.3); median follow-up 21.2 and 21.0 months. Label TRUST-I naïve DOR 49.7 months (n=93 responders) [^3][^9] | Grade ≥3 treatment-emergent 51.4% and treatment-related 33.0% (n=352); AST/ALT elevations most common [^9] | First-line option; only 17% of patients were from Western countries. Label and JCO denominators and cutoffs differ; do not combine [^3][^9] |",
+   "source_ids": [
+    "s3",
+    "s9"
+   ],
+   "location": "[3] Sections 1, 2.1 to 2.4, 5.1 to 5.7, 6.1, 7, 8, 12.3, 14.1. Retrieved 2026-12-13. | [9] Open-access full text: Methods, Results, Tables 1 to 3, Figure 1, Discussion. Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-133",
+   "file": "evidence.md",
+   "section": "Landmark evidence",
+   "source_line": 133,
+   "text": "| ARROS-1 (zidesamtinib) | ≥1 prior ROS1 TKI, ECOG ≤1, measurable disease, stable asymptomatic CNS metastases allowed | 117 (59 one prior TKI; 58 two or more) | 100 mg daily until progression | None (single-arm) | BICR ORR 44% (34 to 53); one prior TKI 49% (36 to 63); two or more 38% (26 to 52). Intracranial 48% (34 to 63) in 50. G2032R 14/26 [^6][^7] | Median DOR not reported in the label; 82% of responders ≥6 months and 69% ≥12 months; range 1.9 to 28.5+ months [^6] | Serious 22%, discontinuation 2.3% (n=432) [^6] | Basis of the post-TKI approval, including after newer TKIs. No peer-reviewed full publication found in PubMed on 2026-12-13; efficacy here is label-reported [^6] |",
+   "source_ids": [
+    "s6",
+    "s7"
+   ],
+   "location": "[6] Sections 1, 2.1 to 2.3, 5.1 to 5.7, 6.1 (Tables 3 and 4), 7.1, 8.2, 8.6, 8.7, 14.1 (Table 5). Retrieved 2026-12-13. | [7] Indication and ARROS-1 paragraphs. Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-134",
+   "file": "evidence.md",
+   "section": "Landmark evidence",
+   "source_line": 134,
+   "text": "| Lorlatinib phase 1 to 2 | Advanced ROS1 NSCLC, ECOG ≤2 | 69: 21 TKI-naïve, 40 crizotinib-only, 8 other | 100 mg daily until progression | None (single-arm) | ORR 62% (38 to 82) TKI-naïve; 35% (21 to 52) post-crizotinib. Intracranial 7/11 and 12/24 [^14] | DOR not in the retrieved abstract; median response follow-up 21.1 months [^14] | Grade 3 to 4 hypertriglyceridemia 19% [^14] | Off-label for ROS1; has not shown substantial G2032R activity per TRIDENT-1 authors [^8][^14][^15] |",
+   "source_ids": [
+    "s8",
+    "s14",
+    "s15"
+   ],
+   "location": "[8] Author manuscript full text: Methods, Results, Discussion. Supplement not retrieved. Retrieved 2026-12-13. | [14] Abstract only. Retrieved 2026-12-13. | [15] Section 1 only (ALK indication). Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-135",
+   "file": "evidence.md",
+   "section": "Landmark evidence",
+   "source_line": 135,
+   "text": "| IMMUNOTARGET registry (contrary evidence) | Driver-positive NSCLC on ICI monotherapy, retrospective | 7 ROS1 of 551 | PD-1/PD-L1 monotherapy | None (retrospective registry, no control) | ROS1 ORR 17% [^16] | Not reported for ROS1 [^16] | Not reported by driver [^16] | Supports reserving immunotherapy until targeted options and chemotherapy are used; too small to define ROS1 immunotherapy activity [^16] |",
+   "source_ids": [
+    "s16"
+   ],
+   "location": "[16] Abstract only. Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-137",
+   "file": "evidence.md",
+   "section": "Landmark evidence",
+   "source_line": 137,
+   "text": "- The main negative boundary: there are no completed randomized data, no head-to-head comparisons, and no validated sequence after next-generation TKIs. Response against G2032R does not establish activity against compound or L2086F mutations, bypass resistance, or transformation. [^6][^8][^9][^17][^28][^29][^30]",
+   "source_ids": [
+    "s6",
+    "s8",
+    "s9",
+    "s17",
+    "s28",
+    "s29",
+    "s30"
+   ],
+   "location": "[6] Sections 1, 2.1 to 2.3, 5.1 to 5.7, 6.1 (Tables 3 and 4), 7.1, 8.2, 8.6, 8.7, 14.1 (Table 5). Retrieved 2026-12-13. | [8] Author manuscript full text: Methods, Results, Discussion. Supplement not retrieved. Retrieved 2026-12-13. | [9] Open-access full text: Methods, Results, Tables 1 to 3, Figure 1, Discussion. Retrieved 2026-12-13. | [17] Abstract only. Retrieved 2026-12-13. | [28] Status, primary outcome. Retrieved 2026-12-13. | [29] Status, primary outcome. Retrieved 2026-12-13. | [30] Status, arms, eligibility. Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-141",
+   "file": "evidence.md",
+   "section": "Eligibility and analyzed subsets",
+   "source_line": 141,
+   "text": "- TRIDENT-1: adults (phase 2 allowed 12 years and older), ECOG 0 to 1, measurable disease, symptomatic brain metastases excluded; ILD, uncontrolled cardiovascular disease and prolonged QTc excluded. The efficacy set pooled phase 1 (any dose) and phase 2 patients who started by 15 October 2021. Primary efficacy excluded patients with one TKI plus chemotherapy and those with two TKIs. [^2][^8]",
+   "source_ids": [
+    "s2",
+    "s8"
+   ],
+   "location": "[2] Sections 1, 2.1 to 2.6, 5.1 to 5.7, 6.1, 7, 8.2, 8.6, 8.7, 14.1. Retrieved 2026-12-13. | [8] Author manuscript full text: Methods, Results, Discussion. Supplement not retrieved. Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-142",
+   "file": "evidence.md",
+   "section": "Eligibility and analyzed subsets",
+   "source_line": 142,
+   "text": "- TRUST-I (China, post-crizotinib only) and TRUST-II (global, crizotinib or entrectinib) allowed up to one prior chemotherapy line, required QTcF ≤470 ms and a washout of 2 weeks or five half-lives, and excluded prior ILD or pneumonitis. The JCO response-evaluable set (n=273) excluded one TRUST-I patient for a second malignancy; the label naïve set is 157. [^3][^9][^25][^26]",
+   "source_ids": [
+    "s3",
+    "s9",
+    "s25",
+    "s26"
+   ],
+   "location": "[3] Sections 1, 2.1 to 2.4, 5.1 to 5.7, 6.1, 7, 8, 12.3, 14.1. Retrieved 2026-12-13. | [9] Open-access full text: Methods, Results, Tables 1 to 3, Figure 1, Discussion. Retrieved 2026-12-13. | [25] Status, eligibility. Current registry only. Retrieved 2026-12-13. | [26] Status, eligibility. Current registry only. Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-143",
+   "file": "evidence.md",
+   "section": "Eligibility and analyzed subsets",
+   "source_line": 143,
+   "text": "- ARROS-1: the approved efficacy set is 117 adults with NSCLC after at least one ROS1 TKI, with or without platinum chemotherapy or immunotherapy. The current registry adds TKI-naïve and non-lung cohorts and excludes other known drivers; those cohorts do not apply to the label population. [^6][^24]",
+   "source_ids": [
+    "s6",
+    "s24"
+   ],
+   "location": "[6] Sections 1, 2.1 to 2.3, 5.1 to 5.7, 6.1 (Tables 3 and 4), 7.1, 8.2, 8.6, 8.7, 14.1 (Table 5). Retrieved 2026-12-13. | [24] Status, arms, eligibility. Current registry only. Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-144",
+   "file": "evidence.md",
+   "section": "Eligibility and analyzed subsets",
+   "source_line": 144,
+   "text": "- Entrectinib: label efficacy required at least 18 months of follow-up and no prior ROS1 inhibitor; 65% had prior platinum chemotherapy. [^4]",
+   "source_ids": [
+    "s4"
+   ],
+   "location": "[4] Sections 1.1, 2.1, 2.2, 2.5, 2.7, 2.8, 5.1 to 5.8, 6.1, 7, 8.2, 8.3, 8.6, 8.7, 14.1. Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-145",
+   "file": "evidence.md",
+   "section": "Eligibility and analyzed subsets",
+   "source_line": 145,
+   "text": "- Gaps: standalone historical protocols and supplements for TRIDENT-1, TRUST and ARROS-1 were not retrieved; amendment-to-enrollment mapping and full washout rules are not certified. Current registry eligibility is not historical eligibility. [^8][^9][^24][^25][^27]",
+   "source_ids": [
+    "s8",
+    "s9",
+    "s24",
+    "s25",
+    "s27"
+   ],
+   "location": "[8] Author manuscript full text: Methods, Results, Discussion. Supplement not retrieved. Retrieved 2026-12-13. | [9] Open-access full text: Methods, Results, Tables 1 to 3, Figure 1, Discussion. Retrieved 2026-12-13. | [24] Status, arms, eligibility. Current registry only. Retrieved 2026-12-13. | [25] Status, eligibility. Current registry only. Retrieved 2026-12-13. | [27] Status, eligibility. Current registry only. Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-151",
+   "file": "evidence.md",
+   "section": "Upcoming research",
+   "source_line": 151,
+   "text": "| NCT06140836, repotrectinib vs crizotinib | Phase 3, TKI-naïve, primary endpoint BICR PFS | Active, not recruiting; estimated primary completion March 2027; no results [^28] |",
+   "source_ids": [
+    "s28"
+   ],
+   "location": "[28] Status, primary outcome. Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-152",
+   "file": "evidence.md",
+   "section": "Upcoming research",
+   "source_line": 152,
+   "text": "| NCT04603807, entrectinib vs crizotinib | Phase 3, primary endpoint PFS in patients with baseline CNS metastases | Active, not recruiting; primary completion September 2026; no posted results [^29] |",
+   "source_ids": [
+    "s29"
+   ],
+   "location": "[29] Status, primary outcome. Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-153",
+   "file": "evidence.md",
+   "section": "Upcoming research",
+   "source_line": 153,
+   "text": "| NCT06564324, taletrectinib vs crizotinib | Phase 3, TKI-naïve | Recruiting; estimated primary completion January 2029 [^30] |",
+   "source_ids": [
+    "s30"
+   ],
+   "location": "[30] Status, arms, eligibility. Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-154",
+   "file": "evidence.md",
+   "section": "Upcoming research",
+   "source_line": 154,
+   "text": "| NCT07154706, TRUST-IV | Phase 3 adjuvant taletrectinib vs placebo after resection, stage IB to IIIA; DFS | Recruiting; estimated primary completion August 2030 [^31] |",
+   "source_ids": [
+    "s31"
+   ],
+   "location": "[31] Status, primary outcome. Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-155",
+   "file": "evidence.md",
+   "section": "Upcoming research",
+   "source_line": 155,
+   "text": "| ARROS-1 TKI-naïve cohort (NCT05118789) | Phase 1/2 single-arm | Recruiting; no labeled first-line indication [^24] |",
+   "source_ids": [
+    "s24"
+   ],
+   "location": "[24] Status, arms, eligibility. Current registry only. Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-156",
+   "file": "evidence.md",
+   "section": "Upcoming research",
+   "source_line": 156,
+   "text": "| Cabozantinib after type I ROS1 TKIs | Phase 2 Simon two-stage, first stage n=7 | Peer-reviewed early report; investigational [^21] |",
+   "source_ids": [
+    "s21"
+   ],
+   "location": "[21] Abstract only. Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-165",
+   "file": "evidence.md",
+   "section": "Guideline references",
+   "source_line": 165,
+   "text": "- CAP/IASLC/AMP 2018 molecular testing guideline (abstract) informs testing scope. NCI PDQ (latest updates 27 October 2026) was used only for staging, brain-imaging evidence and frequency; its treatment list predates the taletrectinib and zidesamtinib approvals. ESMO and ASCO ROS1 recommendations were not reviewed. [^1][^32]",
+   "source_ids": [
+    "s1",
+    "s32"
+   ],
+   "location": "[1] Stage Information (AJCC version 9 tables; Evaluation of brain metastasis); Molecular features; ROS1-directed therapy. Full text read 2026-12-13. | [32] Abstract only. Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "dotphrase-line-2",
+   "file": "dotphrase.md",
+   "section": "Epic phrase",
+   "source_line": 2,
+   "text": "- Counseling. Advanced ROS1 fusion-positive NSCLC; goal is prolonged disease control, not cure. All ROS1 drug results are single-arm with no randomized comparator. With no prior ROS1 pill (prior chemotherapy in about 1 in 5 to 3 in 10 patients in the repotrectinib and taletrectinib studies, but most patients in the entrectinib and crizotinib studies), tumors shrank in about 79 in 100 with repotrectinib, 89 in 100 with taletrectinib, 68 in 100 with entrectinib and 72 in 100 with crizotinib, with median progression-free survival of about 36, 46, 16 and 19 months; these trials differ and cannot rank the drugs. After one prior ROS1 pill, responses were about 38 in 100 (repotrectinib), 56 in 100 (taletrectinib) and 49 in 100 (zidesamtinib); after two or more, about 38 in 100 with zidesamtinib. Discussed brain-metastasis activity and side-effect profiles. [^5][^6][^8][^9][^11][^13]",
+   "source_ids": [
+    "s5",
+    "s6",
+    "s8",
+    "s9",
+    "s11",
+    "s13"
+   ],
+   "location": "[5] Sections 1.1, 2.1 to 2.3, 2.6 to 2.9, 5.1 to 5.7, 7, 8, 14.1 (Study 3, PROFILE 1001). Retrieved 2026-12-13. | [6] Sections 1, 2.1 to 2.3, 5.1 to 5.7, 6.1 (Tables 3 and 4), 7.1, 8.2, 8.6, 8.7, 14.1 (Table 5). Retrieved 2026-12-13. | [8] Author manuscript full text: Methods, Results, Discussion. Supplement not retrieved. Retrieved 2026-12-13. | [9] Open-access full text: Methods, Results, Tables 1 to 3, Figure 1, Discussion. Retrieved 2026-12-13. | [11] Abstract only. Retrieved 2026-12-13. | [13] Open-access full text: Methods, Results, Table 1, Table 3, safety. Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "dotphrase-line-3",
+   "file": "dotphrase.md",
+   "section": "Epic phrase",
+   "source_line": 3,
+   "text": "- Decision. ROS1 assay, specimen, fusion partner ***. Brain MRI result ***. Prior chemotherapy, immunotherapy and each ROS1 inhibitor with dates and reason stopped (progression vs intolerance) ***. Resistance testing result (G2032R, other ROS1 mutation, bypass, small cell change) ***. Chosen drug ***. Zidesamtinib requires a prior ROS1 kinase inhibitor; lorlatinib is off-label for ROS1. [^2][^3][^4][^5][^6][^14][^15][^17]",
+   "source_ids": [
+    "s2",
+    "s3",
+    "s4",
+    "s5",
+    "s6",
+    "s14",
+    "s15",
+    "s17"
+   ],
+   "location": "[2] Sections 1, 2.1 to 2.6, 5.1 to 5.7, 6.1, 7, 8.2, 8.6, 8.7, 14.1. Retrieved 2026-12-13. | [3] Sections 1, 2.1 to 2.4, 5.1 to 5.7, 6.1, 7, 8, 12.3, 14.1. Retrieved 2026-12-13. | [4] Sections 1.1, 2.1, 2.2, 2.5, 2.7, 2.8, 5.1 to 5.8, 6.1, 7, 8.2, 8.3, 8.6, 8.7, 14.1. Retrieved 2026-12-13. | [5] Sections 1.1, 2.1 to 2.3, 2.6 to 2.9, 5.1 to 5.7, 7, 8, 14.1 (Study 3, PROFILE 1001). Retrieved 2026-12-13. | [6] Sections 1, 2.1 to 2.3, 5.1 to 5.7, 6.1 (Tables 3 and 4), 7.1, 8.2, 8.6, 8.7, 14.1 (Table 5). Retrieved 2026-12-13. | [14] Abstract only. Retrieved 2026-12-13. | [15] Section 1 only (ALK indication). Retrieved 2026-12-13. | [17] Abstract only. Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "dotphrase-line-4",
+   "file": "dotphrase.md",
+   "section": "Epic phrase",
+   "source_line": 4,
+   "text": "- Labs/NGS. Tissue NGS with RNA fusion testing if DNA panel negative ***. Plasma used to rule in only; tissue if plasma negative ***. At progression: plasma or tissue NGS and rebiopsy if transformation suspected ***. Baseline per drug: liver tests, uric acid (repotrectinib); liver tests, ECG, electrolytes, uric acid (taletrectinib); LVEF, ECG with QRS/QTc, electrolytes, uric acid (entrectinib); CBC, liver tests (crizotinib); CPK, ECG, electrolytes, lipase, amylase (zidesamtinib). [^2][^3][^4][^5][^6][^8][^17][^18][^19][^32]",
+   "source_ids": [
+    "s2",
+    "s3",
+    "s4",
+    "s5",
+    "s6",
+    "s8",
+    "s17",
+    "s18",
+    "s19",
+    "s32"
+   ],
+   "location": "[2] Sections 1, 2.1 to 2.6, 5.1 to 5.7, 6.1, 7, 8.2, 8.6, 8.7, 14.1. Retrieved 2026-12-13. | [3] Sections 1, 2.1 to 2.4, 5.1 to 5.7, 6.1, 7, 8, 12.3, 14.1. Retrieved 2026-12-13. | [4] Sections 1.1, 2.1, 2.2, 2.5, 2.7, 2.8, 5.1 to 5.8, 6.1, 7, 8.2, 8.3, 8.6, 8.7, 14.1. Retrieved 2026-12-13. | [5] Sections 1.1, 2.1 to 2.3, 2.6 to 2.9, 5.1 to 5.7, 7, 8, 14.1 (Study 3, PROFILE 1001). Retrieved 2026-12-13. | [6] Sections 1, 2.1 to 2.3, 5.1 to 5.7, 6.1 (Tables 3 and 4), 7.1, 8.2, 8.6, 8.7, 14.1 (Table 5). Retrieved 2026-12-13. | [8] Author manuscript full text: Methods, Results, Discussion. Supplement not retrieved. Retrieved 2026-12-13. | [17] Abstract only. Retrieved 2026-12-13. | [18] Abstract only. Retrieved 2026-12-13. | [19] Abstract only. Retrieved 2026-12-13. | [32] Abstract only. Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "dotphrase-line-5",
+   "file": "dotphrase.md",
+   "section": "Epic phrase",
+   "source_line": 5,
+   "text": "- Meds. Agent and dose ***. Repotrectinib 160 mg daily for 14 days then twice daily. Taletrectinib 600 mg daily, nothing to eat 2 hours before and after, no PPIs or H2 blockers, sun protection during and for at least 5 days after. Missed dose: repotrectinib and taletrectinib skip; entrectinib make up unless within 12 hours of next; crizotinib unless within 6 hours; zidesamtinib only if within 12 hours of scheduled time. Entrectinib 600 mg daily. Crizotinib 250 mg twice daily. Zidesamtinib 100 mg daily. Interaction review (CYP3A, P-gp, QT, bradycardic drugs, hormonal contraceptives with repotrectinib) ***. Renal/hepatic dose review ***. [^2][^3][^4][^5][^6]",
+   "source_ids": [
+    "s2",
+    "s3",
+    "s4",
+    "s5",
+    "s6"
+   ],
+   "location": "[2] Sections 1, 2.1 to 2.6, 5.1 to 5.7, 6.1, 7, 8.2, 8.6, 8.7, 14.1. Retrieved 2026-12-13. | [3] Sections 1, 2.1 to 2.4, 5.1 to 5.7, 6.1, 7, 8, 12.3, 14.1. Retrieved 2026-12-13. | [4] Sections 1.1, 2.1, 2.2, 2.5, 2.7, 2.8, 5.1 to 5.8, 6.1, 7, 8.2, 8.3, 8.6, 8.7, 14.1. Retrieved 2026-12-13. | [5] Sections 1.1, 2.1 to 2.3, 2.6 to 2.9, 5.1 to 5.7, 7, 8, 14.1 (Study 3, PROFILE 1001). Retrieved 2026-12-13. | [6] Sections 1, 2.1 to 2.3, 5.1 to 5.7, 6.1 (Tables 3 and 4), 7.1, 8.2, 8.6, 8.7, 14.1 (Table 5). Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "dotphrase-line-6",
+   "file": "dotphrase.md",
+   "section": "Epic phrase",
+   "source_line": 6,
+   "text": "- Safety. Call for new cough or breathlessness, fainting or palpitations, confusion, falls or unsteadiness, sudden vision change, yellow skin or dark urine, severe muscle pain, severe abdominal pain, or new bone pain. No driving with dizziness or confusion. Contraception and breastfeeding interval per drug ***. [^2][^3][^4][^5][^6]",
+   "source_ids": [
+    "s2",
+    "s3",
+    "s4",
+    "s5",
+    "s6"
+   ],
+   "location": "[2] Sections 1, 2.1 to 2.6, 5.1 to 5.7, 6.1, 7, 8.2, 8.6, 8.7, 14.1. Retrieved 2026-12-13. | [3] Sections 1, 2.1 to 2.4, 5.1 to 5.7, 6.1, 7, 8, 12.3, 14.1. Retrieved 2026-12-13. | [4] Sections 1.1, 2.1, 2.2, 2.5, 2.7, 2.8, 5.1 to 5.8, 6.1, 7, 8.2, 8.3, 8.6, 8.7, 14.1. Retrieved 2026-12-13. | [5] Sections 1.1, 2.1 to 2.3, 2.6 to 2.9, 5.1 to 5.7, 7, 8, 14.1 (Study 3, PROFILE 1001). Retrieved 2026-12-13. | [6] Sections 1, 2.1 to 2.3, 5.1 to 5.7, 6.1 (Tables 3 and 4), 7.1, 8.2, 8.6, 8.7, 14.1 (Table 5). Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "dotphrase-line-7",
+   "file": "dotphrase.md",
+   "section": "Epic phrase",
+   "source_line": 7,
+   "text": "- Follow-up. Liver tests every 2 weeks for month 1 (repotrectinib, entrectinib) or months 1 to 2 (taletrectinib, crizotinib), then monthly. CPK every 2 weeks in month 1 (repotrectinib, taletrectinib, zidesamtinib; then every 1 to 2 months for zidesamtinib). Crizotinib CBC weekly in month 1 then monthly. Periodic ECG and electrolytes for taletrectinib, entrectinib and zidesamtinib; hold for QTc 481 ms or more (taletrectinib, zidesamtinib) or QRS >120 ms or QTc >500 ms (entrectinib) per label. Imaging with brain MRI about every 6 to 8 weeks initially, then every 9 to 12 weeks, as in the trials ***. Continue while effective and tolerated; no planned stop. [^2][^3][^4][^5][^6][^9]",
+   "source_ids": [
+    "s2",
+    "s3",
+    "s4",
+    "s5",
+    "s6",
+    "s9"
+   ],
+   "location": "[2] Sections 1, 2.1 to 2.6, 5.1 to 5.7, 6.1, 7, 8.2, 8.6, 8.7, 14.1. Retrieved 2026-12-13. | [3] Sections 1, 2.1 to 2.4, 5.1 to 5.7, 6.1, 7, 8, 12.3, 14.1. Retrieved 2026-12-13. | [4] Sections 1.1, 2.1, 2.2, 2.5, 2.7, 2.8, 5.1 to 5.8, 6.1, 7, 8.2, 8.3, 8.6, 8.7, 14.1. Retrieved 2026-12-13. | [5] Sections 1.1, 2.1 to 2.3, 2.6 to 2.9, 5.1 to 5.7, 7, 8, 14.1 (Study 3, PROFILE 1001). Retrieved 2026-12-13. | [6] Sections 1, 2.1 to 2.3, 5.1 to 5.7, 6.1 (Tables 3 and 4), 7.1, 8.2, 8.6, 8.7, 14.1 (Table 5). Retrieved 2026-12-13. | [9] Open-access full text: Methods, Results, Tables 1 to 3, Figure 1, Discussion. Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "algo-1",
+   "file": "evidence.md",
+   "section": "Treatment selection and sequencing",
+   "source_line": 52,
+   "text": "Advanced ROS1-positive NSCLC: first line through resistance. Algorithm nodes: Repotrectinib (labeled; CNS-active) (TRIDENT-1); Taletrectinib (labeled; CNS-active) (TRUST-I, TRUST-II); Entrectinib (labeled; CNS-active) (Entrectinib integrated); Crizotinib (labeled; low CSF levels) (PROFILE 1001); Repotrectinib, taletrectinib or zidesamtinib (labeled) (TRIDENT-1, TRUST-I, ARROS-1); Lorlatinib (off label) (Lorlatinib phase 1 to 2); Zidesamtinib (labeled after any ROS1 TKI) (ARROS-1); Repotrectinib or taletrectinib if not yet given; Clinical trial or histology-appropriate chemotherapy; G2032R: repotrectinib, taletrectinib or zidesamtinib; Other on-target or bypass alteration: clinical trial; Small cell transformation: rebiopsy, treat new histology; Local therapy + continue TKI, or new CNS-active TKI; Platinum doublet (pemetrexed if nonsquamous) or trial.",
+   "source_ids": [
+    "s2",
+    "s3",
+    "s4",
+    "s5",
+    "s6",
+    "s8",
+    "s9",
+    "s11",
+    "s13",
+    "s14",
+    "s17",
+    "s18",
+    "s20",
+    "s21"
+   ],
+   "location": "Algorithm restates sequencing table rows; see cited source locations",
+   "verification": "author-source-checked-review-pending"
+  }
+ ],
+ "readouts": [
+  {
+   "id": "profile1001",
+   "trial": "PROFILE 1001",
+   "n": "50 (label IRR); 53 (2019 update)",
+   "population": "Advanced ROS1 NSCLC, ROS1 TKI-naive (prior chemotherapy allowed), ECOG 0-2; label cohort 80% prior platinum, 14% no prior systemic therapy",
+   "design": "Phase 1 expansion, single-arm",
+   "intervention": "Crizotinib 250 mg BID until progression",
+   "comparator": "None",
+   "endpoint": "ORR, DOR",
+   "result": "Label IRR ORR 66% (51-79), DOR 18.3 mo (12.7-NR). Update ORR 72% (58-83), DOR 24.7 mo (15.2-45.3), PFS 19.3 mo (15.2-39.1), OS 51.4 mo (29.3-NR); median follow-up 62.6 mo",
+   "source_ids": [
+    "s5",
+    "s11",
+    "s10"
+   ],
+   "location": "Xalkori USPI 14.1; Ann Oncol 2019 abstract; NEJM 2014 abstract",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "entrectinib-2022",
+   "trial": "ALKA-372-001/STARTRK-1/STARTRK-2 integrated",
+   "n": "168 (2022); 53 (2020); 92 (label); overlapping sets, not summed",
+   "population": "ROS1 TKI-naive (prior chemotherapy allowed), ECOG 0-2; 63% of the 168 had >=1 prior metastatic-line treatment; label n=92 65% prior platinum",
+   "design": "Pooled single-arm",
+   "intervention": "Entrectinib 600 mg daily until progression",
+   "comparator": "None",
+   "endpoint": "BICR ORR, DOR",
+   "result": "ORR 68% (60.2-74.8); DOR 20.5 mo (14.8-34.8); PFS 15.7 mo (12.0-21.1); OS 47.8 mo (44.1-NE); IC ORR 80% (59.3-93.2) n=25; CNS-only post-crizotinib 2/18; median survival follow-up 29.1 mo; cutoff 2020-08-31",
+   "source_ids": [
+    "s13",
+    "s12",
+    "s4"
+   ],
+   "location": "JTO CRR 2022 Results, Table 1, Table 3; Lancet Oncol 2020 abstract; Rozlytrek USPI 14.1",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "trident1-naive",
+   "trial": "TRIDENT-1",
+   "n": 71,
+   "population": "ROS1 TKI-naive (prior chemotherapy allowed); 20/71 (28%) prior chemotherapy with or without immunotherapy",
+   "design": "Phase 1/2 single-arm",
+   "intervention": "Repotrectinib 160 mg daily x14 d then 160 mg BID until progression",
+   "comparator": "None",
+   "endpoint": "BICR ORR (primary), DOR, PFS",
+   "result": "ORR 79% (68-88); DOR 34.1 mo (25.6-NE); PFS 35.7 mo (27.4-NE); IC 8/9 (phase 2); median follow-up 24.0 mo; cutoff 2022-12-19",
+   "source_ids": [
+    "s8",
+    "s2"
+   ],
+   "location": "NEJM 2024 Results and Table 1; Augtyro USPI 14.1",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "trident1-pretreated",
+   "trial": "TRIDENT-1",
+   "n": 56,
+   "population": "One prior ROS1 TKI, no prior platinum or immunotherapy (crizotinib 82%, entrectinib 16%)",
+   "design": "Phase 1/2 single-arm",
+   "intervention": "Repotrectinib as above",
+   "comparator": "None",
+   "endpoint": "BICR ORR, DOR, PFS",
+   "result": "ORR 38% (25-52); DOR 14.8 mo (7.6-NE); PFS 9.0 mo (6.8-19.6); post-crizotinib 18/46, post-entrectinib 2/9 (22%, NEJM Results text; Table S6 not retrieved); G2032R 10/17 (59%, 33-82); 1 TKI+chemo ORR 42% (n=26); 2 TKIs chemo-naive ORR 28% (n=18)",
+   "source_ids": [
+    "s8",
+    "s2"
+   ],
+   "location": "NEJM 2024 Results",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "trust-naive",
+   "trial": "TRUST-I + TRUST-II pooled",
+   "n": "160 (JCO); 157 (label: TRUST-I 103, TRUST-II 54)",
+   "population": "ROS1 TKI-naive (prior chemotherapy allowed), ECOG 0-1, up to 1 prior chemotherapy line; 20.0% (32/160) prior chemotherapy",
+   "design": "Two single-arm phase 2 trials pooled",
+   "intervention": "Taletrectinib 600 mg daily until progression",
+   "comparator": "None",
+   "endpoint": "IRC cORR, DOR",
+   "result": "JCO: ORR 88.8% (82.8-93.2); prior chemotherapy n=32 ORR 87.5%; DOR 44.2 mo (30.4-NR); PFS 45.6 mo (29.0-NR); IC 13/17; median follow-up 21.2 mo; cutoff 2024-06-07. Label: ORR 90% (83-95) TRUST-I, 87% (75-95) TRUST-II; TRUST-I DOR 49.7 mo (41.3-NR), n=93 responders",
+   "source_ids": [
+    "s9",
+    "s3"
+   ],
+   "location": "JCO 2025 Results, Table 1, Table 2; Ibtrozi USPI 14.1",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "trust-pretreated",
+   "trial": "TRUST-I + TRUST-II pooled",
+   "n": 113,
+   "population": "One prior ROS1 TKI (crizotinib >90%, entrectinib ~9%); 37.2% prior chemotherapy",
+   "design": "Pooled single-arm",
+   "intervention": "Taletrectinib 600 mg daily",
+   "comparator": "None",
+   "endpoint": "cORR, DOR",
+   "result": "ORR 55.8% (46.1-65.1); DOR 16.6 mo (10.6-27.3); PFS 9.7 mo (7.4-12.0); post-entrectinib 8/10; IC 21/32 (65.6%); G2032R 8/13 (61.5%, 31.6-86.1)",
+   "source_ids": [
+    "s9",
+    "s3"
+   ],
+   "location": "JCO 2025 Results, Table 2; Ibtrozi USPI 14.1",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "arros1",
+   "trial": "ARROS-1",
+   "n": 117,
+   "population": ">=1 prior ROS1 TKI, ECOG <=1; 59 one TKI, 58 >=2 TKIs (93% of these had lorlatinib, repotrectinib and/or taletrectinib; not split by agent)",
+   "design": "Phase 1/2 single-arm",
+   "intervention": "Zidesamtinib 100 mg daily until progression",
+   "comparator": "None",
+   "endpoint": "BICR ORR, DOR",
+   "result": "ORR 44% (34-53); 1 TKI 49% (36-63); >=2 TKIs 38% (26-52); DOR >=6 mo 82%, >=12 mo 69% of responders; IC 48% (34-63) n=50; G2032R 14/26; median DOR not reported",
+   "source_ids": [
+    "s6",
+    "s7"
+   ],
+   "location": "Jideytro USPI 14.1; FDA notice",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "lorlatinib-ros1",
+   "trial": "Lorlatinib phase 1-2 (NCT01970865)",
+   "n": 69,
+   "population": "Advanced ROS1 NSCLC, ECOG <=2",
+   "design": "Single-arm",
+   "intervention": "Lorlatinib 100 mg daily",
+   "comparator": "None",
+   "endpoint": "Overall and intracranial response",
+   "result": "TKI-naive ORR 62% (38-82), n=21; crizotinib-only 35% (21-52), n=40; IC 7/11 and 12/24; DOR not in abstract",
+   "source_ids": [
+    "s14"
+   ],
+   "location": "Lancet Oncol 2019 abstract",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "immunotarget",
+   "trial": "IMMUNOTARGET",
+   "n": "7 ROS1 of 551",
+   "population": "Driver-positive NSCLC on ICI monotherapy",
+   "design": "Retrospective registry",
+   "intervention": "PD-1/PD-L1 monotherapy",
+   "comparator": "None",
+   "endpoint": "PFS, ORR",
+   "result": "ROS1 ORR 17%",
+   "source_ids": [
+    "s16"
+   ],
+   "location": "Ann Oncol 2019 abstract",
+   "verification": "author-source-checked-review-pending"
+  }
+ ],
+ "regimens": [
+  {
+   "id": "repotrectinib",
+   "name": "repotrectinib",
+   "population": "Adults, locally advanced or metastatic ROS1+ NSCLC; no FDA-approved test; no line restriction",
+   "dose": "160 mg daily x14 days then 160 mg BID",
+   "schedule": "Oral, with or without food",
+   "missed_dose": "Missed or vomited dose: skip; resume at next scheduled time",
+   "duration": "Until progression or unacceptable toxicity",
+   "reductions": "120 then 80 mg",
+   "monitoring": "LFT q2w month 1 then monthly; CPK q2w month 1; uric acid",
+   "safety": "Label n=426: serious 35%, fatal 3.5%, discontinuation 7%; NEJM grade >=3 treatment-emergent AEs 29%",
+   "source_ids": [
+    "s2"
+   ],
+   "location": "USPI 1, 2, 5, 6.1, 7, 8",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "taletrectinib",
+   "name": "taletrectinib",
+   "population": "Adults, locally advanced or metastatic ROS1+ NSCLC; no FDA-approved test; no line restriction",
+   "dose": "600 mg daily",
+   "schedule": "Oral, empty stomach (no food 2 h before/after); sun protection during and >=5 days after",
+   "missed_dose": "Missed dose or vomiting: next dose at scheduled time following day",
+   "qtc": "G2 481-500 hold, same dose; G3 >=501 or >60 ms increase hold, reduced dose; G4 stop",
+   "duration": "Until progression or unacceptable toxicity",
+   "reductions": "400 then 200 mg",
+   "monitoring": "LFT q2w months 1-2 then monthly; ECG/electrolytes; uric acid; CPK q2w month 1",
+   "safety": "Serious 31% and fatal 5% (18 patients) in label NSCLC safety set n=337; discontinuation 7%; JCO n=352 grade >=3 TEAE 51.4%, treatment-related 33.0%",
+   "source_ids": [
+    "s3"
+   ],
+   "location": "USPI 1, 2.3, 2.4 Table 2, 5, 6.1, 7",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "entrectinib",
+   "name": "entrectinib",
+   "population": "Adults, metastatic ROS1+ NSCLC detected by FDA-approved test",
+   "dose": "600 mg daily",
+   "schedule": "Oral, with or without food",
+   "missed_dose": "Make up unless next dose due within 12 h; repeat if vomiting immediately after dose",
+   "duration": "Until progression or unacceptable toxicity",
+   "reductions": "400 then 200 mg; CYP3A inhibitor 200 or 100 mg <=14 days",
+   "monitoring": "LVEF; QRS/QTc and electrolytes; LFT q2w month 1 then monthly; uric acid",
+   "source_ids": [
+    "s4",
+    "s22"
+   ],
+   "location": "USPI 1.1, 2, 5, 7",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "crizotinib",
+   "name": "crizotinib",
+   "population": "Adults, metastatic ROS1+ NSCLC detected by FDA-approved test",
+   "dose": "250 mg BID",
+   "schedule": "Oral",
+   "missed_dose": "Make up unless next dose due within 6 h; no extra dose after vomiting",
+   "duration": "Until progression or unacceptable toxicity",
+   "reductions": "200 mg BID then 250 mg daily",
+   "monitoring": "LFT q2w months 1-2 then monthly; CBC weekly month 1 then monthly; HR/BP; visual symptoms",
+   "source_ids": [
+    "s5",
+    "s22"
+   ],
+   "location": "USPI 1.1, 2, 5, 7",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "zidesamtinib",
+   "name": "zidesamtinib",
+   "population": "Adults, locally advanced or metastatic ROS1+ NSCLC who received a prior ROS1 kinase inhibitor; no accelerated-approval statement in label section 1",
+   "dose": "100 mg daily",
+   "schedule": "Oral, with or without food",
+   "missed_dose": "Take if missed by <12 h; otherwise next scheduled dose; no extra dose after vomiting",
+   "qtc": "G2 481-500 hold, same dose; G3 >=501 or >60 ms increase hold, reduced dose; G4 stop",
+   "duration": "Until progression or unacceptable toxicity",
+   "reductions": "75 then 50 mg; no re-escalation",
+   "monitoring": "CPK q2w month 1 then q1-2 months; ECG, electrolytes, amylase, lipase",
+   "safety": "Serious 22%, fatal 2.3%, discontinuation 2.3% (n=432)",
+   "source_ids": [
+    "s6",
+    "s7"
+   ],
+   "location": "USPI 1, 2.2, 2.3 Table 2, 5, 6.1, 7.1; FDA notice for approval date",
+   "verification": "author-source-checked-review-pending"
+  }
+ ],
+ "eligibility_review": [
+  {
+   "trials": [
+    "TRIDENT-1",
+    "TRUST-I",
+    "TRUST-II",
+    "ARROS-1",
+    "PROFILE 1001",
+    "Entrectinib integrated"
+   ],
+   "source_ids": [
+    "s2",
+    "s3",
+    "s4",
+    "s5",
+    "s6",
+    "s8",
+    "s9",
+    "s13",
+    "s24",
+    "s25",
+    "s26",
+    "s27"
+   ],
+   "parent_eligibility": "TRIDENT-1: ECOG 0-1, measurable disease, symptomatic brain metastases excluded, baseline CNS assessment for all (USPI 14.1; NEJM Methods). TRUST: ECOG 0-1, stable CNS allowed, QTcF <=470 ms, washout 2 weeks or 5 half-lives, prior ILD excluded, <=1 prior chemotherapy line (JCO Methods). ARROS-1: ECOG <=1, asymptomatic stable CNS metastases (USPI 14.1). Entrectinib label set: ECOG <=2, no prior ROS1 inhibitor, >=18 mo follow-up.",
+   "enrolled_vs_analyzed": "All TKI-naive cohorts allowed prior chemotherapy: TRIDENT-1 28%, TRUST 20%, entrectinib 63% (>=1 prior metastatic line; label 65% platinum), PROFILE 1001 label 80% platinum. TRIDENT-1 primary efficacy 71 and 56; other cohorts 26 and 18 separate. TRUST JCO 273 vs label 157+113. ARROS-1 label efficacy 117 of 432 NSCLC safety set. Entrectinib 92/53/168 overlap; not summed.",
+   "protocol_version_vs_enrollment": "Not certified. Historical protocols, SAPs and supplements not retrieved; current registry eligibility not imposed on historical enrollees.",
+   "historical_protocol_gap": "TRIDENT-1 supplement (Table S6), TRUST appendix and ARROS-1 protocol not read."
+  }
+ ],
+ "limitations": [
+  "Disease specialist approved hash 2951dabc (finding-3 decline upheld) with minors S12-S13; journal editor requested changes E1-E8; all applied or modified in this revision. Approved 2026-12-13 at hash 8d302b45 by separate AI disease-specialist and journal-editor review agents (not human specialist sign-off); remaining minor findings are listed in review.json.",
+  "NCCN NSCLC text excluded on license grounds; guideline reconciliation pending human/licensed review.",
+  "Several sources abstract-only (PROFILE 1001, entrectinib 2020, lorlatinib, IMMUNOTARGET, Lin 2021, Lin 2020, Benayed 2019, Chen 2016, cabozantinib 2026, CAP/IASLC/AMP 2018).",
+  "ARROS-1 has no peer-reviewed full publication identified; zidesamtinib efficacy is label-reported; median DOR not reported.",
+  "All ROS1 TKI efficacy evidence is single-arm; cross-trial ranking not valid.",
+  "NCI PDQ treatment content predates taletrectinib and zidesamtinib approvals; used for frequency, staging and brain-imaging evidence only."
+ ],
+ "review_response": [
+  {
+   "finding": 1,
+   "status": "applied",
+   "note": "Relabeled ROS1 TKI-naive (prior chemotherapy allowed) with per-cohort shares from NEJM Table 1, JCO Results, JTO CRR Results, Xalkori 14.1"
+  },
+  {
+   "finding": 2,
+   "status": "applied",
+   "note": "Reworded; repotrectinib/taletrectinib no line restriction; TRIDENT-1 2-TKI ORR 28% n=18; ARROS-1 not split by agent"
+  },
+  {
+   "finding": 3,
+   "status": "declined",
+   "note": "2 of 9 (22%) post-entrectinib is stated in NEJM author-manuscript Results text (PMC11702311); kept with location noted"
+  },
+  {
+   "finding": 4,
+   "status": "modified",
+   "note": "PDQ latest updates 10/27/2026; frequency worded \"up to 2%\" as in PDQ Molecular features; 332 patients, P=.069 added"
+  },
+  {
+   "finding": 5,
+   "status": "applied",
+   "note": "Ba/F3 refractory to lorlatinib; crizotinib/entrectinib modeling-only"
+  },
+  {
+   "finding": 6,
+   "status": "applied",
+   "note": "Retrospective East Asian series"
+  },
+  {
+   "finding": 7,
+   "status": "applied",
+   "note": "Missed-dose rules, taletrectinib and zidesamtinib QTc G2/G3/G4, sun protection >=5 days; dotphrase mirrored"
+  },
+  {
+   "finding": 8,
+   "status": "applied",
+   "note": "Fatal 3.5%, 5% (18/352), 2.3%; serious 31% attributed to NSCLC n=337"
+  },
+  {
+   "finding": 9,
+   "status": "applied",
+   "note": "Label wording: at least every 8 weeks; baseline CNS assessment"
+  },
+  {
+   "finding": 10,
+   "status": "applied",
+   "note": "Approval wording based on label section 1; notice for date only"
+  },
+  {
+   "finding": 11,
+   "status": "applied",
+   "note": "\"has not shown substantial G2032R activity\""
+  },
+  {
+   "finding": "S12",
+   "status": "applied",
+   "note": "Ibtrozi 6.1: fatal ARs 18 (5%) in the NSCLC safety paragraph (n=337)"
+  },
+  {
+   "finding": "S13",
+   "status": "applied",
+   "note": "Dotphrase entrectinib hold QRS >120 ms or QTc >500 ms (Rozlytrek 2.7 Table 4)"
+  },
+  {
+   "finding": "E1",
+   "status": "applied",
+   "note": "Repotrectinib grade >=3 treatment-emergent 29% (NEJM); taletrectinib TEAE 51.4%, TRAE 33.0% (JCO Table 3, n=352); like-with-like sentence added"
+  },
+  {
+   "finding": "E2",
+   "status": "applied",
+   "note": "Counseling bullets replaced by pointer to sequencing rows; line 56 and dotphrase retained"
+  },
+  {
+   "finding": "E3",
+   "status": "applied",
+   "note": "Testing row cites labels and points to PD-L1 row; IMMUNOTARGET kept in PD-L1, exhausted-options and landmark rows"
+  },
+  {
+   "finding": "E4",
+   "status": "applied",
+   "note": "Comparator None (single-arm); IMMUNOTARGET None (retrospective registry, no control)"
+  },
+  {
+   "finding": "E5",
+   "status": "applied",
+   "note": "Row label Taletrectinib (label NSCLC n=337; JCO pooled n=352); ledger corrected by new entry"
+  },
+  {
+   "finding": "E6",
+   "status": "modified",
+   "note": "Wording \"about 1 in 5 to 3 in 10\" to match 20% and 28% (1 in 4 understates 28%); \"most patients\" for entrectinib (label 65% prior platinum) and crizotinib (80%)"
+  },
+  {
+   "finding": "E7",
+   "status": "applied",
+   "note": "MRI line shortened, applicability limit kept; no TRIDENT-1 per-assessment brain imaging claim"
+  },
+  {
+   "finding": "E8",
+   "status": "applied",
+   "note": "2/9 (22%) without provenance note (provenance kept in readout and ledger); G2032R sentence removed from TKI-naive row"
+  }
+ ],
+ "guideline_coverage": {
+  "nccn": "license-restricted-not-used-by-ai",
+  "version": null,
+  "bibliography_reconciled": false,
+  "note": "No NCCN reconciliation claimed. NCCN text was opened before the coordinator license correction; no NCCN content, category or citation is used. Pending human/licensed review.",
+  "other": {
+   "cap_iaslc_amp_2018": "abstract read; testing scope",
+   "nci_pdq": "full text read (latest updates 10/27/2026); frequency, staging, brain imaging only",
+   "esmo": "not reviewed",
+   "asco": "not reviewed"
+  }
+ },
+ "coordinator_notices": {
+  "CURRENT_003": "Confirmed against FDA notice (22 Jul 2026) and full USPI sections 1 and 14.1: adults with locally advanced or metastatic ROS1+ NSCLC who received a prior ROS1 kinase inhibitor; no accelerated-approval statement in section 1; efficacy n=117."
+ },
+ "publication_status": "approved-ai-review",
+ "publication_status_note": "Approved by separate AI disease-specialist and journal-editor review agents; see review.json for the approved content hash."
+}

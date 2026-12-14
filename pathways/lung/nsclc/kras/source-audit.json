@@ -1,0 +1,2133 @@
+{
+ "schema_version": 1,
+ "setting_id": "lung/nsclc/kras",
+ "searched_at": "2026-12-14",
+ "cutoff": "2026-12-14",
+ "author_agent_id": null,
+ "author_execution_id": "claude-author-kras-20261214",
+ "author_session_id": null,
+ "author_role": "clinical AUTHOR only",
+ "preferences_revision": "2026-12-13.1",
+ "preferences_sha256": "d35e3f021225b9e4c92eb49e3b6bb616de53e3855047b3f8a5d08efe983f2022",
+ "review_scope": "New chapter authored from sources retrieved 2026-12-14. Author performed a separate source-first recheck of numbers and citation metadata (not an independent reviewer). Revised 2026-12-14 for specialist requested changes at bdf49b81 (see review_responses); re-review required. Specialist and journal editor approved hash 9752e7a7; editor minors applied 2026-12-14 (see review_responses); clinical changes invalidate both approvals, re-review required. | 2026-12-14 status-only pass (claude-author-lung-status-pass-20261214): header Status line replaced after independent approval; Changelog line added; no clinical content changed; review dates unchanged. | 2026-12-14 status correction pass (claude-author-lung-status-pass-20261214, second pass): Status line reworded to name separate AI review agents, the latest approval date and the open-finding state; leftover lung-chapter \"draft\" status wording changed (evidence line 170); review-status limitations items updated to the approved state, source-access items kept; first-pass Changelog bullet revised in place; no clinical content changed. | 2026-12-14 third pass (claude-author-lung-status-pass-20261214, after round-2 reviews): publication_status set to approved-ai-review with publication_status_note; no clinical content changed. | 2026-12-14 algorithm pass (EP-016): added a treatment-algorithm figure as the first item under Treatment selection and sequencing, restating the existing sequencing table and chapter text with the same citations; each node was checked against its table row, chapter text and cited source entries; no table row, source, number or label status changed; independent review pending.",
+ "integrity_precheck": {
+  "ledger": "/Users/Alex/Documents/EpiAI/.claude/integrity-ledger/LEDGER.md",
+  "likely_root_causes": [
+   "RC3 qualifier loss in transit (assessor, cutoff, denominator moving between label, primary paper, update and registry)",
+   "RC1 unsourced specificity (dosing, monitoring and regulatory details written from memory rather than retrieved text)"
+  ]
+ },
+ "prior_draft_corrections": [
+  "Pre-delivery self-check: CodeBreaK 200 enrollment had been written as '41% enrolled when the accelerated approval was granted'; FDA briefing says 41% at NDA submission (16 Dec 2020) and enrollment complete by approval. Corrected before delivery (RC1).",
+  "Pre-delivery self-check: journal volume/page metadata for 18 PubMed citations re-verified against PubMed esummary; Arbour and Burns entries completed.",
+  "Softened 'first G12C trial with OS benefit' (absolute claim, RC5) to 'OS benefit against labeled G12C inhibitors'.",
+  "Removed 'TPS under 1%' gloss on CodeBreaK 202 PD-L1-negative eligibility (registry does not define the cutoff).",
+  "Post-specialist-review corrections logged in integrity ledger: KRYSTAL-12 caveat asymmetry (RC4), unsourced no-premedication statement (RC1), pooled ORR under phase 2 endpoint (RC3), adagrasib pool composition dropped (RC3), rifampin single-dose qualifier dropped (RC3), ODAC vote paraphrased as unreliable (RC3).",
+  "Post-editor-review corrections logged in integrity ledger: phrase hepatotoxicity stop rule (RC3, serious) and sotorasib counseling population labelled after chemoimmunotherapy (RC3).",
+  "Labeled sotorasib 'no QTc monitoring' as label absence of an ECG requirement; labeled renal monitoring as author suggestion."
+ ],
+ "sources": [
+  {
+   "id": "s1",
+   "citation_number": 1,
+   "title": "LUMAKRAS (sotorasib) USPI, DailyMed setid c80a362c-7ac3-4894-a076-0691e68ef8c1, SPL version 20, effective 2026-11-03 (DailyMed published 2026-11-09; recent major changes 01/2025)",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=c80a362c-7ac3-4894-a076-0691e68ef8c1",
+   "location": "§§1.1,2.1-2.4 Tables 1-2,5.1-5.2,6.1 Tables 3-4,7.1-7.2,8.2,8.5,8.6,12.2-12.3,14.1 Table 7,17",
+   "access": "full SPL XML retrieved and read",
+   "retrieved_at": "2026-12-14",
+   "label_published_date": "2026-11-03 (SPL v20; DailyMed published 2026-11-09)",
+   "local_copy": "/Volumes/EXTERNAL_USB/Mac-offload-20261208/Documents/ChatGPT/Clinical/work/lung-handbook-20261213/author-sources/kras/lumakras.xml"
+  },
+  {
+   "id": "s2",
+   "citation_number": 2,
+   "title": "KRAZATI (adagrasib) USPI, setid 0b8bf078-34c2-4f45-9012-38a8ac082b01, SPL version 14, effective 2026-08-31 (DailyMed published 2026-10-23)",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0b8bf078-34c2-4f45-9012-38a8ac082b01",
+   "location": "Highlights,§§1,2.1-2.3 Tables 1-2,5.1-5.4,6.1 Tables 3-4,7.1-7.3,8.2-8.3,8.5,12.2-12.3,14 Table 7,17",
+   "access": "full SPL XML retrieved and read",
+   "retrieved_at": "2026-12-14",
+   "label_published_date": "2026-08-31 (SPL v14; DailyMed published 2026-10-23)",
+   "local_copy": "/Volumes/EXTERNAL_USB/Mac-offload-20261208/Documents/ChatGPT/Clinical/work/lung-handbook-20261213/author-sources/kras/krazati.xml"
+  },
+  {
+   "id": "s3",
+   "citation_number": 3,
+   "title": "RASONQUE (daraxonrasib) USPI, setid 13a65923-d072-4dac-8620-8eabbf8c3641, SPL version 2, effective 2026-11-19",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=13a65923-d072-4dac-8620-8eabbf8c3641",
+   "location": "§1 indication; §2 dosing",
+   "access": "full SPL XML retrieved; §1-2 read",
+   "retrieved_at": "2026-12-14",
+   "label_published_date": "2026-11-19 (SPL v2; DailyMed published 2026-11-23)",
+   "local_copy": "/Volumes/EXTERNAL_USB/Mac-offload-20261208/Documents/ChatGPT/Clinical/work/lung-handbook-20261213/author-sources/kras/rasonque.xml"
+  },
+  {
+   "id": "s4",
+   "citation_number": 4,
+   "title": "FDA list of authorized companion diagnostic devices, content current as of 2026-11-03",
+   "url": "https://www.fda.gov/medical-devices/in-vitro-diagnostics/list-fda-authorized-companion-diagnostic-devices-in-vitro-and-imaging-tools",
+   "location": "NSCLC KRAS G12C rows; CRC therascreen row",
+   "access": "web page read (WebFetch, two passes)",
+   "retrieved_at": "2026-12-14"
+  },
+  {
+   "id": "s5",
+   "citation_number": 5,
+   "title": "FDA withdrawn cancer accelerated approvals, content current as of 2026-10-05",
+   "url": "https://www.fda.gov/drugs/cancer-approvals/withdrawn-cancer-accelerated-approvals",
+   "location": "Krazati colorectal row",
+   "access": "web page read (WebFetch)",
+   "retrieved_at": "2026-12-14"
+  },
+  {
+   "id": "s6",
+   "citation_number": 6,
+   "title": "FDA Briefing Document, ODAC 5 Oct 2023, sotorasib NDA 214665 s005",
+   "url": "https://www.fda.gov/media/172696/download",
+   "location": "Executive summary pp.9-11; PMRs p.17-18; §2.2 design p.19; §3.3.4 OS p.31-32; §4.1 dropout p.36; crossover p.42-44",
+   "access": "full PDF read (pdftotext)",
+   "retrieved_at": "2026-12-14",
+   "local_copy": "/Volumes/EXTERNAL_USB/Mac-offload-20261208/Documents/ChatGPT/Clinical/work/lung-handbook-20261213/author-sources/kras/fda_172696.pdf"
+  },
+  {
+   "id": "s7",
+   "citation_number": 7,
+   "title": "FDA ODAC final summary minutes, 5 Oct 2023",
+   "url": "https://www.fda.gov/media/174559/download",
+   "location": "Questions to the Committee, vote 1",
+   "access": "full PDF read",
+   "retrieved_at": "2026-12-14",
+   "local_copy": "/Volumes/EXTERNAL_USB/Mac-offload-20261208/Documents/ChatGPT/Clinical/work/lung-handbook-20261213/author-sources/kras/fda_174559.pdf"
+  },
+  {
+   "id": "s8",
+   "citation_number": 8,
+   "title": "Amgen press release: regulatory update on LUMAKRAS, 26 Dec 2023",
+   "url": "https://www.amgen.com/newsroom/press-releases/2023/12/amgen-provides-regulatory-update-on-status-of-lumakras-sotorasib",
+   "location": "CRL, new PMR (Feb 2028), dose PMR fulfilled",
+   "access": "company press release read (WebFetch)",
+   "retrieved_at": "2026-12-14"
+  },
+  {
+   "id": "s9",
+   "citation_number": 9,
+   "title": "Skoulidis F et al. Sotorasib for lung cancers with KRAS p.G12C mutation. N Engl J Med 2021;384:2371–2381. PMID 34096690; PMC9116274",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9116274/",
+   "location": "Methods eligibility; Results paras; Tables 1-3; co-mutation paragraph",
+   "access": "full text (PMC author manuscript, BioC)",
+   "retrieved_at": "2026-12-14",
+   "local_copy": "/Volumes/EXTERNAL_USB/Mac-offload-20261208/Documents/ChatGPT/Clinical/work/lung-handbook-20261213/author-sources/kras/PMC9116274.txt"
+  },
+  {
+   "id": "s10",
+   "citation_number": 10,
+   "title": "Dy GK et al. Long-term outcomes and molecular correlates of sotorasib efficacy: 2-year analysis of CodeBreaK 100. J Clin Oncol 2023;41:3311–3317. PMID 37098232; PMC10414711",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10414711/",
+   "location": "Results: patients, safety, efficacy, CNS, biomarkers (Fig 2 text)",
+   "access": "full text (Europe PMC XML)",
+   "retrieved_at": "2026-12-14",
+   "local_copy": "/Volumes/EXTERNAL_USB/Mac-offload-20261208/Documents/ChatGPT/Clinical/work/lung-handbook-20261213/author-sources/kras/PMC10414711.txt"
+  },
+  {
+   "id": "s11",
+   "citation_number": 11,
+   "title": "de Langen AJ et al. Sotorasib versus docetaxel (CodeBreaK 200). Lancet 2023;401:733–746. PMID 36764316; doi:10.1016/S0140-6736(23)00221-0",
+   "url": "https://doi.org/10.1016/S0140-6736(23)00221-0",
+   "location": "Abstract Methods/Findings",
+   "access": "abstract only (full text access-limited)",
+   "retrieved_at": "2026-12-14",
+   "local_copy": "/Volumes/EXTERNAL_USB/Mac-offload-20261208/Documents/ChatGPT/Clinical/work/lung-handbook-20261213/author-sources/kras/abs_A.txt"
+  },
+  {
+   "id": "s12",
+   "citation_number": 12,
+   "title": "Dingemans AC et al. Intracranial activity of sotorasib vs docetaxel (CodeBreaK 200). Lung Cancer 2025;207:108683. PMID 40774040; doi:10.1016/j.lungcan.2025.108683",
+   "url": "https://doi.org/10.1016/j.lungcan.2025.108683",
+   "location": "Abstract Results",
+   "access": "abstract only",
+   "retrieved_at": "2026-12-14",
+   "local_copy": "/Volumes/EXTERNAL_USB/Mac-offload-20261208/Documents/ChatGPT/Clinical/work/lung-handbook-20261213/author-sources/kras/abs_B.txt"
+  },
+  {
+   "id": "s13",
+   "citation_number": 13,
+   "title": "Hochmair MJ et al. Sotorasib (960 mg or 240 mg) once daily in previously treated KRAS G12C NSCLC. Eur J Cancer 2024;208:114204. PMID 39029295; doi:10.1016/j.ejca.2024.114204",
+   "url": "https://doi.org/10.1016/j.ejca.2024.114204",
+   "location": "Abstract Results/Conclusions",
+   "access": "abstract only",
+   "retrieved_at": "2026-12-14",
+   "local_copy": "/Volumes/EXTERNAL_USB/Mac-offload-20261208/Documents/ChatGPT/Clinical/work/lung-handbook-20261213/author-sources/kras/abs_A.txt"
+  },
+  {
+   "id": "s14",
+   "citation_number": 14,
+   "title": "Jänne PA et al. Adagrasib in NSCLC harboring a KRAS G12C mutation (KRYSTAL-1). N Engl J Med 2022;387:120–131. PMID 35658005; doi:10.1056/NEJMoa2204619",
+   "url": "https://doi.org/10.1056/NEJMoa2204619",
+   "location": "Abstract Results",
+   "access": "abstract only",
+   "retrieved_at": "2026-12-14",
+   "local_copy": "/Volumes/EXTERNAL_USB/Mac-offload-20261208/Documents/ChatGPT/Clinical/work/lung-handbook-20261213/author-sources/kras/abs_A.txt"
+  },
+  {
+   "id": "s15",
+   "citation_number": 15,
+   "title": "Negrao MV et al. Intracranial efficacy of adagrasib in untreated CNS metastases (KRYSTAL-1). J Clin Oncol 2023;41:4472–4477. PMID 37327468; PMC10553074",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10553074/",
+   "location": "Introduction; Methods; Results paras 17-29; Discussion",
+   "access": "full text (Europe PMC XML)",
+   "retrieved_at": "2026-12-14",
+   "local_copy": "/Volumes/EXTERNAL_USB/Mac-offload-20261208/Documents/ChatGPT/Clinical/work/lung-handbook-20261213/author-sources/kras/PMC10553074.txt"
+  },
+  {
+   "id": "s16",
+   "citation_number": 16,
+   "title": "Barlesi F et al. Adagrasib versus docetaxel (KRYSTAL-12). Lancet 2025;406:615–626. PMID 40783289; doi:10.1016/S0140-6736(25)00866-9",
+   "url": "https://doi.org/10.1016/S0140-6736(25)00866-9",
+   "location": "Abstract Methods/Findings",
+   "access": "abstract only (full text access-limited)",
+   "retrieved_at": "2026-12-14",
+   "local_copy": "/Volumes/EXTERNAL_USB/Mac-offload-20261208/Documents/ChatGPT/Clinical/work/lung-handbook-20261213/author-sources/kras/abs_A.txt"
+  },
+  {
+   "id": "s17",
+   "citation_number": 17,
+   "title": "ClinicalTrials.gov NCT04685135 (KRYSTAL-12), posted results",
+   "url": "https://clinicaltrials.gov/study/NCT04685135",
+   "location": "resultsSection outcomeMeasures PFS/ORR/DOR/OS (OS NOT_POSTED, anticipated 2027-10)",
+   "access": "registry API JSON with posted results read",
+   "retrieved_at": "2026-12-14",
+   "local_copy": "/Volumes/EXTERNAL_USB/Mac-offload-20261208/Documents/ChatGPT/Clinical/work/lung-handbook-20261213/author-sources/kras/reg_NCT04685135.json"
+  },
+  {
+   "id": "s18",
+   "citation_number": 18,
+   "title": "Skoulidis F et al. Divarasib as compared with sotorasib or adagrasib in KRAS G12C-mutated NSCLC (Krascendo 1). N Engl J Med 2026 (published 25 Oct 2026). PMID 42929675; doi:10.1056/NEJMoa2605703",
+   "url": "https://doi.org/10.1056/NEJMoa2605703",
+   "location": "Abstract Methods/Results",
+   "access": "abstract only",
+   "retrieved_at": "2026-12-14",
+   "local_copy": "/Volumes/EXTERNAL_USB/Mac-offload-20261208/Documents/ChatGPT/Clinical/work/lung-handbook-20261213/author-sources/kras/abs_B.txt"
+  },
+  {
+   "id": "s19",
+   "citation_number": 19,
+   "title": "Chour A et al. Severe sotorasib-related hepatotoxicity and non-liver adverse events associated with sequential anti-PD-(L)1 and sotorasib. J Thorac Oncol 2023;18:1408–1415. PMID 37217096; doi:10.1016/j.jtho.2023.05.013",
+   "url": "https://doi.org/10.1016/j.jtho.2023.05.013",
+   "location": "Abstract Results/Conclusions",
+   "access": "abstract only",
+   "retrieved_at": "2026-12-14",
+   "local_copy": "/Volumes/EXTERNAL_USB/Mac-offload-20261208/Documents/ChatGPT/Clinical/work/lung-handbook-20261213/author-sources/kras/abs_B.txt"
+  },
+  {
+   "id": "s20",
+   "citation_number": 20,
+   "title": "Chour A et al. Management of sotorasib-related adverse events and hepatotoxicities following anti-PD-(L)1 therapy. Lung Cancer 2024;191:107789. PMID 38614068; doi:10.1016/j.lungcan.2024.107789",
+   "url": "https://doi.org/10.1016/j.lungcan.2024.107789",
+   "location": "Abstract Results/Discussion",
+   "access": "abstract only",
+   "retrieved_at": "2026-12-14",
+   "local_copy": "/Volumes/EXTERNAL_USB/Mac-offload-20261208/Documents/ChatGPT/Clinical/work/lung-handbook-20261213/author-sources/kras/abs_B.txt"
+  },
+  {
+   "id": "s21",
+   "citation_number": 21,
+   "title": "Garassino MC et al. tTMB and mutational status with pembrolizumab plus chemotherapy (KEYNOTE-189 and KEYNOTE-407). JTO Clin Res Rep 2023;4:100431. PMID 36793385; PMC9923193",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9923193/",
+   "location": "Introduction; Results KRAS section; Supplementary Fig 9 cited in text",
+   "access": "full text (Europe PMC XML)",
+   "retrieved_at": "2026-12-14",
+   "local_copy": "/Volumes/EXTERNAL_USB/Mac-offload-20261208/Documents/ChatGPT/Clinical/work/lung-handbook-20261213/author-sources/kras/PMC9923193.txt"
+  },
+  {
+   "id": "s22",
+   "citation_number": 22,
+   "title": "Mok TSK et al. tTMB and mutational status in KEYNOTE-042. Ann Oncol 2023;34:377–388. PMID 36709038; doi:10.1016/j.annonc.2023.01.011",
+   "url": "https://doi.org/10.1016/j.annonc.2023.01.011",
+   "location": "Abstract Results/Conclusion",
+   "access": "abstract only",
+   "retrieved_at": "2026-12-14",
+   "local_copy": "/Volumes/EXTERNAL_USB/Mac-offload-20261208/Documents/ChatGPT/Clinical/work/lung-handbook-20261213/author-sources/kras/abs_B.txt"
+  },
+  {
+   "id": "s23",
+   "citation_number": 23,
+   "title": "Skoulidis F et al. CTLA4 blockade abrogates KEAP1/STK11-related resistance to PD-(L)1 inhibitors. Nature 2024;635:462–471. PMID 39385035; PMC11560846",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11560846/",
+   "location": "POSEIDON clinical paragraphs and Fig 2/Extended Data Fig 4 legends",
+   "access": "full text (BioC)",
+   "retrieved_at": "2026-12-14",
+   "local_copy": "/Volumes/EXTERNAL_USB/Mac-offload-20261208/Documents/ChatGPT/Clinical/work/lung-handbook-20261213/author-sources/kras/PMC11560846.txt"
+  },
+  {
+   "id": "s24",
+   "citation_number": 24,
+   "title": "Negrao MV et al. Co-mutations and transcriptional signatures with adagrasib in KRYSTAL-1. Clin Cancer Res 2025;31:1069–1081. PMID 39804166; PMC11911804",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11911804/",
+   "location": "Abstract Results",
+   "access": "abstract read; full text downloaded but not reviewed",
+   "retrieved_at": "2026-12-14",
+   "local_copy": "/Volumes/EXTERNAL_USB/Mac-offload-20261208/Documents/ChatGPT/Clinical/work/lung-handbook-20261213/author-sources/kras/abs_C.txt"
+  },
+  {
+   "id": "s25",
+   "citation_number": 25,
+   "title": "Skoulidis F et al. Molecular determinants of sotorasib clinical efficacy in KRAS G12C NSCLC. Nat Med 2025;31:2755–2767. PMID 40437272; PMC12353874",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12353874/",
+   "location": "Abstract",
+   "access": "abstract only",
+   "retrieved_at": "2026-12-14",
+   "local_copy": "/Volumes/EXTERNAL_USB/Mac-offload-20261208/Documents/ChatGPT/Clinical/work/lung-handbook-20261213/author-sources/kras/abs_C.txt"
+  },
+  {
+   "id": "s26",
+   "citation_number": 26,
+   "title": "Arbour KC et al. Daraxonrasib for previously treated RAS-mutant NSCLC. N Engl J Med 2026;395:882–893. PMID 42685317; doi:10.1056/NEJMoa2504059",
+   "url": "https://doi.org/10.1056/NEJMoa2504059",
+   "location": "Abstract Background/Results",
+   "access": "abstract only",
+   "retrieved_at": "2026-12-14",
+   "local_copy": "/Volumes/EXTERNAL_USB/Mac-offload-20261208/Documents/ChatGPT/Clinical/work/lung-handbook-20261213/author-sources/kras/abs_B.txt"
+  },
+  {
+   "id": "s27",
+   "citation_number": 27,
+   "title": "Burns TF et al. Olomorasib in combination with pembrolizumab in KRAS G12C-mutant advanced NSCLC. J Thorac Oncol 2026;21:103528. PMID 41319864; doi:10.1016/j.jtho.2025.11.018",
+   "url": "https://doi.org/10.1016/j.jtho.2025.11.018",
+   "location": "Abstract Results",
+   "access": "abstract only",
+   "retrieved_at": "2026-12-14",
+   "local_copy": "/Volumes/EXTERNAL_USB/Mac-offload-20261208/Documents/ChatGPT/Clinical/work/lung-handbook-20261213/author-sources/kras/abs_B.txt"
+  },
+  {
+   "id": "s28",
+   "citation_number": 28,
+   "title": "ClinicalTrials.gov NCT05920356 (CodeBreaK 202)",
+   "url": "https://clinicaltrials.gov/study/NCT05920356",
+   "location": "protocolSection eligibility, arms, outcomes, status",
+   "access": "registry API JSON read (current version only)",
+   "retrieved_at": "2026-12-14"
+  },
+  {
+   "id": "s29",
+   "citation_number": 29,
+   "title": "ClinicalTrials.gov NCT04613596 (KRYSTAL-7)",
+   "url": "https://clinicaltrials.gov/study/NCT04613596",
+   "location": "protocolSection eligibility, arms, outcomes, status",
+   "access": "registry API JSON read (current version only)",
+   "retrieved_at": "2026-12-14"
+  },
+  {
+   "id": "s30",
+   "citation_number": 30,
+   "title": "ClinicalTrials.gov NCT06119581 (SUNRAY-01)",
+   "url": "https://clinicaltrials.gov/study/NCT06119581",
+   "location": "protocolSection eligibility, arms, outcomes, status",
+   "access": "registry API JSON read (current version only)",
+   "retrieved_at": "2026-12-14"
+  },
+  {
+   "id": "s31",
+   "citation_number": 31,
+   "title": "ClinicalTrials.gov NCT06793215 (Krascendo 2)",
+   "url": "https://clinicaltrials.gov/study/NCT06793215",
+   "location": "protocolSection eligibility, arms, outcomes, status",
+   "access": "registry API JSON read (current version only)",
+   "retrieved_at": "2026-12-14"
+  },
+  {
+   "id": "s32",
+   "citation_number": 32,
+   "title": "ClinicalTrials.gov NCT06881784 (RASolve 301)",
+   "url": "https://clinicaltrials.gov/study/NCT06881784",
+   "location": "protocolSection eligibility, arms, outcomes, status",
+   "access": "registry API JSON read (current version only)",
+   "retrieved_at": "2026-12-14"
+  },
+  {
+   "id": "s33",
+   "citation_number": 33,
+   "title": "ClinicalTrials.gov NCT07777822 (RASolve 308)",
+   "url": "https://clinicaltrials.gov/study/NCT07777822",
+   "location": "protocolSection eligibility, arms, outcomes, status",
+   "access": "registry API JSON read (current version only)",
+   "retrieved_at": "2026-12-14"
+  },
+  {
+   "id": "s34",
+   "citation_number": 34,
+   "title": "ClinicalTrials.gov NCT04303780 (CodeBreaK 200), posted results",
+   "url": "https://clinicaltrials.gov/study/NCT04303780",
+   "location": "resultsSection primary PFS",
+   "access": "registry API JSON with posted results read",
+   "retrieved_at": "2026-12-14",
+   "local_copy": "/Volumes/EXTERNAL_USB/Mac-offload-20261208/Documents/ChatGPT/Clinical/work/lung-handbook-20261213/author-sources/kras/reg_NCT04303780.json"
+  },
+  {
+   "id": "s35",
+   "citation_number": 35,
+   "title": "ClinicalTrials.gov NCT06497556 (Krascendo 1)",
+   "url": "https://clinicaltrials.gov/study/NCT06497556",
+   "location": "protocolSection eligibility, arms, outcomes, status",
+   "access": "registry API JSON read (current version only)",
+   "retrieved_at": "2026-12-14"
+  }
+ ],
+ "claims": [
+  {
+   "id": "ev-line-11",
+   "file": "evidence.md",
+   "section": "Disease-state definition",
+   "text": "- Scope: locally advanced NSCLC not amenable to curative-intent therapy, or metastatic NSCLC, with a KRAS mutation, from first systemic therapy through later lines. Both FDA KRAS G12C inhibitor indications are for locally advanced or metastatic KRAS G12C-mutated NSCLC after at least one prior systemic therapy. [^1][^2]",
+   "source_line": 11,
+   "source_ids": [
+    "s1",
+    "s2"
+   ],
+   "location": "[1] §§1.1,2.1-2.4 Tables 1-2,5.1-5.2,6.1 Tables 3-4,7.1-7.2,8.2,8.5,8.6,12.2-12.3,14.1 Table 7,17 | [2] Highlights,§§1,2.1-2.3 Tables 1-2,5.1-5.4,6.1 Tables 3-4,7.1-7.3,8.2-8.3,8.5,12.2-12.3,14 Table 7,17",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "ev-line-12",
+   "file": "evidence.md",
+   "section": "Disease-state definition",
+   "text": "- Keep two molecular groups separate. KRAS G12C has two FDA-labeled targeted drugs (sotorasib, adagrasib). Other KRAS variants (G12D, G12V, G13, Q61 and others) have no FDA-labeled KRAS-directed therapy in NSCLC; daraxonrasib, the only labeled multi-RAS inhibitor, is approved only for metastatic pancreatic adenocarcinoma after at least one prior systemic therapy or when multiagent systemic therapy is not suitable. [^1][^2][^3]",
+   "source_line": 12,
+   "source_ids": [
+    "s1",
+    "s2",
+    "s3"
+   ],
+   "location": "[1] §§1.1,2.1-2.4 Tables 1-2,5.1-5.2,6.1 Tables 3-4,7.1-7.2,8.2,8.5,8.6,12.2-12.3,14.1 Table 7,17 | [2] Highlights,§§1,2.1-2.3 Tables 1-2,5.1-5.4,6.1 Tables 3-4,7.1-7.3,8.2-8.3,8.5,12.2-12.3,14 Table 7,17 | [3] §1 indication; §2 dosing",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "ev-line-13",
+   "file": "evidence.md",
+   "section": "Disease-state definition",
+   "text": "- Record separately: exact KRAS variant and assay (tissue or plasma), co-mutations reported (STK11, KEAP1, TP53), PD-L1 tumor proportion score, metastatic treatment line, prior platinum, prior PD-(L)1 inhibitor with the date of the last dose, any prior KRAS-directed drug, and the reason each therapy stopped (progression or intolerance). [^1][^2][^9][^19]",
+   "source_line": 13,
+   "source_ids": [
+    "s1",
+    "s2",
+    "s9",
+    "s19"
+   ],
+   "location": "[1] §§1.1,2.1-2.4 Tables 1-2,5.1-5.2,6.1 Tables 3-4,7.1-7.2,8.2,8.5,8.6,12.2-12.3,14.1 Table 7,17 | [2] Highlights,§§1,2.1-2.3 Tables 1-2,5.1-5.4,6.1 Tables 3-4,7.1-7.3,8.2-8.3,8.5,12.2-12.3,14 Table 7,17 | [9] Methods eligibility; Results paras; Tables 1-3; co-mutation paragraph | [19] Abstract Results/Conclusions",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "ev-line-14",
+   "file": "evidence.md",
+   "section": "Disease-state definition",
+   "text": "- Out of scope, pointer only: resectable, perioperative and unresectable stage III KRAS-mutant disease belong to the early-stage and unresectable stage III chapters. No KRAS-directed drug has an FDA indication outside the advanced setting. [^1][^2]",
+   "source_line": 14,
+   "source_ids": [
+    "s1",
+    "s2"
+   ],
+   "location": "[1] §§1.1,2.1-2.4 Tables 1-2,5.1-5.2,6.1 Tables 3-4,7.1-7.2,8.2,8.5,8.6,12.2-12.3,14.1 Table 7,17 | [2] Highlights,§§1,2.1-2.3 Tables 1-2,5.1-5.4,6.1 Tables 3-4,7.1-7.3,8.2-8.3,8.5,12.2-12.3,14 Table 7,17",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "ev-line-18",
+   "file": "evidence.md",
+   "section": "Diagnosis",
+   "text": "- KRAS mutations: about 25% of NSCLC and KRAS G12C about 14% of adenocarcinomas (KRYSTAL-1 CNS report introduction). [^15] FDA cites G12C in about 13% of lung adenocarcinomas. [^6] RAS mutations as a group occur in about 30% of NSCLC (daraxonrasib report). [^26]",
+   "source_line": 18,
+   "source_ids": [
+    "s6",
+    "s15",
+    "s26"
+   ],
+   "location": "[6] Executive summary pp.9-11; PMRs p.17-18; §2.2 design p.19; §3.3.4 OS p.31-32; §4.1 dropout p.36; crossover p.42-44 | [15] Introduction; Methods; Results paras 17-29; Discussion | [26] Abstract Background/Results",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "ev-line-19",
+   "file": "evidence.md",
+   "section": "Diagnosis",
+   "text": "- In KEYNOTE-189 nonsquamous patients with whole-exome data (n=289), 32.2% had a KRAS mutation and 12.8% KRAS G12C. In KEYNOTE-407 squamous patients (n=285), 4.9% had a KRAS mutation and none G12C. [^21]",
+   "source_line": 19,
+   "source_ids": [
+    "s21"
+   ],
+   "location": "[21] Introduction; Results KRAS section; Supplementary Fig 9 cited in text",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "ev-line-20",
+   "file": "evidence.md",
+   "section": "Diagnosis",
+   "text": "- A report that says only \"KRAS mutation\" is not enough to prescribe. The labels require KRAS G12C by an FDA-approved test; other codon 12 variants do not qualify. [^1][^2]",
+   "source_line": 20,
+   "source_ids": [
+    "s1",
+    "s2"
+   ],
+   "location": "[1] §§1.1,2.1-2.4 Tables 1-2,5.1-5.2,6.1 Tables 3-4,7.1-7.2,8.2,8.5,8.6,12.2-12.3,14.1 Table 7,17 | [2] Highlights,§§1,2.1-2.3 Tables 1-2,5.1-5.4,6.1 Tables 3-4,7.1-7.3,8.2-8.3,8.5,12.2-12.3,14 Table 7,17",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "ev-line-24",
+   "file": "evidence.md",
+   "section": "Staging and risk classification",
+   "text": "- Stage by TNM and use the diagnosis, staging and testing reference chapter. Both labeled indications require locally advanced or metastatic disease after prior systemic therapy. [^1][^2]",
+   "source_line": 24,
+   "source_ids": [
+    "s1",
+    "s2"
+   ],
+   "location": "[1] §§1.1,2.1-2.4 Tables 1-2,5.1-5.2,6.1 Tables 3-4,7.1-7.2,8.2,8.5,8.6,12.2-12.3,14.1 Table 7,17 | [2] Highlights,§§1,2.1-2.3 Tables 1-2,5.1-5.4,6.1 Tables 3-4,7.1-7.3,8.2-8.3,8.5,12.2-12.3,14 Table 7,17",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "ev-line-25",
+   "file": "evidence.md",
+   "section": "Staging and risk classification",
+   "text": "- Smoking history is the rule in the registrational G12C cohorts: CodeBreaK 100 phase 2 had 81% former, 12% current and 5% never smokers (label); KRYSTAL-1 and CodeBreaK 100 were 97% to 99% nonsquamous or adenocarcinoma. [^1][^2]",
+   "source_line": 25,
+   "source_ids": [
+    "s1",
+    "s2"
+   ],
+   "location": "[1] §§1.1,2.1-2.4 Tables 1-2,5.1-5.2,6.1 Tables 3-4,7.1-7.2,8.2,8.5,8.6,12.2-12.3,14.1 Table 7,17 | [2] Highlights,§§1,2.1-2.3 Tables 1-2,5.1-5.4,6.1 Tables 3-4,7.1-7.3,8.2-8.3,8.5,12.2-12.3,14 Table 7,17",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "ev-line-26",
+   "file": "evidence.md",
+   "section": "Staging and risk classification",
+   "text": "- Co-mutations are prognostic or predictive only in exploratory analyses. KEAP1 mutation was associated with shorter PFS and OS on adagrasib (KRYSTAL-1: PFS 4.1 vs 9.9 months, OS 5.4 vs 19.0 months) [^24] and was enriched among early progressors on sotorasib (CodeBreaK 100 2-year analysis, odds ratio for long-term benefit 0.22, 0.06 to 0.87). [^10] STK11 mutation was associated with shorter adagrasib PFS (4.2 vs 11.0 months) [^24] but not with less long-term sotorasib benefit (odds ratio 0.71, 0.25 to 2.02). [^10]",
+   "source_line": 26,
+   "source_ids": [
+    "s10",
+    "s24"
+   ],
+   "location": "[10] Results: patients, safety, efficacy, CNS, biomarkers (Fig 2 text) | [24] Abstract Results",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "ev-line-27",
+   "file": "evidence.md",
+   "section": "Staging and risk classification",
+   "text": "- In CodeBreaK 100 and CodeBreaK 200 biomarker analyses, low TTF1 expression and KEAP1 mutation or NRF2 activation were the main adverse determinants of sotorasib efficacy (abstract only). [^25]",
+   "source_line": 27,
+   "source_ids": [
+    "s25"
+   ],
+   "location": "[25] Abstract",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "ev-line-28",
+   "file": "evidence.md",
+   "section": "Staging and risk classification",
+   "text": "- Record ECOG PS, CNS status and liver function. The registrational G12C trials enrolled ECOG PS 0 to 1. [^1][^2][^11][^16]",
+   "source_line": 28,
+   "source_ids": [
+    "s1",
+    "s2",
+    "s11",
+    "s16"
+   ],
+   "location": "[1] §§1.1,2.1-2.4 Tables 1-2,5.1-5.2,6.1 Tables 3-4,7.1-7.2,8.2,8.5,8.6,12.2-12.3,14.1 Table 7,17 | [2] Highlights,§§1,2.1-2.3 Tables 1-2,5.1-5.4,6.1 Tables 3-4,7.1-7.3,8.2-8.3,8.5,12.2-12.3,14 Table 7,17 | [11] Abstract Methods/Findings | [16] Abstract Methods/Findings",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "ev-line-32",
+   "file": "evidence.md",
+   "section": "Workup",
+   "text": "- Obtain the full NGS report (variant, co-mutations), PD-L1 tumor proportion score and brain MRI. PD-L1 does not change G12C inhibitor eligibility; it informs the first-line immunotherapy branch. [^1][^2][^21][^22]",
+   "source_line": 32,
+   "source_ids": [
+    "s1",
+    "s2",
+    "s21",
+    "s22"
+   ],
+   "location": "[1] §§1.1,2.1-2.4 Tables 1-2,5.1-5.2,6.1 Tables 3-4,7.1-7.2,8.2,8.5,8.6,12.2-12.3,14.1 Table 7,17 | [2] Highlights,§§1,2.1-2.3 Tables 1-2,5.1-5.4,6.1 Tables 3-4,7.1-7.3,8.2-8.3,8.5,12.2-12.3,14 Table 7,17 | [21] Introduction; Results KRAS section; Supplementary Fig 9 cited in text | [22] Abstract Results/Conclusion",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "ev-line-33",
+   "file": "evidence.md",
+   "section": "Workup",
+   "text": "- Before sotorasib: AST, ALT, alkaline phosphatase and total bilirubin; date of the last PD-(L)1 inhibitor dose; review of proton pump inhibitors, H2 blockers and antacids, strong CYP3A4 inducers, sensitive CYP3A4 substrates and P-gp substrates. [^1]",
+   "source_line": 33,
+   "source_ids": [
+    "s1"
+   ],
+   "location": "[1] §§1.1,2.1-2.4 Tables 1-2,5.1-5.2,6.1 Tables 3-4,7.1-7.2,8.2,8.5,8.6,12.2-12.3,14.1 Table 7,17",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "ev-line-34",
+   "file": "evidence.md",
+   "section": "Workup",
+   "text": "- Before adagrasib: the same liver panel; ECG and potassium and magnesium when there is heart failure, bradyarrhythmia, electrolyte abnormality or an unavoidable QT-prolonging drug; review of strong CYP3A inducers and inhibitors and sensitive CYP3A, CYP2C9, CYP2D6 and P-gp substrates. Avoid adagrasib with congenital long QT syndrome or existing QTc prolongation. [^2]",
+   "source_line": 34,
+   "source_ids": [
+    "s2"
+   ],
+   "location": "[2] Highlights,§§1,2.1-2.3 Tables 1-2,5.1-5.4,6.1 Tables 3-4,7.1-7.3,8.2-8.3,8.5,12.2-12.3,14 Table 7,17",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "ev-line-40",
+   "file": "evidence.md",
+   "section": "Commercial tests",
+   "text": "| therascreen KRAS RGQ PCR Kit, tumor tissue; at diagnosis of advanced disease | KRAS G12C present? | FDA companion diagnostic for sotorasib and adagrasib in NSCLC. CodeBreaK 100 required central therascreen tissue confirmation. [^1][^4][^9] | Targeted PCR, not broad NGS. In KRYSTAL-1 (local tissue testing), retrospective therascreen confirmed G12C in 87 of 98 tested (89%); 11 were not confirmed. [^2] |",
+   "source_line": 40,
+   "source_ids": [
+    "s1",
+    "s2",
+    "s4",
+    "s9"
+   ],
+   "location": "[1] §§1.1,2.1-2.4 Tables 1-2,5.1-5.2,6.1 Tables 3-4,7.1-7.2,8.2,8.5,8.6,12.2-12.3,14.1 Table 7,17 | [2] Highlights,§§1,2.1-2.3 Tables 1-2,5.1-5.4,6.1 Tables 3-4,7.1-7.3,8.2-8.3,8.5,12.2-12.3,14 Table 7,17 | [4] NSCLC KRAS G12C rows; CRC therascreen row | [9] Methods eligibility; Results paras; Tables 1-3; co-mutation paragraph",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "ev-line-41",
+   "file": "evidence.md",
+   "section": "Commercial tests",
+   "text": "| Guardant360 CDx and Guardant360 Liquid CDx, plasma | KRAS G12C present when tissue is scant or slow? | Companion diagnostics for sotorasib (Liquid CDx authorized 19 May 2026). Sotorasib label: select on tumor or plasma; if plasma is negative, test tissue. [^1][^4] | In CodeBreaK 100, plasma detected G12C in 78 of 112 tissue-positive patients (70%); 31 (28%) were plasma negative and 3 failed. [^1] |",
+   "source_line": 41,
+   "source_ids": [
+    "s1",
+    "s4"
+   ],
+   "location": "[1] §§1.1,2.1-2.4 Tables 1-2,5.1-5.2,6.1 Tables 3-4,7.1-7.2,8.2,8.5,8.6,12.2-12.3,14.1 Table 7,17 | [4] NSCLC KRAS G12C rows; CRC therascreen row",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "ev-line-42",
+   "file": "evidence.md",
+   "section": "Commercial tests",
+   "text": "| Agilent Resolution ctDx FIRST, plasma | KRAS G12C present? | Companion diagnostic for adagrasib. Adagrasib label: select on plasma or tumor; if plasma is negative, test tissue. [^2][^4] | In KRYSTAL-1, 47 of 71 retrospectively tested plasma samples (66%) were G12C positive; 24 (34%) were negative. [^2] |",
+   "source_line": 42,
+   "source_ids": [
+    "s2",
+    "s4"
+   ],
+   "location": "[2] Highlights,§§1,2.1-2.3 Tables 1-2,5.1-5.4,6.1 Tables 3-4,7.1-7.3,8.2-8.3,8.5,12.2-12.3,14 Table 7,17 | [4] NSCLC KRAS G12C rows; CRC therascreen row",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "ev-line-43",
+   "file": "evidence.md",
+   "section": "Commercial tests",
+   "text": "| Broad tissue or plasma NGS, any validated laboratory | Non-G12C variant (G12D, G12V, others) and co-mutations | Identifies variants with no FDA-labeled KRAS-directed therapy in NSCLC; route to standard therapy or a variant-matched trial (RASolve 301, RASolve 308). Co-mutation reports are prognostic, not treatment-selecting, in the sources read. [^24][^32][^33] | Co-mutation associations come from exploratory subsets of trials. [^9][^21][^22][^24] |",
+   "source_line": 43,
+   "source_ids": [
+    "s9",
+    "s21",
+    "s22",
+    "s24",
+    "s32",
+    "s33"
+   ],
+   "location": "[9] Methods eligibility; Results paras; Tables 1-3; co-mutation paragraph | [21] Introduction; Results KRAS section; Supplementary Fig 9 cited in text | [22] Abstract Results/Conclusion | [24] Abstract Results | [32] protocolSection eligibility, arms, outcomes, status | [33] protocolSection eligibility, arms, outcomes, status",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "ev-line-47",
+   "file": "evidence.md",
+   "section": "Treatment selection and sequencing",
+   "text": "No KRAS G12C inhibitor has an FDA first-line indication, and no randomized trial read here compares a G12C inhibitor-containing first-line regimen with PD-(L)1-based therapy. [^1][^2][^28][^29]",
+   "source_line": 47,
+   "source_ids": [
+    "s1",
+    "s2",
+    "s28",
+    "s29"
+   ],
+   "location": "[1] §§1.1,2.1-2.4 Tables 1-2,5.1-5.2,6.1 Tables 3-4,7.1-7.2,8.2,8.5,8.6,12.2-12.3,14.1 Table 7,17 | [2] Highlights,§§1,2.1-2.3 Tables 1-2,5.1-5.4,6.1 Tables 3-4,7.1-7.3,8.2-8.3,8.5,12.2-12.3,14 Table 7,17 | [28] protocolSection eligibility, arms, outcomes, status | [29] protocolSection eligibility, arms, outcomes, status",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "ev-line-51",
+   "file": "evidence.md",
+   "section": "Treatment selection and sequencing",
+   "text": "| Any KRAS variant, no prior systemic therapy for advanced disease | PD-(L)1-based therapy selected by PD-L1 and histology, as for driver-negative NSCLC; KRAS status does not change the choice. The KEYNOTE-042 authors concluded pembrolizumab is standard first line regardless of KRAS, STK11 or KEAP1 status. [^21][^22] | All KRAS data are retrospective exploratory subsets. KEYNOTE-042 (PD-L1 at least 1%): pembrolizumab vs chemotherapy OS HR 0.42 (0.22 to 0.81) KRAS-mutant (n=69) vs 0.86 (0.63 to 1.18) wild type. KEYNOTE-189: pembrolizumab-chemotherapy vs chemotherapy OS HR 0.79 (0.45 to 1.38) any KRAS; G12C subset (n=37) OS HR 1.14 (0.45 to 2.92), PFS HR 0.48 (0.22 to 1.06), ORR 50.0% vs 18.2%. [^21][^22] |",
+   "source_line": 51,
+   "source_ids": [
+    "s21",
+    "s22"
+   ],
+   "location": "[21] Introduction; Results KRAS section; Supplementary Fig 9 cited in text | [22] Abstract Results/Conclusion",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "ev-line-52",
+   "file": "evidence.md",
+   "section": "Treatment selection and sequencing",
+   "text": "| STK11 and/or KEAP1 co-mutation, first line | Same PD-(L)1-based options. Adding CTLA-4 blockade is a hypothesis from one post hoc analysis. [^23] | POSEIDON post hoc (nonsquamous): in STK11 and/or KEAP1-mutant tumors, durvalumab-chemotherapy did not improve PFS over chemotherapy (HR 1.00, 0.57 to 1.77); tremelimumab-durvalumab-chemotherapy did (PFS HR 0.52, 0.28 to 0.95; OS HR 0.50, 0.29 to 0.87). KEYNOTE-042 showed pembrolizumab OS benefit in STK11-mutant tumors (HR 0.37, n=33). Conflicting, exploratory, not KRAS-restricted. [^22][^23] |",
+   "source_line": 52,
+   "source_ids": [
+    "s22",
+    "s23"
+   ],
+   "location": "[22] Abstract Results/Conclusion | [23] POSEIDON clinical paragraphs and Fig 2/Extended Data Fig 4 legends",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "ev-line-53",
+   "file": "evidence.md",
+   "section": "Treatment selection and sequencing",
+   "text": "| G12C, first line, G12C inhibitor combination | Trial only (CodeBreaK 202, KRYSTAL-7, SUNRAY-01, Krascendo 2). [^28][^29][^30][^31] | No phase 3 readout located. Olomorasib plus pembrolizumab (phase 1/2): ORR 73.9% in first line and 90% in first-line PD-L1 at least 50% (small subsets, investigational). [^27] |",
+   "source_line": 53,
+   "source_ids": [
+    "s27",
+    "s28",
+    "s29",
+    "s30",
+    "s31"
+   ],
+   "location": "[27] Abstract Results | [28] protocolSection eligibility, arms, outcomes, status | [29] protocolSection eligibility, arms, outcomes, status | [30] protocolSection eligibility, arms, outcomes, status | [31] protocolSection eligibility, arms, outcomes, status",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "ev-line-54",
+   "file": "evidence.md",
+   "section": "Treatment selection and sequencing",
+   "text": "| G12C, progression after platinum and/or PD-(L)1 inhibitor, G12C inhibitor naive | Sotorasib 960 mg daily or adagrasib 600 mg twice daily (accelerated approval, after at least 1 prior systemic therapy). Docetaxel alone was the randomized comparator in CodeBreaK 200 and KRYSTAL-12. A next-generation G12C inhibitor trial (for example divarasib) is an option where one is enrolling (author suggestion; Krascendo 1 is no longer recruiting). [^1][^2][^11][^16][^18][^35] | Both drugs beat docetaxel on BICR PFS in open-label trials (CodeBreaK 200 HR 0.66, 5.6 vs 4.5 months; KRYSTAL-12 HR 0.58, 5.5 vs 3.8 months). ODAC voted 10 to 2 that CodeBreaK 200 PFS could not be reliably interpreted, and CodeBreaK 200 showed no OS difference (HR 1.01). KRYSTAL-12 OS is not yet reported; median follow-up was 7.2 months, 12 of 152 docetaxel vs 3 of 301 adagrasib patients were never treated, and the registry allowed crossover to adagrasib after BICR-confirmed docetaxel progression. No head-to-head sotorasib vs adagrasib trial. [^6][^7][^11][^16][^17] |",
+   "source_line": 54,
+   "source_ids": [
+    "s1",
+    "s2",
+    "s6",
+    "s7",
+    "s11",
+    "s16",
+    "s17",
+    "s18",
+    "s35"
+   ],
+   "location": "[1] §§1.1,2.1-2.4 Tables 1-2,5.1-5.2,6.1 Tables 3-4,7.1-7.2,8.2,8.5,8.6,12.2-12.3,14.1 Table 7,17 | [2] Highlights,§§1,2.1-2.3 Tables 1-2,5.1-5.4,6.1 Tables 3-4,7.1-7.3,8.2-8.3,8.5,12.2-12.3,14 Table 7,17 | [6] Executive summary pp.9-11; PMRs p.17-18; §2.2 design p.19; §3.3.4 OS p.31-32; §4.1 dropout p.36; crossover p.42-44 | [7] Questions to the Committee, vote 1 | [11] Abstract Methods/Findings | [16] Abstract Methods/Findings | [17] resultsSection outcomeMeasures PFS/ORR/DOR/OS (OS NOT_POSTED, anticipated 2027-10) | [18] Abstract Methods/Results | [35] protocolSection eligibility, arms, outcomes, status",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "ev-line-55",
+   "file": "evidence.md",
+   "section": "Treatment selection and sequencing",
+   "text": "| Choosing sotorasib vs adagrasib | Choose by toxicity and interaction profile: sotorasib is once daily and its label has no ECG monitoring requirement, but it must avoid acid suppression and carries a label signal of more hepatotoxicity soon after immunotherapy. Adagrasib is twice daily with more GI toxicity, QTc prolongation, and strong CYP3A, CYP2C9 and CYP2D6 interactions. For untreated brain metastases, adagrasib has the only prospective intracranial cohort. [^1][^2][^15] | Cross-trial only. Pooled single-agent hepatotoxicity 27% sotorasib (n=549, NSCLC) vs 37% adagrasib (n=366, NSCLC and other solid tumors), different pools and definitions. [^1][^2] |",
+   "source_line": 55,
+   "source_ids": [
+    "s1",
+    "s2",
+    "s15"
+   ],
+   "location": "[1] §§1.1,2.1-2.4 Tables 1-2,5.1-5.2,6.1 Tables 3-4,7.1-7.2,8.2,8.5,8.6,12.2-12.3,14.1 Table 7,17 | [2] Highlights,§§1,2.1-2.3 Tables 1-2,5.1-5.4,6.1 Tables 3-4,7.1-7.3,8.2-8.3,8.5,12.2-12.3,14 Table 7,17 | [15] Introduction; Methods; Results paras 17-29; Discussion",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "ev-line-56",
+   "file": "evidence.md",
+   "section": "Treatment selection and sequencing",
+   "text": "| Last PD-(L)1 inhibitor dose within about 3 months | Either drug is allowed by label. If sotorasib is chosen, liver testing more often than the label schedule is an author suggestion. Waiting, or choosing adagrasib, are judgment calls; no prospective comparison exists. CodeBreaK 100 and CodeBreaK 200 excluded systemic therapy within 28 days, so they do not describe starting sooner. [^1][^9][^11][^19] | Sotorasib label pooled data: hepatotoxicity 40% when immunotherapy was within 3 months vs 18% beyond 3 months and 17% never. French retrospective series (n=102): severe sotorasib toxicity 50% when PD-(L)1 was the immediately preceding line vs 13%; authors suggest not starting within 30 days. The Krazati label reports no hepatotoxicity analysis by time since immunotherapy, so this is not a proven difference between the drugs. [^1][^2][^19] |",
+   "source_line": 56,
+   "source_ids": [
+    "s1",
+    "s2",
+    "s9",
+    "s11",
+    "s19"
+   ],
+   "location": "[1] §§1.1,2.1-2.4 Tables 1-2,5.1-5.2,6.1 Tables 3-4,7.1-7.2,8.2,8.5,8.6,12.2-12.3,14.1 Table 7,17 | [2] Highlights,§§1,2.1-2.3 Tables 1-2,5.1-5.4,6.1 Tables 3-4,7.1-7.3,8.2-8.3,8.5,12.2-12.3,14 Table 7,17 | [9] Methods eligibility; Results paras; Tables 1-3; co-mutation paragraph | [11] Abstract Methods/Findings | [19] Abstract Results/Conclusions",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "ev-line-57",
+   "file": "evidence.md",
+   "section": "Treatment selection and sequencing",
+   "text": "| Progression on sotorasib or adagrasib | Next standard line (docetaxel-based chemotherapy, or chemoimmunotherapy if not yet given) or a trial. No sequential G12C inhibitor is labeled. [^1][^2] | No source read supports switching G12C inhibitors after progression. Prior KRAS G12C or other RAS-directed drug exposure excludes patients from Krascendo 2, CodeBreaK 202 and RASolve 301. [^28][^31][^32] |",
+   "source_line": 57,
+   "source_ids": [
+    "s1",
+    "s2",
+    "s28",
+    "s31",
+    "s32"
+   ],
+   "location": "[1] §§1.1,2.1-2.4 Tables 1-2,5.1-5.2,6.1 Tables 3-4,7.1-7.2,8.2,8.5,8.6,12.2-12.3,14.1 Table 7,17 | [2] Highlights,§§1,2.1-2.3 Tables 1-2,5.1-5.4,6.1 Tables 3-4,7.1-7.3,8.2-8.3,8.5,12.2-12.3,14 Table 7,17 | [28] protocolSection eligibility, arms, outcomes, status | [31] protocolSection eligibility, arms, outcomes, status | [32] protocolSection eligibility, arms, outcomes, status",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "ev-line-58",
+   "file": "evidence.md",
+   "section": "Treatment selection and sequencing",
+   "text": "| Intolerance (not progression) | Dose-reduce per label first (sotorasib 480 then 240 mg; adagrasib 400 mg twice daily then 600 mg once daily). Switching to the other G12C inhibitor is untested in the sources read. [^1][^2] | Label-directed holds and reductions only. In a French two-center series, 12 of 16 patients with grade 2 or higher sotorasib hepatotoxicity stopped sotorasib permanently. [^20] |",
+   "source_line": 58,
+   "source_ids": [
+    "s1",
+    "s2",
+    "s20"
+   ],
+   "location": "[1] §§1.1,2.1-2.4 Tables 1-2,5.1-5.2,6.1 Tables 3-4,7.1-7.2,8.2,8.5,8.6,12.2-12.3,14.1 Table 7,17 | [2] Highlights,§§1,2.1-2.3 Tables 1-2,5.1-5.4,6.1 Tables 3-4,7.1-7.3,8.2-8.3,8.5,12.2-12.3,14 Table 7,17 | [20] Abstract Results/Discussion",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "ev-line-59",
+   "file": "evidence.md",
+   "section": "Treatment selection and sequencing",
+   "text": "| Non-G12C KRAS (G12D, G12V, G13, Q61, others) | Standard NSCLC therapy by line and PD-L1; trial referral (RASolve 301 after prior chemoimmunotherapy; RASolve 308 first line for G12D). Daraxonrasib in NSCLC is off-label. [^3][^32][^33] | Daraxonrasib phase 1/2 (pretreated RAS-mutant NSCLC, n=136 at 300 mg or less): investigator ORR 37% at 300 mg; grade 3 or higher AEs 54%. Single-arm, mixed RAS variants. [^26] |",
+   "source_line": 59,
+   "source_ids": [
+    "s3",
+    "s26",
+    "s32",
+    "s33"
+   ],
+   "location": "[3] §1 indication; §2 dosing | [26] Abstract Background/Results | [32] protocolSection eligibility, arms, outcomes, status | [33] protocolSection eligibility, arms, outcomes, status",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "ev-line-60",
+   "file": "evidence.md",
+   "section": "Treatment selection and sequencing",
+   "text": "| Brain metastases | Multidisciplinary review for local therapy. Asymptomatic, untreated small lesions: adagrasib has prospective intracranial data; sotorasib data are post hoc in treated, stable lesions. [^12][^14][^15] | See CNS rows in landmark evidence. No randomized comparison with radiotherapy-first. [^15] |",
+   "source_line": 60,
+   "source_ids": [
+    "s12",
+    "s14",
+    "s15"
+   ],
+   "location": "[12] Abstract Results | [14] Abstract Results | [15] Introduction; Methods; Results paras 17-29; Discussion",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "ev-line-64",
+   "file": "evidence.md",
+   "section": "Approved drugs and regimens",
+   "text": "Both drugs are single-agent accelerated approvals for adults with KRAS G12C-mutated locally advanced or metastatic NSCLC, by an FDA-approved test, after at least one prior systemic therapy. Continued approval may depend on confirmatory trials. Treat until progression or unacceptable toxicity; there is no fixed duration. [^1][^2]",
+   "source_line": 64,
+   "source_ids": [
+    "s1",
+    "s2"
+   ],
+   "location": "[1] §§1.1,2.1-2.4 Tables 1-2,5.1-5.2,6.1 Tables 3-4,7.1-7.2,8.2,8.5,8.6,12.2-12.3,14.1 Table 7,17 | [2] Highlights,§§1,2.1-2.3 Tables 1-2,5.1-5.4,6.1 Tables 3-4,7.1-7.3,8.2-8.3,8.5,12.2-12.3,14 Table 7,17",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "ev-line-68",
+   "file": "evidence.md",
+   "section": "Approved drugs and regimens",
+   "text": "| Sotorasib (Lumakras). NSCLC indication still accelerated in the November 2026 label. FDA issued a complete response letter on the full-approval application based on CodeBreaK 200 (December 2023) and a new postmarketing requirement for an additional confirmatory study due no later than February 2028 (company release; the specific trial is not named in the sources read). [^1][^7][^8] | 960 mg orally once daily (three 320 mg, four 240 mg or eight 120 mg tablets), with or without food, at the same time daily; swallow whole. Tablets may be dispersed in 120 mL water. If a dose is missed by more than 6 hours, skip it; do not repeat after vomiting. [^1] | First reduction 480 mg, second 240 mg daily; stop if 240 mg is not tolerated. The FDA dose-comparison postmarketing requirement (960 vs lower dose) was judged fulfilled (company release). [^1][^8] |",
+   "source_line": 68,
+   "source_ids": [
+    "s1",
+    "s7",
+    "s8"
+   ],
+   "location": "[1] §§1.1,2.1-2.4 Tables 1-2,5.1-5.2,6.1 Tables 3-4,7.1-7.2,8.2,8.5,8.6,12.2-12.3,14.1 Table 7,17 | [7] Questions to the Committee, vote 1 | [8] CRL, new PMR (Feb 2028), dose PMR fulfilled",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "ev-line-69",
+   "file": "evidence.md",
+   "section": "Approved drugs and regimens",
+   "text": "| Adagrasib (Krazati). NSCLC indication still accelerated in the August 2026 label; the separate colorectal accelerated indication was withdrawn effective 1 September 2026. [^2][^5] | 600 mg (three 200 mg tablets) orally twice daily, with or without food; swallow whole. If a dose is missed by more than 4 hours, skip it; do not repeat after vomiting. [^2] | First reduction 400 mg twice daily, second 600 mg once daily; stop if 600 mg once daily is not tolerated. [^2] |",
+   "source_line": 69,
+   "source_ids": [
+    "s2",
+    "s5"
+   ],
+   "location": "[2] Highlights,§§1,2.1-2.3 Tables 1-2,5.1-5.4,6.1 Tables 3-4,7.1-7.3,8.2-8.3,8.5,12.2-12.3,14 Table 7,17 | [5] Krazati colorectal row",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "ev-line-73",
+   "file": "evidence.md",
+   "section": "Approved drugs and regimens",
+   "text": "- Sotorasib: avoid PPIs, H2 blockers and locally acting antacids (omeprazole lowered sotorasib AUC 42% to 57%); if acid reduction is unavoidable, take sotorasib 4 hours before or 10 hours after a local antacid. Avoid strong CYP3A4 inducers (rifampin lowered AUC 51%). Sotorasib induces CYP3A4 (midazolam AUC down 53%): avoid sensitive CYP3A4 substrates. It inhibits P-gp (digoxin Cmax up 91%) and BCRP (rosuvastatin AUC up 34%). No dose change for Child-Pugh A or B; Child-Pugh C safety unknown; severe renal impairment not studied. [^1]",
+   "source_line": 73,
+   "source_ids": [
+    "s1"
+   ],
+   "location": "[1] §§1.1,2.1-2.4 Tables 1-2,5.1-5.2,6.1 Tables 3-4,7.1-7.2,8.2,8.5,8.6,12.2-12.3,14.1 Table 7,17",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "ev-line-74",
+   "file": "evidence.md",
+   "section": "Approved drugs and regimens",
+   "text": "- Adagrasib: avoid strong CYP3A inducers (rifampin lowered single-dose adagrasib AUC 95%; a decrease of more than 66% is predicted at steady state). Avoid strong CYP3A inhibitors until steady state (about 8 days). Adagrasib inhibits CYP3A (midazolam AUC 21-fold observed at 400 mg twice daily, 31-fold predicted at 600 mg), CYP2C9 (warfarin AUC 2.9-fold), CYP2D6 and P-gp: avoid sensitive substrates where small changes are dangerous. Avoid other QT-prolonging drugs. No clinically significant PK difference is expected in mild to severe renal (CLcr 15 to under 90 mL/min) or hepatic impairment; pantoprazole does not change adagrasib exposure. [^2]",
+   "source_line": 74,
+   "source_ids": [
+    "s2"
+   ],
+   "location": "[2] Highlights,§§1,2.1-2.3 Tables 1-2,5.1-5.4,6.1 Tables 3-4,7.1-7.3,8.2-8.3,8.5,12.2-12.3,14 Table 7,17",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "ev-line-75",
+   "file": "evidence.md",
+   "section": "Approved drugs and regimens",
+   "text": "- Neither label specifies premedication. Advise against breastfeeding during treatment and for 1 week after the last dose of either drug; adagrasib may impair fertility. [^1][^2]",
+   "source_line": 75,
+   "source_ids": [
+    "s1",
+    "s2"
+   ],
+   "location": "[1] §§1.1,2.1-2.4 Tables 1-2,5.1-5.2,6.1 Tables 3-4,7.1-7.2,8.2,8.5,8.6,12.2-12.3,14.1 Table 7,17 | [2] Highlights,§§1,2.1-2.3 Tables 1-2,5.1-5.4,6.1 Tables 3-4,7.1-7.3,8.2-8.3,8.5,12.2-12.3,14 Table 7,17",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "ev-line-76",
+   "file": "evidence.md",
+   "section": "Approved drugs and regimens",
+   "text": "- Not FDA-labeled for NSCLC (investigational or off-label only as of the cutoff): divarasib, olomorasib, glecirasib, zoldonrasib and elironrasib (no DailyMed SPL on a 2026-12-14 search), and daraxonrasib (labeled only for pancreatic adenocarcinoma). [^3][^18][^26][^27]",
+   "source_line": 76,
+   "source_ids": [
+    "s3",
+    "s18",
+    "s26",
+    "s27"
+   ],
+   "location": "[3] §1 indication; §2 dosing | [18] Abstract Methods/Results | [26] Abstract Background/Results | [27] Abstract Results",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "ev-line-82",
+   "file": "evidence.md",
+   "section": "Counseling, toxicity, and monitoring",
+   "text": "- Sotorasib after platinum and/or PD-(L)1 therapy (81% had both): about 37 in 100 respond (single-arm CodeBreaK 100, no comparator), median response duration 11.1 months. Against docetaxel (CodeBreaK 200), median PFS 5.6 vs 4.5 months (HR 0.66); OS was not longer (HR 1.01). FDA advisers voted 10 to 2 that the PFS result could not be reliably interpreted. [^6][^7][^9][^11]",
+   "source_line": 82,
+   "source_ids": [
+    "s6",
+    "s7",
+    "s9",
+    "s11"
+   ],
+   "location": "[6] Executive summary pp.9-11; PMRs p.17-18; §2.2 design p.19; §3.3.4 OS p.31-32; §4.1 dropout p.36; crossover p.42-44 | [7] Questions to the Committee, vote 1 | [9] Methods eligibility; Results paras; Tables 1-3; co-mutation paragraph | [11] Abstract Methods/Findings",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "ev-line-83",
+   "file": "evidence.md",
+   "section": "Counseling, toxicity, and monitoring",
+   "text": "- Adagrasib after platinum and PD-(L)1 therapy (98.3% had both): about 43 in 100 respond (single-arm KRYSTAL-1, no comparator), median response duration 8.5 months. Against docetaxel (KRYSTAL-12), median PFS 5.5 vs 3.8 months (HR 0.58), response about 32 in 100 vs 9 in 100; OS not yet reported, and follow-up was short (median 7.2 months) in an open-label trial that allowed crossover. [^2][^14][^16][^17]",
+   "source_line": 83,
+   "source_ids": [
+    "s2",
+    "s14",
+    "s16",
+    "s17"
+   ],
+   "location": "[2] Highlights,§§1,2.1-2.3 Tables 1-2,5.1-5.4,6.1 Tables 3-4,7.1-7.3,8.2-8.3,8.5,12.2-12.3,14 Table 7,17 | [14] Abstract Results | [16] Abstract Methods/Findings | [17] resultsSection outcomeMeasures PFS/ORR/DOR/OS (OS NOT_POSTED, anticipated 2027-10)",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "ev-line-84",
+   "file": "evidence.md",
+   "section": "Counseling, toxicity, and monitoring",
+   "text": "- First-line immunotherapy-based treatment is not changed by KRAS status; benefit estimates come from exploratory subsets. [^21][^22]",
+   "source_line": 84,
+   "source_ids": [
+    "s21",
+    "s22"
+   ],
+   "location": "[21] Introduction; Results KRAS section; Supplementary Fig 9 cited in text | [22] Abstract Results/Conclusion",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "ev-line-88",
+   "file": "evidence.md",
+   "section": "Counseling, toxicity, and monitoring",
+   "text": "| Sotorasib 960 mg (CodeBreaK 100 NSCLC, n=204, label; no comparator) | Serious adverse reactions 50%; fatal 3.4%. Discontinuation 9% (hepatotoxicity 4.9%), interruption 34%, reduction 5%. In CodeBreaK 200, treatment-related grade 3 or higher 33% vs 40% with docetaxel. [^1][^11] | Diarrhea 42% (5%). Musculoskeletal pain 35% (8%). Nausea 26% (1%). Fatigue 26% (2%). Hepatotoxicity 25% (12%). Cough 20% (1.5%). Vomiting 17%. Dyspnea 16% (2.9%). Edema 15%. Pneumonia 12% (7%). Labs: AST up 39% (9%), ALT up 38% (11%). [^1] |",
+   "source_line": 88,
+   "source_ids": [
+    "s1",
+    "s11"
+   ],
+   "location": "[1] §§1.1,2.1-2.4 Tables 1-2,5.1-5.2,6.1 Tables 3-4,7.1-7.2,8.2,8.5,8.6,12.2-12.3,14.1 Table 7,17 | [11] Abstract Methods/Findings",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "ev-line-89",
+   "file": "evidence.md",
+   "section": "Counseling, toxicity, and monitoring",
+   "text": "| Adagrasib 600 mg twice daily (KRYSTAL-1 NSCLC, n=116, label; no comparator) | Serious adverse reactions 57%; fatal 11%. Discontinuation 13%, interruption 77%, reduction 28%. In KRYSTAL-12, treatment-related grade 3 or higher 47% vs 46% with docetaxel. [^2][^16] | Diarrhea 70% (0.9%). Nausea 69% (4.3%). Fatigue 59% (7%). Vomiting 56% (0.9%). Musculoskeletal pain 41% (7%). Hepatotoxicity 37% (10%). Renal impairment 36% (6%). Dyspnea 35% (10%). Edema 32%. Decreased appetite 30%. Pneumonia 24% (17%). ECG QT prolonged 20% (6%). Labs: sodium down 52% (8%), creatinine up 50%. [^2] |",
+   "source_line": 89,
+   "source_ids": [
+    "s2",
+    "s16"
+   ],
+   "location": "[2] Highlights,§§1,2.1-2.3 Tables 1-2,5.1-5.4,6.1 Tables 3-4,7.1-7.3,8.2-8.3,8.5,12.2-12.3,14 Table 7,17 | [16] Abstract Methods/Findings",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "ev-line-95",
+   "file": "evidence.md",
+   "section": "Counseling, toxicity, and monitoring",
+   "text": "| Hepatotoxicity | Sotorasib pooled NSCLC (n=549): 27%, grade 3 or higher 16%; ALT/AST rise median onset 6.3 weeks; 40% if immunotherapy within 3 months vs 18% beyond 3 months and 17% never. Adagrasib pooled (n=366): 37%, grade 3 to 4 7%; ALT/AST rise median onset 3 weeks. [^1][^2] | Sotorasib: LFTs (AST, ALT, alkaline phosphatase, bilirubin) at baseline, every 3 weeks for 3 months, then monthly. Adagrasib: baseline, then monthly for 3 months. Test more often after any rise. [^1][^2] | Sotorasib: hold for AST/ALT over 3 to 5 times ULN with symptoms, or over 5 times ULN; resume one level lower when 3 times ULN or less; consider corticosteroids (64% of patients needing dose changes for hepatotoxicity received them). Adagrasib: grade 2 reduce one level; grade 3 to 4 hold until grade 1 or less, then resume one level lower. Both: AST/ALT over 3 times ULN with bilirubin over 2 times ULN without another cause, stop permanently. [^1][^2] |",
+   "source_line": 95,
+   "source_ids": [
+    "s1",
+    "s2"
+   ],
+   "location": "[1] §§1.1,2.1-2.4 Tables 1-2,5.1-5.2,6.1 Tables 3-4,7.1-7.2,8.2,8.5,8.6,12.2-12.3,14.1 Table 7,17 | [2] Highlights,§§1,2.1-2.3 Tables 1-2,5.1-5.4,6.1 Tables 3-4,7.1-7.3,8.2-8.3,8.5,12.2-12.3,14 Table 7,17",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "ev-line-96",
+   "file": "evidence.md",
+   "section": "Counseling, toxicity, and monitoring",
+   "text": "| Liver injury after recent PD-(L)1 inhibitor | See row above. In a French series, severe sotorasib toxicity occurred in 50% when PD-(L)1 was the immediately preceding line, typically when the last infusion was within 30 days. [^1][^19] | Count weeks since the last PD-(L)1 dose before starting; use the label LFT schedule at minimum. [^1][^19] | Retrospective authors propose liver biopsy for grade 3 to 4 hepatotoxicity to select corticosteroid candidates; this is not label guidance. [^20] |",
+   "source_line": 96,
+   "source_ids": [
+    "s1",
+    "s19",
+    "s20"
+   ],
+   "location": "[1] §§1.1,2.1-2.4 Tables 1-2,5.1-5.2,6.1 Tables 3-4,7.1-7.2,8.2,8.5,8.6,12.2-12.3,14.1 Table 7,17 | [19] Abstract Results/Conclusions | [20] Abstract Results/Discussion",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "ev-line-97",
+   "file": "evidence.md",
+   "section": "Counseling, toxicity, and monitoring",
+   "text": "| QTc prolongation (adagrasib) | Pooled: average QTc 501 ms or more in 6%; increase over 60 ms in 11%. KRYSTAL-1: ECG QT prolonged 20% (grade 3 to 4, 6%). Sotorasib does not cause large mean QTc increases. [^1][^2] | ECG and potassium and magnesium before and during treatment in patients at risk (heart failure, bradyarrhythmia, electrolyte disorder, QT drugs). [^2] | QTc over 500 ms or increase over 60 ms: hold until under 481 ms or baseline, resume one level lower. Torsade de pointes or serious arrhythmia: stop permanently. [^2] |",
+   "source_line": 97,
+   "source_ids": [
+    "s1",
+    "s2"
+   ],
+   "location": "[1] §§1.1,2.1-2.4 Tables 1-2,5.1-5.2,6.1 Tables 3-4,7.1-7.2,8.2,8.5,8.6,12.2-12.3,14.1 Table 7,17 | [2] Highlights,§§1,2.1-2.3 Tables 1-2,5.1-5.4,6.1 Tables 3-4,7.1-7.3,8.2-8.3,8.5,12.2-12.3,14 Table 7,17",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "ev-line-98",
+   "file": "evidence.md",
+   "section": "Counseling, toxicity, and monitoring",
+   "text": "| Diarrhea, nausea, vomiting | Adagrasib pooled: 89% any, 9% grade 3; GI bleeding 3.8%, obstruction 1.6%. Sotorasib: diarrhea 42% (5%). [^1][^2] | Ask at each visit; give antiemetics and antidiarrheals early. [^2] | Grade 3 to 4 despite supportive care: hold until grade 1 or baseline, resume one level lower (both drugs). [^1][^2] |",
+   "source_line": 98,
+   "source_ids": [
+    "s1",
+    "s2"
+   ],
+   "location": "[1] §§1.1,2.1-2.4 Tables 1-2,5.1-5.2,6.1 Tables 3-4,7.1-7.2,8.2,8.5,8.6,12.2-12.3,14.1 Table 7,17 | [2] Highlights,§§1,2.1-2.3 Tables 1-2,5.1-5.4,6.1 Tables 3-4,7.1-7.3,8.2-8.3,8.5,12.2-12.3,14 Table 7,17",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "ev-line-99",
+   "file": "evidence.md",
+   "section": "Counseling, toxicity, and monitoring",
+   "text": "| ILD or pneumonitis | Sotorasib pooled 2.2% (1 fatal). Adagrasib pooled 4.1% (1 fatal), median onset 12 weeks. [^1][^2] | Evaluate new cough, dyspnea or fever promptly. [^1][^2] | Hold if suspected; stop permanently if confirmed with no other cause. [^1][^2] |",
+   "source_line": 99,
+   "source_ids": [
+    "s1",
+    "s2"
+   ],
+   "location": "[1] §§1.1,2.1-2.4 Tables 1-2,5.1-5.2,6.1 Tables 3-4,7.1-7.2,8.2,8.5,8.6,12.2-12.3,14.1 Table 7,17 | [2] Highlights,§§1,2.1-2.3 Tables 1-2,5.1-5.4,6.1 Tables 3-4,7.1-7.3,8.2-8.3,8.5,12.2-12.3,14 Table 7,17",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "ev-line-100",
+   "file": "evidence.md",
+   "section": "Counseling, toxicity, and monitoring",
+   "text": "| Renal function (adagrasib) | KRYSTAL-1 renal impairment 36% (grade 3 to 4, 6%); creatinine increase 50%. [^2] | The label gives no renal monitoring schedule; checking creatinine with each liver panel is an author suggestion. [^2] | Grade 3 to 4 adverse reactions: hold until grade 1 or baseline, resume one level lower. [^2] |",
+   "source_line": 100,
+   "source_ids": [
+    "s2"
+   ],
+   "location": "[2] Highlights,§§1,2.1-2.3 Tables 1-2,5.1-5.4,6.1 Tables 3-4,7.1-7.3,8.2-8.3,8.5,12.2-12.3,14 Table 7,17",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "ev-line-102",
+   "file": "evidence.md",
+   "section": "Counseling, toxicity, and monitoring",
+   "text": "Tell patients to call the same day for yellow skin or eyes, dark urine, right-sided abdominal pain, new or worse cough or breathlessness or fever, diarrhea or vomiting that does not settle with medicines, blood in stool, palpitations or fainting (adagrasib), and before starting any new medicine including acid reducers (sotorasib). [^1][^2]",
+   "source_line": 102,
+   "source_ids": [
+    "s1",
+    "s2"
+   ],
+   "location": "[1] §§1.1,2.1-2.4 Tables 1-2,5.1-5.2,6.1 Tables 3-4,7.1-7.2,8.2,8.5,8.6,12.2-12.3,14.1 Table 7,17 | [2] Highlights,§§1,2.1-2.3 Tables 1-2,5.1-5.4,6.1 Tables 3-4,7.1-7.3,8.2-8.3,8.5,12.2-12.3,14 Table 7,17",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "ev-line-106",
+   "file": "evidence.md",
+   "section": "Surveillance and treatment de-escalation",
+   "text": "- On-treatment imaging: KRYSTAL-1 assessed tumors every 6 weeks; CodeBreaK 200 scanned every 6 weeks through week 49, then every 9 weeks. No guideline interval specific to KRAS-mutant NSCLC was source-verified; record the interval and scan earlier for new symptoms. [^2][^6]",
+   "source_line": 106,
+   "source_ids": [
+    "s2",
+    "s6"
+   ],
+   "location": "[2] Highlights,§§1,2.1-2.3 Tables 1-2,5.1-5.4,6.1 Tables 3-4,7.1-7.3,8.2-8.3,8.5,12.2-12.3,14 Table 7,17 | [6] Executive summary pp.9-11; PMRs p.17-18; §2.2 design p.19; §3.3.4 OS p.31-32; §4.1 dropout p.36; crossover p.42-44",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "ev-line-107",
+   "file": "evidence.md",
+   "section": "Surveillance and treatment de-escalation",
+   "text": "- Continue G12C inhibitors until progression or unacceptable toxicity. Observed median treatment duration (5.5 months in CodeBreaK 100 phase 2) is not a planned duration. No source supports planned breaks or stopping after a deep response. [^1][^2][^9]",
+   "source_line": 107,
+   "source_ids": [
+    "s1",
+    "s2",
+    "s9"
+   ],
+   "location": "[1] §§1.1,2.1-2.4 Tables 1-2,5.1-5.2,6.1 Tables 3-4,7.1-7.2,8.2,8.5,8.6,12.2-12.3,14.1 Table 7,17 | [2] Highlights,§§1,2.1-2.3 Tables 1-2,5.1-5.4,6.1 Tables 3-4,7.1-7.3,8.2-8.3,8.5,12.2-12.3,14 Table 7,17 | [9] Methods eligibility; Results paras; Tables 1-3; co-mutation paragraph",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "ev-line-108",
+   "file": "evidence.md",
+   "section": "Surveillance and treatment de-escalation",
+   "text": "- Sotorasib dose question: in the randomized phase 2 comparison, 240 mg gave numerically lower ORR (24.8% vs 32.7%) with similar PFS (5.6 vs 5.4 months); the study was not powered for testing. The label dose remains 960 mg, and 240 mg is the lowest label reduction level, not a starting dose. [^1][^13]",
+   "source_line": 108,
+   "source_ids": [
+    "s1",
+    "s13"
+   ],
+   "location": "[1] §§1.1,2.1-2.4 Tables 1-2,5.1-5.2,6.1 Tables 3-4,7.1-7.2,8.2,8.5,8.6,12.2-12.3,14.1 Table 7,17 | [13] Abstract Results/Conclusions",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "ev-line-115",
+   "file": "evidence.md",
+   "section": "Landmark evidence",
+   "text": "| CodeBreaK 100 phase 2, single arm [^1][^9] | G12C (central tissue test), progression after PD-(L)1 and/or platinum, no more than 3 prior lines; 126 enrolled, 124 evaluable | Sotorasib 960 mg daily until progression or toxicity | None | BICR ORR | ORR 37.1% (28.6 to 46.2); PFS 6.8 months (5.1 to 8.2); OS 12.5 months (10.0 to NE); median follow-up 15.3 months, cutoff 15 Mar 2021. Label ORR 36% (28 to 45). | 11.1 months (6.9 to NE), n=46. Label: 10 months (range 1.3+ to 11.1), earlier cutoff. | Treatment-related grade 3 19.8%, grade 4 0.8%; discontinuation 7.1% | Basis of accelerated approval. Single arm. |",
+   "source_line": 115,
+   "source_ids": [
+    "s1",
+    "s9"
+   ],
+   "location": "[1] §§1.1,2.1-2.4 Tables 1-2,5.1-5.2,6.1 Tables 3-4,7.1-7.2,8.2,8.5,8.6,12.2-12.3,14.1 Table 7,17 | [9] Methods eligibility; Results paras; Tables 1-3; co-mutation paragraph",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "ev-line-116",
+   "file": "evidence.md",
+   "section": "Landmark evidence",
+   "text": "| CodeBreaK 100 phase 1/2 pooled 2-year update [^10] | Same program; 174 (48 phase 1 and 126 phase 2, overlapping the row above) | Sotorasib 960 mg daily | None | Phase 1 safety; phase 2 BICR ORR | Pooled phase 1/2 ORR 41% (33.3 to 48.4); PFS 6.3 months (5.3 to 8.2); OS 12.5 months (10.0 to 17.8); 2-year OS 33%; cutoff 22 Feb 2022 | 12.3 months (7.1 to 15.0) | Treatment-related grade 3 20%, grade 4 1%; discontinuation 6% | Durability; 23% had PFS of 12 months or more. Not additional patients. |",
+   "source_line": 116,
+   "source_ids": [
+    "s10"
+   ],
+   "location": "[10] Results: patients, safety, efficacy, CNS, biomarkers (Fig 2 text)",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "ev-line-117",
+   "file": "evidence.md",
+   "section": "Landmark evidence",
+   "text": "| CodeBreaK 200, phase 3 open label [^6][^11][^34] | G12C, progression after platinum and PD-(L)1; 345 randomized 1:1 | Sotorasib 960 mg daily until BICR-confirmed progression or toxicity | Docetaxel 75 mg/m2 every 3 weeks; crossover added by amendment | BICR PFS | PFS 5.6 vs 4.5 months, HR 0.66 (0.51 to 0.86), median follow-up 17.7 months. OS 10.6 vs 11.3 months, HR 1.01 (0.77 to 1.33) (FDA). | Not retrieved (full text access-limited) | Treatment-related grade 3 or higher 33% vs 40%; serious 11% vs 23% | Modest PFS gain, no OS gain. FDA raised asymmetric dropout (13% vs 1% never treated), investigator-assessed progression favoring sotorasib, and early crossover (19 of 46) before BICR progression; FDA also cited multiple BICR reassessments outside the imaging charter and wrote that the true median PFS gain may be under 5 weeks. ODAC voted 10 to 2 that PFS was not reliably interpretable. |",
+   "source_line": 117,
+   "source_ids": [
+    "s6",
+    "s11",
+    "s34"
+   ],
+   "location": "[6] Executive summary pp.9-11; PMRs p.17-18; §2.2 design p.19; §3.3.4 OS p.31-32; §4.1 dropout p.36; crossover p.42-44 | [11] Abstract Methods/Findings | [34] resultsSection primary PFS",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "ev-line-118",
+   "file": "evidence.md",
+   "section": "Landmark evidence",
+   "text": "| CodeBreaK 100 dose comparison, randomized phase 2 [^13] | Pretreated G12C; 960 mg n=104, 240 mg n=105 | Sotorasib 960 vs 240 mg daily | Dose arms | ORR and safety | ORR 32.7% vs 24.8%; PFS 5.4 vs 5.6 months; OS 13.0 vs 11.7 months; median follow-up 17.5 months | Numerically longer at 960 mg (abstract, values not given) | Diarrhea 39.4% vs 31.7% | Not powered for testing; supports keeping 960 mg. Abstract only. |",
+   "source_line": 118,
+   "source_ids": [
+    "s13"
+   ],
+   "location": "[13] Abstract Results/Conclusions",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "ev-line-119",
+   "file": "evidence.md",
+   "section": "Landmark evidence",
+   "text": "| KRYSTAL-1 phase 2 cohort, single arm [^2][^14] | G12C (local tissue), prior platinum and PD-(L)1 (98.3% had both); 116 treated, 112 measurable | Adagrasib 600 mg twice daily until progression or toxicity | None | BICR ORR | ORR 42.9% (48 of 112) and PFS 6.5 months (4.7 to 8.4): cutoff 15 Oct 2021, median follow-up 12.9 months. OS 12.6 months (9.2 to 19.2): cutoff 15 Jan 2022, median follow-up 15.6 months. Label ORR 43% (34 to 53). | 8.5 months (6.2 to 13.8), n=48 | Treatment-related grade 3 or higher 44.8% (2 grade 5); discontinuation 6.9% | Basis of accelerated approval. Single arm. |",
+   "source_line": 119,
+   "source_ids": [
+    "s2",
+    "s14"
+   ],
+   "location": "[2] Highlights,§§1,2.1-2.3 Tables 1-2,5.1-5.4,6.1 Tables 3-4,7.1-7.3,8.2-8.3,8.5,12.2-12.3,14 Table 7,17 | [14] Abstract Results",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "ev-line-120",
+   "file": "evidence.md",
+   "section": "Landmark evidence",
+   "text": "| KRYSTAL-12, phase 3 open label [^16][^17] | G12C, prior platinum and PD-(L)1; 453 randomized 2:1 | Adagrasib 600 mg twice daily until progression or toxicity | Docetaxel 75 mg/m2 every 3 weeks | BICR PFS | PFS 5.5 vs 3.8 months, HR 0.58 (0.45 to 0.76), median follow-up 7.2 months. Registry: ORR 31.9% vs 9.2%. OS not posted (anticipated October 2027) and not in the abstract. | Registry: 8.3 vs 5.4 months (96 vs 14 responders) | Treatment-related grade 3 or higher 47% vs 46%; treatment-related deaths 4 vs 1 | PFS gain over docetaxel; OS unknown. Short follow-up, open label; 12 of 152 docetaxel vs 3 of 301 adagrasib patients never treated; crossover to adagrasib allowed after BICR-confirmed docetaxel progression (44 in the registry safety set). Abstract and registry only. |",
+   "source_line": 120,
+   "source_ids": [
+    "s16",
+    "s17"
+   ],
+   "location": "[16] Abstract Methods/Findings | [17] resultsSection outcomeMeasures PFS/ORR/DOR/OS (OS NOT_POSTED, anticipated 2027-10)",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "ev-line-121",
+   "file": "evidence.md",
+   "section": "Landmark evidence",
+   "text": "| Krascendo 1, phase 3 open label [^18][^35] | Pretreated G12C, 1 to 3 prior lines, G12C inhibitor naive; 338 | Divarasib 400 mg daily until progression, unacceptable adverse events or loss of clinical benefit | Sotorasib 960 mg daily (156) or adagrasib 600 mg twice daily (15), same stopping rules | BICR PFS | PFS 9.8 vs 5.7 months, HR 0.58 (0.44 to 0.76); OS 17.7 vs 12.0 months, HR 0.56 (0.41 to 0.78); ORR 58.4% vs 32.3% (n=328); median follow-up 14.3 months | 11.9 vs 6.9 months | Treatment-related grade 3 to 4 24.6% vs 34.5% | OS benefit against labeled G12C inhibitors. Divarasib not FDA-labeled. Control was mostly sotorasib. Abstract only. |",
+   "source_line": 121,
+   "source_ids": [
+    "s18",
+    "s35"
+   ],
+   "location": "[18] Abstract Methods/Results | [35] protocolSection eligibility, arms, outcomes, status",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "ev-line-122",
+   "file": "evidence.md",
+   "section": "Landmark evidence",
+   "text": "| Daraxonrasib RMC-6236-001, phase 1/2 [^26] | Previously treated RAS-mutant NSCLC; 136 at 300 mg or less | Daraxonrasib 10 to 400 mg daily (21-day cycles) | None | Safety | Investigator ORR 31% (120 mg or less), 34% (160 to 220 mg), 37% (300 mg); cutoff 21 Jul 2025 | Not in abstract | Grade 3 or higher AEs 54%; 4 grade 5; rash, diarrhea, nausea, vomiting, stomatitis in at least 30% | Activity beyond G12C. Not labeled for NSCLC. Abstract only. |",
+   "source_line": 122,
+   "source_ids": [
+    "s26"
+   ],
+   "location": "[26] Abstract Background/Results",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "ev-line-123",
+   "file": "evidence.md",
+   "section": "Landmark evidence",
+   "text": "| Olomorasib plus pembrolizumab, phase 1/2 [^27] | G12C, any line and any PD-L1; 99 enrolled, 91 evaluable (51% first line) | Olomorasib 50 or 100 mg twice daily plus pembrolizumab | None | Safety and efficacy | ORR 57.1% (46.3 to 67.5) overall; 73.9% (58.9 to 85.7) first line; 90% (68.3 to 98.8) first line PD-L1 at least 50%; median follow-up 12.5 months | Not in abstract | Treatment-related grade 3 or higher 33.3%; ALT/AST rise 24.7%/22.6% | Supports SUNRAY-01. Small subsets; investigational. Abstract only. |",
+   "source_line": 123,
+   "source_ids": [
+    "s27"
+   ],
+   "location": "[27] Abstract Results",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "ev-line-128",
+   "file": "evidence.md",
+   "section": "Landmark evidence",
+   "text": "| KEYNOTE-042 exploratory WES analysis [^22] | PD-L1 at least 1%, no EGFR/ALK; 793 with tTMB; KRAS-mutant 69 | Pembrolizumab vs platinum chemotherapy | OS HR 0.42 (0.22 to 0.81) KRAS-mutant vs 0.86 (0.63 to 1.18) wild type; STK11-mutant 0.37 (0.16 to 0.86); KEAP1-mutant 0.75 (0.42 to 1.35) | Benefit retained in KRAS- and STK11-mutant subsets. Retrospective, small. Abstract only. |",
+   "source_line": 128,
+   "source_ids": [
+    "s22"
+   ],
+   "location": "[22] Abstract Results/Conclusion",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "ev-line-129",
+   "file": "evidence.md",
+   "section": "Landmark evidence",
+   "text": "| KEYNOTE-189 exploratory WES analysis [^21] | Nonsquamous; 289 evaluable; KRAS-mutant 89, G12C 37 | Pembrolizumab-chemotherapy vs placebo-chemotherapy | Any KRAS: OS HR 0.79 (0.45 to 1.38), PFS HR 0.47 (0.29 to 0.77). G12C: OS HR 1.14 (0.45 to 2.92), PFS HR 0.48 (0.22 to 1.06), ORR 50.0% vs 18.2% | No reliable G12C-specific estimate (wide CIs). Authors: KRAS status not a biomarker for this regimen. |",
+   "source_line": 129,
+   "source_ids": [
+    "s21"
+   ],
+   "location": "[21] Introduction; Results KRAS section; Supplementary Fig 9 cited in text",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "ev-line-130",
+   "file": "evidence.md",
+   "section": "Landmark evidence",
+   "text": "| POSEIDON post hoc [^23] | Nonsquamous; 612 of 637 mutation-evaluable | Tremelimumab-durvalumab-chemotherapy vs durvalumab-chemotherapy vs chemotherapy | STK11/KEAP1-mutant: durvalumab-chemotherapy vs chemotherapy PFS HR 1.00; triplet vs chemotherapy PFS HR 0.52, OS HR 0.50; triplet vs durvalumab-chemotherapy OS 15.8 vs 7.3 months (HR 0.64, 0.40 to 1.04) | Hypothesis for CTLA-4 in STK11/KEAP1-mutant disease. KRAS benefit partly reflects co-mutation frequency. |",
+   "source_line": 130,
+   "source_ids": [
+    "s23"
+   ],
+   "location": "[23] POSEIDON clinical paragraphs and Fig 2/Extended Data Fig 4 legends",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "ev-line-131",
+   "file": "evidence.md",
+   "section": "Landmark evidence",
+   "text": "| CodeBreaK 100 co-mutation subsets [^9][^10] | Phase 2, 104 with genomics | Response by co-mutation | ORR 50% STK11-mutant KEAP1 wild type vs 39% overall; 23% STK11 and KEAP1 mutant; 14% KEAP1-mutant STK11 wild type | KEAP1 marks poorer sotorasib benefit. Exploratory, small. |",
+   "source_line": 131,
+   "source_ids": [
+    "s9",
+    "s10"
+   ],
+   "location": "[9] Methods eligibility; Results paras; Tables 1-3; co-mutation paragraph | [10] Results: patients, safety, efficacy, CNS, biomarkers (Fig 2 text)",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "ev-line-132",
+   "file": "evidence.md",
+   "section": "Landmark evidence",
+   "text": "| KRYSTAL-1 co-mutation analysis [^24] | Adagrasib-treated NSCLC | By KEAP1, STK11, NRF2 | KEAP1-mutant PFS 4.1 vs 9.9 months (HR 2.7), OS 5.4 vs 19.0 months; STK11-mutant PFS 4.2 vs 11.0 months (HR 2.2) | Prognostic within treated patients; no comparator. Abstract only. |",
+   "source_line": 132,
+   "source_ids": [
+    "s24"
+   ],
+   "location": "[24] Abstract Results",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "ev-line-133",
+   "file": "evidence.md",
+   "section": "Landmark evidence",
+   "text": "| French multicenter retrospective [^19] | Sotorasib outside trials; 102 | PD-(L)1 as last line before sotorasib (48) vs not (54) | Severe sotorasib-related AEs 50% vs 13%; severe hepatotoxicity 33% vs 11%; no fatal hepatotoxicity | Supports caution after recent PD-(L)1. Retrospective, abstract only. |",
+   "source_line": 133,
+   "source_ids": [
+    "s19"
+   ],
+   "location": "[19] Abstract Results/Conclusions",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "ev-line-139",
+   "file": "evidence.md",
+   "section": "Landmark evidence",
+   "text": "| CodeBreaK 200 post hoc [^12] | Treated, stable brain metastases: 40 sotorasib vs 29 docetaxel | CNS PFS 9.6 vs 4.5 months, HR 0.43 (0.20 to 0.92); 30% or more shrinkage of treated lesions 10 mm or larger 33.3% vs 15.4% | Suggests sotorasib intracranial activity over docetaxel in treated lesions. Post hoc, small, open label; abstract only. |",
+   "source_line": 139,
+   "source_ids": [
+    "s12"
+   ],
+   "location": "[12] Abstract Results",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "ev-line-140",
+   "file": "evidence.md",
+   "section": "Landmark evidence",
+   "text": "| CodeBreaK 100 2-year [^10] | 16 with evaluable brain metastases; no comparator | 3 complete responses (19%), intracranial disease control 88% | Signal of intracranial control on sotorasib. Exploratory, tiny. |",
+   "source_line": 140,
+   "source_ids": [
+    "s10"
+   ],
+   "location": "[10] Results: patients, safety, efficacy, CNS, biomarkers (Fig 2 text)",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "ev-line-141",
+   "file": "evidence.md",
+   "section": "Landmark evidence",
+   "text": "| KRYSTAL-1 phase 2 [^14] | 33 with treated, stable CNS metastases; no comparator | Intracranial ORR 33.3% (18.0 to 51.8) | Adagrasib activity in previously treated lesions. Abstract only. |",
+   "source_line": 141,
+   "source_ids": [
+    "s14"
+   ],
+   "location": "[14] Abstract Results",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "ev-line-142",
+   "file": "evidence.md",
+   "section": "Landmark evidence",
+   "text": "| KRYSTAL-1 phase 1b [^15] | Untreated, asymptomatic, neurologically stable CNS metastases; 25 enrolled, 19 evaluable; no comparator | Intracranial ORR 42% (20.3 to 66.5); intracranial PFS 5.4 months; systemic ORR 30% | Cross-trial judgment: the only prospective untreated-CNS G12C cohort in the sources read, supporting adagrasib when deferring local therapy is considered. Small; used the capsule fasted formulation. |",
+   "source_line": 142,
+   "source_ids": [
+    "s15"
+   ],
+   "location": "[15] Introduction; Methods; Results paras 17-29; Discussion",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "ev-line-146",
+   "file": "evidence.md",
+   "section": "Landmark evidence",
+   "text": "- CodeBreaK 100 phase 2 (NCT03600883): locally advanced or metastatic G12C NSCLC confirmed centrally on therascreen tissue; progression after PD-(L)1 and/or platinum; no more than 3 prior lines; ECOG 0 to 1; active untreated brain metastases, systemic therapy within 28 days, radiation within 2 weeks and prior direct G12C inhibitor excluded. Enrolled 13 Aug 2019 to 5 Feb 2020; 126 enrolled, 124 evaluable (1 without central confirmation kept per protocol). 81% had both platinum and PD-(L)1; 20.6% had brain metastases. The 2-year analysis pools these patients with 48 phase 1 patients; do not add the cohorts. [^9][^10]",
+   "source_line": 146,
+   "source_ids": [
+    "s9",
+    "s10"
+   ],
+   "location": "[9] Methods eligibility; Results paras; Tables 1-3; co-mutation paragraph | [10] Results: patients, safety, efficacy, CNS, biomarkers (Fig 2 text)",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "ev-line-147",
+   "file": "evidence.md",
+   "section": "Landmark evidence",
+   "text": "- CodeBreaK 200 (NCT04303780): progression after platinum and PD-(L)1; new or progressing untreated or symptomatic brain lesions, prior docetaxel, prior direct G12C inhibitor, systemic anticancer therapy within 28 days and radiation within 2 weeks excluded. Randomized 4 Jun 2020 to 26 Apr 2021, stratified by prior lines, ethnicity and CNS history. 41% were enrolled when the accelerated-approval application was submitted (16 Dec 2020) and enrollment was complete by the accelerated approval; 99% enrolled before the crossover amendment (15 Feb 2021). 169 of 171 sotorasib and 151 of 174 docetaxel patients received treatment. [^6][^11]",
+   "source_line": 147,
+   "source_ids": [
+    "s6",
+    "s11"
+   ],
+   "location": "[6] Executive summary pp.9-11; PMRs p.17-18; §2.2 design p.19; §3.3.4 OS p.31-32; §4.1 dropout p.36; crossover p.42-44 | [11] Abstract Methods/Findings",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "ev-line-148",
+   "file": "evidence.md",
+   "section": "Landmark evidence",
+   "text": "- KRYSTAL-1 phase 2 (NCT03785249): G12C by local tissue testing; prior platinum and PD-(L)1; ECOG 0 to 1. Label efficacy population 112 with measurable disease; 30% had brain metastases (label) and 33 had treated, stable CNS metastases analyzed for intracranial response. The untreated-CNS phase 1b cohort is separate. [^2][^14][^15]",
+   "source_line": 148,
+   "source_ids": [
+    "s2",
+    "s14",
+    "s15"
+   ],
+   "location": "[2] Highlights,§§1,2.1-2.3 Tables 1-2,5.1-5.4,6.1 Tables 3-4,7.1-7.3,8.2-8.3,8.5,12.2-12.3,14 Table 7,17 | [14] Abstract Results | [15] Introduction; Methods; Results paras 17-29; Discussion",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "ev-line-149",
+   "file": "evidence.md",
+   "section": "Landmark evidence",
+   "text": "- KRYSTAL-12 (NCT04685135): prior platinum and PD-(L)1 (sequential or concurrent, a stratification factor); randomized 23 Feb 2021 to 16 Nov 2023, 2:1; 298 of 301 and 140 of 152 treated. The registry lists active brain metastases and prior KRAS G12C-targeted treatment as exclusions, and allows crossover to adagrasib after BICR-confirmed progression on docetaxel (ECOG 0 to 2, no intervening systemic therapy). Full eligibility, CNS definitions and protocol versions not retrieved (Lancet full text access-limited). [^16][^17]",
+   "source_line": 149,
+   "source_ids": [
+    "s16",
+    "s17"
+   ],
+   "location": "[16] Abstract Methods/Findings | [17] resultsSection outcomeMeasures PFS/ORR/DOR/OS (OS NOT_POSTED, anticipated 2027-10)",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "ev-line-150",
+   "file": "evidence.md",
+   "section": "Landmark evidence",
+   "text": "- Krascendo 1 (NCT06497556): 1 to 3 prior lines, ECOG 0 to 1, untreated or active CNS metastases, leptomeningeal disease and prior KRAS G12C or pan-KRAS/RAS inhibitor excluded; active, not recruiting (current registry; enrollment-era protocol not retrieved). [^18][^35]",
+   "source_line": 150,
+   "source_ids": [
+    "s18",
+    "s35"
+   ],
+   "location": "[18] Abstract Methods/Results | [35] protocolSection eligibility, arms, outcomes, status",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "ev-line-151",
+   "file": "evidence.md",
+   "section": "Landmark evidence",
+   "text": "- KEYNOTE-042, KEYNOTE-189 and POSEIDON KRAS and co-mutation results are retrospective subsets of patients with whole-exome data (KEYNOTE-189: 289 of 616 randomized); they were not stratified or powered for KRAS. [^21][^22][^23]",
+   "source_line": 151,
+   "source_ids": [
+    "s21",
+    "s22",
+    "s23"
+   ],
+   "location": "[21] Introduction; Results KRAS section; Supplementary Fig 9 cited in text | [22] Abstract Results/Conclusion | [23] POSEIDON clinical paragraphs and Fig 2/Extended Data Fig 4 legends",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "ev-line-157",
+   "file": "evidence.md",
+   "section": "Upcoming research",
+   "text": "| CodeBreaK 202, NCT05920356 | First line, nonsquamous G12C, PD-L1 negative by central testing | Phase 3, recruiting; sotorasib-carboplatin-pemetrexed vs pembrolizumab-carboplatin-pemetrexed; 750 planned; primary completion estimated June 2027 [^28] | Could move a G12C inhibitor into PD-L1-negative first line. Whether it is the FDA-required confirmatory study is not stated in the sources read. [^8][^28] |",
+   "source_line": 157,
+   "source_ids": [
+    "s8",
+    "s28"
+   ],
+   "location": "[8] CRL, new PMR (Feb 2028), dose PMR fulfilled | [28] protocolSection eligibility, arms, outcomes, status",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "ev-line-158",
+   "file": "evidence.md",
+   "section": "Upcoming research",
+   "text": "| KRYSTAL-7, NCT04613596 | First line G12C; phase 3 part PD-L1 at least 50% | Phase 2/3, recruiting; adagrasib plus pembrolizumab vs pembrolizumab; no peer-reviewed phase 3 results located [^29] | Tests chemotherapy-free G12C plus PD-1 in PD-L1-high disease. [^29] |",
+   "source_line": 158,
+   "source_ids": [
+    "s29"
+   ],
+   "location": "[29] protocolSection eligibility, arms, outcomes, status",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "ev-line-159",
+   "file": "evidence.md",
+   "section": "Upcoming research",
+   "text": "| SUNRAY-01, NCT06119581 | First line G12C; Part A PD-L1 at least 50%, Part B any PD-L1 | Phase 3, recruiting; olomorasib or placebo plus pembrolizumab, with or without chemotherapy [^30] | Placebo-controlled test of adding a G12C inhibitor to standard first line. [^27][^30] |",
+   "source_line": 159,
+   "source_ids": [
+    "s27",
+    "s30"
+   ],
+   "location": "[27] Abstract Results | [30] protocolSection eligibility, arms, outcomes, status",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "ev-line-160",
+   "file": "evidence.md",
+   "section": "Upcoming research",
+   "text": "| Krascendo 2, NCT06793215 | First line nonsquamous G12C | Phase 3, recruiting; divarasib plus pembrolizumab vs pembrolizumab-platinum-pemetrexed [^31] | Chemotherapy-free comparison against chemoimmunotherapy. [^31] |",
+   "source_line": 160,
+   "source_ids": [
+    "s31"
+   ],
+   "location": "[31] protocolSection eligibility, arms, outcomes, status",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "ev-line-161",
+   "file": "evidence.md",
+   "section": "Upcoming research",
+   "text": "| RASolve 301, NCT06881784 | KRAS, NRAS or HRAS G12, G13 or Q61 after 1 to 2 lines including PD-(L)1 and platinum | Phase 3, active not recruiting; daraxonrasib vs docetaxel; primary endpoints in RAS G12X excluding G12C [^32] | First randomized test of a multi-RAS inhibitor in NSCLC. [^26][^32] |",
+   "source_line": 161,
+   "source_ids": [
+    "s26",
+    "s32"
+   ],
+   "location": "[26] Abstract Background/Results | [32] protocolSection eligibility, arms, outcomes, status",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "ev-line-162",
+   "file": "evidence.md",
+   "section": "Upcoming research",
+   "text": "| RASolve 308, NCT07777822 | First line nonsquamous RAS G12D | Phase 3, recruiting; zoldonrasib or placebo plus pembrolizumab-pemetrexed-platinum [^33] | G12D-selective trial route. [^33] |",
+   "source_line": 162,
+   "source_ids": [
+    "s33"
+   ],
+   "location": "[33] protocolSection eligibility, arms, outcomes, status",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "ev-line-171",
+   "file": "evidence.md",
+   "section": "Guideline references",
+   "text": "- ESMO and ASCO guidance were not retrieved in this author run. Positioning here rests on FDA labels, FDA advisory records and primary publications. [^1][^2][^6]",
+   "source_line": 171,
+   "source_ids": [
+    "s1",
+    "s2",
+    "s6"
+   ],
+   "location": "[1] §§1.1,2.1-2.4 Tables 1-2,5.1-5.2,6.1 Tables 3-4,7.1-7.2,8.2,8.5,8.6,12.2-12.3,14.1 Table 7,17 | [2] Highlights,§§1,2.1-2.3 Tables 1-2,5.1-5.4,6.1 Tables 3-4,7.1-7.3,8.2-8.3,8.5,12.2-12.3,14 Table 7,17 | [6] Executive summary pp.9-11; PMRs p.17-18; §2.2 design p.19; §3.3.4 OS p.31-32; §4.1 dropout p.36; crossover p.42-44",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "dp-line-2",
+   "file": "dotphrase.md",
+   "section": "",
+   "text": "- Molecular. KRAS variant *** (G12C vs G12D/G12V/other), assay *** (tissue/plasma; if plasma negative for G12C, test tissue), co-mutations *** (STK11/KEAP1/TP53), PD-L1 TPS ***. A report of \"KRAS mutation\" without the variant is not enough to prescribe a G12C inhibitor. [^1][^2][^4]",
+   "source_line": 2,
+   "source_ids": [
+    "s1",
+    "s2",
+    "s4"
+   ],
+   "location": "[1] §§1.1,2.1-2.4 Tables 1-2,5.1-5.2,6.1 Tables 3-4,7.1-7.2,8.2,8.5,8.6,12.2-12.3,14.1 Table 7,17 | [2] Highlights,§§1,2.1-2.3 Tables 1-2,5.1-5.4,6.1 Tables 3-4,7.1-7.3,8.2-8.3,8.5,12.2-12.3,14 Table 7,17 | [4] NSCLC KRAS G12C rows; CRC therascreen row",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "dp-line-3",
+   "file": "dotphrase.md",
+   "section": "",
+   "text": "- Counseling, first line. KRAS status does not change first-line immunotherapy-based treatment; KRAS subgroup data from KEYNOTE-042 and KEYNOTE-189 are exploratory. No G12C inhibitor is FDA-approved first line; first-line G12C combinations are trial-only (CodeBreaK 202, KRYSTAL-7, SUNRAY-01, Krascendo 2). [^21][^22][^28][^29][^30][^31]",
+   "source_line": 3,
+   "source_ids": [
+    "s21",
+    "s22",
+    "s28",
+    "s29",
+    "s30",
+    "s31"
+   ],
+   "location": "[21] Introduction; Results KRAS section; Supplementary Fig 9 cited in text | [22] Abstract Results/Conclusion | [28] protocolSection eligibility, arms, outcomes, status | [29] protocolSection eligibility, arms, outcomes, status | [30] protocolSection eligibility, arms, outcomes, status | [31] protocolSection eligibility, arms, outcomes, status",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "dp-line-4",
+   "file": "dotphrase.md",
+   "section": "",
+   "text": "- Counseling, sotorasib after platinum and/or PD-(L)1 therapy. About 37 in 100 respond (single-arm, no comparator), median response 11.1 months. Versus docetaxel: median PFS 5.6 vs 4.5 months (HR 0.66), no OS difference (HR 1.01); FDA advisers voted 10 to 2 that the PFS result could not be reliably interpreted. Accelerated approval only. [^1][^6][^7][^9][^11]",
+   "source_line": 4,
+   "source_ids": [
+    "s1",
+    "s6",
+    "s7",
+    "s9",
+    "s11"
+   ],
+   "location": "[1] §§1.1,2.1-2.4 Tables 1-2,5.1-5.2,6.1 Tables 3-4,7.1-7.2,8.2,8.5,8.6,12.2-12.3,14.1 Table 7,17 | [6] Executive summary pp.9-11; PMRs p.17-18; §2.2 design p.19; §3.3.4 OS p.31-32; §4.1 dropout p.36; crossover p.42-44 | [7] Questions to the Committee, vote 1 | [9] Methods eligibility; Results paras; Tables 1-3; co-mutation paragraph | [11] Abstract Methods/Findings",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "dp-line-5",
+   "file": "dotphrase.md",
+   "section": "",
+   "text": "- Counseling, adagrasib after prior therapy. About 43 in 100 respond (single-arm, no comparator), median response 8.5 months. Versus docetaxel: median PFS 5.5 vs 3.8 months (HR 0.58), response 32 vs 9 in 100; OS not yet reported (open label, short follow-up, crossover allowed). Accelerated approval only. [^2][^14][^16][^17]",
+   "source_line": 5,
+   "source_ids": [
+    "s2",
+    "s14",
+    "s16",
+    "s17"
+   ],
+   "location": "[2] Highlights,§§1,2.1-2.3 Tables 1-2,5.1-5.4,6.1 Tables 3-4,7.1-7.3,8.2-8.3,8.5,12.2-12.3,14 Table 7,17 | [14] Abstract Results | [16] Abstract Methods/Findings | [17] resultsSection outcomeMeasures PFS/ORR/DOR/OS (OS NOT_POSTED, anticipated 2027-10)",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "dp-line-6",
+   "file": "dotphrase.md",
+   "section": "",
+   "text": "- Counseling, investigational. In Krascendo 1 (open-label phase 3, previously treated, G12C inhibitor naive), divarasib improved PFS (9.8 vs 5.7 months) and OS (17.7 vs 12.0 months) over sotorasib or adagrasib (control mostly sotorasib); abstract only, and divarasib is not FDA-approved. Non-G12C variants: no approved KRAS-directed drug in lung cancer; trials (RASolve 301, RASolve 308). [^18][^32][^33]",
+   "source_line": 6,
+   "source_ids": [
+    "s18",
+    "s32",
+    "s33"
+   ],
+   "location": "[18] Abstract Methods/Results | [32] protocolSection eligibility, arms, outcomes, status | [33] protocolSection eligibility, arms, outcomes, status",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "dp-line-7",
+   "file": "dotphrase.md",
+   "section": "",
+   "text": "- Decision. Line ***; prior platinum *** and PD-(L)1 *** (last dose date ***); prior KRAS-directed drug ***; reason stopped (progression vs intolerance) ***. ECOG ***. CNS status *** (adagrasib has prospective data in untreated asymptomatic brain metastases). Regimen chosen ***. If the last PD-(L)1 dose was within 3 months and sotorasib is chosen: liver toxicity 40% vs 17% to 18% otherwise in label pooled data; closer LFT monitoring than the label schedule (author suggestion) ***. [^1][^15][^19]",
+   "source_line": 7,
+   "source_ids": [
+    "s1",
+    "s15",
+    "s19"
+   ],
+   "location": "[1] §§1.1,2.1-2.4 Tables 1-2,5.1-5.2,6.1 Tables 3-4,7.1-7.2,8.2,8.5,8.6,12.2-12.3,14.1 Table 7,17 | [15] Introduction; Methods; Results paras 17-29; Discussion | [19] Abstract Results/Conclusions",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "dp-line-8",
+   "file": "dotphrase.md",
+   "section": "",
+   "text": "- Labs/ECG before start. AST, ALT, alkaline phosphatase, bilirubin ***. Adagrasib: ECG and K/Mg if heart failure, bradyarrhythmia, electrolyte disorder or QT drugs ***. Interaction review *** (sotorasib: no PPIs/H2 blockers/antacids, strong CYP3A4 inducers, sensitive CYP3A4 and P-gp substrates, BCRP substrates (monitor, reduce substrate dose per its label); adagrasib: strong CYP3A inducers/inhibitors, sensitive CYP3A/CYP2C9 incl. warfarin/CYP2D6/P-gp substrates, QT drugs). [^1][^2]",
+   "source_line": 8,
+   "source_ids": [
+    "s1",
+    "s2"
+   ],
+   "location": "[1] §§1.1,2.1-2.4 Tables 1-2,5.1-5.2,6.1 Tables 3-4,7.1-7.2,8.2,8.5,8.6,12.2-12.3,14.1 Table 7,17 | [2] Highlights,§§1,2.1-2.3 Tables 1-2,5.1-5.4,6.1 Tables 3-4,7.1-7.3,8.2-8.3,8.5,12.2-12.3,14 Table 7,17",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "dp-line-9",
+   "file": "dotphrase.md",
+   "section": "",
+   "text": "- Meds. Sotorasib 960 mg once daily, with or without food (reductions 480 then 240 mg) OR adagrasib 600 mg twice daily, with or without food (reductions 400 mg twice daily then 600 mg once daily). Continue until progression or intolerance. Sotorasib 240 mg as a starting dose gave numerically lower response (24.8% vs 32.7%) in a non-powered randomized comparison. [^1][^2][^13]",
+   "source_line": 9,
+   "source_ids": [
+    "s1",
+    "s2",
+    "s13"
+   ],
+   "location": "[1] §§1.1,2.1-2.4 Tables 1-2,5.1-5.2,6.1 Tables 3-4,7.1-7.2,8.2,8.5,8.6,12.2-12.3,14.1 Table 7,17 | [2] Highlights,§§1,2.1-2.3 Tables 1-2,5.1-5.4,6.1 Tables 3-4,7.1-7.3,8.2-8.3,8.5,12.2-12.3,14 Table 7,17 | [13] Abstract Results/Conclusions",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "dp-line-10",
+   "file": "dotphrase.md",
+   "section": "",
+   "text": "- Toxicity (single-arm label rates). Sotorasib: diarrhea 42%, liver toxicity 25% (grade 3 to 4, 12%), nausea 26%; 9% stopped for side effects. Adagrasib: diarrhea 70%, nausea 69%, vomiting 56%, liver toxicity 37%, kidney function decline 36%, QT prolongation on ECG 20%; 13% stopped for side effects. Grade 3 or higher treatment-related events vs docetaxel: 33% vs 40% (sotorasib), 47% vs 46% (adagrasib). [^1][^2][^11][^16]",
+   "source_line": 10,
+   "source_ids": [
+    "s1",
+    "s2",
+    "s11",
+    "s16"
+   ],
+   "location": "[1] §§1.1,2.1-2.4 Tables 1-2,5.1-5.2,6.1 Tables 3-4,7.1-7.2,8.2,8.5,8.6,12.2-12.3,14.1 Table 7,17 | [2] Highlights,§§1,2.1-2.3 Tables 1-2,5.1-5.4,6.1 Tables 3-4,7.1-7.3,8.2-8.3,8.5,12.2-12.3,14 Table 7,17 | [11] Abstract Methods/Findings | [16] Abstract Methods/Findings",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "dp-line-11",
+   "file": "dotphrase.md",
+   "section": "",
+   "text": "- Safety. Call the same day for yellow skin or eyes, dark urine, right upper abdominal pain, new or worse cough, breathlessness or fever, diarrhea or vomiting not controlled with medicines, blood in stool, palpitations or fainting (adagrasib). Check with us before any new medicine, including acid reducers. No breastfeeding during treatment and for 1 week after. [^1][^2]",
+   "source_line": 11,
+   "source_ids": [
+    "s1",
+    "s2"
+   ],
+   "location": "[1] §§1.1,2.1-2.4 Tables 1-2,5.1-5.2,6.1 Tables 3-4,7.1-7.2,8.2,8.5,8.6,12.2-12.3,14.1 Table 7,17 | [2] Highlights,§§1,2.1-2.3 Tables 1-2,5.1-5.4,6.1 Tables 3-4,7.1-7.3,8.2-8.3,8.5,12.2-12.3,14 Table 7,17",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "dp-line-12",
+   "file": "dotphrase.md",
+   "section": "",
+   "text": "- Monitoring. Sotorasib: LFTs every 3 weeks for 3 months, then monthly. Adagrasib: LFTs monthly for 3 months; ECG and electrolytes if at risk. ALT/AST over 3 times ULN with bilirubin over 2 times ULN and no other cause: stop permanently; other LFT rises: hold or reduce by grade per label. [^1][^2]",
+   "source_line": 12,
+   "source_ids": [
+    "s1",
+    "s2"
+   ],
+   "location": "[1] §§1.1,2.1-2.4 Tables 1-2,5.1-5.2,6.1 Tables 3-4,7.1-7.2,8.2,8.5,8.6,12.2-12.3,14.1 Table 7,17 | [2] Highlights,§§1,2.1-2.3 Tables 1-2,5.1-5.4,6.1 Tables 3-4,7.1-7.3,8.2-8.3,8.5,12.2-12.3,14 Table 7,17",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "dp-line-13",
+   "file": "dotphrase.md",
+   "section": "",
+   "text": "- Follow-up. Restaging CT about every 6 weeks initially (trial schedules) *** and brain MRI plan ***. At progression: next standard line or trial *** (prior G12C inhibitor excludes some trials). Return ***. [^2][^6][^28][^31]",
+   "source_line": 13,
+   "source_ids": [
+    "s2",
+    "s6",
+    "s28",
+    "s31"
+   ],
+   "location": "[2] Highlights,§§1,2.1-2.3 Tables 1-2,5.1-5.4,6.1 Tables 3-4,7.1-7.3,8.2-8.3,8.5,12.2-12.3,14 Table 7,17 | [6] Executive summary pp.9-11; PMRs p.17-18; §2.2 design p.19; §3.3.4 OS p.31-32; §4.1 dropout p.36; crossover p.42-44 | [28] protocolSection eligibility, arms, outcomes, status | [31] protocolSection eligibility, arms, outcomes, status",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "algo-1",
+   "file": "evidence.md",
+   "section": "Treatment selection and sequencing",
+   "source_line": 47,
+   "text": "Advanced KRAS-mutant NSCLC. Algorithm nodes: PD-(L)1-based therapy by PD-L1 and histology (KEYNOTE-042, KEYNOTE-189); STK11/KEAP1: same options; CTLA-4 add-on hypothesis only (POSEIDON); G12C inhibitor combinations: trial only; Sotorasib (accelerated; liver risk if IO <3 months) (CodeBreaK 200); Adagrasib (accelerated; prospective CNS data) (KRYSTAL-12); Docetaxel-based or chemo-IO if not given, or trial; Dose-reduce per label; switching untested; Standard therapy by line and PD-L1; trial referral.",
+   "source_ids": [
+    "s1",
+    "s2",
+    "s3",
+    "s11",
+    "s15",
+    "s16",
+    "s19",
+    "s21",
+    "s22",
+    "s23",
+    "s28",
+    "s29",
+    "s30",
+    "s31",
+    "s32",
+    "s33"
+   ],
+   "location": "Algorithm restates sequencing table rows; see cited source locations",
+   "verification": "author-source-checked-review-pending"
+  }
+ ],
+ "readouts": [
+  {
+   "id": "cb100-p2",
+   "trial": "CodeBreaK 100 phase 2",
+   "n": 124,
+   "population": "Pretreated G12C, central tissue test, <=3 prior lines",
+   "design": "Phase 2 single arm",
+   "intervention": "Sotorasib 960 mg daily",
+   "comparator": "None",
+   "endpoint": "BICR ORR",
+   "result": "ORR 37.1% (28.6-46.2); DOR 11.1 (6.9-NE) n=46; PFS 6.8 (5.1-8.2); OS 12.5 (10.0-NE) in 126; cutoff 15 Mar 2021; f/u 15.3 mo. Label ORR 36% (28-45), DOR 10 mo (1.3+-11.1)",
+   "duration": "Until progression/toxicity",
+   "source_ids": [
+    "s1",
+    "s9"
+   ],
+   "location": "USPI 14.1 Table 7; NEJM Results, Table 2",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "cb100-2y",
+   "trial": "CodeBreaK 100 phase 1/2 pooled",
+   "n": 174,
+   "population": "Overlaps cb100-p2 (126) plus 48 phase 1",
+   "design": "Pooled update",
+   "intervention": "Sotorasib 960 mg",
+   "comparator": "None",
+   "endpoint": "ORR",
+   "result": "ORR 41% (33.3-48.4); DOR 12.3 (7.1-15.0); PFS 6.3 (5.3-8.2); OS 12.5 (10.0-17.8); 2-y OS 33%; cutoff 22 Feb 2022",
+   "duration": "Until progression/toxicity",
+   "source_ids": [
+    "s10"
+   ],
+   "location": "JCO Results paras 24-32",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "cb200",
+   "trial": "CodeBreaK 200",
+   "n": 345,
+   "population": "G12C after platinum and PD-(L)1",
+   "design": "Phase 3 open-label 1:1",
+   "intervention": "Sotorasib 960 mg",
+   "comparator": "Docetaxel 75 mg/m2 q3w",
+   "endpoint": "BICR PFS",
+   "result": "PFS 5.6 (4.3-7.8) vs 4.5 (3.0-5.7), HR 0.66 (0.51-0.86); f/u 17.7 mo; OS 10.6 vs 11.3, HR 1.01 (0.77-1.33); 90-day update HR 0.96 (0.74-1.24); 23/174 vs 2/171 untreated; 46 crossover, 19 early",
+   "duration": "Until BICR progression/toxicity",
+   "source_ids": [
+    "s6",
+    "s7",
+    "s11",
+    "s34"
+   ],
+   "location": "Lancet abstract; FDA briefing 3.3.4, 4.1, 4.3; registry primary outcome",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "cb100-dose",
+   "trial": "CodeBreaK 100 dose comparison",
+   "n": 209,
+   "population": "Pretreated G12C",
+   "design": "Randomized phase 2, not powered",
+   "intervention": "960 mg",
+   "comparator": "240 mg",
+   "endpoint": "ORR, safety",
+   "result": "ORR 32.7% vs 24.8%; PFS 5.4 vs 5.6; OS 13.0 vs 11.7; f/u 17.5",
+   "duration": "Until progression/toxicity",
+   "source_ids": [
+    "s13"
+   ],
+   "location": "EJC abstract",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "kr1-p2",
+   "trial": "KRYSTAL-1 phase 2",
+   "n": 112,
+   "population": "G12C after platinum + PD-(L)1",
+   "design": "Single arm",
+   "intervention": "Adagrasib 600 mg BID",
+   "comparator": "None",
+   "endpoint": "BICR ORR",
+   "result": "ORR 42.9% (48/112); DOR 8.5 (6.2-13.8); PFS 6.5 (4.7-8.4); OS 12.6 (9.2-19.2); IC ORR 33.3% (18.0-51.8) in 33 treated stable CNS. Label ORR 43% (34-53)",
+   "duration": "Until progression/toxicity",
+   "source_ids": [
+    "s2",
+    "s14"
+   ],
+   "location": "USPI 14 Table 7; NEJM abstract",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "kr1-cns",
+   "trial": "KRYSTAL-1 phase 1b untreated CNS",
+   "n": 19,
+   "population": "Untreated asymptomatic CNS metastases; 25 enrolled",
+   "design": "Single arm cohort",
+   "intervention": "Adagrasib 600 mg BID capsule fasted",
+   "comparator": "None",
+   "endpoint": "IC ORR",
+   "result": "IC ORR 42% (20.3-66.5); IC PFS 5.4 mo; systemic ORR 30%; OS 11.4",
+   "duration": "Until progression/toxicity",
+   "source_ids": [
+    "s15"
+   ],
+   "location": "JCO Results",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "kr12",
+   "trial": "KRYSTAL-12",
+   "n": 453,
+   "population": "G12C after platinum + PD-(L)1",
+   "design": "Phase 3 open-label 2:1",
+   "intervention": "Adagrasib 600 mg BID",
+   "comparator": "Docetaxel 75 mg/m2 q3w",
+   "endpoint": "BICR PFS",
+   "result": "PFS 5.5 (4.5-6.7) vs 3.8 (2.7-4.7), HR 0.58 (0.45-0.76); f/u 7.2 mo; ORR 31.9% vs 9.2% (registry); DOR 8.31 vs 5.36 (96 vs 14 responders); OS not posted",
+   "duration": "Until progression/toxicity",
+   "source_ids": [
+    "s16",
+    "s17"
+   ],
+   "location": "Lancet abstract; registry results",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "krascendo1",
+   "trial": "Krascendo 1",
+   "n": 338,
+   "population": "Pretreated G12C, 1-3 prior lines",
+   "design": "Phase 3 open-label",
+   "intervention": "Divarasib 400 mg daily",
+   "comparator": "Sotorasib (156) or adagrasib (15)",
+   "endpoint": "BICR PFS",
+   "result": "PFS 9.8 vs 5.7 HR 0.58 (0.44-0.76); OS 17.7 vs 12.0 HR 0.56 (0.41-0.78); ORR 58.4% vs 32.3% (n=328); DOR 11.9 vs 6.9; G3-4 TRAE 24.6% vs 34.5%; f/u 14.3",
+   "duration": "Until progression/toxicity",
+   "source_ids": [
+    "s18",
+    "s35"
+   ],
+   "location": "NEJM abstract; registry",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "daraxon-nsclc",
+   "trial": "RMC-6236-001 NSCLC",
+   "n": 136,
+   "population": "Pretreated RAS-mutant NSCLC",
+   "design": "Phase 1/2",
+   "intervention": "Daraxonrasib <=300 mg",
+   "comparator": "None",
+   "endpoint": "Safety",
+   "result": "Inv ORR 31%/34%/37% by dose band; G>=3 AE 54%; 4 grade 5",
+   "duration": "Continuous",
+   "source_ids": [
+    "s26"
+   ],
+   "location": "NEJM abstract",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "olo-pembro",
+   "trial": "LOXO-RAS-20001 olomorasib+pembrolizumab",
+   "n": 91,
+   "population": "G12C any line",
+   "design": "Phase 1/2",
+   "intervention": "Olomorasib 50/100 mg BID + pembrolizumab",
+   "comparator": "None",
+   "endpoint": "Safety/efficacy",
+   "result": "ORR 57.1%; first line 73.9%; first line PD-L1>=50% 90%; G>=3 TRAE 33.3%",
+   "duration": "Continuous",
+   "source_ids": [
+    "s27"
+   ],
+   "location": "JTO abstract",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "kn189-kras",
+   "trial": "KEYNOTE-189 exploratory",
+   "n": 289,
+   "population": "Nonsquamous WES-evaluable",
+   "design": "Retrospective exploratory",
+   "intervention": "Pembrolizumab + chemo",
+   "comparator": "Placebo + chemo",
+   "endpoint": "OS/PFS",
+   "result": "Any KRAS OS HR 0.79 (0.45-1.38); G12C (n=37) OS HR 1.14 (0.45-2.92), PFS 0.48 (0.22-1.06), ORR 50.0% vs 18.2%",
+   "duration": "n/a",
+   "source_ids": [
+    "s21"
+   ],
+   "location": "Results KRAS section",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "kn042-kras",
+   "trial": "KEYNOTE-042 exploratory",
+   "n": 793,
+   "population": "PD-L1>=1%",
+   "design": "Retrospective exploratory",
+   "intervention": "Pembrolizumab",
+   "comparator": "Chemotherapy",
+   "endpoint": "OS",
+   "result": "KRAS-mut OS HR 0.42 (0.22-0.81) n=69; STK11-mut 0.37; KEAP1-mut 0.75",
+   "duration": "n/a",
+   "source_ids": [
+    "s22"
+   ],
+   "location": "Abstract",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "poseidon",
+   "trial": "POSEIDON post hoc",
+   "n": null,
+   "population": "Nonsquamous mutation-evaluable",
+   "design": "Post hoc",
+   "intervention": "T+D+chemo / D+chemo",
+   "comparator": "Chemo",
+   "endpoint": "PFS/OS",
+   "result": "STK11/KEAP1: DCT vs CT PFS HR 1.00 (0.57-1.77); TDCT vs CT PFS 0.52 (0.28-0.95), OS 0.50 (0.29-0.87); TDCT vs DCT OS 15.8 vs 7.3 HR 0.64 (0.40-1.04)",
+   "duration": "n/a",
+   "source_ids": [
+    "s23"
+   ],
+   "location": "Nature results paragraphs",
+   "verification": "author-source-checked-review-pending"
+  }
+ ],
+ "regimens": [
+  {
+   "id": "sotorasib",
+   "name": "sotorasib",
+   "population": "Adults, KRAS G12C locally advanced/metastatic NSCLC by FDA-approved test, >=1 prior systemic therapy (accelerated)",
+   "dose": "960 mg once daily",
+   "schedule": "Oral continuous; with or without food; missed >6 h skip",
+   "duration": "Until progression or unacceptable toxicity",
+   "reductions": "480 mg then 240 mg; stop if 240 mg not tolerated",
+   "monitoring": "LFTs baseline, q3 weeks x3 months, then monthly; pulmonary symptoms",
+   "source_ids": [
+    "s1"
+   ],
+   "location": "Lumakras 1.1,2.2-2.4,5.1-5.2,7",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "adagrasib",
+   "name": "adagrasib",
+   "population": "Adults, KRAS G12C locally advanced/metastatic NSCLC by FDA-approved test, >=1 prior systemic therapy (accelerated)",
+   "dose": "600 mg twice daily",
+   "schedule": "Oral continuous; with or without food; missed >4 h skip",
+   "duration": "Until progression or unacceptable toxicity",
+   "reductions": "400 mg BID then 600 mg daily; stop if 600 mg daily not tolerated",
+   "monitoring": "LFTs baseline and monthly x3 months; ECG/electrolytes if at risk; GI; pulmonary",
+   "source_ids": [
+    "s2"
+   ],
+   "location": "Krazati 1,2.2-2.3,5.1-5.4,7",
+   "verification": "author-source-checked-review-pending"
+  }
+ ],
+ "eligibility_review": {
+  "trials": [
+   "CodeBreaK 100",
+   "CodeBreaK 200",
+   "KRYSTAL-1",
+   "KRYSTAL-12",
+   "Krascendo 1",
+   "KEYNOTE-042",
+   "KEYNOTE-189",
+   "POSEIDON",
+   "Chour 2023 retrospective"
+  ],
+  "source_ids": [
+   "s1",
+   "s2",
+   "s6",
+   "s9",
+   "s10",
+   "s11",
+   "s14",
+   "s15",
+   "s16",
+   "s17",
+   "s18",
+   "s21",
+   "s22",
+   "s23",
+   "s35"
+  ],
+  "record": "CodeBreaK 100 phase 2: parent eligibility from NEJM Methods (central therascreen tissue G12C; progression after PD-(L)1 and/or platinum; <=3 prior lines; ECOG 0-1; active untreated brain metastases excluded). Enrolled 126 (13 Aug 2019-5 Feb 2020); analyzed 124 for ORR (incl. 1 without central confirmation per protocol); label efficacy n=124 and safety n=204 (different CodeBreaK 100 NSCLC safety set); pooled safety n=549 across CodeBreaK 100/101/105/200. 2-year update pools 48 phase 1 + 126 phase 2 = 174 (not additive). CodeBreaK 200: eligibility from Lancet abstract (platinum and PD-(L)1 progression; untreated/progressing/symptomatic brain lesions, prior docetaxel, prior G12C inhibitor excluded); randomized 345; treated 169/151; crossover amendment 3 (15 Feb 2021) after 99% enrolled; CNS subgroup 40/29 post hoc with treated stable lesions. KRYSTAL-1 phase 2: local tissue G12C; prior platinum and PD-(L)1; 116 treated, 112 measurable; 33 treated stable CNS analyzed; untreated-CNS phase 1b (25 enrolled, 19 evaluable) is a separate cohort and used capsule fasted formulation. KRYSTAL-12: prior platinum and PD-(L)1; 453 randomized 2:1; treated 298/140. Krascendo 1: current registry eligibility only. KEYNOTE-042/189 and POSEIDON: retrospective WES-evaluable subsets (KN-189 289/616), not powered for KRAS. Chour 2023: off-trial sotorasib, sequence vs control defined by last line before sotorasib.",
+  "historical_protocol_gap": "No enrollment-era protocol versions retrieved for CodeBreaK 100, CodeBreaK 200, KRYSTAL-1, KRYSTAL-12 or Krascendo 1. CodeBreaK 200 and KRYSTAL-12 full texts access-limited; CNS and prior-therapy washout rules for KRYSTAL-12 unverified. Registry eligibility for upcoming trials is current-version only.",
+  "unresolved_gaps": [
+   "KRYSTAL-12 OS (not posted; anticipated 2027-10) and ORR source is registry only",
+   "CodeBreaK 200 ORR/DOR not extracted (FDA table image; Lancet paywalled)",
+   "Identity of the FDA-required sotorasib confirmatory trial not stated in sources read",
+   "Adagrasib hepatotoxicity by time since immunotherapy not reported in label",
+   "KRYSTAL-7 results not located in peer-reviewed literature"
+  ]
+ },
+ "limitations": "Approved 2026-12-14 at hash 5e8371ec by separate AI disease-specialist and journal-editor review agents (not human specialist sign-off); remaining minor findings are listed in review.json. Abstract-only sources: CodeBreaK 200 primary, CodeBreaK 200 CNS, dose comparison, KRYSTAL-1 NEJM, KRYSTAL-12, Krascendo 1, Chour 2023/2024, KEYNOTE-042, Negrao 2025, Skoulidis 2025, daraxonrasib NSCLC, olomorasib. CRL status from company release (FDA letter not retrieved). IMpower150 KRAS subgroup (West 2022) download failed and is not used. ESMO/ASCO not retrieved. NCCN not used (license restriction). Separate source-first author recheck performed (not an independent reviewer).",
+ "guideline_coverage": {
+  "nccn": "license-restricted-not-used-by-ai",
+  "version": null,
+  "bibliography_reconciled": false,
+  "note": "NCCN license prohibits AI use; no NCCN text opened in this run. Reconciliation pending human/licensed review.",
+  "other_guidelines": "ESMO, ASCO not retrieved in this run"
+ },
+ "publication_status": "approved-ai-review",
+ "publication_status_note": "Approved by separate AI disease-specialist and journal-editor review agents; see review.json for the approved content hash.",
+ "review_responses": [
+  {
+   "review": "independent disease-specialist, requested changes at content hash bdf49b818c12deb0deabe2a1f63b82b8f5ee0cbc8911c463bd56a8f87cfa2687",
+   "items": [
+    {
+     "id": "kras-spec-01",
+     "status": "applied",
+     "note": "KRYSTAL-12 caveats at decision row, landmark takeaway, counseling and phrase: Lancet abstract 298/301 vs 140/152 treated, follow-up 7.2 mo, open label; registry crossover inclusion requires BICR-confirmed docetaxel progression; registry AE group Crossover Adagrasib, 44 at risk. ODAC vote added to decision row with [^7]."
+    },
+    {
+     "id": "kras-spec-02",
+     "status": "applied",
+     "note": "CodeBreaK 200 abstract exclusions (28 days, 2 weeks) added; line 56 reworded per specialist; CodeBreaK 100 28-day exclusion confirmed in NEJM Methods, cited [^9][^11]."
+    },
+    {
+     "id": "kras-spec-03",
+     "status": "applied",
+     "note": "FDA briefing executive summary (multiple BICR assessments, imaging-charter deviation) and p.30-31: true median PFS benefit may be less than 5 weeks."
+    },
+    {
+     "id": "kras-spec-04",
+     "status": "applied",
+     "note": "Dy 2023 Methods: phase I primary safety, phase II primary ORR; 41% is pooled n=174."
+    },
+    {
+     "id": "kras-spec-05",
+     "status": "applied",
+     "note": "Registry NCT06497556 exclusion: prior KRAS G12C inhibitor or pan-KRAS/RAS inhibitor; status active, not recruiting."
+    },
+    {
+     "id": "kras-spec-06",
+     "status": "applied",
+     "note": "Registry NCT04685135 exclusions (prior agent targeting KRAS G12C; active brain metastases) and crossover criteria; added ECOG 0-2 and no intervening systemic therapy from crossover criteria; access caveat retained."
+    },
+    {
+     "id": "kras-spec-07",
+     "status": "applied",
+     "note": "Rasonque section 1 indication text."
+    },
+    {
+     "id": "kras-spec-08",
+     "status": "applied",
+     "note": "Krazati 12.3 rifampin table: single dose AUC -95%; multiple dose >66% predicted."
+    },
+    {
+     "id": "kras-spec-09",
+     "status": "applied",
+     "note": "Krazati 6.1 pooled population: NSCLC and other solid tumors in KRYSTAL-1 and KRYSTAL-12; Lumakras pooled 549 NSCLC."
+    },
+    {
+     "id": "kras-spec-10",
+     "status": "applied",
+     "note": "Neither label mentions premedication; unsourced inference replaced."
+    },
+    {
+     "id": "kras-spec-11",
+     "status": "modified",
+     "note": "Phrase line 4 per ODAC minutes. BCRP: Lumakras 7.2 says monitor for BCRP-substrate adverse reactions and decrease the BCRP substrate dosage per its prescribing information; phrase reads: monitor, reduce substrate dose per its label."
+    }
+   ]
+  },
+  {
+   "review": "independent journal-editor, approved with 12 minor findings at content hash 9752e7a7fdd61ad7ab6c82cbd5c187530a2dc558f124a00bccc3941b439b4f5e (specialist approved same hash)",
+   "items": [
+    {
+     "id": "ed-11",
+     "status": "applied",
+     "note": "Lumakras 2.3 Table 2 and Krazati 2.3 Table 2: AST/ALT >3x ULN with bilirubin >2x ULN without alternative cause = permanently discontinue. Phrase now states stop permanently; other rises hold or reduce by grade per label. Ledger serious RC3."
+    },
+    {
+     "id": "ed-01",
+     "status": "applied",
+     "note": "Lumakras 14.1 and NEJM: progression after PD-(L)1 and/or platinum, 81% both. Also relabelled adagrasib counseling to 'platinum and PD-(L)1 therapy (98.3% had both)' per NEJM abstract, and phrase line 4."
+    },
+    {
+     "id": "ed-02",
+     "status": "applied",
+     "note": "CodeBreaK 200 and KRYSTAL-12 abstracts: docetaxel 75 mg/m2 alone; cited [^11][^16]."
+    },
+    {
+     "id": "ed-03",
+     "status": "modified",
+     "note": "Merged with existing sentence to avoid repetition: 'The Krazati label reports no hepatotoxicity analysis by time since immunotherapy, so this is not a proven difference between the drugs.'"
+    },
+    {
+     "id": "ed-04",
+     "status": "applied",
+     "note": "Header renamed; column holds serious, fatal, discontinuation, interruption and reduction rates."
+    },
+    {
+     "id": "ed-05",
+     "status": "applied",
+     "note": "CNS table header and comparator/no-comparator labels; takeaways added. Untreated-CNS takeaway labelled cross-trial judgment and scoped to 'sources read' (avoids absolute claim)."
+    },
+    {
+     "id": "ed-06",
+     "status": "applied",
+     "note": "Nature 2024: 637 nonsquamous, 612 (96%) mutation-evaluable."
+    },
+    {
+     "id": "ed-07",
+     "status": "modified",
+     "note": "Krascendo 1 abstract stopping rules: progression, unacceptable adverse events, loss of clinical benefit (also withdrawal, death, trial termination); applied to both arms."
+    },
+    {
+     "id": "ed-08",
+     "status": "applied",
+     "note": "Jänne 2022 abstract: ORR/DOR/PFS cutoff 15 Oct 2021, f/u 12.9 mo; OS cutoff 15 Jan 2022, f/u 15.6 mo."
+    },
+    {
+     "id": "ed-09",
+     "status": "applied",
+     "note": "Clause-level citations at Diagnosis line 18 and Staging co-mutation line; OR 0.22 CI 0.06 to 0.87 from Dy 2023 Results."
+    },
+    {
+     "id": "ed-10",
+     "status": "applied",
+     "note": "Krascendo 1 abstract and registry (G12C inhibitor excluded); phrase line rewritten as proposed."
+    },
+    {
+     "id": "ed-12",
+     "status": "applied",
+     "note": "Decision line marks closer LFT monitoring as author suggestion."
+    }
+   ]
+  }
+ ]
+}

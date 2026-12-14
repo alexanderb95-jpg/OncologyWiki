@@ -1,0 +1,406 @@
+{
+  "author_ids": [
+    "a3d2e4efb12faa7c9",
+    "a42ce990e8907204f",
+    "a82925e740b73b050",
+    "a8915aeeea70c5f22",
+    "claude-author-egfr-20261213",
+    "claude-author-lung-algo-revision-20261214",
+    "claude-author-lung-status-pass-20261214"
+  ],
+  "reviews": [
+    {
+      "role": "disease-specialist",
+      "reviewer_id": "a48a4446605ca44ea",
+      "status": "approved",
+      "content_hash": "1d7899017a99bea2eb5b4f0fa44f007634b21b0ef4f8d4c2b486d717678f5bce",
+      "reviewed_at": "2026-12-14T07:55:12-05:00",
+      "preferences_revision": "2026-12-14.1",
+      "preferences_sha256": "ad427e7142994479a7b71690aeb295df1e053671c417507821075b7a1708ca63",
+      "scope": "Round 3 (status-line-only check). Computed hash 1d7899017a99bea2eb5b4f0fa44f007634b21b0ef4f8d4c2b486d717678f5bce matches algo-r3-hashes.json; round-2 hash was 7c8333dd9063acc2df10cc5b8e9e0a26f4e3c561f7096317ba72a780a38956bc. Rebuilt the round-2 versions of evidence.md, dotphrase.md and source-audit.json by applying algo-r2-full.diff to the HEAD (dbf4048) files, then compared them byte for byte with the working tree: dotphrase.md and source-audit.json are identical, and evidence.md differs only at line 7 (Status). New line 7: approval date 2026-12-14 and \"remaining minor findings are listed in the chapter review record\"; review.json currently lists 1 open minor finding(s) across both roles and no open critical or major finding, so the clause is accurate. No clinical content changed; round-2 verdict and findings carried forward unchanged with their statuses. The coordinator corrected reviewed_at timestamps in review records; this reviewer did not inspect or alter them. Round-2 scope: Round 2: computed hash matches algo-r2-hashes.json. Re-read the full current algorithm block(s), every edit in algo_fix.py dict E for this chapter (old/new/note), the revised EP-016 changelog line and the algo claim (source_ids re-checked against every [^n]; trial labels re-checked against chapter text outside the block). Each new wording checked against the chapter table/landmark/methods text it restates. Build not run by reviewer (it writes site files; reviewer is limited to this one output file). Clinical label facts rely on the round-1 DailyMed reads: DailyMed Section 1 read 2026-12-14 for: zongertinib (setid d3fabf12), sevabertinib (d7a11334), neladalkib (cbfdd79a), zidesamtinib (3760e421), pralsetinib incl. boxed warning (16edd46e), telisotuzumab vedotin (bc04f980), amivantamab IV (1466c070), lurbinectedin incl. Recent Major Changes (632bb50c), tarlatamab (1e7b6163). Extracts saved under review-sources/algo-specialist-r1/. Relevant here: NELKARMI Section 1.",
+      "checks": [
+        "EP-016",
+        "EP-001",
+        "EP-012",
+        "fidelity-to-sequencing-table",
+        "label-status",
+        "trial-label-match",
+        "citation-adjacency",
+        "decision-changing-omissions"
+      ],
+      "findings": [
+        {
+          "id": "ALG-SP-egfr-1",
+          "severity": "minor",
+          "location": "Algorithm, exon 20 \"After platinum: amivantamab or sunvozertinib (accelerated)\"",
+          "issue": "The parenthetical reads as applying to both drugs. Current RYBREVANT Section 1.4 (single agent, exon 20 after platinum) carries no accelerated-approval statement; only sunvozertinib is accelerated. The chapter table row has the same ambiguity (outside this pass, flag for author).",
+          "source": "RYBREVANT IV USPI Section 1.4 (DailyMed setid 1466c070)",
+          "proposed_fix": "\"Amivantamab (labeled) or sunvozertinib (accelerated)\"; align table row wording.",
+          "status": "resolved",
+          "resolution": "resolved in the algorithm: \"amivantamab alone, or sunvozertinib (accelerated approval)\". The table row \"Exon 20 insertion after platinum\" keeps the ambiguous \"(accelerated approval)\"; outside this pass, author may align"
+        }
+      ],
+      "reviewed_at_basis": "mtime of docs/lung-reviews/rounds/algo-specialist-r3.json"
+    },
+    {
+      "role": "journal-editor",
+      "reviewer_id": "a3cdaa2c6cfa27f31",
+      "status": "approved",
+      "content_hash": "1d7899017a99bea2eb5b4f0fa44f007634b21b0ef4f8d4c2b486d717678f5bce",
+      "reviewed_at": "2026-12-14T07:55:06-05:00",
+      "preferences_revision": "2026-12-14.1",
+      "preferences_sha256": "ad427e7142994479a7b71690aeb295df1e053671c417507821075b7a1708ca63",
+      "scope": "Round 3, status-line-only check. Recomputed hash equals algo-r3-hashes.json. Verified that only line 7 changed since round 2: a temporary copy with line 7 reverted to its HEAD text hashes exactly to the round-2 hash, so all other bytes of evidence.md, dotphrase.md and source-audit.json are unchanged. Read the new line 7 and HEAD line 7. Read review.json: open minor findings with explicit status 'open' are ALG-ED-egfr-1, so 'remaining minor findings are listed in the chapter review record' is accurate. Approval date 2026-12-14 matches the round-2 approvals. Wording is clear and consistent with the met, ntrk and ret lines, which say 'no findings remain open' and have none open. review.json content_hash values still point to the round-2 hash and need updating to this hash when this round is recorded. Round-2 findings and statuses carried forward unchanged. Round-2 scope: Round 2. Read algo_fix.py dict E (every old/new pair and note) and confirmed each new string is present once in evidence.md. Ran scripts/build_wiki.py (passed) and read the rebuilt left-to-right figure HTML for the changed nodes (captions, trial labels, citations). Read the revised EP-016 changelog line and algo-1 claim; script check confirmed algo-1/algo-2 source_ids equal the algorithm's cited set and every id has a source entry. Each edited node compared with the unchanged sequencing table row it restates. Round-1 scope also applied: Read REVIEW_BRIEF.md, ALGORITHM_BRIEF.md, EDITORIAL_PREFERENCES.md (rev 2026-12-14.1) and handbook-feedback SKILL.md. Ran scripts/build_wiki.py (passed: 60 articles, trial labels and citations validated) and read the rendered algorithm HTML (figure/ul tree, trial links, cite links). Read this chapter's algorithm block in full, the full '## Treatment selection and sequencing' table and notes, the changelog line, the algo-1 claim and review_scope tail in source-audit.json; script check confirmed algo-1 source_ids exactly equal the set of [^n] cited in the algorithm. Spot-checked dot phrase lines where a node could conflict. All EGFR sequencing rows read; rendered tree checked for node nesting. Content hash recomputed; matches coordinator algo-r1-hashes.json.",
+      "checks": [
+        "EP-016",
+        "EP-001",
+        "EP-002",
+        "EP-005",
+        "EP-006",
+        "EP-012",
+        "consistency with sequencing table and dot phrase",
+        "trial-label and citation adjacency",
+        "changelog and algo-1 audit claim accuracy",
+        "rendered HTML figure",
+        "content hash matched coordinator"
+      ],
+      "findings": [
+        {
+          "id": "ALG-ED-egfr-1",
+          "severity": "minor",
+          "location": "Algorithm / resistance subtree",
+          "issue": "MET amplification, small cell transformation, Dato-DXd and the checkpoint-inhibitor caution hang only under first-line osimertinib monotherapy, though the chapter rows apply after any first-line EGFR therapy; 'CNS: any' in the branch label is cryptic.",
+          "source": "sequencing rows 'MET amplification', 'Small cell transformation', 'Immunotherapy after TKI'",
+          "proposed_fix": "Move the shared resistance nodes to a separate '? Progression, any first line' decision; replace 'CNS: any' with 'with or without brain metastases'.",
+          "status": "open",
+          "round2_note": "CNS wording fixed ('any CNS status'), but MET amplification, small cell transformation, Dato-DXd and the checkpoint caution still sit only under first-line osimertinib monotherapy. Minor; not blocking."
+        }
+      ],
+      "reviewed_at_basis": "mtime of docs/lung-reviews/rounds/algo-editor-r3.json"
+    }
+  ],
+  "prior_reviews": [
+    {
+      "superseded_at": "2026-12-14T03:07:14-05:00",
+      "reviews": [
+        {
+          "role": "disease-specialist",
+          "reviewer_id": "a7915b781e9211246",
+          "status": "approved",
+          "content_hash": "93a59d36ea0ff4057ce4a4606ab3634e90f75dd6979192db33bb6dff7361b32b",
+          "reviewed_at": "2026-12-14T00:19:56-05:00",
+          "preferences_revision": "2026-12-13.1",
+          "preferences_sha256": "d35e3f021225b9e4c92eb49e3b6bb616de53e3855047b3f8a5d08efe983f2022",
+          "scope": "Rounds 1-4 source-first. Own retrieval: DailyMed Tagrisso, Rybrevant IV and Faspro, Lazcluze, Datroway, Zegfrovy, Gilotrif, erlotinib labels; ClinicalTrials.gov records NCT04487080, NCT04035486, NCT04538664; PMC full text KEYNOTE-789 (PMC11608596), PALOMA-3 (PMC11469630); PubMed abstracts incl. FLAURA, FLAURA2, MARIPOSA, MARIPOSA-2, PAPILLON, AURA3, UNICORN, Schoenfeld 2019, Hayashi 2026. Final 93a59d36: hash recomputed; every changed passage read and checked at source. Not read: most trial full texts, protocols, supplements; registry text is current, not enrollment-era. NCCN not used (license prohibits AI use).",
+          "checks": [
+            "hash recomputed",
+            "label indications/dosing",
+            "eligibility vs registry",
+            "sequencing and IO-then-osimertinib toxicity",
+            "EP-001",
+            "EP-004",
+            "EP-005",
+            "EP-006",
+            "EP-009",
+            "EP-010",
+            "EP-012",
+            "EP-015"
+          ],
+          "findings": [
+            {
+              "id": "egfr-omit-pd1-then-osimertinib",
+              "severity": "major",
+              "status": "resolved",
+              "resolution": "Schoenfeld 2019 immune-toxicity warning (PD-(L)1 then osimertinib) added to Workup and dotphrase, labelled retrospective."
+            },
+            {
+              "id": "egfr-mariposa-cns-subset-label",
+              "severity": "minor",
+              "status": "resolved",
+              "resolution": "Label Table 19 wording."
+            },
+            {
+              "id": "egfr-unicorn-population",
+              "severity": "minor",
+              "status": "resolved",
+              "resolution": "'osimertinib as first EGFR inhibitor'."
+            },
+            {
+              "id": "egfr-flaura2-ild-exclusion",
+              "severity": "minor",
+              "status": "resolved",
+              "resolution": "Registry text."
+            },
+            {
+              "id": "egfr-vte-agent-attribution-dotphrase",
+              "severity": "minor",
+              "status": "resolved",
+              "resolution": "Label instruction separated from PALOMA-3 agents."
+            },
+            {
+              "id": "egfr-sc-q3w-schedule",
+              "severity": "minor",
+              "status": "resolved",
+              "resolution": "Faspro 2.1/2.3/2.7."
+            },
+            {
+              "id": "egfr-iv-premed-detail",
+              "severity": "minor",
+              "status": "resolved",
+              "resolution": "Rybrevant Table 5."
+            },
+            {
+              "id": "egfr-impower150-osimertinib-n",
+              "severity": "minor",
+              "status": "resolved",
+              "resolution": "Secondary attribution to KEYNOTE-789 Discussion with [^36]."
+            },
+            {
+              "id": "egfr-erlotinib-label-uncited",
+              "severity": "minor",
+              "status": "resolved",
+              "resolution": "Source 66."
+            },
+            {
+              "id": "egfr-wukong-testing",
+              "severity": "minor",
+              "status": "resolved",
+              "resolution": "Zegfrovy 14."
+            },
+            {
+              "id": "egfr-mariposa-2l-pfs-definition",
+              "severity": "minor",
+              "status": "dismissed-with-evidence",
+              "resolution": "PMID 42061572 abstract Methods defines second-line PFS exactly as stated; reviewer error INC-585."
+            }
+          ],
+          "reviewed_at_original": "2026-12-14T04:20:00-05:00",
+          "reviewed_at_basis": "mtime of latest saved round file docs/lung-reviews/rounds/egfr-specialist-r3.json"
+        },
+        {
+          "role": "journal-editor",
+          "reviewer_id": "ae35992dbba2b6156",
+          "status": "approved",
+          "content_hash": "93a59d36ea0ff4057ce4a4606ab3634e90f75dd6979192db33bb6dff7361b32b",
+          "reviewed_at": "2026-12-14T00:22:45-05:00",
+          "preferences_revision": "2026-12-13.1",
+          "preferences_sha256": "d35e3f021225b9e4c92eb49e3b6bb616de53e3855047b3f8a5d08efe983f2022",
+          "scope": "Round 1 full read; >100 numbers spot-checked against own retrieval of six DailyMed labels, 12 PubMed abstracts and 3 PMC full texts; no numerical error. Round 2: line comparison vs reviewed text (no git baseline); each resolution re-verified at source incl. label continuation wording, PMID 40923797, PMID 42061572, NCT04487080 registry. source-audit.json internals not reviewed. NCCN not used.",
+          "checks": [
+            "hash recomputed",
+            "line comparison",
+            "EP-001",
+            "EP-002",
+            "EP-004",
+            "EP-005",
+            "EP-006",
+            "EP-010",
+            "EP-012",
+            "EP-015"
+          ],
+          "findings": [
+            {
+              "id": "egfr-ed-01-dotphrase-comparators",
+              "severity": "major",
+              "status": "resolved",
+              "resolution": "Comparators named (INC-583)."
+            },
+            {
+              "id": "egfr-ed-02",
+              "severity": "minor",
+              "status": "resolved",
+              "resolution": "Applied after source check; verified by editor round 2."
+            },
+            {
+              "id": "egfr-ed-03",
+              "severity": "minor",
+              "status": "resolved",
+              "resolution": "Applied after source check; verified by editor round 2."
+            },
+            {
+              "id": "egfr-ed-04",
+              "severity": "minor",
+              "status": "resolved",
+              "resolution": "Applied after source check; verified by editor round 2."
+            },
+            {
+              "id": "egfr-ed-05",
+              "severity": "minor",
+              "status": "resolved",
+              "resolution": "Applied after source check; verified by editor round 2."
+            },
+            {
+              "id": "egfr-ed-06",
+              "severity": "minor",
+              "status": "resolved",
+              "resolution": "Applied after source check; verified by editor round 2."
+            },
+            {
+              "id": "egfr-ed-07",
+              "severity": "minor",
+              "status": "resolved",
+              "resolution": "Applied after source check; verified by editor round 2."
+            },
+            {
+              "id": "egfr-ed-08",
+              "severity": "minor",
+              "status": "resolved",
+              "resolution": "Applied after source check; verified by editor round 2."
+            },
+            {
+              "id": "egfr-ed-09",
+              "severity": "minor",
+              "status": "resolved",
+              "resolution": "Applied after source check; verified by editor round 2."
+            },
+            {
+              "id": "egfr-ed-10",
+              "severity": "minor",
+              "status": "resolved",
+              "resolution": "Applied after source check; verified by editor round 2."
+            },
+            {
+              "id": "egfr-ed-11",
+              "severity": "minor",
+              "status": "resolved",
+              "resolution": "Applied after source check; verified by editor round 2."
+            }
+          ],
+          "reviewed_at_original": "2026-12-14T04:10:00-05:00",
+          "reviewed_at_basis": "mtime of latest saved round file docs/lung-reviews/rounds/egfr-editor-r2.json"
+        }
+      ],
+      "superseded_at_original": "2026-12-14T23:30:00-05:00"
+    },
+    {
+      "superseded_at": "2026-12-14T07:54:06-05:00",
+      "reviews": [
+        {
+          "role": "disease-specialist",
+          "reviewer_id": "a1a096fea752122dc",
+          "status": "approved",
+          "content_hash": "98f0ff8cacec2ddc0ffd00adeaf62b974942359baacae02bfd5b0261e66d103e",
+          "reviewed_at": "2026-12-14T03:07:14-05:00",
+          "preferences_revision": "2026-12-13.1",
+          "preferences_sha256": "d35e3f021225b9e4c92eb49e3b6bb616de53e3855047b3f8a5d08efe983f2022",
+          "scope": "Status-only delta review (3 rounds) of the status-line and residual-status-wording passes against the pre-pass snapshot of the clinically approved content; unchanged clinical content not re-reviewed; NCCN not used. Delta re-review of status pass 3 across 20 lung chapters. I recomputed all 20 hashes, ran diff -r against after-pass2 and against the original pre-pass snapshot, and ran a structured JSON diff of every source-audit.json against after-pass2. I did word-level diffs of the two changed SCLC evidence files, a claim-text vs source-line check for all chapters, and a site/ link check for the two SCLC pages. I spot-checked the author's grep3_after.txt (286 lines; all non-changelog hits classified) and ran my own grep for chapter or review status wording outside changelogs in evidence, dotphrase and aud",
+          "checks": [
+            "review.json unchanged; snapshot hash == both review.json content_hash: 20/20",
+            "22 files changed vs pass 2: 20 source-audit.json + limited-stage and extensive-stage evidence.md",
+            "source-audit changes vs pass 2 limited to: publication_status held-pending-independent-review -> approved-ai-review (20), new publication_status_note (20), review_scope append with prior text kept (20), limited-stage limitations[6] and claims[2]/[25]/[49], extensive-stage claims[4]/[61]",
+            "evidence changes limited to the relapse-handoff links (limited 14, 56, 103; extensive 16, 114) and the matching changelog bullets; word diff shows only '(pending)' removed and link markup added; clinical meaning unchanged",
+            "claim texts match their lines verbatim in both SCLC chapters; the only claim/line mismatches anywhere are the met (17) and subsequent-therapy (5) offsets, which predate the pass",
+            "links resolve: pathways/lung/sclc/relapsed-refractory/evidence.md exists; site/lung/sclc/relapsed-refractory.html exists; built limited-stage page has 3 and extensive-stage page 2 relative links to it; the only remaining '(pending)' in the limited-stage site page is inside the changelog quote",
+            "limited-stage limitations[6] and changelog now match the chapter text",
+            "grep3_after spot-check: no live text describes a lung chapter's or review's status as draft or pending. The remaining hits are clinical (trial results pending, drug not approved, NGS pending, planned dose), NCCN reconciliation pending licensed review (accurate), historical changelog entries, or historical review_scope appends",
+            "cns: review.json still lists jlgk-margin-provenance as open (must be recorded as resolved)"
+          ],
+          "findings": [],
+          "reviewed_at_original": "2026-12-14T23:20:00-05:00",
+          "reviewed_at_basis": "status-line pass approval recorded by coordinator no later than mtime of rereview-spec.json (session scratchpad)"
+        },
+        {
+          "role": "journal-editor",
+          "reviewer_id": "a8ea477067f33c943",
+          "status": "approved",
+          "content_hash": "98f0ff8cacec2ddc0ffd00adeaf62b974942359baacae02bfd5b0261e66d103e",
+          "reviewed_at": "2026-12-14T03:07:14-05:00",
+          "preferences_revision": "2026-12-13.1",
+          "preferences_sha256": "d35e3f021225b9e4c92eb49e3b6bb616de53e3855047b3f8a5d08efe983f2022",
+          "scope": "Status-only editorial delta review (3 rounds) of the status-line passes; rendered pages checked; unchanged clinical content not re-reviewed; NCCN not used. Read-only delta re-review of the third status pass across 20 lung chapters. I compared the current pathways/lung against the state I approved in round 2 (after-pass2) using my own diff -r and a field-level classifier. I checked the publication_status edits, the limited-stage and extensive-stage relapse-handoff links, the claims sync, the limitations[6] wording, the changelog bullets and review_scope appends, and the links on the rebuilt site pages (read only). I did not re-review unchanged clinical content. I did not open NCCN or docs/lung-reviews/rounds/. Outputs are under /Volumes/EXTERNAL_U",
+          "checks": [
+            "Hashes: I recomputed all 20 new hashes. The after-pass2 copy equals the hash I approved in round 2 in 20/20. review.json content_hash still equals the pre-pass snapshot in 20/20, so the new records must be written at the new hashes.",
+            "Changes: 22 files, matching the coordinator's count. In 20 source-audit.json files, publication_status changed from held-pending-independent-review to approved-ai-review, a publication_status_note was added (accurate, and it names AI agents) and review_scope was appended. Two evidence.md files changed (limited-stage lines 14, 56, 103 and 192; extensive-stage lines 16, 114 and 242). Their audit claims[].text values match the evidence lines word for word (limited-stage claims 2, 25 and 49; extensive-stage claims 4 and 61). limited-stage limitations[6] now names the linked lines accurately. No other field and no dotphrase changed.",
+            "Clinical meaning: the edits remove '(pending)' and add links to the same chapter the text already named. No number, regimen, criterion or recommendation changed. 'No clinical content changed' is accurate.",
+            "Links: 3 in limited-stage and 2 in extensive-stage. All resolve on the rebuilt pages to site/lung/sclc/relapsed-refractory.html and read naturally ('hands off to the relapsed SCLC chapter'). '(pending)' now appears only inside the limited-stage changelog bullet that describes this fix.",
+            "Broader sweep: a regex for any parenthesised or prefixed pending, planned, draft, forthcoming or not-yet chapter pointer, run over all 40 lung evidence and dotphrase files above their Changelog sections, found no hits. 'Author draft held' appears nowhere in pathways/lung or site/lung.",
+            "Line 7 status was unchanged in this pass and remains verified from round 2.",
+            "Recorded follow-up, not blocking: the per-claim verification value 'author-source-checked-review-pending' is a fixed schema value from the author brief. It records the author's own check, not the publication status.",
+            "Coordinator: when recording reviews at the new hashes, carry forward the still-open minor findings from the prior records (14 chapters). Record jlgk-margin-provenance as resolved, as you stated. Add the status-pass author IDs to author_ids.",
+            "Integrity ledger: in round 2 I approved limited-stage limitations[6] and reported no stale status wording while the '(pending)' relapse handoffs remained in limited-stage and extensive-stage. The specialist caught it; my review did not. I logged it as INC-833 (RC7, serious). Round 3 used a broader regex to confirm the fix."
+          ],
+          "findings": [],
+          "reviewed_at_original": "2026-12-14T23:25:00-05:00",
+          "reviewed_at_basis": "status-line pass approval recorded by coordinator no later than mtime of rereview-spec.json (session scratchpad)"
+        }
+      ],
+      "superseded_at_original": "2026-12-14T23:50:00-05:00"
+    },
+    {
+      "superseded_at": "2026-12-14T07:55:28-05:00",
+      "reviews": [
+        {
+          "role": "disease-specialist",
+          "reviewer_id": "a48a4446605ca44ea",
+          "status": "approved",
+          "content_hash": "7c8333dd9063acc2df10cc5b8e9e0a26f4e3c561f7096317ba72a780a38956bc",
+          "reviewed_at": "2026-12-14T07:52:24-05:00",
+          "preferences_revision": "2026-12-14.1",
+          "preferences_sha256": "ad427e7142994479a7b71690aeb295df1e053671c417507821075b7a1708ca63",
+          "scope": "Round 2: computed hash matches algo-r2-hashes.json. Re-read the full current algorithm block(s), every edit in algo_fix.py dict E for this chapter (old/new/note), the revised EP-016 changelog line and the algo claim (source_ids re-checked against every [^n]; trial labels re-checked against chapter text outside the block). Each new wording checked against the chapter table/landmark/methods text it restates. Build not run by reviewer (it writes site files; reviewer is limited to this one output file). Clinical label facts rely on the round-1 DailyMed reads: DailyMed Section 1 read 2026-12-14 for: zongertinib (setid d3fabf12), sevabertinib (d7a11334), neladalkib (cbfdd79a), zidesamtinib (3760e421), pralsetinib incl. boxed warning (16edd46e), telisotuzumab vedotin (bc04f980), amivantamab IV (1466c070), lurbinectedin incl. Recent Major Changes (632bb50c), tarlatamab (1e7b6163). Extracts saved under review-sources/algo-specialist-r1/. Relevant here: NELKARMI Section 1.",
+          "checks": [
+            "EP-016",
+            "EP-001",
+            "EP-012",
+            "fidelity-to-sequencing-table",
+            "label-status",
+            "trial-label-match",
+            "citation-adjacency",
+            "decision-changing-omissions"
+          ],
+          "findings": [
+            {
+              "id": "ALG-SP-egfr-1",
+              "severity": "minor",
+              "location": "Algorithm, exon 20 \"After platinum: amivantamab or sunvozertinib (accelerated)\"",
+              "issue": "The parenthetical reads as applying to both drugs. Current RYBREVANT Section 1.4 (single agent, exon 20 after platinum) carries no accelerated-approval statement; only sunvozertinib is accelerated. The chapter table row has the same ambiguity (outside this pass, flag for author).",
+              "source": "RYBREVANT IV USPI Section 1.4 (DailyMed setid 1466c070)",
+              "proposed_fix": "\"Amivantamab (labeled) or sunvozertinib (accelerated)\"; align table row wording.",
+              "status": "resolved",
+              "resolution": "resolved in the algorithm: \"amivantamab alone, or sunvozertinib (accelerated approval)\". The table row \"Exon 20 insertion after platinum\" keeps the ambiguous \"(accelerated approval)\"; outside this pass, author may align"
+            }
+          ],
+          "reviewed_at_original": "2026-12-14T23:58:00-05:00",
+          "reviewed_at_basis": "mtime of docs/lung-reviews/rounds/algo-specialist-r2.json"
+        },
+        {
+          "role": "journal-editor",
+          "reviewer_id": "a3cdaa2c6cfa27f31",
+          "status": "approved",
+          "content_hash": "7c8333dd9063acc2df10cc5b8e9e0a26f4e3c561f7096317ba72a780a38956bc",
+          "reviewed_at": "2026-12-14T07:52:40-05:00",
+          "preferences_revision": "2026-12-14.1",
+          "preferences_sha256": "ad427e7142994479a7b71690aeb295df1e053671c417507821075b7a1708ca63",
+          "scope": "Round 2. Read algo_fix.py dict E (every old/new pair and note) and confirmed each new string is present once in evidence.md. Ran scripts/build_wiki.py (passed) and read the rebuilt left-to-right figure HTML for the changed nodes (captions, trial labels, citations). Read the revised EP-016 changelog line and algo-1 claim; script check confirmed algo-1/algo-2 source_ids equal the algorithm's cited set and every id has a source entry. Each edited node compared with the unchanged sequencing table row it restates. Round-1 scope also applied: Read REVIEW_BRIEF.md, ALGORITHM_BRIEF.md, EDITORIAL_PREFERENCES.md (rev 2026-12-14.1) and handbook-feedback SKILL.md. Ran scripts/build_wiki.py (passed: 60 articles, trial labels and citations validated) and read the rendered algorithm HTML (figure/ul tree, trial links, cite links). Read this chapter's algorithm block in full, the full '## Treatment selection and sequencing' table and notes, the changelog line, the algo-1 claim and review_scope tail in source-audit.json; script check confirmed algo-1 source_ids exactly equal the set of [^n] cited in the algorithm. Spot-checked dot phrase lines where a node could conflict. All EGFR sequencing rows read; rendered tree checked for node nesting. Content hash recomputed; matches coordinator algo-r1-hashes.json.",
+          "checks": [
+            "EP-016",
+            "EP-001",
+            "EP-002",
+            "EP-005",
+            "EP-006",
+            "EP-012",
+            "consistency with sequencing table and dot phrase",
+            "trial-label and citation adjacency",
+            "changelog and algo-1 audit claim accuracy",
+            "rendered HTML figure",
+            "content hash matched coordinator"
+          ],
+          "findings": [
+            {
+              "id": "ALG-ED-egfr-1",
+              "severity": "minor",
+              "location": "Algorithm / resistance subtree",
+              "issue": "MET amplification, small cell transformation, Dato-DXd and the checkpoint-inhibitor caution hang only under first-line osimertinib monotherapy, though the chapter rows apply after any first-line EGFR therapy; 'CNS: any' in the branch label is cryptic.",
+              "source": "sequencing rows 'MET amplification', 'Small cell transformation', 'Immunotherapy after TKI'",
+              "proposed_fix": "Move the shared resistance nodes to a separate '? Progression, any first line' decision; replace 'CNS: any' with 'with or without brain metastases'.",
+              "status": "open",
+              "round2_note": "CNS wording fixed ('any CNS status'), but MET amplification, small cell transformation, Dato-DXd and the checkpoint caution still sit only under first-line osimertinib monotherapy. Minor; not blocking."
+            }
+          ],
+          "reviewed_at_original": "2026-12-15T00:02:00-05:00",
+          "reviewed_at_basis": "mtime of docs/lung-reviews/rounds/algo-editor-r2.json"
+        }
+      ]
+    }
+  ]
+}

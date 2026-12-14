@@ -9,7 +9,7 @@
  "author_role": "clinical author (subagent); not a reviewer",
  "preferences_revision": "2026-12-13.1",
  "preferences_sha256": "d35e3f021225b9e4c92eb49e3b6bb616de53e3855047b3f8a5d08efe983f2022",
- "review_scope": "Revision after independent disease-specialist review (RP-SPEC-001 to 013 at hash 71567485; RP-SPEC-014 and 015 at hash 84367a64; RP-SPEC-016 not applicable to this chapter; journal-editor ED-RP-001 to 009 at hash 16b60b7f); each item rechecked against saved sources. Author source review of all evidence.md and dotphrase.md claims against DailyMed SPL XML, FDA pages and ODAC minutes, PubMed abstracts, PMC full texts and ClinicalTrials.gov API v2 records retrieved 2026-12-14. Independent specialist and editor review not performed. | 2026-12-14 status-only pass (claude-author-lung-status-pass-20261214): header Status line replaced after independent approval; Changelog line added; no clinical content changed; review dates unchanged. | 2026-12-14 status correction pass (claude-author-lung-status-pass-20261214, second pass): Status line reworded to name separate AI review agents, the latest approval date and the open-finding state; first-pass Changelog bullet revised in place; no clinical content changed. | 2026-12-14 third pass (claude-author-lung-status-pass-20261214, after round-2 reviews): publication_status set to approved-ai-review with publication_status_note; no clinical content changed.",
+ "review_scope": "Revision after independent disease-specialist review (RP-SPEC-001 to 013 at hash 71567485; RP-SPEC-014 and 015 at hash 84367a64; RP-SPEC-016 not applicable to this chapter; journal-editor ED-RP-001 to 009 at hash 16b60b7f); each item rechecked against saved sources. Author source review of all evidence.md and dotphrase.md claims against DailyMed SPL XML, FDA pages and ODAC minutes, PubMed abstracts, PMC full texts and ClinicalTrials.gov API v2 records retrieved 2026-12-14. Independent specialist and editor review not performed. | 2026-12-14 status-only pass (claude-author-lung-status-pass-20261214): header Status line replaced after independent approval; Changelog line added; no clinical content changed; review dates unchanged. | 2026-12-14 status correction pass (claude-author-lung-status-pass-20261214, second pass): Status line reworded to name separate AI review agents, the latest approval date and the open-finding state; first-pass Changelog bullet revised in place; no clinical content changed. | 2026-12-14 third pass (claude-author-lung-status-pass-20261214, after round-2 reviews): publication_status set to approved-ai-review with publication_status_note; no clinical content changed. | 2026-12-14 algorithm pass (claude-author-lung-algorithm-20261214): added the EP-016 treatment-algorithm figure at the top of Treatment selection and sequencing, restating the chapter's sequencing rows with their existing citations; no clinical content changed; review dates unchanged; independent review pending. 2026-12-14 algorithm qualifier revision after independent specialist and editor review (adjuvant stage ranges per trial and label).",
  "sources": [
   {
    "id": "s1",
@@ -2525,6 +2525,30 @@
     "s66"
    ],
    "location": "See cited source location fields",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "algo-1",
+   "file": "evidence.md",
+   "section": "Treatment selection and sequencing",
+   "text": "Resectable NSCLC (tumor 4 cm or more, or node positive): EGFR and ALK result before treatment; Unknown; Obtain result before neoadjuvant immunotherapy; EGFR ex19del or L858R; Surgery -> Adjuvant chemo if indicated -> Osimertinib 3 years (ADAURA); ALK rearrangement; Surgery -> Alectinib 2 years, replaces chemo (ALINA); EGFR and ALK negative, platinum-fit; Neoadjuvant chemo-IO preferred (author synthesis) or surgery first; Neoadjuvant only; Nivolumab + platinum doublet x3 -> Surgery (CheckMate 816); Perioperative; Nivolumab + chemo up to 4 -> Surgery -> Nivolumab up to 13 cycles (CheckMate 77T); Pembrolizumab + cisplatin doublet x4 -> Surgery -> Pembrolizumab 39 weeks (KEYNOTE-671); Durvalumab + chemo up to 4 -> Surgery -> Durvalumab up to 12 cycles (AEGEAN); Cisplatin-ineligible; Carboplatin doublet with nivolumab or durvalumab (CheckMate 816; AEGEAN); Surgery first, pathologic II–IIIA; Cisplatin doublet up to 4 -> Atezolizumab 1 year if PD-L1 TC 1% or more (IMpower010); Cisplatin doublet up to 4 -> Pembrolizumab up to 1 year (PEARLS); PORT not routine for resected pN2 (Lung ART); After neoadjuvant chemo-IO; pCR or residual disease; Complete the labeled course; observe after CheckMate 816 regimen; Progression precluding surgery; Manage per stage III or metastatic chapters Revised 2026-12-14 after independent review: adjuvant stage ranges per trial and label.",
+   "source_ids": [
+    "s3",
+    "s5",
+    "s7",
+    "s8",
+    "s10",
+    "s11",
+    "s23",
+    "s24",
+    "s27",
+    "s39",
+    "s42",
+    "s43",
+    "s46",
+    "s49"
+   ],
+   "location": "Algorithm restates sequencing table rows; see cited source locations",
    "verification": "author-source-checked-review-pending"
   }
  ],

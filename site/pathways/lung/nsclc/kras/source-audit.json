@@ -9,7 +9,7 @@
  "author_role": "clinical AUTHOR only",
  "preferences_revision": "2026-12-13.1",
  "preferences_sha256": "d35e3f021225b9e4c92eb49e3b6bb616de53e3855047b3f8a5d08efe983f2022",
- "review_scope": "New chapter authored from sources retrieved 2026-12-14. Author performed a separate source-first recheck of numbers and citation metadata (not an independent reviewer). Revised 2026-12-14 for specialist requested changes at bdf49b81 (see review_responses); re-review required. Specialist and journal editor approved hash 9752e7a7; editor minors applied 2026-12-14 (see review_responses); clinical changes invalidate both approvals, re-review required. | 2026-12-14 status-only pass (claude-author-lung-status-pass-20261214): header Status line replaced after independent approval; Changelog line added; no clinical content changed; review dates unchanged. | 2026-12-14 status correction pass (claude-author-lung-status-pass-20261214, second pass): Status line reworded to name separate AI review agents, the latest approval date and the open-finding state; leftover lung-chapter \"draft\" status wording changed (evidence line 170); review-status limitations items updated to the approved state, source-access items kept; first-pass Changelog bullet revised in place; no clinical content changed. | 2026-12-14 third pass (claude-author-lung-status-pass-20261214, after round-2 reviews): publication_status set to approved-ai-review with publication_status_note; no clinical content changed.",
+ "review_scope": "New chapter authored from sources retrieved 2026-12-14. Author performed a separate source-first recheck of numbers and citation metadata (not an independent reviewer). Revised 2026-12-14 for specialist requested changes at bdf49b81 (see review_responses); re-review required. Specialist and journal editor approved hash 9752e7a7; editor minors applied 2026-12-14 (see review_responses); clinical changes invalidate both approvals, re-review required. | 2026-12-14 status-only pass (claude-author-lung-status-pass-20261214): header Status line replaced after independent approval; Changelog line added; no clinical content changed; review dates unchanged. | 2026-12-14 status correction pass (claude-author-lung-status-pass-20261214, second pass): Status line reworded to name separate AI review agents, the latest approval date and the open-finding state; leftover lung-chapter \"draft\" status wording changed (evidence line 170); review-status limitations items updated to the approved state, source-access items kept; first-pass Changelog bullet revised in place; no clinical content changed. | 2026-12-14 third pass (claude-author-lung-status-pass-20261214, after round-2 reviews): publication_status set to approved-ai-review with publication_status_note; no clinical content changed. | 2026-12-14 algorithm pass (EP-016): added a treatment-algorithm figure as the first item under Treatment selection and sequencing, restating the existing sequencing table and chapter text with the same citations; each node was checked against its table row, chapter text and cited source entries; no table row, source, number or label status changed; independent review pending.",
  "integrity_precheck": {
   "ledger": "/Users/Alex/Documents/EpiAI/.claude/integrity-ledger/LEDGER.md",
   "likely_root_causes": [
@@ -1662,6 +1662,33 @@
     "s31"
    ],
    "location": "[2] Highlights,§§1,2.1-2.3 Tables 1-2,5.1-5.4,6.1 Tables 3-4,7.1-7.3,8.2-8.3,8.5,12.2-12.3,14 Table 7,17 | [6] Executive summary pp.9-11; PMRs p.17-18; §2.2 design p.19; §3.3.4 OS p.31-32; §4.1 dropout p.36; crossover p.42-44 | [28] protocolSection eligibility, arms, outcomes, status | [31] protocolSection eligibility, arms, outcomes, status",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "algo-1",
+   "file": "evidence.md",
+   "section": "Treatment selection and sequencing",
+   "source_line": 47,
+   "text": "Advanced KRAS-mutant NSCLC. Algorithm nodes: PD-(L)1-based therapy by PD-L1 and histology (KEYNOTE-042, KEYNOTE-189); STK11/KEAP1: same options; CTLA-4 add-on hypothesis only (POSEIDON); G12C inhibitor combinations: trial only; Sotorasib (accelerated; liver risk if IO <3 months) (CodeBreaK 200); Adagrasib (accelerated; prospective CNS data) (KRYSTAL-12); Docetaxel-based or chemo-IO if not given, or trial; Dose-reduce per label; switching untested; Standard therapy by line and PD-L1; trial referral.",
+   "source_ids": [
+    "s1",
+    "s2",
+    "s3",
+    "s11",
+    "s15",
+    "s16",
+    "s19",
+    "s21",
+    "s22",
+    "s23",
+    "s28",
+    "s29",
+    "s30",
+    "s31",
+    "s32",
+    "s33"
+   ],
+   "location": "Algorithm restates sequencing table rows; see cited source locations",
    "verification": "author-source-checked-review-pending"
   }
  ],

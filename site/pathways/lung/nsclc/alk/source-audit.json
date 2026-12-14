@@ -9,7 +9,7 @@
  "author_role": "clinical AUTHOR only (Claude subagent; no separate agent id exposed)",
  "preferences_revision": "2026-12-13.1",
  "preferences_sha256": "d35e3f021225b9e4c92eb49e3b6bb616de53e3855047b3f8a5d08efe983f2022",
- "review_scope": "Initial author pass. Chapter built from re-retrieved current DailyMed labels, FDA notices and lists, primary publications (CROWN 5-year, eXalt3 and Gainor 2016 full text; others abstract-level) and current registries. No independent review yet. | 2026-12-14 status-only pass (claude-author-lung-status-pass-20261214): header Status line replaced after independent approval; Changelog line added; no clinical content changed; review dates unchanged. | 2026-12-14 status correction pass (claude-author-lung-status-pass-20261214, second pass): Status line reworded to name separate AI review agents, the latest approval date and the open-finding state; first-pass Changelog bullet revised in place; no clinical content changed. | 2026-12-14 third pass (claude-author-lung-status-pass-20261214, after round-2 reviews): publication_status set to approved-ai-review with publication_status_note; no clinical content changed.",
+ "review_scope": "Initial author pass. Chapter built from re-retrieved current DailyMed labels, FDA notices and lists, primary publications (CROWN 5-year, eXalt3 and Gainor 2016 full text; others abstract-level) and current registries. No independent review yet. | 2026-12-14 status-only pass (claude-author-lung-status-pass-20261214): header Status line replaced after independent approval; Changelog line added; no clinical content changed; review dates unchanged. | 2026-12-14 status correction pass (claude-author-lung-status-pass-20261214, second pass): Status line reworded to name separate AI review agents, the latest approval date and the open-finding state; first-pass Changelog bullet revised in place; no clinical content changed. | 2026-12-14 third pass (claude-author-lung-status-pass-20261214, after round-2 reviews): publication_status set to approved-ai-review with publication_status_note; no clinical content changed. | 2026-12-14 algorithm pass (EP-016): added a treatment-algorithm figure as the first item under Treatment selection and sequencing, restating the existing sequencing table and chapter text with the same citations; each node was checked against its table row, chapter text and cited source entries; no table row, source, number or label status changed; independent review pending. 2026-12-14 algorithm qualifier revision after independent specialist and editor review (neladalkib condition made explicit).",
  "sources": [
   {
    "id": "s1",
@@ -1681,6 +1681,29 @@
     "s31"
    ],
    "location": "[1] Sections 1, 2.1 to 2.4, 5.1 to 5.8, 6.1, 8.2, 8.3, 8.6, 8.7, 12.3, 14.2, 17. Retrieved 2026-12-13.; [2] Sections 1, 2.1 to 2.7, 5.1 to 5.10, 6.1, 7.1, 8.2, 8.3, 8.6, 8.7, 14. Retrieved 2026-12-13.; [3] Sections 1, 2.1 to 2.6, 4, 5.1 to 5.8, 6.1, 7, 8.2, 8.3, 8.6, 8.7, 14. Retrieved 2026-12-13.; [4] Sections 1, 2.1 to 2.4, 4, 5.1 to 5.10, 6.1, 7.1, 8.2, 8.3, 8.6, 14.1. Retrieved 2026-12-13.; [6] Sections 1, 2.1 to 2.3, 4, 5.1 to 5.5, 6.1, 7.1, 8.2, 8.3, 12.3, 14.1. Retrieved 2026-12-13.; [20] Open-access full text: Methods, Results, Tables 1, 2, A1, Discussion. Supplement not retrieved. Retrieved 2026-12-13.; [31] Abstract only. Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "algo-1",
+   "file": "evidence.md",
+   "section": "Treatment selection and sequencing",
+   "source_line": 51,
+   "text": "Advanced ALK-positive NSCLC: first line through resistance. Algorithm nodes: Adjuvant alectinib 2 years (labeled): see perioperative chapter; Lorlatinib (labeled; largest CNS data set) (CROWN); Resistance NGS; trial or histology-appropriate chemotherapy; Neladalkib only after ≥2 ALK TKIs + platinum (label); Alectinib, brigatinib or ensartinib (labeled) (ALEX, ALTA-1L, eXalt3); Lorlatinib (labeled) (Lorlatinib phase 2); Neladalkib if alectinib was the only ALK TKI (accelerated) (ALKOVE-1); Trial; lorlatinib, neladalkib or brigatinib; chemotherapy; Neladalkib if platinum also given (accelerated) (ALKOVE-1); Platinum-pemetrexed if chemotherapy-naive, or trial; Local therapy; continue the same TKI; Platinum-pemetrexed or trial; avoid PD-(L)1 monotherapy (IMMUNOTARGET). Revised 2026-12-14 after independent review: neladalkib condition made explicit.",
+   "source_ids": [
+    "s1",
+    "s2",
+    "s3",
+    "s4",
+    "s6",
+    "s8",
+    "s20",
+    "s23",
+    "s25",
+    "s29",
+    "s30",
+    "s31"
+   ],
+   "location": "Algorithm restates sequencing table rows; see cited source locations",
    "verification": "author-source-checked-review-pending"
   }
  ],

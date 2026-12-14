@@ -1,0 +1,2611 @@
+{
+ "schema_version": 1,
+ "setting_id": "lung/sclc/relapsed-refractory",
+ "searched_at": "2026-12-14",
+ "cutoff": "2026-12-14",
+ "author_agent_id": null,
+ "author_execution_id": "claude-author-sclc-relapsed-20261214",
+ "author_session_id": null,
+ "author_role": "clinical AUTHOR only",
+ "preferences_revision": "2026-12-13.1",
+ "preferences_sha256": "d35e3f021225b9e4c92eb49e3b6bb616de53e3855047b3f8a5d08efe983f2022",
+ "review_scope": "All content authored from sources retrieved in this execution: DailyMed full SPLs (tarlatamab, lurbinectedin, topotecan capsules, Hycamtin injection, generic topotecan, trilaciclib, etoposide, doxorubicin, temozolomide; DailyMed searched for ifinatamab, serplulimab and amrubicin with no US label), FDA withdrawn/ongoing/verified accelerated approval pages and notification list, FDA tarlatamab notices, DeLLphi-304 posted protocol eligibility pages, open PMC full texts (DeLLphi-304 extended, IDeate-Lung01, temozolomide-veliparib, ESMO 2021), PubMed abstracts for access-limited papers, ClinicalTrials.gov API v2 records. The extensive-stage chapter was used for structure only. No independent second review performed by the author. | 2026-12-14 status-only pass (claude-author-lung-status-pass-20261214): header Status line replaced after independent approval; Changelog line added; no clinical content changed; review dates unchanged. | 2026-12-14 status correction pass (claude-author-lung-status-pass-20261214, second pass): Status line reworded to name separate AI review agents, the latest approval date and the open-finding state; review-status limitations items updated to the approved state, source-access items kept; first-pass Changelog bullet revised in place; no clinical content changed. | 2026-12-14 third pass (claude-author-lung-status-pass-20261214, after round-2 reviews): publication_status set to approved-ai-review with publication_status_note; no clinical content changed. | 2026-12-14 algorithm pass (claude-author-lung-algorithm-20261214): added the EP-016 treatment-algorithm figure at the top of Treatment selection and sequencing, restating the chapter's sequencing rows with their existing citations; no clinical content changed; review dates unchanged; independent review pending. 2026-12-14 algorithm qualifier revision after independent specialist and editor review (third-line tarlatamab row added).",
+ "sources": [
+  {
+   "id": "s1",
+   "citation_number": 1,
+   "title": "IMDELLTRA (tarlatamab-dlle) US prescribing information, DailyMed setid 1e7b6163-5d83-42ea-82c9-cf7620cdc782, published Sep 25, 2026 (Medication Guide revised 09/2026)",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=1e7b6163-5d83-42ea-82c9-cf7620cdc782",
+   "location": "Boxed warning; §1; §2.1–2.5 Tables 1, 3–7; §5.1–5.7; §6.1 Tables 13–14; §8.1–8.3; §14.1 Tables 18–19; §17. Full SPL.",
+   "access": "full text retrieved and read",
+   "retrieved_at": "2026-12-14",
+   "local_copy": "/Volumes/EXTERNAL_USB/Mac-offload-20261208/Documents/ChatGPT/Clinical/work/lung-handbook-20261213/author-sources/sclc-relapsed/imdelltra.xml (+.txt)",
+   "label_published_date": "2026-09-25"
+  },
+  {
+   "id": "s2",
+   "citation_number": 2,
+   "title": "ZEPZELCA (lurbinectedin) US prescribing information, DailyMed setid 632bb50c-3bcb-4c85-9056-fc33410550ae, published Oct 02, 2026",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=632bb50c-3bcb-4c85-9056-fc33410550ae",
+   "location": "Highlights recent major changes (accelerated monotherapy indication removed 09/2026); §1.1; §2.1–2.5; §5.1–5.4; §7.1; §8.3, 8.6. Full SPL.",
+   "access": "full text retrieved and read",
+   "retrieved_at": "2026-12-14",
+   "local_copy": "/Volumes/EXTERNAL_USB/Mac-offload-20261208/Documents/ChatGPT/Clinical/work/lung-handbook-20261213/author-sources/sclc-relapsed/zepzelca.xml (+.txt)",
+   "label_published_date": "2026-10-02"
+  },
+  {
+   "id": "s3",
+   "citation_number": 3,
+   "title": "HYCAMTIN (topotecan) capsules US prescribing information, DailyMed setid b23b46f5-c276-47f5-8bbd-940680b3f579, published Oct 31, 2024 (revised 9/2023)",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=b23b46f5-c276-47f5-8bbd-940680b3f579",
+   "location": "Boxed warning; §1; §2.1–2.3; §5.1–5.4; §6.1 Table 1; §7.1; §8.3; §14.1 Table 3. Full SPL.",
+   "access": "full text retrieved and read",
+   "retrieved_at": "2026-12-14",
+   "local_copy": "/Volumes/EXTERNAL_USB/Mac-offload-20261208/Documents/ChatGPT/Clinical/work/lung-handbook-20261213/author-sources/sclc-relapsed/hycamtin-caps.xml (+.txt)",
+   "label_published_date": "2024-10-31"
+  },
+  {
+   "id": "s4",
+   "citation_number": 4,
+   "title": "HYCAMTIN (topotecan) for injection US prescribing information, DailyMed setid eeee060c-a9ec-423e-a374-8484009f8524, published Jul 11, 2022",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=eeee060c-a9ec-423e-a374-8484009f8524",
+   "location": "§1.2; §2.1, 2.3, 2.5, 2.6; §5.1–5.4; §14.2 Tables 5–6 and single-arm trials. Full SPL.",
+   "access": "full text retrieved and read",
+   "retrieved_at": "2026-12-14",
+   "local_copy": "/Volumes/EXTERNAL_USB/Mac-offload-20261208/Documents/ChatGPT/Clinical/work/lung-handbook-20261213/author-sources/sclc-relapsed/hycamtin-iv.xml (+.txt)",
+   "label_published_date": "2022-07-11"
+  },
+  {
+   "id": "s5",
+   "citation_number": 5,
+   "title": "Topotecan hydrochloride for injection (Fresenius Kabi) US label, DailyMed setid b6019088-cd94-43b4-b5ce-ba20b6b8021e, published Feb 09, 2026",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=b6019088-cd94-43b4-b5ce-ba20b6b8021e",
+   "location": "§1.2 indication wording identical to Hycamtin. Full SPL.",
+   "access": "full text retrieved and read",
+   "retrieved_at": "2026-12-14",
+   "local_copy": "/Volumes/EXTERNAL_USB/Mac-offload-20261208/Documents/ChatGPT/Clinical/work/lung-handbook-20261213/author-sources/sclc-relapsed/topotecan-fresenius.xml (+.txt)",
+   "label_published_date": "2026-02-09"
+  },
+  {
+   "id": "s6",
+   "citation_number": 6,
+   "title": "COSELA (trilaciclib) US prescribing information, DailyMed setid b3179c19-78f3-4bf1-b73e-7f7638522ab1, published Sep 10, 2025",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=b3179c19-78f3-4bf1-b73e-7f7638522ab1",
+   "location": "§1; §2.1–2.2; §14 Study 3 (G1T28-03, topotecan). Full SPL.",
+   "access": "full text retrieved and read",
+   "retrieved_at": "2026-12-14",
+   "local_copy": "/Volumes/EXTERNAL_USB/Mac-offload-20261208/Documents/ChatGPT/Clinical/work/lung-handbook-20261213/author-sources/sclc-relapsed/cosela.xml (+.txt)",
+   "label_published_date": "2025-09-10"
+  },
+  {
+   "id": "s7",
+   "citation_number": 7,
+   "title": "Etoposide Injection USP (Accord) US label, DailyMed setid 4f850eb2-3542-43a0-90e8-bb37fa05cf15",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=4f850eb2-3542-43a0-90e8-bb37fa05cf15",
+   "location": "Indications (SCLC, first line, in combination). Full SPL.",
+   "access": "full text retrieved and read",
+   "retrieved_at": "2026-12-14",
+   "local_copy": "/Volumes/EXTERNAL_USB/Mac-offload-20261208/Documents/ChatGPT/Clinical/work/lung-handbook-20261213/author-sources/sclc-relapsed/etoposide-accord.xml (+.txt)"
+  },
+  {
+   "id": "s8",
+   "citation_number": 8,
+   "title": "Doxorubicin Hydrochloride Injection (Pfizer) US label, DailyMed setid 00634b2b-4e48-4178-8877-28582af894ad, published Nov 23, 2026",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=00634b2b-4e48-4178-8877-28582af894ad",
+   "location": "§1.2 (metastatic bronchogenic carcinoma). Full SPL.",
+   "access": "full text retrieved and read",
+   "retrieved_at": "2026-12-14",
+   "local_copy": "/Volumes/EXTERNAL_USB/Mac-offload-20261208/Documents/ChatGPT/Clinical/work/lung-handbook-20261213/author-sources/sclc-relapsed/doxorubicin-pfizer.xml (+.txt)",
+   "label_published_date": "2026-11-23"
+  },
+  {
+   "id": "s9",
+   "citation_number": 9,
+   "title": "Temozolomide capsules (Accord) US label, DailyMed setid 2d599ccf-8e63-4ff1-aa52-4809744ea97a, published Dec 08, 2026",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=2d599ccf-8e63-4ff1-aa52-4809744ea97a",
+   "location": "§1 (glioblastoma and anaplastic astrocytoma only). Full SPL.",
+   "access": "full text retrieved and read",
+   "retrieved_at": "2026-12-14",
+   "local_copy": "/Volumes/EXTERNAL_USB/Mac-offload-20261208/Documents/ChatGPT/Clinical/work/lung-handbook-20261213/author-sources/sclc-relapsed/temozolomide-accord.xml (+.txt)",
+   "label_published_date": "2026-12-08"
+  },
+  {
+   "id": "s10",
+   "citation_number": 10,
+   "title": "FDA. Withdrawn cancer accelerated approvals",
+   "url": "https://www.fda.gov/drugs/cancer-approvals/withdrawn-cancer-accelerated-approvals",
+   "location": "Zepzelca row (approved 6/15/2020, withdrawn 9/30/2026); Keytruda SCLC row (withdrawn 3/30/2021); Opdivo SCLC row (withdrawn 12/29/2020). Content current 10/05/2026.",
+   "access": "FDA web page read in full",
+   "retrieved_at": "2026-12-14",
+   "local_copy": "/Volumes/EXTERNAL_USB/Mac-offload-20261208/Documents/ChatGPT/Clinical/work/lung-handbook-20261213/author-sources/sclc-relapsed/fda-withdrawn.html (+.txt)"
+  },
+  {
+   "id": "s11",
+   "citation_number": 11,
+   "title": "FDA. Ongoing cancer accelerated approvals",
+   "url": "https://www.fda.gov/drugs/cancer-approvals/ongoing-cancer-accelerated-approvals",
+   "location": "Full table searched; no SCLC row. Content current 12/11/2026.",
+   "access": "FDA web page read in full",
+   "retrieved_at": "2026-12-14",
+   "local_copy": "/Volumes/EXTERNAL_USB/Mac-offload-20261208/Documents/ChatGPT/Clinical/work/lung-handbook-20261213/author-sources/sclc-relapsed/fda-ongoing.html (+.txt)"
+  },
+  {
+   "id": "s12",
+   "citation_number": 12,
+   "title": "FDA. Verified clinical benefit cancer accelerated approvals",
+   "url": "https://www.fda.gov/drugs/cancer-approvals/verified-clinical-benefit-cancer-accelerated-approvals",
+   "location": "Imdelltra row (accelerated 5/16/2024, verified 11/19/2025). Content current 12/11/2026.",
+   "access": "FDA web page read in full",
+   "retrieved_at": "2026-12-14",
+   "local_copy": "/Volumes/EXTERNAL_USB/Mac-offload-20261208/Documents/ChatGPT/Clinical/work/lung-handbook-20261213/author-sources/sclc-relapsed/fda-verified.html (+.txt)"
+  },
+  {
+   "id": "s13",
+   "citation_number": 13,
+   "title": "FDA. Oncology (cancer)/hematologic malignancies approval notifications",
+   "url": "https://www.fda.gov/drugs/resources-information-approved-drugs/oncology-cancer-hematologic-malignancies-approval-notifications",
+   "location": "Full list searched; SCLC entries: tarlatamab accelerated (5/16/2024) and traditional (11/19/2025), lurbinectedin with atezolizumab (10/2/2025), durvalumab limited stage (12/4/2024); no 2026 SCLC approval. Content current 12/10/2026.",
+   "access": "FDA web page read in full",
+   "retrieved_at": "2026-12-14",
+   "local_copy": "/Volumes/EXTERNAL_USB/Mac-offload-20261208/Documents/ChatGPT/Clinical/work/lung-handbook-20261213/author-sources/sclc-relapsed/fda-notifications.html (+.txt)"
+  },
+  {
+   "id": "s14",
+   "citation_number": 14,
+   "title": "FDA. FDA grants accelerated approval to tarlatamab-dlle for extensive stage small cell lung cancer (16 May 2024)",
+   "url": "https://www.fda.gov/drugs/cancer-approvals/fda-grants-accelerated-approval-tarlatamab-dlle-extensive-stage-small-cell-lung-cancer",
+   "location": "Efficacy paragraph (DeLLphi-301, platinum-resistance definition).",
+   "access": "FDA web page read in full",
+   "retrieved_at": "2026-12-14",
+   "local_copy": "/Volumes/EXTERNAL_USB/Mac-offload-20261208/Documents/ChatGPT/Clinical/work/lung-handbook-20261213/author-sources/sclc-relapsed/fda-tarlatamab-accelerated.html (+.txt)"
+  },
+  {
+   "id": "s15",
+   "citation_number": 15,
+   "title": "FDA. FDA grants traditional approval to tarlatamab-dlle for extensive stage small cell lung cancer (19 November 2025)",
+   "url": "https://www.fda.gov/drugs/cancer-approvals/fda-grants-traditional-approval-tarlatamab-dlle-extensive-stage-small-cell-lung-cancer",
+   "location": "Indication and DeLLphi-304 paragraphs.",
+   "access": "FDA web page read in full",
+   "retrieved_at": "2026-12-14",
+   "local_copy": "/Volumes/EXTERNAL_USB/Mac-offload-20261208/Documents/ChatGPT/Clinical/work/lung-handbook-20261213/author-sources/sclc-relapsed/fda-tarlatamab-traditional.html (+.txt)"
+  },
+  {
+   "id": "s16",
+   "citation_number": 16,
+   "title": "Ahn MJ et al. Tarlatamab for Patients with Previously Treated Small-Cell Lung Cancer (DeLLphi-301). N Engl J Med 2023;389:2063-75. PMID 37861218",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/37861218/",
+   "location": "Abstract (Methods, Results); full text access-limited.",
+   "access": "abstract read; full text access-limited or not used",
+   "retrieved_at": "2026-12-14",
+   "local_copy": "/Volumes/EXTERNAL_USB/Mac-offload-20261208/Documents/ChatGPT/Clinical/work/lung-handbook-20261213/author-sources/sclc-relapsed/pubmed-37861218.xml"
+  },
+  {
+   "id": "s17",
+   "citation_number": 17,
+   "title": "DeLLphi-301 registry, NCT05060016",
+   "url": "https://clinicaltrials.gov/study/NCT05060016",
+   "location": "API v2 eligibility, arms, enrollment (222), status; last update 2026-07-22.",
+   "access": "registry record read (ClinicalTrials.gov API v2)",
+   "retrieved_at": "2026-12-14",
+   "local_copy": "/Volumes/EXTERNAL_USB/Mac-offload-20261208/Documents/ChatGPT/Clinical/work/lung-handbook-20261213/author-sources/sclc-relapsed/ctgov-NCT05060016.json"
+  },
+  {
+   "id": "s18",
+   "citation_number": 18,
+   "title": "Mountzios G et al. Tarlatamab in Small-Cell Lung Cancer after Platinum-Based Chemotherapy (DeLLphi-304). N Engl J Med 2025;393:349-61. PMID 40454646",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/40454646/",
+   "location": "Abstract (Methods, Results); full text access-limited.",
+   "access": "abstract read; full text access-limited or not used",
+   "retrieved_at": "2026-12-14",
+   "local_copy": "/Volumes/EXTERNAL_USB/Mac-offload-20261208/Documents/ChatGPT/Clinical/work/lung-handbook-20261213/author-sources/sclc-relapsed/pubmed-40454646.xml"
+  },
+  {
+   "id": "s19",
+   "citation_number": 19,
+   "title": "Rudin CM et al. Extended follow-up of tarlatamab after platinum-based chemotherapy in the phase III DeLLphi-304 study. Ann Oncol 2026;37:1669-75. PMC13718749",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13718749/",
+   "location": "Full text (accepted manuscript): Patients and methods, Results (efficacy, subsequent therapy, safety), Table 1 with footnotes. Supplementary tables not retrieved.",
+   "access": "full text retrieved and read",
+   "retrieved_at": "2026-12-14",
+   "local_copy": "/Volumes/EXTERNAL_USB/Mac-offload-20261208/Documents/ChatGPT/Clinical/work/lung-handbook-20261213/author-sources/sclc-relapsed/PMC13718749.xml (+.txt); pubmed-42933636.xml"
+  },
+  {
+   "id": "s20",
+   "citation_number": 20,
+   "title": "DeLLphi-304 protocol 20210004, dated 19 July 2024, posted on ClinicalTrials.gov NCT05740566 (Prot_000.pdf)",
+   "url": "https://cdn.clinicaltrials.gov/large-docs/66/NCT05740566/Prot_000.pdf",
+   "location": "Title page; section 5.1 inclusion and 5.2 exclusion criteria, pages 58–62 (read as page images; text layer unreadable; part of the brain-metastasis criteria redacted).",
+   "access": "protocol PDF retrieved; eligibility pages read as images (text layer unreadable; partial redaction)",
+   "retrieved_at": "2026-12-14",
+   "local_copy": "/Volumes/EXTERNAL_USB/Mac-offload-20261208/Documents/ChatGPT/Clinical/work/lung-handbook-20261213/author-sources/sclc-relapsed/NCT05740566-Prot_000.pdf (pages 1, 6-7, 58-62 rendered and read)"
+  },
+  {
+   "id": "s21",
+   "citation_number": 21,
+   "title": "Mountzios G et al. Patient-reported outcomes with tarlatamab after platinum-based chemotherapy: DeLLphi-304. Lung Cancer 2026;220:109581. PMID 42679738",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42679738/",
+   "location": "Abstract only.",
+   "access": "abstract read; full text access-limited or not used",
+   "retrieved_at": "2026-12-14",
+   "local_copy": "/Volumes/EXTERNAL_USB/Mac-offload-20261208/Documents/ChatGPT/Clinical/work/lung-handbook-20261213/author-sources/sclc-relapsed/pubmed-42679738.xml"
+  },
+  {
+   "id": "s22",
+   "citation_number": 22,
+   "title": "Dowlati A et al. Sustained Clinical Benefit and Intracranial Activity of Tarlatamab: DeLLphi-300 Trial Update. J Clin Oncol 2024;42:3392-99. PMID 39208379",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/39208379/",
+   "location": "Abstract (PMC11458107 available, not used for additional values).",
+   "access": "abstract read; full text access-limited or not used",
+   "retrieved_at": "2026-12-14",
+   "local_copy": "/Volumes/EXTERNAL_USB/Mac-offload-20261208/Documents/ChatGPT/Clinical/work/lung-handbook-20261213/author-sources/sclc-relapsed/pubmed-39208379.xml"
+  },
+  {
+   "id": "s23",
+   "citation_number": 23,
+   "title": "Trigo J et al. Lurbinectedin as second-line treatment for SCLC: a single-arm, open-label, phase 2 basket trial. Lancet Oncol 2020;21:645-54. PMID 32224306",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/32224306/",
+   "location": "Abstract only; full text access-limited.",
+   "access": "abstract read; full text access-limited or not used",
+   "retrieved_at": "2026-12-14",
+   "local_copy": "/Volumes/EXTERNAL_USB/Mac-offload-20261208/Documents/ChatGPT/Clinical/work/lung-handbook-20261213/author-sources/sclc-relapsed/pubmed-32224306.xml"
+  },
+  {
+   "id": "s24",
+   "citation_number": 24,
+   "title": "Lurbinectedin basket registry with posted results, NCT02454972",
+   "url": "https://clinicaltrials.gov/study/NCT02454972",
+   "location": "API v2 results, SCLC cohort (ORR, DOR, OS); last update 2023-03-02.",
+   "access": "registry record read (ClinicalTrials.gov API v2)",
+   "retrieved_at": "2026-12-14",
+   "local_copy": "/Volumes/EXTERNAL_USB/Mac-offload-20261208/Documents/ChatGPT/Clinical/work/lung-handbook-20261213/author-sources/sclc-relapsed/ctgov-NCT02454972.json"
+  },
+  {
+   "id": "s25",
+   "citation_number": 25,
+   "title": "Peters S et al. Lurbinectedin in SCLC with chemotherapy-free interval ≥30 days and without CNS metastases. Lung Cancer 2024;188:107448. PMID 38198859",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/38198859/",
+   "location": "Abstract only.",
+   "access": "abstract read; full text access-limited or not used",
+   "retrieved_at": "2026-12-14",
+   "local_copy": "/Volumes/EXTERNAL_USB/Mac-offload-20261208/Documents/ChatGPT/Clinical/work/lung-handbook-20261213/author-sources/sclc-relapsed/pubmed-38198859.xml"
+  },
+  {
+   "id": "s26",
+   "citation_number": 26,
+   "title": "Aix SP et al. Lurbinectedin plus doxorubicin versus physician's choice in relapsed SCLC (ATLANTIS). Lancet Respir Med 2023;11:74-86. PMID 36252599",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/36252599/",
+   "location": "Abstract only.",
+   "access": "abstract read; full text access-limited or not used",
+   "retrieved_at": "2026-12-14",
+   "local_copy": "/Volumes/EXTERNAL_USB/Mac-offload-20261208/Documents/ChatGPT/Clinical/work/lung-handbook-20261213/author-sources/sclc-relapsed/pubmed-36252599.xml"
+  },
+  {
+   "id": "s27",
+   "citation_number": 27,
+   "title": "Besse B et al. Lurbinectedin alone or with irinotecan versus investigator's choice in relapsed SCLC: phase 3 LAGOON. J Thorac Oncol 2026;106248 (online ahead of print). PMID 43143305",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43143305/",
+   "location": "Abstract only.",
+   "access": "abstract read; full text access-limited or not used",
+   "retrieved_at": "2026-12-14",
+   "local_copy": "/Volumes/EXTERNAL_USB/Mac-offload-20261208/Documents/ChatGPT/Clinical/work/lung-handbook-20261213/author-sources/sclc-relapsed/pubmed-43143305.xml"
+  },
+  {
+   "id": "s28",
+   "citation_number": 28,
+   "title": "LAGOON registry, NCT05153239",
+   "url": "https://clinicaltrials.gov/study/NCT05153239",
+   "location": "API v2 eligibility, arms, enrollment (705), status (completed); last update 2026-12-03.",
+   "access": "registry record read (ClinicalTrials.gov API v2)",
+   "retrieved_at": "2026-12-14",
+   "local_copy": "/Volumes/EXTERNAL_USB/Mac-offload-20261208/Documents/ChatGPT/Clinical/work/lung-handbook-20261213/author-sources/sclc-relapsed/ctgov-NCT05153239.json"
+  },
+  {
+   "id": "s29",
+   "citation_number": 29,
+   "title": "O'Brien ME et al. Phase III trial comparing supportive care alone with supportive care with oral topotecan in relapsed SCLC. J Clin Oncol 2006;24:5441-47. PMID 17135646",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/17135646/",
+   "location": "Abstract only.",
+   "access": "abstract read; full text access-limited or not used",
+   "retrieved_at": "2026-12-14",
+   "local_copy": "/Volumes/EXTERNAL_USB/Mac-offload-20261208/Documents/ChatGPT/Clinical/work/lung-handbook-20261213/author-sources/sclc-relapsed/pubmed-17135646.xml"
+  },
+  {
+   "id": "s30",
+   "citation_number": 30,
+   "title": "von Pawel J et al. Topotecan versus cyclophosphamide, doxorubicin, and vincristine for recurrent SCLC. J Clin Oncol 1999;17:658-67. PMID 10080612",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/10080612/",
+   "location": "Abstract only.",
+   "access": "abstract read; full text access-limited or not used",
+   "retrieved_at": "2026-12-14",
+   "local_copy": "/Volumes/EXTERNAL_USB/Mac-offload-20261208/Documents/ChatGPT/Clinical/work/lung-handbook-20261213/author-sources/sclc-relapsed/pubmed-10080612.xml"
+  },
+  {
+   "id": "s31",
+   "citation_number": 31,
+   "title": "Eckardt JR et al. Phase III study of oral compared with intravenous topotecan as second-line therapy in SCLC. J Clin Oncol 2007;25:2086-92. PMID 17513814",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/17513814/",
+   "location": "Abstract only.",
+   "access": "abstract read; full text access-limited or not used",
+   "retrieved_at": "2026-12-14",
+   "local_copy": "/Volumes/EXTERNAL_USB/Mac-offload-20261208/Documents/ChatGPT/Clinical/work/lung-handbook-20261213/author-sources/sclc-relapsed/pubmed-17513814.xml"
+  },
+  {
+   "id": "s32",
+   "citation_number": 32,
+   "title": "Baize N et al. Carboplatin plus etoposide versus topotecan as second-line treatment for sensitive relapsed SCLC. Lancet Oncol 2020;21:1224-33. PMID 32888454",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/32888454/",
+   "location": "Abstract only; full text access-limited.",
+   "access": "abstract read; full text access-limited or not used",
+   "retrieved_at": "2026-12-14",
+   "local_copy": "/Volumes/EXTERNAL_USB/Mac-offload-20261208/Documents/ChatGPT/Clinical/work/lung-handbook-20261213/author-sources/sclc-relapsed/pubmed-32888454.xml"
+  },
+  {
+   "id": "s33",
+   "citation_number": 33,
+   "title": "Pietanza MC et al. Phase II trial of temozolomide in relapsed sensitive or refractory SCLC, with MGMT assessment. Clin Cancer Res 2012;18:1138-45. PMID 22228633",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/22228633/",
+   "location": "Abstract only.",
+   "access": "abstract read; full text access-limited or not used",
+   "retrieved_at": "2026-12-14",
+   "local_copy": "/Volumes/EXTERNAL_USB/Mac-offload-20261208/Documents/ChatGPT/Clinical/work/lung-handbook-20261213/author-sources/sclc-relapsed/pubmed-22228633.xml"
+  },
+  {
+   "id": "s34",
+   "citation_number": 34,
+   "title": "Pietanza MC et al. Temozolomide with veliparib or placebo in relapsed-sensitive or refractory SCLC. J Clin Oncol 2018;36:2386-94. PMC6085179",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6085179/",
+   "location": "Full text: Methods (sensitive/refractory definitions), Results (ORR, SLFN11, MGMT).",
+   "access": "full text retrieved and read",
+   "retrieved_at": "2026-12-14",
+   "local_copy": "/Volumes/EXTERNAL_USB/Mac-offload-20261208/Documents/ChatGPT/Clinical/work/lung-handbook-20261213/author-sources/sclc-relapsed/PMC6085179.xml (+.txt); pubmed-29906251.xml"
+  },
+  {
+   "id": "s35",
+   "citation_number": 35,
+   "title": "Rudin CM et al. Ifinatamab Deruxtecan in ES-SCLC: Primary Analysis of the Phase II IDeate-Lung01 Trial. J Clin Oncol 2026;44:261-73. PMC12834294",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12834294/",
+   "location": "Full text: Methods (eligibility, CTFI), Results, Tables 1–3 and 5 with footnotes, Discussion.",
+   "access": "full text retrieved and read",
+   "retrieved_at": "2026-12-14",
+   "local_copy": "/Volumes/EXTERNAL_USB/Mac-offload-20261208/Documents/ChatGPT/Clinical/work/lung-handbook-20261213/author-sources/sclc-relapsed/PMC12834294.xml (+.txt); pubmed-41086386.xml"
+  },
+  {
+   "id": "s36",
+   "citation_number": 36,
+   "title": "Wermke M et al. Phase I dose-escalation results for obrixtamig (BI 764532) in DLL3-positive SCLC or neuroendocrine carcinomas. J Clin Oncol 2025;43:3021-31. PMID 40706016",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/40706016/",
+   "location": "Abstract (PMC12440289 retrieved, values from abstract).",
+   "access": "abstract read; full text access-limited or not used",
+   "retrieved_at": "2026-12-14",
+   "local_copy": "/Volumes/EXTERNAL_USB/Mac-offload-20261208/Documents/ChatGPT/Clinical/work/lung-handbook-20261213/author-sources/sclc-relapsed/pubmed-40706016.xml; PMC12440289.xml"
+  },
+  {
+   "id": "s37",
+   "citation_number": 37,
+   "title": "Dingemans AC et al. Small-cell lung cancer: ESMO Clinical Practice Guidelines. Ann Oncol 2021;32:839-53. PMC9464246",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9464246/",
+   "location": "Full text: staging work-up, prognostic factors, second-line therapy and beyond, immunotherapy, other systemic therapies, recommendations.",
+   "access": "full text retrieved and read",
+   "retrieved_at": "2026-12-14",
+   "local_copy": "/Volumes/EXTERNAL_USB/Mac-offload-20261208/Documents/ChatGPT/Clinical/work/lung-handbook-20261213/author-sources/sclc-relapsed/PMC9464246.xml (+.txt)"
+  },
+  {
+   "id": "s38",
+   "citation_number": 38,
+   "title": "Khurshid H et al. Systemic Therapy for SCLC: ASCO-Ontario Health Guideline. J Clin Oncol 2023;41:5448-72. PMID 37820295",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/37820295/",
+   "location": "Abstract only; recommendations not read.",
+   "access": "abstract read; full text access-limited or not used",
+   "retrieved_at": "2026-12-14",
+   "local_copy": "/Volumes/EXTERNAL_USB/Mac-offload-20261208/Documents/ChatGPT/Clinical/work/lung-handbook-20261213/author-sources/sclc-relapsed/pubmed-37820295.xml"
+  },
+  {
+   "id": "s39",
+   "citation_number": 39,
+   "title": "Alder L et al. Intracranial activity of tarlatamab and continued treatment with local therapy in brain metastases from SCLC. JTO Clin Res Rep 2027;8:101083. PMID 43169970",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43169970/",
+   "location": "Abstract (PMC13854417 retrieved, values from abstract).",
+   "access": "abstract read; full text access-limited or not used",
+   "retrieved_at": "2026-12-14",
+   "local_copy": "/Volumes/EXTERNAL_USB/Mac-offload-20261208/Documents/ChatGPT/Clinical/work/lung-handbook-20261213/author-sources/sclc-relapsed/pubmed-43169970.xml; PMC13854417.xml"
+  },
+  {
+   "id": "s40",
+   "citation_number": 40,
+   "title": "Joshi U et al. Tarlatamab in clinical practice: multicenter US retrospective cohort (ONWARD). J Thorac Oncol 2026;106243 (online ahead of print). PMID 42982371",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42982371/",
+   "location": "Abstract only.",
+   "access": "abstract read; full text access-limited or not used",
+   "retrieved_at": "2026-12-14",
+   "local_copy": "/Volumes/EXTERNAL_USB/Mac-offload-20261208/Documents/ChatGPT/Clinical/work/lung-handbook-20261213/author-sources/sclc-relapsed/pubmed-42982371.xml"
+  },
+  {
+   "id": "s41",
+   "citation_number": 41,
+   "title": "Andreas V et al. Second-line treatment and outcomes after progression on chemoimmunotherapy in ES-SCLC (AURORA). Lung Cancer 2025;209:108786. PMID 41077000",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41077000/",
+   "location": "Abstract only.",
+   "access": "abstract read; full text access-limited or not used",
+   "retrieved_at": "2026-12-14",
+   "local_copy": "/Volumes/EXTERNAL_USB/Mac-offload-20261208/Documents/ChatGPT/Clinical/work/lung-handbook-20261213/author-sources/sclc-relapsed/pubmed-41077000.xml"
+  },
+  {
+   "id": "s42",
+   "citation_number": 42,
+   "title": "IDeate-Lung02 registry, NCT06203210",
+   "url": "https://clinicaltrials.gov/study/NCT06203210",
+   "location": "API v2 arms, interventions, primary outcome, status; last update 2026-08-06.",
+   "access": "registry record read (ClinicalTrials.gov API v2)",
+   "retrieved_at": "2026-12-14",
+   "local_copy": "/Volumes/EXTERNAL_USB/Mac-offload-20261208/Documents/ChatGPT/Clinical/work/lung-handbook-20261213/author-sources/sclc-relapsed/ctgov-NCT06203210.json"
+  },
+  {
+   "id": "s43",
+   "citation_number": 43,
+   "title": "YL201 versus topotecan phase III registry, NCT06612151",
+   "url": "https://clinicaltrials.gov/study/NCT06612151",
+   "location": "API v2 arms, eligibility, status; last update 2026-09-15.",
+   "access": "registry record read (ClinicalTrials.gov API v2)",
+   "retrieved_at": "2026-12-14",
+   "local_copy": "/Volumes/EXTERNAL_USB/Mac-offload-20261208/Documents/ChatGPT/Clinical/work/lung-handbook-20261213/author-sources/sclc-relapsed/ctgov-NCT06612151.json"
+  },
+  {
+   "id": "s44",
+   "citation_number": 44,
+   "title": "EVOKE-SCLC-04 registry, NCT06801834",
+   "url": "https://clinicaltrials.gov/study/NCT06801834",
+   "location": "API v2 arms, eligibility (prior tarlatamab), status; last update 2026-10-20.",
+   "access": "registry record read (ClinicalTrials.gov API v2)",
+   "retrieved_at": "2026-12-14",
+   "local_copy": "/Volumes/EXTERNAL_USB/Mac-offload-20261208/Documents/ChatGPT/Clinical/work/lung-handbook-20261213/author-sources/sclc-relapsed/ctgov-NCT06801834.json"
+  },
+  {
+   "id": "s45",
+   "citation_number": 45,
+   "title": "DeLLphi-315 registry, NCT07778316",
+   "url": "https://clinicaltrials.gov/study/NCT07778316",
+   "location": "API v2 arms, primary outcomes, status; last update 2026-12-01.",
+   "access": "registry record read (ClinicalTrials.gov API v2)",
+   "retrieved_at": "2026-12-14",
+   "local_copy": "/Volumes/EXTERNAL_USB/Mac-offload-20261208/Documents/ChatGPT/Clinical/work/lung-handbook-20261213/author-sources/sclc-relapsed/ctgov-NCT07778316.json"
+  },
+  {
+   "id": "s46",
+   "citation_number": 46,
+   "title": "ZG006 phase III registry, NCT07189455",
+   "url": "https://clinicaltrials.gov/study/NCT07189455",
+   "location": "API v2 arms, primary outcome, status; last update 2026-01-05.",
+   "access": "registry record read (ClinicalTrials.gov API v2)",
+   "retrieved_at": "2026-12-14",
+   "local_copy": "/Volumes/EXTERNAL_USB/Mac-offload-20261208/Documents/ChatGPT/Clinical/work/lung-handbook-20261213/author-sources/sclc-relapsed/ctgov-NCT07189455.json"
+  },
+  {
+   "id": "s47",
+   "citation_number": 47,
+   "title": "SHARP registry, NCT06457906",
+   "url": "https://clinicaltrials.gov/study/NCT06457906",
+   "location": "API v2 arms, primary outcomes, status; last update 2026-10-08.",
+   "access": "registry record read (ClinicalTrials.gov API v2)",
+   "retrieved_at": "2026-12-14",
+   "local_copy": "/Volumes/EXTERNAL_USB/Mac-offload-20261208/Documents/ChatGPT/Clinical/work/lung-handbook-20261213/author-sources/sclc-relapsed/ctgov-NCT06457906.json"
+  },
+  {
+   "id": "s48",
+   "citation_number": 48,
+   "title": "DeLLphi-304 registry, NCT05740566",
+   "url": "https://clinicaltrials.gov/study/NCT05740566",
+   "location": "API v2 status, enrollment (509), start and primary completion dates, posted protocol and SAP; last update 2026-11-24.",
+   "access": "registry record read (ClinicalTrials.gov API v2)",
+   "retrieved_at": "2026-12-14",
+   "local_copy": "/Volumes/EXTERNAL_USB/Mac-offload-20261208/Documents/ChatGPT/Clinical/work/lung-handbook-20261213/author-sources/sclc-relapsed/ctgov-NCT05740566.json"
+  }
+ ],
+ "claims": [
+  {
+   "id": "evidence-line-11",
+   "file": "evidence.md",
+   "section": "Disease-state definition",
+   "text": "This chapter covers SCLC with progression during or after first-line platinum-based chemotherapy, given with or without atezolizumab or durvalumab, including relapse after curative-intent treatment of limited-stage disease. First-line care, maintenance and the relapse handoff live in the [extensive-stage chapter](../extensive-stage/evidence.md); first-line content is not repeated here. [^1][^20]",
+   "source_line": 11,
+   "source_ids": [
+    "s1",
+    "s20"
+   ],
+   "location": "[1] Boxed warning; §1; §2.1–2.5 Tables 1, 3–7; §5.1–5.7; §6.1 Tables 13–14; §8.1–8.3; §14.1 Tables 18–19; §17. Full SPL.; [20] Title page; section 5.1 inclusion and 5.2 exclusion criteria, pages 58–62 (read as page images; text layer unreadable; part of the brain-metastasis criteria redacted).",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-13",
+   "file": "evidence.md",
+   "section": "Disease-state definition",
+   "text": "- Label boundary: tarlatamab is indicated for adults with extensive-stage SCLC (ES-SCLC) with progression on or after platinum-based chemotherapy. DeLLphi-304 also enrolled patients who recurred after treatment for limited-stage disease or after adjuvant platinum–etoposide, and required prior PD-(L)1 inhibitor exposure (or ineligibility) where that was first-line standard. [^1][^20]",
+   "source_line": 13,
+   "source_ids": [
+    "s1",
+    "s20"
+   ],
+   "location": "[1] Boxed warning; §1; §2.1–2.5 Tables 1, 3–7; §5.1–5.7; §6.1 Tables 13–14; §8.1–8.3; §14.1 Tables 18–19; §17. Full SPL.; [20] Title page; section 5.1 inclusion and 5.2 exclusion criteria, pages 58–62 (read as page images; text layer unreadable; part of the brain-metastasis criteria redacted).",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-14",
+   "file": "evidence.md",
+   "section": "Disease-state definition",
+   "text": "- Relapse states used in trials (sensitive, resistant, refractory) are defined by the chemotherapy-free interval (CFI; some trials abbreviate it CTFI), and each trial measured it differently; see Staging and risk classification. [^1][^4][^32][^37]",
+   "source_line": 14,
+   "source_ids": [
+    "s1",
+    "s4",
+    "s32",
+    "s37"
+   ],
+   "location": "[1] Boxed warning; §1; §2.1–2.5 Tables 1, 3–7; §5.1–5.7; §6.1 Tables 13–14; §8.1–8.3; §14.1 Tables 18–19; §17. Full SPL.; [4] §1.2; §2.1, 2.3, 2.5, 2.6; §5.1–5.4; §14.2 Tables 5–6 and single-arm trials. Full SPL.; [32] Abstract only; full text access-limited.; [37] Full text: staging work-up, prognostic factors, second-line therapy and beyond, immunotherapy, other systemic therapies, recommendations.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-15",
+   "file": "evidence.md",
+   "section": "Disease-state definition",
+   "text": "- Out of scope: SCLC transformed from EGFR-mutant NSCLC (excluded from DeLLphi-304; see the extensive-stage chapter), first-line and maintenance therapy, and limited-stage curative treatment. [^20]",
+   "source_line": 15,
+   "source_ids": [
+    "s20"
+   ],
+   "location": "[20] Title page; section 5.1 inclusion and 5.2 exclusion criteria, pages 58–62 (read as page images; text layer unreadable; part of the brain-metastasis criteria redacted).",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-19",
+   "file": "evidence.md",
+   "section": "Diagnosis",
+   "text": "- DeLLphi-304 required histologically or cytologically confirmed SCLC with demonstrated progression or relapse. Mixed histology with predominant SCLC was allowed; prior transformed NSCLC, including EGFR-mutant NSCLC transformed to SCLC, was excluded. [^20]",
+   "source_line": 19,
+   "source_ids": [
+    "s20"
+   ],
+   "location": "[20] Title page; section 5.1 inclusion and 5.2 exclusion criteria, pages 58–62 (read as page images; text layer unreadable; part of the brain-metastasis criteria redacted).",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-20",
+   "file": "evidence.md",
+   "section": "Diagnosis",
+   "text": "- Author suggestion, not trial- or label-derived, and not addressed by any retrieved source: rebiopsy when relapse is atypical (very late, solitary, or discordant with the original disease pattern) to exclude a second primary or histologic change before applying SCLC relapse data. The cited protocol supports only the related fact that DeLLphi-304 excluded transformed NSCLC. [^20]",
+   "source_line": 20,
+   "source_ids": [
+    "s20"
+   ],
+   "location": "[20] Title page; section 5.1 inclusion and 5.2 exclusion criteria, pages 58–62 (read as page images; text layer unreadable; part of the brain-metastasis criteria redacted).",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-21",
+   "file": "evidence.md",
+   "section": "Diagnosis",
+   "text": "- DLL3 or B7-H3 testing is not needed to diagnose relapse or to select tarlatamab; see Commercial tests. [^1][^20][^35]",
+   "source_line": 21,
+   "source_ids": [
+    "s1",
+    "s20",
+    "s35"
+   ],
+   "location": "[1] Boxed warning; §1; §2.1–2.5 Tables 1, 3–7; §5.1–5.7; §6.1 Tables 13–14; §8.1–8.3; §14.1 Tables 18–19; §17. Full SPL.; [20] Title page; section 5.1 inclusion and 5.2 exclusion criteria, pages 58–62 (read as page images; text layer unreadable; part of the brain-metastasis criteria redacted).; [35] Full text: Methods (eligibility, CTFI), Results, Tables 1–3 and 5 with footnotes, Discussion.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-25",
+   "file": "evidence.md",
+   "section": "Staging and risk classification",
+   "text": "Record the date of the last platinum dose, the date of the last immunotherapy dose and the date of radiologic progression separately. The CFI clock and the threshold differ by source: [^1][^2][^4][^32][^37]",
+   "source_line": 25,
+   "source_ids": [
+    "s1",
+    "s2",
+    "s4",
+    "s32",
+    "s37"
+   ],
+   "location": "[1] Boxed warning; §1; §2.1–2.5 Tables 1, 3–7; §5.1–5.7; §6.1 Tables 13–14; §8.1–8.3; §14.1 Tables 18–19; §17. Full SPL.; [2] Highlights recent major changes (accelerated monotherapy indication removed 09/2026); §1.1; §2.1–2.5; §5.1–5.4; §7.1; §8.3, 8.6. Full SPL.; [4] §1.2; §2.1, 2.3, 2.5, 2.6; §5.1–5.4; §14.2 Tables 5–6 and single-arm trials. Full SPL.; [32] Abstract only; full text access-limited.; [37] Full text: staging work-up, prognostic factors, second-line therapy and beyond, immunotherapy, other systemic therapies, recommendations.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-29",
+   "file": "evidence.md",
+   "section": "Staging and risk classification",
+   "text": "| ESMO 2021 | Sensitive: treatment-free interval of at least 3 months; resistant: under 3 months; refractory: no response or progression during chemotherapy | Predates maintenance immunotherapy and tarlatamab. [^37] |",
+   "source_line": 29,
+   "source_ids": [
+    "s37"
+   ],
+   "location": "[37] Full text: staging work-up, prognostic factors, second-line therapy and beyond, immunotherapy, other systemic therapies, recommendations.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-30",
+   "file": "evidence.md",
+   "section": "Staging and risk classification",
+   "text": "| DeLLphi-304 (label) | Stratified by CFI after first-line platinum: at least 180 days, 90 to under 180 days, under 90 days | 44% had CFI under 90 days and 56% at least 90 days. [^1] |",
+   "source_line": 30,
+   "source_ids": [
+    "s1"
+   ],
+   "location": "[1] Boxed warning; §1; §2.1–2.5 Tables 1, 3–7; §5.1–5.7; §6.1 Tables 13–14; §8.1–8.3; §14.1 Tables 18–19; §17. Full SPL.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-31",
+   "file": "evidence.md",
+   "section": "Staging and risk classification",
+   "text": "| DeLLphi-301 (label; FDA 2024 notice) | Platinum-resistant: progression under 90 days; the label times it from first-line platinum therapy, the FDA notice from the last platinum dose | Known for 69 of 99 patients. [^1][^14] |",
+   "source_line": 31,
+   "source_ids": [
+    "s1",
+    "s14"
+   ],
+   "location": "[1] Boxed warning; §1; §2.1–2.5 Tables 1, 3–7; §5.1–5.7; §6.1 Tables 13–14; §8.1–8.3; §14.1 Tables 18–19; §17. Full SPL.; [14] Efficacy paragraph (DeLLphi-301, platinum-resistance definition).",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-32",
+   "file": "evidence.md",
+   "section": "Staging and risk classification",
+   "text": "| IDeate-Lung01 | CTFI from completion of first-line therapy to radiologic progression, 90-day cutoff | Investigational agent. [^35] |",
+   "source_line": 32,
+   "source_ids": [
+    "s35"
+   ],
+   "location": "[35] Full text: Methods (eligibility, CTFI), Results, Tables 1–3 and 5 with footnotes, Discussion.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-33",
+   "file": "evidence.md",
+   "section": "Staging and risk classification",
+   "text": "| LAGOON | CTFI from the last first-line platinum dose to progression, at least 30 days required, independent of immunotherapy maintenance | Explicitly ignores maintenance. [^28] |",
+   "source_line": 33,
+   "source_ids": [
+    "s28"
+   ],
+   "location": "[28] API v2 eligibility, arms, enrollment (705), status (completed); last update 2026-12-03.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-34",
+   "file": "evidence.md",
+   "section": "Staging and risk classification",
+   "text": "| Oral topotecan label | Prior complete or partial response and at least 45 days from the end of first-line chemotherapy | Label indication wording. [^3] |",
+   "source_line": 34,
+   "source_ids": [
+    "s3"
+   ],
+   "location": "[3] Boxed warning; §1; §2.1–2.3; §5.1–5.4; §6.1 Table 1; §7.1; §8.3; §14.1 Table 3. Full SPL.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-35",
+   "file": "evidence.md",
+   "section": "Staging and risk classification",
+   "text": "| IV topotecan label | Platinum-sensitive disease progressing at least 60 days after initiation of first-line chemotherapy (section 1.2); the supporting trial enrolled responders progressing at least 60 days after completion (section 14.2) | Internal label discrepancy preserved; single-arm trials used 90 days. [^4] |",
+   "source_line": 35,
+   "source_ids": [
+    "s4"
+   ],
+   "location": "[4] §1.2; §2.1, 2.3, 2.5, 2.6; §5.1–5.4; §14.2 Tables 5–6 and single-arm trials. Full SPL.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-36",
+   "file": "evidence.md",
+   "section": "Staging and risk classification",
+   "text": "| Baize 2020 and Eckardt 2007 | Response to first-line therapy and relapse at least 90 days after completion | Pre-immunotherapy era. [^31][^32] |",
+   "source_line": 36,
+   "source_ids": [
+    "s31",
+    "s32"
+   ],
+   "location": "[31] Abstract only.; [32] Abstract only; full text access-limited.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-38",
+   "file": "evidence.md",
+   "section": "Staging and risk classification",
+   "text": "- ESMO lists impaired performance status, weight loss, older age, male sex, raised LDH and low sodium as poor prognostic factors; these are prognostic, not selection rules. [^37]",
+   "source_line": 38,
+   "source_ids": [
+    "s37"
+   ],
+   "location": "[37] Full text: staging work-up, prognostic factors, second-line therapy and beyond, immunotherapy, other systemic therapies, recommendations.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-39",
+   "file": "evidence.md",
+   "section": "Staging and risk classification",
+   "text": "- Record brain metastasis status and prior prophylactic cranial irradiation (PCI) or brain radiotherapy. DeLLphi-304 stratified on previous or current brain metastases (45% at baseline), and LAGOON required at least 2 weeks after PCI. [^1][^28]",
+   "source_line": 39,
+   "source_ids": [
+    "s1",
+    "s28"
+   ],
+   "location": "[1] Boxed warning; §1; §2.1–2.5 Tables 1, 3–7; §5.1–5.7; §6.1 Tables 13–14; §8.1–8.3; §14.1 Tables 18–19; §17. Full SPL.; [28] API v2 eligibility, arms, enrollment (705), status (completed); last update 2026-12-03.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-43",
+   "file": "evidence.md",
+   "section": "Workup",
+   "text": "- Restage chest, abdomen and pelvis CT and brain MRI; ESMO's SCLC staging work-up prefers MRI over the less sensitive brain CT. [^37]",
+   "source_line": 43,
+   "source_ids": [
+    "s37"
+   ],
+   "location": "[37] Full text: staging work-up, prognostic factors, second-line therapy and beyond, immunotherapy, other systemic therapies, recommendations.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-44",
+   "file": "evidence.md",
+   "section": "Workup",
+   "text": "- Before tarlatamab: CBC, liver enzymes and bilirubin (required before every dose through cycle 5 day 15), pregnancy test in females of reproductive potential, and whether the patient can follow the label recommendation to remain within 1 hour of an appropriate healthcare setting, accompanied by a caregiver, for 48 hours from the start of the cycle 1 day 1 and day 8 infusions. This is a recommendation, not a contraindication; the label lists no contraindications. [^1]",
+   "source_line": 44,
+   "source_ids": [
+    "s1"
+   ],
+   "location": "[1] Boxed warning; §1; §2.1–2.5 Tables 1, 3–7; §5.1–5.7; §6.1 Tables 13–14; §8.1–8.3; §14.1 Tables 18–19; §17. Full SPL.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-45",
+   "file": "evidence.md",
+   "section": "Workup",
+   "text": "- DeLLphi-304 also required ejection fraction of at least 50% by echocardiogram or MUGA, resting SpO2 above 90% on room air, eGFR above 30 mL/min/1.73 m², and no interstitial lung disease (ILD) or active non-infectious pneumonitis. These are trial eligibility criteria, not label requirements. [^20]",
+   "source_line": 45,
+   "source_ids": [
+    "s20"
+   ],
+   "location": "[20] Title page; section 5.1 inclusion and 5.2 exclusion criteria, pages 58–62 (read as page images; text layer unreadable; part of the brain-metastasis criteria redacted).",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-46",
+   "file": "evidence.md",
+   "section": "Workup",
+   "text": "- Before topotecan: creatinine clearance by Cockcroft-Gault (ideal body weight) for dosing, and baseline ANC of at least 1,500/mm³ and platelets of at least 100,000/mm³. [^3][^4]",
+   "source_line": 46,
+   "source_ids": [
+    "s3",
+    "s4"
+   ],
+   "location": "[3] Boxed warning; §1; §2.1–2.3; §5.1–5.4; §6.1 Table 1; §7.1; §8.3; §14.1 Table 3. Full SPL.; [4] §1.2; §2.1, 2.3, 2.5, 2.6; §5.1–5.4; §14.2 Tables 5–6 and single-arm trials. Full SPL.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-47",
+   "file": "evidence.md",
+   "section": "Workup",
+   "text": "- Review the first-line record for immune-related adverse events: DeLLphi-304 excluded severe or life-threatening immune-mediated events, immune-mediated CNS events and grade 2 or higher recurrent immune pneumonitis on prior checkpoint inhibitors. [^20]",
+   "source_line": 47,
+   "source_ids": [
+    "s20"
+   ],
+   "location": "[20] Title page; section 5.1 inclusion and 5.2 exclusion criteria, pages 58–62 (read as page images; text layer unreadable; part of the brain-metastasis criteria redacted).",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-53",
+   "file": "evidence.md",
+   "section": "Commercial tests",
+   "text": "| DLL3 (IHC) | Not required | Obrixtamig phase I enrolled DLL3-positive tumors only. | None. The tarlatamab indication has no DLL3 test, and the DeLLphi-304 inclusion criteria contain no DLL3 requirement (prior DLL3-directed therapy was excluded). [^1][^20][^36] | No companion diagnostic in the tarlatamab label. [^1] |",
+   "source_line": 53,
+   "source_ids": [
+    "s1",
+    "s20",
+    "s36"
+   ],
+   "location": "[1] Boxed warning; §1; §2.1–2.5 Tables 1, 3–7; §5.1–5.7; §6.1 Tables 13–14; §8.1–8.3; §14.1 Tables 18–19; §17. Full SPL.; [20] Title page; section 5.1 inclusion and 5.2 exclusion criteria, pages 58–62 (read as page images; text layer unreadable; part of the brain-metastasis criteria redacted).; [36] Abstract (PMC12440289 retrieved, values from abstract).",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-54",
+   "file": "evidence.md",
+   "section": "Commercial tests",
+   "text": "| B7-H3 | Not required | IDeate-Lung01 did not select by B7-H3 and found no clinically meaningful association between expression and response. | None outside trials. [^35] | Investigational agent only. [^35] |",
+   "source_line": 54,
+   "source_ids": [
+    "s35"
+   ],
+   "location": "[35] Full text: Methods (eligibility, CTFI), Results, Tables 1–3 and 5 with footnotes, Discussion.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-55",
+   "file": "evidence.md",
+   "section": "Commercial tests",
+   "text": "| SLFN11 (IHC) | None | In a randomized phase II trial, SLFN11-positive tumors had longer PFS and OS with temozolomide plus veliparib (exploratory). | None. [^34] | Exploratory biomarker; veliparib is not approved. [^34] |",
+   "source_line": 55,
+   "source_ids": [
+    "s34"
+   ],
+   "location": "[34] Full text: Methods (sensitive/refractory definitions), Results (ORR, SLFN11, MGMT).",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-56",
+   "file": "evidence.md",
+   "section": "Commercial tests",
+   "text": "| MGMT promoter methylation | None | Associated with temozolomide response in a 2012 phase II trial (38% versus 7%, P = 0.08), but not in the 2018 randomized trial (7 of 32 methylated; no association with response). | None. [^33][^34] | Small, conflicting tissue subsets. [^33][^34] |",
+   "source_line": 56,
+   "source_ids": [
+    "s33",
+    "s34"
+   ],
+   "location": "[33] Abstract only.; [34] Full text: Methods (sensitive/refractory definitions), Results (ORR, SLFN11, MGMT).",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-62",
+   "file": "evidence.md",
+   "section": "Treatment selection and sequencing",
+   "text": "| Progression during or after first-line platinum ± PD-L1 inhibitor, ECOG 0–1, able to follow the label monitoring recommendations | Tarlatamab | FDA traditional approval (DeLLphi-304, open-label randomized OS benefit versus topotecan, lurbinectedin or amrubicin). Comparator was not platinum rechallenge. [^1][^15][^18] |",
+   "source_line": 62,
+   "source_ids": [
+    "s1",
+    "s15",
+    "s18"
+   ],
+   "location": "[1] Boxed warning; §1; §2.1–2.5 Tables 1, 3–7; §5.1–5.7; §6.1 Tables 13–14; §8.1–8.3; §14.1 Tables 18–19; §17. Full SPL.; [15] Indication and DeLLphi-304 paragraphs.; [18] Abstract (Methods, Results); full text access-limited.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-63",
+   "file": "evidence.md",
+   "section": "Treatment selection and sequencing",
+   "text": "| CFI under 90 days, including progression during first-line therapy | Tarlatamab; trial or best supportive care if not a candidate | DeLLphi-304 exploratory OS subgroup, CFI under 90 days (n = 223): HR 0.60 (0.43–0.84). ESMO 2021 (pre-tarlatamab) recommends a trial or best supportive care for refractory disease [II, C]. [^1][^37] |",
+   "source_line": 63,
+   "source_ids": [
+    "s1",
+    "s37"
+   ],
+   "location": "[1] Boxed warning; §1; §2.1–2.5 Tables 1, 3–7; §5.1–5.7; §6.1 Tables 13–14; §8.1–8.3; §14.1 Tables 18–19; §17. Full SPL.; [37] Full text: staging work-up, prognostic factors, second-line therapy and beyond, immunotherapy, other systemic therapies, recommendations.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-64",
+   "file": "evidence.md",
+   "section": "Treatment selection and sequencing",
+   "text": "| CFI at least 90 days (sensitive relapse) | Discuss tarlatamab versus carboplatin–etoposide rechallenge | DeLLphi-304 exploratory OS subgroup, CFI at least 90 days (n = 286): HR 0.65 (0.45–0.93), versus non-platinum chemotherapy. Rechallenge improved central PFS versus oral topotecan in responders to first-line platinum–etoposide relapsing at least 90 days after completion (Baize, pre-immunotherapy); the Baize OS result was not retrieved, and ESMO 2021 summarizes the trial as showing comparable outcomes. No randomized comparison of tarlatamab with platinum rechallenge; author suggestion is to weigh CFI length, first-line tolerance and monitoring access. [^1][^32][^37] |",
+   "source_line": 64,
+   "source_ids": [
+    "s1",
+    "s32",
+    "s37"
+   ],
+   "location": "[1] Boxed warning; §1; §2.1–2.5 Tables 1, 3–7; §5.1–5.7; §6.1 Tables 13–14; §8.1–8.3; §14.1 Tables 18–19; §17. Full SPL.; [32] Abstract only; full text access-limited.; [37] Full text: staging work-up, prognostic factors, second-line therapy and beyond, immunotherapy, other systemic therapies, recommendations.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-65",
+   "file": "evidence.md",
+   "section": "Treatment selection and sequencing",
+   "text": "| Not a tarlatamab candidate: outside trial eligibility (ECOG 2, ILD, prior severe immune-mediated toxicity) or unable to follow the label's 48-hour proximity-with-caregiver recommendation | Topotecan (oral or IV), platinum rechallenge if sensitive, or a trial; lurbinectedin monotherapy only as an off-label option | Topotecan is labeled. The tarlatamab label lists no contraindications; ECOG 0–1, no ILD and no severe prior immune toxicity were trial eligibility criteria, and the 48-hour proximity advice is a label recommendation. Lurbinectedin monotherapy lost its FDA indication on 30 September 2026 and did not improve OS versus topotecan or irinotecan in LAGOON, with shorter IRC PFS (3.4 versus 4.2 months, HR 1.411, 1.123–1.771). [^3][^4][^10][^20][^27] |",
+   "source_line": 65,
+   "source_ids": [
+    "s3",
+    "s4",
+    "s10",
+    "s20",
+    "s27"
+   ],
+   "location": "[3] Boxed warning; §1; §2.1–2.3; §5.1–5.4; §6.1 Table 1; §7.1; §8.3; §14.1 Table 3. Full SPL.; [4] §1.2; §2.1, 2.3, 2.5, 2.6; §5.1–5.4; §14.2 Tables 5–6 and single-arm trials. Full SPL.; [10] Zepzelca row (approved 6/15/2020, withdrawn 9/30/2026); Keytruda SCLC row (withdrawn 3/30/2021); Opdivo SCLC row (withdrawn 12/29/2020). Content current 10/05/2026.; [20] Title page; section 5.1 inclusion and 5.2 exclusion criteria, pages 58–62 (read as page images; text layer unreadable; part of the brain-metastasis criteria redacted).; [27] Abstract only.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-66",
+   "file": "evidence.md",
+   "section": "Treatment selection and sequencing",
+   "text": "| Symptomatic brain metastases or leptomeningeal disease | CNS-directed treatment first | Symptomatic CNS metastases and leptomeningeal disease were excluded from DeLLphi-301 and DeLLphi-304. [^1][^17][^20] |",
+   "source_line": 66,
+   "source_ids": [
+    "s1",
+    "s17",
+    "s20"
+   ],
+   "location": "[1] Boxed warning; §1; §2.1–2.5 Tables 1, 3–7; §5.1–5.7; §6.1 Tables 13–14; §8.1–8.3; §14.1 Tables 18–19; §17. Full SPL.; [17] API v2 eligibility, arms, enrollment (222), status; last update 2026-07-22.; [20] Title page; section 5.1 inclusion and 5.2 exclusion criteria, pages 58–62 (read as page images; text layer unreadable; part of the brain-metastasis criteria redacted).",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-67",
+   "file": "evidence.md",
+   "section": "Treatment selection and sequencing",
+   "text": "| Untreated asymptomatic brain metastases | Tarlatamab is a studied option; individualize local therapy | Allowed in DeLLphi-304 (protocol dated 19 July 2024) but excluded from DeLLphi-301. Intracranial data are from small or retrospective series. [^17][^20][^22][^39] |",
+   "source_line": 67,
+   "source_ids": [
+    "s17",
+    "s20",
+    "s22",
+    "s39"
+   ],
+   "location": "[17] API v2 eligibility, arms, enrollment (222), status; last update 2026-07-22.; [20] Title page; section 5.1 inclusion and 5.2 exclusion criteria, pages 58–62 (read as page images; text layer unreadable; part of the brain-metastasis criteria redacted).; [22] Abstract (PMC11458107 available, not used for additional values).; [39] Abstract (PMC13854417 retrieved, values from abstract).",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-68",
+   "file": "evidence.md",
+   "section": "Treatment selection and sequencing",
+   "text": "| Isolated CNS progression on tarlatamab with systemic control | Local therapy; continuing tarlatamab is an individualized option | Retrospective only: 9 patients continued tarlatamab with SRS or WBRT for a median 4.3 additional months. No prospective data. [^39] |",
+   "source_line": 68,
+   "source_ids": [
+    "s39"
+   ],
+   "location": "[39] Abstract (PMC13854417 retrieved, values from abstract).",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-69",
+   "file": "evidence.md",
+   "section": "Treatment selection and sequencing",
+   "text": "| Progression on tarlatamab | Screen for a trial before giving topotecan or platinum rechallenge, because either can make the patient ineligible; otherwise topotecan, platinum rechallenge if platinum-sensitive, or a trial | EVOKE-SCLC-04 (registry) allows prior tarlatamab but excludes patients who received platinum rechallenge, any prior topoisomerase I inhibitor (including topotecan and irinotecan), lurbinectedin after platinum progression, or a CTFI under 30 days. IDeate-Lung02 (registry) requires only one prior platinum-based line with a CTFI of at least 30 days and excludes prior topoisomerase I inhibitors and its comparators (topotecan, amrubicin, lurbinectedin); its registry text does not state whether prior tarlatamab is allowed. No prospective post-tarlatamab chemotherapy data were retrieved. In DeLLphi-304 extended follow-up, 53.2% of the tarlatamab arm received a later therapy and none received another DLL3-directed agent. IDeate-Lung01 ORR after prior DLL3 T-cell engagers: 8 of 11 (72.7%; 39.0–94.0), investigational. [^19][^35][^42][^44] |",
+   "source_line": 69,
+   "source_ids": [
+    "s19",
+    "s35",
+    "s42",
+    "s44"
+   ],
+   "location": "[19] Full text (accepted manuscript): Patients and methods, Results (efficacy, subsequent therapy, safety), Table 1 with footnotes. Supplementary tables not retrieved.; [35] Full text: Methods (eligibility, CTFI), Results, Tables 1–3 and 5 with footnotes, Discussion.; [42] API v2 arms, interventions, primary outcome, status; last update 2026-08-06.; [44] API v2 arms, eligibility (prior tarlatamab), status; last update 2026-10-20.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-70",
+   "file": "evidence.md",
+   "section": "Treatment selection and sequencing",
+   "text": "| Tarlatamab permanently discontinued for toxicity (full label list, Tables 5–7, in On-treatment monitoring) | Do not rechallenge; move to chemotherapy or a trial | Label permanent-discontinuation rules. No retrieved data on rechallenge after permanent discontinuation. Withheld doses restart per the label's step-up rules (see Approved drugs). [^1] |",
+   "source_line": 70,
+   "source_ids": [
+    "s1"
+   ],
+   "location": "[1] Boxed warning; §1; §2.1–2.5 Tables 1, 3–7; §5.1–5.7; §6.1 Tables 13–14; §8.1–8.3; §14.1 Tables 18–19; §17. Full SPL.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-71",
+   "file": "evidence.md",
+   "section": "Treatment selection and sequencing",
+   "text": "| Prior anti-PD-(L)1 therapy | Do not re-treat with checkpoint inhibitor monotherapy outside a trial | Nivolumab and pembrolizumab SCLC accelerated approvals were withdrawn in 2020 and 2021; ESMO notes no data on immunotherapy rechallenge. [^10][^37] |",
+   "source_line": 71,
+   "source_ids": [
+    "s10",
+    "s37"
+   ],
+   "location": "[10] Zepzelca row (approved 6/15/2020, withdrawn 9/30/2026); Keytruda SCLC row (withdrawn 3/30/2021); Opdivo SCLC row (withdrawn 12/29/2020). Content current 10/05/2026.; [37] Full text: staging work-up, prognostic factors, second-line therapy and beyond, immunotherapy, other systemic therapies, recommendations.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-72",
+   "file": "evidence.md",
+   "section": "Treatment selection and sequencing",
+   "text": "| Third line and beyond after topotecan or rechallenge | Tarlatamab if not yet given; otherwise trial or supportive care | DeLLphi-301 (single-arm, 2 or more prior lines) ORR 40%. Labeled indication does not limit line. [^1][^16] |",
+   "source_line": 72,
+   "source_ids": [
+    "s1",
+    "s16"
+   ],
+   "location": "[1] Boxed warning; §1; §2.1–2.5 Tables 1, 3–7; §5.1–5.7; §6.1 Tables 13–14; §8.1–8.3; §14.1 Tables 18–19; §17. Full SPL.; [16] Abstract (Methods, Results); full text access-limited.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-78",
+   "file": "evidence.md",
+   "section": "Approved drugs and regimens",
+   "text": "| Tarlatamab (Imdelltra) | 1 mg IV over 1 hour cycle 1 day 1, then 10 mg day 8 and day 15, then 10 mg every 2 weeks. Dexamethasone 8 mg IV within 1 hour before and 1 L normal saline over 2–4 hours after the cycle 1 day 1 and day 8 infusions. Ensure hydration. | Boxed warning: cytokine release syndrome (CRS) and neurologic toxicity including immune effector cell-associated neurotoxicity syndrome (ICANS). Traditional approval 19 November 2025 (accelerated 16 May 2024): adults with ES-SCLC with progression on or after platinum-based chemotherapy. Until progression or unacceptable toxicity. No dose reduction. Restart after delay: if more than 14 days after the 1 mg dose, more than 21 days after the day 8 dose, or more than 28 days after a later dose, repeat the 1 mg step-up and give 10 mg 1 week later. Contraception and no breastfeeding for 2 months after the last dose. [^1][^12][^14][^15] |",
+   "source_line": 78,
+   "source_ids": [
+    "s1",
+    "s12",
+    "s14",
+    "s15"
+   ],
+   "location": "[1] Boxed warning; §1; §2.1–2.5 Tables 1, 3–7; §5.1–5.7; §6.1 Tables 13–14; §8.1–8.3; §14.1 Tables 18–19; §17. Full SPL.; [12] Imdelltra row (accelerated 5/16/2024, verified 11/19/2025). Content current 12/11/2026.; [14] Efficacy paragraph (DeLLphi-301, platinum-resistance definition).; [15] Indication and DeLLphi-304 paragraphs.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-79",
+   "file": "evidence.md",
+   "section": "Approved drugs and regimens",
+   "text": "| Topotecan capsules (Hycamtin) | 2.3 mg/m²/day orally days 1–5 every 21 days, rounded to 0.25 mg; swallow whole; no extra dose after vomiting | Boxed warning: myelosuppression. Labeled for relapsed SCLC after a prior complete or partial response and at least 45 days from the end of first-line chemotherapy. CrCl 30–49 mL/min: 1.5 mg/m²/day; under 30: 0.6 mg/m²/day. Avoid P-gp and BCRP inhibitors. Contraception 6 months (females) and 3 months (males). [^3] |",
+   "source_line": 79,
+   "source_ids": [
+    "s3"
+   ],
+   "location": "[3] Boxed warning; §1; §2.1–2.3; §5.1–5.4; §6.1 Table 1; §7.1; §8.3; §14.1 Table 3. Full SPL.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-80",
+   "file": "evidence.md",
+   "section": "Approved drugs and regimens",
+   "text": "| Topotecan for injection (Hycamtin and generics) | 1.5 mg/m² IV over 30 minutes days 1–5 every 21 days; single dose not above 4 mg | Boxed warning: myelosuppression. Labeled as a single agent for platinum-sensitive SCLC progressing at least 60 days after initiation of first-line chemotherapy. CrCl 20–39 mL/min: 0.75 mg/m²/day. No SCLC duration cap stated. [^4][^5] |",
+   "source_line": 80,
+   "source_ids": [
+    "s4",
+    "s5"
+   ],
+   "location": "[4] §1.2; §2.1, 2.3, 2.5, 2.6; §5.1–5.4; §14.2 Tables 5–6 and single-arm trials. Full SPL.; [5] §1.2 indication wording identical to Hycamtin. Full SPL.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-81",
+   "file": "evidence.md",
+   "section": "Approved drugs and regimens",
+   "text": "| Trilaciclib (Cosela) before topotecan | 240 mg/m² IV over 30 minutes, completed within 4 hours before topotecan on each topotecan day; doses no more than 28 hours apart | Labeled to decrease chemotherapy-induced myelosuppression with topotecan-containing regimens for ES-SCLC. If a trilaciclib dose is missed, skip that day's chemotherapy. 170 mg/m² for moderate or severe hepatic impairment (Child-Pugh B or C). If trilaciclib is discontinued, wait 96 hours from the last dose before giving chemotherapy alone. [^6] |",
+   "source_line": 81,
+   "source_ids": [
+    "s6"
+   ],
+   "location": "[6] §1; §2.1–2.2; §14 Study 3 (G1T28-03, topotecan). Full SPL.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-82",
+   "file": "evidence.md",
+   "section": "Approved drugs and regimens",
+   "text": "| Carboplatin + etoposide rechallenge | Carboplatin AUC 5 day 1 + etoposide 100 mg/m² days 1–3, every 21 days for 6 cycles (Baize) | Guideline-supported off-label (ESMO II, B for platinum-sensitive relapse). The etoposide label covers first-line SCLC only. [^7][^32][^37] |",
+   "source_line": 82,
+   "source_ids": [
+    "s7",
+    "s32",
+    "s37"
+   ],
+   "location": "[7] Indications (SCLC, first line, in combination). Full SPL.; [32] Abstract only; full text access-limited.; [37] Full text: staging work-up, prognostic factors, second-line therapy and beyond, immunotherapy, other systemic therapies, recommendations.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-83",
+   "file": "evidence.md",
+   "section": "Approved drugs and regimens",
+   "text": "| Lurbinectedin monotherapy | 3.2 mg/m² IV over 60 minutes every 21 days (basket trial) | Off-label. The accelerated monotherapy indication was withdrawn on 30 September 2026; Zepzelca is now labeled only for maintenance with atezolizumab after atezolizumab–carboplatin–etoposide. The label's dose reductions (2.6 then 2.0 mg/m²), G-CSF, antiemetic premedication, CYP3A and hepatic rules still describe the drug. [^2][^10][^23] |",
+   "source_line": 83,
+   "source_ids": [
+    "s2",
+    "s10",
+    "s23"
+   ],
+   "location": "[2] Highlights recent major changes (accelerated monotherapy indication removed 09/2026); §1.1; §2.1–2.5; §5.1–5.4; §7.1; §8.3, 8.6. Full SPL.; [10] Zepzelca row (approved 6/15/2020, withdrawn 9/30/2026); Keytruda SCLC row (withdrawn 3/30/2021); Opdivo SCLC row (withdrawn 12/29/2020). Content current 10/05/2026.; [23] Abstract only; full text access-limited.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-84",
+   "file": "evidence.md",
+   "section": "Approved drugs and regimens",
+   "text": "| Temozolomide | 75 mg/m²/day days 1–21 every 28 days (Pietanza 2012) | Off-label; current label covers glioblastoma and anaplastic astrocytoma only. Phase II evidence, including brain lesions. [^9][^33] |",
+   "source_line": 84,
+   "source_ids": [
+    "s9",
+    "s33"
+   ],
+   "location": "[9] §1 (glioblastoma and anaplastic astrocytoma only). Full SPL.; [33] Abstract only.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-85",
+   "file": "evidence.md",
+   "section": "Approved drugs and regimens",
+   "text": "| CAV | Cyclophosphamide 1,000 mg/m², doxorubicin 45 mg/m², vincristine 2 mg day 1 every 21 days | Regimen not FDA-labeled for SCLC; the doxorubicin label lists metastatic bronchogenic carcinoma. ESMO lists CAV as an alternative [II, B]. No significant difference from IV topotecan in the randomized trial (lack of superiority, not proven equivalence). [^4][^8][^30][^37] |",
+   "source_line": 85,
+   "source_ids": [
+    "s4",
+    "s8",
+    "s30",
+    "s37"
+   ],
+   "location": "[4] §1.2; §2.1, 2.3, 2.5, 2.6; §5.1–5.4; §14.2 Tables 5–6 and single-arm trials. Full SPL.; [8] §1.2 (metastatic bronchogenic carcinoma). Full SPL.; [30] Abstract only.; [37] Full text: staging work-up, prognostic factors, second-line therapy and beyond, immunotherapy, other systemic therapies, recommendations.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-86",
+   "file": "evidence.md",
+   "section": "Approved drugs and regimens",
+   "text": "| Ifinatamab deruxtecan, obrixtamig, sacituzumab govitecan, YL201, ZG006 | Trial dosing | Investigational for SCLC; no FDA approval found in the notification list through 10 December 2026. [^13][^35][^36][^42][^43][^44][^46] |",
+   "source_line": 86,
+   "source_ids": [
+    "s13",
+    "s35",
+    "s36",
+    "s42",
+    "s43",
+    "s44",
+    "s46"
+   ],
+   "location": "[13] Full list searched; SCLC entries: tarlatamab accelerated (5/16/2024) and traditional (11/19/2025), lurbinectedin with atezolizumab (10/2/2025), durvalumab limited stage (12/4/2024); no 2026 SCLC approval. Content current 12/10/2026.; [35] Full text: Methods (eligibility, CTFI), Results, Tables 1–3 and 5 with footnotes, Discussion.; [36] Abstract (PMC12440289 retrieved, values from abstract).; [42] API v2 arms, interventions, primary outcome, status; last update 2026-08-06.; [43] API v2 arms, eligibility, status; last update 2026-09-15.; [44] API v2 arms, eligibility (prior tarlatamab), status; last update 2026-10-20.; [46] API v2 arms, primary outcome, status; last update 2026-01-05.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-88",
+   "file": "evidence.md",
+   "section": "Approved drugs and regimens",
+   "text": "FDA status as of 14 December 2026: no relapsed-SCLC indication appears on the ongoing accelerated approvals list (content current 11 December 2026). Tarlatamab is on the verified-clinical-benefit list (conversion 19 November 2025). Lurbinectedin monotherapy (withdrawn 30 September 2026), pembrolizumab (30 March 2021) and nivolumab (29 December 2020) appear on the withdrawn list. The withdrawal reason for lurbinectedin is not stated on the FDA page. [^10][^11][^12]",
+   "source_line": 88,
+   "source_ids": [
+    "s10",
+    "s11",
+    "s12"
+   ],
+   "location": "[10] Zepzelca row (approved 6/15/2020, withdrawn 9/30/2026); Keytruda SCLC row (withdrawn 3/30/2021); Opdivo SCLC row (withdrawn 12/29/2020). Content current 10/05/2026.; [11] Full table searched; no SCLC row. Content current 12/11/2026.; [12] Imdelltra row (accelerated 5/16/2024, verified 11/19/2025). Content current 12/11/2026.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-92",
+   "file": "evidence.md",
+   "section": "Counseling, toxicity, and monitoring",
+   "text": "- Tarlatamab, DeLLphi-304: median OS 13.6 versus 8.3 months with chemotherapy (HR 0.60, 0.47–0.77; interim analysis, cutoff 29 January 2025). With about 23 months of follow-up, 2-year OS 30.3% versus 14.9% (HR 0.62, 0.51–0.76). Grade 3 or higher adverse events 54% versus 80% and discontinuation for adverse events 5% versus 12% at the primary analysis; with extended follow-up, grade 3 or higher treatment-emergent adverse events 59.9% versus 80.7%. Open-label. [^1][^18][^19]",
+   "source_line": 92,
+   "source_ids": [
+    "s1",
+    "s18",
+    "s19"
+   ],
+   "location": "[1] Boxed warning; §1; §2.1–2.5 Tables 1, 3–7; §5.1–5.7; §6.1 Tables 13–14; §8.1–8.3; §14.1 Tables 18–19; §17. Full SPL.; [18] Abstract (Methods, Results); full text access-limited.; [19] Full text (accepted manuscript): Patients and methods, Results (efficacy, subsequent therapy, safety), Table 1 with footnotes. Supplementary tables not retrieved.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-93",
+   "file": "evidence.md",
+   "section": "Counseling, toxicity, and monitoring",
+   "text": "- Tarlatamab improved dyspnea at week 18 (label) and more patients reported improved dyspnea at 19 weeks (22% versus 7% with chemotherapy; open-label PRO analysis). [^1][^21]",
+   "source_line": 93,
+   "source_ids": [
+    "s1",
+    "s21"
+   ],
+   "location": "[1] Boxed warning; §1; §2.1–2.5 Tables 1, 3–7; §5.1–5.7; §6.1 Tables 13–14; §8.1–8.3; §14.1 Tables 18–19; §17. Full SPL.; [21] Abstract only.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-94",
+   "file": "evidence.md",
+   "section": "Counseling, toxicity, and monitoring",
+   "text": "- Topotecan: oral topotecan plus supportive care improved median OS versus supportive care alone (6.0 versus 3.2 months, HR 0.64, 0.45–0.90) in patients not considered candidates for IV chemotherapy. IV topotecan did not differ significantly from CAV (OS HR 1.04, 0.78–1.39). [^3][^4]",
+   "source_line": 94,
+   "source_ids": [
+    "s3",
+    "s4"
+   ],
+   "location": "[3] Boxed warning; §1; §2.1–2.3; §5.1–5.4; §6.1 Table 1; §7.1; §8.3; §14.1 Table 3. Full SPL.; [4] §1.2; §2.1, 2.3, 2.5, 2.6; §5.1–5.4; §14.2 Tables 5–6 and single-arm trials. Full SPL.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-95",
+   "file": "evidence.md",
+   "section": "Counseling, toxicity, and monitoring",
+   "text": "- Platinum rechallenge, sensitive relapse (responders to first-line platinum–etoposide relapsing at least 90 days after completion): median central PFS 4.7 versus 2.7 months with oral topotecan (HR 0.57, 90% CI 0.41–0.73). OS is not reported in the retrieved abstract, the full text was not accessible, and no open secondary source quoting the OS values was found; ESMO 2021 describes the trial as showing comparable outcomes with topotecan or rechallenge. [^32][^37]",
+   "source_line": 95,
+   "source_ids": [
+    "s32",
+    "s37"
+   ],
+   "location": "[32] Abstract only; full text access-limited.; [37] Full text: staging work-up, prognostic factors, second-line therapy and beyond, immunotherapy, other systemic therapies, recommendations.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-96",
+   "file": "evidence.md",
+   "section": "Counseling, toxicity, and monitoring",
+   "text": "- Real-world tarlatamab (retrospective, 265 patients, median 2 prior lines, 87.2% ECOG 0–1): after cycle 1 day 1, CRS 40.8% (grade 3–4 3.8%) and ICANS 21.5% (grade 3–4 6.0%), which the authors describe as higher than in trials for grade 3 or higher CRS and for ICANS; median real-world PFS 2.3 months and OS 8.0 months. Prophylactic tocilizumab (19 patients) was associated with less CRS, but this is observational and not label guidance. [^40]",
+   "source_line": 96,
+   "source_ids": [
+    "s40"
+   ],
+   "location": "[40] Abstract only.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-97",
+   "file": "evidence.md",
+   "section": "Counseling, toxicity, and monitoring",
+   "text": "- Lurbinectedin monotherapy (single-arm basket): ORR 35.2% in 105 patients; in LAGOON it did not improve OS versus topotecan or irinotecan (8.7 versus 10.7 months, HR 1.190, 0.959–1.476) and PFS was shorter. [^23][^27]",
+   "source_line": 97,
+   "source_ids": [
+    "s23",
+    "s27"
+   ],
+   "location": "[23] Abstract only; full text access-limited.; [27] Abstract only.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-101",
+   "file": "evidence.md",
+   "section": "Counseling, toxicity, and monitoring",
+   "text": "| Tarlatamab (DeLLphi-304 label, 252 versus 244 chemotherapy) | CRS 56% (grade 3–4 1.2%) versus 1.2% (grade 3–4 0%); fatigue 39% versus 43%; decreased appetite 37% versus 23%; dysgeusia 28% versus 2.5%; pyrexia 29% versus 11%. Grade 3–4 laboratory: neutrophils decreased 10% versus 36%, platelets 0.4% versus 20%, hemoglobin 4.5% versus 29%, sodium decreased 8% versus 7%. | Tarlatamab arm only (the label gives no chemotherapy-arm rates): serious adverse reactions 52%; fatal adverse reactions 8% (one ICANS); permanent discontinuation 6%. [^1] |",
+   "source_line": 101,
+   "source_ids": [
+    "s1"
+   ],
+   "location": "[1] Boxed warning; §1; §2.1–2.5 Tables 1, 3–7; §5.1–5.7; §6.1 Tables 13–14; §8.1–8.3; §14.1 Tables 18–19; §17. Full SPL.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-102",
+   "file": "evidence.md",
+   "section": "Counseling, toxicity, and monitoring",
+   "text": "| Tarlatamab pooled (label, 473) | Neurologic toxicity 65% (grade 3 or higher 7%); ICANS-type events 10% (ICANS term 4.7%), median onset 16 days from first dose, range 1–862; infections 43% (grade 3–4 14%). | Recurrent CRS 24%. [^1] |",
+   "source_line": 102,
+   "source_ids": [
+    "s1"
+   ],
+   "location": "[1] Boxed warning; §1; §2.1–2.5 Tables 1, 3–7; §5.1–5.7; §6.1 Tables 13–14; §8.1–8.3; §14.1 Tables 18–19; §17. Full SPL.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-103",
+   "file": "evidence.md",
+   "section": "Counseling, toxicity, and monitoring",
+   "text": "| Oral topotecan (label, Study 478, 70) | Grade 3/4 neutropenia 28%/33%, thrombocytopenia 30%/7%, anemia 15%/10%; diarrhea 14% (grade 3 4%, grade 4 1%). | Toxic deaths 6% in the topotecan arm (O'Brien). [^3][^29] |",
+   "source_line": 103,
+   "source_ids": [
+    "s3",
+    "s29"
+   ],
+   "location": "[3] Boxed warning; §1; §2.1–2.3; §5.1–5.4; §6.1 Table 1; §7.1; §8.3; §14.1 Table 3. Full SPL.; [29] Abstract only.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-104",
+   "file": "evidence.md",
+   "section": "Counseling, toxicity, and monitoring",
+   "text": "| Carboplatin–etoposide versus oral topotecan (Baize, 81 versus 81) | Grade 3–4 thrombocytopenia 31% versus 36%, neutropenia 14% versus 22%, anemia 25% versus 21%, febrile neutropenia 6% versus 11%. | Treatment-related deaths 0 versus 2. [^32] |",
+   "source_line": 104,
+   "source_ids": [
+    "s32"
+   ],
+   "location": "[32] Abstract only; full text access-limited.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-105",
+   "file": "evidence.md",
+   "section": "Counseling, toxicity, and monitoring",
+   "text": "| Lurbinectedin monotherapy (basket, 105; LAGOON) | Grade 3–4 neutropenia 46%, leukopenia 29%, anemia 9%, thrombocytopenia 7% (basket). LAGOON grade 3 or higher treatment-related adverse events 35.0% versus 64.4% with topotecan or irinotecan. | Serious treatment-related adverse events 10%; no treatment-related deaths (basket). [^23][^27] |",
+   "source_line": 105,
+   "source_ids": [
+    "s23",
+    "s27"
+   ],
+   "location": "[23] Abstract only; full text access-limited.; [27] Abstract only.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-106",
+   "file": "evidence.md",
+   "section": "Counseling, toxicity, and monitoring",
+   "text": "| Temozolomide (Pietanza 2012, 64) | Grade 3 or higher thrombocytopenia and neutropenia in 9 patients (14%). | Not reported in the retrieved abstract. [^33] |",
+   "source_line": 106,
+   "source_ids": [
+    "s33"
+   ],
+   "location": "[33] Abstract only.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-112",
+   "file": "evidence.md",
+   "section": "On-treatment monitoring",
+   "text": "| Tarlatamab | Cycle 1 days 1 and 8: monitor 6–8 hours from the start of infusion; vital-sign assessment on days 2 and 9; the label recommends remaining within 1 hour of an appropriate healthcare setting, with a caregiver, for 48 hours from the start of each of those infusions. Day 15 and cycle 2: observe 6–8 hours. Cycles 3–4: 3–4 hours. Cycle 5 onward: 2 hours. Extended day-15 monitoring only after prior grade 2 or higher CRS, ICANS or neurologic toxicity. CBC, liver enzymes and bilirubin before every dose through cycle 5 day 15, then day 1 of each cycle. | See the tarlatamab withhold and stop table below. No driving until neurologic symptoms resolve. [^1] |",
+   "source_line": 112,
+   "source_ids": [
+    "s1"
+   ],
+   "location": "[1] Boxed warning; §1; §2.1–2.5 Tables 1, 3–7; §5.1–5.7; §6.1 Tables 13–14; §8.1–8.3; §14.1 Tables 18–19; §17. Full SPL.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-113",
+   "file": "evidence.md",
+   "section": "On-treatment monitoring",
+   "text": "| Topotecan (oral or IV) | CBC frequently; first cycle only with ANC at least 1,500/mm³ and platelets at least 100,000/mm³; next cycle when ANC above 1,000/mm³, platelets above 100,000/mm³ and hemoglobin at least 9 g/dL. Watch for diarrhea (oral), pulmonary symptoms (ILD) and fever with abdominal pain (typhlitis). | Oral: reduce by 0.4 mg/m²/day for ANC under 500/mm³ with fever or infection or lasting 7 days or longer, ANC 500–1,000/mm³ beyond day 21, platelets under 25,000/mm³, or grade 3–4 diarrhea after recovery. IV: reduce to 1.25 mg/m²/day for ANC under 500/mm³ (or give G-CSF from 24 hours after the last dose) or platelets under 25,000/mm³. Stop permanently for confirmed ILD. [^3][^4] |",
+   "source_line": 113,
+   "source_ids": [
+    "s3",
+    "s4"
+   ],
+   "location": "[3] Boxed warning; §1; §2.1–2.3; §5.1–5.4; §6.1 Table 1; §7.1; §8.3; §14.1 Table 3. Full SPL.; [4] §1.2; §2.1, 2.3, 2.5, 2.6; §5.1–5.4; §14.2 Tables 5–6 and single-arm trials. Full SPL.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-114",
+   "file": "evidence.md",
+   "section": "On-treatment monitoring",
+   "text": "| Trilaciclib with topotecan | Injection-site reactions including phlebitis, acute hypersensitivity, and symptoms of ILD/pneumonitis. | Injection-site reaction grade 1–2: interrupt or slow, rotate site for grade 2 if needed; grade 3–4: stop infusion and discontinue permanently. Acute hypersensitivity grade 2: stop infusion and hold until grade 1 or lower, then consider resuming; discontinue if grade 2 recurs; grade 3–4: discontinue permanently. ILD/pneumonitis grade 2: hold until grade 1 or lower, then consider resuming; discontinue if grade 2 recurs; grade 3–4: discontinue permanently. Other grade 3: hold, discontinue if it recurs; grade 4: discontinue. [^6] |",
+   "source_line": 114,
+   "source_ids": [
+    "s6"
+   ],
+   "location": "[6] §1; §2.1–2.2; §14 Study 3 (G1T28-03, topotecan). Full SPL.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-115",
+   "file": "evidence.md",
+   "section": "On-treatment monitoring",
+   "text": "| Carboplatin–etoposide | CBC before each cycle; creatinine for Calvert dosing. | Per the trial protocol and component labels; the Baize abstract does not give modification rules. [^7][^32] |",
+   "source_line": 115,
+   "source_ids": [
+    "s7",
+    "s32"
+   ],
+   "location": "[7] Indications (SCLC, first line, in combination). Full SPL.; [32] Abstract only; full text access-limited.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-116",
+   "file": "evidence.md",
+   "section": "On-treatment monitoring",
+   "text": "| Lurbinectedin (off-label) | CBC before each dose; liver tests and CPK at baseline and periodically; central line recommended; G-CSF. | Grade 4 neutropenia or febrile neutropenia: hold to ANC at least 1,500/mm³ and reduce. Grade 3 or higher rhabdomyolysis: stop. Interruption over 2 weeks or intolerance after the second reduction: stop. [^2] |",
+   "source_line": 116,
+   "source_ids": [
+    "s2"
+   ],
+   "location": "[2] Highlights recent major changes (accelerated monotherapy indication removed 09/2026); §1.1; §2.1–2.5; §5.1–5.4; §7.1; §8.3, 8.6. Full SPL.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-119",
+   "file": "evidence.md",
+   "section": "On-treatment monitoring",
+   "text": "Tarlatamab withhold and stop rules (label section 2.5 Tables 5–7, and section 5.6 for hypersensitivity). No dose reduction is recommended (section 2.5). Restart after any delay follows Table 4 (see Approved drugs and regimens). [^1]",
+   "source_line": 119,
+   "source_ids": [
+    "s1"
+   ],
+   "location": "[1] Boxed warning; §1; §2.1–2.5 Tables 1, 3–7; §5.1–5.7; §6.1 Tables 13–14; §8.1–8.3; §14.1 Tables 18–19; §17. Full SPL.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-123",
+   "file": "evidence.md",
+   "section": "On-treatment monitoring",
+   "text": "| CRS | Grade 1: withhold until resolved, then resume at the next scheduled dose; consider dexamethasone 4–10 mg. Grade 2: withhold until resolved; hospitalization for at least 24 hours with telemetry and pulse oximetry recommended; consider dexamethasone 8 mg and tocilizumab; monitor 6–8 hours from the start of the next infusion. Grade 3: withhold until resolved; ICU-level monitoring recommended; dexamethasone 8 mg IV every 8 hours up to 3 doses; tocilizumab recommended; cycle 1 premedication before, and monitoring for 22–24 hours after, the next dose. | Recurrent grade 3; any grade 4. [^1] |",
+   "source_line": 123,
+   "source_ids": [
+    "s1"
+   ],
+   "location": "[1] Boxed warning; §1; §2.1–2.5 Tables 1, 3–7; §5.1–5.7; §6.1 Tables 13–14; §8.1–8.3; §14.1 Tables 18–19; §17. Full SPL.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-124",
+   "file": "evidence.md",
+   "section": "On-treatment monitoring",
+   "text": "| Neurologic toxicity including ICANS | Withhold at the first sign and consider neurology evaluation. Grade 1: withhold until resolved; supportive care. Grade 2: withhold until resolved; dexamethasone 8–10 mg (may repeat every 12 hours) or methylprednisolone 1 mg/kg IV every 12 hours if symptoms worsen; monitor 22–24 hours with the next dose. Grade 3: withhold until resolved; ICU-level monitoring recommended; dexamethasone 10 mg IV every 6 hours or methylprednisolone 1 mg/kg IV every 12 hours; monitor 22–24 hours with the next dose. | Grade 3 without improvement to grade 1 or lower within 7 days; recurrent grade 3; any grade 4. [^1] |",
+   "source_line": 124,
+   "source_ids": [
+    "s1"
+   ],
+   "location": "[1] Boxed warning; §1; §2.1–2.5 Tables 1, 3–7; §5.1–5.7; §6.1 Tables 13–14; §8.1–8.3; §14.1 Tables 18–19; §17. Full SPL.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-125",
+   "file": "evidence.md",
+   "section": "On-treatment monitoring",
+   "text": "| Neutropenia | Grade 3 or 4: withhold until grade 2 or lower; consider G-CSF. Febrile neutropenia: withhold until neutropenia is grade 2 or lower and fever resolves. | Grade 3 not recovered to grade 2 or lower within 3 weeks; grade 4 not recovered within 1 week; recurrent grade 4. [^1] |",
+   "source_line": 125,
+   "source_ids": [
+    "s1"
+   ],
+   "location": "[1] Boxed warning; §1; §2.1–2.5 Tables 1, 3–7; §5.1–5.7; §6.1 Tables 13–14; §8.1–8.3; §14.1 Tables 18–19; §17. Full SPL.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-126",
+   "file": "evidence.md",
+   "section": "On-treatment monitoring",
+   "text": "| Anemia | Hemoglobin under 8 g/dL: withhold until at least 8 g/dL. | No permanent-discontinuation rule in the label. [^1] |",
+   "source_line": 126,
+   "source_ids": [
+    "s1"
+   ],
+   "location": "[1] Boxed warning; §1; §2.1–2.5 Tables 1, 3–7; §5.1–5.7; §6.1 Tables 13–14; §8.1–8.3; §14.1 Tables 18–19; §17. Full SPL.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-127",
+   "file": "evidence.md",
+   "section": "On-treatment monitoring",
+   "text": "| Thrombocytopenia | Grade 3 or 4: withhold until grade 2 or lower with no evidence of bleeding. | Not recovered to grade 2 or lower within 3 weeks; recurrent grade 4. [^1] |",
+   "source_line": 127,
+   "source_ids": [
+    "s1"
+   ],
+   "location": "[1] Boxed warning; §1; §2.1–2.5 Tables 1, 3–7; §5.1–5.7; §6.1 Tables 13–14; §8.1–8.3; §14.1 Tables 18–19; §17. Full SPL.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-128",
+   "file": "evidence.md",
+   "section": "On-treatment monitoring",
+   "text": "| Infection | Any grade during step-up: withhold until resolved. Grade 3 during the treatment phase: withhold until grade 1 or lower. | Grade 4. [^1] |",
+   "source_line": 128,
+   "source_ids": [
+    "s1"
+   ],
+   "location": "[1] Boxed warning; §1; §2.1–2.5 Tables 1, 3–7; §5.1–5.7; §6.1 Tables 13–14; §8.1–8.3; §14.1 Tables 18–19; §17. Full SPL.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-129",
+   "file": "evidence.md",
+   "section": "On-treatment monitoring",
+   "text": "| Liver tests | Grade 3 ALT, AST or bilirubin: withhold until grade 1 or lower. | Grade 4 ALT, AST or bilirubin; AST or ALT above 3 × ULN with total bilirubin above 2 × ULN without another cause. [^1] |",
+   "source_line": 129,
+   "source_ids": [
+    "s1"
+   ],
+   "location": "[1] Boxed warning; §1; §2.1–2.5 Tables 1, 3–7; §5.1–5.7; §6.1 Tables 13–14; §8.1–8.3; §14.1 Tables 18–19; §17. Full SPL.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-130",
+   "file": "evidence.md",
+   "section": "On-treatment monitoring",
+   "text": "| Hypersensitivity | Withhold based on severity; manage as clinically indicated. | Consider permanent discontinuation based on severity. [^1] |",
+   "source_line": 130,
+   "source_ids": [
+    "s1"
+   ],
+   "location": "[1] Boxed warning; §1; §2.1–2.5 Tables 1, 3–7; §5.1–5.7; §6.1 Tables 13–14; §8.1–8.3; §14.1 Tables 18–19; §17. Full SPL.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-131",
+   "file": "evidence.md",
+   "section": "On-treatment monitoring",
+   "text": "| Other grade 3–4 adverse reactions | Withhold until grade 1 or lower or baseline. | Consider if not resolved within 28 days; consider for grade 4 events. [^1] |",
+   "source_line": 131,
+   "source_ids": [
+    "s1"
+   ],
+   "location": "[1] Boxed warning; §1; §2.1–2.5 Tables 1, 3–7; §5.1–5.7; §6.1 Tables 13–14; §8.1–8.3; §14.1 Tables 18–19; §17. Full SPL.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-133",
+   "file": "evidence.md",
+   "section": "On-treatment monitoring",
+   "text": "Prompt-contact symptoms: fever of 100.4°F or higher, low blood pressure, dizziness, fast heartbeat, breathlessness, confusion, sleepiness, trouble speaking, tremor, weakness, seizure, bleeding, jaundice or dark urine, new cough, and severe diarrhea. Neurologic events can occur weeks after a tarlatamab dose. [^1][^3][^4]",
+   "source_line": 133,
+   "source_ids": [
+    "s1",
+    "s3",
+    "s4"
+   ],
+   "location": "[1] Boxed warning; §1; §2.1–2.5 Tables 1, 3–7; §5.1–5.7; §6.1 Tables 13–14; §8.1–8.3; §14.1 Tables 18–19; §17. Full SPL.; [3] Boxed warning; §1; §2.1–2.3; §5.1–5.4; §6.1 Table 1; §7.1; §8.3; §14.1 Table 3. Full SPL.; [4] §1.2; §2.1, 2.3, 2.5, 2.6; §5.1–5.4; §14.2 Tables 5–6 and single-arm trials. Full SPL.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-137",
+   "file": "evidence.md",
+   "section": "Surveillance and treatment de-escalation",
+   "text": "- Tarlatamab is given until progression or unacceptable toxicity, and the topotecan labels state no SCLC duration cap. Baize capped both arms at 6 cycles. [^1][^4][^32]",
+   "source_line": 137,
+   "source_ids": [
+    "s1",
+    "s4",
+    "s32"
+   ],
+   "location": "[1] Boxed warning; §1; §2.1–2.5 Tables 1, 3–7; §5.1–5.7; §6.1 Tables 13–14; §8.1–8.3; §14.1 Tables 18–19; §17. Full SPL.; [4] §1.2; §2.1, 2.3, 2.5, 2.6; §5.1–5.4; §14.2 Tables 5–6 and single-arm trials. Full SPL.; [32] Abstract only; full text access-limited.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-138",
+   "file": "evidence.md",
+   "section": "Surveillance and treatment de-escalation",
+   "text": "- Imaging cadence: DeLLphi-301 assessed tumors every 6 weeks for the first 48 weeks and then every 12 weeks. Author suggestion: use a similar cadence while a patient remains on therapy; no relapse-specific guideline schedule was retrieved. ESMO 2021 general follow-up for extensive-stage disease (not relapse-specific, pre-tarlatamab): CT every 2–3 months in patients potentially qualifying for further treatment [V, C]; brain MRI every 3 months in the first year and then every 6 months in patients who did not undergo PCI [II, C]. [^1][^37]",
+   "source_line": 138,
+   "source_ids": [
+    "s1",
+    "s37"
+   ],
+   "location": "[1] Boxed warning; §1; §2.1–2.5 Tables 1, 3–7; §5.1–5.7; §6.1 Tables 13–14; §8.1–8.3; §14.1 Tables 18–19; §17. Full SPL.; [37] Full text: staging work-up, prognostic factors, second-line therapy and beyond, immunotherapy, other systemic therapies, recommendations.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-139",
+   "file": "evidence.md",
+   "section": "Surveillance and treatment de-escalation",
+   "text": "- Late toxicity with tarlatamab declines: in DeLLphi-304 extended follow-up, grade 3 or higher treatment-related events fell from 21.0% (onset under 3 months) to 6.5% (12 months or later). The report states that no serious treatment-related events had onset at 12 months or later, but also describes one serious CRS event with onset after 12 months during rechallenge; the source does not reconcile the two statements. Dysgeusia also decreased over time. [^19]",
+   "source_line": 139,
+   "source_ids": [
+    "s19"
+   ],
+   "location": "[19] Full text (accepted manuscript): Patients and methods, Results (efficacy, subsequent therapy, safety), Table 1 with footnotes. Supplementary tables not retrieved.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-140",
+   "file": "evidence.md",
+   "section": "Surveillance and treatment de-escalation",
+   "text": "- Keep brain MRI surveillance during relapse therapy for patients with prior or current brain metastases; ICANS can mimic CNS progression and occur weeks after a dose. Author suggestion based on the label's ICANS timing and the trial brain-metastasis rates; no relapse-specific MRI schedule was retrieved (ESMO's general schedule above applies to patients without PCI). [^1][^19][^37]",
+   "source_line": 140,
+   "source_ids": [
+    "s1",
+    "s19",
+    "s37"
+   ],
+   "location": "[1] Boxed warning; §1; §2.1–2.5 Tables 1, 3–7; §5.1–5.7; §6.1 Tables 13–14; §8.1–8.3; §14.1 Tables 18–19; §17. Full SPL.; [19] Full text (accepted manuscript): Patients and methods, Results (efficacy, subsequent therapy, safety), Table 1 with footnotes. Supplementary tables not retrieved.; [37] Full text: staging work-up, prognostic factors, second-line therapy and beyond, immunotherapy, other systemic therapies, recommendations.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-141",
+   "file": "evidence.md",
+   "section": "Surveillance and treatment de-escalation",
+   "text": "- Re-escalation trigger: new symptomatic CNS disease needs local therapy; continuing tarlatamab through isolated CNS progression is supported only by a retrospective series. [^39]",
+   "source_line": 141,
+   "source_ids": [
+    "s39"
+   ],
+   "location": "[39] Abstract (PMC13854417 retrieved, values from abstract).",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-150",
+   "file": "evidence.md",
+   "section": "Landmark evidence",
+   "text": "| DeLLphi-301 (NEJM 2023; label) | Relapsed SCLC after platinum and at least 1 other line (median 2), ECOG 0–1; untreated or symptomatic brain metastases excluded; 99 at 10 mg in the label efficacy set | Tarlatamab 1 mg then 10 mg every 2 weeks until progression or toxicity | None (single-arm; a 100 mg arm is not the labeled dose) | BICR ORR 40% (31–51), 2 complete responses; median DOR 9.7 months (2.7–20.7+), 68% lasted at least 6 months and 40% at least 12. Median PFS 4.9 months (2.9–6.7), 9-month OS 68% (NEJM, 10 mg group). ORR 52% in 27 platinum-resistant and 31% in 42 platinum-sensitive patients. | Basis of the 2024 accelerated approval. Single-arm; no comparator; third-line and later population. [^1][^14][^16] |",
+   "source_line": 150,
+   "source_ids": [
+    "s1",
+    "s14",
+    "s16"
+   ],
+   "location": "[1] Boxed warning; §1; §2.1–2.5 Tables 1, 3–7; §5.1–5.7; §6.1 Tables 13–14; §8.1–8.3; §14.1 Tables 18–19; §17. Full SPL.; [14] Efficacy paragraph (DeLLphi-301, platinum-resistance definition).; [16] Abstract (Methods, Results); full text access-limited.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-151",
+   "file": "evidence.md",
+   "section": "Landmark evidence",
+   "text": "| DeLLphi-304 primary (NEJM 2025; label) | 509 with SCLC progressing during or after one platinum regimen ± PD-(L)1 inhibitor; ECOG 0–1; asymptomatic untreated brain metastases allowed; 71% prior PD-(L)1; 45% brain metastases | Tarlatamab 1 mg then 10 mg days 8, 15 and every 2 weeks until progression or toxicity | Investigator's choice: topotecan 73%, lurbinectedin 18%, amrubicin 9% | OS (interim, cutoff 29 January 2025): 13.6 (11.1–NE) versus 8.3 (7.0–10.2) months, HR 0.60 (0.47–0.77). Investigator PFS 4.2 versus 3.2 months, HR 0.72 (0.59–0.88). Exploratory OS HR 0.60 (CFI under 90 days) and 0.65 (CFI at least 90 days). | Practice-changing; basis of traditional approval. Open-label; comparator excluded platinum rechallenge; amrubicin is not US-available. [^1][^18][^20] |",
+   "source_line": 151,
+   "source_ids": [
+    "s1",
+    "s18",
+    "s20"
+   ],
+   "location": "[1] Boxed warning; §1; §2.1–2.5 Tables 1, 3–7; §5.1–5.7; §6.1 Tables 13–14; §8.1–8.3; §14.1 Tables 18–19; §17. Full SPL.; [18] Abstract (Methods, Results); full text access-limited.; [20] Title page; section 5.1 inclusion and 5.2 exclusion criteria, pages 58–62 (read as page images; text layer unreadable; part of the brain-metastasis criteria redacted).",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-152",
+   "file": "evidence.md",
+   "section": "Landmark evidence",
+   "text": "| DeLLphi-304 extended (Ann Oncol 2026) | Same 509 (ITT); cutoff 18 February 2026; median OS follow-up 23.3 and 22.8 months | As above | As above | OS 13.6 (11.9–15.8) versus 8.4 (7.2–10.2) months, HR 0.62 (0.51–0.76); 12- and 24-month OS 55.9%/30.3% versus 39.0%/14.9%. PFS HR 0.69 (0.57–0.84). Investigator ORR 35.4% versus 20.4%; median DOR 7.1 (4.5–12.4) versus 5.5 (4.2–5.7) months among 90 and 52 responders; 12-month DOR 41.6% versus 10.1%. | Benefit sustained with longer follow-up. 10.2% of the chemotherapy arm received tarlatamab later. Same cohort as the primary report; not additive. [^19] |",
+   "source_line": 152,
+   "source_ids": [
+    "s19"
+   ],
+   "location": "[19] Full text (accepted manuscript): Patients and methods, Results (efficacy, subsequent therapy, safety), Table 1 with footnotes. Supplementary tables not retrieved.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-159",
+   "file": "evidence.md",
+   "section": "Landmark evidence",
+   "text": "| O'Brien 2006 (JCO; oral topotecan label) | 141 relapsed SCLC not candidates for IV chemotherapy; label: prior responders relapsing at least 45 days after first-line | Oral topotecan 2.3 mg/m²/day days 1–5 every 21 days + supportive care | Best supportive care | OS: 6.0 (4.2–7.3) versus 3.2 (2.6–4.3) months, HR 0.64 (0.45–0.90); significant in the treatment-free interval of 60 days or less subgroup. Partial response 7%. | Randomized survival benefit of chemotherapy over supportive care alone. Pre-immunotherapy. [^3][^29] |",
+   "source_line": 159,
+   "source_ids": [
+    "s3",
+    "s29"
+   ],
+   "location": "[3] Boxed warning; §1; §2.1–2.3; §5.1–5.4; §6.1 Table 1; §7.1; §8.3; §14.1 Table 3. Full SPL.; [29] Abstract only.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-160",
+   "file": "evidence.md",
+   "section": "Landmark evidence",
+   "text": "| von Pawel 1999 (JCO; IV topotecan label) | 211 responders relapsing at least 60 days after first-line completion; ECOG 0–2 | IV topotecan 1.5 mg/m² days 1–5 every 21 days | CAV every 21 days | ORR 24% versus 18%; DOR 3.3 versus 3.5 months; OS 5.8 versus 5.7 months, HR 1.04 (0.78–1.39). More symptom improvement with topotecan in 4 of 8 symptoms. | No significant difference between topotecan and CAV (not a formal equivalence test); more symptom improvement with topotecan. [^4][^30] |",
+   "source_line": 160,
+   "source_ids": [
+    "s4",
+    "s30"
+   ],
+   "location": "[4] §1.2; §2.1, 2.3, 2.5, 2.6; §5.1–5.4; §14.2 Tables 5–6 and single-arm trials. Full SPL.; [30] Abstract only.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-161",
+   "file": "evidence.md",
+   "section": "Landmark evidence",
+   "text": "| Eckardt 2007 (JCO) | 309 responders with treatment-free interval of at least 90 days; ECOG 0–2 | Oral topotecan 2.3 mg/m²/day days 1–5 | IV topotecan 1.5 mg/m²/day days 1–5 | ORR 18.3% versus 21.9% (difference −3.6%, −12.6 to 5.5); median OS 33.0 versus 35.0 weeks. Grade 4 neutropenia 47% versus 64%; diarrhea 36% versus 20%. | Similar activity of oral and IV topotecan in sensitive relapse, with different toxicity; the CI does not exclude a modest ORR difference. [^31] |",
+   "source_line": 161,
+   "source_ids": [
+    "s31"
+   ],
+   "location": "[31] Abstract only.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-162",
+   "file": "evidence.md",
+   "section": "Landmark evidence",
+   "text": "| Baize 2020 (Lancet Oncol) | 162 ITT; responders to first-line platinum–etoposide relapsing at least 90 days after completion; ECOG 0–2; France | Carboplatin AUC 5 + etoposide 100 mg/m² days 1–3, 6 cycles | Oral topotecan 2.3 mg/m² days 1–5, 6 cycles | Central PFS 4.7 (90% CI 3.9–5.5) versus 2.7 (2.3–3.2) months, HR 0.57 (90% CI 0.41–0.73). OS not in the retrieved abstract. | Supports rechallenge in sensitive relapse. Pre-immunotherapy; 90% CIs; full text not retrieved. [^32] |",
+   "source_line": 162,
+   "source_ids": [
+    "s32"
+   ],
+   "location": "[32] Abstract only; full text access-limited.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-163",
+   "file": "evidence.md",
+   "section": "Landmark evidence",
+   "text": "| Trigo 2020 basket (Lancet Oncol) | 105 SCLC after one prior chemotherapy line; ECOG 0–2; no brain metastases | Lurbinectedin 3.2 mg/m² every 3 weeks until progression or toxicity | None (single-arm) | Investigator ORR 35.2% (26.2–45.2); median DOR 5.3 months (4.1–6.2) in 38 responders (registry). ORR 22.2% (resistant) and 45% (sensitive) as summarized by ESMO. | Basis of the now-withdrawn accelerated approval. Single-arm; excluded brain metastases. [^23][^24][^37] |",
+   "source_line": 163,
+   "source_ids": [
+    "s23",
+    "s24",
+    "s37"
+   ],
+   "location": "[23] Abstract only; full text access-limited.; [24] API v2 results, SCLC cohort (ORR, DOR, OS); last update 2023-03-02.; [37] Full text: staging work-up, prognostic factors, second-line therapy and beyond, immunotherapy, other systemic therapies, recommendations.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-164",
+   "file": "evidence.md",
+   "section": "Landmark evidence",
+   "text": "| ATLANTIS (Lancet Respir Med 2023) | 613 relapsed after platinum | Lurbinectedin 2.0 mg/m² + doxorubicin 40 mg/m² every 21 days | Topotecan or CAV (primary G-CSF prophylaxis mandatory in both arms) | OS 8.6 (7.1–9.4) versus 7.6 (6.6–8.2) months, HR 0.97 (0.82–1.15). | Negative. Fewer grade 3 or higher hematologic adverse events with the combination, with G-CSF prophylaxis in both arms. [^26] |",
+   "source_line": 164,
+   "source_ids": [
+    "s26"
+   ],
+   "location": "[26] Abstract only.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-165",
+   "file": "evidence.md",
+   "section": "Landmark evidence",
+   "text": "| LAGOON (JTO 2026) | 724 randomized (registry: 705) after one platinum regimen; CTFI at least 30 days; ECOG 0–2; at least 70% prior PD-(L)1 | Lurbinectedin 3.2 mg/m², or lurbinectedin 2.0 mg/m² + irinotecan 75 mg/m², every 3 weeks | Topotecan or irinotecan | OS: lurbinectedin 8.7 versus 10.7 months, HR 1.190 (0.959–1.476); combination 10.9 versus 10.7 months, HR 0.902 (0.729–1.116). Lurbinectedin PFS 3.4 versus 4.2 months, HR 1.411 (1.123–1.771); DOR 3.0 versus 5.8 months. Combination IRC PFS 5.5 versus 4.2 months, HR 0.742 (0.595–0.926), and ORR 50.4% versus 32.6%, without a significant OS difference. | Negative confirmatory trial for lurbinectedin monotherapy; the combination improved PFS and response but not OS. Excluded prior topoisomerase I inhibitors and untreated CNS metastases. [^27][^28] |",
+   "source_line": 165,
+   "source_ids": [
+    "s27",
+    "s28"
+   ],
+   "location": "[27] Abstract only.; [28] API v2 eligibility, arms, enrollment (705), status (completed); last update 2026-12-03.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-166",
+   "file": "evidence.md",
+   "section": "Landmark evidence",
+   "text": "| Pietanza 2012 (Clin Cancer Res) | 64 after 1–2 prior regimens (48 sensitive, 16 refractory) | Temozolomide 75 mg/m²/day days 1–21 every 28 days | None (single-arm) | ORR 23% (12–37) sensitive, 13% (2–38) refractory; 38% (14–68) in patients with target brain lesions. | Activity including brain lesions. Phase II; brain-lesion denominator not in the abstract. [^33] |",
+   "source_line": 166,
+   "source_ids": [
+    "s33"
+   ],
+   "location": "[33] Abstract only.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-173",
+   "file": "evidence.md",
+   "section": "Landmark evidence",
+   "text": "| IDeate-Lung01 (JCO 2026) | 137 ES-SCLC at 12 mg/kg after at least 1 platinum line and up to 3 lines (amended to 2–3 lines during part 2); ECOG 0–1; asymptomatic treated or untreated brain metastases allowed; ILD excluded; not B7-H3-selected | Ifinatamab deruxtecan 12 mg/kg IV every 3 weeks until progression or toxicity | None (single-arm; 8 mg/kg arm ORR 26.1%) | BICR ORR 48.2% (39.6–56.9); median DOR 5.3 (4.0–6.5) months; PFS 4.9 (4.2–5.5) months; OS 10.3 (9.1–13.3) months. CNS ORR 46.2% in 65 with brain metastases. Adjudicated treatment-related ILD 12.4% (grade 3 2.9%; grade 5 in 2 patients, 1.5%). The deaths summary lists 3 ILD/pneumonitis deaths, of which 1 was adjudicated treatment related; the source does not reconcile this with the 2 grade 5 events. | Investigational; phase III IDeate-Lung02 ongoing. Single-arm; ILD risk. [^35][^42] |",
+   "source_line": 173,
+   "source_ids": [
+    "s35",
+    "s42"
+   ],
+   "location": "[35] Full text: Methods (eligibility, CTFI), Results, Tables 1–3 and 5 with footnotes, Discussion.; [42] API v2 arms, interventions, primary outcome, status; last update 2026-08-06.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-174",
+   "file": "evidence.md",
+   "section": "Landmark evidence",
+   "text": "| Obrixtamig phase I (JCO 2025) | 168 DLL3-positive SCLC or neuroendocrine carcinomas; 72% with 2 or more prior lines | Step-up then target dosing, weekly or every 3 weeks | None | SCLC ORR with regimens B2/B3: 21% (12.9–33.1). CRS 57% (grade 3 or higher 3%). | Investigational; DLL3-selected; dose-finding. [^36] |",
+   "source_line": 174,
+   "source_ids": [
+    "s36"
+   ],
+   "location": "[36] Abstract (PMC12440289 retrieved, values from abstract).",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-178",
+   "file": "evidence.md",
+   "section": "Eligibility and analyzed subsets",
+   "text": "- DeLLphi-304: posted protocol dated 19 July 2024 (enrollment 31 May 2023 to 30 July 2024, so this is a late amendment; earlier versions not retrieved). Eligible: one prior platinum regimen for ES or LS disease (LS recurrence and adjuvant platinum–etoposide allowed; platinum–etoposide plus PD-(L)1 then maintenance counted as one regimen); prior PD-(L)1 required where standard; candidate for any of the 3 SOC therapies per investigator (criterion 104); ECOG 0–1; measurable disease; ANC at least 1.5 × 10⁹/L, platelets at least 100 × 10⁹/L, hemoglobin above 9 g/dL; EF at least 50%. Excluded: symptomatic CNS metastases (untreated asymptomatic allowed without steroids or local therapy), leptomeningeal disease, prior severe immune-mediated events or immune CNS events, active autoimmune disease that required systemic treatment (except replacement therapy) within the past 2 years (criterion 204), ILD or active pneumonitis, prior tarlatamab, DLL3 inhibitors or any study SOC agent (topotecan, lurbinectedin, amrubicin), more than one prior regimen, transformed NSCLC, prior palliative RT within 7 days. Analyzed: ITT 254 versus 255; safety 252 versus 244. [^1][^18][^20][^48]",
+   "source_line": 178,
+   "source_ids": [
+    "s1",
+    "s18",
+    "s20",
+    "s48"
+   ],
+   "location": "[1] Boxed warning; §1; §2.1–2.5 Tables 1, 3–7; §5.1–5.7; §6.1 Tables 13–14; §8.1–8.3; §14.1 Tables 18–19; §17. Full SPL.; [18] Abstract (Methods, Results); full text access-limited.; [20] Title page; section 5.1 inclusion and 5.2 exclusion criteria, pages 58–62 (read as page images; text layer unreadable; part of the brain-metastasis criteria redacted).; [48] API v2 status, enrollment (509), start and primary completion dates, posted protocol and SAP; last update 2026-11-24.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-179",
+   "file": "evidence.md",
+   "section": "Eligibility and analyzed subsets",
+   "text": "- DeLLphi-301: registry eligibility (platinum plus at least one other line; ECOG 0–1; treated brain metastases eligible; untreated or symptomatic brain metastases, ILD, indwelling lines and hypophysitis excluded). The label efficacy set is 99 patients at 10 mg; platinum sensitivity was known for 69. Registry lists 222 enrolled across parts, including a reduced-monitoring substudy. NEJM full text and protocol not retrieved. [^1][^16][^17]",
+   "source_line": 179,
+   "source_ids": [
+    "s1",
+    "s16",
+    "s17"
+   ],
+   "location": "[1] Boxed warning; §1; §2.1–2.5 Tables 1, 3–7; §5.1–5.7; §6.1 Tables 13–14; §8.1–8.3; §14.1 Tables 18–19; §17. Full SPL.; [16] Abstract (Methods, Results); full text access-limited.; [17] API v2 eligibility, arms, enrollment (222), status; last update 2026-07-22.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-180",
+   "file": "evidence.md",
+   "section": "Eligibility and analyzed subsets",
+   "text": "- Basket (Trigo): one prior chemotherapy line, ECOG 0–2, no brain metastases. Publication ORR 35.2% (37 of 105) differs from registry ORR 36.2% (38 of 105) and registry median OS 8.1 months differs from ESMO's 9.3 months; cutoffs differ and were not reconciled. Peters 2024 analyzed a CTFI of at least 30 days, no-CNS subgroup against an external ATLANTIS topotecan control (indirect, post hoc). [^23][^24][^25][^37]",
+   "source_line": 180,
+   "source_ids": [
+    "s23",
+    "s24",
+    "s25",
+    "s37"
+   ],
+   "location": "[23] Abstract only; full text access-limited.; [24] API v2 results, SCLC cohort (ORR, DOR, OS); last update 2023-03-02.; [25] Abstract only.; [37] Full text: staging work-up, prognostic factors, second-line therapy and beyond, immunotherapy, other systemic therapies, recommendations.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-181",
+   "file": "evidence.md",
+   "section": "Eligibility and analyzed subsets",
+   "text": "- LAGOON: registry eligibility (CTFI at least 30 days, ECOG 0–2, treated stable CNS metastases allowed, prior lurbinectedin, trabectedin or topoisomerase I inhibitors excluded, PCI at least 2 weeks before). Publication reports 724 randomized versus 705 enrolled in the registry; not reconciled. Abstract only. [^27][^28]",
+   "source_line": 181,
+   "source_ids": [
+    "s27",
+    "s28"
+   ],
+   "location": "[27] Abstract only.; [28] API v2 eligibility, arms, enrollment (705), status (completed); last update 2026-12-03.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-182",
+   "file": "evidence.md",
+   "section": "Eligibility and analyzed subsets",
+   "text": "- Topotecan trials and Baize enrolled first-line chemotherapy-only populations before chemoimmunotherapy; applicability after PD-(L)1 maintenance is extrapolated. A real-world cohort after chemoimmunotherapy reported second-line ORR 22% and median OS 5.8 months, with only 27% platinum-sensitive at a 6-month threshold. [^29][^30][^31][^32][^41]",
+   "source_line": 182,
+   "source_ids": [
+    "s29",
+    "s30",
+    "s31",
+    "s32",
+    "s41"
+   ],
+   "location": "[29] Abstract only.; [30] Abstract only.; [31] Abstract only.; [32] Abstract only; full text access-limited.; [41] Abstract only.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-183",
+   "file": "evidence.md",
+   "section": "Eligibility and analyzed subsets",
+   "text": "- PS 2: excluded from DeLLphi-301, DeLLphi-304 and IDeate-Lung01; included in von Pawel, Eckardt, Baize, the basket trial and LAGOON (ECOG 0–2). [^1][^20][^23][^28][^30][^31][^32][^35]",
+   "source_line": 183,
+   "source_ids": [
+    "s1",
+    "s20",
+    "s23",
+    "s28",
+    "s30",
+    "s31",
+    "s32",
+    "s35"
+   ],
+   "location": "[1] Boxed warning; §1; §2.1–2.5 Tables 1, 3–7; §5.1–5.7; §6.1 Tables 13–14; §8.1–8.3; §14.1 Tables 18–19; §17. Full SPL.; [20] Title page; section 5.1 inclusion and 5.2 exclusion criteria, pages 58–62 (read as page images; text layer unreadable; part of the brain-metastasis criteria redacted).; [23] Abstract only; full text access-limited.; [28] API v2 eligibility, arms, enrollment (705), status (completed); last update 2026-12-03.; [30] Abstract only.; [31] Abstract only.; [32] Abstract only; full text access-limited.; [35] Full text: Methods (eligibility, CTFI), Results, Tables 1–3 and 5 with footnotes, Discussion.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-184",
+   "file": "evidence.md",
+   "section": "Eligibility and analyzed subsets",
+   "text": "- CNS and PCI: no retrieved trial reports outcomes by prior PCI. DeLLphi-300 (phase I) reported CNS shrinkage of at least 30% in 10 of 16 patients with baseline lesions of at least 10 mm. A retrospective two-center series reported intracranial ORR 14 of 36 (39%) with tarlatamab. [^22][^39]",
+   "source_line": 184,
+   "source_ids": [
+    "s22",
+    "s39"
+   ],
+   "location": "[22] Abstract (PMC11458107 available, not used for additional values).; [39] Abstract (PMC13854417 retrieved, values from abstract).",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-190",
+   "file": "evidence.md",
+   "section": "Upcoming research",
+   "text": "| IDeate-Lung02, NCT06203210 | Ifinatamab deruxtecan 12 mg/kg versus topotecan, amrubicin or lurbinectedin in relapsed SCLC; OS primary | Recruiting; 540 planned; primary completion 2028. [^42] |",
+   "source_line": 190,
+   "source_ids": [
+    "s42"
+   ],
+   "location": "[42] API v2 arms, interventions, primary outcome, status; last update 2026-08-06.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-191",
+   "file": "evidence.md",
+   "section": "Upcoming research",
+   "text": "| NCT06612151 | YL201 versus topotecan in relapsed SCLC; OS primary; ECOG 0–1, age 18–75 | Active, not recruiting; 438 planned. [^43] |",
+   "source_line": 191,
+   "source_ids": [
+    "s43"
+   ],
+   "location": "[43] API v2 arms, eligibility, status; last update 2026-09-15.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-192",
+   "file": "evidence.md",
+   "section": "Upcoming research",
+   "text": "| EVOKE-SCLC-04, NCT06801834 | Sacituzumab govitecan versus topotecan, lurbinectedin or amrubicin; OS primary; prior tarlatamab allowed | Recruiting; 695 planned. [^44] |",
+   "source_line": 192,
+   "source_ids": [
+    "s44"
+   ],
+   "location": "[44] API v2 arms, eligibility (prior tarlatamab), status; last update 2026-10-20.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-193",
+   "file": "evidence.md",
+   "section": "Upcoming research",
+   "text": "| DeLLphi-315, NCT07778316 | Subcutaneous versus IV tarlatamab; pharmacokinetic primary endpoints | Recruiting; 400 planned. [^45] |",
+   "source_line": 193,
+   "source_ids": [
+    "s45"
+   ],
+   "location": "[45] API v2 arms, primary outcomes, status; last update 2026-12-01.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-194",
+   "file": "evidence.md",
+   "section": "Upcoming research",
+   "text": "| NCT07189455 | ZG006 versus investigator-selected chemotherapy; OS primary | Recruiting; 420 planned. [^46] |",
+   "source_line": 194,
+   "source_ids": [
+    "s46"
+   ],
+   "location": "[46] API v2 arms, primary outcome, status; last update 2026-01-05.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-195",
+   "file": "evidence.md",
+   "section": "Upcoming research",
+   "text": "| SHARP, NCT06457906 | SRS/SRT/hypofractionated RT versus hippocampal-avoidance WBRT for up to 10 SCLC brain metastases; cognition and OS | Recruiting; 340 planned. [^47] |",
+   "source_line": 195,
+   "source_ids": [
+    "s47"
+   ],
+   "location": "[47] API v2 arms, primary outcomes, status; last update 2026-10-08.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-203",
+   "file": "evidence.md",
+   "section": "Guideline references",
+   "text": "- ESMO 2021 SCLC guideline: CFI-based relapse categories, topotecan or CAV [II, B], platinum rechallenge in sensitive relapse [II, B], lurbinectedin [III, C], trial or supportive care for refractory disease [II, C]. Predates tarlatamab, IMforte and LAGOON. [^37]",
+   "source_line": 203,
+   "source_ids": [
+    "s37"
+   ],
+   "location": "[37] Full text: staging work-up, prognostic factors, second-line therapy and beyond, immunotherapy, other systemic therapies, recommendations.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-204",
+   "file": "evidence.md",
+   "section": "Guideline references",
+   "text": "- ASCO–Ontario Health 2023 systemic therapy guideline: abstract only; recommendations not read (full text access-limited) and not used for any statement here. Predates tarlatamab approval. [^38]",
+   "source_line": 204,
+   "source_ids": [
+    "s38"
+   ],
+   "location": "[38] Abstract only; recommendations not read.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-205",
+   "file": "evidence.md",
+   "section": "Guideline references",
+   "text": "- Current US labels (Imdelltra September 2026, Zepzelca October 2026, Hycamtin capsules 2024, Hycamtin for injection 2022 and generic topotecan 2026, Cosela 2025) govern indication and prescribing statements. [^1][^2][^3][^4][^5][^6]",
+   "source_line": 205,
+   "source_ids": [
+    "s1",
+    "s2",
+    "s3",
+    "s4",
+    "s5",
+    "s6"
+   ],
+   "location": "[1] Boxed warning; §1; §2.1–2.5 Tables 1, 3–7; §5.1–5.7; §6.1 Tables 13–14; §8.1–8.3; §14.1 Tables 18–19; §17. Full SPL.; [2] Highlights recent major changes (accelerated monotherapy indication removed 09/2026); §1.1; §2.1–2.5; §5.1–5.4; §7.1; §8.3, 8.6. Full SPL.; [3] Boxed warning; §1; §2.1–2.3; §5.1–5.4; §6.1 Table 1; §7.1; §8.3; §14.1 Table 3. Full SPL.; [4] §1.2; §2.1, 2.3, 2.5, 2.6; §5.1–5.4; §14.2 Tables 5–6 and single-arm trials. Full SPL.; [5] §1.2 indication wording identical to Hycamtin. Full SPL.; [6] §1; §2.1–2.2; §14 Study 3 (G1T28-03, topotecan). Full SPL.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "dotphrase-line-2",
+   "file": "dotphrase.md",
+   "section": "Epic phrase",
+   "text": "- Counseling. Relapsed/refractory SCLC after first-line platinum–etoposide *** with/without atezolizumab or durvalumab ***. Last platinum date ***, last immunotherapy date ***, progression date ***; chemotherapy-free interval *** days ({{select:cfi-group|CFI group|progression during first-line therapy|under 90 days|90 to under 180 days|180 days or more}}). ECOG ***. Brain MRI ***; prior PCI or brain RT ***. Goal is longer life and symptom control, not cure. [^1][^37]",
+   "source_line": 2,
+   "source_ids": [
+    "s1",
+    "s37"
+   ],
+   "location": "[1] Boxed warning; §1; §2.1–2.5 Tables 1, 3–7; §5.1–5.7; §6.1 Tables 13–14; §8.1–8.3; §14.1 Tables 18–19; §17. Full SPL.; [37] Full text: staging work-up, prognostic factors, second-line therapy and beyond, immunotherapy, other systemic therapies, recommendations.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "dotphrase-line-3",
+   "file": "dotphrase.md",
+   "section": "Epic phrase",
+   "text": "- Counseling. Tarlatamab (FDA-approved after platinum): in the randomized DeLLphi-304 trial, median survival 13.6 versus 8.3 months with chemotherapy (topotecan, lurbinectedin or amrubicin; HR 0.60); with about 2 years of follow-up, 30 versus 15 in 100 alive at 2 years. Benefit was similar whether the chemotherapy-free interval was under 90 days or 90 days or more (exploratory). Breathing symptoms improved more often than with chemotherapy (open-label trial). [^1][^18][^19][^21]",
+   "source_line": 3,
+   "source_ids": [
+    "s1",
+    "s18",
+    "s19",
+    "s21"
+   ],
+   "location": "[1] Boxed warning; §1; §2.1–2.5 Tables 1, 3–7; §5.1–5.7; §6.1 Tables 13–14; §8.1–8.3; §14.1 Tables 18–19; §17. Full SPL.; [18] Abstract (Methods, Results); full text access-limited.; [19] Full text (accepted manuscript): Patients and methods, Results (efficacy, subsequent therapy, safety), Table 1 with footnotes. Supplementary tables not retrieved.; [21] Abstract only.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "dotphrase-line-4",
+   "file": "dotphrase.md",
+   "section": "Epic phrase",
+   "text": "- Counseling. Tarlatamab side effects: cytokine release syndrome (fever, low blood pressure, low oxygen) in 56% versus 1.2% with chemotherapy, mostly grade 1–2 and mostly in the first doses; neurologic toxicity including ICANS (confusion, sleepiness, trouble speaking, tremor, seizure), which can occur weeks later; taste change 28% versus 2.5%; infections. Grade 3 or higher adverse events of any cause 54% versus 80% with chemotherapy at the primary analysis (60% versus 81% with longer follow-up); fewer low blood counts. Fatal adverse reactions occurred in 8% of tarlatamab-treated patients (those in more than one patient: pneumonia 1.6%, cardio-respiratory arrest 1.6%, sepsis 0.8%; one ICANS death); the label gives no chemotherapy-arm rate. No driving until neurologic symptoms resolve. [^1][^18][^19]",
+   "source_line": 4,
+   "source_ids": [
+    "s1",
+    "s18",
+    "s19"
+   ],
+   "location": "[1] Boxed warning; §1; §2.1–2.5 Tables 1, 3–7; §5.1–5.7; §6.1 Tables 13–14; §8.1–8.3; §14.1 Tables 18–19; §17. Full SPL.; [18] Abstract (Methods, Results); full text access-limited.; [19] Full text (accepted manuscript): Patients and methods, Results (efficacy, subsequent therapy, safety), Table 1 with footnotes. Supplementary tables not retrieved.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "dotphrase-line-5",
+   "file": "dotphrase.md",
+   "section": "Epic phrase",
+   "text": "- Counseling. Topotecan: oral topotecan improved median survival over supportive care alone (6.0 versus 3.2 months) in patients not candidates for IV chemotherapy (pre-immunotherapy trial); IV topotecan did not significantly differ from CAV (median survival 5.8 versus 5.7 months; not an equivalence test). Main risks are low blood counts and infection (grade 4 neutropenia about 1 in 3 with oral topotecan in its trial), diarrhea and fatigue. [^3][^4]",
+   "source_line": 5,
+   "source_ids": [
+    "s3",
+    "s4"
+   ],
+   "location": "[3] Boxed warning; §1; §2.1–2.3; §5.1–5.4; §6.1 Table 1; §7.1; §8.3; §14.1 Table 3. Full SPL.; [4] §1.2; §2.1, 2.3, 2.5, 2.6; §5.1–5.4; §14.2 Tables 5–6 and single-arm trials. Full SPL.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "dotphrase-line-6",
+   "file": "dotphrase.md",
+   "section": "Epic phrase",
+   "text": "- Counseling. If platinum-sensitive (responded to first-line platinum–etoposide and relapsed 90 days or more after finishing it): carboplatin–etoposide rechallenge lengthened progression-free survival versus oral topotecan (median 4.7 versus 2.7 months; pre-immunotherapy trial). Its overall survival result is not in the published abstract; ESMO 2021 describes outcomes with rechallenge or topotecan as comparable. No trial has compared rechallenge with tarlatamab. [^32][^37]",
+   "source_line": 6,
+   "source_ids": [
+    "s32",
+    "s37"
+   ],
+   "location": "[32] Abstract only; full text access-limited.; [37] Full text: staging work-up, prognostic factors, second-line therapy and beyond, immunotherapy, other systemic therapies, recommendations.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "dotphrase-line-7",
+   "file": "dotphrase.md",
+   "section": "Epic phrase",
+   "text": "- Counseling. Lurbinectedin alone is no longer FDA-approved for relapse (withdrawn 30 September 2026); in the LAGOON trial it did not improve survival versus topotecan or irinotecan. Ifinatamab deruxtecan and other new drugs are trial-only (single-arm phase I–II data; lung inflammation risk with ifinatamab deruxtecan). [^2][^10][^27][^35]",
+   "source_line": 7,
+   "source_ids": [
+    "s2",
+    "s10",
+    "s27",
+    "s35"
+   ],
+   "location": "[2] Highlights recent major changes (accelerated monotherapy indication removed 09/2026); §1.1; §2.1–2.5; §5.1–5.4; §7.1; §8.3, 8.6. Full SPL.; [10] Zepzelca row (approved 6/15/2020, withdrawn 9/30/2026); Keytruda SCLC row (withdrawn 3/30/2021); Opdivo SCLC row (withdrawn 12/29/2020). Content current 10/05/2026.; [27] Abstract only.; [35] Full text: Methods (eligibility, CTFI), Results, Tables 1–3 and 5 with footnotes, Discussion.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "dotphrase-line-8",
+   "file": "dotphrase.md",
+   "section": "Epic phrase",
+   "text": "- Decision. Plan *** (tarlatamab, carboplatin–etoposide rechallenge, oral or IV topotecan, lurbinectedin alone only off-label, clinical trial, or best supportive care). Not a tarlatamab candidate because *** (outside trial eligibility: ECOG 2, ILD, prior severe immune toxicity; or cannot follow the label recommendation to stay within 1 hour of an appropriate facility with a caregiver for 48 hours after the first two doses). The label lists no contraindications. Symptomatic brain metastases treated first ***. [^1][^10][^20][^37]",
+   "source_line": 8,
+   "source_ids": [
+    "s1",
+    "s10",
+    "s20",
+    "s37"
+   ],
+   "location": "[1] Boxed warning; §1; §2.1–2.5 Tables 1, 3–7; §5.1–5.7; §6.1 Tables 13–14; §8.1–8.3; §14.1 Tables 18–19; §17. Full SPL.; [10] Zepzelca row (approved 6/15/2020, withdrawn 9/30/2026); Keytruda SCLC row (withdrawn 3/30/2021); Opdivo SCLC row (withdrawn 12/29/2020). Content current 10/05/2026.; [20] Title page; section 5.1 inclusion and 5.2 exclusion criteria, pages 58–62 (read as page images; text layer unreadable; part of the brain-metastasis criteria redacted).; [37] Full text: staging work-up, prognostic factors, second-line therapy and beyond, immunotherapy, other systemic therapies, recommendations.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "dotphrase-line-9",
+   "file": "dotphrase.md",
+   "section": "Epic phrase",
+   "text": "- After tarlatamab. Stopped for progression *** or toxicity ***. Label permanent-discontinuation rules (Tables 5–7): grade 4 or recurrent grade 3 CRS; grade 4, recurrent grade 3, or grade 3 not improving to grade 1 or lower within 7 days of neurologic toxicity including ICANS; recurrent grade 4 neutropenia or platelets; grade 3 neutropenia or grade 3–4 platelets not recovered within 3 weeks, or grade 4 neutropenia within 1 week; grade 4 infection; grade 4 liver toxicity or AST/ALT above 3 × ULN with bilirubin above 2 × ULN; consider for hypersensitivity, other grade 3–4 events not resolved within 28 days, and other grade 4 events. If permanently discontinued, do not rechallenge. Screen for a trial *** (EVOKE-SCLC-04; IDeate-Lung02 only if its one-prior-platinum-line criterion is met) before giving topotecan or platinum rechallenge, because prior topoisomerase I inhibitor or rechallenge can exclude. Next step *** (topotecan, rechallenge if platinum-sensitive, or trial); no prospective post-tarlatamab chemotherapy data. Isolated brain progression with systemic control: local therapy ***, continuing tarlatamab individualized (retrospective data only). [^1][^19][^39][^42][^44]",
+   "source_line": 9,
+   "source_ids": [
+    "s1",
+    "s19",
+    "s39",
+    "s42",
+    "s44"
+   ],
+   "location": "[1] Boxed warning; §1; §2.1–2.5 Tables 1, 3–7; §5.1–5.7; §6.1 Tables 13–14; §8.1–8.3; §14.1 Tables 18–19; §17. Full SPL.; [19] Full text (accepted manuscript): Patients and methods, Results (efficacy, subsequent therapy, safety), Table 1 with footnotes. Supplementary tables not retrieved.; [39] Abstract (PMC13854417 retrieved, values from abstract).; [42] API v2 arms, interventions, primary outcome, status; last update 2026-08-06.; [44] API v2 arms, eligibility (prior tarlatamab), status; last update 2026-10-20.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "dotphrase-line-10",
+   "file": "dotphrase.md",
+   "section": "Epic phrase",
+   "text": "- Labs and procedures. Before tarlatamab: CBC, liver enzymes, bilirubin, pregnancy test if applicable; repeat CBC and liver tests before every dose through cycle 5 day 15, then day 1 of each cycle. Before topotecan: CBC (start only with ANC at least 1,500 and platelets at least 100,000), creatinine clearance for dosing. Restaging CT *** and brain MRI *** (DeLLphi-301 imaged every 6 weeks; no relapse-specific guideline interval was found in the sources reviewed). [^1][^3][^4]",
+   "source_line": 10,
+   "source_ids": [
+    "s1",
+    "s3",
+    "s4"
+   ],
+   "location": "[1] Boxed warning; §1; §2.1–2.5 Tables 1, 3–7; §5.1–5.7; §6.1 Tables 13–14; §8.1–8.3; §14.1 Tables 18–19; §17. Full SPL.; [3] Boxed warning; §1; §2.1–2.3; §5.1–5.4; §6.1 Table 1; §7.1; §8.3; §14.1 Table 3. Full SPL.; [4] §1.2; §2.1, 2.3, 2.5, 2.6; §5.1–5.4; §14.2 Tables 5–6 and single-arm trials. Full SPL.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "dotphrase-line-11",
+   "file": "dotphrase.md",
+   "section": "Epic phrase",
+   "text": "- Meds. Tarlatamab 1 mg IV cycle 1 day 1, 10 mg days 8 and 15, then 10 mg every 2 weeks until progression or toxicity; dexamethasone 8 mg IV within 1 hour before and 1 L saline over 2–4 hours after the day 1 and day 8 doses; monitor 6–8 hours on days 1 and 8 with a check on days 2 and 9; recommend staying within 1 hour of an appropriate facility with a caregiver for 48 hours from the start of each of those infusions; observe 6–8 hours on day 15 and cycle 2, 3–4 hours in cycles 3–4, 2 hours from cycle 5. Restart with the 1 mg step-up if more than 14 days since the 1 mg dose, more than 21 days since the day 8 dose, or more than 28 days since a later dose. No dose reductions. Next-dose monitoring: 6–8 hours after grade 2 CRS; 22–24 hours (with cycle 1 premedication) after grade 3 CRS; 22–24 hours after grade 2–3 neurologic toxicity including ICANS. Contraception 2 months after the last dose. [^1]",
+   "source_line": 11,
+   "source_ids": [
+    "s1"
+   ],
+   "location": "[1] Boxed warning; §1; §2.1–2.5 Tables 1, 3–7; §5.1–5.7; §6.1 Tables 13–14; §8.1–8.3; §14.1 Tables 18–19; §17. Full SPL.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "dotphrase-line-12",
+   "file": "dotphrase.md",
+   "section": "Epic phrase",
+   "text": "- Meds. Topotecan capsules 2.3 mg/m²/day days 1–5 every 21 days (CrCl 30–49: 1.5; under 30: 0.6), or IV 1.5 mg/m² days 1–5 every 21 days (CrCl 20–39: 0.75); avoid P-gp/BCRP inhibitors with capsules. Trilaciclib 240 mg/m² before each topotecan dose to reduce myelosuppression ***. Carboplatin AUC 5 day 1 + etoposide 100 mg/m² days 1–3 every 21 days for up to 6 cycles (off-label rechallenge). [^3][^4][^6][^32]",
+   "source_line": 12,
+   "source_ids": [
+    "s3",
+    "s4",
+    "s6",
+    "s32"
+   ],
+   "location": "[3] Boxed warning; §1; §2.1–2.3; §5.1–5.4; §6.1 Table 1; §7.1; §8.3; §14.1 Table 3. Full SPL.; [4] §1.2; §2.1, 2.3, 2.5, 2.6; §5.1–5.4; §14.2 Tables 5–6 and single-arm trials. Full SPL.; [6] §1; §2.1–2.2; §14 Study 3 (G1T28-03, topotecan). Full SPL.; [32] Abstract only; full text access-limited.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "dotphrase-line-13",
+   "file": "dotphrase.md",
+   "section": "Epic phrase",
+   "text": "- Safety. Call or go to the emergency department for fever of 100.4°F or higher, dizziness or fainting, fast heartbeat, breathlessness, confusion, unusual sleepiness, trouble speaking, shaking, weakness, seizure, bleeding, yellow skin or dark urine, new cough, or severe diarrhea. [^1][^3][^4]",
+   "source_line": 13,
+   "source_ids": [
+    "s1",
+    "s3",
+    "s4"
+   ],
+   "location": "[1] Boxed warning; §1; §2.1–2.5 Tables 1, 3–7; §5.1–5.7; §6.1 Tables 13–14; §8.1–8.3; §14.1 Tables 18–19; §17. Full SPL.; [3] Boxed warning; §1; §2.1–2.3; §5.1–5.4; §6.1 Table 1; §7.1; §8.3; §14.1 Table 3. Full SPL.; [4] §1.2; §2.1, 2.3, 2.5, 2.6; §5.1–5.4; §14.2 Tables 5–6 and single-arm trials. Full SPL.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "dotphrase-line-14",
+   "file": "dotphrase.md",
+   "section": "Epic phrase",
+   "text": "- Follow-up. Return *** for cycle ***; restaging after *** cycles. Palliative care ***, radiation oncology for brain or symptomatic sites ***. Trial screening *** before topotecan or rechallenge (IDeate-Lung02 requires one prior platinum line and excludes prior topoisomerase I inhibitors; EVOKE-SCLC-04 excludes prior rechallenge, topoisomerase I inhibitors and CTFI under 30 days; ZG006 trial also recruiting). [^42][^44][^46]",
+   "source_line": 14,
+   "source_ids": [
+    "s42",
+    "s44",
+    "s46"
+   ],
+   "location": "[42] API v2 arms, interventions, primary outcome, status; last update 2026-08-06.; [44] API v2 arms, eligibility (prior tarlatamab), status; last update 2026-10-20.; [46] API v2 arms, primary outcome, status; last update 2026-01-05.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "algo-1",
+   "file": "evidence.md",
+   "section": "Treatment selection and sequencing",
+   "text": "Relapsed or refractory SCLC: CNS status at relapse; Symptomatic brain or leptomeningeal disease; CNS-directed treatment first; Untreated asymptomatic brain metastases; Tarlatamab studied; individualize local therapy (DeLLphi-304); Tarlatamab candidate (ECOG 0–1, can follow monitoring); Yes, CFI under 90 days; Tarlatamab (DeLLphi-304); Yes, CFI 90 days or more; Discuss tarlatamab vs carboplatin–etoposide rechallenge (DeLLphi-304; Baize); Not a candidate; Topotecan, platinum rechallenge if sensitive, or trial (von Pawel; O'Brien); Lurbinectedin alone only off label (LAGOON); After tarlatamab; Progression; Screen for a trial first -> Topotecan or platinum rechallenge; Permanently stopped for toxicity; No rechallenge; chemotherapy or trial; Prior PD-(L)1 therapy: no checkpoint monotherapy outside a trial Revised 2026-12-14 after independent review: third-line tarlatamab row added.",
+   "source_ids": [
+    "s1",
+    "s3",
+    "s4",
+    "s10",
+    "s15",
+    "s17",
+    "s18",
+    "s19",
+    "s20",
+    "s22",
+    "s27",
+    "s32",
+    "s37",
+    "s39",
+    "s42",
+    "s44",
+    "s16"
+   ],
+   "location": "Algorithm restates sequencing table rows; see cited source locations",
+   "verification": "author-source-checked-review-pending"
+  }
+ ],
+ "readouts": [
+  {
+   "id": "dellphi-301",
+   "trial": "DeLLphi-301",
+   "n": 99,
+   "population": "Relapsed SCLC after platinum + >=1 other line, ECOG 0-1, no untreated/symptomatic brain mets",
+   "design": "Phase 2, open-label, single-arm (10 mg label set)",
+   "intervention": "Tarlatamab 1 mg C1D1 then 10 mg q2w",
+   "comparator": "None",
+   "endpoint": "BICR ORR, DOR",
+   "result": "ORR 40% (31-51), CR 2; DOR 9.7 mo (2.7-20.7+), >=6 mo 68%, >=12 mo 40%; PFS 4.9 mo (2.9-6.7) and 9-mo OS 68% (NEJM 10-mg group); ORR 52% resistant (27) vs 31% sensitive (42)",
+   "duration": "Until progression/toxicity",
+   "source_ids": [
+    "s1",
+    "s14",
+    "s16"
+   ],
+   "location": "[1] 14.1 Table 19; [14] efficacy paragraph; [16] abstract Results",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "dellphi-304-primary",
+   "trial": "DeLLphi-304",
+   "n": 509,
+   "population": "SCLC progressing after 1 platinum regimen +/- PD-(L)1; ECOG 0-1",
+   "design": "Phase 3 open-label randomized 1:1",
+   "intervention": "Tarlatamab",
+   "comparator": "Topotecan 73% / lurbinectedin 18% / amrubicin 9%",
+   "endpoint": "OS",
+   "result": "OS 13.6 (11.1-NE) vs 8.3 (7.0-10.2) mo, HR 0.60 (0.47-0.77); PFS 4.2 vs 3.2, HR 0.72 (0.59-0.88); CFI<90 HR 0.60 (0.43-0.84), >=90 HR 0.65 (0.45-0.93) exploratory; G>=3 AEs (any cause) 54% vs 80%; AE discontinuation 5% vs 12%; interim cutoff 2025-01-29; label 6.1 tarlatamab arm only: serious 52%, fatal 8% (pneumonia 1.6%, cardio-respiratory arrest 1.6%, sepsis 0.8%, ICANS 0.4%), discontinuation 6%, no chemotherapy-arm fatal rate reported; CRS 56% (G3-4 1.2%) vs 1.2% (G3-4 0%)",
+   "duration": "Until progression/toxicity",
+   "source_ids": [
+    "s1",
+    "s18"
+   ],
+   "location": "[1] 14.1 Table 18 and subgroup paragraph; 6.1 DeLLphi-304 paragraph and Table 13; [18] abstract",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "dellphi-304-extended",
+   "trial": "DeLLphi-304 extended",
+   "n": 509,
+   "population": "Same ITT",
+   "design": "Extended follow-up, cutoff 2026-02-18",
+   "intervention": "Tarlatamab",
+   "comparator": "Chemotherapy",
+   "endpoint": "OS",
+   "result": "OS 13.6 (11.9-15.8) vs 8.4 (7.2-10.2), HR 0.62 (0.51-0.76); 12/24-mo OS 55.9/30.3 vs 39.0/14.9%; PFS HR 0.69 (0.57-0.84); ORR 35.4 vs 20.4%; DOR 7.1 (4.5-12.4) vs 5.5 (4.2-5.7) in 90 vs 52 responders; 12-mo DOR 41.6 vs 10.1%; G>=3 TEAEs 59.9 vs 80.7%; source states no serious TRAEs with onset >=12 mo but also one serious CRS event with onset >12 mo during rechallenge (unreconciled)",
+   "duration": "Until progression/toxicity",
+   "source_ids": [
+    "s19"
+   ],
+   "location": "[19] Results Efficacy; Table 1",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "obrien-2006",
+   "trial": "O'Brien 2006 (Study 478)",
+   "n": 141,
+   "population": "Relapsed SCLC not candidates for IV therapy",
+   "design": "Phase 3 randomized",
+   "intervention": "Oral topotecan + BSC",
+   "comparator": "BSC",
+   "endpoint": "OS",
+   "result": "6.0 (4.2-7.3) vs 3.2 (2.6-4.3) mo, HR 0.64 (0.45-0.90); 25.9 vs 13.9 weeks (abstract); PR 7%; toxic deaths 6%",
+   "duration": "Not stated in abstract",
+   "source_ids": [
+    "s3",
+    "s29"
+   ],
+   "location": "[3] 14.1 Table 3; [29] abstract",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "vonpawel-1999",
+   "trial": "von Pawel 1999",
+   "n": 211,
+   "population": "Responders relapsing >=60 d after first-line completion; ECOG <=2",
+   "design": "Phase 3 randomized",
+   "intervention": "IV topotecan",
+   "comparator": "CAV",
+   "endpoint": "ORR, TTP, OS",
+   "result": "ORR 24 vs 18%; OS 5.8 vs 5.7 mo, HR 1.04 (0.78-1.39), no significant difference (not an equivalence test); TTP HR 0.92 (0.69-1.22); DOR 3.3 vs 3.5 mo",
+   "duration": "q21d",
+   "source_ids": [
+    "s4",
+    "s30"
+   ],
+   "location": "[4] 14.2 Table 5; [30] abstract",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "eckardt-2007",
+   "trial": "Eckardt 2007",
+   "n": 309,
+   "population": "Responders, TFI >=90 d, ECOG <=2",
+   "design": "Phase 3 randomized",
+   "intervention": "Oral topotecan",
+   "comparator": "IV topotecan",
+   "endpoint": "ORR",
+   "result": "18.3 vs 21.9%, difference -3.6 (-12.6 to 5.5); OS 33.0 vs 35.0 weeks",
+   "duration": "q21d",
+   "source_ids": [
+    "s31"
+   ],
+   "location": "[31] abstract",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "baize-2020",
+   "trial": "Baize 2020",
+   "n": 162,
+   "population": "Responders relapsing >=90 d after completion; ECOG 0-2",
+   "design": "Phase 3 randomized open-label",
+   "intervention": "Carboplatin AUC5 + etoposide 100 mg/m2 d1-3 x6",
+   "comparator": "Oral topotecan x6",
+   "endpoint": "Central PFS",
+   "result": "4.7 (90% CI 3.9-5.5) vs 2.7 (2.3-3.2) mo, HR 0.57 (90% CI 0.41-0.73); OS not in abstract, full text paywalled, registry has no results, no open secondary source with OS values found (Europe PMC search); ESMO 2021 states comparable outcomes",
+   "duration": "6 cycles",
+   "source_ids": [
+    "s32",
+    "s37"
+   ],
+   "location": "[32] abstract Methods and Findings; [37] Second-line therapy and beyond paragraph (ref 69)",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "trigo-2020",
+   "trial": "Lurbinectedin basket (Trigo 2020)",
+   "n": 105,
+   "population": "One prior chemo line; ECOG <=2; no brain mets",
+   "design": "Phase 2 single-arm",
+   "intervention": "Lurbinectedin 3.2 mg/m2 q3w",
+   "comparator": "None",
+   "endpoint": "Investigator ORR",
+   "result": "ORR 35.2% (26.2-45.2) publication; registry 36.2% (27.0-46.1), DOR 5.3 (4.1-6.2) in 38, OS 8.1 mo; ESMO: resistant 22.2%, sensitive 45%, OS 9.3 mo",
+   "duration": "Until progression/toxicity",
+   "source_ids": [
+    "s23",
+    "s24",
+    "s37"
+   ],
+   "location": "[23] abstract; [24] results module SCLC cohort; [37] Other systemic therapies paragraph",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "atlantis",
+   "trial": "ATLANTIS",
+   "n": 613,
+   "population": "Relapsed after platinum",
+   "design": "Phase 3 randomized; primary G-CSF prophylaxis mandatory in both arms",
+   "intervention": "Lurbinectedin 2.0 + doxorubicin 40",
+   "comparator": "Topotecan or CAV",
+   "endpoint": "OS",
+   "result": "8.6 vs 7.6 mo, HR 0.97 (0.82-1.15)",
+   "duration": "Until progression/toxicity",
+   "source_ids": [
+    "s26"
+   ],
+   "location": "[26] abstract",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "lagoon",
+   "trial": "LAGOON",
+   "n": 724,
+   "population": "One platinum regimen, CTFI >=30 d, ECOG 0-2",
+   "design": "Phase 3 randomized 1:1:1",
+   "intervention": "Lurbinectedin 3.2; lurbinectedin 2.0 + irinotecan 75",
+   "comparator": "Topotecan or irinotecan",
+   "endpoint": "OS",
+   "result": "Lurbi OS 8.7 vs 10.7, HR 1.190 (0.959-1.476); combo 10.9 vs 10.7, HR 0.902 (0.729-1.116), IRC PFS 5.5 vs 4.2 HR 0.742 (0.595-0.926), ORR 50.4 vs 32.6%; lurbi PFS 3.4 vs 4.2 HR 1.411; DOR 3.0 vs 5.8; G>=3 TRAE 35.0/62.6/64.4%",
+   "duration": "q3w",
+   "source_ids": [
+    "s27",
+    "s28"
+   ],
+   "location": "[27] abstract; [28] registry",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "pietanza-2012",
+   "trial": "Temozolomide phase II",
+   "n": 64,
+   "population": "1-2 prior regimens",
+   "design": "Phase 2 single-arm",
+   "intervention": "Temozolomide 75 mg/m2 d1-21 q28",
+   "comparator": "None",
+   "endpoint": "ORR",
+   "result": "23% (12-37) sensitive; 13% (2-38) refractory; brain lesions 38% (14-68); MGMT methylated 38 vs 7% P=0.08",
+   "duration": "Until progression",
+   "source_ids": [
+    "s33"
+   ],
+   "location": "[33] abstract",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "ideate-lung01",
+   "trial": "IDeate-Lung01",
+   "n": 137,
+   "population": "ES-SCLC after >=1 platinum, <=3 lines; ECOG 0-1",
+   "design": "Phase 2",
+   "intervention": "I-DXd 12 mg/kg q3w",
+   "comparator": "None (8 mg/kg arm)",
+   "endpoint": "BICR ORR",
+   "result": "ORR 48.2% (39.6-56.9); DOR 5.3 (4.0-6.5); PFS 4.9 (4.2-5.5); OS 10.3 (9.1-13.3); CNS ORR 46.2% (65); adjudicated treatment-related ILD 12.4% (G3 2.9%, G5 n=2 1.5%) vs deaths summary 3 ILD/pneumonitis deaths with 1 adjudicated treatment related (unreconciled in source); prior DLL3 TCE ORR 72.7% (11)",
+   "duration": "Until progression/toxicity",
+   "source_ids": [
+    "s35"
+   ],
+   "location": "[35] Abstract; Results; Tables 2-3; ILD paragraph",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "obrixtamig-ph1",
+   "trial": "Obrixtamig phase I",
+   "n": 168,
+   "population": "DLL3+ SCLC/NEC",
+   "design": "Phase 1 dose escalation",
+   "intervention": "Obrixtamig",
+   "comparator": "None",
+   "endpoint": "MTD",
+   "result": "SCLC ORR B2/B3 21% (12.9-33.1); CRS 57% (G>=3 3%)",
+   "duration": "Until progression",
+   "source_ids": [
+    "s36"
+   ],
+   "location": "[36] abstract",
+   "verification": "author-source-checked-review-pending"
+  }
+ ],
+ "regimens": [
+  {
+   "id": "tarlatamab",
+   "name": "tarlatamab",
+   "population": "ES-SCLC progressing on/after platinum",
+   "dose": "1 mg C1D1; 10 mg C1D8, C1D15, then q2w; dex 8 mg IV pre C1D1/C1D8; NS 1 L post",
+   "schedule": "q2w after C1D15",
+   "duration": "until progression/toxicity",
+   "monitoring": "6-8 h C1D1/D8, D2/D9 check, label recommends 48 h within 1 h with caregiver (recommendation; no contraindications); CBC/LFT/bili before each dose to C5D15 then D1; restart per 2.4 Table 4 (>14 d after 1 mg, >21 d after D8, >28 d after later doses: repeat 1 mg step-up); full hold/discontinuation rules 2.5 Tables 5-7 and hypersensitivity 5.6; no dose reduction per 2.5; next-dose monitoring 6-8 h after G2 CRS, 22-24 h after G3 CRS and G2-3 neurologic toxicity incl. ICANS; boxed warning CRS and neurologic toxicity incl. ICANS",
+   "label_status": "FDA traditional approval 2025-11-19 (Imdelltra 1)",
+   "source_ids": [
+    "s1",
+    "s15"
+   ],
+   "location": "[1] 1, 2.1-2.5; [15]",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "topotecan-oral",
+   "name": "topotecan capsules",
+   "population": "Relapsed SCLC, prior CR/PR, >=45 d from end of first-line",
+   "dose": "2.3 mg/m2/d d1-5",
+   "schedule": "q21d",
+   "duration": "not stated",
+   "monitoring": "CBC; diarrhea; ILD",
+   "label_status": "FDA-labeled (Hycamtin capsules 1)",
+   "source_ids": [
+    "s3"
+   ],
+   "location": "1, 2.1-2.3, 5.1-5.3",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "topotecan-iv",
+   "name": "topotecan injection",
+   "population": "Platinum-sensitive SCLC progressing >=60 d after initiation of first-line",
+   "dose": "1.5 mg/m2/d d1-5 over 30 min; max 4 mg single dose",
+   "schedule": "q21d",
+   "duration": "not stated for SCLC",
+   "monitoring": "CBC; ILD; extravasation",
+   "label_status": "FDA-labeled (Hycamtin injection 1.2; generic Fresenius 1.2)",
+   "source_ids": [
+    "s4",
+    "s5"
+   ],
+   "location": "1.2, 2.1, 2.3, 2.5, 2.6",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "trilaciclib-topotecan",
+   "name": "trilaciclib before topotecan",
+   "population": "ES-SCLC receiving topotecan",
+   "dose": "240 mg/m2 IV over 30 min within 4 h before chemo each day",
+   "schedule": "each topotecan day",
+   "duration": "with chemotherapy",
+   "monitoring": "injection site; ILD",
+   "label_status": "FDA-labeled supportive (Cosela 1); 170 mg/m2 Child-Pugh B/C; wait 96 h after last dose before chemotherapy alone; ILD and hypersensitivity rules Table 1",
+   "source_ids": [
+    "s6"
+   ],
+   "location": "1, 2.1-2.2, 14 Study 3",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "carbo-etoposide-rechallenge",
+   "name": "carboplatin + etoposide rechallenge",
+   "population": "Sensitive relapse (>=90 d)",
+   "dose": "Carboplatin AUC5 d1; etoposide 100 mg/m2 d1-3",
+   "schedule": "q21d",
+   "duration": "6 cycles (Baize)",
+   "monitoring": "CBC, creatinine",
+   "label_status": "Guideline-supported off-label (ESMO II,B); etoposide label first-line only",
+   "source_ids": [
+    "s7",
+    "s32",
+    "s37"
+   ],
+   "location": "[7] Indications; [32] abstract; [37] recommendations",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "lurbinectedin-mono",
+   "name": "lurbinectedin monotherapy",
+   "population": "Relapsed SCLC (historical)",
+   "dose": "3.2 mg/m2 over 60 min",
+   "schedule": "q21d",
+   "duration": "until progression/toxicity",
+   "monitoring": "CBC, LFT, CPK; G-CSF",
+   "label_status": "Off-label; accelerated approval withdrawn 2026-09-30",
+   "source_ids": [
+    "s2",
+    "s10",
+    "s23"
+   ],
+   "location": "[2] Highlights, 2.1-2.5; [10] Zepzelca row; [23] abstract",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "temozolomide",
+   "name": "temozolomide",
+   "population": "Relapsed SCLC incl. brain lesions (phase II)",
+   "dose": "75 mg/m2/d d1-21",
+   "schedule": "q28d",
+   "duration": "until progression",
+   "monitoring": "CBC",
+   "label_status": "Off-label; label glioma only",
+   "source_ids": [
+    "s9",
+    "s33"
+   ],
+   "location": "[9] 1; [33] abstract",
+   "verification": "author-source-checked-review-pending"
+  }
+ ],
+ "eligibility_review": [
+  {
+   "trials": [
+    "DeLLphi-304"
+   ],
+   "source_ids": [
+    "s1",
+    "s18",
+    "s20",
+    "s48"
+   ],
+   "parent_eligibility": "Protocol 20210004 dated 19 July 2024 sections 5.1-5.2 (pp 58-62): histologic/cytologic SCLC with progression after 1 platinum regimen for ES or LS (LS recurrence and adjuvant EP allowed; EP/anti-PD-(L)1 then maintenance = 1 regimen); prior PD-(L)1 required where SOC or ineligible; candidate for any of 3 SOC per investigator (criterion 104); measurable RECIST; ECOG 0-1; life expectancy 12 weeks; ANC >=1.5, plt >=100, Hb >9; eGFR >30; AST/ALT <3x ULN; SpO2 >90%; EF >=50%. Excluded symptomatic CNS mets (untreated asymptomatic without steroids/local therapy allowed; treated criteria redacted), leptomeningeal disease, prior severe/life-threatening immune AEs, immune CNS events, recurrent G>=2 pneumonitis, active autoimmune disease that required systemic treatment (except replacement therapy) within the past 2 years (criterion 204), ILD/active pneumonitis, prior tarlatamab/DLL3/SOC agent, >1 prior regimen, anticancer therapy within 21 days (chemo 14 days), palliative RT within 7 days, transformed NSCLC (mixed predominant SCLC allowed).",
+   "enrolled": "509 randomized (254 vs 255) between 2023-05-31 and 2024-07-30; 688 screened (extended report)",
+   "analyzed_subset": "ITT 254 vs 255 for OS/PFS; safety 252 vs 244; CFI <90 n=223 and >=90 n=286 exploratory; PRO week-18 completers subset",
+   "protocol_vs_enrollment": "Posted protocol is dated 19 July 2024, near the end of enrollment; earlier versions not retrieved, so criteria for early enrollees are unverified.",
+   "discrepancy": "Label indication says ES-SCLC; protocol admitted recurrence after LS-SCLC treatment."
+  },
+  {
+   "trials": [
+    "DeLLphi-301"
+   ],
+   "source_ids": [
+    "s1",
+    "s16",
+    "s17"
+   ],
+   "parent_eligibility": "Registry: relapsed/refractory SCLC after 1 platinum regimen and >=1 other line; archival or fresh tissue; ECOG 0-1; measurable; treated brain mets eligible; excluded untreated or symptomatic brain mets, leptomeningeal disease, ILD/pneumonitis, severe prior IO toxicity, indwelling lines, hypophysitis, prior tarlatamab.",
+   "enrolled": "Registry 222 across parts 1-3; NEJM 220 treated (10 mg and 100 mg)",
+   "analyzed_subset": "Label efficacy 99 at 10 mg; platinum sensitivity known for 69 (27 resistant, 42 sensitive)",
+   "protocol_vs_enrollment": "Protocol not retrieved; current registry eligibility is not historical eligibility.",
+   "discrepancy": "Platinum-resistance clock: label from first-line platinum therapy, FDA 2024 notice from last platinum dose."
+  },
+  {
+   "trials": [
+    "Lurbinectedin basket",
+    "LAGOON",
+    "ATLANTIS"
+   ],
+   "source_ids": [
+    "s23",
+    "s24",
+    "s25",
+    "s26",
+    "s27",
+    "s28",
+    "s37"
+   ],
+   "parent_eligibility": "Basket: one prior chemo line, ECOG <=2, no brain mets. LAGOON: one platinum line, CTFI >=30 d independent of IO maintenance, ECOG <=2, >=70% prior PD-(L)1, treated stable CNS mets, no prior topo-I/lurbinectedin, PCI >=2 weeks earlier. ATLANTIS: relapse after platinum (abstract).",
+   "enrolled": "Basket 105; LAGOON 724 randomized (registry 705); ATLANTIS 613",
+   "analyzed_subset": "Basket all treated; LAGOON ITT by group; ATLANTIS ITT 307 vs 306",
+   "protocol_vs_enrollment": "Basket and ATLANTIS protocols downloaded but not used for values; LAGOON protocol not posted.",
+   "discrepancy": "Basket ORR 35.2% (publication) vs 36.2% (registry); OS 9.3 (ESMO) vs 8.1 (registry). LAGOON 724 vs 705."
+  },
+  {
+   "trials": [
+    "O'Brien 2006",
+    "von Pawel 1999",
+    "Eckardt 2007",
+    "Baize 2020"
+   ],
+   "source_ids": [
+    "s3",
+    "s4",
+    "s29",
+    "s30",
+    "s31",
+    "s32"
+   ],
+   "parent_eligibility": "O'Brien: not candidates for IV therapy (label: prior responders >=45 d). von Pawel: responders >=60 d after completion, ECOG <=2. Eckardt: CR/PR, TFI >=90 d, ECOG <=2. Baize: responders to platinum-etoposide, >=90 d after completion, ECOG 0-2.",
+   "enrolled": "141; 211; 309; 164 (162 ITT)",
+   "analyzed_subset": "ITT in each",
+   "protocol_vs_enrollment": "Protocols not retrieved; all pre-immunotherapy.",
+   "discrepancy": "IV topotecan label 1.2 (60 d after initiation) vs 14.2 (60 d after completion)."
+  },
+  {
+   "trials": [
+    "IDeate-Lung01"
+   ],
+   "source_ids": [
+    "s35"
+   ],
+   "parent_eligibility": "ES-SCLC, >=1 platinum line, <=3 lines (amended to 2-3 during part 2), ECOG 0-1, asymptomatic treated or untreated brain mets eligible, ILD excluded, not B7-H3 selected.",
+   "enrolled": "183 (88 part 1, 95 part 2)",
+   "analyzed_subset": "Total 12 mg/kg 137; CNS BICR 65; prior DLL3 TCE 11",
+   "protocol_vs_enrollment": "Amendment during part 2 documented in Methods; protocol not retrieved.",
+   "discrepancy": "None identified."
+  }
+ ],
+ "limitations": [
+  "Journal-editor review of hash 1c9c3ad7 requested changes (3 major, 12 minor) plus one open specialist minor; each applied item re-verified against retrieved sources; delivered-text errors logged in the integrity ledger.",
+  "Rebiopsy at atypical relapse is an author suggestion that no retrieved source addresses.",
+  "Specialist review of hash 596d3aeb requested changes (3 major, 10 minor); each applied item was re-verified against retrieved sources; delivered-text errors logged in the integrity ledger.",
+  "Baize OS still unretrieved after PMC, Europe PMC, registry NCT02738346 (no results) and a Europe PMC secondary-source search (PMC10061131 does not quote OS values).",
+  "Approved 2026-12-14 at hash a8e3b293 by separate AI disease-specialist and journal-editor review agents (not human specialist sign-off); remaining minor findings are listed in review.json.",
+  "NEJM full texts for DeLLphi-301 and DeLLphi-304 access-limited; abstract, label, FDA notices, posted protocol and the open extended-follow-up manuscript used instead. DeLLphi-304 brain-metastasis subgroup and ORR at primary analysis not taken from the NEJM paper.",
+  "DeLLphi-304 protocol text layer unreadable; eligibility read from rendered page images; treated-brain-metastasis criteria redacted in the posted copy; only the 19 July 2024 version retrieved.",
+  "Trigo 2020, Baize 2020, LAGOON, ATLANTIS, topotecan phase III trials and Pietanza 2012 read as abstracts only; Baize OS and Trigo CFI subgroups not read in primary full text (Trigo subgroups taken from the ESMO summary and labelled as such).",
+  "No prospective data on therapy after tarlatamab progression or on rechallenge after permanent discontinuation were found in retrieved sources.",
+  "No retrieved trial reports outcomes by prior PCI.",
+  "ASCO-Ontario Health 2023 guideline recommendations not read (abstract only).",
+  "Integrity-ledger pre-check: most likely root causes for this artefact are RC1 (unsourced specificity) and RC3 (qualifier loss in transit, e.g., single-arm, exploratory and analysis-set qualifiers). No own-work integrity failure identified in this execution."
+ ],
+ "guideline_coverage": {
+  "nccn": "license-restricted-not-used-by-ai",
+  "bibliography_reconciled": false,
+  "note": "NCCN text not opened. Reconciliation pending licensed human review; never claimed complete.",
+  "esmo": "ESMO 2021 read (predates tarlatamab, IMforte, LAGOON); follow-up schedule [V, C] and [II, C] and Baize comparable-outcomes statement used",
+  "asco": "ASCO-Ontario Health 2023 abstract only; recommendations not read"
+ },
+ "label_status_as_of_2026_12_14": {
+  "tarlatamab": "FDA traditional approval 2025-11-19 for ES-SCLC progressing on/after platinum (accelerated 2024-05-16; verified-clinical-benefit list); Imdelltra USPI published 2026-09-25",
+  "lurbinectedin": "Relapse monotherapy accelerated approval withdrawn 2026-09-30; current Zepzelca indication only maintenance with atezolizumab after atezolizumab-carboplatin-etoposide (approved 2025-10-02); USPI published 2026-10-02",
+  "topotecan_oral": "FDA-labeled relapsed SCLC after prior CR/PR and >=45 days from end of first-line",
+  "topotecan_iv": "FDA-labeled single agent for platinum-sensitive SCLC progressing >=60 days after initiation of first-line",
+  "trilaciclib": "FDA-labeled to decrease myelosuppression before topotecan-containing regimens for ES-SCLC",
+  "pembrolizumab_nivolumab_sclc": "Accelerated approvals withdrawn 2021-03-30 and 2020-12-29",
+  "others": "No other relapsed-SCLC approval in FDA notification list through 2026-12-10; ongoing accelerated list (2026-12-11) has no SCLC row; ifinatamab deruxtecan, obrixtamig, sacituzumab govitecan (SCLC), YL201, ZG006 investigational; temozolomide, CAV, platinum rechallenge off-label"
+ },
+ "publication_status": "approved-ai-review",
+ "publication_status_note": "Approved by separate AI disease-specialist and journal-editor review agents; see review.json for the approved content hash."
+}

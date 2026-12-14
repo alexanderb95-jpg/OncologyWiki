@@ -1,0 +1,419 @@
+{
+  "schema_version": 1,
+  "requested_at": "2026-12-13",
+  "scope": "Adult NSCLC and SCLC comprehensive reference",
+  "status": "approved-local-synced-not-deployed",
+  "batches": [
+    {
+      "id": "curative",
+      "chapters": [
+        "lung/reference/diagnosis-staging-testing",
+        "lung/nsclc/early-localized",
+        "lung/nsclc/resectable-perioperative",
+        "lung/nsclc/unresectable-stage-iii"
+      ]
+    },
+    {
+      "id": "metastatic",
+      "chapters": [
+        "lung/nsclc/metastatic-first-line",
+        "lung/nsclc/metastatic-subsequent-therapy",
+        "lung/nsclc/cns-oligometastatic-progression"
+      ]
+    },
+    {
+      "id": "molecular",
+      "chapters": [
+        "lung/nsclc/egfr",
+        "lung/nsclc/alk",
+        "lung/nsclc/ros1",
+        "lung/nsclc/braf",
+        "lung/nsclc/met",
+        "lung/nsclc/ret",
+        "lung/nsclc/ntrk",
+        "lung/nsclc/kras",
+        "lung/nsclc/her2",
+        "lung/nsclc/nrg1"
+      ]
+    },
+    {
+      "id": "sclc",
+      "chapters": [
+        "lung/sclc/limited-stage",
+        "lung/sclc/extensive-stage",
+        "lung/sclc/relapsed-refractory"
+      ]
+    }
+  ],
+  "completion_requirements": [
+    "All 20 chapter pairs and source ledgers",
+    "Independent specialist and editor approvals on final hashes",
+    "Versioned guideline-reference reconciliation or visible access limits",
+    "Deployed pages and evidence database readback"
+  ],
+  "exclusions": [
+    "Mesothelioma",
+    "Thymic tumors",
+    "Pulmonary carcinoids",
+    "GU clinical revisions",
+    "New automated monitoring schedule"
+  ],
+  "author_assignments": {
+    "core": "01a27215-368f-7140-b0a4-4cc479543764",
+    "metastatic-and-egfr-alk": "01a27215-3755-78c3-af33-95bd44313a5c",
+    "molecular-other": "01a27215-37c1-78e1-9539-19035202dcaa",
+    "sclc": "01a27215-3839-7182-86de-c2007efe2766"
+  },
+  "guideline_access": {
+    "nsclc_pdf": "NCCN NSCLC Version 2.2027 (12/04/26), retrieved 2026-12-13 through the owner's signed-in Chrome session; sha256 26179e6ebecb7c8e5067520f0ed695777bc68b18520a992490ddf1468287cc24; kept in clinical scratch only",
+    "sclc_pdf": "NCCN SCLC Version 1.2027 (07/01/26), retrieved 2026-12-13 the same way; sha256 e91b05af08ee3e55528df41c9e1123253762542fd05c877c2dc2cd249302d6c1; scratch only",
+    "scratch_path": "/Volumes/EXTERNAL_USB/Mac-offload-20261208/Documents/ChatGPT/Clinical/work/lung-handbook-20261213/nccn/",
+    "status": "license-restricted: NCCN EULA notice prohibits use with any AI system; not used for AI authoring or review. Reconciliation pending licensed human review.",
+    "browser": "Built-in browser shows NCCN login; owner Chrome session authenticated",
+    "ai_use": "Coordinator downloaded both PDFs via the owner Chrome session, extracted text and read only version lines and the license notice before the restriction was flagged by the LS-SCLC author; instruction to authors retracted the same hour."
+  },
+  "chapter_status": {
+    "lung/reference/diagnosis-staging-testing": {
+      "state": "approved-local-not-deployed",
+      "location": "pathways/lung/reference/diagnosis-staging-testing",
+      "author_ids": [
+        "a53e9c6e3d707a696"
+      ],
+      "hash": "1be15952503c270bffc3c18f1d7465c845d01829deabc56837800528edaa2b30",
+      "notes": " | specialist r1 changes-requested (3 major); author applied 12/12; INC-549..553. | 2026-12-14: author applied editor r1 (3 major) + s12; INC-570..574; editor re-review; specialist final confirmation pending a slot. | 2026-12-14: final residuals applied (INC-578..580); editor confirming, specialist next."
+    },
+    "lung/nsclc/early-localized": {
+      "state": "approved-local-not-deployed",
+      "hash": "70ca429e1c617156da7107b9c4f7f58b13daf3100d46c3285a5f5c2e5e9f709a",
+      "author_ids": [
+        "a023891b73a299078"
+      ],
+      "location": "pathways/lung/nsclc/early-localized"
+    },
+    "lung/nsclc/resectable-perioperative": {
+      "state": "approved-local-not-deployed",
+      "hash": "eee437fc9c7e7d4b9f8dc96bdb609e2cc3def196178676d15b8dd380d2fa9e66",
+      "author_ids": [
+        "aa210b4e545d34ecb"
+      ],
+      "location": "pathways/lung/nsclc/resectable-perioperative"
+    },
+    "lung/nsclc/unresectable-stage-iii": {
+      "state": "approved-local-not-deployed",
+      "location": "pathways/lung/nsclc/unresectable-stage-iii",
+      "note": "Author read NCCN before correction and rewrote without it. Ledger regenerated 20:55 by its own generator via a scratch-name collision; hash unchanged from author report.",
+      "author_ids": [
+        "01a27215-368f-7140-b0a4-4cc479543764",
+        "ad43fbfd188526405"
+      ],
+      "hash": "432a624772fca0f506aa3a82fede920a451439b6918a82522b8c997b35121400",
+      "notes": " | 2026-12-13: editor r1 approved with 8 minors at 20950193; author to integrate editor minors + specialist line-73 adjacency, then both reviewers re-confirm final hash."
+    },
+    "lung/nsclc/metastatic-first-line": {
+      "state": "approved-local-not-deployed",
+      "hash": "60d596939d5c32ce4a1564fa64f5cec1ee9e5d52b5bd3cd8a408a2a3769efd51",
+      "author_ids": [
+        "afddf8986409fc7c5",
+        "claude-author-nsclc-1l-20261214"
+      ],
+      "location": "pathways/lung/nsclc/metastatic-first-line"
+    },
+    "lung/nsclc/metastatic-subsequent-therapy": {
+      "state": "approved-local-not-deployed",
+      "author_ids": [
+        "a55cc639f55f0071f"
+      ],
+      "location": "pathways/lung/nsclc/metastatic-subsequent-therapy",
+      "hash": "a370bf415019fe7c052fb4a6a2ba1d76aa52dd5af56711aedf2748a670a6b486"
+    },
+    "lung/nsclc/cns-oligometastatic-progression": {
+      "state": "approved-local-not-deployed",
+      "author_ids": [
+        "ad1f21eb14aeeb7bf"
+      ],
+      "location": "pathways/lung/nsclc/cns-oligometastatic-progression",
+      "hash": "59bb8c8072029d2a864657d9b2e867b0e0d6b24fe2e6aa35f9247ceea48728e6"
+    },
+    "lung/nsclc/egfr": {
+      "state": "approved-local-not-deployed",
+      "author_ids": [
+        "a42ce990e8907204f"
+      ],
+      "notes": "2026-12-13: author started under AUTHOR_BRIEF.md. | specialist r1 changes-requested (1 major: PD-(L)1-then-osimertinib irAE omission); author applied 10; INC-562..565. | 2026-12-14: editor r1 (1 major, 10 minor) + specialist residuals applied (INC-581..584); both reviewers confirming.",
+      "hash": "93a59d36ea0ff4057ce4a4606ab3634e90f75dd6979192db33bb6dff7361b32b",
+      "location": "pathways/lung/nsclc/egfr"
+    },
+    "lung/nsclc/alk": {
+      "state": "approved-local-not-deployed",
+      "author_ids": [
+        "afcb60df8f8dd8174"
+      ],
+      "notes": "2026-12-13: author started under AUTHOR_BRIEF.md. | specialist r1 changes-requested (1 major statin/inducer); author applied 12, declined 05 citing Xalkori 14.1; INC-554..558.",
+      "hash": "b22197136c53d19efe4dc6a3ffd75735b7bf37da6409122f8d7473b98268182e",
+      "location": "pathways/lung/nsclc/alk"
+    },
+    "lung/nsclc/ros1": {
+      "state": "approved-local-not-deployed",
+      "location": "pathways/lung/nsclc/ros1",
+      "note": "Author opened NCCN text before correction; reports all NCCN-derived content removed or re-sourced.",
+      "author_ids": [
+        "01a27215-37c1-78e1-9539-19035202dcaa",
+        "a10c809014d294cbf"
+      ],
+      "hash": "8d302b45b5ce0b097d4bd93bbfdb1adea98df29e0b5c7a15a2f49a3a3db71b17",
+      "notes": " | 2026-12-13: editor r1 changes-requested (major mixed grade>=3 definitions); author revised; delta re-review by specialist and editor on 8d302b45."
+    },
+    "lung/nsclc/braf": {
+      "state": "approved-local-not-deployed",
+      "location": "pathways/lung/nsclc/braf",
+      "note": "Author opened NCCN text before correction; reports all NCCN-derived content removed.",
+      "author_ids": [
+        "01a27215-37c1-78e1-9539-19035202dcaa",
+        "a1a226316f97ec874"
+      ],
+      "hash": "56999e51479f606a419c9c9ee88e19b98034183f5ca8782a888f3d919ca471b0",
+      "notes": " | 2026-12-13: editor r1 changes-requested (major dabrafenib LVEF threshold = specialist braf-ds-13); author revising."
+    },
+    "lung/nsclc/met": {
+      "state": "approved-local-not-deployed",
+      "notes": "2026-12-14: author started under AUTHOR_BRIEF.md. | EGFR pointer target now exists (promoted).",
+      "hash": "bb560c74828511104920f39788416713250b5f53c0e895078c903764c82bf15d",
+      "author_ids": [
+        "a9c78b0e81aadf9ec",
+        "claude-author-met-20261214"
+      ],
+      "location": "pathways/lung/nsclc/met"
+    },
+    "lung/nsclc/ret": {
+      "state": "approved-local-not-deployed",
+      "notes": "2026-12-14: author started under AUTHOR_BRIEF.md.",
+      "hash": "4de2b16150dbc58aefdcc62bb775e8d5cd9b8691847d56a59431bc33ec9e1b96",
+      "author_ids": [
+        "a0949461d64d632a8",
+        "claude-author-ret-20261214"
+      ],
+      "location": "pathways/lung/nsclc/ret"
+    },
+    "lung/nsclc/ntrk": {
+      "state": "approved-local-not-deployed",
+      "notes": "2026-12-14: author started under AUTHOR_BRIEF.md.",
+      "hash": "364e7bf924c81ea240739fb192b4cb467a2510e052537f03477a2b46bb3f0078",
+      "author_ids": [
+        "a0325e119e90938d5",
+        "claude-author-ntrk-20261214"
+      ],
+      "location": "pathways/lung/nsclc/ntrk"
+    },
+    "lung/nsclc/kras": {
+      "state": "approved-local-not-deployed",
+      "notes": "2026-12-14: author started under AUTHOR_BRIEF.md.",
+      "hash": "5e8371ec6cb987383dabf26a380f6eb3ddd70364785446d532d4ff7ba0a389e7",
+      "author_ids": [
+        "ab9f8190b79b9d8b4",
+        "claude-author-kras-20261214"
+      ],
+      "location": "pathways/lung/nsclc/kras"
+    },
+    "lung/nsclc/her2": {
+      "state": "approved-local-not-deployed",
+      "hash": "4c77a9418606d3a06313c0cc8df7149ad079357b68fd1165a536deb234d6355b",
+      "author_ids": [
+        "a0b8e7c1b9f4f89bd",
+        "claude-author-her2-20261214"
+      ],
+      "location": "pathways/lung/nsclc/her2"
+    },
+    "lung/nsclc/nrg1": {
+      "state": "approved-local-not-deployed",
+      "hash": "0597922f8c45723bccc074955a5ad434d1109aaf737938ae8cfb18be40aeea96",
+      "author_ids": [
+        "a115145f6dfb10ea4",
+        "claude-author-nrg1-20261214"
+      ],
+      "location": "pathways/lung/nsclc/nrg1"
+    },
+    "lung/sclc/limited-stage": {
+      "state": "approved-local-not-deployed",
+      "location": "pathways/lung/sclc/limited-stage",
+      "note": "Codex author draft; prior review status not reused.",
+      "author_ids": [
+        "01a27215-3839-7182-86de-c2007efe2766",
+        "aa14bdd780ba36bf7"
+      ],
+      "hash": "47efe060e80c0615b0eb5fcea36d4c7e93a7383637b3d523c812a37b736c6ead"
+    },
+    "lung/sclc/extensive-stage": {
+      "state": "approved-local-not-deployed",
+      "author_ids": [
+        "a0c578c2da50c4086"
+      ],
+      "notes": "2026-12-13: author started under AUTHOR_BRIEF.md. | specialist r1 changes-requested (2 major: IMpower133 PD-L1 subgroup; brain-met eligibility); author applied 9/9; INC-543..548 ledgered. | editor r1 approved with 12 minors; author integrated (4 adapted to sources); INC-566..569; both reviewers confirming final hash. | 2026-12-14: ES-SPEC-10..12 + ed-13 applied (INC-575..577); specialist confirming, editor next.",
+      "hash": "c4120c9d734b6297b639b65172ea01485fe5256861add4a4f69c8676ba607e68",
+      "location": "pathways/lung/sclc/extensive-stage"
+    },
+    "lung/sclc/relapsed-refractory": {
+      "state": "approved-local-not-deployed",
+      "hash": "a8e3b293241a17d78d3e1c6aeacf444d3dda5490862e26b9bdbb7c7fe04aca35",
+      "author_ids": [
+        "a3d2368b8828f64ab",
+        "claude-author-sclc-relapsed-20261214"
+      ],
+      "location": "pathways/lung/sclc/relapsed-refractory"
+    }
+  },
+  "draft_location": "drafts/lung/ (outside pathways; promoted only after both final-hash approvals)",
+  "publishing": {
+    "site_project_id": "appgprj_6ad6621a4e088191b0befaf24d251590",
+    "status": "blocked-in-claude-session",
+    "reason": "Native ChatGPT Sites save/deploy tools are not available to the Claude Code session; Codex Sites plugin 1.2.6 requires its connector.",
+    "state": "blocked",
+    "blocker": "Native Sites publishing tools (Sites build-site.mjs / save_site_version / deploy_private_site_version) are not available in this Claude Code session. Local build staged at med-onc-handbook-site/public; project appgprj_6ad6621a4e088191b0befaf24d251590 unchanged.",
+    "synced_at": "2026-12-14"
+  },
+  "coordinator_decisions": [
+    {
+      "date": "2026-12-14",
+      "decision": "Preoperative chemoimmunotherapy for resectable tumors >=4 cm or node positive (including operable T2b N0) is owned by lung/nsclc/resectable-perioperative, matching label wording; early-localized flags and routes. Resectable-perioperative scope line 11 must be corrected after its specialist round.",
+      "trigger": "EL-SPEC-01",
+      "corroborated_by": "RP-SPEC-001 (independent resectable specialist); boundary to be defined by TN descriptors with edition stated in both chapters"
+    },
+    {
+      "date": "2026-12-14",
+      "decision": "Amended scope: resectable-perioperative owns any resectable NSCLC with N1-N2, primary >=4 cm, or T3-T4 primary of any size (including T3-T4 N0 <4 cm). Early-localized routes 'stage IIB or higher' (v9 T3N0=IIB, T4N0=IIIA) there, so no early-localized change needed.",
+      "trigger": "RP-SPEC-015; original coordinator wording shared the gap"
+    },
+    {
+      "date": "2026-12-14",
+      "decision": "Medically inoperable stage II NSCLC (T1-T2 N1 or T3 N0) is outside the stated scope of early-localized, resectable-perioperative and unresectable-stage-iii. Record as an explicit coverage gap in the resectable-perioperative routing line; no new clinical content added in this request.",
+      "trigger": "ED-RP-001(d)"
+    },
+    {
+      "date": "2026-12-14",
+      "decision": "Promoted lung chapters still carry the author-draft status line ('Author draft held pending independent ... review. Not approved/published'), which renders on the site and is now inaccurate. The line is inside the hashed content, so after all chapters are promoted a single author agent will replace it with an accurate, non-overclaiming status (local independent approval; NCCN reconciliation pending licensed human review; not a comprehensive verification claim), and fresh independent specialist and editor reviewers will confirm a status-line-only mechanical diff for each chapter before review.json is updated. No clinical text changes.",
+      "also_fix": "metastatic-subsequent-therapy evidence.md line 25 and dotphrase CNS pointer carry a '(draft)' label for the CNS chapter; remove in the same status-only pass once CNS is promoted.",
+      "also_fix_required_before_deploy": "cns-oligometastatic-progression evidence.md line 149: JLGK0901 'margin upper 95% CI of HR 1.30' unsourced; source it from a retrievable full text or replace with 'margin value not stated in abstract (p for non-inferiority <0.0001)'."
+    }
+  ],
+  "human_action_items": [
+    "Confirm AJCC 7th edition lung stage grouping T3 N0 = stage IIB against the licensed AJCC Cancer Staging Manual 7th ed. (early-localized EL-SPEC-07).",
+    "Retrieve Pragmatica-Lung (S2302) AACR 2026 CT140 final-analysis abstract via a non-automated route (automated access hit a bot check); replace interim numbers in metastatic-subsequent-therapy, labelled congress-only.",
+    "Decide whether a future chapter or scope amendment should cover medically inoperable stage II NSCLC (T1-T2 N1, T3 N0); currently a disclosed coverage gap."
+  ],
+  "conference_highlights_lung": {
+    "state": "approved-local-not-deployed",
+    "combined_hash": "7ebe5d75d59e3ab4dbfa6bae41a07a8b8bc3f120f9b630d893dbb1dc8e2ce915",
+    "author_ids": [
+      "a8718eeee03e89fb6",
+      "claude-author-lung-conference-20261214"
+    ],
+    "gate": "held: stale disease-specialist and journal-editor reviews (expected)"
+  },
+  "test_runs": [
+    {
+      "date": "2026-12-14",
+      "python": "45 passed, 7 subtests",
+      "node": [
+        "test_lung_database PASS",
+        "test_handbook_ui PASS",
+        "test_workspace_notes PASS",
+        "test_server PASS"
+      ],
+      "validate_reviews": "chapters pass (54); conference held: stale reviews (expected pending re-review)",
+      "build_wiki": "59 articles"
+    },
+    {
+      "date": "2026-12-14",
+      "validate_reviews": "passed 55 chapters + conference",
+      "build_wiki": "60 articles",
+      "pytest": "45 passed, 7 subtests",
+      "node": [
+        "test_handbook_ui PASS",
+        "test_lung_database PASS",
+        "test_workspace_notes PASS",
+        "test_server PASS"
+      ],
+      "sync_handbook_site": "ok",
+      "build_handbook_site": "staged public/"
+    }
+  ],
+  "status_line_pass": {
+    "author_id": "a3d2e4efb12faa7c9",
+    "snapshot": "/private/tmp/claude-501/s/082217583197/scratchpad/pre-status-pass/",
+    "state": "approved",
+    "diffstat": "41 files, +66/-46; status line, changelog bullet, review_scope append, CNS ev-line-149 location, 3 subsequent '(draft)' labels",
+    "jlgk0901": "author reports PMID 24621620 abstract Methods states margin HR 1.30; cell unchanged; audit location made exact; pending independent confirmation",
+    "known_preexisting_gap": "Some source-audit claim texts lost nested-bullet indentation and do not match their lines verbatim (cns 3, met 17, metastatic-first-line 15, subsequent 12, unresectable-stage-iii 6); unchanged by this pass; follow-up cleanup.",
+    "round1": {
+      "specialist": "a1a096fea752122dc approved all 20 with minors (date x4, open-findings wording x5, nonexistent limitations pointer x20, residual draft wording x8)",
+      "editor": "a8ea477067f33c943 changes-requested all 20: reviewers not identified as AI agents (major); pointer to nonexistent section and stale audit limitations (major)",
+      "coordinator_incidents": [
+        "INC-825",
+        "INC-826"
+      ]
+    },
+    "final": {
+      "author": "a3d2e4efb12faa7c9 (3 passes; INC-827–832)",
+      "specialist": "a1a096fea752122dc approved 20/20 round 3",
+      "editor": "a8ea477067f33c943 approved 20/20 round 3 (self-logged INC-833)",
+      "hashes": {
+        "lung/nsclc/alk": "2dcee60679ff4236253f5297bc60d24acf9b7cadfe5c301b9b2d74fb3179eceb",
+        "lung/nsclc/braf": "b7011740574e55b4f27a8ed1245e6c8ac11aca0a8ab9deaf9ae6fcffc068ba6d",
+        "lung/nsclc/cns-oligometastatic-progression": "8ba4f2bac4cb4b3577b83c66d309569e8bc7d21a80894d09bb4c6b9f36ae6e2f",
+        "lung/nsclc/early-localized": "44299bb40acb870bad9a62932a1a3e651eb78572af36a03f9472d60d75facd09",
+        "lung/nsclc/egfr": "98f0ff8cacec2ddc0ffd00adeaf62b974942359baacae02bfd5b0261e66d103e",
+        "lung/nsclc/her2": "09b4b1faa04076a2564b0f8ce41e81ae84e83bba77e182c087524e9988cd3dae",
+        "lung/nsclc/kras": "4cb33df762fba0d246f9a33614005a44e7951c4fbaceee1fcd70daa8515d3583",
+        "lung/nsclc/met": "5648324f768515df68bba74d94d4d20700b7840d466283379f450e9d33170849",
+        "lung/nsclc/metastatic-first-line": "05c3a7db17b4a022051750cbb0a1f7a799fd430d9e02a69acaa6054bf1437f7e",
+        "lung/nsclc/metastatic-subsequent-therapy": "f8389b051705f44eb46a7b3162e5354ca545ba8dc834f7b9e53db554890a1c9f",
+        "lung/nsclc/nrg1": "898afea776a0bb779a4770fe2e911113b02140befea51e8324a3cffdcbbc430c",
+        "lung/nsclc/ntrk": "68d4dde0df0e555c21458bee653a90f66420ea2d073627deb9883173e38e7dff",
+        "lung/nsclc/resectable-perioperative": "5590dc936562a6e879c79c4b0d9786b876573d014176e5a9f5c1493b9488a013",
+        "lung/nsclc/ret": "00d87572bf082fd181bf1ee260788c55abaf0005a0e147fef2ced49287f17f7e",
+        "lung/nsclc/ros1": "a826f83da82bebb105db8c7f78b21e9c4bac0c56360b4a2a21012670e98eb8c9",
+        "lung/nsclc/unresectable-stage-iii": "3a219c4d207c471c32bdf435f35548df749dd9e9475b4ca9e2efca45dffb0b7b",
+        "lung/reference/diagnosis-staging-testing": "dd4688b9326cb9ea01c7990a84bfff7749fdc6417d3d55b4707885c3117571ba",
+        "lung/sclc/extensive-stage": "e2bdf84a3144dd82c42bf9ceab7a9052f9cb2314725cbceb9b8f694130a06394",
+        "lung/sclc/limited-stage": "978175e771f7129eeaf43a360a2e32361ab0347b5b0fdc508bfe42c5436cc531",
+        "lung/sclc/relapsed-refractory": "951c132d7d21b3bffbae9c82ad0a38187a865c33d9a4207c2bc65d84291ce7e1"
+      },
+      "prior_reviews": "archived in each review.json prior_reviews"
+    }
+  },
+  "follow_ups": [
+    "Per-claim verification value 'author-source-checked-review-pending' is a fixed AUTHOR_BRIEF schema value; decide whether to add an approved state.",
+    "Pre-existing claim-text vs source-line mismatches: cns 3, met 17, metastatic-first-line 15, metastatic-subsequent-therapy 12, unresectable-stage-iii 6.",
+    "Conference lung item open minors: dellphi304-brainmet-qualifier, lung-r2-protocol-version-consequence.",
+    "Review timestamps corrected 2026-12-14 to saved round-file mtimes (INC-835); gate now rejects future timestamps."
+  ],
+  "algorithm_figures": {
+    "state": "approved",
+    "preference": "EP-016",
+    "date": "2026-12-14",
+    "authors": [
+      "a82925e740b73b050",
+      "a8915aeeea70c5f22",
+      "claude-author-lung-algo-revision-20261214"
+    ],
+    "reviewers": {
+      "disease-specialist": "a48a4446605ca44ea",
+      "journal-editor": "a3cdaa2c6cfa27f31"
+    },
+    "rounds": [
+      "algo-*-r1 (specialist: met changes-requested, 1 major; editor: 20 approved, 16 minor)",
+      "algo-*-r2 (both 20 approved after qualifier revision)",
+      "algo-*-r3 (7 status lines confirmed)"
+    ],
+    "hashes": "docs/lung-reviews/rounds/algo-r3-hashes.json",
+    "open_minor_examples": [
+      "egfr resistance nodes only under osimertinib alone",
+      "cns SINDAS label length; HA-WBRT hippocampal condition",
+      "master lacks adjuvant IO durations and ECOG 0-1 for stage IV",
+      "relapsed third-line branch label"
+    ],
+    "gaps": [
+      "No Pancoast/superior sulcus content in any lung chapter",
+      "EGFR and ALK chapters cite adjuvant osimertinib/alectinib only as label pointers (no ADAURA/ALINA trial label there)"
+    ]
+  }
+}

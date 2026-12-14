@@ -1,0 +1,3363 @@
+{
+ "schema_version": 1,
+ "setting_id": "lung/reference/diagnosis-staging-testing",
+ "searched_at": "2026-12-13",
+ "cutoff": "2026-12-13",
+ "author_agent_id": null,
+ "author_execution_id": "claude-author-dxref-20261213",
+ "author_session_id": null,
+ "author_role": "clinical AUTHOR only (Claude subagent; no separate agent id exposed)",
+ "preferences_revision": "2026-12-13.1",
+ "preferences_sha256": "d35e3f021225b9e4c92eb49e3b6bb616de53e3855047b3f8a5d08efe983f2022",
+ "review_scope": "New shared reference module (diagnosis, staging, testing) authored from re-retrieved current FDA labels (DailyMed SPL XML), FDA companion diagnostic list (11/03/2026), FDA withdrawn accelerated approvals list (10/05/2026), NCI PDQ NSCLC and SCLC (10/27/2026), IASLC ninth-edition staging papers, CAP/IASLC/AMP guidelines, primary diagnostic and test-linked studies and ClinicalTrials.gov records. Retrieved files saved under /Volumes/EXTERNAL_USB/Mac-offload-20261208/Documents/ChatGPT/Clinical/work/lung-handbook-20261213/author-sources/diagnosis-staging-testing/. | 2026-12-14 status-only pass (claude-author-lung-status-pass-20261214): header Status line replaced after independent approval; Changelog line added; no clinical content changed; review dates unchanged. | 2026-12-14 status correction pass (claude-author-lung-status-pass-20261214, second pass): Status line reworded to name separate AI review agents, the latest approval date and the open-finding state; leftover lung-chapter \"draft\" status wording changed (evidence line 51); claims updated verbatim: evidence-line-51; first-pass Changelog bullet revised in place; no clinical content changed. | 2026-12-14 third pass (claude-author-lung-status-pass-20261214, after round-2 reviews): publication_status set to approved-ai-review with publication_status_note; no clinical content changed. | 2026-12-14 algorithm pass (claude-author-lung-algorithm-20261214): added the EP-016 treatment-algorithm figure at the top of Treatment selection and sequencing, restating the chapter's sequencing rows with their existing citations; no clinical content changed; review dates unchanged; independent review pending; master lung algorithm added as the first block, with sources 60 to 77 copied from the setting chapters' source audits. 2026-12-14 algorithm qualifier revision after independent specialist and editor review (atezolizumab with carboplatin only; segmentectomy CTR condition; atezolizumab stage range).",
+ "sources": [
+  {
+   "id": "s1",
+   "citation_number": 1,
+   "title": "NCI PDQ Non-Small Cell Lung Cancer Treatment, Health Professional Version (Latest Updates 10/27/2026)",
+   "url": "https://www.cancer.gov/types/lung/hp/non-small-cell-lung-treatment-pdq",
+   "location": "Stage Information: General Staging Evaluation, mediastinal (CT, PET), brain metastasis, AJCC version 9 Tables 1 to 4. Full text read 2026-12-13.",
+   "access": "full text read",
+   "retrieved_at": "2026-12-13"
+  },
+  {
+   "id": "s2",
+   "citation_number": 2,
+   "title": "NCI PDQ Small Cell Lung Cancer Treatment, Health Professional Version (Latest Updates 10/27/2026)",
+   "url": "https://www.cancer.gov/types/lung/hp/small-cell-lung-treatment-pdq",
+   "location": "General Information (pathology review), Cellular Classification (IHC), Stage Information (LD/ED, TNM, staging procedures, PET). Full text read 2026-12-13.",
+   "access": "full text read",
+   "retrieved_at": "2026-12-13"
+  },
+  {
+   "id": "s3",
+   "citation_number": 3,
+   "title": "Rami-Porta R, et al. IASLC Lung Cancer Staging Project: proposals for revision of the TNM stage groups in the forthcoming (ninth) edition. J Thorac Oncol 2024;19:1007-1027. PMID 38447919",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/38447919/",
+   "location": "Abstract only. Retrieved 2026-12-13.",
+   "access": "abstract only (full text access-limited or not retrieved)",
+   "retrieved_at": "2026-12-13"
+  },
+  {
+   "id": "s4",
+   "citation_number": 4,
+   "title": "Huang J, et al. IASLC Staging Project: proposals for the revision of the N descriptors in the ninth edition. J Thorac Oncol 2024;19:766-785. PMID 37866624",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/37866624/",
+   "location": "Abstract read. Retrieved 2026-12-13.",
+   "access": "abstract read",
+   "retrieved_at": "2026-12-13"
+  },
+  {
+   "id": "s5",
+   "citation_number": 5,
+   "title": "Fong KM, et al. IASLC Staging Project: proposals for the revision of the M descriptors in the ninth edition. J Thorac Oncol 2024;19:786-802. PMID 38320664",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/38320664/",
+   "location": "Abstract only. Retrieved 2026-12-13.",
+   "access": "abstract only (full text access-limited or not retrieved)",
+   "retrieved_at": "2026-12-13"
+  },
+  {
+   "id": "s6",
+   "citation_number": 6,
+   "title": "Detterbeck FC, et al. The proposed ninth edition TNM classification of lung cancer. Chest 2024;166:882-895. PMID 38885896",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/38885896/",
+   "location": "Abstract only. Retrieved 2026-12-13.",
+   "access": "abstract only (full text access-limited or not retrieved)",
+   "retrieved_at": "2026-12-13"
+  },
+  {
+   "id": "s7",
+   "citation_number": 7,
+   "title": "Travis WD, et al. Diagnosis of lung cancer in small biopsies and cytology. Arch Pathol Lab Med 2013;137:668-684. PMID 22970842",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/22970842/",
+   "location": "Abstract read. Retrieved 2026-12-13.",
+   "access": "abstract read",
+   "retrieved_at": "2026-12-13"
+  },
+  {
+   "id": "s8",
+   "citation_number": 8,
+   "title": "Lindeman NI, et al. Molecular testing guideline for selection of lung cancer patients for EGFR and ALK tyrosine kinase inhibitors (CAP/IASLC/AMP). Arch Pathol Lab Med 2013;137:828-860. PMC4162344",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4162344/",
+   "location": "Full text: Recommendations 1.2 to 1.5, 2.1, 2.2, 3.1, discussion of squamous testing and turnaround. Retrieved 2026-12-13.",
+   "access": "full text read",
+   "retrieved_at": "2026-12-13"
+  },
+  {
+   "id": "s9",
+   "citation_number": 9,
+   "title": "Lindeman NI, et al. Updated molecular testing guideline (CAP/IASLC/AMP). Arch Pathol Lab Med 2018;142:321-346. PMID 29355391",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/29355391/",
+   "location": "Abstract only; full text access-limited. Retrieved 2026-12-13.",
+   "access": "abstract only (full text access-limited or not retrieved)",
+   "retrieved_at": "2026-12-13"
+  },
+  {
+   "id": "s10",
+   "citation_number": 10,
+   "title": "Rolfo C, et al. Liquid biopsy for advanced NSCLC: IASLC consensus statement. J Thorac Oncol 2021;16:1647-1662. PMID 34246791",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/34246791/",
+   "location": "Abstract only; full text access-limited. Retrieved 2026-12-13.",
+   "access": "abstract only (full text access-limited or not retrieved)",
+   "retrieved_at": "2026-12-13"
+  },
+  {
+   "id": "s11",
+   "citation_number": 11,
+   "title": "FDA List of Cleared or Approved Companion Diagnostic Devices (content current 11/03/2026)",
+   "url": "https://www.fda.gov/medical-devices/in-vitro-diagnostics/list-cleared-or-approved-companion-diagnostic-devices-in-vitro-and-imaging-tools",
+   "location": "All NSCLC and solid-tumor rows. Retrieved 2026-12-13.",
+   "access": "full page read (public)",
+   "retrieved_at": "2026-12-13"
+  },
+  {
+   "id": "s12",
+   "citation_number": 12,
+   "title": "FDA Withdrawn Cancer Accelerated Approvals (content current 10/05/2026)",
+   "url": "https://www.fda.gov/drugs/resources-information-approved-drugs/withdrawn-cancer-accelerated-approvals",
+   "location": "Lung rows. Retrieved 2026-12-13.",
+   "access": "full page read (public)",
+   "retrieved_at": "2026-12-13"
+  },
+  {
+   "id": "s13",
+   "citation_number": 13,
+   "title": "KEYTRUDA (pembrolizumab) USPI, DailyMed setid 9333c79b-d487-4538-a9f0-71b91a02b287, SPL version 229, label effective 16 Oct 2026",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=9333c79b-d487-4538-a9f0-71b91a02b287",
+   "location": "Sections 1.2, 2.1, 6.1 (KEYNOTE-671), 14.2. Retrieved 2026-12-13.",
+   "access": "full label XML read (public, DailyMed)",
+   "retrieved_at": "2026-12-13",
+   "label_published_date": "16 Oct 2026 (SPL effective date)"
+  },
+  {
+   "id": "s14",
+   "citation_number": 14,
+   "title": "TECENTRIQ (atezolizumab) USPI, setid 6fa682c9-a312-4932-9831-f286908660ee, version 47, effective 13 Nov 2026",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=6fa682c9-a312-4932-9831-f286908660ee",
+   "location": "Sections 1.1, 1.2, 2.1, 14.1. Retrieved 2026-12-13.",
+   "access": "full label XML read (public, DailyMed)",
+   "retrieved_at": "2026-12-13",
+   "label_published_date": "13 Nov 2026 (SPL effective date)"
+  },
+  {
+   "id": "s15",
+   "citation_number": 15,
+   "title": "LIBTAYO (cemiplimab) USPI, setid 4347ae1f-d397-4f18-8b70-03897e1c054a, version 24, effective 31 Aug 2026",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=4347ae1f-d397-4f18-8b70-03897e1c054a",
+   "location": "Sections 1.3, 2.1, 14.3. Retrieved 2026-12-13.",
+   "access": "full label XML read (public, DailyMed)",
+   "retrieved_at": "2026-12-13",
+   "label_published_date": "31 Aug 2026 (SPL effective date)"
+  },
+  {
+   "id": "s16",
+   "citation_number": 16,
+   "title": "OPDIVO (nivolumab) USPI, setid f570b9c4-6846-4de2-abfa-4d0a4ae4e394, version 68, effective 12 Aug 2026",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=f570b9c4-6846-4de2-abfa-4d0a4ae4e394",
+   "location": "Sections 1.3 to 1.5, 2.1, 6.1, 14.3 to 14.5. Retrieved 2026-12-13.",
+   "access": "full label XML read (public, DailyMed)",
+   "retrieved_at": "2026-12-13",
+   "label_published_date": "12 Aug 2026 (SPL effective date)"
+  },
+  {
+   "id": "s17",
+   "citation_number": 17,
+   "title": "IMFINZI (durvalumab) USPI, setid 8baba4ea-2855-42fa-9bd9-5a7548d4cec3, version 35, effective 13 Nov 2026",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=8baba4ea-2855-42fa-9bd9-5a7548d4cec3",
+   "location": "Sections 1.1, 1.2, 2.1, 14.1 (AEGEAN), 14.2 (ADRIATIC). Retrieved 2026-12-13.",
+   "access": "full label XML read (public, DailyMed)",
+   "retrieved_at": "2026-12-13",
+   "label_published_date": "13 Nov 2026 (SPL effective date)"
+  },
+  {
+   "id": "s18",
+   "citation_number": 18,
+   "title": "TAGRISSO (osimertinib) USPI, setid 5e81b4a7-b971-45e1-9c31-29cea8c87ce7, version 37, effective 14 Sep 2026",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=5e81b4a7-b971-45e1-9c31-29cea8c87ce7",
+   "location": "Sections 1.1 to 1.5, 2.2 Table 1. Retrieved 2026-12-13.",
+   "access": "full label XML read (public, DailyMed)",
+   "retrieved_at": "2026-12-13",
+   "label_published_date": "14 Sep 2026 (SPL effective date)"
+  },
+  {
+   "id": "s19",
+   "citation_number": 19,
+   "title": "RYBREVANT (amivantamab-vmjw) USPI, setid 1466c070-9f97-4fa4-a955-6a6b59981fb8, version 17, effective 11 Nov 2025",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=1466c070-9f97-4fa4-a955-6a6b59981fb8",
+   "location": "Sections 1.1 to 1.4, 2.2 Table 1. Retrieved 2026-12-13.",
+   "access": "full label XML read (public, DailyMed)",
+   "retrieved_at": "2026-12-13",
+   "label_published_date": "11 Nov 2025 (SPL effective date)"
+  },
+  {
+   "id": "s20",
+   "citation_number": 20,
+   "title": "GILOTRIF (afatinib) USPI, setid fd638e5e-8032-e7ca-0179-95e96ab5d387, version 20, effective 13 Nov 2025",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=fd638e5e-8032-e7ca-0179-95e96ab5d387",
+   "location": "Sections 1.1, 2.1. Retrieved 2026-12-13.",
+   "access": "full label XML read (public, DailyMed)",
+   "retrieved_at": "2026-12-13",
+   "label_published_date": "13 Nov 2025 (SPL effective date)"
+  },
+  {
+   "id": "s21",
+   "citation_number": 21,
+   "title": "ZEGFROVY (sunvozertinib) USPI, setid 349fa84e-1fdb-4976-b1bb-689b80eac8ad, version 1, effective 16 Sep 2026",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=349fa84e-1fdb-4976-b1bb-689b80eac8ad",
+   "location": "Sections 1, 2.1. Retrieved 2026-12-13.",
+   "access": "full label XML read (public, DailyMed)",
+   "retrieved_at": "2026-12-13",
+   "label_published_date": "16 Sep 2026 (SPL effective date)"
+  },
+  {
+   "id": "s22",
+   "citation_number": 22,
+   "title": "DATROWAY (datopotamab deruxtecan) USPI, setid 2950227c-6230-4ca4-a135-46e44d9424a0, version 18, effective 27 May 2026",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=2950227c-6230-4ca4-a135-46e44d9424a0",
+   "location": "Sections 1.1, 2.1. Retrieved 2026-12-13.",
+   "access": "full label XML read (public, DailyMed)",
+   "retrieved_at": "2026-12-13",
+   "label_published_date": "27 May 2026 (SPL effective date)"
+  },
+  {
+   "id": "s23",
+   "citation_number": 23,
+   "title": "ALECENSA (alectinib) USPI, setid 42c49deb-713b-427a-9670-08af08adcffb, version 29, effective 21 Aug 2026",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=42c49deb-713b-427a-9670-08af08adcffb",
+   "location": "Sections 1.1, 1.2, 2.1. Retrieved 2026-12-13.",
+   "access": "full label XML read (public, DailyMed)",
+   "retrieved_at": "2026-12-13",
+   "label_published_date": "21 Aug 2026 (SPL effective date)"
+  },
+  {
+   "id": "s24",
+   "citation_number": 24,
+   "title": "ROZLYTREK (entrectinib) USPI, setid c7c71b0c-2549-4495-86b6-c2807fa54908, version 20, effective 13 Nov 2026",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=c7c71b0c-2549-4495-86b6-c2807fa54908",
+   "location": "Sections 1.1, 1.2, 2.1. Retrieved 2026-12-13.",
+   "access": "full label XML read (public, DailyMed)",
+   "retrieved_at": "2026-12-13",
+   "label_published_date": "13 Nov 2026 (SPL effective date)"
+  },
+  {
+   "id": "s25",
+   "citation_number": 25,
+   "title": "TAFINLAR (dabrafenib) USPI, setid fee1e6b1-e1a5-4254-9f2e-a70e0f8dbdea, version 37, effective 20 May 2026",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=fee1e6b1-e1a5-4254-9f2e-a70e0f8dbdea",
+   "location": "Sections 1.4, 1.8, 2.1. Retrieved 2026-12-13.",
+   "access": "full label XML read (public, DailyMed)",
+   "retrieved_at": "2026-12-13",
+   "label_published_date": "20 May 2026 (SPL effective date)"
+  },
+  {
+   "id": "s26",
+   "citation_number": 26,
+   "title": "BRAFTOVI (encorafenib) USPI, setid 235dfc38-0f0b-4037-b501-7a9f4294740c, version 23, effective 26 Feb 2026",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=235dfc38-0f0b-4037-b501-7a9f4294740c",
+   "location": "Sections 1.3, 1.4, 2.1. Retrieved 2026-12-13.",
+   "access": "full label XML read (public, DailyMed)",
+   "retrieved_at": "2026-12-13",
+   "label_published_date": "26 Feb 2026 (SPL effective date)"
+  },
+  {
+   "id": "s27",
+   "citation_number": 27,
+   "title": "TABRECTA (capmatinib) USPI, setid 455892c3-d144-4ba8-9ab4-79cabff9876d, version 18, effective 26 Oct 2026",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=455892c3-d144-4ba8-9ab4-79cabff9876d",
+   "location": "Sections 1, 2.1. Retrieved 2026-12-13.",
+   "access": "full label XML read (public, DailyMed)",
+   "retrieved_at": "2026-12-13",
+   "label_published_date": "26 Oct 2026 (SPL effective date)"
+  },
+  {
+   "id": "s28",
+   "citation_number": 28,
+   "title": "TEPMETKO (tepotinib) USPI, setid 80a0f1b9-071a-47f5-9e67-32d638a669dc, version 8, effective 17 Apr 2025",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=80a0f1b9-071a-47f5-9e67-32d638a669dc",
+   "location": "Sections 1, 2.1. Retrieved 2026-12-13.",
+   "access": "full label XML read (public, DailyMed)",
+   "retrieved_at": "2026-12-13",
+   "label_published_date": "17 Apr 2025 (SPL effective date)"
+  },
+  {
+   "id": "s29",
+   "citation_number": 29,
+   "title": "EMRELIS (telisotuzumab vedotin) USPI, setid bc04f980-3957-4e35-ab81-8ec2ffe87215, version 4 (DailyMed published 9 Dec 2026; SPL effective 25 May 2025)",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=bc04f980-3957-4e35-ab81-8ec2ffe87215",
+   "location": "Sections 1, 2.1, 14 (Table 8). Retrieved 2026-12-13.",
+   "access": "full label XML read (public, DailyMed)",
+   "retrieved_at": "2026-12-13",
+   "label_published_date": "25 May 2025 (SPL effective date)"
+  },
+  {
+   "id": "s30",
+   "citation_number": 30,
+   "title": "RETEVMO (selpercatinib) USPI, setid 7fa848ba-a59c-4144-9f52-64d090f4d828, version 27, effective 16 Nov 2026",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=7fa848ba-a59c-4144-9f52-64d090f4d828",
+   "location": "Sections 1.1, 1.4, 2.1. Retrieved 2026-12-13.",
+   "access": "full label XML read (public, DailyMed)",
+   "retrieved_at": "2026-12-13",
+   "label_published_date": "16 Nov 2026 (SPL effective date)"
+  },
+  {
+   "id": "s31",
+   "citation_number": 31,
+   "title": "VITRAKVI (larotrectinib) USPI, setid 0c8ca614-58b2-4aa4-83d3-0387a8f782fd, version 21, effective 22 May 2026",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0c8ca614-58b2-4aa4-83d3-0387a8f782fd",
+   "location": "Sections 1, 2.1. Retrieved 2026-12-13.",
+   "access": "full label XML read (public, DailyMed)",
+   "retrieved_at": "2026-12-13",
+   "label_published_date": "22 May 2026 (SPL effective date)"
+  },
+  {
+   "id": "s32",
+   "citation_number": 32,
+   "title": "LUMAKRAS (sotorasib) USPI, setid c80a362c-7ac3-4894-a076-0691e68ef8c1, version 20, effective 3 Nov 2026",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=c80a362c-7ac3-4894-a076-0691e68ef8c1",
+   "location": "Sections 1.1, 2.1. Retrieved 2026-12-13.",
+   "access": "full label XML read (public, DailyMed)",
+   "retrieved_at": "2026-12-13",
+   "label_published_date": "3 Nov 2026 (SPL effective date)"
+  },
+  {
+   "id": "s33",
+   "citation_number": 33,
+   "title": "KRAZATI (adagrasib) USPI, setid 0b8bf078-34c2-4f45-9012-38a8ac082b01, version 14, effective 31 Aug 2026",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0b8bf078-34c2-4f45-9012-38a8ac082b01",
+   "location": "Sections 1, 2.1. Retrieved 2026-12-13.",
+   "access": "full label XML read (public, DailyMed)",
+   "retrieved_at": "2026-12-13",
+   "label_published_date": "31 Aug 2026 (SPL effective date)"
+  },
+  {
+   "id": "s34",
+   "citation_number": 34,
+   "title": "ENHERTU (fam-trastuzumab deruxtecan) USPI, setid 7e67e73e-ddf4-4e4d-8b50-09d7514910b6, version 28, effective 15 May 2026",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=7e67e73e-ddf4-4e4d-8b50-09d7514910b6",
+   "location": "Sections 1.4, 1.6, 2.1, 14.4, 14.6 (Tables 36 and 37). Retrieved 2026-12-13.",
+   "access": "full label XML read (public, DailyMed)",
+   "retrieved_at": "2026-12-13",
+   "label_published_date": "15 May 2026 (SPL effective date)"
+  },
+  {
+   "id": "s35",
+   "citation_number": 35,
+   "title": "HERNEXEOS (zongertinib) USPI, setid d3fabf12-354e-4e5c-b5de-20fdb579b783, version 7, effective 13 Aug 2026",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=d3fabf12-354e-4e5c-b5de-20fdb579b783",
+   "location": "Sections 1, 2.1. Retrieved 2026-12-13.",
+   "access": "full label XML read (public, DailyMed)",
+   "retrieved_at": "2026-12-13",
+   "label_published_date": "13 Aug 2026 (SPL effective date)"
+  },
+  {
+   "id": "s36",
+   "citation_number": 36,
+   "title": "HYRNUO (sevabertinib) USPI, setid d7a11334-6e7a-445b-9a16-bdcd9acbe61f, version 10, effective 17 Sep 2026",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=d7a11334-6e7a-445b-9a16-bdcd9acbe61f",
+   "location": "Sections 1, 2.1. Retrieved 2026-12-13.",
+   "access": "full label XML read (public, DailyMed)",
+   "retrieved_at": "2026-12-13",
+   "label_published_date": "17 Sep 2026 (SPL effective date)"
+  },
+  {
+   "id": "s37",
+   "citation_number": 37,
+   "title": "BIZENGRI (zenocutuzumab) USPI, setid 203daea4-fc87-40a4-a92f-ba2351b16de1, version 3, effective 19 May 2026",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=203daea4-fc87-40a4-a92f-ba2351b16de1",
+   "location": "Sections 1.1, 2.1. Retrieved 2026-12-13.",
+   "access": "full label XML read (public, DailyMed)",
+   "retrieved_at": "2026-12-13",
+   "label_published_date": "19 May 2026 (SPL effective date)"
+  },
+  {
+   "id": "s38",
+   "citation_number": 38,
+   "title": "IMDELLTRA (tarlatamab) USPI, setid 1e7b6163-5d83-42ea-82c9-cf7620cdc782, version 8, effective 11 Sep 2026",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=1e7b6163-5d83-42ea-82c9-cf7620cdc782",
+   "location": "Sections 1, 2, 12.1 (no patient-selection section). Retrieved 2026-12-13.",
+   "access": "full label XML read (public, DailyMed)",
+   "retrieved_at": "2026-12-13",
+   "label_published_date": "11 Sep 2026 (SPL effective date)"
+  },
+  {
+   "id": "s39",
+   "citation_number": 39,
+   "title": "Leighl NB, et al. Clinical utility of comprehensive cell-free DNA analysis in newly diagnosed metastatic NSCLC (NILE). Clin Cancer Res 2019;25:4691-4700. PMID 30988079",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/30988079/",
+   "location": "Abstract only. Retrieved 2026-12-13.",
+   "access": "abstract only (full text access-limited or not retrieved)",
+   "retrieved_at": "2026-12-13"
+  },
+  {
+   "id": "s40",
+   "citation_number": 40,
+   "title": "NILE, NCT03615443, ClinicalTrials.gov (last update 3 May 2021)",
+   "url": "https://clinicaltrials.gov/study/NCT03615443",
+   "location": "Status, enrollment, eligibility, primary outcome. Retrieved 2026-12-13.",
+   "access": "registry record read (current version only)",
+   "retrieved_at": "2026-12-13"
+  },
+  {
+   "id": "s41",
+   "citation_number": 41,
+   "title": "Aggarwal C, et al. Clinical implications of plasma-based genotyping in metastatic NSCLC. JAMA Oncol 2019;5:173-180. PMID 30325992; PMC6396811",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/30325992/",
+   "location": "Abstract read. Retrieved 2026-12-13.",
+   "access": "abstract read",
+   "retrieved_at": "2026-12-13"
+  },
+  {
+   "id": "s42",
+   "citation_number": 42,
+   "title": "Oxnard GR, et al. Association between plasma genotyping and outcomes of osimertinib. J Clin Oncol 2016;34:3375-3382. PMID 27354477",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/27354477/",
+   "location": "Abstract read. Retrieved 2026-12-13.",
+   "access": "abstract read",
+   "retrieved_at": "2026-12-13"
+  },
+  {
+   "id": "s43",
+   "citation_number": 43,
+   "title": "Chmielecki J, et al. Candidate mechanisms of acquired resistance to first-line osimertinib (FLAURA). Nat Commun 2023;14:1070. PMC9971254",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9971254/",
+   "location": "Full text: Results (patient disposition, osimertinib arm). Retrieved 2026-12-13.",
+   "access": "full text read",
+   "retrieved_at": "2026-12-13"
+  },
+  {
+   "id": "s44",
+   "citation_number": 44,
+   "title": "Marcoux N, et al. EGFR-mutant adenocarcinomas that transform to SCLC and other neuroendocrine carcinomas. J Clin Oncol 2019;37:278-285. PMID 30550363",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/30550363/",
+   "location": "Abstract only (PMC full text request failed). Retrieved 2026-12-13.",
+   "access": "abstract only (full text access-limited or not retrieved)",
+   "retrieved_at": "2026-12-13"
+  },
+  {
+   "id": "s45",
+   "citation_number": 45,
+   "title": "Schoenfeld AJ, et al. Severe immune-related adverse events are common with sequential PD-(L)1 blockade and osimertinib. Ann Oncol 2019;30:839-844. PMC7360149",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7360149/",
+   "location": "Full text: Methods, Results, limitations. Retrieved 2026-12-13.",
+   "access": "full text read",
+   "retrieved_at": "2026-12-13"
+  },
+  {
+   "id": "s46",
+   "citation_number": 46,
+   "title": "Lin JJ, et al. Increased hepatotoxicity with sequential immune checkpoint inhibitor and crizotinib. J Thorac Oncol 2019;14:135-140. PMID 30205166",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/30205166/",
+   "location": "Abstract read. Retrieved 2026-12-13.",
+   "access": "abstract read",
+   "retrieved_at": "2026-12-13"
+  },
+  {
+   "id": "s47",
+   "citation_number": 47,
+   "title": "Marmarelis ME, et al. The waiting game: NGS and guideline-concordant-care timing in advanced NSCLC. Cancers (Basel) 2026;18. PMID 42512351",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42512351/",
+   "location": "Abstract only. Retrieved 2026-12-13.",
+   "access": "abstract only (full text access-limited or not retrieved)",
+   "retrieved_at": "2026-12-13"
+  },
+  {
+   "id": "s48",
+   "citation_number": 48,
+   "title": "Zhou N, et al. Impact of select actionable genomic alterations on efficacy of neoadjuvant immunotherapy in resectable NSCLC. J Immunother Cancer 2024;12. PMID 39448200",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/39448200/",
+   "location": "Abstract only. Retrieved 2026-12-13.",
+   "access": "abstract only (full text access-limited or not retrieved)",
+   "retrieved_at": "2026-12-13"
+  },
+  {
+   "id": "s49",
+   "citation_number": 49,
+   "title": "Mazieres J, et al. Immune checkpoint inhibitors for patients with advanced lung cancer and oncogenic driver alterations: IMMUNOTARGET. Ann Oncol 2019;30:1321-1328. PMID 31125062",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/31125062/",
+   "location": "Abstract only. Retrieved 2026-12-13.",
+   "access": "abstract only (full text access-limited or not retrieved)",
+   "retrieved_at": "2026-12-13"
+  },
+  {
+   "id": "s50",
+   "citation_number": 50,
+   "title": "Hirsch FR, et al. PD-L1 IHC assays for lung cancer: Blueprint phase 1. J Thorac Oncol 2017;12:208-222. PMID 27913228",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/27913228/",
+   "location": "Abstract only. Retrieved 2026-12-13.",
+   "access": "abstract only (full text access-limited or not retrieved)",
+   "retrieved_at": "2026-12-13"
+  },
+  {
+   "id": "s51",
+   "citation_number": 51,
+   "title": "Tsao MS, et al. PD-L1 IHC comparability study in real-life clinical samples: Blueprint phase 2. J Thorac Oncol 2018;13:1302-1311. PMID 29800747",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/29800747/",
+   "location": "Abstract only. Retrieved 2026-12-13.",
+   "access": "abstract only (full text access-limited or not retrieved)",
+   "retrieved_at": "2026-12-13"
+  },
+  {
+   "id": "s52",
+   "citation_number": 52,
+   "title": "Benayed R, et al. High yield of RNA sequencing for targetable kinase fusions in DNA-driver-negative lung adenocarcinoma. Clin Cancer Res 2019;25:4712-4722. PMID 31028088",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/31028088/",
+   "location": "Abstract only. Retrieved 2026-12-13.",
+   "access": "abstract only (full text access-limited or not retrieved)",
+   "retrieved_at": "2026-12-13"
+  },
+  {
+   "id": "s53",
+   "citation_number": 53,
+   "title": "Wolf J, et al. Capmatinib in MET exon 14-mutated or MET-amplified NSCLC (GEOMETRY mono-1). N Engl J Med 2020;383:944-957. PMID 32877583",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/32877583/",
+   "location": "Abstract only. Retrieved 2026-12-13.",
+   "access": "abstract only (full text access-limited or not retrieved)",
+   "retrieved_at": "2026-12-13"
+  },
+  {
+   "id": "s54",
+   "citation_number": 54,
+   "title": "Fischer B, et al. Preoperative staging of lung cancer with combined PET-CT. N Engl J Med 2009;361:32-39. PMID 19571281",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/19571281/",
+   "location": "Abstract only. Retrieved 2026-12-13.",
+   "access": "abstract only (full text access-limited or not retrieved)",
+   "retrieved_at": "2026-12-13"
+  },
+  {
+   "id": "s55",
+   "citation_number": 55,
+   "title": "Annema JT, et al. Mediastinoscopy vs endosonography for mediastinal nodal staging (ASTER). JAMA 2010;304:2245-2252. PMID 21098770",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/21098770/",
+   "location": "Abstract only. Retrieved 2026-12-13.",
+   "access": "abstract only (full text access-limited or not retrieved)",
+   "retrieved_at": "2026-12-13"
+  },
+  {
+   "id": "s56",
+   "citation_number": 56,
+   "title": "NCT04199741, 89Zr-DFO-SC16.56 DLL3 immuno-PET, ClinicalTrials.gov (last update 27 Oct 2026)",
+   "url": "https://clinicaltrials.gov/study/NCT04199741",
+   "location": "Status, enrollment, primary outcomes. Retrieved 2026-12-13.",
+   "access": "registry record read (current version only)",
+   "retrieved_at": "2026-12-13"
+  },
+  {
+   "id": "s57",
+   "citation_number": 57,
+   "title": "NCT07733024, 68Ga-DLL3 nanobody PET/CT, ClinicalTrials.gov (last update 28 Sep 2026)",
+   "url": "https://clinicaltrials.gov/study/NCT07733024",
+   "location": "Status, enrollment, primary outcome. Retrieved 2026-12-13.",
+   "access": "registry record read (current version only)",
+   "retrieved_at": "2026-12-13"
+  },
+  {
+   "id": "s58",
+   "citation_number": 58,
+   "title": "NCT04928846, telisotuzumab vedotin vs docetaxel, ClinicalTrials.gov (last update 29 Oct 2026)",
+   "url": "https://clinicaltrials.gov/study/NCT04928846",
+   "location": "Status, enrollment, primary outcomes. Retrieved 2026-12-13.",
+   "access": "registry record read (current version only)",
+   "retrieved_at": "2026-12-13"
+  },
+  {
+   "id": "s59",
+   "citation_number": 59,
+   "title": "Lee SH, et al. Pan-Asian adapted ESMO Clinical Practice Guidelines for oncogene-addicted metastatic NSCLC. ESMO Open 2024;9:103996. PMC11648200",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11648200/",
+   "location": "Full text: recommendation 1d (testing in squamous carcinoma). Retrieved 2026-12-13.",
+   "access": "full text read",
+   "retrieved_at": "2026-12-13"
+  },
+  {
+   "id": "s60",
+   "citation_number": 60,
+   "title": "Turrisi AT et al. Twice-daily compared with once-daily thoracic radiotherapy in limited SCLC (Intergroup 0096). N Engl J Med 1999;340:265-71. PMID 9920950",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/9920950/",
+   "location": "Abstract only.",
+   "access": "abstract only",
+   "retrieved_at": "2026-12-13",
+   "pmid": "9920950",
+   "copied_from": "lung/sclc/limited-stage source-audit s7 (2026-12-14 master-algorithm pass)"
+  },
+  {
+   "id": "s61",
+   "citation_number": 61,
+   "title": "Cheng Y et al. Durvalumab after Chemoradiotherapy in Limited-Stage Small-Cell Lung Cancer. N Engl J Med 2024;391:1313-27. PMID 39268857",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/39268857/",
+   "location": "Abstract only; full text and supplement access-limited.",
+   "access": "abstract only; full text and supplement access-limited (not open)",
+   "retrieved_at": "2026-12-13",
+   "pmid": "39268857",
+   "doi": "10.1056/NEJMoa2404873",
+   "copied_from": "lung/sclc/limited-stage source-audit s4 (2026-12-14 master-algorithm pass)"
+  },
+  {
+   "id": "s62",
+   "citation_number": 62,
+   "title": "Horn L et al. First-Line Atezolizumab plus Chemotherapy in Extensive-Stage Small-Cell Lung Cancer. N Engl J Med 2018;379:2220-29. PMID 30280641",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/30280641/",
+   "location": "Abstract only.",
+   "access": "abstract only (PubMed); full text access-limited or not retrieved",
+   "retrieved_at": "2026-12-13",
+   "pmid": "30280641",
+   "local_copy": "/Volumes/EXTERNAL_USB/Mac-offload-20261208/Documents/ChatGPT/Clinical/work/lung-handbook-20261213/author-sources/es-sclc/abstracts_es_clean.txt",
+   "copied_from": "lung/sclc/extensive-stage source-audit s14 (2026-12-14 master-algorithm pass)"
+  },
+  {
+   "id": "s63",
+   "citation_number": 63,
+   "title": "Paz-Ares L et al. Durvalumab plus platinum-etoposide in first-line ES-SCLC (CASPIAN). Lancet 2019;394:1929-39. PMID 31590988",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/31590988/",
+   "location": "Abstract only.",
+   "access": "abstract only (PubMed); full text access-limited or not retrieved",
+   "retrieved_at": "2026-12-13",
+   "pmid": "31590988",
+   "local_copy": "/Volumes/EXTERNAL_USB/Mac-offload-20261208/Documents/ChatGPT/Clinical/work/lung-handbook-20261213/author-sources/es-sclc/abstracts_es_clean.txt",
+   "copied_from": "lung/sclc/extensive-stage source-audit s16 (2026-12-14 master-algorithm pass)"
+  },
+  {
+   "id": "s64",
+   "citation_number": 64,
+   "title": "Saji H, et al. Segmentectomy versus lobectomy in small-sized peripheral non-small-cell lung cancer (JCOG0802/WJOG4607L). Lancet 2022;399:1607-1617. PMID 35461558",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/35461558/",
+   "location": "Abstract only (including Methods).",
+   "access": "abstract only",
+   "retrieved_at": "2026-12-14",
+   "copied_from": "lung/nsclc/early-localized source-audit s18 (2026-12-14 master-algorithm pass)"
+  },
+  {
+   "id": "s65",
+   "citation_number": 65,
+   "title": "Timmerman R, et al. Stereotactic body radiation therapy for inoperable early stage lung cancer (RTOG 0236). JAMA 2010;303:1070-6. PMID 20233825; PMC2907644",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2907644/",
+   "location": "Full text (eligibility, follow-up schedule, results).",
+   "access": "full text read",
+   "retrieved_at": "2026-12-14",
+   "copied_from": "lung/nsclc/early-localized source-audit s24 (2026-12-14 master-algorithm pass)"
+  },
+  {
+   "id": "s66",
+   "citation_number": 66,
+   "title": "Forde et al. Neoadjuvant Nivolumab plus Chemotherapy in Resectable Lung Cancer. N Engl J Med 2022;386:1973-1985. PMID 35403841; PMC9844511",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9844511/",
+   "location": "PMC full text: Methods, Results, Table 1 and footnotes, Table 2. Supplement not read. Retrieved 2026-12-14.",
+   "access": "PubMed abstract and PMC JATS XML retrieved and read",
+   "retrieved_at": "2026-12-14",
+   "label_published_date": null,
+   "copied_from": "lung/nsclc/resectable-perioperative source-audit s23 (2026-12-14 master-algorithm pass)"
+  },
+  {
+   "id": "s67",
+   "citation_number": 67,
+   "title": "Cascone et al. Perioperative Nivolumab in Resectable Lung Cancer. N Engl J Med 2024;390:1756-1769. PMID 38749033",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/38749033/",
+   "location": "Abstract only. Retrieved 2026-12-14.",
+   "access": "PubMed abstract (including Methods) retrieved and read; full text not accessed",
+   "retrieved_at": "2026-12-14",
+   "label_published_date": null,
+   "copied_from": "lung/nsclc/resectable-perioperative source-audit s25 (2026-12-14 master-algorithm pass)"
+  },
+  {
+   "id": "s68",
+   "citation_number": 68,
+   "title": "Felip et al. Adjuvant atezolizumab after adjuvant chemotherapy in resected stage IB-IIIA non-small-cell lung cancer (IMpower010): a randomised, multicentre, open-label, phase 3 trial. Lancet 2021;398:1344-1357. PMID 34555333",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/34555333/",
+   "location": "Abstract only. Retrieved 2026-12-14.",
+   "access": "PubMed abstract (including Methods) retrieved and read; full text not accessed",
+   "retrieved_at": "2026-12-14",
+   "label_published_date": null,
+   "copied_from": "lung/nsclc/resectable-perioperative source-audit s36 (2026-12-14 master-algorithm pass)"
+  },
+  {
+   "id": "s69",
+   "citation_number": 69,
+   "title": "O'Brien et al. Pembrolizumab versus placebo as adjuvant therapy for completely resected stage IB-IIIA non-small-cell lung cancer (PEARLS/KEYNOTE-091): an interim analysis of a randomised, triple-blind, phase 3 trial. Lancet Oncol 2022;23:1274-1286. PMID 36108662",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/36108662/",
+   "location": "Abstract only. Retrieved 2026-12-14.",
+   "access": "PubMed abstract (including Methods) retrieved and read; full text not accessed",
+   "retrieved_at": "2026-12-14",
+   "label_published_date": null,
+   "copied_from": "lung/nsclc/resectable-perioperative source-audit s39 (2026-12-14 master-algorithm pass)"
+  },
+  {
+   "id": "s70",
+   "citation_number": 70,
+   "title": "Tsuboi et al. Overall Survival with Osimertinib in Resected EGFR-Mutated NSCLC. N Engl J Med 2023;389:137-147. PMID 37272535",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/37272535/",
+   "location": "Abstract only. Retrieved 2026-12-14.",
+   "access": "PubMed abstract (including Methods) retrieved and read; full text not accessed",
+   "retrieved_at": "2026-12-14",
+   "label_published_date": null,
+   "copied_from": "lung/nsclc/resectable-perioperative source-audit s42 (2026-12-14 master-algorithm pass)"
+  },
+  {
+   "id": "s71",
+   "citation_number": 71,
+   "title": "Wu et al. Alectinib in Resected ALK-Positive Non-Small-Cell Lung Cancer. N Engl J Med 2024;390:1265-1276. PMID 38598794",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/38598794/",
+   "location": "Abstract only. Retrieved 2026-12-14.",
+   "access": "PubMed abstract (including Methods) retrieved and read; full text not accessed",
+   "retrieved_at": "2026-12-14",
+   "label_published_date": null,
+   "copied_from": "lung/nsclc/resectable-perioperative source-audit s43 (2026-12-14 master-algorithm pass)"
+  },
+  {
+   "id": "s72",
+   "citation_number": 72,
+   "title": "Curran 2011 RTOG 9410, JNCI 103:1452",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/21903745/",
+   "location": "Abstract Methods and Results (PubMed version with erratum corrections; PMC copy is uncorrected and reads 60 Gy)",
+   "access": "abstract only; erratum J Natl Cancer Inst 2012;104:79 noted on PubMed record, erratum text not read",
+   "retrieved_at": "2026-12-13",
+   "local_copy": "/Volumes/EXTERNAL_USB/Mac-offload-20261208/Documents/ChatGPT/Clinical/work/lung-handbook-20261213/author-sources/unresectable-stage-iii/pubmed-21903745.xml",
+   "copied_from": "lung/nsclc/unresectable-stage-iii source-audit s10 (2026-12-14 master-algorithm pass)"
+  },
+  {
+   "id": "s73",
+   "citation_number": 73,
+   "title": "Antonia 2017 PACIFIC primary PFS, NEJM 377:1919",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/28885881/",
+   "location": "Abstract Methods and Results",
+   "access": "abstract only; NEJM full text not retrieved",
+   "retrieved_at": "2026-12-13",
+   "local_copy": "/Volumes/EXTERNAL_USB/Mac-offload-20261208/Documents/ChatGPT/Clinical/work/lung-handbook-20261213/author-sources/unresectable-stage-iii/pubmed-abstracts.txt",
+   "copied_from": "lung/nsclc/unresectable-stage-iii source-audit s3 (2026-12-14 master-algorithm pass)"
+  },
+  {
+   "id": "s74",
+   "citation_number": 74,
+   "title": "Lu 2024 LAURA, NEJM 391:585",
+   "url": "https://mediacenteratypon.nejmgroup-production.org/NEJMoa2402614.pdf",
+   "location": "PDF pp 1-9: Abstract; Methods Patients, Trial Design, Assessments; Results Efficacy and Safety; Table 2; Table 3",
+   "access": "full-text article PDF read; supplement, protocol and SAP not read",
+   "retrieved_at": "2026-12-13",
+   "local_copy": "/Volumes/EXTERNAL_USB/Mac-offload-20261208/Documents/ChatGPT/Clinical/work/lung-handbook-20261213/author-sources/unresectable-stage-iii/laura-nejm.pdf",
+   "copied_from": "lung/nsclc/unresectable-stage-iii source-audit s7 (2026-12-14 master-algorithm pass)"
+  },
+  {
+   "id": "s75",
+   "citation_number": 75,
+   "title": "Reck M, et al. Five-year outcomes with pembrolizumab versus chemotherapy for metastatic NSCLC with PD-L1 TPS ≥50%. J Clin Oncol. 2021. PMID 33872070, PMC8280089",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/33872070/",
+   "location": "Full text.",
+   "access": "PubMed abstract and PMC full-text XML (tables and footnotes) read",
+   "retrieved_at": "2026-12-14",
+   "label_published_date": null,
+   "local_copy": "/Volumes/EXTERNAL_USB/Mac-offload-20261208/Documents/ChatGPT/Clinical/work/lung-handbook-20261213/author-sources/nsclc-1l/pmc/PMC8280089.xml",
+   "copied_from": "lung/nsclc/metastatic-first-line source-audit s24 (2026-12-14 master-algorithm pass)"
+  },
+  {
+   "id": "s76",
+   "citation_number": 76,
+   "title": "Garassino MC, et al. Pembrolizumab plus pemetrexed and platinum in nonsquamous NSCLC: 5-year outcomes from KEYNOTE-189. J Clin Oncol. 2023. PMID 36809080, PMC10082311",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/36809080/",
+   "location": "Full text.",
+   "access": "PubMed abstract and PMC full-text XML (tables and footnotes) read",
+   "retrieved_at": "2026-12-14",
+   "label_published_date": null,
+   "local_copy": "/Volumes/EXTERNAL_USB/Mac-offload-20261208/Documents/ChatGPT/Clinical/work/lung-handbook-20261213/author-sources/nsclc-1l/pmc/PMC10082311.xml",
+   "copied_from": "lung/nsclc/metastatic-first-line source-audit s28 (2026-12-14 master-algorithm pass)"
+  },
+  {
+   "id": "s77",
+   "citation_number": 77,
+   "title": "Novello S, et al. Pembrolizumab plus chemotherapy in squamous NSCLC: 5-year update of KEYNOTE-407. J Clin Oncol. 2023. PMID 36735893, PMC10082300",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/36735893/",
+   "location": "Full text.",
+   "access": "PubMed abstract and PMC full-text XML (tables and footnotes) read",
+   "retrieved_at": "2026-12-14",
+   "label_published_date": null,
+   "local_copy": "/Volumes/EXTERNAL_USB/Mac-offload-20261208/Documents/ChatGPT/Clinical/work/lung-handbook-20261213/author-sources/nsclc-1l/pmc/PMC10082300.xml",
+   "copied_from": "lung/nsclc/metastatic-first-line source-audit s30 (2026-12-14 master-algorithm pass)"
+  }
+ ],
+ "claims": [
+  {
+   "id": "evidence-line-11",
+   "file": "evidence.md",
+   "section": "Disease-state definition",
+   "source_line": 11,
+   "text": "- Scope: adults with lung carcinoma (NSCLC or SCLC) at three decision points: initial diagnosis (histology, stage, biomarkers), before perioperative or consolidation therapy (biomarkers that change eligibility), and at progression (resistance testing and rebiopsy). This module defines no disease stage; treatment belongs to the setting chapters. [^1][^2]",
+   "source_ids": [
+    "s1",
+    "s2"
+   ],
+   "location": "[1] Stage Information: General Staging Evaluation, mediastinal (CT, PET), brain metastasis, AJCC version 9 Tables 1 to 4. Full text read 2026-12-13. | [2] General Information (pathology review), Cellular Classification (IHC), Stage Information (LD/ED, TNM, staging procedures, PET). Full text read 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-12",
+   "file": "evidence.md",
+   "section": "Disease-state definition",
+   "source_line": 12,
+   "text": "- NSCLC groups at diagnosis: surgically resectable disease (generally stage I, II and selected stage III), locally or regionally advanced disease (T3 to T4 and/or N2 to N3), and distant metastatic disease (M1). [^1]",
+   "source_ids": [
+    "s1"
+   ],
+   "location": "[1] Stage Information: General Staging Evaluation, mediastinal (CT, PET), brain metastasis, AJCC version 9 Tables 1 to 4. Full text read 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-13",
+   "file": "evidence.md",
+   "section": "Disease-state definition",
+   "source_line": 13,
+   "text": "- SCLC: limited-stage disease is confined to the hemithorax of origin, mediastinum or supraclavicular nodes encompassable in a tolerable radiation port; extensive-stage disease has spread beyond this, and any M1 disease is extensive. [^2]",
+   "source_ids": [
+    "s2"
+   ],
+   "location": "[2] General Information (pathology review), Cellular Classification (IHC), Stage Information (LD/ED, TNM, staging procedures, PET). Full text read 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-14",
+   "file": "evidence.md",
+   "section": "Disease-state definition",
+   "source_line": 14,
+   "text": "- Out of scope: carcinoid and other well-differentiated neuroendocrine tumors, mesothelioma and thymic tumors. Transformed SCLC arising from EGFR-mutant adenocarcinoma is covered here only for its diagnosis at progression. [^2][^44]",
+   "source_ids": [
+    "s2",
+    "s44"
+   ],
+   "location": "[2] General Information (pathology review), Cellular Classification (IHC), Stage Information (LD/ED, TNM, staging procedures, PET). Full text read 2026-12-13. | [44] Abstract only (PMC full text request failed). Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-18",
+   "file": "evidence.md",
+   "section": "Diagnosis",
+   "source_line": 18,
+   "text": "- Review by an experienced lung pathologist before treatment is critical because SCLC can be confused microscopically with NSCLC; most tumors are classifiable on light microscopy, with immunohistochemistry and electron microscopy for difficult cases. [^2]",
+   "source_ids": [
+    "s2"
+   ],
+   "location": "[2] General Information (pathology review), Cellular Classification (IHC), Stage Information (LD/ED, TNM, staging procedures, PET). Full text read 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-19",
+   "file": "evidence.md",
+   "section": "Diagnosis",
+   "source_line": 19,
+   "text": "- Small biopsy and cytology: use a single adenocarcinoma marker (for example TTF-1) and a single squamous marker (p40 or p63); classify unstained, undifferentiated carcinoma as NSCLC not otherwise specified, and TTF-1-only or squamous-marker-only staining as NSCLC favor adenocarcinoma or favor squamous. Keep the workup limited to preserve tissue for molecular testing. [^7]",
+   "source_ids": [
+    "s7"
+   ],
+   "location": "[7] Abstract read. Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-20",
+   "file": "evidence.md",
+   "section": "Diagnosis",
+   "source_line": 20,
+   "text": "- Every institution needs a multidisciplinary tissue-management strategy so small samples serve diagnosis, molecular testing and later resistance testing. [^7]",
+   "source_ids": [
+    "s7"
+   ],
+   "location": "[7] Abstract read. Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-21",
+   "file": "evidence.md",
+   "section": "Diagnosis",
+   "source_line": 21,
+   "text": "- When poorly differentiated squamous and adenocarcinoma are hard to separate, the 2013 CAP/IASLC/AMP guideline names TTF-1, p63 or p40 IHC as the appropriate stains before molecular selection. [^8]",
+   "source_ids": [
+    "s8"
+   ],
+   "location": "[8] Full text: Recommendations 1.2 to 1.5, 2.1, 2.2, 3.1, discussion of squamous testing and turnaround. Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-22",
+   "file": "evidence.md",
+   "section": "Diagnosis",
+   "source_line": 22,
+   "text": "- SCLC: nearly all are immunoreactive for keratin, TTF-1 and epithelial membrane antigen; one or more neuroendocrine markers (for example chromogranin A, CD56, neuron-specific enolase) are found in about 75%. [^2]",
+   "source_ids": [
+    "s2"
+   ],
+   "location": "[2] General Information (pathology review), Cellular Classification (IHC), Stage Information (LD/ED, TNM, staging procedures, PET). Full text read 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-23",
+   "file": "evidence.md",
+   "section": "Diagnosis",
+   "source_line": 23,
+   "text": "- Combined SCLC (SCLC with any NSCLC component) is a recognized category. ADRIATIC excluded mixed SCLC and NSCLC histology from LS-SCLC consolidation durvalumab, so record any NSCLC component. [^2][^17]",
+   "source_ids": [
+    "s2",
+    "s17"
+   ],
+   "location": "[2] General Information (pathology review), Cellular Classification (IHC), Stage Information (LD/ED, TNM, staging procedures, PET). Full text read 2026-12-13. | [17] Sections 1.1, 1.2, 2.1, 14.1 (AEGEAN), 14.2 (ADRIATIC). Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-27",
+   "file": "evidence.md",
+   "section": "Staging and risk classification",
+   "source_line": 27,
+   "text": "- Use AJCC version 9 TNM (IASLC ninth edition) for NSCLC and SCLC; the ninth edition was scheduled to take effect in January 2025. [^1][^2][^6]",
+   "source_ids": [
+    "s1",
+    "s2",
+    "s6"
+   ],
+   "location": "[1] Stage Information: General Staging Evaluation, mediastinal (CT, PET), brain metastasis, AJCC version 9 Tables 1 to 4. Full text read 2026-12-13. | [2] General Information (pathology review), Cellular Classification (IHC), Stage Information (LD/ED, TNM, staging procedures, PET). Full text read 2026-12-13. | [6] Abstract only. Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-28",
+   "file": "evidence.md",
+   "section": "Staging and risk classification",
+   "source_line": 28,
+   "text": "- The IASLC ninth-edition database included 124,581 registered patients; after exclusions, 76,518 were analyzed (58,193 clinical stage, 39,192 pathologic stage). [^3]",
+   "source_ids": [
+    "s3"
+   ],
+   "location": "[3] Abstract only. Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-29",
+   "file": "evidence.md",
+   "section": "Staging and risk classification",
+   "source_line": 29,
+   "text": "- The ninth edition validated the eighth-edition T changes; the revisions are the N2 and M1c subdivisions and the resulting stage-group reordering, mainly in IIA, IIB, IIIA and IIIB. [^6]",
+   "source_ids": [
+    "s6"
+   ],
+   "location": "[6] Abstract only. Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-33",
+   "file": "evidence.md",
+   "section": "Staging and risk classification",
+   "source_line": 33,
+   "text": "| N2a | Single ipsilateral mediastinal station, or the subcarinal station alone [^1] | T1N2a is stage IIB; T2N2a is IIIA; T3N2a is IIIA; T4N2a is IIIB [^1][^3] |",
+   "source_ids": [
+    "s1",
+    "s3"
+   ],
+   "location": "[1] Stage Information: General Staging Evaluation, mediastinal (CT, PET), brain metastasis, AJCC version 9 Tables 1 to 4. Full text read 2026-12-13. | [3] Abstract only. Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-34",
+   "file": "evidence.md",
+   "section": "Staging and risk classification",
+   "source_line": 34,
+   "text": "| N2b | Multiple ipsilateral mediastinal stations, with or without subcarinal involvement [^1] | T1N2b is IIIA; T2aN2b and T2bN2b are IIIB; T3N2b and T4N2b are IIIB [^1][^3] |",
+   "source_ids": [
+    "s1",
+    "s3"
+   ],
+   "location": "[1] Stage Information: General Staging Evaluation, mediastinal (CT, PET), brain metastasis, AJCC version 9 Tables 1 to 4. Full text read 2026-12-13. | [3] Abstract only. Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-35",
+   "file": "evidence.md",
+   "section": "Staging and risk classification",
+   "source_line": 35,
+   "text": "| N2a vs N2b prognosis | Clinical N data in 45,032 and pathologic N in 35,009 patients; N2a had better prognosis than N2b in both, consistent across resection status, histology, T category and region [^4] | Record the number of involved N2 stations, not only \"N2\" [^4] |",
+   "source_ids": [
+    "s4"
+   ],
+   "location": "[4] Abstract read. Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-36",
+   "file": "evidence.md",
+   "section": "Staging and risk classification",
+   "source_line": 36,
+   "text": "| T1N1 | Unchanged N1 definition [^1] | Reassigned to stage IIA [^1][^3] |",
+   "source_ids": [
+    "s1",
+    "s3"
+   ],
+   "location": "[1] Stage Information: General Staging Evaluation, mediastinal (CT, PET), brain metastasis, AJCC version 9 Tables 1 to 4. Full text read 2026-12-13. | [3] Abstract only. Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-37",
+   "file": "evidence.md",
+   "section": "Staging and risk classification",
+   "source_line": 37,
+   "text": "| M1c1 / M1c2 | Multiple extrathoracic metastases in one organ system (the skeleton counts as one organ) / in multiple organ systems [^1][^5] | Both remain stage IVB; based on 14,937 stage IVA to IVB patients, single-system M1c had better prognosis than multisystem M1c. M1a and M1b unchanged [^3][^5] |",
+   "source_ids": [
+    "s1",
+    "s3",
+    "s5"
+   ],
+   "location": "[1] Stage Information: General Staging Evaluation, mediastinal (CT, PET), brain metastasis, AJCC version 9 Tables 1 to 4. Full text read 2026-12-13. | [3] Abstract only. Retrieved 2026-12-13. | [5] Abstract only. Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-39",
+   "file": "evidence.md",
+   "section": "Staging and risk classification",
+   "source_line": 39,
+   "text": "- Full ninth-edition stage groups: IA1 T1mi or T1a N0; IA2 T1b N0; IA3 T1c N0; IB T2a N0; IIA T1N1 or T2b N0; IIB T1N2a, T2N1 or T3N0; IIIA T1N2b, T2N2a, T3N1, T3N2a, T4N0 or T4N1; IIIB T1 to T2 N3, T2N2b, T3N2b, T4N2a or T4N2b; IIIC T3 to T4 N3; IVA M1a or M1b; IVB M1c1 or M1c2. [^1]",
+   "source_ids": [
+    "s1"
+   ],
+   "location": "[1] Stage Information: General Staging Evaluation, mediastinal (CT, PET), brain metastasis, AJCC version 9 Tables 1 to 4. Full text read 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-40",
+   "file": "evidence.md",
+   "section": "Staging and risk classification",
+   "source_line": 40,
+   "text": "- Trial-edition mismatch: label trials staged by the seventh edition include KEYNOTE-091, ADAURA, ALINA, IMpower010 and CheckMate 816; by the eighth edition CheckMate 77T, AEGEAN, KEYNOTE-671 and ADRIATIC. [^13][^14][^16][^17][^18][^23]",
+   "source_ids": [
+    "s13",
+    "s14",
+    "s16",
+    "s17",
+    "s18",
+    "s23"
+   ],
+   "location": "[13] Sections 1.2, 2.1, 6.1 (KEYNOTE-671), 14.2. Retrieved 2026-12-13. | [14] Sections 1.1, 1.2, 2.1, 14.1. Retrieved 2026-12-13. | [16] Sections 1.3 to 1.5, 2.1, 6.1, 14.3 to 14.5. Retrieved 2026-12-13. | [17] Sections 1.1, 1.2, 2.1, 14.1 (AEGEAN), 14.2 (ADRIATIC). Retrieved 2026-12-13. | [18] Sections 1.1 to 1.5, 2.2 Table 1. Retrieved 2026-12-13. | [23] Sections 1.1, 1.2, 2.1. Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-41",
+   "file": "evidence.md",
+   "section": "Staging and risk classification",
+   "source_line": 41,
+   "text": "- Only the pembrolizumab adjuvant indication (Keytruda section 1.2) names \"Stage IB (T2a ≥4 cm), II, or IIIA\", a seventh-edition descriptor; a tumor over 4 cm and up to 5 cm is T2b in the ninth edition. The atezolizumab adjuvant indication is stage II to IIIA with PD-L1 on 1% or more of tumor cells, and the alectinib adjuvant indication is tumors 4 cm or more or node positive. [^1][^13][^14][^23]",
+   "source_ids": [
+    "s1",
+    "s13",
+    "s14",
+    "s23"
+   ],
+   "location": "[1] Stage Information: General Staging Evaluation, mediastinal (CT, PET), brain metastasis, AJCC version 9 Tables 1 to 4. Full text read 2026-12-13. | [13] Sections 1.2, 2.1, 6.1 (KEYNOTE-671), 14.2. Retrieved 2026-12-13. | [14] Sections 1.1, 1.2, 2.1, 14.1. Retrieved 2026-12-13. | [23] Sections 1.1, 1.2, 2.1. Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-42",
+   "file": "evidence.md",
+   "section": "Staging and risk classification",
+   "source_line": 42,
+   "text": "- The CheckMate 77T label defines eighth-edition IIIB N2 disease as T3 to T4 N2, whereas ninth-edition T2N2b is IIIB, so a ninth-edition IIIB patient may have been IIIA in the trial. The seventh-edition grouping of T2N2 was not verified from a retrieved source. Compare the patient's T and N components with the trial definition rather than relying on the ninth-edition stage group alone. [^1][^16]",
+   "source_ids": [
+    "s1",
+    "s16"
+   ],
+   "location": "[1] Stage Information: General Staging Evaluation, mediastinal (CT, PET), brain metastasis, AJCC version 9 Tables 1 to 4. Full text read 2026-12-13. | [16] Sections 1.3 to 1.5, 2.1, 6.1, 14.3 to 14.5. Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-43",
+   "file": "evidence.md",
+   "section": "Staging and risk classification",
+   "source_line": 43,
+   "text": "- SCLC: AJCC version 9 recommends TNM for SCLC. Limited-stage disease corresponds to TNM stages I to IIIB (any T except T3 to T4 from multiple lung nodules too extensive for a tolerable field, any N, M0); extensive-stage is stage IV, including malignant pleural effusion. The VALG limited/extensive scheme remains in use for treatment decisions. [^2]",
+   "source_ids": [
+    "s2"
+   ],
+   "location": "[2] General Information (pathology review), Cellular Classification (IHC), Stage Information (LD/ED, TNM, staging procedures, PET). Full text read 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-49",
+   "file": "evidence.md",
+   "section": "Workup",
+   "source_line": 49,
+   "text": "| Contrast chest CT through liver and adrenals | All | CT pooled sensitivity 51% and specificity 86% for mediastinal nodal metastasis (35 studies, 5,111 patients) [^1] |",
+   "source_ids": [
+    "s1"
+   ],
+   "location": "[1] Stage Information: General Staging Evaluation, mediastinal (CT, PET), brain metastasis, AJCC version 9 Tables 1 to 4. Full text read 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-50",
+   "file": "evidence.md",
+   "section": "Workup",
+   "source_line": 50,
+   "text": "| FDG PET-CT | Potentially curable NSCLC; SCLC being considered for thoracic radiotherapy | PET pooled sensitivity 74%, specificity 85% for mediastinal disease (44 studies, 2,865 patients) [^1]. A randomized trial (n=189) cut total thoracotomies (60 vs 73) and futile thoracotomies (21 vs 38, P=0.05) versus conventional staging without changing mortality [^54]. PDQ notes that randomized trials conflict: a second randomized trial added staging information but did not significantly reduce thoracotomies [^1]. In SCLC, PET may up- or downstage and change radiation fields; its accuracy is described as uncertain [^2] |",
+   "source_ids": [
+    "s1",
+    "s2",
+    "s54"
+   ],
+   "location": "[1] Stage Information: General Staging Evaluation, mediastinal (CT, PET), brain metastasis, AJCC version 9 Tables 1 to 4. Full text read 2026-12-13. | [2] General Information (pathology review), Cellular Classification (IHC), Stage Information (LD/ED, TNM, staging procedures, PET). Full text read 2026-12-13. | [54] Abstract only. Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-51",
+   "file": "evidence.md",
+   "section": "Workup",
+   "source_line": 51,
+   "text": "| Tissue sampling of mediastinal nodes | Operable NSCLC with nodes over 1 cm short axis on CT or PET-positive nodes; a negative PET does not exclude biopsy of enlarged nodes. In normal-size nodes the median PET sensitivity was 82%; nearly 20% of patients with malignant normal-size nodes were PET-negative [^1]. ACCP and ESTS invasive-staging criteria were not retrieved for this chapter | ASTER (n=241): endosonography (EBUS/EUS) followed by surgical staging when negative had 94% sensitivity versus 79% for mediastinoscopy alone, with fewer unnecessary thoracotomies (7% vs 18%) and similar complications [^55] |",
+   "source_ids": [
+    "s1",
+    "s55"
+   ],
+   "location": "[1] Stage Information: General Staging Evaluation, mediastinal (CT, PET), brain metastasis, AJCC version 9 Tables 1 to 4. Full text read 2026-12-13. | [55] Abstract only. Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-52",
+   "file": "evidence.md",
+   "section": "Workup",
+   "source_line": 52,
+   "text": "| Brain MRI (contrast CT if MRI not tolerated) | Patients at risk of brain metastases; SCLC staging includes brain MRI or CT [^1][^2] | In 332 potentially operable patients without neurologic symptoms randomized to CT or MRI, MRI showed a nonsignificant trend to higher detection (P=.069); detection was 4% (8/200) in stage I to II and 11.4% (15/132) in stage III [^1] |",
+   "source_ids": [
+    "s1",
+    "s2"
+   ],
+   "location": "[1] Stage Information: General Staging Evaluation, mediastinal (CT, PET), brain metastasis, AJCC version 9 Tables 1 to 4. Full text read 2026-12-13. | [2] General Information (pathology review), Cellular Classification (IHC), Stage Information (LD/ED, TNM, staging procedures, PET). Full text read 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-53",
+   "file": "evidence.md",
+   "section": "Workup",
+   "source_line": 53,
+   "text": "| Bone scan, bone marrow | SCLC: bone scan is standard; marrow only if the result would change treatment [^2] | Standard SCLC staging set per PDQ; no outcome trial cited [^2] |",
+   "source_ids": [
+    "s2"
+   ],
+   "location": "[2] General Information (pathology review), Cellular Classification (IHC), Stage Information (LD/ED, TNM, staging procedures, PET). Full text read 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-54",
+   "file": "evidence.md",
+   "section": "Workup",
+   "source_line": 54,
+   "text": "| Biopsy plan | All | Plan one procedure for histology, PD-L1 and broad molecular testing; primary tumor and metastasis are equally suitable for EGFR and ALK testing [^7][^8] |",
+   "source_ids": [
+    "s7",
+    "s8"
+   ],
+   "location": "[7] Abstract read. Retrieved 2026-12-13. | [8] Full text: Recommendations 1.2 to 1.5, 2.1, 2.2, 3.1, discussion of squamous testing and turnaround. Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-62",
+   "file": "evidence.md",
+   "section": "Who and when to test",
+   "source_line": 62,
+   "text": "| Any lung adenocarcinoma | CAP/IASLC/AMP 2013 Recommendation 1.1: patients with lung adenocarcinoma should not be excluded from EGFR or ALK testing on clinical characteristics; age, sex, ethnicity and smoking history are not sensitive or specific enough to select or exclude patients [^8] | Do not skip testing in a smoker with adenocarcinoma [^8] |",
+   "source_ids": [
+    "s8"
+   ],
+   "location": "[8] Full text: Recommendations 1.2 to 1.5, 2.1, 2.2, 3.1, discussion of squamous testing and turnaround. Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-63",
+   "file": "evidence.md",
+   "section": "Who and when to test",
+   "source_line": 63,
+   "text": "| Advanced or recurrent nonsquamous NSCLC (including NSCLC NOS and mixed histology with adenocarcinoma) | Test at diagnosis of advanced disease or at recurrence if not previously tested; ROS1 for all adenocarcinoma; NGS panels should include ERBB2, MET, BRAF, KRAS and RET (CAP/IASLC/AMP) [^8][^9] | First-line choice; nonsquamous chemoimmunotherapy and PD-L1-selected monotherapy labels require no EGFR or ALK aberration (cemiplimab also ROS1) [^13][^14][^15][^16][^17] |",
+   "source_ids": [
+    "s8",
+    "s9",
+    "s13",
+    "s14",
+    "s15",
+    "s16",
+    "s17"
+   ],
+   "location": "[8] Full text: Recommendations 1.2 to 1.5, 2.1, 2.2, 3.1, discussion of squamous testing and turnaround. Retrieved 2026-12-13. | [9] Abstract only; full text access-limited. Retrieved 2026-12-13. | [13] Sections 1.2, 2.1, 6.1 (KEYNOTE-671), 14.2. Retrieved 2026-12-13. | [14] Sections 1.1, 1.2, 2.1, 14.1. Retrieved 2026-12-13. | [15] Sections 1.3, 2.1, 14.3. Retrieved 2026-12-13. | [16] Sections 1.3 to 1.5, 2.1, 6.1, 14.3 to 14.5. Retrieved 2026-12-13. | [17] Sections 1.1, 1.2, 2.1, 14.1 (AEGEAN), 14.2 (ADRIATIC). Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-64",
+   "file": "evidence.md",
+   "section": "Who and when to test",
+   "source_line": 64,
+   "text": "| Squamous histology | 2013 EGFR/ALK-era guidance: testing not recommended in fully resected pure squamous carcinoma; in small biopsies or cytology where an adenocarcinoma component cannot be excluded, testing may be done, with clinical criteria (young age, lack of smoking history) to select cases [^8]. The ESMO Pan-Asian adaptation (2024) likewise does not recommend testing confident pure squamous carcinoma except selected cases (age under 50, never or light former smokers, long-time ex-smokers), and allows EGFR testing regardless of smoking history in high-incidence regions [^59] | Most current targeted NSCLC labels carry no histology restriction in section 1 (osimertinib, amivantamab, sotorasib, adagrasib, capmatinib, tepotinib, selpercatinib, larotrectinib, entrectinib, T-DXd for HER2 mutation); telisotuzumab vedotin, zongertinib and sevabertinib are nonsquamous-only [^18][^19][^24][^27][^28][^29][^30][^31][^32][^33][^34][^35][^36]. Clinical selection rules come from guidelines, not labels; current ASCO and CAP positions on squamous testing were not retrieved (gap) [^8][^59] |",
+   "source_ids": [
+    "s8",
+    "s18",
+    "s19",
+    "s24",
+    "s27",
+    "s28",
+    "s29",
+    "s30",
+    "s31",
+    "s32",
+    "s33",
+    "s34",
+    "s35",
+    "s36",
+    "s59"
+   ],
+   "location": "[8] Full text: Recommendations 1.2 to 1.5, 2.1, 2.2, 3.1, discussion of squamous testing and turnaround. Retrieved 2026-12-13. | [18] Sections 1.1 to 1.5, 2.2 Table 1. Retrieved 2026-12-13. | [19] Sections 1.1 to 1.4, 2.2 Table 1. Retrieved 2026-12-13. | [24] Sections 1.1, 1.2, 2.1. Retrieved 2026-12-13. | [27] Sections 1, 2.1. Retrieved 2026-12-13. | [28] Sections 1, 2.1. Retrieved 2026-12-13. | [29] Sections 1, 2.1, 14 (Table 8). Retrieved 2026-12-13. | [30] Sections 1.1, 1.4, 2.1. Retrieved 2026-12-13. | [31] Sections 1, 2.1. Retrieved 2026-12-13. | [32] Sections 1.1, 2.1. Retrieved 2026-12-13. | [33] Sections 1, 2.1. Retrieved 2026-12-13. | [34] Sections 1.4, 1.6, 2.1, 14.4, 14.6 (Tables 36 and 37). Retrieved 2026-12-13. | [35] Sections 1, 2.1. Retrieved 2026-12-13. | [36] Sections 1, 2.1. Retrieved 2026-12-13. | [59] Full text: recommendation 1d (testing in squamous carcinoma). Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-65",
+   "file": "evidence.md",
+   "section": "Who and when to test",
+   "source_line": 65,
+   "text": "| Resectable stage I to III NSCLC before perioperative therapy | 2013 CAP/IASLC/AMP encouraged early-stage EGFR and ALK testing as a local decision [^8]. Labels now require it: osimertinib adjuvant (EGFR exon 19 deletion or L858R, tumor tissue), alectinib adjuvant (ALK, tumor tissue, tumors 4 cm or more or node-positive), atezolizumab adjuvant (PD-L1 on 1% or more of tumor cells, stage II to IIIA) [^14][^18][^23] | Perioperative durvalumab and neoadjuvant-plus-adjuvant nivolumab are labeled for no known EGFR mutation or ALK rearrangement; CheckMate 816 and the AEGEAN efficacy population excluded known EGFR/ALK [^16][^17] |",
+   "source_ids": [
+    "s8",
+    "s14",
+    "s16",
+    "s17",
+    "s18",
+    "s23"
+   ],
+   "location": "[8] Full text: Recommendations 1.2 to 1.5, 2.1, 2.2, 3.1, discussion of squamous testing and turnaround. Retrieved 2026-12-13. | [14] Sections 1.1, 1.2, 2.1, 14.1. Retrieved 2026-12-13. | [16] Sections 1.3 to 1.5, 2.1, 6.1, 14.3 to 14.5. Retrieved 2026-12-13. | [17] Sections 1.1, 1.2, 2.1, 14.1 (AEGEAN), 14.2 (ADRIATIC). Retrieved 2026-12-13. | [18] Sections 1.1 to 1.5, 2.2 Table 1. Retrieved 2026-12-13. | [23] Sections 1.1, 1.2, 2.1. Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-66",
+   "file": "evidence.md",
+   "section": "Who and when to test",
+   "source_line": 66,
+   "text": "| Unresectable stage III after chemoradiation | Osimertinib requires EGFR exon 19 deletion or L858R in tumor tissue [^18] | EGFR result is needed before consolidation choice; durvalumab consolidation carries no biomarker condition in its indication [^17][^18] |",
+   "source_ids": [
+    "s17",
+    "s18"
+   ],
+   "location": "[17] Sections 1.1, 1.2, 2.1, 14.1 (AEGEAN), 14.2 (ADRIATIC). Retrieved 2026-12-13. | [18] Sections 1.1 to 1.5, 2.2 Table 1. Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-67",
+   "file": "evidence.md",
+   "section": "Who and when to test",
+   "source_line": 67,
+   "text": "| SCLC | No biomarker is required for tarlatamab, and no DLL3 companion diagnostic appears on the FDA list [^11][^38] | DLL3 testing is investigational (see Upcoming research). Consider molecular testing when SCLC arises in a known or suspected EGFR-mutant cancer [^44] |",
+   "source_ids": [
+    "s11",
+    "s38",
+    "s44"
+   ],
+   "location": "[11] All NSCLC and solid-tumor rows. Retrieved 2026-12-13. | [38] Sections 1, 2, 12.1 (no patient-selection section). Retrieved 2026-12-13. | [44] Abstract only (PMC full text request failed). Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-68",
+   "file": "evidence.md",
+   "section": "Who and when to test",
+   "source_line": 68,
+   "text": "| Progression on targeted therapy | Plasma and/or tissue NGS; tissue when transformation is suspected or plasma is uninformative. The cited evidence is EGFR-specific; other drivers are in their chapters [^42][^43][^44] | Distinguishes on-target, bypass and histologic resistance |",
+   "source_ids": [
+    "s42",
+    "s43",
+    "s44"
+   ],
+   "location": "[42] Abstract read. Retrieved 2026-12-13. | [43] Full text: Results (patient disposition, osimertinib arm). Retrieved 2026-12-13. | [44] Abstract only (PMC full text request failed). Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-70",
+   "file": "evidence.md",
+   "section": "Who and when to test",
+   "source_line": 70,
+   "text": "- Turnaround: CAP/IASLC/AMP set EGFR and ALK results within 10 working days of specimen receipt, with a 5-working-day goal; stepwise testing must still finish within 10 working days. Molecular testing can be deferred to a larger upcoming specimen if the team tells the pathologist. [^8]",
+   "source_ids": [
+    "s8"
+   ],
+   "location": "[8] Full text: Recommendations 1.2 to 1.5, 2.1, 2.2, 3.1, discussion of squamous testing and turnaround. Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-71",
+   "file": "evidence.md",
+   "section": "Who and when to test",
+   "source_line": 71,
+   "text": "- Testing that changes label eligibility does not need repeating once EGFR status is established (amivantamab with lazertinib; datopotamab deruxtecan), and EGFR testing may be done at any time from diagnosis. [^19][^22]",
+   "source_ids": [
+    "s19",
+    "s22"
+   ],
+   "location": "[19] Sections 1.1 to 1.4, 2.2 Table 1. Retrieved 2026-12-13. | [22] Sections 1.1, 2.1. Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-77",
+   "file": "evidence.md",
+   "section": "Biomarker panel, specimen and label-linked tests",
+   "source_line": 77,
+   "text": "| EGFR exon 19 deletion, L858R | DNA NGS or PCR on tissue; plasma acceptable [^9][^18] | EGFR TKI group labeling: cobas EGFR v2, FoundationOne CDx, ONCO/Reveal Dx Lung & Colon (P200011), MI Cancer Seek (tissue) / cobas v2 and FoundationOne Liquid CDx (plasma). Osimertinib-specific plasma: Guardant360 CDx and Guardant360 Liquid CDx (05/19/2026). Oncomine Dx Target is listed for gefitinib only [^11] | Osimertinib first-line metastatic: plasma or tumor; adjuvant and post-chemoradiation: tumor only [^18]. Amivantamab plus lazertinib: tumor or plasma; no retest once EGFR status is established [^19]. Datopotamab deruxtecan (after EGFR-directed therapy and platinum): tumor or plasma [^22] |",
+   "source_ids": [
+    "s9",
+    "s11",
+    "s18",
+    "s19",
+    "s22"
+   ],
+   "location": "[9] Abstract only; full text access-limited. Retrieved 2026-12-13. | [11] All NSCLC and solid-tumor rows. Retrieved 2026-12-13. | [18] Sections 1.1 to 1.5, 2.2 Table 1. Retrieved 2026-12-13. | [19] Sections 1.1 to 1.4, 2.2 Table 1. Retrieved 2026-12-13. | [22] Sections 1.1, 2.1. Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-78",
+   "file": "evidence.md",
+   "section": "Biomarker panel, specimen and label-linked tests",
+   "source_line": 78,
+   "text": "| EGFR uncommon (for example G719X, L861Q, S768I) | DNA NGS [^9] | therascreen EGFR RGQ PCR (tissue) for afatinib [^11] | Afatinib first-line for non-resistant EGFR mutations in tumor specimens [^20] |",
+   "source_ids": [
+    "s9",
+    "s11",
+    "s20"
+   ],
+   "location": "[9] Abstract only; full text access-limited. Retrieved 2026-12-13. | [11] All NSCLC and solid-tumor rows. Retrieved 2026-12-13. | [20] Sections 1.1, 2.1. Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-79",
+   "file": "evidence.md",
+   "section": "Biomarker panel, specimen and label-linked tests",
+   "source_line": 79,
+   "text": "| EGFR exon 20 insertion | DNA NGS on tissue; plasma for amivantamab [^11] | Oncomine Dx Target (tissue) and Guardant360 CDx or Guardant360 Liquid CDx (plasma) for amivantamab; Oncomine Dx Express (tissue) for sunvozertinib [^11] | Amivantamab with carboplatin-pemetrexed first line; sunvozertinib after platinum, tumor tissue only. Mobocertinib withdrawn 15 July 2024 [^12][^19][^21] |",
+   "source_ids": [
+    "s11",
+    "s12",
+    "s19",
+    "s21"
+   ],
+   "location": "[11] All NSCLC and solid-tumor rows. Retrieved 2026-12-13. | [12] Lung rows. Retrieved 2026-12-13. | [19] Sections 1.1 to 1.4, 2.2 Table 1. Retrieved 2026-12-13. | [21] Sections 1, 2.1. Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-80",
+   "file": "evidence.md",
+   "section": "Biomarker panel, specimen and label-linked tests",
+   "source_line": 80,
+   "text": "| EGFR T790M (after first- or second-generation TKI) | Plasma first; tissue if plasma negative [^42] | cobas v2 (tissue and plasma), FoundationOne CDx, Guardant360 CDx, Guardant360 Liquid CDx [^11] | Osimertinib, plasma or tumor [^18] |",
+   "source_ids": [
+    "s11",
+    "s18",
+    "s42"
+   ],
+   "location": "[11] All NSCLC and solid-tumor rows. Retrieved 2026-12-13. | [18] Sections 1.1 to 1.5, 2.2 Table 1. Retrieved 2026-12-13. | [42] Abstract read. Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-81",
+   "file": "evidence.md",
+   "section": "Biomarker panel, specimen and label-linked tests",
+   "source_line": 81,
+   "text": "| ALK rearrangement | IHC (D5F3), FISH or NGS; IHC is an alternative to FISH [^9] | Ventana ALK (D5F3) IHC, Vysis ALK FISH, FoundationOne CDx / FoundationOne Liquid CDx [^11] | Alectinib metastatic: tissue or plasma, and test tissue if plasma negative; adjuvant: tissue only [^23] |",
+   "source_ids": [
+    "s9",
+    "s11",
+    "s23"
+   ],
+   "location": "[9] Abstract only; full text access-limited. Retrieved 2026-12-13. | [11] All NSCLC and solid-tumor rows. Retrieved 2026-12-13. | [23] Sections 1.1, 1.2, 2.1. Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-82",
+   "file": "evidence.md",
+   "section": "Biomarker panel, specimen and label-linked tests",
+   "source_line": 82,
+   "text": "| ROS1 fusion | RNA or DNA NGS, or FISH [^9][^52]. The 2018 guideline abstract lists IHC as an alternative to FISH for ALK and/or ROS1 (full text access-limited; ROS1-specific confirmation rules not verified). Unlike ALK D5F3, no ROS1 IHC device is on the FDA list; all ROS1 companion diagnostics are NGS [^11]. Treat ROS1 IHC as a screen and confirm a positive result by FISH or NGS before treatment (handbook practice; the confirmation rule was not verified from guideline full text) [^9][^11] | Oncomine Dx Target (crizotinib); FoundationOne CDx and FoundationOne Liquid CDx (entrectinib); all NGS-based [^11] | Entrectinib: plasma only if tissue unavailable [^24]. Drug choice: see ROS1 chapter |",
+   "source_ids": [
+    "s9",
+    "s11",
+    "s24",
+    "s52"
+   ],
+   "location": "[9] Abstract only; full text access-limited. Retrieved 2026-12-13. | [11] All NSCLC and solid-tumor rows. Retrieved 2026-12-13. | [24] Sections 1.1, 1.2, 2.1. Retrieved 2026-12-13. | [52] Abstract only. Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-83",
+   "file": "evidence.md",
+   "section": "Biomarker panel, specimen and label-linked tests",
+   "source_line": 83,
+   "text": "| BRAF V600E | DNA NGS [^9] | Oncomine Dx Target (dabrafenib-trametinib), FoundationOne CDx (both regimens) / FoundationOne Liquid CDx (encorafenib-binimetinib) [^11] | Dabrafenib-trametinib: tumor specimen. Encorafenib-binimetinib: tumor or plasma; test tissue if plasma negative [^25][^26] |",
+   "source_ids": [
+    "s9",
+    "s11",
+    "s25",
+    "s26"
+   ],
+   "location": "[9] Abstract only; full text access-limited. Retrieved 2026-12-13. | [11] All NSCLC and solid-tumor rows. Retrieved 2026-12-13. | [25] Sections 1.4, 1.8, 2.1. Retrieved 2026-12-13. | [26] Sections 1.3, 1.4, 2.1. Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-84",
+   "file": "evidence.md",
+   "section": "Biomarker panel, specimen and label-linked tests",
+   "source_line": 84,
+   "text": "| MET exon 14 skipping | RNA or DNA NGS; RNA sequencing found missed METex14 in DNA-negative cases [^52] | FoundationOne CDx and FoundationOne Liquid CDx for capmatinib and tepotinib [^11] | Capmatinib: tumor or plasma; test tissue if plasma negative [^27]. Tepotinib: plasma only if biopsy impossible. Its label (Apr 2025) states no FDA-approved test, but the FDA list (Nov 2026) now shows FoundationOne CDx (May 2026) and FoundationOne Liquid CDx (Nov 2024) [^11][^28] |",
+   "source_ids": [
+    "s11",
+    "s27",
+    "s28",
+    "s52"
+   ],
+   "location": "[11] All NSCLC and solid-tumor rows. Retrieved 2026-12-13. | [27] Sections 1, 2.1. Retrieved 2026-12-13. | [28] Sections 1, 2.1. Retrieved 2026-12-13. | [52] Abstract only. Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-85",
+   "file": "evidence.md",
+   "section": "Biomarker panel, specimen and label-linked tests",
+   "source_line": 85,
+   "text": "| MET amplification | NGS or FISH copy number [^53] | None | No FDA-labeled therapy. GEOMETRY (single-arm phase 2 cohorts, no comparator): capmatinib response 7 to 12% in previously treated patients with gene copy number under 10; 29% (pretreated) and 40% (untreated) at 10 or higher [^53] |",
+   "source_ids": [
+    "s53"
+   ],
+   "location": "[53] Abstract only. Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-86",
+   "file": "evidence.md",
+   "section": "Biomarker panel, specimen and label-linked tests",
+   "source_line": 86,
+   "text": "| c-Met protein overexpression | IHC, VENTANA MET (SP44) RxDx; high = 50% or more tumor cells with strong (3+) staining [^11][^29] | VENTANA MET (SP44) RxDx (tissue) [^11] | Telisotuzumab vedotin, nonsquamous NSCLC after prior systemic therapy (accelerated approval). Distinct from METex14 and amplification [^29] |",
+   "source_ids": [
+    "s11",
+    "s29"
+   ],
+   "location": "[11] All NSCLC and solid-tumor rows. Retrieved 2026-12-13. | [29] Sections 1, 2.1, 14 (Table 8). Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-87",
+   "file": "evidence.md",
+   "section": "Biomarker panel, specimen and label-linked tests",
+   "source_line": 87,
+   "text": "| RET fusion | RNA or DNA NGS [^52] | Oncomine Dx Target, FoundationOne CDx, TruSight Oncology Comprehensive (tissue). No plasma CDx [^11][^30] | Selpercatinib: tumor specimens [^30] |",
+   "source_ids": [
+    "s11",
+    "s30",
+    "s52"
+   ],
+   "location": "[11] All NSCLC and solid-tumor rows. Retrieved 2026-12-13. | [30] Sections 1.1, 1.4, 2.1. Retrieved 2026-12-13. | [52] Abstract only. Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-88",
+   "file": "evidence.md",
+   "section": "Biomarker panel, specimen and label-linked tests",
+   "source_line": 88,
+   "text": "| NTRK1 to 3 fusion | RNA or DNA NGS [^52] | FoundationOne CDx and TruSight Oncology Comprehensive (larotrectinib); FoundationOne CDx and FoundationOne Liquid CDx (entrectinib) [^11] | Larotrectinib: tumor specimens. Entrectinib: plasma only if tissue unavailable [^24][^31] |",
+   "source_ids": [
+    "s11",
+    "s24",
+    "s31",
+    "s52"
+   ],
+   "location": "[11] All NSCLC and solid-tumor rows. Retrieved 2026-12-13. | [24] Sections 1.1, 1.2, 2.1. Retrieved 2026-12-13. | [31] Sections 1, 2.1. Retrieved 2026-12-13. | [52] Abstract only. Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-89",
+   "file": "evidence.md",
+   "section": "Biomarker panel, specimen and label-linked tests",
+   "source_line": 89,
+   "text": "| KRAS G12C | DNA NGS or PCR [^9] | therascreen KRAS (tissue); Guardant360 CDx and Guardant360 Liquid CDx (sotorasib) and Agilent Resolution ctDx FIRST (adagrasib) plasma [^11] | Sotorasib and adagrasib after at least one prior systemic therapy; tumor or plasma, test tissue if plasma negative [^32][^33] |",
+   "source_ids": [
+    "s9",
+    "s11",
+    "s32",
+    "s33"
+   ],
+   "location": "[9] Abstract only; full text access-limited. Retrieved 2026-12-13. | [11] All NSCLC and solid-tumor rows. Retrieved 2026-12-13. | [32] Sections 1.1, 2.1. Retrieved 2026-12-13. | [33] Sections 1, 2.1. Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-90",
+   "file": "evidence.md",
+   "section": "Biomarker panel, specimen and label-linked tests",
+   "source_line": 90,
+   "text": "| ERBB2 (HER2) activating mutation | DNA NGS [^9] | Oncomine Dx Target (T-DXd, zongertinib, sevabertinib), Oncomine Dx Express (sevabertinib) / Guardant360 CDx (T-DXd, zongertinib), Guardant360 Liquid CDx (T-DXd) [^11] | T-DXd after prior systemic therapy; zongertinib and sevabertinib in nonsquamous disease without a prior-therapy condition; all accelerated. T-DXd and zongertinib: tumor or plasma, test tumor tissue if plasma negative. Sevabertinib: tumor specimens only [^34][^35][^36] |",
+   "source_ids": [
+    "s9",
+    "s11",
+    "s34",
+    "s35",
+    "s36"
+   ],
+   "location": "[9] Abstract only; full text access-limited. Retrieved 2026-12-13. | [11] All NSCLC and solid-tumor rows. Retrieved 2026-12-13. | [34] Sections 1.4, 1.6, 2.1, 14.4, 14.6 (Tables 36 and 37). Retrieved 2026-12-13. | [35] Sections 1, 2.1. Retrieved 2026-12-13. | [36] Sections 1, 2.1. Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-91",
+   "file": "evidence.md",
+   "section": "Biomarker panel, specimen and label-linked tests",
+   "source_line": 91,
+   "text": "| HER2 protein IHC 3+ | IHC [^34] | None for this use; the label states no FDA-authorized test is available [^34] | T-DXd tumor-agnostic: previously treated, no satisfactory alternative (accelerated). Not interchangeable with HER2 mutation; IHC 3+ does not qualify for zongertinib or sevabertinib [^34][^35][^36] |",
+   "source_ids": [
+    "s34",
+    "s35",
+    "s36"
+   ],
+   "location": "[34] Sections 1.4, 1.6, 2.1, 14.4, 14.6 (Tables 36 and 37). Retrieved 2026-12-13. | [35] Sections 1, 2.1. Retrieved 2026-12-13. | [36] Sections 1, 2.1. Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-92",
+   "file": "evidence.md",
+   "section": "Biomarker panel, specimen and label-linked tests",
+   "source_line": 92,
+   "text": "| NRG1 fusion | Fusion testing on tumor tissue; RNA sequencing detects fusions missed by DNA panels [^37][^52] | None; label states no FDA-approved test [^37] | Zenocutuzumab after prior systemic therapy (accelerated) [^37] |",
+   "source_ids": [
+    "s37",
+    "s52"
+   ],
+   "location": "[37] Sections 1.1, 2.1. Retrieved 2026-12-13. | [52] Abstract only. Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-93",
+   "file": "evidence.md",
+   "section": "Biomarker panel, specimen and label-linked tests",
+   "source_line": 93,
+   "text": "| PD-L1 | IHC on tissue; cytology cell blocks scored reliably in Blueprint 2 [^51] | See PD-L1 table [^11] | See PD-L1 table |",
+   "source_ids": [
+    "s11",
+    "s51"
+   ],
+   "location": "[11] All NSCLC and solid-tumor rows. Retrieved 2026-12-13. | [51] Abstract only. Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-95",
+   "file": "evidence.md",
+   "section": "Biomarker panel, specimen and label-linked tests",
+   "source_line": 95,
+   "text": "- A validated laboratory-developed test can identify an actionable alteration; the label wording (\"FDA-approved\" or \"FDA-authorized\" test) matters for documentation, and several labels (NRG1, HER2 IHC 3+, RET plasma) state that no authorized test exists. [^11][^30][^34][^37]",
+   "source_ids": [
+    "s11",
+    "s30",
+    "s34",
+    "s37"
+   ],
+   "location": "[11] All NSCLC and solid-tumor rows. Retrieved 2026-12-13. | [30] Sections 1.1, 1.4, 2.1. Retrieved 2026-12-13. | [34] Sections 1.4, 1.6, 2.1, 14.4, 14.6 (Tables 36 and 37). Retrieved 2026-12-13. | [37] Sections 1.1, 2.1. Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-99",
+   "file": "evidence.md",
+   "section": "Tissue versus plasma",
+   "source_line": 99,
+   "text": "- CAP/IASLC/AMP 2018 supports cell-free DNA to rule in targetable mutations when tissue is limited or hard to obtain, cytology samples for testing, assays with 5% sensitivity for T790M, and recommends against EGFR IHC. [^9]",
+   "source_ids": [
+    "s9"
+   ],
+   "location": "[9] Abstract only; full text access-limited. Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-100",
+   "file": "evidence.md",
+   "section": "Tissue versus plasma",
+   "source_line": 100,
+   "text": "- Plasma negatives are not exclusionary: sotorasib, adagrasib, T-DXd, zongertinib, capmatinib, encorafenib and alectinib labels direct tissue testing when plasma is negative (alectinib and capmatinib \"if feasible\"); tepotinib and entrectinib reserve plasma for patients without obtainable tissue. [^23][^24][^28][^26][^27][^32][^33][^34][^35]",
+   "source_ids": [
+    "s23",
+    "s24",
+    "s26",
+    "s27",
+    "s28",
+    "s32",
+    "s33",
+    "s34",
+    "s35"
+   ],
+   "location": "[23] Sections 1.1, 1.2, 2.1. Retrieved 2026-12-13. | [24] Sections 1.1, 1.2, 2.1. Retrieved 2026-12-13. | [26] Sections 1.3, 1.4, 2.1. Retrieved 2026-12-13. | [27] Sections 1, 2.1. Retrieved 2026-12-13. | [28] Sections 1, 2.1. Retrieved 2026-12-13. | [32] Sections 1.1, 2.1. Retrieved 2026-12-13. | [33] Sections 1, 2.1. Retrieved 2026-12-13. | [34] Sections 1.4, 1.6, 2.1, 14.4, 14.6 (Tables 36 and 37). Retrieved 2026-12-13. | [35] Sections 1, 2.1. Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-101",
+   "file": "evidence.md",
+   "section": "Tissue versus plasma",
+   "source_line": 101,
+   "text": "- NILE (282 untreated metastatic nonsquamous patients): plasma cfDNA found a guideline biomarker in 27.3% versus 21.3% with standard tissue genotyping (noninferior), positive predictive value 100% for EGFR, ALK and BRAF (34/34), and turnaround 9 versus 15 days. Plasma missed 12 of 60 tissue-positive cases. [^39]",
+   "source_ids": [
+    "s39"
+   ],
+   "location": "[39] Abstract only. Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-102",
+   "file": "evidence.md",
+   "section": "Tissue versus plasma",
+   "source_line": 102,
+   "text": "- Concurrent plasma and tissue (Penn, n=229): tissue alone found targetable alterations in 20.5%; adding plasma raised this to 35.8%. Of 94 plasma-only patients, 33% had a targetable alteration and avoided biopsy. [^41]",
+   "source_ids": [
+    "s41"
+   ],
+   "location": "[41] Abstract read. Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-103",
+   "file": "evidence.md",
+   "section": "Tissue versus plasma",
+   "source_line": 103,
+   "text": "- T790M: plasma sensitivity was 70% against central tissue; tissue testing of plasma-negative patients separated a T790M-positive subset (ORR 69%) from a T790M-negative subset (ORR 25%) on osimertinib. [^42]",
+   "source_ids": [
+    "s42"
+   ],
+   "location": "[42] Abstract read. Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-104",
+   "file": "evidence.md",
+   "section": "Tissue versus plasma",
+   "source_line": 104,
+   "text": "- IASLC 2021 consensus describes plasma ctDNA as the most studied alternative to tissue genotyping and addresses plasma-first versus tissue-first sequencing (abstract only retrieved; specific algorithm not verified). [^10]",
+   "source_ids": [
+    "s10"
+   ],
+   "location": "[10] Abstract only; full text access-limited. Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-105",
+   "file": "evidence.md",
+   "section": "Tissue versus plasma",
+   "source_line": 105,
+   "text": "- Insufficient or failed tissue: plasma testing, then rebiopsy for negative or failed results; in DNA-NGS driver-negative adenocarcinoma, add RNA fusion sequencing, which found a previously missed actionable alteration in 33 of 254 tested cases and fusions in 31% of low-TMB cases. [^9][^39][^52]",
+   "source_ids": [
+    "s9",
+    "s39",
+    "s52"
+   ],
+   "location": "[9] Abstract only; full text access-limited. Retrieved 2026-12-13. | [39] Abstract only. Retrieved 2026-12-13. | [52] Abstract only. Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-111",
+   "file": "evidence.md",
+   "section": "PD-L1 assays and label applicability",
+   "source_line": 111,
+   "text": "| 22C3 pharmDx | Pembrolizumab monotherapy | TPS 1% or more [^11][^13] | First-line monotherapy for stage III not suitable for resection or chemoradiation, or metastatic, without EGFR/ALK; and after platinum [^13] |",
+   "source_ids": [
+    "s11",
+    "s13"
+   ],
+   "location": "[11] All NSCLC and solid-tumor rows. Retrieved 2026-12-13. | [13] Sections 1.2, 2.1, 6.1 (KEYNOTE-671), 14.2. Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-112",
+   "file": "evidence.md",
+   "section": "PD-L1 assays and label applicability",
+   "source_line": 112,
+   "text": "| 22C3 pharmDx; SP263 | Cemiplimab monotherapy | TPS 50% or more; TC 50% or more [^11][^15] | No EGFR, ALK or ROS1 aberration [^15] |",
+   "source_ids": [
+    "s11",
+    "s15"
+   ],
+   "location": "[11] All NSCLC and solid-tumor rows. Retrieved 2026-12-13. | [15] Sections 1.3, 2.1, 14.3. Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-113",
+   "file": "evidence.md",
+   "section": "PD-L1 assays and label applicability",
+   "source_line": 113,
+   "text": "| SP142 | Atezolizumab first-line monotherapy | TC 50% or more, or IC covering 10% or more of tumor area [^11][^14] | No EGFR or ALK aberration [^14] |",
+   "source_ids": [
+    "s11",
+    "s14"
+   ],
+   "location": "[11] All NSCLC and solid-tumor rows. Retrieved 2026-12-13. | [14] Sections 1.1, 1.2, 2.1, 14.1. Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-114",
+   "file": "evidence.md",
+   "section": "PD-L1 assays and label applicability",
+   "source_line": 114,
+   "text": "| SP263 | Atezolizumab adjuvant | TC 1% or more [^11][^14] | Stage II to IIIA after resection and platinum chemotherapy [^14] |",
+   "source_ids": [
+    "s11",
+    "s14"
+   ],
+   "location": "[11] All NSCLC and solid-tumor rows. Retrieved 2026-12-13. | [14] Sections 1.1, 1.2, 2.1, 14.1. Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-115",
+   "file": "evidence.md",
+   "section": "PD-L1 assays and label applicability",
+   "source_line": 115,
+   "text": "| 28-8 pharmDx | Nivolumab plus ipilimumab | Tumor cells 1% or more [^11][^16] | No EGFR or ALK aberration; nivolumab-ipilimumab with 2 cycles of chemotherapy has no PD-L1 condition [^16] |",
+   "source_ids": [
+    "s11",
+    "s16"
+   ],
+   "location": "[11] All NSCLC and solid-tumor rows. Retrieved 2026-12-13. | [16] Sections 1.3 to 1.5, 2.1, 6.1, 14.3 to 14.5. Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-116",
+   "file": "evidence.md",
+   "section": "PD-L1 assays and label applicability",
+   "source_line": 116,
+   "text": "| None required | Pembrolizumab, atezolizumab, cemiplimab or durvalumab-tremelimumab with chemotherapy; perioperative pembrolizumab, nivolumab, durvalumab; adjuvant pembrolizumab; durvalumab after chemoradiation for unresectable stage III; nivolumab or atezolizumab monotherapy after platinum | No threshold in indication [^13][^14][^15][^16][^17] | Driver exclusions apply where the label states them (see Who and when to test); adjuvant pembrolizumab and durvalumab after chemoradiation state none, and nivolumab or atezolizumab after platinum requires prior targeted therapy for EGFR or ALK aberrations. PD-L1 still informs counseling; record assay and score [^13][^14][^16][^17] |",
+   "source_ids": [
+    "s13",
+    "s14",
+    "s15",
+    "s16",
+    "s17"
+   ],
+   "location": "[13] Sections 1.2, 2.1, 6.1 (KEYNOTE-671), 14.2. Retrieved 2026-12-13. | [14] Sections 1.1, 1.2, 2.1, 14.1. Retrieved 2026-12-13. | [15] Sections 1.3, 2.1, 14.3. Retrieved 2026-12-13. | [16] Sections 1.3 to 1.5, 2.1, 6.1, 14.3 to 14.5. Retrieved 2026-12-13. | [17] Sections 1.1, 1.2, 2.1, 14.1 (AEGEAN), 14.2 (ADRIATIC). Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-118",
+   "file": "evidence.md",
+   "section": "PD-L1 assays and label applicability",
+   "source_line": 118,
+   "text": "- Blueprint phase 1 (39 tumors) and phase 2 (81 clinical specimens): 22C3, 28-8 and SP263 stained tumor cells comparably, SP142 stained fewer; 37% (14/38) of cases would be classified differently depending on assay and cutoff. Immune-cell scoring was unreliable between pathologists (ICC 0.18 to 0.19) while tumor-cell scoring was reliable (0.86 to 0.93), and cytology cell blocks scored well (ICC 0.78 to 0.85). [^50][^51]",
+   "source_ids": [
+    "s50",
+    "s51"
+   ],
+   "location": "[50] Abstract only. Retrieved 2026-12-13. | [51] Abstract only. Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-124",
+   "file": "evidence.md",
+   "section": "Treatment selection and sequencing",
+   "source_line": 124,
+   "text": "| Advanced nonsquamous NSCLC, biomarkers pending, clinically stable | Wait for comprehensive results before first-line therapy; start plasma NGS in parallel with tissue [^39][^41][^47] | Flatiron (observational, 1,806 plasma NGS and 2,583 tissue NGS): empiric discordant first-line therapy before results versus targeted concordant therapy after results, mortality HR 1.58 (1.10 to 2.26) in the plasma cohort and 1.07 (0.82 to 1.39) in the tissue cohort. Association, not randomized [^47] |",
+   "source_ids": [
+    "s39",
+    "s41",
+    "s47"
+   ],
+   "location": "[39] Abstract only. Retrieved 2026-12-13. | [41] Abstract read. Retrieved 2026-12-13. | [47] Abstract only. Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-125",
+   "file": "evidence.md",
+   "section": "Treatment selection and sequencing",
+   "source_line": 125,
+   "text": "| Biomarkers pending, treatment cannot wait | Avoid PD-(L)1 agents until EGFR, ALK and ROS1 are known; no trial defines the best bridge [^13][^14][^15][^45][^46] | First-line PD-(L)1 labels exclude EGFR/ALK (cemiplimab also ROS1) aberrations. PD-(L)1 followed by osimertinib: severe irAEs 6/41 (15%), 5/21 (24%) when started within 3 months; none with osimertinib first (0/29). ICI then crizotinib: grade 3 to 4 ALT rise 5/11 (45.5%) versus 34/442 (8.1%) with crizotinib alone. Both retrospective single-center [^45][^46] |",
+   "source_ids": [
+    "s13",
+    "s14",
+    "s15",
+    "s45",
+    "s46"
+   ],
+   "location": "[13] Sections 1.2, 2.1, 6.1 (KEYNOTE-671), 14.2. Retrieved 2026-12-13. | [14] Sections 1.1, 1.2, 2.1, 14.1. Retrieved 2026-12-13. | [15] Sections 1.3, 2.1, 14.3. Retrieved 2026-12-13. | [45] Full text: Methods, Results, limitations. Retrieved 2026-12-13. | [46] Abstract read. Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-126",
+   "file": "evidence.md",
+   "section": "Treatment selection and sequencing",
+   "source_line": 126,
+   "text": "| Driver found after PD-(L)1 started | Switch to targeted therapy per setting chapter; with osimertinib after recent PD-(L)1, monitor closely for irAEs (median onset 20 days) [^45] | ICI monotherapy ORR in driver-positive NSCLC (IMMUNOTARGET, n=551): EGFR 12%, ALK 0%, RET 6%, HER2 7%, ROS1 17%; registry authors advise targeted therapy and chemotherapy before single-agent ICI [^49] |",
+   "source_ids": [
+    "s45",
+    "s49"
+   ],
+   "location": "[45] Full text: Methods, Results, limitations. Retrieved 2026-12-13. | [49] Abstract only. Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-127",
+   "file": "evidence.md",
+   "section": "Treatment selection and sequencing",
+   "source_line": 127,
+   "text": "| Resectable NSCLC before neoadjuvant or perioperative ICI | Test EGFR and ALK (and PD-L1) on the diagnostic biopsy [^16][^17][^18][^23] | Labels for durvalumab and nivolumab perioperative regimens require no known EGFR/ALK. In a 44-patient neoadjuvant nivolumab ± ipilimumab phase 2 with retrospective profiling in 21, 12 tumors with actionable alterations had higher treatment-failure risk (HR 5.51, 1.68 to 18.1); exploratory and small, ICI without chemotherapy, KRAS counted as actionable, not tested with chemoimmunotherapy [^16][^17][^48] |",
+   "source_ids": [
+    "s16",
+    "s17",
+    "s18",
+    "s23",
+    "s48"
+   ],
+   "location": "[16] Sections 1.3 to 1.5, 2.1, 6.1, 14.3 to 14.5. Retrieved 2026-12-13. | [17] Sections 1.1, 1.2, 2.1, 14.1 (AEGEAN), 14.2 (ADRIATIC). Retrieved 2026-12-13. | [18] Sections 1.1 to 1.5, 2.2 Table 1. Retrieved 2026-12-13. | [23] Sections 1.1, 1.2, 2.1. Retrieved 2026-12-13. | [48] Abstract only. Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-128",
+   "file": "evidence.md",
+   "section": "Treatment selection and sequencing",
+   "source_line": 128,
+   "text": "| Plasma positive for an actionable driver | Treat; tissue confirmation not required by labels that allow plasma [^18][^23][^27][^32][^33][^39] | NILE plasma PPV 100% for EGFR/ALK/BRAF [^39] |",
+   "source_ids": [
+    "s18",
+    "s23",
+    "s27",
+    "s32",
+    "s33",
+    "s39"
+   ],
+   "location": "[18] Sections 1.1 to 1.5, 2.2 Table 1. Retrieved 2026-12-13. | [23] Sections 1.1, 1.2, 2.1. Retrieved 2026-12-13. | [27] Sections 1, 2.1. Retrieved 2026-12-13. | [32] Sections 1.1, 2.1. Retrieved 2026-12-13. | [33] Sections 1, 2.1. Retrieved 2026-12-13. | [39] Abstract only. Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-129",
+   "file": "evidence.md",
+   "section": "Treatment selection and sequencing",
+   "source_line": 129,
+   "text": "| Plasma negative or uninformative | Tissue NGS with RNA fusion testing [^9][^34][^52] | Plasma missed 12/60 tissue-positive NILE cases [^39] |",
+   "source_ids": [
+    "s9",
+    "s34",
+    "s39",
+    "s52"
+   ],
+   "location": "[9] Abstract only; full text access-limited. Retrieved 2026-12-13. | [34] Sections 1.4, 1.6, 2.1, 14.4, 14.6 (Tables 36 and 37). Retrieved 2026-12-13. | [39] Abstract only. Retrieved 2026-12-13. | [52] Abstract only. Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-130",
+   "file": "evidence.md",
+   "section": "Treatment selection and sequencing",
+   "source_line": 130,
+   "text": "| Progression on EGFR TKI (EGFR-specific; ALK, ROS1 and other driver resistance in their chapters) | Plasma NGS; tissue rebiopsy if negative, if transformation is suspected, or to define histology [^42][^43][^44] | First-line osimertinib (FLAURA plasma, 109 analyzed): MET amplification 17 (16%), C797S 7 (6%), no T790M, and 71 (65%) with no detectable mechanism [^43]. After first- or second-generation TKI, T790M qualifies for osimertinib [^18][^42] |",
+   "source_ids": [
+    "s18",
+    "s42",
+    "s43",
+    "s44"
+   ],
+   "location": "[18] Sections 1.1 to 1.5, 2.2 Table 1. Retrieved 2026-12-13. | [42] Abstract read. Retrieved 2026-12-13. | [43] Full text: Results (patient disposition, osimertinib arm). Retrieved 2026-12-13. | [44] Abstract only (PMC full text request failed). Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-131",
+   "file": "evidence.md",
+   "section": "Treatment selection and sequencing",
+   "source_line": 131,
+   "text": "| Suspected SCLC transformation | Tissue biopsy; molecular testing retains the founder EGFR mutation [^44] | 67-patient series: median 17.8 months to transformation; all 59 genotyped kept the founder EGFR mutation, 15/19 lost T790M; platinum-etoposide and taxanes active, 0/17 responded to immunotherapy; frequent CNS metastases [^44] |",
+   "source_ids": [
+    "s44"
+   ],
+   "location": "[44] Abstract only (PMC full text request failed). Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-132",
+   "file": "evidence.md",
+   "section": "Treatment selection and sequencing",
+   "source_line": 132,
+   "text": "| HER2-altered NSCLC | Mutation and IHC 3+ are separate branches [^34][^35][^36] | DESTINY-Lung01 IHC 3+ cohort (single arm, no comparator): ORR 52.9% (n=17) with T-DXd under the tumor-agnostic label; mutation-directed TKIs require TKD mutations [^34][^35][^36] |",
+   "source_ids": [
+    "s34",
+    "s35",
+    "s36"
+   ],
+   "location": "[34] Sections 1.4, 1.6, 2.1, 14.4, 14.6 (Tables 36 and 37). Retrieved 2026-12-13. | [35] Sections 1, 2.1. Retrieved 2026-12-13. | [36] Sections 1, 2.1. Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-136",
+   "file": "evidence.md",
+   "section": "Approved drugs and regimens",
+   "source_line": 136,
+   "text": "Selected test-linked agents only; specimen rules are in the biomarker panel above. Dosing, duration and monitoring are in the setting chapters. ALK, ROS1 and RET agents with listed companion diagnostics but not reviewed here (crizotinib, ceritinib, brigatinib, lorlatinib, ensartinib, pralsetinib) are covered in the driver chapters; PD-(L)1 settings that need no PD-L1 test are in the PD-L1 table above. [^11]",
+   "source_ids": [
+    "s11"
+   ],
+   "location": "[11] All NSCLC and solid-tumor rows. Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-140",
+   "file": "evidence.md",
+   "section": "Approved drugs and regimens",
+   "source_line": 140,
+   "text": "| Osimertinib | EGFR exon 19 deletion or L858R (adjuvant; stage III after chemoradiation; first line ± pemetrexed-platinum); T790M after EGFR TKI [^18] | Regular [^18] |",
+   "source_ids": [
+    "s18"
+   ],
+   "location": "[18] Sections 1.1 to 1.5, 2.2 Table 1. Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-141",
+   "file": "evidence.md",
+   "section": "Approved drugs and regimens",
+   "source_line": 141,
+   "text": "| Amivantamab | Exon 19 deletion or L858R (with lazertinib first line; with carboplatin-pemetrexed after EGFR TKI); exon 20 insertion (with chemotherapy first line; alone after platinum) [^19] | Regular [^19] |",
+   "source_ids": [
+    "s19"
+   ],
+   "location": "[19] Sections 1.1 to 1.4, 2.2 Table 1. Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-142",
+   "file": "evidence.md",
+   "section": "Approved drugs and regimens",
+   "source_line": 142,
+   "text": "| Sunvozertinib | EGFR exon 20 insertion after platinum [^21] | Accelerated [^21] |",
+   "source_ids": [
+    "s21"
+   ],
+   "location": "[21] Sections 1, 2.1. Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-143",
+   "file": "evidence.md",
+   "section": "Approved drugs and regimens",
+   "source_line": 143,
+   "text": "| Datopotamab deruxtecan | EGFR-mutated after EGFR-directed therapy and platinum [^22] | Accelerated [^22] |",
+   "source_ids": [
+    "s22"
+   ],
+   "location": "[22] Sections 1.1, 2.1. Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-144",
+   "file": "evidence.md",
+   "section": "Approved drugs and regimens",
+   "source_line": 144,
+   "text": "| Afatinib | Non-resistant EGFR mutations, first line [^20] | Regular [^20] |",
+   "source_ids": [
+    "s20"
+   ],
+   "location": "[20] Sections 1.1, 2.1. Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-145",
+   "file": "evidence.md",
+   "section": "Approved drugs and regimens",
+   "source_line": 145,
+   "text": "| Alectinib | ALK-positive: adjuvant (4 cm or more or node-positive) and metastatic [^23] | Regular [^23] |",
+   "source_ids": [
+    "s23"
+   ],
+   "location": "[23] Sections 1.1, 1.2, 2.1. Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-146",
+   "file": "evidence.md",
+   "section": "Approved drugs and regimens",
+   "source_line": 146,
+   "text": "| Capmatinib; tepotinib | METex14 skipping, metastatic [^27][^28] | Regular [^27][^28] |",
+   "source_ids": [
+    "s27",
+    "s28"
+   ],
+   "location": "[27] Sections 1, 2.1. Retrieved 2026-12-13. | [28] Sections 1, 2.1. Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-147",
+   "file": "evidence.md",
+   "section": "Approved drugs and regimens",
+   "source_line": 147,
+   "text": "| Telisotuzumab vedotin | Nonsquamous, c-Met 50% or more at 3+, after prior systemic therapy [^29] | Accelerated [^29] |",
+   "source_ids": [
+    "s29"
+   ],
+   "location": "[29] Sections 1, 2.1, 14 (Table 8). Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-148",
+   "file": "evidence.md",
+   "section": "Approved drugs and regimens",
+   "source_line": 148,
+   "text": "| Selpercatinib | RET fusion, locally advanced or metastatic [^30] | Regular [^30] |",
+   "source_ids": [
+    "s30"
+   ],
+   "location": "[30] Sections 1.1, 1.4, 2.1. Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-149",
+   "file": "evidence.md",
+   "section": "Approved drugs and regimens",
+   "source_line": 149,
+   "text": "| Larotrectinib; entrectinib | NTRK fusion, tumor-agnostic [^24][^31] | Entrectinib NTRK accelerated [^24] |",
+   "source_ids": [
+    "s24",
+    "s31"
+   ],
+   "location": "[24] Sections 1.1, 1.2, 2.1. Retrieved 2026-12-13. | [31] Sections 1, 2.1. Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-150",
+   "file": "evidence.md",
+   "section": "Approved drugs and regimens",
+   "source_line": 150,
+   "text": "| Dabrafenib-trametinib; encorafenib-binimetinib | BRAF V600E, metastatic [^25][^26] | Regular [^25][^26] |",
+   "source_ids": [
+    "s25",
+    "s26"
+   ],
+   "location": "[25] Sections 1.4, 1.8, 2.1. Retrieved 2026-12-13. | [26] Sections 1.3, 1.4, 2.1. Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-151",
+   "file": "evidence.md",
+   "section": "Approved drugs and regimens",
+   "source_line": 151,
+   "text": "| Sotorasib; adagrasib | KRAS G12C after at least one prior systemic therapy [^32][^33] | Accelerated [^32][^33] |",
+   "source_ids": [
+    "s32",
+    "s33"
+   ],
+   "location": "[32] Sections 1.1, 2.1. Retrieved 2026-12-13. | [33] Sections 1, 2.1. Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-152",
+   "file": "evidence.md",
+   "section": "Approved drugs and regimens",
+   "source_line": 152,
+   "text": "| T-DXd | HER2 activating mutation after prior systemic therapy; HER2 IHC 3+ solid tumors after prior treatment [^34] | Accelerated [^34] |",
+   "source_ids": [
+    "s34"
+   ],
+   "location": "[34] Sections 1.4, 1.6, 2.1, 14.4, 14.6 (Tables 36 and 37). Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-153",
+   "file": "evidence.md",
+   "section": "Approved drugs and regimens",
+   "source_line": 153,
+   "text": "| Zongertinib; sevabertinib | HER2 TKD activating mutation, nonsquamous [^35][^36] | Accelerated [^35][^36] |",
+   "source_ids": [
+    "s35",
+    "s36"
+   ],
+   "location": "[35] Sections 1, 2.1. Retrieved 2026-12-13. | [36] Sections 1, 2.1. Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-154",
+   "file": "evidence.md",
+   "section": "Approved drugs and regimens",
+   "source_line": 154,
+   "text": "| Zenocutuzumab | NRG1 fusion after prior systemic therapy [^37] | Accelerated [^37] |",
+   "source_ids": [
+    "s37"
+   ],
+   "location": "[37] Sections 1.1, 2.1. Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-155",
+   "file": "evidence.md",
+   "section": "Approved drugs and regimens",
+   "source_line": 155,
+   "text": "| Tarlatamab | ES-SCLC progressing on or after platinum; no biomarker or specimen requirement [^38] | No accelerated-approval statement in section 1 [^38] |",
+   "source_ids": [
+    "s38"
+   ],
+   "location": "[38] Sections 1, 2, 12.1 (no patient-selection section). Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-157",
+   "file": "evidence.md",
+   "section": "Approved drugs and regimens",
+   "source_line": 157,
+   "text": "- Withdrawn accelerated approvals relevant to testing: mobocertinib (EGFR exon 20, withdrawn 15 July 2024) and lurbinectedin monotherapy for relapsed SCLC (withdrawn 30 September 2026). [^12]",
+   "source_ids": [
+    "s12"
+   ],
+   "location": "[12] Lung rows. Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-161",
+   "file": "evidence.md",
+   "section": "Counseling, toxicity, and monitoring",
+   "source_line": 161,
+   "text": "- Explain why treatment may wait for results: in NILE, plasma results returned in a median 9 days versus 15 for tissue, and starting nontargeted first-line therapy before results was associated with higher mortality in an observational cohort (plasma NGS HR 1.58 versus targeted therapy after results). [^39][^47]",
+   "source_ids": [
+    "s39",
+    "s47"
+   ],
+   "location": "[39] Abstract only. Retrieved 2026-12-13. | [47] Abstract only. Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-162",
+   "file": "evidence.md",
+   "section": "Counseling, toxicity, and monitoring",
+   "source_line": 162,
+   "text": "- If plasma is negative, a tissue biopsy may still be needed because plasma missed about 1 in 5 tissue-positive cases in NILE (12/60). [^39]",
+   "source_ids": [
+    "s39"
+   ],
+   "location": "[39] Abstract only. Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-163",
+   "file": "evidence.md",
+   "section": "Counseling, toxicity, and monitoring",
+   "source_line": 163,
+   "text": "- Explain the immunotherapy-before-results risk in plain terms: severe immune side effects in about 15 in 100 (6/41) when osimertinib followed PD-(L)1 blockade, versus none of 29 when osimertinib came first (retrospective, single center). [^45]",
+   "source_ids": [
+    "s45"
+   ],
+   "location": "[45] Full text: Methods, Results, limitations. Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-164",
+   "file": "evidence.md",
+   "section": "Counseling, toxicity, and monitoring",
+   "source_line": 164,
+   "text": "- At progression, a new biopsy can change treatment: tissue showed small cell change in transformed cases, and those cancers did not respond to immunotherapy (0/17). [^44]",
+   "source_ids": [
+    "s44"
+   ],
+   "location": "[44] Abstract only (PMC full text request failed). Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-172",
+   "file": "evidence.md",
+   "section": "On-treatment monitoring",
+   "source_line": 172,
+   "text": "| Osimertinib started after recent PD-(L)1 blockade | Severe irAE 5/21 (24%) within 3 months of PD-(L)1; median onset 20 days (range 14 to 167); all needed steroids, most hospitalization [^45] | Early clinical review after starting; evaluate new symptoms as possible irAEs [^45] |",
+   "source_ids": [
+    "s45"
+   ],
+   "location": "[45] Full text: Methods, Results, limitations. Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-173",
+   "file": "evidence.md",
+   "section": "On-treatment monitoring",
+   "source_line": 173,
+   "text": "| Crizotinib after prior ICI | Grade 3 to 4 ALT rise 45.5% (5/11) versus 8.1% with crizotinib alone; all reversible [^46] | Liver tests closely during the first months [^46] |",
+   "source_ids": [
+    "s46"
+   ],
+   "location": "[46] Abstract read. Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-174",
+   "file": "evidence.md",
+   "section": "On-treatment monitoring",
+   "source_line": 174,
+   "text": "| EGFR-mutant NSCLC with new rapid progression, rising neuroendocrine features or CNS disease | Transformation to SCLC; CNS metastases frequent after transformation [^44] | Tissue rebiopsy; brain imaging [^44] |",
+   "source_ids": [
+    "s44"
+   ],
+   "location": "[44] Abstract only (PMC full text request failed). Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-175",
+   "file": "evidence.md",
+   "section": "On-treatment monitoring",
+   "source_line": 175,
+   "text": "| Plasma resistance NGS without a mechanism | No candidate mechanism in 65% after first-line osimertinib [^43] | Tissue rebiopsy [^43][^44] |",
+   "source_ids": [
+    "s43",
+    "s44"
+   ],
+   "location": "[43] Full text: Results (patient disposition, osimertinib arm). Retrieved 2026-12-13. | [44] Abstract only (PMC full text request failed). Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-179",
+   "file": "evidence.md",
+   "section": "Surveillance and treatment de-escalation",
+   "source_line": 179,
+   "text": "- No retrieved source supports serial plasma surveillance or MRD-directed de-escalation in advanced NSCLC; FLAURA plasma testing at progression or discontinuation identified mechanisms in only 35% of analyzed patients. Imaging surveillance is in the setting chapters. [^43]",
+   "source_ids": [
+    "s43"
+   ],
+   "location": "[43] Full text: Results (patient disposition, osimertinib arm). Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-188",
+   "file": "evidence.md",
+   "section": "Landmark evidence",
+   "source_line": 188,
+   "text": "| NILE (NCT03615443), prospective cohort [^39][^40] | Untreated metastatic nonsquamous NSCLC; 306 enrolled, 282 analyzed [^39][^40] | Guardant360 plasma NGS [^39] | Physician-discretion tissue genotyping, same patients [^39] | Noninferiority of biomarker detection [^40] | 27.3% vs 21.3%; plasma PPV 100% (34/34) for EGFR/ALK/BRAF; plasma sensitivity 80% (48/60); turnaround 9 vs 15 days; detection 60 to 89 when combined. No DOR (not applicable) [^39] | Tissue arm was undergenotyped; vendor-sponsored; single plasma assay [^39] | Plasma first or concurrent speeds and widens genotyping; negative plasma needs tissue [^39] |",
+   "source_ids": [
+    "s39",
+    "s40"
+   ],
+   "location": "[39] Abstract only. Retrieved 2026-12-13. | [40] Status, enrollment, eligibility, primary outcome. Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-189",
+   "file": "evidence.md",
+   "section": "Landmark evidence",
+   "source_line": 189,
+   "text": "| Aggarwal (Penn), prospective cohort [^41] | Metastatic NSCLC with plasma NGS ordered; N=323, concurrent subset 229; median follow-up 7 months [^41] | 73-gene plasma NGS [^41] | Tissue NGS alone (concurrent subset) [^41] | Targetable alterations detected [^41] | 20.5% tissue alone vs 35.8% with plasma; 31/94 (33%) plasma-only patients avoided biopsy; 36/42 (85.7%) CR, PR or SD on plasma-directed therapy (DOR not reported) [^41] | Single academic center; includes BRCA1 as targetable [^41] | Concurrent plasma raises yield [^41] |",
+   "source_ids": [
+    "s41"
+   ],
+   "location": "[41] Abstract read. Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-190",
+   "file": "evidence.md",
+   "section": "Landmark evidence",
+   "source_line": 190,
+   "text": "| Oxnard, AURA phase 1 retrospective [^42] | First-in-human osimertinib study (AURA phase 1): acquired EGFR-TKI resistance with a common sensitizing EGFR mutation; total analyzed not stated in abstract; 58 with T790M-negative tumors, of whom 18 (31%) were T790M-positive in plasma [^42] | Plasma BEAMing T790M [^42] | Central tissue T790M [^42] | Plasma accuracy, ORR, PFS [^42] | Sensitivity 70%; plasma-negative/tissue-positive ORR 69%, PFS 16.5 mo vs tissue-negative ORR 25%, PFS 2.8 mo [^42] | Pre-NGS assay; later-line setting [^42] | Plasma T790M is rule-in only [^42] |",
+   "source_ids": [
+    "s42"
+   ],
+   "location": "[42] Abstract read. Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-191",
+   "file": "evidence.md",
+   "section": "Landmark evidence",
+   "source_line": 191,
+   "text": "| Chmielecki, FLAURA plasma [^43] | First-line osimertinib arm, paired plasma with baseline detectable EGFRm, 109 of 279 [^43] | Plasma NGS at progression or discontinuation [^43] | Comparator EGFR-TKI arm, 145 [^43] | Acquired resistance mechanisms [^43] | MET amplification 16%, C797S 6%, no T790M, 65% no mechanism [^43] | Plasma cannot detect histologic change; 80% of paired samples had detectable baseline EGFRm [^43] | Plasma resistance testing often uninformative; rebiopsy [^43] |",
+   "source_ids": [
+    "s43"
+   ],
+   "location": "[43] Full text: Results (patient disposition, osimertinib arm). Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-192",
+   "file": "evidence.md",
+   "section": "Landmark evidence",
+   "source_line": 192,
+   "text": "| Marcoux, multicenter retrospective [^44] | EGFR-mutant SCLC or high-grade neuroendocrine carcinoma; N=67 [^44] | Tissue at transformation (59 genotyped) [^44] | None [^44] | Clinical outcomes [^44] | Median 17.8 months to transformation; survival 10.9 months after transformation; 0/17 ICI responses [^44] | Eight institutions; 9 de novo SCLC/mixed [^44] | Biopsy suspected transformation; avoid ICI expectations [^44] |",
+   "source_ids": [
+    "s44"
+   ],
+   "location": "[44] Abstract only (PMC full text request failed). Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-193",
+   "file": "evidence.md",
+   "section": "Landmark evidence",
+   "source_line": 193,
+   "text": "| Schoenfeld, single-center retrospective [^45] | EGFR-mutant NSCLC given PD-(L)1 and EGFR TKI; N=126 [^45] | PD-(L)1 then osimertinib, n=41 [^45] | Osimertinib then PD-(L)1 (n=29); PD-(L)1 then erlotinib/afatinib (n=27) [^45] | Severe (grade 3 to 4) irAE [^45] | 15% (95% CI 7 to 29) vs 0% (0 to 14) vs 0% (0 to 15) [^45] | Small, retrospective [^45] | Do not start ICI before EGFR results [^45] |",
+   "source_ids": [
+    "s45"
+   ],
+   "location": "[45] Full text: Methods, Results, limitations. Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-194",
+   "file": "evidence.md",
+   "section": "Landmark evidence",
+   "source_line": 194,
+   "text": "| Marmarelis, Flatiron [^47] | Nonsquamous advanced NSCLC with NGS within 90 days, 2018 to 2023; 1,806 plasma, 2,583 tissue [^47] | Empiric discordant first-line before results [^47] | Concordant targeted therapy after results [^47] | OS from NGS order [^47] | HR 1.58 (1.10 to 2.26) plasma; 1.07 (0.82 to 1.39) tissue [^47] | Observational, time-dependent model; confounding possible [^47] | Supports waiting for results; tissue-cohort estimate not significant [^47] |",
+   "source_ids": [
+    "s47"
+   ],
+   "location": "[47] Abstract only. Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-195",
+   "file": "evidence.md",
+   "section": "Landmark evidence",
+   "source_line": 195,
+   "text": "| Fischer, randomized [^54] | Preoperative NSCLC staging; 98 PET-CT vs 91 conventional [^54] | Conventional staging plus PET-CT [^54] | Conventional staging [^54] | Futile thoracotomies [^54] | 21 vs 38 futile (P=0.05); total 60 vs 73; survival similar; follow-up at least 12 months [^54] | Mediastinoscopy in 94%; single trial, 2002 to 2007; a second randomized trial did not lead to significantly fewer thoracotomies [^1][^54] | Adding PET-CT reduced total and futile thoracotomies without affecting mortality [^54] |",
+   "source_ids": [
+    "s1",
+    "s54"
+   ],
+   "location": "[1] Stage Information: General Staging Evaluation, mediastinal (CT, PET), brain metastasis, AJCC version 9 Tables 1 to 4. Full text read 2026-12-13. | [54] Abstract only. Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-196",
+   "file": "evidence.md",
+   "section": "Landmark evidence",
+   "source_line": 196,
+   "text": "| ASTER, randomized [^55] | Resectable (suspected) NSCLC needing mediastinal staging; N=241 [^55] | EBUS/EUS then surgical staging if negative (n=123) [^55] | Surgical staging alone (n=118) [^55] | Sensitivity for N2/N3 [^55] | 94% vs 79%; unnecessary thoracotomy 7% vs 18% [^55] | Four expert European centers [^55] | Endosonography first [^55] |",
+   "source_ids": [
+    "s55"
+   ],
+   "location": "[55] Abstract only. Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-197",
+   "file": "evidence.md",
+   "section": "Landmark evidence",
+   "source_line": 197,
+   "text": "| LUMINOSITY (label) [^29] | Nonsquamous EGFR wild-type, c-Met high, prior therapy; n=84 [^29] | Telisotuzumab vedotin 1.9 mg/kg every 2 weeks until progression or toxicity [^29] | None (single arm) [^29] | ORR (BICR) [^29] | ORR 35% (24 to 46); DOR median 7.2 months (4.2 to 12) in 29 responders [^29] | Selected by clinical-trial assay; 32/37 retested samples confirmed by the CDx [^29] | c-Met IHC selects an accelerated-approval ADC [^29] |",
+   "source_ids": [
+    "s29"
+   ],
+   "location": "[29] Sections 1, 2.1, 14 (Table 8). Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-198",
+   "file": "evidence.md",
+   "section": "Landmark evidence",
+   "source_line": 198,
+   "text": "| DESTINY-Lung01 IHC 3+ (label) [^34] | Previously treated, centrally confirmed HER2 IHC 3+ NSCLC; n=17 [^34] | T-DXd until progression or toxicity [^34] | None (single-arm, no comparator) [^34] | ORR (ICR) [^34] | ORR 52.9% (27.8 to 77.0); median DOR 6.9 months (range 4.0 to 11.7) [^34] | Very small; excluded prior ILD requiring steroids [^34] | IHC 3+ is a separate, small-evidence branch [^34] |",
+   "source_ids": [
+    "s34"
+   ],
+   "location": "[34] Sections 1.4, 1.6, 2.1, 14.4, 14.6 (Tables 36 and 37). Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-199",
+   "file": "evidence.md",
+   "section": "Landmark evidence",
+   "source_line": 199,
+   "text": "| GEOMETRY mono-1 amplified cohorts [^53] | MET-amplified advanced NSCLC by gene copy number [^53] | Capmatinib 400 mg twice daily [^53] | None (single-arm cohorts, no comparator) [^53] | ORR (IRC) [^53] | GCN 10 or more: 29% pretreated, 40% untreated; GCN under 10: 7 to 12% (previously treated) [^53] | Copy-number thresholds by tissue assay [^53] | Amplification is not METex14; off-label [^53] |",
+   "source_ids": [
+    "s53"
+   ],
+   "location": "[53] Abstract only. Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-203",
+   "file": "evidence.md",
+   "section": "Eligibility and analyzed subsets",
+   "source_line": 203,
+   "text": "- NILE: registry eligibility required biopsy-proven metastatic nonsquamous NSCLC (mixed squamous-adenocarcinoma allowed) without prior advanced-disease therapy; patients with insufficient tissue were eligible. 306 enrolled (registry) versus 282 analyzed (publication); the exclusion reasons were not in the retrieved abstract. Results do not apply to squamous NSCLC or progression testing. [^39][^40]",
+   "source_ids": [
+    "s39",
+    "s40"
+   ],
+   "location": "[39] Abstract only. Retrieved 2026-12-13. | [40] Status, enrollment, eligibility, primary outcome. Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-204",
+   "file": "evidence.md",
+   "section": "Eligibility and analyzed subsets",
+   "source_line": 204,
+   "text": "- Aggarwal: patients had plasma testing ordered in routine care (selection by clinician); 94 had plasma only by physician or patient choice; the 229 concurrent-or-unable-tissue subset is the denominator for incremental yield. [^41]",
+   "source_ids": [
+    "s41"
+   ],
+   "location": "[41] Abstract read. Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-205",
+   "file": "evidence.md",
+   "section": "Eligibility and analyzed subsets",
+   "source_line": 205,
+   "text": "- Oxnard: AURA phase 1 patients with acquired resistance and a common sensitizing EGFR mutation; the 58 T790M-negative-tumor denominator is the false-positive-plasma analysis. [^42]",
+   "source_ids": [
+    "s42"
+   ],
+   "location": "[42] Abstract read. Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-206",
+   "file": "evidence.md",
+   "section": "Eligibility and analyzed subsets",
+   "source_line": 206,
+   "text": "- FLAURA plasma resistance: 137 of 279 osimertinib patients had paired plasma, and 109 with detectable baseline EGFRm were analyzed; samples were mostly at treatment discontinuation (211/254 across arms). Patients without detectable baseline ctDNA are not represented. [^43]",
+   "source_ids": [
+    "s43"
+   ],
+   "location": "[43] Full text: Results (patient disposition, osimertinib arm). Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-207",
+   "file": "evidence.md",
+   "section": "Eligibility and analyzed subsets",
+   "source_line": 207,
+   "text": "- Schoenfeld and Lin: retrospective, single center, defined by treatment sequence, not by eligibility; denominators are the sequence subgroups. [^45][^46]",
+   "source_ids": [
+    "s45",
+    "s46"
+   ],
+   "location": "[45] Full text: Methods, Results, limitations. Retrieved 2026-12-13. | [46] Abstract read. Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-208",
+   "file": "evidence.md",
+   "section": "Eligibility and analyzed subsets",
+   "source_line": 208,
+   "text": "- Zhou: 44 resectable stage I to IIIA (AJCC 7th) patients in a randomized neoadjuvant nivolumab ± ipilimumab phase 2; profiling was retrospective in 21 (47.7%); comparison group included unprofiled squamous tumors; regimens were ICI without chemotherapy and KRAS (2 of 12) was counted as actionable, so the finding was not tested with chemoimmunotherapy. [^48]",
+   "source_ids": [
+    "s48"
+   ],
+   "location": "[48] Abstract only. Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-209",
+   "file": "evidence.md",
+   "section": "Eligibility and analyzed subsets",
+   "source_line": 209,
+   "text": "- LUMINOSITY efficacy population was restricted to EGFR wild-type nonsquamous disease with no more than one prior chemotherapy line; the label indication does not state EGFR wild-type. [^29]",
+   "source_ids": [
+    "s29"
+   ],
+   "location": "[29] Sections 1, 2.1, 14 (Table 8). Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-210",
+   "file": "evidence.md",
+   "section": "Eligibility and analyzed subsets",
+   "source_line": 210,
+   "text": "- Staging trials enrolled before the ninth edition (Fischer 2002 to 2007; ASTER 2007 to 2009). Label trials used AJCC 7th (KEYNOTE-091, ADAURA, ALINA, IMpower010, CheckMate 816) or 8th (CheckMate 77T, AEGEAN, KEYNOTE-671, ADRIATIC); ADRIATIC excluded mixed histology; ADAURA required predominantly nonsquamous histology [^18]. Ninth-edition reassignment changes which patients a stage-defined label captures. [^3][^17][^54][^55]",
+   "source_ids": [
+    "s3",
+    "s17",
+    "s18",
+    "s54",
+    "s55"
+   ],
+   "location": "[3] Abstract only. Retrieved 2026-12-13. | [17] Sections 1.1, 1.2, 2.1, 14.1 (AEGEAN), 14.2 (ADRIATIC). Retrieved 2026-12-13. | [18] Sections 1.1 to 1.5, 2.2 Table 1. Retrieved 2026-12-13. | [54] Abstract only. Retrieved 2026-12-13. | [55] Abstract only. Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-211",
+   "file": "evidence.md",
+   "section": "Eligibility and analyzed subsets",
+   "source_line": 211,
+   "text": "- Gaps: CAP/IASLC/AMP 2018 and IASLC 2021 consensus full texts were access-limited (abstracts only); NILE exclusion counts and supplement not retrieved; the IASLC stage-group paper was read as abstract, with the stage table taken from NCI PDQ reproduction of AJCC version 9. [^1][^3][^9][^10][^39]",
+   "source_ids": [
+    "s1",
+    "s3",
+    "s9",
+    "s10",
+    "s39"
+   ],
+   "location": "[1] Stage Information: General Staging Evaluation, mediastinal (CT, PET), brain metastasis, AJCC version 9 Tables 1 to 4. Full text read 2026-12-13. | [3] Abstract only. Retrieved 2026-12-13. | [9] Abstract only; full text access-limited. Retrieved 2026-12-13. | [10] Abstract only; full text access-limited. Retrieved 2026-12-13. | [39] Abstract only. Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-215",
+   "file": "evidence.md",
+   "section": "Upcoming research",
+   "source_line": 215,
+   "text": "- DLL3 imaging in SCLC: 89Zr-DFO-SC16.56 immuno-PET phase 1/2 (NCT04199741; recruiting; estimated 105; phase 2 primary endpoint correlates uptake with DLL3 expression). [^56]",
+   "source_ids": [
+    "s56"
+   ],
+   "location": "[56] Status, enrollment, primary outcomes. Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-216",
+   "file": "evidence.md",
+   "section": "Upcoming research",
+   "source_line": 216,
+   "text": "- 68Ga-DLL3 nanobody PET/CT versus FDG or PSMA PET (NCT07733024; phase 2a, recruiting, estimated 200; primary endpoint diagnostic accuracy). Neither study tests DLL3 as a treatment-selection biomarker. [^57]",
+   "source_ids": [
+    "s57"
+   ],
+   "location": "[57] Status, enrollment, primary outcome. Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-217",
+   "file": "evidence.md",
+   "section": "Upcoming research",
+   "source_line": 217,
+   "text": "- c-Met IHC confirmation: telisotuzumab vedotin versus docetaxel in previously treated c-Met-overexpressing EGFR wild-type nonsquamous NSCLC (NCT04928846; phase 3, recruiting, estimated 768; PFS and OS). [^58]",
+   "source_ids": [
+    "s58"
+   ],
+   "location": "[58] Status, enrollment, primary outcomes. Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-226",
+   "file": "evidence.md",
+   "section": "Guideline references",
+   "source_line": 226,
+   "text": "- CAP/IASLC/AMP molecular testing guideline 2013 (full text) and 2018 update (abstract) inform who, when and how to test. [^8][^9]",
+   "source_ids": [
+    "s8",
+    "s9"
+   ],
+   "location": "[8] Full text: Recommendations 1.2 to 1.5, 2.1, 2.2, 3.1, discussion of squamous testing and turnaround. Retrieved 2026-12-13. | [9] Abstract only; full text access-limited. Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-227",
+   "file": "evidence.md",
+   "section": "Guideline references",
+   "source_line": 227,
+   "text": "- IASLC 2021 liquid biopsy consensus (abstract only). [^10]",
+   "source_ids": [
+    "s10"
+   ],
+   "location": "[10] Abstract only; full text access-limited. Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-228",
+   "file": "evidence.md",
+   "section": "Guideline references",
+   "source_line": 228,
+   "text": "- IASLC ninth-edition staging proposals and NCI PDQ (latest updates 27 October 2026) reproducing AJCC version 9 tables. [^1][^2][^3][^4][^5][^6]",
+   "source_ids": [
+    "s1",
+    "s2",
+    "s3",
+    "s4",
+    "s5",
+    "s6"
+   ],
+   "location": "[1] Stage Information: General Staging Evaluation, mediastinal (CT, PET), brain metastasis, AJCC version 9 Tables 1 to 4. Full text read 2026-12-13. | [2] General Information (pathology review), Cellular Classification (IHC), Stage Information (LD/ED, TNM, staging procedures, PET). Full text read 2026-12-13. | [3] Abstract only. Retrieved 2026-12-13. | [4] Abstract read. Retrieved 2026-12-13. | [5] Abstract only. Retrieved 2026-12-13. | [6] Abstract only. Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-229",
+   "file": "evidence.md",
+   "section": "Guideline references",
+   "source_line": 229,
+   "text": "- ESMO Pan-Asian adapted guideline (2024) read for squamous testing only [^59]. The parent ESMO 2023 guideline, current ASCO and the CAP 2018 full text (bot-check blocked on all three co-published sites) were not retrieved.",
+   "source_ids": [
+    "s59"
+   ],
+   "location": "[59] Full text: recommendation 1d (testing in squamous carcinoma). Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "dotphrase-line-2",
+   "file": "dotphrase.md",
+   "section": "Clinic phrase",
+   "source_line": 2,
+   "text": "- Counseling. Discussed that treatment choice depends on histology, stage and tumor biomarkers. Plasma results usually return faster than tissue (median 9 vs 15 days in one study), but a negative blood test can miss a target (about 1 in 5 tissue-positive cases), so a biopsy may still be needed. Starting immunotherapy before EGFR/ALK/ROS1 results can make later targeted pills riskier: severe immune side effects in about 15 in 100 when osimertinib followed immunotherapy vs none when osimertinib came first (retrospective, single center). [^39][^45]",
+   "source_ids": [
+    "s39",
+    "s45"
+   ],
+   "location": "[39] Abstract only. Retrieved 2026-12-13. | [45] Full text: Methods, Results, limitations. Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "dotphrase-line-3",
+   "file": "dotphrase.md",
+   "section": "Clinic phrase",
+   "source_line": 3,
+   "text": "- Decision. Histology and IHC (TTF-1, p40, neuroendocrine markers if SCLC suspected) ***. AJCC version 9 cTNM ***, including number of N2 stations (N2a vs N2b) and M1c1 vs M1c2 ***. Trial or label stage edition checked against TNM components ***. Start of therapy held pending biomarkers: yes/no ***; if not held, reason and no PD-(L)1 before EGFR/ALK/ROS1 results ***. [^1][^3][^7][^13][^45][^47]",
+   "source_ids": [
+    "s1",
+    "s3",
+    "s7",
+    "s13",
+    "s45",
+    "s47"
+   ],
+   "location": "[1] Stage Information: General Staging Evaluation, mediastinal (CT, PET), brain metastasis, AJCC version 9 Tables 1 to 4. Full text read 2026-12-13. | [3] Abstract only. Retrieved 2026-12-13. | [7] Abstract read. Retrieved 2026-12-13. | [13] Sections 1.2, 2.1, 6.1 (KEYNOTE-671), 14.2. Retrieved 2026-12-13. | [45] Full text: Methods, Results, limitations. Retrieved 2026-12-13. | [47] Abstract only. Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "dotphrase-line-4",
+   "file": "dotphrase.md",
+   "section": "Clinic phrase",
+   "source_line": 4,
+   "text": "- Labs/NGS. Histology *** (nonsquamous: test regardless of smoking history, age, sex or ethnicity; advanced squamous: guidelines test small or mixed samples and selected pure squamous cases (age under 50, never or light former smoker, or long-time ex-smoker; EGFR may be tested regardless of smoking in high-incidence regions); most targeted labels carry no histology restriction, so broader testing is handbook practice ***). Tissue DNA plus RNA NGS (EGFR including exon 20 and uncommon, ALK, ROS1, BRAF V600E, METex14, RET, NTRK1-3, KRAS G12C, ERBB2 mutation, NRG1) ***. ROS1 IHC is a screen only; confirm positives by FISH or NGS ***. Concurrent plasma NGS ***; plasma negative or failed: tissue NGS or rebiopsy ***. PD-L1 assay and score (22C3 / SP263 / SP142 / 28-8) ***. HER2 IHC (only for T-DXd IHC 3+ use) ***. c-Met IHC SP44 if nonsquamous and previously treated ***. Resectable: EGFR and ALK before perioperative therapy; unresectable stage III: EGFR before consolidation; PD-L1 for adjuvant atezolizumab ***. [^8][^9][^11][^14][^18][^23][^29][^34][^39][^52][^59]",
+   "source_ids": [
+    "s8",
+    "s9",
+    "s11",
+    "s14",
+    "s18",
+    "s23",
+    "s29",
+    "s34",
+    "s39",
+    "s52",
+    "s59"
+   ],
+   "location": "[8] Full text: Recommendations 1.2 to 1.5, 2.1, 2.2, 3.1, discussion of squamous testing and turnaround. Retrieved 2026-12-13. | [9] Abstract only; full text access-limited. Retrieved 2026-12-13. | [11] All NSCLC and solid-tumor rows. Retrieved 2026-12-13. | [14] Sections 1.1, 1.2, 2.1, 14.1. Retrieved 2026-12-13. | [18] Sections 1.1 to 1.5, 2.2 Table 1. Retrieved 2026-12-13. | [23] Sections 1.1, 1.2, 2.1. Retrieved 2026-12-13. | [29] Sections 1, 2.1, 14 (Table 8). Retrieved 2026-12-13. | [34] Sections 1.4, 1.6, 2.1, 14.4, 14.6 (Tables 36 and 37). Retrieved 2026-12-13. | [39] Abstract only. Retrieved 2026-12-13. | [52] Abstract only. Retrieved 2026-12-13. | [59] Full text: recommendation 1d (testing in squamous carcinoma). Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "dotphrase-line-5",
+   "file": "dotphrase.md",
+   "section": "Clinic phrase",
+   "source_line": 5,
+   "text": "- Procedures. PET-CT ***. Brain MRI ***. Mediastinal staging (EBUS/EUS, then mediastinoscopy if negative and needed) ***. One biopsy planned for diagnosis, PD-L1 and NGS ***. [^1][^54][^55]",
+   "source_ids": [
+    "s1",
+    "s54",
+    "s55"
+   ],
+   "location": "[1] Stage Information: General Staging Evaluation, mediastinal (CT, PET), brain metastasis, AJCC version 9 Tables 1 to 4. Full text read 2026-12-13. | [54] Abstract only. Retrieved 2026-12-13. | [55] Abstract only. Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "dotphrase-line-6",
+   "file": "dotphrase.md",
+   "section": "Clinic phrase",
+   "source_line": 6,
+   "text": "- At progression on targeted therapy. Plasma NGS ***; tissue rebiopsy if plasma negative, transformation suspected or histology needed ***. Findings (T790M, C797S, MET amplification, SCLC transformation, other) ***. [^42][^43][^44]",
+   "source_ids": [
+    "s42",
+    "s43",
+    "s44"
+   ],
+   "location": "[42] Abstract read. Retrieved 2026-12-13. | [43] Full text: Results (patient disposition, osimertinib arm). Retrieved 2026-12-13. | [44] Abstract only (PMC full text request failed). Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "dotphrase-line-7",
+   "file": "dotphrase.md",
+   "section": "Clinic phrase",
+   "source_line": 7,
+   "text": "- SCLC. Limited vs extensive stage and TNM ***. Bone scan, brain MRI/CT ***. No biomarker required for tarlatamab ***. If transformed from EGFR-mutant NSCLC: tissue genotype ***. [^2][^38][^44]",
+   "source_ids": [
+    "s2",
+    "s38",
+    "s44"
+   ],
+   "location": "[2] General Information (pathology review), Cellular Classification (IHC), Stage Information (LD/ED, TNM, staging procedures, PET). Full text read 2026-12-13. | [38] Sections 1, 2, 12.1 (no patient-selection section). Retrieved 2026-12-13. | [44] Abstract only (PMC full text request failed). Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "dotphrase-line-9",
+   "file": "dotphrase.md",
+   "section": "Clinic phrase",
+   "source_line": 9,
+   "text": "- Follow-up. Review results and finalize plan on *** (target within 10 working days of specimen receipt for EGFR/ALK). If osimertinib after recent immunotherapy: early review for immune side effects ***. If crizotinib after immunotherapy: close liver tests ***. [^8][^45][^46]",
+   "source_ids": [
+    "s8",
+    "s45",
+    "s46"
+   ],
+   "location": "[8] Full text: Recommendations 1.2 to 1.5, 2.1, 2.2, 3.1, discussion of squamous testing and turnaround. Retrieved 2026-12-13. | [45] Full text: Methods, Results, limitations. Retrieved 2026-12-13. | [46] Abstract read. Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "algo-1",
+   "file": "evidence.md",
+   "section": "Treatment selection and sequencing",
+   "text": "Lung cancer master algorithm (detail and citations in each setting chapter): Histology on lung pathologist review; Small cell lung cancer; Stage (limited vs extensive); Limited stage; Platinum–etoposide x4 + concurrent thoracic RT (Intergroup 0096); Durvalumab up to 24 months if no progression (ADRIATIC); Extensive stage, PS 0–1; Platinum–etoposide x4 + atezolizumab or durvalumab -> Maintenance (IMpower133; CASPIAN); Non-small cell lung cancer; Stage (AJCC 9) and resectability; Stage I, node negative, under 4 cm; Lobectomy, or segmentectomy if peripheral 2 cm or less; SBRT if inoperable (JCOG0802; RTOG 0236); Adjuvant decision by stage and driver: see early-stage chapter; Resectable, 4 cm or more or node positive; EGFR and ALK on the biopsy; EGFR and ALK negative; Chemo-nivolumab x3 -> Surgery (CheckMate 816); Chemo-IO up to 4 -> Surgery -> Adjuvant IO (CheckMate 77T; KEYNOTE-671; AEGEAN); Surgery -> Chemo -> Atezolizumab (PD-L1 1% or more) or pembrolizumab (IMpower010; PEARLS); EGFR ex19del or L858R; Surgery ± chemo -> Osimertinib 3 years (ADAURA); ALK positive; Surgery -> Alectinib 2 years (ALINA); Unresectable stage III, PS 0–1; Concurrent platinum chemoradiation (RTOG 9410); No progression: EGFR status; No EGFR ex19del or L858R; Durvalumab up to 12 months (PACIFIC); EGFR ex19del or L858R; Osimertinib until progression (LAURA); Stage IV; Actionable driver on broad testing; EGFR, ALK, ROS1, BRAF, MET, RET, NTRK, HER2, NRG1; See the matching biomarker chapter; None (KRAS G12C first line stays here); PD-L1 TPS (22C3); 50% or more; Pembrolizumab alone (KEYNOTE-024); Under 50%, nonsquamous; Pembrolizumab + pemetrexed-platinum (KEYNOTE-189); Under 50%, squamous; Pembrolizumab + carboplatin-(nab-)paclitaxel (KEYNOTE-407) Revised 2026-12-14 after independent review: atezolizumab with carboplatin only; segmentectomy CTR condition; atezolizumab stage range.",
+   "source_ids": [
+    "s13",
+    "s14",
+    "s16",
+    "s17",
+    "s18",
+    "s23",
+    "s60",
+    "s61",
+    "s62",
+    "s63",
+    "s64",
+    "s65",
+    "s66",
+    "s67",
+    "s68",
+    "s69",
+    "s70",
+    "s71",
+    "s72",
+    "s73",
+    "s74",
+    "s75",
+    "s76",
+    "s77"
+   ],
+   "location": "Master algorithm restates the setting chapters' sequencing rows; see cited source locations",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "algo-2",
+   "file": "evidence.md",
+   "section": "Treatment selection and sequencing",
+   "text": "Biomarker testing and timing: When the result is needed; Advanced nonsquamous, results pending, stable; Wait for results; start plasma NGS with tissue (Marmarelis; NILE); Results pending, treatment cannot wait; Avoid PD-(L)1 until EGFR, ALK and ROS1 known (Schoenfeld); Driver found after PD-(L)1 started; Switch to targeted therapy; watch for irAEs (Schoenfeld; IMMUNOTARGET); Resectable, before neoadjuvant or perioperative IO; Test EGFR, ALK and PD-L1 on the biopsy; Plasma result; Actionable driver found; Treat; tissue confirmation not required by plasma labels (NILE); Negative or uninformative; Tissue NGS with RNA fusion testing (NILE); At progression or histologic change; Progression on EGFR TKI; Plasma NGS; tissue rebiopsy if negative (FLAURA); Suspected SCLC transformation; Tissue biopsy; founder EGFR mutation retained (Marcoux); HER2-altered; Mutation and IHC 3+ are separate branches (DESTINY-Lung01)",
+   "source_ids": [
+    "s9",
+    "s13",
+    "s14",
+    "s15",
+    "s16",
+    "s17",
+    "s18",
+    "s23",
+    "s34",
+    "s35",
+    "s36",
+    "s39",
+    "s41",
+    "s42",
+    "s43",
+    "s44",
+    "s45",
+    "s46",
+    "s47",
+    "s49",
+    "s52"
+   ],
+   "location": "Algorithm restates sequencing table rows; see cited source locations",
+   "verification": "author-source-checked-review-pending"
+  }
+ ],
+ "readouts": [
+  {
+   "id": "nile",
+   "trial": "NILE (NCT03615443)",
+   "n": "306 enrolled (registry); 282 analyzed",
+   "population": "Untreated metastatic nonsquamous NSCLC",
+   "design": "Prospective cohort, paired plasma vs tissue",
+   "intervention": "Guardant360 plasma NGS",
+   "comparator": "Physician-discretion tissue genotyping",
+   "endpoint": "Biomarker detection (noninferiority)",
+   "result": "27.3% vs 21.3%; PPV 100% (34/34) EGFR/ALK/BRAF; tissue-only 12/60; TAT 9 vs 15 days; combined 60 to 89",
+   "source_ids": [
+    "s39",
+    "s40"
+   ],
+   "location": "Clin Cancer Res 2019 abstract; registry eligibility and enrollment",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "aggarwal",
+   "trial": "Penn plasma cohort",
+   "n": "323; concurrent subset 229; plasma-only 94",
+   "population": "Metastatic NSCLC, plasma ordered clinically",
+   "design": "Prospective cohort",
+   "intervention": "73-gene plasma NGS",
+   "comparator": "Tissue NGS alone",
+   "endpoint": "Targetable alterations detected",
+   "result": "20.5% vs 35.8%; plasma-only 31/94 (33%); 36/42 CR/PR/SD; median follow-up 7 months",
+   "source_ids": [
+    "s41"
+   ],
+   "location": "JAMA Oncol 2019 abstract",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "oxnard",
+   "trial": "AURA phase 1 plasma analysis",
+   "n": "T790M-negative tumors 58",
+   "population": "AURA phase 1 (first-in-human osimertinib): acquired EGFR-TKI resistance with common sensitizing EGFR mutation; total analyzed not in abstract; 58 T790M-negative tumors, 18 (31%) plasma T790M-positive",
+   "design": "Retrospective",
+   "intervention": "Plasma BEAMing",
+   "comparator": "Central tissue",
+   "endpoint": "Accuracy, ORR, PFS",
+   "result": "Sensitivity 70%; plasma-neg tissue-pos ORR 69%, PFS 16.5 mo; tissue-neg ORR 25%, PFS 2.8 mo",
+   "source_ids": [
+    "s42"
+   ],
+   "location": "JCO 2016 abstract",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "flaura_resistance",
+   "trial": "FLAURA plasma resistance",
+   "n": "109 osimertinib, 145 comparator",
+   "population": "Paired plasma with detectable baseline EGFRm",
+   "design": "Prespecified exploratory",
+   "intervention": "Plasma NGS at progression/discontinuation",
+   "comparator": "Comparator EGFR-TKI arm",
+   "endpoint": "Acquired mechanisms",
+   "result": "MET amp 17 (16%), C797S 7 (6%), no T790M, 71 (65%) no mechanism",
+   "source_ids": [
+    "s43"
+   ],
+   "location": "Nat Commun 2023 full text Results",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "marcoux",
+   "trial": "Marcoux transformation series",
+   "n": "67 (59 genotyped)",
+   "population": "EGFR-mutant SCLC/high-grade NE carcinoma",
+   "design": "Retrospective, 8 institutions",
+   "intervention": "None",
+   "comparator": "None",
+   "endpoint": "Outcomes",
+   "result": "17.8 mo to transformation; 10.9 mo survival after; 0/17 ICI responses; founder EGFR retained; 15/19 lost T790M",
+   "source_ids": [
+    "s44"
+   ],
+   "location": "JCO 2019 abstract",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "schoenfeld",
+   "trial": "Schoenfeld MSK",
+   "n": "126; 41 PD-(L)1 then osimertinib",
+   "population": "EGFR-mutant NSCLC with PD-(L)1 and EGFR TKI",
+   "design": "Retrospective single center",
+   "intervention": "PD-(L)1 then osimertinib",
+   "comparator": "Osimertinib then PD-(L)1 (29); PD-(L)1 then erlotinib/afatinib (27)",
+   "endpoint": "Grade 3-4 irAE",
+   "result": "15% (7-29) vs 0% vs 0%; 5/21 within 3 months",
+   "source_ids": [
+    "s45"
+   ],
+   "location": "Ann Oncol 2019 full text Results",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "lin_crizotinib",
+   "trial": "Lin JJ crizotinib after ICI",
+   "n": "453 (11 ICI then crizotinib)",
+   "population": "ALK/ROS1/MET NSCLC on crizotinib",
+   "design": "Retrospective",
+   "intervention": "ICI then crizotinib",
+   "comparator": "Crizotinib alone",
+   "endpoint": "Grade >=3 transaminase rise",
+   "result": "ALT 45.5% vs 8.1%; AST 36.4% vs 3.4%",
+   "source_ids": [
+    "s46"
+   ],
+   "location": "JTO 2019 abstract",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "marmarelis",
+   "trial": "Flatiron NGS timing",
+   "n": "1806 plasma NGS; 2583 tissue NGS",
+   "population": "Nonsquamous advanced NSCLC, NGS within 90 days, 2018-2023",
+   "design": "Retrospective, time-dependent model",
+   "intervention": "Discordant 1L before results",
+   "comparator": "Concordant targeted therapy after results",
+   "endpoint": "OS",
+   "result": "HR 1.58 (1.10-2.26) plasma; 1.07 (0.82-1.39) tissue",
+   "source_ids": [
+    "s47"
+   ],
+   "location": "Cancers 2026 abstract",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "zhou",
+   "trial": "Neoadjuvant nivolumab +/- ipilimumab (NCT03158129) AGA analysis",
+   "n": "44; 21 profiled; 12 AGA",
+   "population": "Resectable stage I-IIIA (AJCC 7)",
+   "design": "Exploratory retrospective",
+   "intervention": "AGA present",
+   "comparator": "No AGA plus unprofiled squamous",
+   "endpoint": "Treatment failure",
+   "result": "HR 5.51 (1.68-18.1); median follow-up 60.2 mo",
+   "source_ids": [
+    "s48"
+   ],
+   "location": "JITC 2024 abstract",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "fischer",
+   "trial": "Fischer PET-CT RCT",
+   "n": "189 (98 vs 91)",
+   "population": "Preoperative NSCLC staging",
+   "design": "Randomized",
+   "intervention": "Conventional + PET-CT",
+   "comparator": "Conventional staging",
+   "endpoint": "Futile thoracotomies",
+   "result": "21 vs 38 (P=0.05); total 60 vs 73; mortality similar",
+   "source_ids": [
+    "s54"
+   ],
+   "location": "NEJM 2009 abstract",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "aster",
+   "trial": "ASTER",
+   "n": "241 (123 vs 118)",
+   "population": "Resectable (suspected) NSCLC needing mediastinal staging",
+   "design": "Randomized",
+   "intervention": "Endosonography then surgical staging",
+   "comparator": "Surgical staging",
+   "endpoint": "Sensitivity N2/N3",
+   "result": "94% vs 79%; unnecessary thoracotomy 7% vs 18%",
+   "source_ids": [
+    "s55"
+   ],
+   "location": "JAMA 2010 abstract",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "luminosity",
+   "trial": "LUMINOSITY (label)",
+   "n": "84",
+   "population": "Nonsquamous EGFR wild-type c-Met high, prior therapy",
+   "design": "Single arm",
+   "intervention": "Telisotuzumab vedotin 1.9 mg/kg q2w",
+   "comparator": "None",
+   "endpoint": "ORR BICR",
+   "result": "ORR 35% (24-46); DOR 7.2 mo (4.2-12), n=29",
+   "source_ids": [
+    "s29"
+   ],
+   "location": "Emrelis USPI 14, Table 8",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "destiny_lung01_ihc3",
+   "trial": "DESTINY-Lung01 IHC3+ (label)",
+   "n": "17",
+   "population": "Previously treated HER2 IHC 3+ NSCLC",
+   "design": "Single arm cohort",
+   "intervention": "T-DXd 5.4 mg/kg q3w",
+   "comparator": "None (single-arm, no comparator)",
+   "endpoint": "ORR ICR",
+   "result": "ORR 52.9% (27.8-77.0); median DOR 6.9 mo (4.0-11.7)",
+   "source_ids": [
+    "s34"
+   ],
+   "location": "Enhertu USPI 14.6, Table 36",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "geometry_amp",
+   "trial": "GEOMETRY mono-1 amplified cohorts",
+   "n": "364 total across cohorts",
+   "population": "MET-amplified advanced NSCLC",
+   "design": "Phase 2 cohorts",
+   "intervention": "Capmatinib 400 mg BID",
+   "comparator": "None (single-arm cohorts, no comparator)",
+   "endpoint": "ORR IRC",
+   "result": "GCN>=10: 29% pretreated, 40% untreated; GCN<10: 7-12% (previously treated)",
+   "source_ids": [
+    "s53"
+   ],
+   "location": "NEJM 2020 abstract",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "blueprint",
+   "trial": "Blueprint phases 1-2",
+   "n": "39 tumors (38 classified); 81 specimens",
+   "population": "NSCLC specimens",
+   "design": "Assay comparison",
+   "intervention": "22C3, 28-8, SP142, SP263 (+73-10)",
+   "comparator": "Between assays",
+   "endpoint": "Concordance",
+   "result": "22C3/28-8/SP263 comparable; SP142 lower; 14/38 (37%) reclassified; IC ICC 0.18-0.19; TC ICC 0.86-0.93; cytology ICC 0.78-0.85",
+   "source_ids": [
+    "s50",
+    "s51"
+   ],
+   "location": "JTO 2017 and 2018 abstracts",
+   "verification": "author-source-checked-review-pending"
+  }
+ ],
+ "regimens": [
+  {
+   "id": "osimertinib",
+   "name": "osimertinib",
+   "population": "EGFR ex19del/L858R adjuvant (tumor), stage III post-CRT (tumor), 1L metastatic (plasma or tumor), T790M (plasma or tumor)",
+   "dose": "See setting chapter (not in scope of this module)",
+   "schedule": "See setting chapter",
+   "duration": "See setting chapter",
+   "monitoring": "See setting chapter",
+   "source_ids": [
+    "s18"
+   ],
+   "location": "USPI 1.1-1.5, 2.2 Table 1",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "amivantamab",
+   "name": "amivantamab",
+   "population": "EGFR ex19del/L858R with lazertinib (tumor or plasma) or with chemo after TKI; exon 20 insertion with chemo 1L or alone after platinum",
+   "dose": "See setting chapter (not in scope of this module)",
+   "schedule": "See setting chapter",
+   "duration": "See setting chapter",
+   "monitoring": "See setting chapter",
+   "source_ids": [
+    "s19"
+   ],
+   "location": "USPI 1.1-1.4, 2.2",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "sunvozertinib",
+   "name": "sunvozertinib",
+   "population": "EGFR exon 20 insertion after platinum; tumor tissue; accelerated",
+   "dose": "See setting chapter (not in scope of this module)",
+   "schedule": "See setting chapter",
+   "duration": "See setting chapter",
+   "monitoring": "See setting chapter",
+   "source_ids": [
+    "s21"
+   ],
+   "location": "USPI 1, 2.1",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "datopotamab",
+   "name": "datopotamab deruxtecan",
+   "population": "EGFR-mutated after EGFR-directed therapy and platinum; tumor or plasma; accelerated",
+   "dose": "See setting chapter (not in scope of this module)",
+   "schedule": "See setting chapter",
+   "duration": "See setting chapter",
+   "monitoring": "See setting chapter",
+   "source_ids": [
+    "s22"
+   ],
+   "location": "USPI 1.1, 2.1",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "afatinib",
+   "name": "afatinib",
+   "population": "Non-resistant EGFR mutations 1L; tumor",
+   "dose": "See setting chapter (not in scope of this module)",
+   "schedule": "See setting chapter",
+   "duration": "See setting chapter",
+   "monitoring": "See setting chapter",
+   "source_ids": [
+    "s20"
+   ],
+   "location": "USPI 1.1, 2.1",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "alectinib",
+   "name": "alectinib",
+   "population": "ALK adjuvant (tissue) and metastatic (tissue or plasma)",
+   "dose": "See setting chapter (not in scope of this module)",
+   "schedule": "See setting chapter",
+   "duration": "See setting chapter",
+   "monitoring": "See setting chapter",
+   "source_ids": [
+    "s23"
+   ],
+   "location": "USPI 1.1, 1.2, 2.1",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "capmatinib",
+   "name": "capmatinib",
+   "population": "METex14 metastatic; tumor or plasma, tissue if plasma negative",
+   "dose": "See setting chapter (not in scope of this module)",
+   "schedule": "See setting chapter",
+   "duration": "See setting chapter",
+   "monitoring": "See setting chapter",
+   "source_ids": [
+    "s27"
+   ],
+   "location": "USPI 1, 2.1",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "tepotinib",
+   "name": "tepotinib",
+   "population": "METex14 metastatic; plasma only if biopsy not obtainable; label says no FDA test (CDx list now shows F1CDx and F1LCDx)",
+   "dose": "See setting chapter (not in scope of this module)",
+   "schedule": "See setting chapter",
+   "duration": "See setting chapter",
+   "monitoring": "See setting chapter",
+   "source_ids": [
+    "s28",
+    "s11"
+   ],
+   "location": "USPI 1, 2.1; FDA CDx list",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "telisotuzumab",
+   "name": "telisotuzumab vedotin",
+   "population": "Nonsquamous, c-Met >=50% 3+ (SP44 RxDx), prior systemic therapy; accelerated",
+   "dose": "See setting chapter (not in scope of this module)",
+   "schedule": "See setting chapter",
+   "duration": "See setting chapter",
+   "monitoring": "See setting chapter",
+   "source_ids": [
+    "s29"
+   ],
+   "location": "USPI 1, 2.1, 14",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "selpercatinib",
+   "name": "selpercatinib",
+   "population": "RET fusion; tumor specimens; no plasma CDx",
+   "dose": "See setting chapter (not in scope of this module)",
+   "schedule": "See setting chapter",
+   "duration": "See setting chapter",
+   "monitoring": "See setting chapter",
+   "source_ids": [
+    "s30"
+   ],
+   "location": "USPI 1.1, 2.1",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "larotrectinib",
+   "name": "larotrectinib",
+   "population": "NTRK fusion tumor-agnostic; tumor specimens",
+   "dose": "See setting chapter (not in scope of this module)",
+   "schedule": "See setting chapter",
+   "duration": "See setting chapter",
+   "monitoring": "See setting chapter",
+   "source_ids": [
+    "s31"
+   ],
+   "location": "USPI 1, 2.1",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "entrectinib",
+   "name": "entrectinib",
+   "population": "ROS1 NSCLC and NTRK tumor-agnostic (accelerated); plasma only if tissue unavailable",
+   "dose": "See setting chapter (not in scope of this module)",
+   "schedule": "See setting chapter",
+   "duration": "See setting chapter",
+   "monitoring": "See setting chapter",
+   "source_ids": [
+    "s24"
+   ],
+   "location": "USPI 1.1, 1.2, 2.1",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "dabrafenib",
+   "name": "dabrafenib-trametinib",
+   "population": "BRAF V600E metastatic NSCLC; tumor",
+   "dose": "See setting chapter (not in scope of this module)",
+   "schedule": "See setting chapter",
+   "duration": "See setting chapter",
+   "monitoring": "See setting chapter",
+   "source_ids": [
+    "s25"
+   ],
+   "location": "USPI 1.4, 2.1",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "encorafenib",
+   "name": "encorafenib-binimetinib",
+   "population": "BRAF V600E metastatic NSCLC; tumor or plasma; tissue if plasma negative",
+   "dose": "See setting chapter (not in scope of this module)",
+   "schedule": "See setting chapter",
+   "duration": "See setting chapter",
+   "monitoring": "See setting chapter",
+   "source_ids": [
+    "s26"
+   ],
+   "location": "USPI 1.3, 2.1",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "sotorasib",
+   "name": "sotorasib",
+   "population": "KRAS G12C after >=1 prior systemic therapy; accelerated; tumor or plasma",
+   "dose": "See setting chapter (not in scope of this module)",
+   "schedule": "See setting chapter",
+   "duration": "See setting chapter",
+   "monitoring": "See setting chapter",
+   "source_ids": [
+    "s32"
+   ],
+   "location": "USPI 1.1, 2.1",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "adagrasib",
+   "name": "adagrasib",
+   "population": "KRAS G12C after >=1 prior systemic therapy; accelerated; plasma or tumor",
+   "dose": "See setting chapter (not in scope of this module)",
+   "schedule": "See setting chapter",
+   "duration": "See setting chapter",
+   "monitoring": "See setting chapter",
+   "source_ids": [
+    "s33"
+   ],
+   "location": "USPI 1, 2.1",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "tdxd",
+   "name": "fam-trastuzumab deruxtecan",
+   "population": "HER2-mutant NSCLC after prior therapy (tumor or plasma); HER2 IHC3+ solid tumors (no FDA test); accelerated",
+   "dose": "See setting chapter (not in scope of this module)",
+   "schedule": "See setting chapter",
+   "duration": "See setting chapter",
+   "monitoring": "See setting chapter",
+   "source_ids": [
+    "s34"
+   ],
+   "location": "USPI 1.4, 1.6, 2.1",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "zongertinib",
+   "name": "zongertinib",
+   "population": "HER2 TKD mutation nonsquamous; tumor or plasma; accelerated; no prior-therapy condition",
+   "dose": "See setting chapter (not in scope of this module)",
+   "schedule": "See setting chapter",
+   "duration": "See setting chapter",
+   "monitoring": "See setting chapter",
+   "source_ids": [
+    "s35"
+   ],
+   "location": "USPI 1, 2.1",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "sevabertinib",
+   "name": "sevabertinib",
+   "population": "HER2 TKD mutation nonsquamous; tumor; accelerated; no prior-therapy condition",
+   "dose": "See setting chapter (not in scope of this module)",
+   "schedule": "See setting chapter",
+   "duration": "See setting chapter",
+   "monitoring": "See setting chapter",
+   "source_ids": [
+    "s36"
+   ],
+   "location": "USPI 1, 2.1",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "zenocutuzumab",
+   "name": "zenocutuzumab",
+   "population": "NRG1 fusion after prior systemic therapy; tumor; no FDA test; accelerated",
+   "dose": "See setting chapter (not in scope of this module)",
+   "schedule": "See setting chapter",
+   "duration": "See setting chapter",
+   "monitoring": "See setting chapter",
+   "source_ids": [
+    "s37"
+   ],
+   "location": "USPI 1.1, 2.1",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "tarlatamab",
+   "name": "tarlatamab",
+   "population": "ES-SCLC after platinum; no biomarker; no DLL3 CDx listed",
+   "dose": "See setting chapter (not in scope of this module)",
+   "schedule": "See setting chapter",
+   "duration": "See setting chapter",
+   "monitoring": "See setting chapter",
+   "source_ids": [
+    "s38",
+    "s11"
+   ],
+   "location": "USPI 1, 2; FDA CDx list",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "pdl1_agents",
+   "name": "PD-(L)1 agents (pembrolizumab, atezolizumab, cemiplimab, nivolumab, durvalumab)",
+   "population": "PD-L1 assay/cutoff and EGFR/ALK(/ROS1) exclusions per indication",
+   "dose": "See setting chapter (not in scope of this module)",
+   "schedule": "See setting chapter",
+   "duration": "See setting chapter",
+   "monitoring": "See setting chapter",
+   "source_ids": [
+    "s11",
+    "s13",
+    "s14",
+    "s15",
+    "s16",
+    "s17"
+   ],
+   "location": "Keytruda 1.2/2.1; Tecentriq 1.1/2.1; Libtayo 1.3/2.1; Opdivo 1.3-1.5/2.1; Imfinzi 1.1",
+   "verification": "author-source-checked-review-pending"
+  }
+ ],
+ "eligibility_review": [
+  {
+   "trials": [
+    "NILE",
+    "Aggarwal Penn cohort",
+    "AURA plasma (Oxnard)",
+    "FLAURA plasma resistance",
+    "Marcoux",
+    "Schoenfeld",
+    "Lin JJ",
+    "Marmarelis Flatiron",
+    "Zhou neoadjuvant ICI",
+    "Fischer PET-CT",
+    "ASTER",
+    "LUMINOSITY",
+    "DESTINY-Lung01 IHC3+",
+    "GEOMETRY mono-1",
+    "IASLC ninth-edition database"
+   ],
+   "source_ids": [
+    "s3",
+    "s4",
+    "s5",
+    "s17",
+    "s29",
+    "s34",
+    "s39",
+    "s40",
+    "s41",
+    "s42",
+    "s43",
+    "s44",
+    "s45",
+    "s46",
+    "s47",
+    "s48",
+    "s53",
+    "s54",
+    "s55"
+   ],
+   "parent_eligibility": "NILE registry: biopsy-proven metastatic nonsquamous NSCLC (mixed adeno-squamous allowed), no prior advanced therapy, insufficient tissue allowed. LUMINOSITY (label 14): prior systemic therapy with no more than one chemotherapy line, no lung RT within 6 months, no steroid-requiring ILD. DESTINY-Lung01 IHC3+ (label 14.6): centrally confirmed IHC3+, relapsed/refractory, no steroid-requiring ILD, no active brain metastases, ECOG<=1. Zhou: resectable stage I-IIIA AJCC 7th; neoadjuvant nivolumab +/- ipilimumab without chemotherapy; KRAS counted as actionable; not tested with chemoimmunotherapy. GEOMETRY copy number <10 response (7-12%) was in previously treated cohorts. Fischer and ASTER: preoperative NSCLC (2002-2007; 2007-2009). ADRIATIC (label 14.2): LS-SCLC stage I-III AJCC 8th after cCRT; mixed SCLC/NSCLC excluded.",
+   "enrolled_vs_analyzed": "NILE 306 enrolled vs 282 analyzed (exclusion reasons not in abstract). Aggarwal 323 enrolled; 229 concurrent/unable-tissue subset is the incremental-yield denominator. FLAURA: 137/279 osimertinib patients had paired plasma; 109 with detectable baseline EGFRm analyzed. Zhou: 44 treated, 21 profiled retrospectively, 12 AGA. LUMINOSITY efficacy population 84 EGFR wild-type nonsquamous; label indication does not state EGFR wild-type. Blueprint 1: 39 tumors, 38 classified. IASLC: 124,581 registered, 76,518 analyzed; M analysis 14,937 stage IVA-IVB; N analysis cN 45,032, pN 35,009.",
+   "protocol_version_vs_enrollment": "Not applicable to diagnostic cohorts except NILE (current registry record, last update 2021; historical protocol versions not reviewed). Trial staging editions recorded from labels: KEYNOTE-091 (Keytruda 14.2), ADAURA (Tagrisso 14), ALINA (Alecensa 14), IMpower010 (Tecentriq 14) and CheckMate 816 (Opdivo 14) AJCC 7th; CheckMate 77T (IIIB = T3-T4 N2), AEGEAN, KEYNOTE-671 and ADRIATIC AJCC 8th. Seventh-edition T2a >=4 cm corresponds to ninth-edition T2b (>4 to <=5 cm, PDQ AJCC v9); ninth-edition T2N2b is IIIB. Compare patient T and N components with the trial definition. ADAURA required predominantly nonsquamous histology.",
+   "unresolved_gaps": "CAP/IASLC/AMP 2018 and IASLC 2021 liquid biopsy full texts access-limited (abstracts only); NILE supplement and exclusion counts not retrieved; Rami-Porta stage-group paper abstract only (stage table from NCI PDQ AJCC v9 reproduction); Marcoux PMC full text request failed (abstract used); tepotinib label (Apr 2025) conflicts with FDA CDx list (tepotinib CDx rows dated Nov 2024 and May 2026) - discrepancy preserved. Seventh-edition stage group of T2N2 not verified from a retrieved source. ACCP/ESTS invasive mediastinal staging criteria not retrieved. Current ASCO/CAP positions on squamous testing not retrieved; parent ESMO 2023 guideline not open access (Pan-Asian adaptation read). CAP 2018 full text blocked by bot check on JMD, JTO and APLM sites (not bypassed); ROS1 IHC confirmation rule taken from FDA CDx list absence plus reviewer finding, not from guideline full text.",
+   "verification": "author-source-checked-review-pending"
+  }
+ ],
+ "limitations": [
+  "NCCN NSCLC and SCLC text not opened or used (license prohibits AI use); reconciliation pending licensed human review.",
+  "CAP/IASLC/AMP 2018 update and IASLC 2021 liquid biopsy consensus: abstracts only; the 2013 CAP/IASLC/AMP guideline full text was used for squamous, early-stage and turnaround recommendations.",
+  "Ninth-edition stage groups taken from NCI PDQ reproduction of AJCC version 9 tables, cross-checked against the IASLC stage-group abstract reassignments; AJCC manual not accessed.",
+  "Several diagnostic studies read as abstracts only; denominators restricted to abstract-reported values.",
+  "ESMO Pan-Asian adapted guideline (PMC11648200) read for squamous testing only; parent ESMO 2023 and current ASCO guidance not reviewed.",
+  "No claim made about DLL3 IHC assays; tarlatamab label has no patient-selection section and no DLL3 CDx is listed.",
+  "Drug dosing, duration and toxicity monitoring deliberately deferred to setting chapters; regimens entries record only biomarker and specimen conditions."
+ ],
+ "guideline_coverage": {
+  "nccn": "license-restricted-not-used-by-ai",
+  "version": null,
+  "bibliography_reconciled": false,
+  "note": "NCCN NSCLC v2.2027 and SCLC v1.2027 not opened by this author. No NCCN reconciliation or completeness claim.",
+  "other": {
+   "cap_iaslc_amp_2013": "full text read (PMC4162344)",
+   "cap_iaslc_amp_2018": "abstract only",
+   "iaslc_liquid_biopsy_2021": "abstract only",
+   "nci_pdq_nsclc": "full text read (10/27/2026)",
+   "nci_pdq_sclc": "full text read (10/27/2026)",
+   "esmo": "not reviewed",
+   "asco": "not reviewed"
+  }
+ },
+ "coordinator_notices": {
+  "CURRENT_001": "Confirmed on FDA withdrawn accelerated approvals list (content current 10/05/2026): Zepzelca monotherapy withdrawn 9/30/2026. Tecentriq label 1.2 retains atezolizumab plus lurbinectedin maintenance. Module cites the withdrawal only.",
+  "CURRENT_002": "Not applicable to this module beyond ALK testing; neladalkib not discussed.",
+  "CURRENT_003": "Not applicable; ROS1 drug selection deferred to ROS1 chapter.",
+  "CURRENT_004": "Confirmed in current HYRNUO (effective 17 Sep 2026) and HERNEXEOS (effective 13 Aug 2026) section 1: HER2 TKD activating mutation, nonsquamous, no prior-therapy condition. Module separates HER2 mutation from HER2 IHC 3+ (T-DXd tumor-agnostic only) and does not generalize TKI indications to IHC."
+ },
+ "publication_status": "approved-ai-review",
+ "publication_status_note": "Approved by separate AI disease-specialist and journal-editor review agents; see review.json for the approved content hash."
+}
