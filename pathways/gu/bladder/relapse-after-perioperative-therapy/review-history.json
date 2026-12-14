@@ -1,0 +1,232 @@
+[
+  {
+    "author_ids": [
+      "/root",
+      "/root/urothelial_author"
+    ],
+    "reviews": [
+      {
+        "role": "disease-specialist",
+        "reviewer_id": "/root/urothelial_specialist_review",
+        "status": "approved",
+        "content_hash": "b5b858953ba8c9f41b5021af10d1d2ae3a1b09801c3d1d78638cf4720776571f",
+        "reviewed_at": "2026-10-21T18:55:44.866339+00:00",
+        "scope": "Independent AI disease-and-indication review of the 2026-10-21 diagnosis/staging, workup, commercial testing, operational prescribing and monitoring additions, paired phrase and claim ledger; final corrective passages re-read. Primary label/guideline/protocol text checked against doses, durations, eligibility, assay applicability and safety actions. Existing landmark efficacy/readouts were checked for internal consistency and retained limitations, not exhaustively recertified against every original publication. This is an AI review, not human specialist certification.",
+        "checks": [
+          "Read clinical chapter, paired phrase and source-audit records; verified linked source identifiers and additions against retrieved primary passages.",
+          "Checked current US indication boundaries separately from guideline-supported off-label protocols and investigational use.",
+          "Checked component doses, routes, schedules, caps, renal restrictions and key hold/restart/permanent-stop thresholds.",
+          "Checked disease definitions, TNM/risk classification and commercial-test setting applicability, prognosis/prediction/utility boundaries.",
+          "Preserved planned treatment duration versus observed exposure and DOR versus nonresponse endpoints; retained access-limited legacy readouts.",
+          "Re-read coordinator corrections and confirmed essential counseling and source-specific limitations."
+        ],
+        "findings": [
+          {
+            "id": "erdafitinib-csr",
+            "severity": "major",
+            "status": "resolved",
+            "resolution": "BALVERSA Table 2 ophthalmic review within two weeks, same/reduced restart, close restart monitoring and discretionary permanent stop after recurrent/unimproved CSR are accurately distinguished."
+          },
+          {
+            "id": "agent-specific-pneumonitis",
+            "severity": "major",
+            "status": "resolved",
+            "resolution": "Removed blanket recurrent-grade-2 permanent-stop instruction. Pembrolizumab-specific recurrence rule is named and separately cited where applicable; other agents use their own restart/discontinuation tables."
+          },
+          {
+            "id": "staging-source-location",
+            "severity": "minor",
+            "status": "resolved",
+            "resolution": "Source record identifies actual EAU 2026 sections 4.3-4.4/Table 4.1, printed pages 11-12, supporting TNM9 definitions."
+          }
+        ],
+        "source_context": {
+          "retrieved_source_cache": "/Users/Alex/Documents/ChatGPT/Clinical/work/urothelial-handbook-20261021",
+          "primary_sources": [
+            "PADCEV US prescribing information, July2026",
+            "KEYTRUDA US prescribing information, July2026",
+            "BALVERSA US prescribing information, October2025",
+            "ENHERTU US prescribing information, 2026",
+            "eviQ4036 perioperative gemcitabine/cisplatin protocol",
+            "eviQ1446 gemcitabine/carboplatin protocol",
+            "EAU 2026 MIBC full guideline",
+            "eviQ4438 docetaxel protocol",
+            "OPDIVO US prescribing information, current retrieved label",
+            "FDA authorized companion diagnostic devices list",
+            "Signatera CDx FDA technical document, P260004"
+          ],
+          "access_boundaries": "EA8141 original dosing supplement unavailable; eviQ schedule explicitly identified as an operational example. ANKTIVA older DailyMed indication is separated from the independently opened October 14 FDA expansion. No hidden full-text access is assumed."
+        }
+      },
+      {
+        "role": "journal-editor",
+        "reviewer_id": "/root/urothelial_editor_review",
+        "status": "approved",
+        "content_hash": "b5b858953ba8c9f41b5021af10d1d2ae3a1b09801c3d1d78638cf4720776571f",
+        "reviewed_at": "2026-10-21T19:06:42.538696+00:00",
+        "scope": "Independent AI journal-editor review of complete evidence chapter and paired clinic phrase, source-adjacent citations, source-list and audit scope/access metadata. Reviewed diagnosis, staging, workup, testing, prescribing, monitoring, sequencing, duration/DOR and research boundaries for concise specialist utility and internal consistency; re-read coordinator corrections. This editorial review does not independently recertify unchanged legacy quantitative outcomes or replace the disease-specialist primary-source review.",
+        "checks": [
+          "Read complete evidence and paired phrase; checked setting relevance and repetition.",
+          "Preserved named comparator, dose, duration, serious toxicity, monitoring cadence and uncertainty in proposed shortening.",
+          "Checked numbered citation targets and separation of FDA, guideline, protocol and investigational statements.",
+          "Re-read final corrected passages and audit revision history; author/coordinator made edits, reviewer did not author clinical content."
+        ],
+        "findings": []
+      }
+    ]
+  },
+  {
+    "author_ids": [
+      "/root",
+      "/root/urothelial_author"
+    ],
+    "reviews": [
+      {
+        "role": "disease-specialist",
+        "reviewer_id": "/root/urothelial_specialist_review",
+        "status": "approved",
+        "content_hash": "b5b858953ba8c9f41b5021af10d1d2ae3a1b09801c3d1d78638cf4720776571f",
+        "reviewed_at": "2026-10-21T18:55:44.866339+00:00",
+        "scope": "Independent AI disease-and-indication review of the 2026-10-21 diagnosis/staging, workup, commercial testing, operational prescribing and monitoring additions, paired phrase and claim ledger; final corrective passages re-read. Primary label/guideline/protocol text checked against doses, durations, eligibility, assay applicability and safety actions. Existing landmark efficacy/readouts were checked for internal consistency and retained limitations, not exhaustively recertified against every original publication. This is an AI review, not human specialist certification.",
+        "checks": [
+          "Read clinical chapter, paired phrase and source-audit records; verified linked source identifiers and additions against retrieved primary passages.",
+          "Checked current US indication boundaries separately from guideline-supported off-label protocols and investigational use.",
+          "Checked component doses, routes, schedules, caps, renal restrictions and key hold/restart/permanent-stop thresholds.",
+          "Checked disease definitions, TNM/risk classification and commercial-test setting applicability, prognosis/prediction/utility boundaries.",
+          "Preserved planned treatment duration versus observed exposure and DOR versus nonresponse endpoints; retained access-limited legacy readouts.",
+          "Re-read coordinator corrections and confirmed essential counseling and source-specific limitations."
+        ],
+        "findings": [
+          {
+            "id": "erdafitinib-csr",
+            "severity": "major",
+            "status": "resolved",
+            "resolution": "BALVERSA Table 2 ophthalmic review within two weeks, same/reduced restart, close restart monitoring and discretionary permanent stop after recurrent/unimproved CSR are accurately distinguished."
+          },
+          {
+            "id": "agent-specific-pneumonitis",
+            "severity": "major",
+            "status": "resolved",
+            "resolution": "Removed blanket recurrent-grade-2 permanent-stop instruction. Pembrolizumab-specific recurrence rule is named and separately cited where applicable; other agents use their own restart/discontinuation tables."
+          },
+          {
+            "id": "staging-source-location",
+            "severity": "minor",
+            "status": "resolved",
+            "resolution": "Source record identifies actual EAU 2026 sections 4.3-4.4/Table 4.1, printed pages 11-12, supporting TNM9 definitions."
+          }
+        ],
+        "source_context": {
+          "retrieved_source_cache": "/Users/Alex/Documents/ChatGPT/Clinical/work/urothelial-handbook-20261021",
+          "primary_sources": [
+            "PADCEV US prescribing information, July2026",
+            "KEYTRUDA US prescribing information, July2026",
+            "BALVERSA US prescribing information, October2025",
+            "ENHERTU US prescribing information, 2026",
+            "eviQ4036 perioperative gemcitabine/cisplatin protocol",
+            "eviQ1446 gemcitabine/carboplatin protocol",
+            "EAU 2026 MIBC full guideline",
+            "eviQ4438 docetaxel protocol",
+            "OPDIVO US prescribing information, current retrieved label",
+            "FDA authorized companion diagnostic devices list",
+            "Signatera CDx FDA technical document, P260004"
+          ],
+          "access_boundaries": "EA8141 original dosing supplement unavailable; eviQ schedule explicitly identified as an operational example. ANKTIVA older DailyMed indication is separated from the independently opened October 14 FDA expansion. No hidden full-text access is assumed."
+        }
+      },
+      {
+        "role": "journal-editor",
+        "reviewer_id": "/root/urothelial_editor_review",
+        "status": "approved",
+        "content_hash": "b5b858953ba8c9f41b5021af10d1d2ae3a1b09801c3d1d78638cf4720776571f",
+        "reviewed_at": "2026-10-21T19:06:42.538696+00:00",
+        "scope": "Independent AI journal-editor review of complete evidence chapter and paired clinic phrase, source-adjacent citations, source-list and audit scope/access metadata. Reviewed diagnosis, staging, workup, testing, prescribing, monitoring, sequencing, duration/DOR and research boundaries for concise specialist utility and internal consistency; re-read coordinator corrections. This editorial review does not independently recertify unchanged legacy quantitative outcomes or replace the disease-specialist primary-source review.",
+        "checks": [
+          "Read complete evidence and paired phrase; checked setting relevance and repetition.",
+          "Preserved named comparator, dose, duration, serious toxicity, monitoring cadence and uncertainty in proposed shortening.",
+          "Checked numbered citation targets and separation of FDA, guideline, protocol and investigational statements.",
+          "Re-read final corrected passages and audit revision history; author/coordinator made edits, reviewer did not author clinical content."
+        ],
+        "findings": []
+      }
+    ]
+  },
+  {
+    "author_ids": [
+      "/root",
+      "/root/urothelial_author"
+    ],
+    "reviews": [
+      {
+        "role": "disease-specialist",
+        "reviewer_id": "/root/urothelial_specialist_review",
+        "status": "approved",
+        "content_hash": "b5b858953ba8c9f41b5021af10d1d2ae3a1b09801c3d1d78638cf4720776571f",
+        "reviewed_at": "2026-10-21T19:12:11.370703+00:00",
+        "scope": "Independent AI disease-and-indication review of the 2026-10-21 diagnosis/staging, workup, commercial testing, operational prescribing and monitoring additions, paired phrase and claim ledger; final corrective passages re-read. Primary label/guideline/protocol text checked against doses, durations, eligibility, assay applicability and safety actions. Existing landmark efficacy/readouts were checked for internal consistency and retained limitations, not exhaustively recertified against every original publication. This is an AI review, not human specialist certification. Final post-editor review: independently reread audit revision history and the affected final clinical/paired-phrase passages; accepted editorial shortening only where clinical meaning and limitations remain. This is not a hash-only renewal.",
+        "checks": [
+          "Read clinical chapter, paired phrase and source-audit records; verified linked source identifiers and additions against retrieved primary passages.",
+          "Checked current US indication boundaries separately from guideline-supported off-label protocols and investigational use.",
+          "Checked component doses, routes, schedules, caps, renal restrictions and key hold/restart/permanent-stop thresholds.",
+          "Checked disease definitions, TNM/risk classification and commercial-test setting applicability, prognosis/prediction/utility boundaries.",
+          "Preserved planned treatment duration versus observed exposure and DOR versus nonresponse endpoints; retained access-limited legacy readouts.",
+          "Re-read coordinator corrections and confirmed essential counseling and source-specific limitations.",
+          "Reread post-platinum ICI crosslink and agent-specific pneumonitis restart/discontinuation boundary; no routine checkpoint rechallenge inference."
+        ],
+        "findings": [
+          {
+            "id": "erdafitinib-csr",
+            "severity": "major",
+            "status": "resolved",
+            "resolution": "BALVERSA Table 2 ophthalmic review within two weeks, same/reduced restart, close restart monitoring and discretionary permanent stop after recurrent/unimproved CSR are accurately distinguished."
+          },
+          {
+            "id": "agent-specific-pneumonitis",
+            "severity": "major",
+            "status": "resolved",
+            "resolution": "Removed blanket recurrent-grade-2 permanent-stop instruction. Pembrolizumab-specific recurrence rule is named and separately cited where applicable; other agents use their own restart/discontinuation tables."
+          },
+          {
+            "id": "staging-source-location",
+            "severity": "minor",
+            "status": "resolved",
+            "resolution": "Source record identifies actual EAU 2026 sections 4.3-4.4/Table 4.1, printed pages 11-12, supporting TNM9 definitions."
+          }
+        ],
+        "source_context": {
+          "retrieved_source_cache": "/Users/Alex/Documents/ChatGPT/Clinical/work/urothelial-handbook-20261021",
+          "primary_sources": [
+            "PADCEV US prescribing information, July2026",
+            "KEYTRUDA US prescribing information, July2026",
+            "BALVERSA US prescribing information, October2025",
+            "ENHERTU US prescribing information, 2026",
+            "eviQ4036 perioperative gemcitabine/cisplatin protocol",
+            "eviQ1446 gemcitabine/carboplatin protocol",
+            "EAU 2026 MIBC full guideline",
+            "eviQ4438 docetaxel protocol",
+            "OPDIVO US prescribing information, current retrieved label",
+            "FDA authorized companion diagnostic devices list",
+            "Signatera CDx FDA technical document, P260004"
+          ],
+          "access_boundaries": "EA8141 original dosing supplement unavailable; eviQ schedule explicitly identified as an operational example. ANKTIVA older DailyMed indication is separated from the independently opened October 14 FDA expansion. No hidden full-text access is assumed.",
+          "final_editorial_rereview": "Reread post-platinum ICI crosslink and agent-specific pneumonitis restart/discontinuation boundary; no routine checkpoint rechallenge inference."
+        }
+      },
+      {
+        "role": "journal-editor",
+        "reviewer_id": "/root/urothelial_editor_review",
+        "status": "approved",
+        "content_hash": "b5b858953ba8c9f41b5021af10d1d2ae3a1b09801c3d1d78638cf4720776571f",
+        "reviewed_at": "2026-10-21T19:06:42.538696+00:00",
+        "scope": "Independent AI journal-editor review of complete evidence chapter and paired clinic phrase, source-adjacent citations, source-list and audit scope/access metadata. Reviewed diagnosis, staging, workup, testing, prescribing, monitoring, sequencing, duration/DOR and research boundaries for concise specialist utility and internal consistency; re-read coordinator corrections. This editorial review does not independently recertify unchanged legacy quantitative outcomes or replace the disease-specialist primary-source review.",
+        "checks": [
+          "Read complete evidence and paired phrase; checked setting relevance and repetition.",
+          "Preserved named comparator, dose, duration, serious toxicity, monitoring cadence and uncertainty in proposed shortening.",
+          "Checked numbered citation targets and separation of FDA, guideline, protocol and investigational statements.",
+          "Re-read final corrected passages and audit revision history; author/coordinator made edits, reviewer did not author clinical content."
+        ],
+        "findings": []
+      }
+    ]
+  }
+]

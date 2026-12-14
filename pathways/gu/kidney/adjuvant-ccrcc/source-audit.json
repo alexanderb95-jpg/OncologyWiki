@@ -1,0 +1,1577 @@
+{
+  "schema_version": 1,
+  "setting_id": "gu/kidney/adjuvant-ccrcc",
+  "searched_at": "2026-10-21",
+  "review_scope": "2026-10-21 diagnostic/staging/workup, testing and practical-prescribing additions; prior audited trial readouts retained. Independent specialist/editor review pending.",
+  "queries": [
+    {
+      "query": "FDA renal cell carcinoma approvals2026; current WELIREG prescribing information",
+      "source": "FDA source pages and manufacturer-hosted US label",
+      "date": "2026-10-19",
+      "status": "retrieved"
+    },
+    {
+      "query": "EAU 2026 diagnostic/staging/genetics; current official prescribing information and eviQ setting-specific protocols",
+      "source": "Official full-text guidance and prescribing documents",
+      "date": "2026-10-21",
+      "status": "passages retrieved and read; no new trial efficacy estimates inferred"
+    },
+    {
+      "query": "ESMO 2026 kidney program KEYNOTE-564",
+      "source": "ESMO primary abstracts and PubMed concurrent-publication lookup",
+      "date": "2026-10-27",
+      "status": "completed for listed readouts"
+    }
+  ],
+  "sources": [
+    {
+      "id": "local-20",
+      "citation_number": 20,
+      "title": "Current WELIREG US prescribing information",
+      "url": "https://www.merck.com/product/usa/pi_circulars/w/welireg/welireg_pi.pdf",
+      "access": "full-text",
+      "retrieved_at": "2026-10-19",
+      "location": "§§ 1.2, 2.1–2.2/Table 2, 5.1–5.2, 6.1, 14.2",
+      "retrieval_history": [
+        {
+          "date": "2026-10-21",
+          "location": "WELIREG §2.1 Table1;§6.1/§14.2 LITESPARK-022",
+          "access": "full-text label"
+        }
+      ]
+    },
+    {
+      "id": "local-21",
+      "citation_number": 21,
+      "title": "FDA June 12, 2026 approval",
+      "url": "https://www.fda.gov/drugs/resources-information-approved-drugs/fda-approves-belzutifan-pembrolizumab-adjuvant-treatment-renal-cell-carcinoma",
+      "access": "full-text",
+      "retrieved_at": "2026-10-19",
+      "location": "Efficacy and Safety; Recommended Dosage"
+    },
+    {
+      "id": "local-1",
+      "citation_number": 1,
+      "title": "Choueiri et al. (2021). Adjuvant pembrolizumab after nephrectomy in renal-cell carcinoma. *New England Journal of Medicine*. DOI: 10.1056/NEJMoa2106391 | PMID: 34407342",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/34407342/",
+      "location": "PubMed Methods",
+      "access": "abstract-only",
+      "retrieved_at": "2026-10-21",
+      "retrieval_history": [
+        {
+          "date": "2026-10-21",
+          "location": "PubMed Methods",
+          "access": "abstract-only"
+        }
+      ]
+    },
+    {
+      "id": "local-2",
+      "citation_number": 2,
+      "title": "Powles et al. (2022). KEYNOTE-564 30-month follow-up. *Lancet Oncology*. DOI: 10.1016/S1470-2045(22)00487-9 | PMID: 36055304",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/36055304/",
+      "location": "Existing chapter source; unchanged content not recertified",
+      "access": "prior source retained",
+      "retrieved_at": null
+    },
+    {
+      "id": "local-3",
+      "citation_number": 3,
+      "title": "Choueiri et al. (2024). Overall survival with adjuvant pembrolizumab in renal-cell carcinoma. *New England Journal of Medicine*. DOI: 10.1056/NEJMoa2312695 | PMID: 38631003",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38631003/",
+      "location": "Existing chapter source; unchanged content not recertified",
+      "access": "prior source retained",
+      "retrieved_at": null
+    },
+    {
+      "id": "local-4",
+      "citation_number": 4,
+      "title": "Haas et al. (2026). Five-year KEYNOTE-564 results. *Annals of Oncology*. DOI: 10.1016/j.annonc.2026.08.006 | PMID: 42648402",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42648402/",
+      "location": "Existing chapter source; unchanged content not recertified",
+      "access": "prior source retained",
+      "retrieved_at": null
+    },
+    {
+      "id": "local-5",
+      "citation_number": 5,
+      "title": "Choueiri et al. (2026). Adjuvant pembrolizumab plus belzutifan for renal-cell carcinoma. *New England Journal of Medicine*. DOI: 10.1056/NEJMoa2518245 | PMID: 42384869",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42384869/",
+      "location": "PubMed Methods; WELIREG §6.1/§14.2 LITESPARK-022",
+      "access": "abstract + label",
+      "retrieved_at": "2026-10-21",
+      "retrieval_history": [
+        {
+          "date": "2026-10-21",
+          "location": "PubMed Methods; WELIREG §6.1/§14.2 LITESPARK-022",
+          "access": "abstract + label"
+        }
+      ]
+    },
+    {
+      "id": "local-6",
+      "citation_number": 6,
+      "title": "Ravaud et al. (2016). Adjuvant sunitinib in high-risk renal-cell carcinoma after nephrectomy. *New England Journal of Medicine*. DOI: 10.1056/NEJMoa1611406 | PMID: 27718781",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/27718781/",
+      "location": "NEJM Methods: Treatment",
+      "access": "indexed primary full text",
+      "retrieved_at": "2026-10-21",
+      "retrieval_history": [
+        {
+          "date": "2026-10-21",
+          "location": "NEJM Methods: Treatment",
+          "access": "indexed primary full text"
+        }
+      ]
+    },
+    {
+      "id": "local-7",
+      "citation_number": 7,
+      "title": "Haas et al. (2016). Adjuvant sunitinib or sorafenib for high-risk, non-metastatic renal-cell carcinoma (ASSURE). *Lancet*. DOI: 10.1016/S0140-6736(16)00559-6 | PMID: 26969090",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/26969090/",
+      "location": "PMC4878938 Methods: Procedures",
+      "access": "full-text BioC",
+      "retrieved_at": "2026-10-21",
+      "retrieval_history": [
+        {
+          "date": "2026-10-21",
+          "location": "PMC4878938 Methods: Procedures",
+          "access": "full-text BioC"
+        }
+      ]
+    },
+    {
+      "id": "local-8",
+      "citation_number": 8,
+      "title": "Motzer et al. (2017). Adjuvant pazopanib versus placebo after nephrectomy (PROTECT). *Journal of Clinical Oncology*. DOI: 10.1200/JCO.2017.73.5324 | PMID: 28902533",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/28902533/",
+      "location": "PubMed Methods",
+      "access": "abstract-only after PMC routes returned abstract",
+      "retrieved_at": "2026-10-21",
+      "retrieval_history": [
+        {
+          "date": "2026-10-21",
+          "location": "PubMed Methods",
+          "access": "abstract-only after PMC routes returned abstract"
+        }
+      ]
+    },
+    {
+      "id": "local-9",
+      "citation_number": 9,
+      "title": "Gross-Goupil et al. (2018). Axitinib versus placebo as adjuvant treatment (ATLAS). *Annals of Oncology*. DOI: 10.1093/annonc/mdy454 | PMID: 30346481",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/30346481/",
+      "location": "PMC6311952 Methods: Study design",
+      "access": "full-text BioC",
+      "retrieved_at": "2026-10-21",
+      "retrieval_history": [
+        {
+          "date": "2026-10-21",
+          "location": "PMC6311952 Methods: Study design",
+          "access": "full-text BioC"
+        }
+      ]
+    },
+    {
+      "id": "local-10",
+      "citation_number": 10,
+      "title": "Pal et al. (2022). IMmotion010. *Lancet*. DOI: 10.1016/S0140-6736(22)01658-0 | PMID: 36099926",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/36099926/",
+      "location": "PubMed Methods",
+      "access": "abstract-only",
+      "retrieved_at": "2026-10-21",
+      "retrieval_history": [
+        {
+          "date": "2026-10-21",
+          "location": "PubMed Methods",
+          "access": "abstract-only"
+        }
+      ]
+    },
+    {
+      "id": "local-11",
+      "citation_number": 11,
+      "title": "Motzer et al. (2023). CheckMate 914 Part A. *Lancet*. DOI: 10.1016/S0140-6736(22)02574-0 | PMID: 36774933",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/36774933/",
+      "location": "PMC10259621 Methods: Procedures",
+      "access": "full-text BioC",
+      "retrieved_at": "2026-10-21",
+      "retrieval_history": [
+        {
+          "date": "2026-10-21",
+          "location": "PMC10259621 Methods: Procedures",
+          "access": "full-text BioC"
+        }
+      ]
+    },
+    {
+      "id": "local-12",
+      "citation_number": 12,
+      "title": "Allaf et al. (2024). PROSPER. *Lancet Oncology*. DOI: 10.1016/S1470-2045(24)00211-0 | PMID: 38942046",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38942046/",
+      "location": "PMC11323681 Methods: Procedures",
+      "access": "full-text efetch",
+      "retrieved_at": "2026-10-21",
+      "retrieval_history": [
+        {
+          "date": "2026-10-21",
+          "location": "PMC11323681 Methods: Procedures",
+          "access": "full-text efetch"
+        }
+      ]
+    },
+    {
+      "id": "local-13",
+      "citation_number": 13,
+      "title": "Motzer et al. (2025). CheckMate 914 Part B. *Journal of Clinical Oncology*. DOI: 10.1200/JCO.24.00773 | PMID: 39303200",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/39303200/",
+      "location": "PMC11709003 Methods: Study design/treatment",
+      "access": "full-text efetch",
+      "retrieved_at": "2026-10-21",
+      "retrieval_history": [
+        {
+          "date": "2026-10-21",
+          "location": "PMC11709003 Methods: Study design/treatment",
+          "access": "full-text efetch"
+        }
+      ]
+    },
+    {
+      "id": "local-14",
+      "citation_number": 14,
+      "title": "EAU Renal Cell Carcinoma guideline",
+      "url": "https://uroweb.org/guidelines/renal-cell-carcinoma/chapter/disease-management",
+      "location": "Existing chapter source; unchanged content not recertified",
+      "access": "prior source retained",
+      "retrieved_at": null
+    },
+    {
+      "id": "local-15",
+      "citation_number": 15,
+      "title": "NCCN Kidney Cancer guideline",
+      "url": "https://www.nccn.org/guidelines/guidelines-detail?category=1&id=1440",
+      "location": "Existing chapter source; unchanged content not recertified",
+      "access": "prior source retained",
+      "retrieved_at": null
+    },
+    {
+      "id": "local-16",
+      "citation_number": 16,
+      "title": "ESMO RCC guideline",
+      "url": "https://doi.org/10.1016/j.annonc.2024.05.537",
+      "location": "Existing chapter source; unchanged content not recertified",
+      "access": "prior source retained",
+      "retrieved_at": null
+    },
+    {
+      "id": "local-17",
+      "citation_number": 17,
+      "title": "AUA renal mass guideline",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/34115531/",
+      "location": "Existing chapter source; unchanged content not recertified",
+      "access": "prior source retained",
+      "retrieved_at": null
+    },
+    {
+      "id": "local-18",
+      "citation_number": 18,
+      "title": "FDA Keytruda label",
+      "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/125514s194lbl.pdf",
+      "location": "Existing chapter source; unchanged content not recertified",
+      "access": "prior source retained",
+      "retrieved_at": null
+    },
+    {
+      "id": "local-19",
+      "citation_number": 19,
+      "title": "FDA WELIREG label",
+      "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/215383s015lbl.pdf",
+      "location": "Existing chapter source; unchanged content not recertified",
+      "access": "prior source retained",
+      "retrieved_at": null
+    },
+    {
+      "id": "handbook-rcc-22",
+      "citation_number": 22,
+      "title": "EAU Renal Cell Carcinoma Guidelines 2026",
+      "url": "https://d56bochluxqnz.cloudfront.net/documents/full-guideline/EAU-Guidelines-on-Renal-Cell-Carcinoma-2026.pdf",
+      "access": "full-text",
+      "retrieved_at": "2026-10-21",
+      "reviewed_at": "2026-10-21",
+      "location": "EAU RCC2026 §5.2.4 metastatic investigations; symptom-directed brain/bone studies for M0; adjuvant/staging sections as retained."
+    },
+    {
+      "id": "handbook-pembro-23",
+      "citation_number": 23,
+      "title": "KEYTRUDA US prescribing information, current October 2026",
+      "url": "https://www.merck.com/product/usa/pi_circulars/k/keytruda/keytruda_pi.pdf",
+      "access": "full-text",
+      "retrieved_at": "2026-10-21",
+      "reviewed_at": "2026-10-21",
+      "location": "KEYTRUDA US label §5.1 immune-mediated adverse reactions and §2 dose-modification table, pneumonitis; baseline/periodic liver, renal and thyroid testing."
+    },
+    {
+      "id": "handbook-nivo-24",
+      "citation_number": 24,
+      "title": "OPDIVO US prescribing information",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=f570b9c4-6846-4de2-abfa-4d0a4ae4e394",
+      "access": "full-text",
+      "retrieved_at": "2026-10-19",
+      "reviewed_at": "2026-10-21",
+      "location": "§§1 RCC,2.2–2.3,5.1: indication, dosing, component stopping and immune-toxicity management"
+    },
+    {
+      "id": "handbook-cabo-25",
+      "citation_number": 25,
+      "title": "CABOMETYX US prescribing information",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=3850cce2-6137-42e5-a792-d318c4a4b3b5",
+      "access": "full-text",
+      "retrieved_at": "2026-10-19",
+      "reviewed_at": "2026-10-21",
+      "location": "§§1.1,2.1–2.6/Tables1–4,5: RCC dosing, food/interactions, organ function and toxicity modifications"
+    },
+    {
+      "id": "handbook-len-26",
+      "citation_number": 26,
+      "title": "LENVIMA US prescribing information, September 2026",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=f4bedd21-efde-44c6-9d9c-b48b78d7ed1e",
+      "access": "full-text",
+      "retrieved_at": "2026-10-19",
+      "reviewed_at": "2026-10-21",
+      "location": "§§1.2,2.3–2.6/Tables1–3,5.1–5.14: dosing, BP/liver/thyroid monitoring, proteinuria, cardiac and organ-function precautions"
+    },
+    {
+      "id": "handbook-bel-27",
+      "citation_number": 27,
+      "title": "WELIREG US prescribing information, September 2026",
+      "url": "https://www.merck.com/product/usa/pi_circulars/w/welireg/welireg_pi.pdf",
+      "access": "full-text",
+      "retrieved_at": "2026-10-21",
+      "reviewed_at": "2026-10-21",
+      "location": "WELIREG September2026 label Table2 adjuvant anemia/hypoxia and §§5.1–5.2; Hb <9 g/dL adjuvant hold."
+    },
+    {
+      "id": "handbook-axi-28",
+      "citation_number": 28,
+      "title": "INLYTA US prescribing information",
+      "url": "https://labeling.pfizer.com/ShowLabeling.aspx?id=759",
+      "access": "full-text",
+      "retrieved_at": "2026-10-21",
+      "reviewed_at": "2026-10-21",
+      "location": "§§1,2.1–2.4/Tables1–3,5,7: RCC eligibility, dose/schedule, combination liver-toxicity and BP rules"
+    },
+    {
+      "id": "local-29",
+      "citation_number": 29,
+      "title": "Choueiri et al. KEYNOTE-564 final analysis, ESMO 2026 abstract 3589RO",
+      "url": "https://s3.eu-central-1.amazonaws.com/m-anage.com.storage.esmo/static/esmo2026_abstracts/3589RO.html.pdf",
+      "access": "conference abstract PDF",
+      "retrieved_at": "2026-10-27",
+      "location": "Methods; Results and table"
+    }
+  ],
+  "claims": [
+    {
+      "id": "adjuvant-duration",
+      "text": "Belzutifan 120 mg daily for up to 54 weeks; pembrolizumab for up to 12 months",
+      "source_ids": [
+        "local-20",
+        "local-21"
+      ],
+      "location": "Label § 2.1; FDA: Recommended Dosage",
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "adjuvant-anemia-hold",
+      "text": "Adjuvant belzutifan: Hb < 9 g/dL or transfusion indication — hold until Hb ≥ 9 g/dL",
+      "source_ids": [
+        "local-20"
+      ],
+      "location": "Label § 2.2 / Table 2",
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "adjuvant-approval",
+      "text": "FDA approved June 12, 2026; DFS benefit over placebo + pembrolizumab; OS immature",
+      "source_ids": [
+        "local-21"
+      ],
+      "location": "FDA Efficacy and Safety",
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "duration-20261021-002",
+      "text": "DOR is not applicable to these postoperative/perioperative recurrence-prevention comparisons: participants do not enter a measurable-disease response-duration analysis. Use DFS/RFS and OS, retaining the distinct trial populations and endpoints below.[^1][^5][^6][^7][^8][^9][^10][^11][^12][^13]",
+      "source_ids": [
+        "local-1",
+        "local-5",
+        "local-6",
+        "local-7",
+        "local-8",
+        "local-9",
+        "local-10",
+        "local-11",
+        "local-12",
+        "local-13"
+      ],
+      "chapter_section": "Landmark evidence",
+      "verification": "verified",
+      "location": "[1] PubMed Methods; [5] PubMed Methods; WELIREG §6.1/§14.2 LITESPARK-022; [6] NEJM Methods: Treatment; [7] PMC4878938 Methods: Procedures; [8] PubMed Methods; [9] PMC6311952 Methods: Study design; [10] PubMed Methods; [11] PMC10259621 Methods: Procedures; [12] PMC11323681 Methods: Procedures; [13] PMC11709003 Methods: Study design/treatment",
+      "limitations": [
+        "Scoped verification: new duration/DOR wording only; unchanged row outcomes retain prior review."
+      ]
+    },
+    {
+      "id": "duration-20261021-003",
+      "text": "Trial results are not head-to-head efficacy comparisons: eligibility, recurrence risk, M1 NED inclusion, treatment exposure, endpoint assessor, and comparator differ[^14]. Hazard ratios and published landmark rates are reported where available.",
+      "source_ids": [
+        "local-14"
+      ],
+      "chapter_section": "Landmark evidence",
+      "verification": "verified",
+      "location": "[14] Existing source location; unchanged statement retained",
+      "limitations": [
+        "Scoped verification: new duration/DOR wording only; unchanged row outcomes retain prior review."
+      ]
+    },
+    {
+      "id": "duration-20261021-004",
+      "text": "| [KEYNOTE-564](https://pubmed.ncbi.nlm.nih.gov/42648402/), NCT03142334 | 994 ccRCC with intermediate-high/high risk or qualifying M1 NED after nephrectomy ± metastasectomy[^1][^4] | Pembrolizumab 200 mg IV every 3 weeks for ≤17 cycles (approximately 1 year), stopping earlier for recurrence or unacceptable toxicity[^1] | Matching placebo every 3 weeks for ≤17 cycles, with the same early stopping rules[^1] | Investigator-assessed DFS[^1] | 5-year DFS 60.9% vs 52.2% (HR 0.71)[^4]. 5-year OS 87.7% vs 82.3% (HR 0.66)[^4]. | ccRCC only; includes qualifying M1 NED but not lower-risk disease[^1]. Direct evidence base for adjuvant pembrolizumab[^1][^4]. |",
+      "source_ids": [
+        "local-1",
+        "local-4",
+        "local-1",
+        "local-1",
+        "local-1",
+        "local-4",
+        "local-4",
+        "local-1",
+        "local-1",
+        "local-4"
+      ],
+      "chapter_section": "Landmark evidence",
+      "verification": "verified",
+      "location": "[1] PubMed Methods; [4] Existing source location; unchanged statement retained",
+      "limitations": [
+        "Scoped verification: new duration/DOR wording only; unchanged row outcomes retain prior review."
+      ]
+    },
+    {
+      "id": "duration-20261021-005",
+      "text": "| [LITESPARK-022](https://pubmed.ncbi.nlm.nih.gov/42384869/), NCT05239728 | 1,841 ccRCC at increased recurrence risk after nephrectomy[^5] | Pembrolizumab 400 mg IV every 6 weeks for ≤9 doses + belzutifan 120 mg orally daily for ≤54 weeks; stop earlier for recurrence or unacceptable toxicity[^5][^20] | Pembrolizumab 400 mg IV every 6 weeks for ≤9 doses + daily oral placebo for ≤54 weeks; same early stopping rules[^5][^20] | Investigator-assessed DFS[^5] | 24-month DFS 80.7% vs 73.7% (HR 0.72)[^5]. OS HR 0.78 (P=.24) at 29% of planned events; immature[^5]. | Add-on trial against pembrolizumab, not pembrolizumab vs surveillance; does not test pembrolizumab monotherapy’s effect versus placebo[^5]. |",
+      "source_ids": [
+        "local-5",
+        "local-5",
+        "local-20",
+        "local-5",
+        "local-20",
+        "local-5",
+        "local-5",
+        "local-5",
+        "local-5"
+      ],
+      "chapter_section": "Landmark evidence",
+      "verification": "verified",
+      "location": "[5] PubMed Methods; WELIREG §6.1/§14.2 LITESPARK-022; [20] WELIREG §2.1 Table1;§6.1/§14.2 LITESPARK-022",
+      "limitations": [
+        "Scoped verification: new duration/DOR wording only; unchanged row outcomes retain prior review."
+      ]
+    },
+    {
+      "id": "duration-20261021-006",
+      "text": "| [S-TRAC](https://pubmed.ncbi.nlm.nih.gov/27718781/), NCT00375674 | 615 locoregional, high-risk ccRCC after nephrectomy[^6] | Sunitinib 50 mg orally daily, 4 weeks on/2 weeks off, for 1 year; earlier stop for recurrence, second cancer, unacceptable toxicity or withdrawal[^6] | Placebo on the same 4-weeks-on/2-weeks-off schedule for 1 year; earlier stop for recurrence, second cancer, unacceptable toxicity or withdrawal[^6] | Blinded independent central review DFS[^6] | Median DFS 6.8 vs 5.6 years (HR 0.76; P=.03); OS immature[^6]. | Clear-cell, high-risk population; different recurrence-risk definition and VEGFR-TKI mechanism from the ICI trials[^6]. |",
+      "source_ids": [
+        "local-6",
+        "local-6",
+        "local-6",
+        "local-6",
+        "local-6",
+        "local-6"
+      ],
+      "chapter_section": "Landmark evidence",
+      "verification": "verified",
+      "location": "[6] NEJM Methods: Treatment",
+      "limitations": [
+        "Scoped verification: new duration/DOR wording only; unchanged row outcomes retain prior review."
+      ]
+    },
+    {
+      "id": "duration-20261021-008",
+      "text": "| [PROTECT](https://pubmed.ncbi.nlm.nih.gov/28902533/), NCT01235962 | 1,538 resected pT2 high-grade or ≥pT3/N1 ccRCC[^8] | Pazopanib daily for 1 year; starting dose reduced from 800 to 600 mg[^8] | Placebo daily for 1 year[^8] | DFS in the protocol-amended 600-mg intention-to-treat population[^8] | Primary DFS HR 0.86 (95% CI 0.70–1.06; P=.165); final OS HR 1.00[^8]. | ccRCC only and M0; primary dose/population changed after safety attrition, so the secondary 800-mg DFS signal is not comparable with the primary result[^8]. |",
+      "source_ids": [
+        "local-8",
+        "local-8",
+        "local-8",
+        "local-8",
+        "local-8",
+        "local-8"
+      ],
+      "chapter_section": "Landmark evidence",
+      "verification": "verified",
+      "location": "[8] PubMed Methods",
+      "limitations": [
+        "Scoped verification: new duration/DOR wording only; unchanged row outcomes retain prior review."
+      ]
+    },
+    {
+      "id": "duration-20261021-009",
+      "text": "| [ATLAS](https://pubmed.ncbi.nlm.nih.gov/30346481/), NCT01599754 | 724 RCC with >50% clear-cell component, ≥pT2 and/or N+, no macroscopic residual/metastatic disease[^9] | Axitinib 5 mg orally twice daily for 1–3 years unless recurrence, second primary cancer, significant toxicity or withdrawal[^9] | Placebo twice daily for 1–3 years with the same stopping rules[^9] | Independent review committee DFS[^9] | Stopped for futility; DFS HR 0.87 (95% CI 0.66–1.15; P=.32)[^9]. Highest-risk subgroup IRC analysis HR 0.74 (P=.0704)[^9]. | Entry included ≥pT2 disease, potentially lower risk than S-TRAC; highest-risk finding is subgroup evidence, not a positive primary endpoint[^9]. |",
+      "source_ids": [
+        "local-9",
+        "local-9",
+        "local-9",
+        "local-9",
+        "local-9",
+        "local-9",
+        "local-9"
+      ],
+      "chapter_section": "Landmark evidence",
+      "verification": "verified",
+      "location": "[9] PMC6311952 Methods: Study design",
+      "limitations": [
+        "Scoped verification: new duration/DOR wording only; unchanged row outcomes retain prior review."
+      ]
+    },
+    {
+      "id": "duration-20261021-010",
+      "text": "| [IMmotion010](https://pubmed.ncbi.nlm.nih.gov/36099926/), NCT03024996 | 778 RCC with clear-cell or sarcomatoid component and increased recurrence risk, including an M1 NED stratum[^10] | Atezolizumab 1,200 mg IV every 3 weeks for 16 cycles (approximately 1 year)[^10] | Placebo IV every 3 weeks for 16 cycles (approximately 1 year)[^10] | Investigator-assessed DFS[^10] | Median DFS 57.2 vs 49.5 months (HR 0.93; P=.50)[^10]. | Histology criterion and risk definitions differ from KEYNOTE-564; negative PD-L1 inhibitor trial does not establish a class effect[^10]. |",
+      "source_ids": [
+        "local-10",
+        "local-10",
+        "local-10",
+        "local-10",
+        "local-10",
+        "local-10"
+      ],
+      "chapter_section": "Landmark evidence",
+      "verification": "verified",
+      "location": "[10] PubMed Methods",
+      "limitations": [
+        "Scoped verification: new duration/DOR wording only; unchanged row outcomes retain prior review."
+      ]
+    },
+    {
+      "id": "duration-20261021-011",
+      "text": "| [CheckMate 914 Part A](https://pubmed.ncbi.nlm.nih.gov/36774933/), NCT03138512 | 816 localized, predominantly ccRCC, M0, after partial/radical nephrectomy 4–12 weeks earlier[^11] | Nivolumab 240 mg IV every 2 weeks ×12 + ipilimumab 1 mg/kg IV every 6 weeks ×4; planned 24-week course, extendable to week 36 for delays; earlier stop for recurrence/toxicity/withdrawal[^11] | Matching placebo infusions on the same 24-week schedule, with delay allowance to week 36 and the same stopping rules[^11] | Blinded independent central review DFS[^11] | 24-month DFS 76% vs 74% (HR 0.92; P=.53)[^11]. Grade 3–5 AEs 38% vs 10%[^11]. | M0 only; excluded active autoimmune disease or substantial immunosuppression, used a shorter course, and did not include M1 NED[^11]. |",
+      "source_ids": [
+        "local-11",
+        "local-11",
+        "local-11",
+        "local-11",
+        "local-11",
+        "local-11",
+        "local-11"
+      ],
+      "chapter_section": "Landmark evidence",
+      "verification": "verified",
+      "location": "[11] PMC10259621 Methods: Procedures",
+      "limitations": [
+        "Scoped verification: new duration/DOR wording only; unchanged row outcomes retain prior review."
+      ]
+    },
+    {
+      "id": "duration-20261021-012",
+      "text": "| [CheckMate 914 Part B](https://pubmed.ncbi.nlm.nih.gov/39303200/), NCT03138512 | Separate 825-participant cohort with the same localized, predominantly ccRCC M0 eligibility[^13] | Nivolumab 240 mg IV every 2 weeks for ≤12 doses (24-week course; delay allowance to week 36); earlier stop for recurrence/toxicity/withdrawal[^13] | Placebo on the same 24-week schedule, extendable to week 36 for delays, with the same early stopping rules[^13] | Blinded independent central review DFS[^13] | 18-month DFS 78.4% vs 75.4% (HR 0.87; P=.40)[^13]. OS immature[^13]. | Same M0-only and immunosuppression/autoimmunity boundaries as Part A; different regimen duration and no M1 NED[^13]. |",
+      "source_ids": [
+        "local-13",
+        "local-13",
+        "local-13",
+        "local-13",
+        "local-13",
+        "local-13",
+        "local-13"
+      ],
+      "chapter_section": "Landmark evidence",
+      "verification": "verified",
+      "location": "[13] PMC11709003 Methods: Study design/treatment",
+      "limitations": [
+        "Scoped verification: new duration/DOR wording only; unchanged row outcomes retain prior review."
+      ]
+    },
+    {
+      "id": "duration-20261021-013",
+      "text": "| [PROSPER ECOG-ACRIN EA8143](https://pubmed.ncbi.nlm.nih.gov/38942046/), NCT03055013 | 819 previously untreated clinical T2+ or any-N+ RCC, clear-cell or non-clear-cell; selected oligometastatic NED eligible[^12] | One preoperative nivolumab 480 mg dose 1–4 weeks before surgery → surgery → up to nine 480-mg doses every 4 weeks (9 months adjuvant), starting 4–10 weeks after surgery; protocol toxicity omissions/cessation[^12] | Surgery followed by observation; no adjuvant drug course[^12] | Investigator-reviewed RFS[^12] | Stopped for futility; RFS HR 0.94 (95% CI 0.74–1.21; one-sided P=.32)[^12]. | Perioperative, open-label strategy with an observation comparator; includes non-clear-cell and selected oligometastatic disease, so it is not an adjuvant-only placebo comparison[^12]. |",
+      "source_ids": [
+        "local-12",
+        "local-12",
+        "local-12",
+        "local-12",
+        "local-12",
+        "local-12"
+      ],
+      "chapter_section": "Landmark evidence",
+      "verification": "verified",
+      "location": "[12] PMC11323681 Methods: Procedures",
+      "limitations": [
+        "Scoped verification: new duration/DOR wording only; unchanged row outcomes retain prior review."
+      ]
+    },
+    {
+      "id": "handbook-20261021-2",
+      "text": "Post-nephrectomy pathological TNM, grade and sarcomatoid features define recurrence risk; record M0 versus completely resected M1 NED. The KEYNOTE-564 eligibility table above is trial-specific and is not the same as a Leibovich risk category. [^22]",
+      "source_ids": [
+        "handbook-rcc-22"
+      ],
+      "citation_numbers": [
+        22
+      ],
+      "location": "Clinical section; exact supporting source sections in source records",
+      "verification": "source-verified",
+      "limitations": []
+    },
+    {
+      "id": "handbook-20261021-4",
+      "text": "Use the Leibovich score for clear-cell recurrence surveillance: 0–2 low, 3–5 intermediate and ≥6 high risk. [^22]",
+      "source_ids": [
+        "handbook-rcc-22"
+      ],
+      "citation_numbers": [
+        22
+      ],
+      "location": "Clinical section; exact supporting source sections in source records",
+      "verification": "source-verified",
+      "limitations": []
+    },
+    {
+      "id": "handbook-20261021-11",
+      "text": "| Pathology | Confirm RCC histology before systemic treatment when no previous pathological diagnosis exists; review atypical/non-clear-cell morphology with GU pathology. [^22] |",
+      "source_ids": [
+        "handbook-rcc-22"
+      ],
+      "citation_numbers": [
+        22
+      ],
+      "location": "Clinical section; exact supporting source sections in source records",
+      "verification": "source-verified",
+      "limitations": []
+    },
+    {
+      "id": "handbook-20261021-12",
+      "text": "| Cross-sectional staging | Contrast-enhanced multiphasic abdominal CT and chest CT; MRI when venous thrombus extent is unclear or CT contrast cannot be used. Map all sites before a local-treatment-only decision. [^22] |",
+      "source_ids": [
+        "handbook-rcc-22"
+      ],
+      "citation_numbers": [
+        22
+      ],
+      "location": "Clinical section; exact supporting source sections in source records",
+      "verification": "source-verified",
+      "limitations": []
+    },
+    {
+      "id": "handbook-20261021-14",
+      "text": "| Pretreatment baseline | Record performance status, CBC, renal function, corrected calcium and treatment history. Add drug-specific BP, urine protein, liver/thyroid tests, oxygenation and cardiac assessment as below. [^22][^23] |",
+      "source_ids": [
+        "handbook-rcc-22",
+        "handbook-pembro-23"
+      ],
+      "citation_numbers": [
+        22,
+        23
+      ],
+      "location": "Clinical section; exact supporting source sections in source records",
+      "verification": "source-verified",
+      "limitations": []
+    },
+    {
+      "id": "handbook-20261021-21",
+      "text": "| Commercial hereditary RCC multigene panel | Refer for genetic assessment at age ≤46 years, bilateral/multifocal tumors, relevant family history or suggestive histology; syndrome-directed germline testing can change surveillance and family counseling. Use the laboratory's validated panel/version and record genes and specimen. [^22] | A tumor-only alteration is not proof of a germline variant; genetic counseling and appropriate germline confirmation are separate steps. [^22] |",
+      "source_ids": [
+        "handbook-rcc-22"
+      ],
+      "citation_numbers": [
+        22
+      ],
+      "location": "Clinical section; exact supporting source sections in source records",
+      "verification": "source-verified",
+      "limitations": []
+    },
+    {
+      "id": "handbook-20261021-23",
+      "text": "| PD-L1 assay | The RCC regimens below do not require a positive PD-L1 companion test. [^23][^24] | Do not apply positivity cutoffs from another cancer to RCC treatment selection. [^23][^24] |",
+      "source_ids": [
+        "handbook-pembro-23",
+        "handbook-nivo-24"
+      ],
+      "citation_numbers": [
+        23,
+        24
+      ],
+      "location": "Clinical section; exact supporting source sections in source records",
+      "verification": "source-verified",
+      "limitations": []
+    },
+    {
+      "id": "handbook-20261021-32",
+      "text": "| Pembrolizumab | Intermediate-high/high-risk RCC following nephrectomy, or nephrectomy and resection of metastatic lesions: 200 mg IV every 3 weeks or 400 mg IV every 6 weeks for up to 12 months, until recurrence or unacceptable toxicity. [^23] | Clinical evidence here is clear-cell KEYNOTE-564; preserve the exact eligibility table above. No routine ICI dose reduction. [^23] |",
+      "source_ids": [
+        "handbook-pembro-23"
+      ],
+      "citation_numbers": [
+        23
+      ],
+      "location": "Clinical section; exact supporting source sections in source records",
+      "verification": "source-verified",
+      "limitations": []
+    },
+    {
+      "id": "handbook-20261021-33",
+      "text": "| Pembrolizumab/belzutifan | Adults with clear-cell component and intermediate-high/high recurrence risk after qualifying surgery: pembrolizumab as above for up to 12 months plus belzutifan 120 mg orally daily for up to 54 weeks; stop earlier for recurrence/unacceptable toxicity. [^23][^27] | Adjuvant belzutifan anemia hold threshold is Hb <9 g/dL, not the metastatic <8 g/dL threshold. OS for the combination remains immature as described below. [^27] |",
+      "source_ids": [
+        "handbook-pembro-23",
+        "handbook-bel-27"
+      ],
+      "citation_numbers": [
+        23,
+        27
+      ],
+      "location": "Clinical section; exact supporting source sections in source records",
+      "verification": "source-verified",
+      "limitations": []
+    },
+    {
+      "id": "handbook-20261021-35",
+      "text": "Do not add a metastatic VEGFR-TKI solely to intensify either adjuvant regimen; trial-specific selection and the negative adjuvant studies remain relevant. [^22]",
+      "source_ids": [
+        "handbook-rcc-22"
+      ],
+      "citation_numbers": [
+        22
+      ],
+      "location": "Clinical section; exact supporting source sections in source records",
+      "verification": "source-verified",
+      "limitations": []
+    },
+    {
+      "id": "handbook-20261021-48",
+      "text": "The table preserves regimen-level safety outcomes and limits named-toxicity rows to events reported in more than 5% of patients at any grade; named events with a grade 3 or higher signal are preferred[^2]. LITESPARK-022 evaluates belzutifan added to pembrolizumab, not either regimen against surveillance[^5].",
+      "source_ids": [
+        "local-2",
+        "local-5"
+      ],
+      "citation_numbers": [
+        2,
+        5
+      ],
+      "location": "Clinical section; exact supporting source sections in source records",
+      "verification": "source-verified",
+      "limitations": []
+    },
+    {
+      "id": "handbook-20261021-52",
+      "text": "| Pembrolizumab versus placebo, [KEYNOTE-564](https://pubmed.ncbi.nlm.nih.gov/36055304/) | At 30.1 months, grade ≥3 AEs of any cause: 32% versus 18%; immune-mediated AEs: 36% versus 7%; discontinuation due to AEs: 21% versus 2%[^2]. | Hypothyroidism: 21% versus 4%; hyperthyroidism: 13% versus 0%[^2]. Grade-specific rates for these thyroid events were not reported in the available trial text[^2]. | Check thyroid function and review new fatigue, weight or temperature intolerance, and palpitations[^2][^18]. Immune toxicity can require a treatment hold, systemic corticosteroids, or hormone replacement; endocrine effects can persist[^2][^18]. |",
+      "source_ids": [
+        "local-2",
+        "local-18"
+      ],
+      "citation_numbers": [
+        2,
+        18
+      ],
+      "location": "Clinical section; exact supporting source sections in source records",
+      "verification": "source-verified",
+      "limitations": []
+    },
+    {
+      "id": "handbook-20261021-53",
+      "text": "| Pembrolizumab plus belzutifan versus pembrolizumab plus placebo, [LITESPARK-022](https://pubmed.ncbi.nlm.nih.gov/42384869/) | Grade ≥3 treatment-emergent AEs: 52.1% versus 30.2%; discontinuation of all study treatment: 11.9% versus 9.0%; immune-mediated AEs or infusion reactions: 35.4% versus 38.7%[^5]. | [US label](https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/215383s015lbl.pdf): decreased hemoglobin, 95% with grade 3–4 11% (versus 26% and 0.7%); increased ALT, 57% with grade 3–4 13% (versus 33% and 3.2%); hypoxia, 7% with grade ≥3 5%[^19]. | Monitor CBC, ALT, and oxygen saturation[^19]. Promptly report new fatigue, lightheadedness, or dyspnea; marked breathing difficulty needs urgent assessment[^19]. |",
+      "source_ids": [
+        "local-5",
+        "local-19"
+      ],
+      "citation_numbers": [
+        5,
+        19
+      ],
+      "location": "Clinical section; exact supporting source sections in source records",
+      "verification": "source-verified",
+      "limitations": []
+    },
+    {
+      "id": "handbook-20261021-59",
+      "text": "| Pembrolizumab | KEYNOTE-564: immune-mediated AEs 36% vs 7%; hypothyroidism 21% vs 4% and hyperthyroidism 13% vs 0%[^2]. | Check thyroid function and review fatigue, weight or temperature intolerance, palpitations, and other bowel, lung, liver, skin, or endocrine symptoms; persistent diarrhea, dyspnea, jaundice, or marked fatigue requires prompt contact[^2][^18]. |",
+      "source_ids": [
+        "local-2",
+        "local-18"
+      ],
+      "citation_numbers": [
+        2,
+        18
+      ],
+      "location": "Clinical section; exact supporting source sections in source records",
+      "verification": "source-verified",
+      "limitations": []
+    },
+    {
+      "id": "handbook-20261021-60",
+      "text": "| Pembrolizumab plus belzutifan | LITESPARK-022 label versus pembrolizumab plus placebo: decreased hemoglobin 95% vs 26%, grade 3–4 11% vs 0.7%; increased ALT 57% vs 33%, grade 3–4 13% vs 3.2%; hypoxia 7% (grade ≥3 5%) in the combination arm—comparator hypoxia rate not reported in the retained label row[^19]. | Monitor CBC, ALT, and oxygen saturation; new fatigue, lightheadedness, or dyspnea needs prompt contact and marked breathing difficulty needs urgent assessment[^19]. |",
+      "source_ids": [
+        "local-19"
+      ],
+      "citation_numbers": [
+        19
+      ],
+      "location": "Clinical section; exact supporting source sections in source records",
+      "verification": "source-verified",
+      "limitations": []
+    },
+    {
+      "id": "handbook-20261021-70",
+      "text": "- For pembrolizumab, ask patients to contact the oncology team for new thyroid symptoms, including unexplained fatigue, weight or temperature intolerance, or palpitations[^2][^18]. Immune toxicity can begin during or after treatment and may require a hold, corticosteroids, or hormone replacement; endocrine effects can be lasting[^2][^18].",
+      "source_ids": [
+        "local-2",
+        "local-18"
+      ],
+      "citation_numbers": [
+        2,
+        18
+      ],
+      "location": "Clinical section; exact supporting source sections in source records",
+      "verification": "source-verified",
+      "limitations": []
+    },
+    {
+      "id": "handbook-20261021-71",
+      "text": "- For pembrolizumab plus belzutifan, monitor CBC, ALT, and oxygen saturation[^19]. Ask patients to contact the oncology team for new fatigue, lightheadedness, or shortness of breath; marked breathing difficulty needs urgent assessment[^19].",
+      "source_ids": [
+        "local-19"
+      ],
+      "citation_numbers": [
+        19
+      ],
+      "location": "Clinical section; exact supporting source sections in source records",
+      "verification": "source-verified",
+      "limitations": []
+    },
+    {
+      "id": "handbook-20261021-72",
+      "text": "- For belzutifan, review the label-specific embryo-fetal warning and pregnancy-prevention counseling[^19]. This clinically critical warning is retained despite not being a numeric trial-toxicity row[^19].",
+      "source_ids": [
+        "local-19"
+      ],
+      "citation_numbers": [
+        19
+      ],
+      "location": "Clinical section; exact supporting source sections in source records",
+      "verification": "source-verified",
+      "limitations": []
+    },
+    {
+      "id": "handbook-20261021-77",
+      "text": "The label describes intermediate-high risk as pT2 grade 4 or pT3 any grade, N0 M0; high risk as pT4 N0 M0 or any pT N+ M0. Its M1 NED cohort permitted complete metastasectomy within two years of nephrectomy, whereas KEYNOTE-564 used its own narrower timing. Patients had no prior systemic therapy for advanced RCC. Do not use the KEYNOTE-564 table as a complete substitute for combination-trial eligibility.[^27]",
+      "source_ids": [
+        "handbook-bel-27"
+      ],
+      "citation_numbers": [
+        27
+      ],
+      "location": "Clinical section; exact supporting source sections in source records",
+      "verification": "source-verified",
+      "limitations": []
+    },
+    {
+      "id": "reviewer-fix-1-0-0",
+      "text": "| Brain / skeletal assessment | Investigate focal neurologic or bone symptoms; routine brain/bone imaging is not part of asymptomatic M0 restaging. Suspected recurrence enters metastatic staging. [^22] |",
+      "source_ids": [
+        "handbook-rcc-22"
+      ],
+      "location": "EAU RCC2026 §5.2.4 metastatic investigations; symptom-directed brain/bone studies for M0; adjuvant/staging sections as retained.",
+      "chapter_location": "evidence.md",
+      "verification": "reviewed-source-supported",
+      "limitations": [
+        "Independent review revision; source-specific access boundaries retained."
+      ]
+    },
+    {
+      "id": "reviewer-fix-1-0-1",
+      "text": "| Pembrolizumab | Liver enzymes, creatinine and thyroid function at baseline and periodically; symptom review throughout treatment and after stopping. [^23] | No dose reduction for the ICI. Withhold for grade 2 pneumonitis; permanently stop for grade 3–4 pneumonitis. Other organ events use their own label thresholds; severe/recurrent immune events can require permanent cessation and corticosteroids. Report new dyspnea, persistent diarrhea, jaundice, severe rash or marked fatigue promptly; endocrine replacement may be lifelong. [^23] |",
+      "source_ids": [
+        "handbook-pembro-23",
+        "handbook-pembro-23"
+      ],
+      "location": "KEYTRUDA US label §5.1 immune-mediated adverse reactions and §2 dose-modification table, pneumonitis; baseline/periodic liver, renal and thyroid testing.; KEYTRUDA US label §5.1 immune-mediated adverse reactions and §2 dose-modification table, pneumonitis; baseline/periodic liver, renal and thyroid testing.",
+      "chapter_location": "evidence.md",
+      "verification": "reviewed-source-supported",
+      "limitations": [
+        "Independent review revision; source-specific access boundaries retained."
+      ]
+    },
+    {
+      "id": "reviewer-fix-1-0-2",
+      "text": "| Adjuvant pembrolizumab (± belzutifan US label) | Label: liver enzymes, creatinine and thyroid tests at baseline and periodically; belzutifan CBC and oxygen saturation before and periodically during treatment. Set the visit/lab schedule by regimen and clinical findings; q3/q6-week infusion timing does not prescribe every laboratory interval.[^23][^27] | Pembrolizumab cap 12 months; belzutifan cap 54 weeks. Use organ-specific holds: grade 2 pneumonitis requires a hold; grade 3–4 requires permanent ICI discontinuation. Adjuvant belzutifan Hb <9 g/dL or transfusion indication requires a hold until Hb ≥9 g/dL.[^23][^27] | Recurrence prompts metastatic reassessment with prior PD-1/belzutifan exposure documented.[^22] |",
+      "source_ids": [
+        "handbook-pembro-23",
+        "handbook-bel-27",
+        "handbook-pembro-23",
+        "handbook-bel-27",
+        "handbook-rcc-22"
+      ],
+      "location": "KEYTRUDA US label §5.1 immune-mediated adverse reactions and §2 dose-modification table, pneumonitis; baseline/periodic liver, renal and thyroid testing.; WELIREG September2026 label Table2 adjuvant anemia/hypoxia and §§5.1–5.2; Hb <9 g/dL adjuvant hold.; KEYTRUDA US label §5.1 immune-mediated adverse reactions and §2 dose-modification table, pneumonitis; baseline/periodic liver, renal and thyroid testing.; WELIREG September2026 label Table2 adjuvant anemia/hypoxia and §§5.1–5.2; Hb <9 g/dL adjuvant hold.; EAU RCC2026 §5.2.4 metastatic investigations; symptom-directed brain/bone studies for M0; adjuvant/staging sections as retained.",
+      "chapter_location": "evidence.md",
+      "verification": "reviewed-source-supported",
+      "limitations": [
+        "Independent review revision; source-specific access boundaries retained."
+      ]
+    },
+    {
+      "id": "reviewer-fix-1-1-0",
+      "text": "- Practical prescribing/counseling: Pembrolizumab ± belzutifan ***, planned component durations ***, baseline liver/renal/thyroid tests ***, and CBC/oxygenation if belzutifan ***; monitoring dates ***. Report dyspnea, persistent diarrhea, jaundice or marked fatigue promptly; immune effects can persist. [^23][^27]",
+      "source_ids": [
+        "handbook-pembro-23",
+        "handbook-bel-27"
+      ],
+      "location": "KEYTRUDA US label §5.1 immune-mediated adverse reactions and §2 dose-modification table, pneumonitis; baseline/periodic liver, renal and thyroid testing.; WELIREG September2026 label Table2 adjuvant anemia/hypoxia and §§5.1–5.2; Hb <9 g/dL adjuvant hold.",
+      "chapter_location": "dotphrase.md",
+      "verification": "reviewed-source-supported",
+      "limitations": [
+        "Independent review revision; source-specific access boundaries retained."
+      ]
+    },
+    {
+      "id": "reviewer-fix-2-0-0",
+      "text": "| Tumor molecular profiling / expression signatures | Histology-directed testing can clarify a molecularly defined tumor and support trial matching. [^22] | EAU does not recommend routine molecular-marker testing for RCC prognosis; an exploratory signature does not replace recurrence-risk and treatment-eligibility assessment. [^22] |",
+      "source_ids": [
+        "handbook-rcc-22",
+        "handbook-rcc-22"
+      ],
+      "location": "EAU RCC2026 §5.2.4 metastatic investigations; symptom-directed brain/bone studies for M0; adjuvant/staging sections as retained.; EAU RCC2026 §5.2.4 metastatic investigations; symptom-directed brain/bone studies for M0; adjuvant/staging sections as retained.",
+      "chapter_location": "evidence.md",
+      "verification": "reviewed-source-supported",
+      "limitations": [
+        "Independent review revision; source-specific access boundaries retained."
+      ]
+    },
+    {
+      "id": "reviewer-fix-2-0-1",
+      "text": "| Belzutifan | CBC and oxygen saturation before and periodically during treatment. [^27] | Advanced-disease Hb <8 g/dL or transfusion indication: hold until Hb ≥8; adjuvant Hb <9 g/dL or transfusion indication: hold until Hb ≥9 g/dL. Resting O2 saturation <88% or urgent intervention: hold; life-threatening/recurrent symptomatic hypoxia: stop. Dose reductions 120→80→40 mg daily. Discuss anemia/hypoxia, embryo-fetal harm, reduced hormonal-contraceptive effectiveness and interactions with UGT2B17/CYP2C19 inhibitors. [^27] |",
+      "source_ids": [
+        "handbook-bel-27",
+        "handbook-bel-27"
+      ],
+      "location": "WELIREG September2026 label Table2 adjuvant anemia/hypoxia and §§5.1–5.2; Hb <9 g/dL adjuvant hold.; WELIREG September2026 label Table2 adjuvant anemia/hypoxia and §§5.1–5.2; Hb <9 g/dL adjuvant hold.",
+      "chapter_location": "evidence.md",
+      "verification": "reviewed-source-supported",
+      "limitations": [
+        "Independent review revision; source-specific access boundaries retained."
+      ]
+    },
+    {
+      "id": "reviewer-fix-2-0-2",
+      "text": "| [ASSURE](https://pubmed.ncbi.nlm.nih.gov/26969090/), NCT00326898 | 1,943 completely resected nonmetastatic RCC, including clear-cell and non-clear-cell; high-grade pT1b or greater[^7] | Sunitinib (4 weeks on/2 off) or continuous sorafenib for 54 weeks, with protocol toxicity holds/reductions[^7] | Matching placebo for 54 weeks on the corresponding drug schedule[^7] | DFS for each active arm vs placebo[^7] | 5-year DFS: sunitinib 54.3%, sorafenib 54.0%, placebo 56.4%; HR 1.02 and 0.97, respectively[^7]. | Includes non-clear-cell RCC and a lower-risk high-grade pT1b threshold; broader population than KEYNOTE-564[^7]. |",
+      "source_ids": [
+        "local-7",
+        "local-7",
+        "local-7",
+        "local-7",
+        "local-7",
+        "local-7"
+      ],
+      "location": "PMC4878938 Methods: Procedures; PMC4878938 Methods: Procedures; PMC4878938 Methods: Procedures; PMC4878938 Methods: Procedures; PMC4878938 Methods: Procedures; PMC4878938 Methods: Procedures",
+      "chapter_location": "evidence.md",
+      "verification": "reviewed-source-supported",
+      "limitations": [
+        "Independent review revision; source-specific access boundaries retained."
+      ]
+    },
+    {
+      "id": "keynote564-esmo2026-final",
+      "text": "7-year DFS 57.2% vs 44.6%, HR 0.68 (0.56–0.82); 7-year OS 82.3% vs 76.6%, HR 0.70 (0.53–0.92)",
+      "source_ids": [
+        "local-29"
+      ],
+      "location": "ESMO abstract Methods, Results and table where present",
+      "verification": "verified",
+      "limitations": [
+        "ESMO abstract full text retrieved; concurrent journal abstract where available, full journal text not retrieved."
+      ]
+    }
+  ],
+  "readouts": [
+    {
+      "id": "litespark022-fda",
+      "trial": "LITESPARK-022",
+      "population": "Resected higher-risk ccRCC / M1 NED",
+      "design": "Randomized phase III",
+      "n": 1841,
+      "intervention": "Belzutifan + pembrolizumab",
+      "comparator": "Placebo + pembrolizumab",
+      "analysis": "Prespecified interim FDA approval",
+      "endpoint": "DFS",
+      "result": "HR 0.72 (95% CI 0.59–0.87), P = 0.0003; 186 vs 246 events; median not reached in both arms; OS immature",
+      "source_ids": [
+        "local-21"
+      ],
+      "location": "FDA Efficacy and Safety"
+    },
+    {
+      "id": "keynote564-esmo2026-final",
+      "trial": "KEYNOTE-564",
+      "population": "Resected increased-risk ccRCC",
+      "design": "Randomized phase III",
+      "n": 994,
+      "intervention": "Pembrolizumab",
+      "comparator": "Placebo",
+      "analysis": "Final protocol-prespecified ESMO 2026, cutoff 2026-02-04, median follow-up 85.9 months",
+      "endpoint": "DFS; secondary OS",
+      "result": "7-year DFS 57.2% vs 44.6%, HR 0.68 (0.56–0.82); 7-year OS 82.3% vs 76.6%, HR 0.70 (0.53–0.92)",
+      "source_ids": [
+        "local-29"
+      ],
+      "location": "ESMO abstract Methods, Results and table where present",
+      "planned_intervention_duration": "200 mg IV Q3W for ≤17 cycles (~1 year), earlier recurrence/toxicity stop",
+      "planned_comparator_duration": "Matching placebo every 3 weeks for ≤17 cycles (~1 year), earlier recurrence/toxicity stop",
+      "duration_of_response": "Not applicable to adjuvant recurrence-prevention setting",
+      "duration_reviewed_at": "2026-10-27"
+    }
+  ],
+  "regimens": [
+    {
+      "id": "belzutifan-pembro-adjuvant",
+      "name": "Belzutifan + pembrolizumab (adjuvant)",
+      "population": "Resected clear-cell-component RCC at qualifying recurrence risk",
+      "dose": "Belzutifan 120 mg orally daily + pembrolizumab 200 mg IV every 3 weeks or 400 mg IV every 6 weeks",
+      "schedule": "Daily belzutifan; intermittent pembrolizumab",
+      "duration": "Belzutifan ≤ 54 weeks; pembrolizumab ≤ 12 months; earlier stop for recurrence/toxicity",
+      "monitoring": "CBC, oxygenation, liver/thyroid tests, immune symptoms",
+      "holds": "Adjuvant Hb < 9 g/dL or transfusion indication — hold until Hb ≥ 9; hypoxia: severity-specific hold/reduction/discontinuation",
+      "source_ids": [
+        "local-20",
+        "local-21"
+      ],
+      "location": "Label §§ 2.1–2.2, 5.1–5.2"
+    },
+    {
+      "id": "handbook-prescribing-5",
+      "name": "Pembrolizumab",
+      "population": "adjuvant-ccrcc",
+      "dose": "Intermediate-high/high-risk RCC following nephrectomy, or nephrectomy and resection of metastatic lesions: 200 mg IV every 3 weeks or 400 mg IV every 6 weeks for up to 12 months, until recurrence or unacceptable toxicity. [^23]",
+      "schedule": "Intermediate-high/high-risk RCC following nephrectomy, or nephrectomy and resection of metastatic lesions: 200 mg IV every 3 weeks or 400 mg IV every 6 weeks for up to 12 months, until recurrence or unacceptable toxicity. [^23]",
+      "duration": "Intermediate-high/high-risk RCC following nephrectomy, or nephrectomy and resection of metastatic lesions: 200 mg IV every 3 weeks or 400 mg IV every 6 weeks for up to 12 months, until recurrence or unacceptable toxicity. [^23]",
+      "monitoring": "Clinical evidence here is clear-cell KEYNOTE-564; preserve the exact eligibility table above. No routine ICI dose reduction. [^23]",
+      "holds": "Component-specific actions in Counseling, toxicity, and monitoring; follow cited full protocol/label.",
+      "source_ids": [
+        "handbook-pembro-23"
+      ],
+      "location": "Approved drugs and regimens",
+      "verified_at": "2026-10-21"
+    },
+    {
+      "id": "handbook-prescribing-6",
+      "name": "Pembrolizumab/belzutifan",
+      "population": "adjuvant-ccrcc",
+      "dose": "Adults with clear-cell component and intermediate-high/high recurrence risk after qualifying surgery: pembrolizumab as above for up to 12 months plus belzutifan 120 mg orally daily for up to 54 weeks; stop earlier for recurrence/unacceptable toxicity. [^23][^27]",
+      "schedule": "Adults with clear-cell component and intermediate-high/high recurrence risk after qualifying surgery: pembrolizumab as above for up to 12 months plus belzutifan 120 mg orally daily for up to 54 weeks; stop earlier for recurrence/unacceptable toxicity. [^23][^27]",
+      "duration": "Adults with clear-cell component and intermediate-high/high recurrence risk after qualifying surgery: pembrolizumab as above for up to 12 months plus belzutifan 120 mg orally daily for up to 54 weeks; stop earlier for recurrence/unacceptable toxicity. [^23][^27]",
+      "monitoring": "Adjuvant belzutifan anemia hold threshold is Hb <9 g/dL, not the metastatic <8 g/dL threshold. OS for the combination remains immature as described below. [^27]",
+      "holds": "Component-specific actions in Counseling, toxicity, and monitoring; follow cited full protocol/label.",
+      "source_ids": [
+        "handbook-pembro-23",
+        "handbook-bel-27"
+      ],
+      "location": "Approved drugs and regimens",
+      "verified_at": "2026-10-21"
+    }
+  ],
+  "limitations": [
+    "Legacy clinical content outside this update has not been source-verified by this audit.",
+    "FDA text retrieved through browser; raw requests returned 404. The current manufacturer US label independently confirms these indications, doses and study results."
+  ],
+  "scoped_updates": [
+    {
+      "date": "2026-10-21",
+      "scope": "Landmark planned intervention/comparator duration, DOR applicability/results, and disease-state definition",
+      "note": "Completed trial-arm planned duration and comparator schedules; labeled DOR inapplicable to recurrence prevention and retained DFS/RFS/OS.",
+      "retrieval_log": "duration-ledger.json (chapter-local); supporting retrieval artifacts in Clinical/work/gu-durations-other-20261021",
+      "claims": [
+        {
+          "id": "duration-20261021-001",
+          "text": "Approximate source-recreated full Kaplan–Meier traces digitized from the published KEYNOTE-564 DFS and OS figures at the September 15, 2023 data cutoff; no journal artwork or individual-patient data are reproduced[^3]. Exact published 12-, 24-, 36-, and 48-month estimates are labeled[^3]. Intermediate curve positions are approximate visual digitization and must not be read as reported landmark estimates[^3].",
+          "source_ids": [
+            "local-3",
+            "local-3",
+            "local-3"
+          ],
+          "chapter_section": "Landmark evidence",
+          "verification": "verified",
+          "location": "[3] Existing source location; unchanged statement retained",
+          "limitations": [
+            "Scoped verification: new duration/DOR wording only; unchanged row outcomes retain prior review."
+          ]
+        },
+        {
+          "id": "duration-20261021-002",
+          "text": "DOR is not applicable to these postoperative/perioperative recurrence-prevention comparisons: participants do not enter a measurable-disease response-duration analysis. Use DFS/RFS and OS, retaining the distinct trial populations and endpoints below.[^1][^5][^6][^7][^8][^9][^10][^11][^12][^13]",
+          "source_ids": [
+            "local-1",
+            "local-5",
+            "local-6",
+            "local-7",
+            "local-8",
+            "local-9",
+            "local-10",
+            "local-11",
+            "local-12",
+            "local-13"
+          ],
+          "chapter_section": "Landmark evidence",
+          "verification": "verified",
+          "location": "[1] PubMed Methods; [5] PubMed Methods; WELIREG §6.1/§14.2 LITESPARK-022; [6] NEJM Methods: Treatment; [7] PMC4878938 Methods: Procedures; [8] PubMed Methods; [9] PMC6311952 Methods: Study design; [10] PubMed Methods; [11] PMC10259621 Methods: Procedures; [12] PMC11323681 Methods: Procedures; [13] PMC11709003 Methods: Study design/treatment",
+          "limitations": [
+            "Scoped verification: new duration/DOR wording only; unchanged row outcomes retain prior review."
+          ]
+        },
+        {
+          "id": "duration-20261021-003",
+          "text": "Trial results are not head-to-head efficacy comparisons: eligibility, recurrence risk, M1 NED inclusion, treatment exposure, endpoint assessor, and comparator differ[^14]. Hazard ratios and published landmark rates are reported where available.",
+          "source_ids": [
+            "local-14"
+          ],
+          "chapter_section": "Landmark evidence",
+          "verification": "verified",
+          "location": "[14] Existing source location; unchanged statement retained",
+          "limitations": [
+            "Scoped verification: new duration/DOR wording only; unchanged row outcomes retain prior review."
+          ]
+        },
+        {
+          "id": "duration-20261021-004",
+          "text": "| [KEYNOTE-564](https://pubmed.ncbi.nlm.nih.gov/42648402/), NCT03142334 | 994 ccRCC with intermediate-high/high risk or qualifying M1 NED after nephrectomy ± metastasectomy[^1][^4] | Pembrolizumab 200 mg IV every 3 weeks for ≤17 cycles (approximately 1 year), stopping earlier for recurrence or unacceptable toxicity[^1] | Matching placebo every 3 weeks for ≤17 cycles, with the same early stopping rules[^1] | Investigator-assessed DFS[^1] | 5-year DFS 60.9% vs 52.2% (HR 0.71)[^4]. 5-year OS 87.7% vs 82.3% (HR 0.66)[^4]. | ccRCC only; includes qualifying M1 NED but not lower-risk disease[^1]. Direct evidence base for adjuvant pembrolizumab[^1][^4]. |",
+          "source_ids": [
+            "local-1",
+            "local-4",
+            "local-1",
+            "local-1",
+            "local-1",
+            "local-4",
+            "local-4",
+            "local-1",
+            "local-1",
+            "local-4"
+          ],
+          "chapter_section": "Landmark evidence",
+          "verification": "verified",
+          "location": "[1] PubMed Methods; [4] Existing source location; unchanged statement retained",
+          "limitations": [
+            "Scoped verification: new duration/DOR wording only; unchanged row outcomes retain prior review."
+          ]
+        },
+        {
+          "id": "duration-20261021-005",
+          "text": "| [LITESPARK-022](https://pubmed.ncbi.nlm.nih.gov/42384869/), NCT05239728 | 1,841 ccRCC at increased recurrence risk after nephrectomy[^5] | Pembrolizumab 400 mg IV every 6 weeks for ≤9 doses + belzutifan 120 mg orally daily for ≤54 weeks; stop earlier for recurrence or unacceptable toxicity[^5][^20] | Pembrolizumab 400 mg IV every 6 weeks for ≤9 doses + daily oral placebo for ≤54 weeks; same early stopping rules[^5][^20] | Investigator-assessed DFS[^5] | 24-month DFS 80.7% vs 73.7% (HR 0.72)[^5]. OS HR 0.78 (P=.24) at 29% of planned events; immature[^5]. | Add-on trial against pembrolizumab, not pembrolizumab vs surveillance; does not test pembrolizumab monotherapy’s effect versus placebo[^5]. |",
+          "source_ids": [
+            "local-5",
+            "local-5",
+            "local-20",
+            "local-5",
+            "local-20",
+            "local-5",
+            "local-5",
+            "local-5",
+            "local-5"
+          ],
+          "chapter_section": "Landmark evidence",
+          "verification": "verified",
+          "location": "[5] PubMed Methods; WELIREG §6.1/§14.2 LITESPARK-022; [20] WELIREG §2.1 Table1;§6.1/§14.2 LITESPARK-022",
+          "limitations": [
+            "Scoped verification: new duration/DOR wording only; unchanged row outcomes retain prior review."
+          ]
+        },
+        {
+          "id": "duration-20261021-006",
+          "text": "| [S-TRAC](https://pubmed.ncbi.nlm.nih.gov/27718781/), NCT00375674 | 615 locoregional, high-risk ccRCC after nephrectomy[^6] | Sunitinib 50 mg orally daily, 4 weeks on/2 weeks off, for 1 year; earlier stop for recurrence, second cancer, unacceptable toxicity or withdrawal[^6] | Placebo on the same 4-weeks-on/2-weeks-off schedule for 1 year; earlier stop for recurrence, second cancer, unacceptable toxicity or withdrawal[^6] | Blinded independent central review DFS[^6] | Median DFS 6.8 vs 5.6 years (HR 0.76; P=.03); OS immature[^6]. | Clear-cell, high-risk population; different recurrence-risk definition and VEGFR-TKI mechanism from the ICI trials[^6]. |",
+          "source_ids": [
+            "local-6",
+            "local-6",
+            "local-6",
+            "local-6",
+            "local-6",
+            "local-6"
+          ],
+          "chapter_section": "Landmark evidence",
+          "verification": "verified",
+          "location": "[6] NEJM Methods: Treatment",
+          "limitations": [
+            "Scoped verification: new duration/DOR wording only; unchanged row outcomes retain prior review."
+          ]
+        },
+        {
+          "id": "duration-20261021-007",
+          "text": "| [ASSURE](https://pubmed.ncbi.nlm.nih.gov/26969090/), NCT00326898 | 1,943 completely resected nonmetastatic RCC, including clear-cell and non-clear-cell; high-grade pT1b or greater[^7] | Sunitinib (4 weeks on/2 off) or continuous sorafenib for 54 weeks, with protocol toxicity holds/reductions[^7] | Matching placebo for 54 weeks on the corresponding drug schedule[^7] | DFS for each active arm vs placebo[^7] | 5-year DFS: sunitinib 54.3%, sorafenib 54.0%, placebo 56.4%; HR 1.02 and 0.97, respectively[^7]. | Only trial here including non-clear-cell RCC and a lower-risk high-grade pT1b threshold; broader population than KEYNOTE-564[^7]. |",
+          "source_ids": [
+            "local-7",
+            "local-7",
+            "local-7",
+            "local-7",
+            "local-7",
+            "local-7"
+          ],
+          "chapter_section": "Landmark evidence",
+          "verification": "verified",
+          "location": "[7] PMC4878938 Methods: Procedures",
+          "limitations": [
+            "Scoped verification: new duration/DOR wording only; unchanged row outcomes retain prior review."
+          ]
+        },
+        {
+          "id": "duration-20261021-008",
+          "text": "| [PROTECT](https://pubmed.ncbi.nlm.nih.gov/28902533/), NCT01235962 | 1,538 resected pT2 high-grade or ≥pT3/N1 ccRCC[^8] | Pazopanib daily for 1 year; starting dose reduced from 800 to 600 mg[^8] | Placebo daily for 1 year[^8] | DFS in the protocol-amended 600-mg intention-to-treat population[^8] | Primary DFS HR 0.86 (95% CI 0.70–1.06; P=.165); final OS HR 1.00[^8]. | ccRCC only and M0; primary dose/population changed after safety attrition, so the secondary 800-mg DFS signal is not comparable with the primary result[^8]. |",
+          "source_ids": [
+            "local-8",
+            "local-8",
+            "local-8",
+            "local-8",
+            "local-8",
+            "local-8"
+          ],
+          "chapter_section": "Landmark evidence",
+          "verification": "verified",
+          "location": "[8] PubMed Methods",
+          "limitations": [
+            "Scoped verification: new duration/DOR wording only; unchanged row outcomes retain prior review."
+          ]
+        },
+        {
+          "id": "duration-20261021-009",
+          "text": "| [ATLAS](https://pubmed.ncbi.nlm.nih.gov/30346481/), NCT01599754 | 724 RCC with >50% clear-cell component, ≥pT2 and/or N+, no macroscopic residual/metastatic disease[^9] | Axitinib 5 mg orally twice daily for 1–3 years unless recurrence, second primary cancer, significant toxicity or withdrawal[^9] | Placebo twice daily for 1–3 years with the same stopping rules[^9] | Independent review committee DFS[^9] | Stopped for futility; DFS HR 0.87 (95% CI 0.66–1.15; P=.32)[^9]. Highest-risk subgroup IRC analysis HR 0.74 (P=.0704)[^9]. | Entry included ≥pT2 disease, potentially lower risk than S-TRAC; highest-risk finding is subgroup evidence, not a positive primary endpoint[^9]. |",
+          "source_ids": [
+            "local-9",
+            "local-9",
+            "local-9",
+            "local-9",
+            "local-9",
+            "local-9",
+            "local-9"
+          ],
+          "chapter_section": "Landmark evidence",
+          "verification": "verified",
+          "location": "[9] PMC6311952 Methods: Study design",
+          "limitations": [
+            "Scoped verification: new duration/DOR wording only; unchanged row outcomes retain prior review."
+          ]
+        },
+        {
+          "id": "duration-20261021-010",
+          "text": "| [IMmotion010](https://pubmed.ncbi.nlm.nih.gov/36099926/), NCT03024996 | 778 RCC with clear-cell or sarcomatoid component and increased recurrence risk, including an M1 NED stratum[^10] | Atezolizumab 1,200 mg IV every 3 weeks for 16 cycles (approximately 1 year)[^10] | Placebo IV every 3 weeks for 16 cycles (approximately 1 year)[^10] | Investigator-assessed DFS[^10] | Median DFS 57.2 vs 49.5 months (HR 0.93; P=.50)[^10]. | Histology criterion and risk definitions differ from KEYNOTE-564; negative PD-L1 inhibitor trial does not establish a class effect[^10]. |",
+          "source_ids": [
+            "local-10",
+            "local-10",
+            "local-10",
+            "local-10",
+            "local-10",
+            "local-10"
+          ],
+          "chapter_section": "Landmark evidence",
+          "verification": "verified",
+          "location": "[10] PubMed Methods",
+          "limitations": [
+            "Scoped verification: new duration/DOR wording only; unchanged row outcomes retain prior review."
+          ]
+        },
+        {
+          "id": "duration-20261021-011",
+          "text": "| [CheckMate 914 Part A](https://pubmed.ncbi.nlm.nih.gov/36774933/), NCT03138512 | 816 localized, predominantly ccRCC, M0, after partial/radical nephrectomy 4–12 weeks earlier[^11] | Nivolumab 240 mg IV every 2 weeks ×12 + ipilimumab 1 mg/kg IV every 6 weeks ×4; planned 24-week course, extendable to week 36 for delays; earlier stop for recurrence/toxicity/withdrawal[^11] | Matching placebo infusions on the same 24-week schedule, with delay allowance to week 36 and the same stopping rules[^11] | Blinded independent central review DFS[^11] | 24-month DFS 76% vs 74% (HR 0.92; P=.53)[^11]. Grade 3–5 AEs 38% vs 10%[^11]. | M0 only; excluded active autoimmune disease or substantial immunosuppression, used a shorter course, and did not include M1 NED[^11]. |",
+          "source_ids": [
+            "local-11",
+            "local-11",
+            "local-11",
+            "local-11",
+            "local-11",
+            "local-11",
+            "local-11"
+          ],
+          "chapter_section": "Landmark evidence",
+          "verification": "verified",
+          "location": "[11] PMC10259621 Methods: Procedures",
+          "limitations": [
+            "Scoped verification: new duration/DOR wording only; unchanged row outcomes retain prior review."
+          ]
+        },
+        {
+          "id": "duration-20261021-012",
+          "text": "| [CheckMate 914 Part B](https://pubmed.ncbi.nlm.nih.gov/39303200/), NCT03138512 | Separate 825-participant cohort with the same localized, predominantly ccRCC M0 eligibility[^13] | Nivolumab 240 mg IV every 2 weeks for ≤12 doses (24-week course; delay allowance to week 36); earlier stop for recurrence/toxicity/withdrawal[^13] | Placebo on the same 24-week schedule, extendable to week 36 for delays, with the same early stopping rules[^13] | Blinded independent central review DFS[^13] | 18-month DFS 78.4% vs 75.4% (HR 0.87; P=.40)[^13]. OS immature[^13]. | Same M0-only and immunosuppression/autoimmunity boundaries as Part A; different regimen duration and no M1 NED[^13]. |",
+          "source_ids": [
+            "local-13",
+            "local-13",
+            "local-13",
+            "local-13",
+            "local-13",
+            "local-13",
+            "local-13"
+          ],
+          "chapter_section": "Landmark evidence",
+          "verification": "verified",
+          "location": "[13] PMC11709003 Methods: Study design/treatment",
+          "limitations": [
+            "Scoped verification: new duration/DOR wording only; unchanged row outcomes retain prior review."
+          ]
+        },
+        {
+          "id": "duration-20261021-013",
+          "text": "| [PROSPER ECOG-ACRIN EA8143](https://pubmed.ncbi.nlm.nih.gov/38942046/), NCT03055013 | 819 previously untreated clinical T2+ or any-N+ RCC, clear-cell or non-clear-cell; selected oligometastatic NED eligible[^12] | One preoperative nivolumab 480 mg dose 1–4 weeks before surgery → surgery → up to nine 480-mg doses every 4 weeks (9 months adjuvant), starting 4–10 weeks after surgery; protocol toxicity omissions/cessation[^12] | Surgery followed by observation; no adjuvant drug course[^12] | Investigator-reviewed RFS[^12] | Stopped for futility; RFS HR 0.94 (95% CI 0.74–1.21; one-sided P=.32)[^12]. | Perioperative, open-label strategy with an observation comparator; includes non-clear-cell and selected oligometastatic disease, so it is not an adjuvant-only placebo comparison[^12]. |",
+          "source_ids": [
+            "local-12",
+            "local-12",
+            "local-12",
+            "local-12",
+            "local-12",
+            "local-12"
+          ],
+          "chapter_section": "Landmark evidence",
+          "verification": "verified",
+          "location": "[12] PMC11323681 Methods: Procedures",
+          "limitations": [
+            "Scoped verification: new duration/DOR wording only; unchanged row outcomes retain prior review."
+          ]
+        }
+      ],
+      "limitations": [
+        "Durations are planned protocol courses; approximate weeks include cycle recovery and are not observed time on treatment.",
+        "Absent DOR values are labeled by the actual retrieved source boundary; unreached estimates are distinguished from unavailable results.",
+        "Unchanged sections were not recertified."
+      ],
+      "source_locations": {
+        "1": {
+          "location": "PubMed Methods",
+          "access": "abstract-only"
+        },
+        "5": {
+          "location": "PubMed Methods; WELIREG §6.1/§14.2 LITESPARK-022",
+          "access": "abstract + label"
+        },
+        "6": {
+          "location": "NEJM Methods: Treatment",
+          "access": "indexed primary full text"
+        },
+        "7": {
+          "location": "PMC4878938 Methods: Procedures",
+          "access": "full-text BioC"
+        },
+        "8": {
+          "location": "PubMed Methods",
+          "access": "abstract-only after PMC routes returned abstract"
+        },
+        "9": {
+          "location": "PMC6311952 Methods: Study design",
+          "access": "full-text BioC"
+        },
+        "10": {
+          "location": "PubMed Methods",
+          "access": "abstract-only"
+        },
+        "11": {
+          "location": "PMC10259621 Methods: Procedures",
+          "access": "full-text BioC"
+        },
+        "12": {
+          "location": "PMC11323681 Methods: Procedures",
+          "access": "full-text efetch"
+        },
+        "13": {
+          "location": "PMC11709003 Methods: Study design/treatment",
+          "access": "full-text efetch"
+        },
+        "20": {
+          "location": "WELIREG §2.1 Table1;§6.1/§14.2 LITESPARK-022",
+          "access": "full-text label"
+        }
+      }
+    }
+  ],
+  "prior_review_scopes": [
+    "Review scope: Landmark treatment/response duration and explicit disease-state definition; unchanged sections retain their prior review.",
+    "Review scope: October 19, 2026 rechecked US belzutifan/pembrolizumab approval, duration and anemia/hypoxia hold rules only. Other trial data and figures retain their prior review scope."
+  ],
+  "revision_history": [
+    {
+      "date": "2026-10-21",
+      "reason": "Independent specialist review removed metastatic-only workup and drugs, and clarified label monitoring and organ-specific holds.",
+      "changes": [
+        {
+          "file": "evidence.md",
+          "previous_lines": [
+            "| Brain / skeletal assessment | Offer brain CT/MRI when considering systemic treatment or cytoreductive nephrectomy in metastatic disease. Investigate focal bone or neurologic symptoms; routine bone scan/FDG-PET is not standard primary staging. [^22] |",
+            "| Pembrolizumab or nivolumab (± ipilimumab) | Liver enzymes, creatinine and thyroid function at baseline and periodically; symptom review throughout treatment and after stopping. [^23][^24] | No dose reduction for the ICI. Withhold for grade 2 pneumonitis; permanently stop for grade 3–4 pneumonitis. Other organ events use their own label thresholds; severe/recurrent immune events can require permanent cessation and corticosteroids. Report new dyspnea, persistent diarrhea, jaundice, severe rash or marked fatigue promptly; endocrine replacement may be lifelong. [^23][^24] |",
+            "| Adjuvant pembrolizumab (± belzutifan US label)[^18][^2] | CBC, CMP, TSH every 3 weeks (or q6wk if q6wk pembro); immune-symptom review each visit[^18][^2]. | Complete up to 17 cycles (pembro) or 1 year per label unless progression or toxicity; hold for grade ≥3 immune events[^1][^18]. Pembrolizumab is capped at 12 months and belzutifan at 54 weeks; stop earlier for recurrence/unacceptable toxicity. OS was immature in the approval analysis.[^20][^21] | Recurrence on or after adjuvant → mRCC page; prior adjuvant PD-1 exposure informs first-line metastatic choice[^14][^15]. |"
+          ],
+          "replacement_lines": [
+            "| Brain / skeletal assessment | Investigate focal neurologic or bone symptoms; routine brain/bone imaging is not part of asymptomatic M0 restaging. Suspected recurrence enters metastatic staging. [^22] |",
+            "| Pembrolizumab | Liver enzymes, creatinine and thyroid function at baseline and periodically; symptom review throughout treatment and after stopping. [^23] | No dose reduction for the ICI. Withhold for grade 2 pneumonitis; permanently stop for grade 3–4 pneumonitis. Other organ events use their own label thresholds; severe/recurrent immune events can require permanent cessation and corticosteroids. Report new dyspnea, persistent diarrhea, jaundice, severe rash or marked fatigue promptly; endocrine replacement may be lifelong. [^23] |",
+            "| Adjuvant pembrolizumab (± belzutifan US label) | Label: liver enzymes, creatinine and thyroid tests at baseline and periodically; belzutifan CBC and oxygen saturation before and periodically during treatment. Set the visit/lab schedule by regimen and clinical findings; q3/q6-week infusion timing does not prescribe every laboratory interval.[^23][^27] | Pembrolizumab cap 12 months; belzutifan cap 54 weeks. Use organ-specific holds: grade 2 pneumonitis requires a hold; grade 3–4 requires permanent ICI discontinuation. Adjuvant belzutifan Hb <9 g/dL or transfusion indication requires a hold until Hb ≥9 g/dL.[^23][^27] | Recurrence prompts metastatic reassessment with prior PD-1/belzutifan exposure documented.[^22] |"
+          ]
+        },
+        {
+          "file": "dotphrase.md",
+          "previous_lines": [
+            "- Practical prescribing/counseling: Regimen ***, intended component durations ***, FDA indication versus off-label rationale ***, baseline renal/hepatic/thyroid status ***, BP/urine protein ***, and planned monitoring ***. Report dyspnea, persistent diarrhea, jaundice, severe headache or new edema promptly; immune effects can persist. [^23][^24][^26]"
+          ],
+          "replacement_lines": [
+            "- Practical prescribing/counseling: Pembrolizumab ± belzutifan ***, planned component durations ***, baseline liver/renal/thyroid tests ***, and CBC/oxygenation if belzutifan ***; monitoring dates ***. Report dyspnea, persistent diarrhea, jaundice or marked fatigue promptly; immune effects can persist. [^23][^27]"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-10-21",
+      "reason": "Independent journal editor removed duplicated label summaries, narrowed testing language to the adjuvant setting, and corrected ASSURE’s comparison with other listed trials.",
+      "changes": [
+        {
+          "file": "evidence.md",
+          "previous_lines": [
+            "| Tumor molecular profiling / expression signatures | Histology-directed testing can clarify a molecularly defined tumor and support trial matching. [^22] | EAU does not recommend routine molecular-marker testing for RCC prognosis or selection among usual metastatic regimens; an exploratory signature should not choose an IO/TKI doublet or replace clinical risk assessment. [^22] |",
+            "| Belzutifan | CBC and oxygen saturation before and periodically during treatment. [^27] | Advanced-disease Hb <8 g/dL or transfusion indication: hold until Hb ≥8; adjuvant Hb <9 g/dL: hold until Hb ≥9. Resting O2 saturation <88% or urgent intervention: hold; life-threatening/recurrent symptomatic hypoxia: stop. Dose reductions 120→80→40 mg daily. Discuss anemia/hypoxia, embryo-fetal harm, reduced hormonal-contraceptive effectiveness and interactions with UGT2B17/CYP2C19 inhibitors. [^27] |",
+            "### October 2026 label clarification",
+            "- FDA approved adjuvant belzutifan plus pembrolizumab on June 12, 2026 for adults with a clear-cell component at intermediate-high/high recurrence risk after nephrectomy, or nephrectomy and metastatic-lesion resection. This is an additional option; the comparison was belzutifan versus placebo added to pembrolizumab, not versus untreated surveillance.[^21]",
+            "- Belzutifan is 120 mg orally daily for up to 54 weeks; pembrolizumab is 200 mg IV every 3 weeks or 400 mg every 6 weeks for up to 12 months. Stop earlier for recurrence or unacceptable toxicity.[^20][^21]",
+            "- The adjuvant belzutifan anemia hold is Hb <9 g/dL or a transfusion indication; hold until Hb ≥9 g/dL, then resume at the same/reduced dose or discontinue according to severity. This differs from the <8 g/dL threshold in metastatic indications. Monitor CBC and oxygen saturation before and periodically during therapy; significant resting hypoxia warrants a hold and urgent assessment.[^20]",
+            "| [ASSURE](https://pubmed.ncbi.nlm.nih.gov/26969090/), NCT00326898 | 1,943 completely resected nonmetastatic RCC, including clear-cell and non-clear-cell; high-grade pT1b or greater[^7] | Sunitinib (4 weeks on/2 off) or continuous sorafenib for 54 weeks, with protocol toxicity holds/reductions[^7] | Matching placebo for 54 weeks on the corresponding drug schedule[^7] | DFS for each active arm vs placebo[^7] | 5-year DFS: sunitinib 54.3%, sorafenib 54.0%, placebo 56.4%; HR 1.02 and 0.97, respectively[^7]. | Only trial here including non-clear-cell RCC and a lower-risk high-grade pT1b threshold; broader population than KEYNOTE-564[^7]. |"
+          ],
+          "replacement_lines": [
+            "| Tumor molecular profiling / expression signatures | Histology-directed testing can clarify a molecularly defined tumor and support trial matching. [^22] | EAU does not recommend routine molecular-marker testing for RCC prognosis; an exploratory signature does not replace recurrence-risk and treatment-eligibility assessment. [^22] |",
+            "| Belzutifan | CBC and oxygen saturation before and periodically during treatment. [^27] | Advanced-disease Hb <8 g/dL or transfusion indication: hold until Hb ≥8; adjuvant Hb <9 g/dL or transfusion indication: hold until Hb ≥9 g/dL. Resting O2 saturation <88% or urgent intervention: hold; life-threatening/recurrent symptomatic hypoxia: stop. Dose reductions 120→80→40 mg daily. Discuss anemia/hypoxia, embryo-fetal harm, reduced hormonal-contraceptive effectiveness and interactions with UGT2B17/CYP2C19 inhibitors. [^27] |",
+            "| [ASSURE](https://pubmed.ncbi.nlm.nih.gov/26969090/), NCT00326898 | 1,943 completely resected nonmetastatic RCC, including clear-cell and non-clear-cell; high-grade pT1b or greater[^7] | Sunitinib (4 weeks on/2 off) or continuous sorafenib for 54 weeks, with protocol toxicity holds/reductions[^7] | Matching placebo for 54 weeks on the corresponding drug schedule[^7] | DFS for each active arm vs placebo[^7] | 5-year DFS: sunitinib 54.3%, sorafenib 54.0%, placebo 56.4%; HR 1.02 and 0.97, respectively[^7]. | Includes non-clear-cell RCC and a lower-risk high-grade pT1b threshold; broader population than KEYNOTE-564[^7]. |"
+          ]
+        }
+      ]
+    }
+  ],
+  "historical_claims": [
+    {
+      "id": "handbook-20261021-13",
+      "text": "| Brain / skeletal assessment | Offer brain CT/MRI when considering systemic treatment or cytoreductive nephrectomy in metastatic disease. Investigate focal bone or neurologic symptoms; routine bone scan/FDG-PET is not standard primary staging. [^22] |",
+      "source_ids": [
+        "handbook-rcc-22"
+      ],
+      "citation_numbers": [
+        22
+      ],
+      "location": "Clinical section; exact supporting source sections in source records",
+      "verification": "source-verified",
+      "limitations": [],
+      "current_status": "superseded-by-independent-review",
+      "archived_at": "2026-10-21"
+    },
+    {
+      "id": "handbook-20261021-44",
+      "text": "| Pembrolizumab or nivolumab (± ipilimumab) | Liver enzymes, creatinine and thyroid function at baseline and periodically; symptom review throughout treatment and after stopping. [^23][^24] | No dose reduction for the ICI. Withhold for grade 2 pneumonitis; permanently stop for grade 3–4 pneumonitis. Other organ events use their own label thresholds; severe/recurrent immune events can require permanent cessation and corticosteroids. Report new dyspnea, persistent diarrhea, jaundice, severe rash or marked fatigue promptly; endocrine replacement may be lifelong. [^23][^24] |",
+      "source_ids": [
+        "handbook-pembro-23",
+        "handbook-nivo-24"
+      ],
+      "citation_numbers": [
+        23,
+        24
+      ],
+      "location": "Clinical section; exact supporting source sections in source records",
+      "verification": "source-verified",
+      "limitations": [],
+      "current_status": "superseded-by-independent-review",
+      "archived_at": "2026-10-21"
+    },
+    {
+      "id": "duration-20261021-007",
+      "text": "| [ASSURE](https://pubmed.ncbi.nlm.nih.gov/26969090/), NCT00326898 | 1,943 completely resected nonmetastatic RCC, including clear-cell and non-clear-cell; high-grade pT1b or greater[^7] | Sunitinib (4 weeks on/2 off) or continuous sorafenib for 54 weeks, with protocol toxicity holds/reductions[^7] | Matching placebo for 54 weeks on the corresponding drug schedule[^7] | DFS for each active arm vs placebo[^7] | 5-year DFS: sunitinib 54.3%, sorafenib 54.0%, placebo 56.4%; HR 1.02 and 0.97, respectively[^7]. | Only trial here including non-clear-cell RCC and a lower-risk high-grade pT1b threshold; broader population than KEYNOTE-564[^7]. |",
+      "source_ids": [
+        "local-7",
+        "local-7",
+        "local-7",
+        "local-7",
+        "local-7",
+        "local-7"
+      ],
+      "chapter_section": "Landmark evidence",
+      "verification": "verified",
+      "location": "[7] PMC4878938 Methods: Procedures",
+      "limitations": [
+        "Scoped verification: new duration/DOR wording only; unchanged row outcomes retain prior review."
+      ],
+      "current_status": "superseded-by-independent-review",
+      "archived_at": "2026-10-21"
+    },
+    {
+      "id": "handbook-20261021-22",
+      "text": "| Tumor molecular profiling / expression signatures | Histology-directed testing can clarify a molecularly defined tumor and support trial matching. [^22] | EAU does not recommend routine molecular-marker testing for RCC prognosis or selection among usual metastatic regimens; an exploratory signature should not choose an IO/TKI doublet or replace clinical risk assessment. [^22] |",
+      "source_ids": [
+        "handbook-rcc-22"
+      ],
+      "citation_numbers": [
+        22
+      ],
+      "location": "Clinical section; exact supporting source sections in source records",
+      "verification": "source-verified",
+      "limitations": [],
+      "current_status": "superseded-by-independent-review",
+      "archived_at": "2026-10-21"
+    },
+    {
+      "id": "handbook-20261021-45",
+      "text": "| Belzutifan | CBC and oxygen saturation before and periodically during treatment. [^27] | Advanced-disease Hb <8 g/dL or transfusion indication: hold until Hb ≥8; adjuvant Hb <9 g/dL: hold until Hb ≥9. Resting O2 saturation <88% or urgent intervention: hold; life-threatening/recurrent symptomatic hypoxia: stop. Dose reductions 120→80→40 mg daily. Discuss anemia/hypoxia, embryo-fetal harm, reduced hormonal-contraceptive effectiveness and interactions with UGT2B17/CYP2C19 inhibitors. [^27] |",
+      "source_ids": [
+        "handbook-bel-27"
+      ],
+      "citation_numbers": [
+        27
+      ],
+      "location": "Clinical section; exact supporting source sections in source records",
+      "verification": "source-verified",
+      "limitations": [],
+      "current_status": "superseded-by-independent-review",
+      "archived_at": "2026-10-21"
+    },
+    {
+      "id": "handbook-20261021-64",
+      "text": "- FDA approved adjuvant belzutifan plus pembrolizumab on June 12, 2026 for adults with a clear-cell component at intermediate-high/high recurrence risk after nephrectomy, or nephrectomy and metastatic-lesion resection. This is an additional option; the comparison was belzutifan versus placebo added to pembrolizumab, not versus untreated surveillance.[^21]",
+      "source_ids": [
+        "local-21"
+      ],
+      "citation_numbers": [
+        21
+      ],
+      "location": "Clinical section; exact supporting source sections in source records",
+      "verification": "source-verified",
+      "limitations": [],
+      "current_status": "superseded-by-independent-review",
+      "archived_at": "2026-10-21"
+    },
+    {
+      "id": "handbook-20261021-65",
+      "text": "- Belzutifan is 120 mg orally daily for up to 54 weeks; pembrolizumab is 200 mg IV every 3 weeks or 400 mg every 6 weeks for up to 12 months. Stop earlier for recurrence or unacceptable toxicity.[^20][^21]",
+      "source_ids": [
+        "local-20",
+        "local-21"
+      ],
+      "citation_numbers": [
+        20,
+        21
+      ],
+      "location": "Clinical section; exact supporting source sections in source records",
+      "verification": "source-verified",
+      "limitations": [],
+      "current_status": "superseded-by-independent-review",
+      "archived_at": "2026-10-21"
+    },
+    {
+      "id": "handbook-20261021-66",
+      "text": "- The adjuvant belzutifan anemia hold is Hb <9 g/dL or a transfusion indication; hold until Hb ≥9 g/dL, then resume at the same/reduced dose or discontinue according to severity. This differs from the <8 g/dL threshold in metastatic indications. Monitor CBC and oxygen saturation before and periodically during therapy; significant resting hypoxia warrants a hold and urgent assessment.[^20]",
+      "source_ids": [
+        "local-20"
+      ],
+      "citation_numbers": [
+        20
+      ],
+      "location": "Clinical section; exact supporting source sections in source records",
+      "verification": "source-verified",
+      "limitations": [],
+      "current_status": "superseded-by-independent-review",
+      "archived_at": "2026-10-21"
+    }
+  ],
+  "conference_update_scope": {
+    "date": "2026-10-27",
+    "preference_revision": "2026-10-27.2",
+    "scope": "ESMO 2026 additions only. Legacy claims not recertified.",
+    "review_status": "independent reviews pending"
+  }
+}

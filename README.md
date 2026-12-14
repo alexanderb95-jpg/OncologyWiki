@@ -1,4 +1,4 @@
-# GU clinic (MedOnc wiki)
+# Alex’s Med-Onc Handbook
 
 Cursor project under **Projects → GU-clinic** for living oncology clinic notes.
 
@@ -6,7 +6,11 @@ GU pathways live here; lung/heme/etc. can be added under `pathways/` later witho
 
 ## Open the wiki
 
-Published: <https://alexanderb95-jpg.github.io/OncologyWiki/>
+Personal handbook website (owner-private): <https://alex-med-onc-handbook.airyshell9.chatgpt.site>
+
+Existing GitHub Pages edition: <https://alexanderb95-jpg.github.io/OncologyWiki/>
+
+See [Handbook workflow](docs/HANDBOOK.md) for citation standards, review notes and updating the private website.
 
 For a local static view (`file://`):
 

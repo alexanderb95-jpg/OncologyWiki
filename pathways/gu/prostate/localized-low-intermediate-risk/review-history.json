@@ -1,0 +1,175 @@
+[
+  {
+    "reviews": [
+      {
+        "role": "disease-specialist",
+        "reviewer_id": "/root/prostate_specialist_review",
+        "status": "approved",
+        "content_hash": "92fab93ac72ce39911727efe82cb7b7b5ec31e8ba1198109d5d3998ce2bfec6c",
+        "reviewed_at": "2026-10-21T18:52:12.962516+00:00",
+        "scope": "Independent AI review of final diagnosis, staging/risk, workup, commercial-test context, practical prescribing/monitoring additions, paired phrase and source ledger. Checked applicable 2026 EAU primary passages and current US labels in /tmp/prostate-duration-review; selected consequential legacy issues also reviewed. Not a new recertification of every unchanged legacy outcome/toxicity percentage/conference report or inaccessible NCCN recommendation. Existing claim-level access limitations remain. AI reviewer role, not human credentials.",
+        "checks": [
+          "EAU2026 Table4.3 and relevant diagnosis/risk/workup/CRPC/follow-up passages; conventional versus molecular imaging and trial-eligibility distinctions.",
+          "Current ADT, ARPI, PARP, radioligand and taxane/platinum label passages as applicable: indication/biomarker/prior therapy, doses/routes/component schedules, planned duration versus exposure, organ restrictions/interactions, monitoring and hold/restart thresholds.",
+          "Commercial-test model/specimen/setting applicability; prognosis versus interaction versus demonstrated test-guided utility; no unvalidated treatment-omission rule.",
+          "Final evidence/paired phrase/ledger corrections read; source adjacency/access boundaries retained; exact final content hash calculated."
+        ],
+        "findings": []
+      }
+    ],
+    "author_ids": [
+      "/root/prostate_author",
+      "/root"
+    ]
+  },
+  {
+    "reviews": [
+      {
+        "role": "disease-specialist",
+        "reviewer_id": "/root/prostate_specialist_review",
+        "status": "approved",
+        "content_hash": "92fab93ac72ce39911727efe82cb7b7b5ec31e8ba1198109d5d3998ce2bfec6c",
+        "reviewed_at": "2026-10-21T18:52:12.962516+00:00",
+        "scope": "Independent AI review of final diagnosis, staging/risk, workup, commercial-test context, practical prescribing/monitoring additions, paired phrase and source ledger. Checked applicable 2026 EAU primary passages and current US labels in /tmp/prostate-duration-review; selected consequential legacy issues also reviewed. Not a new recertification of every unchanged legacy outcome/toxicity percentage/conference report or inaccessible NCCN recommendation. Existing claim-level access limitations remain. AI reviewer role, not human credentials.",
+        "checks": [
+          "EAU2026 Table4.3 and relevant diagnosis/risk/workup/CRPC/follow-up passages; conventional versus molecular imaging and trial-eligibility distinctions.",
+          "Current ADT, ARPI, PARP, radioligand and taxane/platinum label passages as applicable: indication/biomarker/prior therapy, doses/routes/component schedules, planned duration versus exposure, organ restrictions/interactions, monitoring and hold/restart thresholds.",
+          "Commercial-test model/specimen/setting applicability; prognosis versus interaction versus demonstrated test-guided utility; no unvalidated treatment-omission rule.",
+          "Final evidence/paired phrase/ledger corrections read; source adjacency/access boundaries retained; exact final content hash calculated."
+        ],
+        "findings": []
+      },
+      {
+        "role": "journal-editor",
+        "reviewer_id": "/root/prostate_editor_review",
+        "status": "approved",
+        "content_hash": "acb898b30e6c11d059ed5b2d91d3b2cd9cf781869f4eab92dca7f2681049949e",
+        "reviewed_at": "2026-10-21T19:03:43.687156+00:00",
+        "scope": "Independent journal-editor AI read of complete clinical chapter body and paired clinic phrase, including final coordinator revisions. Checked specialist-reference organization, setting relevance, repetition, preservation of decision-changing qualifications, numeric/comparator/duration meaning and source-access disclosures. Reviewed revision-ledger entries and citation targets. This is editorial approval, not an independent re-extraction of all legacy clinical outcomes, labels or inaccessible guideline text; disease-specialist approval must independently match this final hash. AI role, not human credentials.",
+        "checks": [
+          "Read all disease-state, risk/workup/testing, treatment/regimen, monitoring, surveillance, evidence and paired-phrase content for concise specialist utility.",
+          "Requested corrections to duplicated prose, incorrect setting spillover, stale review text and ambiguous outcome wording; reread the resulting passages.",
+          "Confirmed shortening retained doses/units/component schedules, planned duration versus DOR, named comparison arms, trial applicability, assay-utility limitations and clinically actionable monitoring.",
+          "Confirmed every numbered evidence/phrase citation marker resolves to a numbered Sources entry; source-status/corrigendum and legacy-access limits remain explicit.",
+          "Calculated hash of final evidence.md, dotphrase.md and source-audit.json; preserved independent specialist record and review history."
+        ],
+        "findings": [
+          {
+            "id": "editor-setting-concision",
+            "severity": "minor",
+            "status": "resolved",
+            "resolution": "Removed repeated staging paragraph and generic disease-state fill-in; retained named EAU definitions, modern AS versus ProtecT monitoring distinction, assay-specific evidence and finite ADT course."
+          }
+        ]
+      }
+    ],
+    "author_ids": [
+      "/root/prostate_author",
+      "/root"
+    ]
+  },
+  {
+    "reviews": [
+      {
+        "role": "disease-specialist",
+        "reviewer_id": "/root/prostate_specialist_review",
+        "status": "approved",
+        "content_hash": "acb898b30e6c11d059ed5b2d91d3b2cd9cf781869f4eab92dca7f2681049949e",
+        "reviewed_at": "2026-10-21T19:07:09.613120+00:00",
+        "scope": "Independent AI review of final diagnosis, staging/risk, workup, commercial-test context, practical prescribing/monitoring additions, paired phrase and source ledger. Checked applicable 2026 EAU primary passages and current US labels in /tmp/prostate-duration-review; selected consequential legacy issues also reviewed. Not a new recertification of every unchanged legacy outcome/toxicity percentage/conference report or inaccessible NCCN recommendation. Existing claim-level access limitations remain. AI reviewer role, not human credentials. Final editorial/root revision independently rechecked on 2026-10-21; original source and legacy-review scope unchanged.",
+        "checks": [
+          "EAU2026 Table4.3 and relevant diagnosis/risk/workup/CRPC/follow-up passages; conventional versus molecular imaging and trial-eligibility distinctions.",
+          "Current ADT, ARPI, PARP, radioligand and taxane/platinum label passages as applicable: indication/biomarker/prior therapy, doses/routes/component schedules, planned duration versus exposure, organ restrictions/interactions, monitoring and hold/restart thresholds.",
+          "Commercial-test model/specimen/setting applicability; prognosis versus interaction versus demonstrated test-guided utility; no unvalidated treatment-omission rule.",
+          "Final evidence/paired phrase/ledger corrections read; source adjacency/access boundaries retained; exact final content hash calculated.",
+          "Final editorial revision reread: inspected previous/replacement ledger passages and actual final chapter/phrase context. Removed repetitions and irrelevant disease-setting text without losing eligibility, dose/duration/monitoring, assay uncertainty or source limitations. ARASENS phrase now correctly reports OS benefit without asserting a median; treatment/sequence qualifiers remain. No new consequential unsupported claim introduced."
+        ],
+        "findings": []
+      },
+      {
+        "role": "journal-editor",
+        "reviewer_id": "/root/prostate_editor_review",
+        "status": "approved",
+        "content_hash": "acb898b30e6c11d059ed5b2d91d3b2cd9cf781869f4eab92dca7f2681049949e",
+        "reviewed_at": "2026-10-21T19:03:43.687156+00:00",
+        "scope": "Independent journal-editor AI read of complete clinical chapter body and paired clinic phrase, including final coordinator revisions. Checked specialist-reference organization, setting relevance, repetition, preservation of decision-changing qualifications, numeric/comparator/duration meaning and source-access disclosures. Reviewed revision-ledger entries and citation targets. This is editorial approval, not an independent re-extraction of all legacy clinical outcomes, labels or inaccessible guideline text; disease-specialist approval must independently match this final hash. AI role, not human credentials.",
+        "checks": [
+          "Read all disease-state, risk/workup/testing, treatment/regimen, monitoring, surveillance, evidence and paired-phrase content for concise specialist utility.",
+          "Requested corrections to duplicated prose, incorrect setting spillover, stale review text and ambiguous outcome wording; reread the resulting passages.",
+          "Confirmed shortening retained doses/units/component schedules, planned duration versus DOR, named comparison arms, trial applicability, assay-utility limitations and clinically actionable monitoring.",
+          "Confirmed every numbered evidence/phrase citation marker resolves to a numbered Sources entry; source-status/corrigendum and legacy-access limits remain explicit.",
+          "Calculated hash of final evidence.md, dotphrase.md and source-audit.json; preserved independent specialist record and review history."
+        ],
+        "findings": [
+          {
+            "id": "editor-setting-concision",
+            "severity": "minor",
+            "status": "resolved",
+            "resolution": "Removed repeated staging paragraph and generic disease-state fill-in; retained named EAU definitions, modern AS versus ProtecT monitoring distinction, assay-specific evidence and finite ADT course."
+          }
+        ]
+      }
+    ],
+    "author_ids": [
+      "/root/prostate_author",
+      "/root"
+    ]
+  },
+  {
+    "reviews": [
+      {
+        "role": "disease-specialist",
+        "reviewer_id": "/root/specialist_oct26",
+        "status": "approved",
+        "content_hash": "9f4eb66714a31e84df9f10e4feec28c25aa3bfb548c8e2c80a10ea8f08b2a468",
+        "reviewed_at": "2026-10-26T12:24:36.722314+00:00",
+        "preferences_revision": "2026-10-26.1",
+        "preferences_sha256": "cfb18da18532ca57537216bfdcd6054b4f745f8c45ebd3669f5981660c57addb",
+        "scope": "2026-10-26 localized definitive-RT duration and Roy additions, primary passages, paired phrase and source ledger only. Existing guideline and legacy claims not recertified.",
+        "checks": [
+          "EP-004/005/006/009/010 numbered citations, source ledger, comparators, population applicability, exact quantitative findings and paired counseling checked",
+          "EP-011 removal of generated figures preserves clinical tables and source citations; unchanged legacy claims not recertified",
+          "Read current primary PubMed abstracts MARCAP 35051385, PCS IV 29980331, RADAR 30579763, DART 35427469, Roy 40683825 and full RTOG9202 PMC5603177 Methods/Table2",
+          "Verified 18 versus 36 month superiority-design limit, finite ADT durations, MFS versus competing-risk DM, dose-era limitations, uncertain subgroup estimates and nonrandomized Roy comparison",
+          "Accepted narrow abstract-supported verification with explicit full-text access limits and linked unread MARCAP correction; no corrected table or inaccessible subgroup estimates inferred"
+        ],
+        "findings": [
+          {
+            "id": "marcap-correction-access",
+            "severity": "minor",
+            "status": "resolved",
+            "resolution": "Linked unread correction PMID35772463 now recorded in both source and ledger limitations. Narrow primary-abstract claims explicitly accepted without inferring inaccessible correction content."
+          }
+        ]
+      },
+      {
+        "role": "journal-editor",
+        "reviewer_id": "/root/editor_oct26",
+        "status": "approved",
+        "content_hash": "9f4eb66714a31e84df9f10e4feec28c25aa3bfb548c8e2c80a10ea8f08b2a468",
+        "reviewed_at": "2026-10-26T12:27:10.587595+00:00",
+        "preferences_revision": "2026-10-26.1",
+        "preferences_sha256": "cfb18da18532ca57537216bfdcd6054b4f745f8c45ebd3669f5981660c57addb",
+        "scope": "Independent editorial review of Definitive-RT MARCAP contextual addition, PET cross-reference, paired phrase and ledger against /tmp/handbook-oct26-baseline. Scope is changed content only. Legacy claims and quantitative primary-source accuracy are not recertified by this editorial review.",
+        "checks": [
+          "EP-001 and EP-002 concise specialist utility, no new scattered bolding or generic filler",
+          "EP-004 adjacent citations, primary access limitations and new claim-to-source text matching",
+          "EP-005 and EP-009 named comparators, diagnostic endpoints distinct from utility, observational or single-arm limitations retained",
+          "EP-006 planned duration distinguished from exposure and DOR or inapplicability",
+          "EP-007 assay/tracer setting and selection limits retained",
+          "EP-010 paired counseling mirrors principal decision boundaries and monitoring",
+          "EP-011 generated figures removed without removing landmark outcome tables where applicable",
+          "Final MARCAP source and audit limitation identifying inaccessible linked correction read; abstract-only boundary remains explicit"
+        ],
+        "findings": []
+      }
+    ],
+    "author_ids": [
+      "/root",
+      "/root/duration_author_oct26",
+      "/root/mcrpc_author_oct26",
+      "/root/pet_author_oct26",
+      "/root/prostate_author"
+    ]
+  }
+]

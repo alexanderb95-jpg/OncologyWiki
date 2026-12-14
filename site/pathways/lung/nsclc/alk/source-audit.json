@@ -1,0 +1,2038 @@
+{
+ "schema_version": 1,
+ "setting_id": "lung/nsclc/alk",
+ "searched_at": "2026-12-13",
+ "cutoff": "2026-12-13",
+ "author_agent_id": null,
+ "author_execution_id": "claude-author-alk-20261213",
+ "author_session_id": null,
+ "author_role": "clinical AUTHOR only (Claude subagent; no separate agent id exposed)",
+ "preferences_revision": "2026-12-13.1",
+ "preferences_sha256": "d35e3f021225b9e4c92eb49e3b6bb616de53e3855047b3f8a5d08efe983f2022",
+ "review_scope": "Initial author pass. Chapter built from re-retrieved current DailyMed labels, FDA notices and lists, primary publications (CROWN 5-year, eXalt3 and Gainor 2016 full text; others abstract-level) and current registries. No independent review yet. | 2026-12-14 status-only pass (claude-author-lung-status-pass-20261214): header Status line replaced after independent approval; Changelog line added; no clinical content changed; review dates unchanged. | 2026-12-14 status correction pass (claude-author-lung-status-pass-20261214, second pass): Status line reworded to name separate AI review agents, the latest approval date and the open-finding state; first-pass Changelog bullet revised in place; no clinical content changed. | 2026-12-14 third pass (claude-author-lung-status-pass-20261214, after round-2 reviews): publication_status set to approved-ai-review with publication_status_note; no clinical content changed.",
+ "sources": [
+  {
+   "id": "s1",
+   "citation_number": 1,
+   "title": "ALECENSA (alectinib) US prescribing information, DailyMed setid 42c49deb-713b-427a-9670-08af08adcffb, SPL version 29 published 27 Aug 2026 (effective 21 Aug 2026)",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=42c49deb-713b-427a-9670-08af08adcffb",
+   "location": "Sections 1, 2.1 to 2.4, 5.1 to 5.8, 6.1, 8.2, 8.3, 8.6, 8.7, 12.3, 14.2, 17. Retrieved 2026-12-13.",
+   "access": "full label text read (DailyMed SPL XML), listed sections",
+   "retrieved_at": "2026-12-13",
+   "label_published_date": "2026-08-27"
+  },
+  {
+   "id": "s2",
+   "citation_number": 2,
+   "title": "ALUNBRIG (brigatinib) US prescribing information, DailyMed setid 0fe9ff20-d402-41f3-bc1e-7002ea7007db, SPL version 17 published 19 Jan 2026",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0fe9ff20-d402-41f3-bc1e-7002ea7007db",
+   "location": "Sections 1, 2.1 to 2.7, 5.1 to 5.10, 6.1, 7.1, 8.2, 8.3, 8.6, 8.7, 14. Retrieved 2026-12-13.",
+   "access": "full label text read (DailyMed SPL XML), listed sections",
+   "retrieved_at": "2026-12-13",
+   "label_published_date": "2026-01-19"
+  },
+  {
+   "id": "s3",
+   "citation_number": 3,
+   "title": "LORBRENA (lorlatinib) US prescribing information, DailyMed setid 2b34d62d-e02a-4af3-bc0d-1571dd4ee76d, SPL version 13 published 29 Jun 2026",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=2b34d62d-e02a-4af3-bc0d-1571dd4ee76d",
+   "location": "Sections 1, 2.1 to 2.6, 4, 5.1 to 5.8, 6.1, 7, 8.2, 8.3, 8.6, 8.7, 14. Retrieved 2026-12-13.",
+   "access": "full label text read (DailyMed SPL XML), listed sections",
+   "retrieved_at": "2026-12-13",
+   "label_published_date": "2026-06-29"
+  },
+  {
+   "id": "s4",
+   "citation_number": 4,
+   "title": "ENSACOVE (ensartinib) US prescribing information, DailyMed setid 1e1b2f79-678a-472a-b924-66909c8a4b2e, SPL version 5 published 26 Feb 2026",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=1e1b2f79-678a-472a-b924-66909c8a4b2e",
+   "location": "Sections 1, 2.1 to 2.4, 4, 5.1 to 5.10, 6.1, 7.1, 8.2, 8.3, 8.6, 14.1. Retrieved 2026-12-13.",
+   "access": "full label text read (DailyMed SPL XML), listed sections",
+   "retrieved_at": "2026-12-13",
+   "label_published_date": "2026-02-26"
+  },
+  {
+   "id": "s5",
+   "citation_number": 5,
+   "title": "XALKORI (crizotinib) US prescribing information, DailyMed setid 2a51b0de-47d6-455e-a94c-d2c737b04ff7, SPL version 47 published 2 Nov 2026",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=2a51b0de-47d6-455e-a94c-d2c737b04ff7",
+   "location": "Sections 1.1, 2.1 to 2.9, 5.3 to 5.5, 8.6, 8.7, 14.1 (Study 1, PROFILE 1014). Retrieved 2026-12-13.",
+   "access": "full label text read (DailyMed SPL XML), listed sections",
+   "retrieved_at": "2026-12-13",
+   "label_published_date": "2026-11-02"
+  },
+  {
+   "id": "s6",
+   "citation_number": 6,
+   "title": "NELKARMI (neladalkib) US prescribing information, DailyMed setid cbfdd79a-13c5-42f4-b8a2-4586f5b32c7b, SPL version 4 published 23 Nov 2026",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=cbfdd79a-13c5-42f4-b8a2-4586f5b32c7b",
+   "location": "Sections 1, 2.1 to 2.3, 4, 5.1 to 5.5, 6.1, 7.1, 8.2, 8.3, 12.3, 14.1. Retrieved 2026-12-13.",
+   "access": "full label text read (DailyMed SPL XML), listed sections",
+   "retrieved_at": "2026-12-13",
+   "label_published_date": "2026-11-23"
+  },
+  {
+   "id": "s7",
+   "citation_number": 7,
+   "title": "ZYKADIA (ceritinib) US prescribing information, DailyMed setid fff5d805-4ffd-4e8e-8e63-6f129697563e, SPL version 22 published 30 Oct 2026",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=fff5d805-4ffd-4e8e-8e63-6f129697563e",
+   "location": "Section 1 and recommended dosage only. Retrieved 2026-12-13.",
+   "access": "full label text read (DailyMed SPL XML), listed sections",
+   "retrieved_at": "2026-12-13",
+   "label_published_date": "2026-10-30"
+  },
+  {
+   "id": "s8",
+   "citation_number": 8,
+   "title": "FDA grants accelerated approval to neladalkib for previously treated locally advanced or metastatic ALK-positive NSCLC. FDA notice, 17 November 2026 (content current 17 Nov 2026)",
+   "url": "https://www.fda.gov/drugs/cancer-approvals/fda-grants-accelerated-approval-neladalkib-previously-treated-locally-advanced-or-metastatic-alk",
+   "location": "Indication, ALKOVE-1 efficacy and dose paragraphs. Retrieved 2026-12-13.",
+   "access": "full page read (public FDA)",
+   "retrieved_at": "2026-12-13"
+  },
+  {
+   "id": "s9",
+   "citation_number": 9,
+   "title": "FDA approves ensartinib for ALK-positive locally advanced or metastatic NSCLC. FDA notice, 18 December 2024",
+   "url": "https://www.fda.gov/drugs/cancer-approvals/fda-approves-ensartinib-alk-positive-locally-advanced-or-metastatic-non-small-cell-lung-cancer",
+   "location": "Indication and eXalt3 paragraphs. Retrieved 2026-12-13.",
+   "access": "full page read (public FDA)",
+   "retrieved_at": "2026-12-13"
+  },
+  {
+   "id": "s10",
+   "citation_number": 10,
+   "title": "FDA List of Authorized Companion Diagnostic Devices (content current 3 Nov 2026)",
+   "url": "https://www.fda.gov/medical-devices/in-vitro-diagnostics/list-fda-authorized-companion-diagnostic-devices-in-vitro-and-imaging-tools",
+   "location": "ALK NSCLC rows. Retrieved 2026-12-13.",
+   "access": "full page read (public FDA)",
+   "retrieved_at": "2026-12-13"
+  },
+  {
+   "id": "s11",
+   "citation_number": 11,
+   "title": "FDA Withdrawn Cancer Accelerated Approvals (content current 5 Oct 2026)",
+   "url": "https://www.fda.gov/drugs/cancer-approvals/withdrawn-cancer-accelerated-approvals",
+   "location": "Full list checked for ALK agents. Retrieved 2026-12-13.",
+   "access": "full page read (public FDA)",
+   "retrieved_at": "2026-12-13"
+  },
+  {
+   "id": "s12",
+   "citation_number": 12,
+   "title": "Peters S, et al. Alectinib versus crizotinib in untreated ALK-positive non-small-cell lung cancer. N Engl J Med 2017;377:829-838. PMID 28586279",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/28586279/",
+   "location": "Abstract only. Retrieved 2026-12-13.",
+   "access": "abstract only (PubMed)",
+   "retrieved_at": "2026-12-13"
+  },
+  {
+   "id": "s13",
+   "citation_number": 13,
+   "title": "Mok T, et al. Updated overall survival and final progression-free survival data for patients with treatment-naive advanced ALK-positive NSCLC in the ALEX study. Ann Oncol 2020;31:1056-1064. PMID 32418886",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/32418886/",
+   "location": "Abstract only. Retrieved 2026-12-13.",
+   "access": "abstract only (PubMed)",
+   "retrieved_at": "2026-12-13"
+  },
+  {
+   "id": "s14",
+   "citation_number": 14,
+   "title": "Peters S, et al. Alectinib versus crizotinib in previously untreated ALK-positive advanced NSCLC: final overall survival analysis of the phase III ALEX study. Ann Oncol 2026;37:92-103. PMID 41110693; DOI 10.1016/j.annonc.2025.09.018",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41110693/",
+   "location": "Abstract only. Retrieved 2026-12-13.",
+   "access": "abstract only (PubMed)",
+   "retrieved_at": "2026-12-13"
+  },
+  {
+   "id": "s15",
+   "citation_number": 15,
+   "title": "Hida T, et al. Alectinib versus crizotinib in patients with ALK-positive NSCLC (J-ALEX). Lancet 2017;390:29-39. PMID 28501140",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/28501140/",
+   "location": "Abstract only. Retrieved 2026-12-13.",
+   "access": "abstract only (PubMed)",
+   "retrieved_at": "2026-12-13"
+  },
+  {
+   "id": "s16",
+   "citation_number": 16,
+   "title": "Hotta K, et al. Final overall survival analysis from the phase III J-ALEX study. ESMO Open 2022;7:100527. PMID 35843080; PMC9434408",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/35843080/",
+   "location": "Abstract only. Retrieved 2026-12-13.",
+   "access": "abstract only (PubMed)",
+   "retrieved_at": "2026-12-13"
+  },
+  {
+   "id": "s17",
+   "citation_number": 17,
+   "title": "Camidge DR, et al. Brigatinib versus crizotinib in ALK-positive NSCLC. N Engl J Med 2018;379:2027-2039. PMID 30280657",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/30280657/",
+   "location": "Abstract only. Retrieved 2026-12-13.",
+   "access": "abstract only (PubMed)",
+   "retrieved_at": "2026-12-13"
+  },
+  {
+   "id": "s18",
+   "citation_number": 18,
+   "title": "Camidge DR, et al. Brigatinib versus crizotinib in ALK inhibitor-naive advanced ALK-positive NSCLC: final results of phase 3 ALTA-1L. J Thorac Oncol 2021;16:2091-2108. PMID 34537440",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/34537440/",
+   "location": "Abstract only. Retrieved 2026-12-13.",
+   "access": "abstract only (PubMed)",
+   "retrieved_at": "2026-12-13"
+  },
+  {
+   "id": "s19",
+   "citation_number": 19,
+   "title": "Shaw AT, et al. First-line lorlatinib or crizotinib in advanced ALK-positive lung cancer. N Engl J Med 2020;383:2018-2029. PMID 33207094",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/33207094/",
+   "location": "Abstract only. Retrieved 2026-12-13.",
+   "access": "abstract only (PubMed)",
+   "retrieved_at": "2026-12-13"
+  },
+  {
+   "id": "s20",
+   "citation_number": 20,
+   "title": "Solomon BJ, et al. Lorlatinib versus crizotinib in patients with advanced ALK-positive NSCLC: 5-year outcomes from the phase III CROWN study. J Clin Oncol 2024;42:3400-3409. PMID 38819031; PMC11458101",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11458101/",
+   "location": "Open-access full text: Methods, Results, Tables 1, 2, A1, Discussion. Supplement not retrieved. Retrieved 2026-12-13.",
+   "access": "full text read (open access PMC)",
+   "retrieved_at": "2026-12-13"
+  },
+  {
+   "id": "s21",
+   "citation_number": 21,
+   "title": "Shaw AT, et al. Lorlatinib versus crizotinib as first-line treatment for advanced ALK-positive NSCLC: 7-year update from the phase III CROWN study. Ann Oncol 2026;37:1242-1252. PMID 42217582; DOI 10.1016/j.annonc.2026.05.692",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42217582/",
+   "location": "Abstract only. Retrieved 2026-12-13.",
+   "access": "abstract only (PubMed)",
+   "retrieved_at": "2026-12-13"
+  },
+  {
+   "id": "s22",
+   "citation_number": 22,
+   "title": "Horn L, et al. Ensartinib vs crizotinib for patients with ALK-positive NSCLC: a randomized clinical trial. JAMA Oncol 2021;7:1617-1625. PMID 34473194; PMC8414368",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8414368/",
+   "location": "Open-access full text: Methods, Results, Table, Discussion. Supplement not retrieved. Retrieved 2026-12-13.",
+   "access": "full text read (open access PMC)",
+   "retrieved_at": "2026-12-13"
+  },
+  {
+   "id": "s23",
+   "citation_number": 23,
+   "title": "Solomon BJ, et al. First-line crizotinib versus chemotherapy in ALK-positive lung cancer. N Engl J Med 2014;371:2167-2177. PMID 25470694",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/25470694/",
+   "location": "Abstract only. Retrieved 2026-12-13.",
+   "access": "abstract only (PubMed)",
+   "retrieved_at": "2026-12-13"
+  },
+  {
+   "id": "s24",
+   "citation_number": 24,
+   "title": "Solomon BJ, et al. Lorlatinib in patients with ALK-positive NSCLC: results from a global phase 2 study. Lancet Oncol 2018;19:1654-1667. PMID 30413378 (correction PMID 30614467, not read)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/30413378/",
+   "location": "Abstract only. Retrieved 2026-12-13.",
+   "access": "abstract only (PubMed)",
+   "retrieved_at": "2026-12-13"
+  },
+  {
+   "id": "s25",
+   "citation_number": 25,
+   "title": "Shaw AT, et al. ALK resistance mutations and efficacy of lorlatinib in advanced ALK-positive NSCLC. J Clin Oncol 2019;37:1370-1379. PMID 30892989",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/30892989/",
+   "location": "Abstract only. Retrieved 2026-12-13.",
+   "access": "abstract only (PubMed)",
+   "retrieved_at": "2026-12-13"
+  },
+  {
+   "id": "s26",
+   "citation_number": 26,
+   "title": "Gainor JF, et al. Molecular mechanisms of resistance to first- and second-generation ALK inhibitors in ALK-rearranged lung cancer. Cancer Discov 2016;6:1118-1133. PMID 27432227; PMC5050111",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5050111/",
+   "location": "Open-access full text: Results. Retrieved 2026-12-13.",
+   "access": "full text read (open access PMC)",
+   "retrieved_at": "2026-12-13"
+  },
+  {
+   "id": "s27",
+   "citation_number": 27,
+   "title": "Yoda S, et al. Sequential ALK inhibitors can select for lorlatinib-resistant compound ALK mutations in ALK-positive lung cancer. Cancer Discov 2018;8:714-729. PMID 29650534",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/29650534/",
+   "location": "Abstract only. Retrieved 2026-12-13.",
+   "access": "abstract only (PubMed)",
+   "retrieved_at": "2026-12-13"
+  },
+  {
+   "id": "s28",
+   "citation_number": 28,
+   "title": "Lin JJ, et al. Impact of EML4-ALK variant on resistance mechanisms and clinical outcomes in ALK-positive lung cancer. J Clin Oncol 2018;36:1199-1206. PMID 29373100",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/29373100/",
+   "location": "Abstract only. Retrieved 2026-12-13.",
+   "access": "abstract only (PubMed)",
+   "retrieved_at": "2026-12-13"
+  },
+  {
+   "id": "s29",
+   "citation_number": 29,
+   "title": "Mok T, et al. Efficacy and safety of brigatinib after alectinib in ALK-positive NSCLC: integrated analysis of ALTA-2 and J-ALTA. Lung Cancer 2025;209:108793. PMID 41110382",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41110382/",
+   "location": "Abstract only. Retrieved 2026-12-13.",
+   "access": "abstract only (PubMed)",
+   "retrieved_at": "2026-12-13"
+  },
+  {
+   "id": "s30",
+   "citation_number": 30,
+   "title": "Mazieres J, et al. Immune checkpoint inhibitors for patients with advanced lung cancer and oncogenic driver alterations: results from the IMMUNOTARGET registry. Ann Oncol 2019;30:1321-1328. PMID 31125062",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/31125062/",
+   "location": "Abstract only. Retrieved 2026-12-13.",
+   "access": "abstract only (PubMed)",
+   "retrieved_at": "2026-12-13"
+  },
+  {
+   "id": "s31",
+   "citation_number": 31,
+   "title": "Weickhardt AJ, et al. Local ablative therapy of oligoprogressive disease prolongs disease control by tyrosine kinase inhibitors in oncogene-addicted NSCLC. J Thorac Oncol 2012;7:1807-1814. PMID 23154552",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/23154552/",
+   "location": "Abstract only. Retrieved 2026-12-13.",
+   "access": "abstract only (PubMed)",
+   "retrieved_at": "2026-12-13"
+  },
+  {
+   "id": "s32",
+   "citation_number": 32,
+   "title": "Lindeman NI, et al. Updated molecular testing guideline for the selection of lung cancer patients for treatment with targeted tyrosine kinase inhibitors (CAP/IASLC/AMP). Arch Pathol Lab Med 2018;142:321-346. PMID 29355391",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/29355391/",
+   "location": "Abstract only. Retrieved 2026-12-13.",
+   "access": "abstract only (PubMed)",
+   "retrieved_at": "2026-12-13"
+  },
+  {
+   "id": "s33",
+   "citation_number": 33,
+   "title": "Benayed R, et al. High yield of RNA sequencing for targetable kinase fusions in lung adenocarcinomas with no mitogenic driver alteration detected by DNA sequencing and low tumor mutation burden. Clin Cancer Res 2019;25:4712-4722. PMID 31028088",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/31028088/",
+   "location": "Abstract only. Retrieved 2026-12-13.",
+   "access": "abstract only (PubMed)",
+   "retrieved_at": "2026-12-13"
+  },
+  {
+   "id": "s34",
+   "citation_number": 34,
+   "title": "Dziadziuszko R, et al. Blood First Assay Screening Trial (BFAST) in treatment-naive advanced or metastatic NSCLC: initial results of the phase 2 ALK-positive cohort. J Thorac Oncol 2021;16:2040-2050. PMID 34311110",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/34311110/",
+   "location": "Abstract only. Retrieved 2026-12-13.",
+   "access": "abstract only (PubMed)",
+   "retrieved_at": "2026-12-13"
+  },
+  {
+   "id": "s35",
+   "citation_number": 35,
+   "title": "ALKOVE-1, NCT05384626, ClinicalTrials.gov (last update 6 Nov 2026)",
+   "url": "https://clinicaltrials.gov/study/NCT05384626",
+   "location": "Status, phase, enrollment. Current registry only. Retrieved 2026-12-13.",
+   "access": "registry record read (ClinicalTrials.gov API v2)",
+   "retrieved_at": "2026-12-13"
+  },
+  {
+   "id": "s36",
+   "citation_number": 36,
+   "title": "ALKAZAR, NCT06765109, ClinicalTrials.gov (last update 10 Dec 2026)",
+   "url": "https://clinicaltrials.gov/study/NCT06765109",
+   "location": "Status, arms, primary outcome, eligibility. Retrieved 2026-12-13.",
+   "access": "registry record read (ClinicalTrials.gov API v2)",
+   "retrieved_at": "2026-12-13"
+  },
+  {
+   "id": "s37",
+   "citation_number": 37,
+   "title": "Liu G, et al. Kinetics and management of adverse events associated with lorlatinib after 5 years of follow-up in the CROWN study. Oncologist 2025;30:oyaf287. PMID 41124598; PMC12557321",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41124598/",
+   "location": "Abstract only. Retrieved 2026-12-13.",
+   "access": "abstract only (PubMed)",
+   "retrieved_at": "2026-12-13"
+  },
+  {
+   "id": "s38",
+   "citation_number": 38,
+   "title": "NCI PDQ Non-Small Cell Lung Cancer Treatment, Health Professional Version (Latest Updates to This Summary 10/27/2026)",
+   "url": "https://www.cancer.gov/types/lung/hp/non-small-cell-lung-treatment-pdq",
+   "location": "Molecular features (ALK frequency), staging table captions (AJCC version 9), evaluation of brain metastasis. Partial text read 2026-12-13.",
+   "access": "partial full text read (public; page truncated)",
+   "retrieved_at": "2026-12-13"
+  }
+ ],
+ "claims": [
+  {
+   "id": "evidence-line-11",
+   "file": "evidence.md",
+   "section": "Disease-state definition",
+   "source_line": 11,
+   "text": "- Scope: locally advanced NSCLC not amenable to curative-intent therapy, or metastatic NSCLC, with an ALK rearrangement, from first systemic therapy through resistance. Resected stage disease and adjuvant alectinib (ALINA; label: resected tumors ≥4 cm or node positive, 2 years) belong to lung/nsclc/resectable-perioperative; this chapter gives a pointer only. [^1]",
+   "source_ids": [
+    "s1"
+   ],
+   "location": "[1] Sections 1, 2.1 to 2.4, 5.1 to 5.8, 6.1, 8.2, 8.3, 8.6, 8.7, 12.3, 14.2, 17. Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-12",
+   "file": "evidence.md",
+   "section": "Disease-state definition",
+   "source_line": 12,
+   "text": "- Record separately: histology, stage, baseline brain MRI result, ALK assay and specimen (IHC, FISH, DNA or RNA NGS, plasma), fusion partner and variant if reported, and each prior ALK TKI, chemotherapy and immunotherapy with dates, best response and whether it stopped for progression or intolerance. Approval and trial cohorts are defined by prior agent and prior platinum, not by line number. [^3][^6][^24]",
+   "source_ids": [
+    "s3",
+    "s6",
+    "s24"
+   ],
+   "location": "[3] Sections 1, 2.1 to 2.6, 4, 5.1 to 5.8, 6.1, 7, 8.2, 8.3, 8.6, 8.7, 14. Retrieved 2026-12-13.; [6] Sections 1, 2.1 to 2.3, 4, 5.1 to 5.5, 6.1, 7.1, 8.2, 8.3, 12.3, 14.1. Retrieved 2026-12-13.; [24] Abstract only. Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-13",
+   "file": "evidence.md",
+   "section": "Disease-state definition",
+   "source_line": 13,
+   "text": "- Label wording differs: alectinib, brigatinib, lorlatinib, crizotinib and ceritinib are labeled for metastatic disease detected by an FDA-approved test with no prior-therapy restriction; ensartinib for locally advanced or metastatic disease without prior ALK inhibitor; neladalkib (accelerated approval) only after alectinib as the sole prior ALK TKI, or after two or more ALK TKIs plus platinum chemotherapy. [^1][^2][^3][^4][^5][^6][^7]",
+   "source_ids": [
+    "s1",
+    "s2",
+    "s3",
+    "s4",
+    "s5",
+    "s6",
+    "s7"
+   ],
+   "location": "[1] Sections 1, 2.1 to 2.4, 5.1 to 5.8, 6.1, 8.2, 8.3, 8.6, 8.7, 12.3, 14.2, 17. Retrieved 2026-12-13.; [2] Sections 1, 2.1 to 2.7, 5.1 to 5.10, 6.1, 7.1, 8.2, 8.3, 8.6, 8.7, 14. Retrieved 2026-12-13.; [3] Sections 1, 2.1 to 2.6, 4, 5.1 to 5.8, 6.1, 7, 8.2, 8.3, 8.6, 8.7, 14. Retrieved 2026-12-13.; [4] Sections 1, 2.1 to 2.4, 4, 5.1 to 5.10, 6.1, 7.1, 8.2, 8.3, 8.6, 14.1. Retrieved 2026-12-13.; [5] Sections 1.1, 2.1 to 2.9, 5.3 to 5.5, 8.6, 8.7, 14.1 (Study 1, PROFILE 1014). Retrieved 2026-12-13.; [6] Sections 1, 2.1 to 2.3, 4, 5.1 to 5.5, 6.1, 7.1, 8.2, 8.3, 12.3, 14.1. Retrieved 2026-12-13.; [7] Section 1 and recommended dosage only. Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-17",
+   "file": "evidence.md",
+   "section": "Diagnosis",
+   "source_line": 17,
+   "text": "- ALK fusions occur in 3% to 7% of unselected NSCLC (NCI PDQ). In the blood-first BFAST screen, 5.4% of 2219 treatment-naïve advanced NSCLC screens were ALK-positive by plasma NGS. [^34][^38]",
+   "source_ids": [
+    "s34",
+    "s38"
+   ],
+   "location": "[34] Abstract only. Retrieved 2026-12-13.; [38] Molecular features (ALK frequency), staging table captions (AJCC version 9), evaluation of brain metastasis. Partial text read 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-18",
+   "file": "evidence.md",
+   "section": "Diagnosis",
+   "source_line": 18,
+   "text": "- Establish NSCLC histology on tissue or cytology; CAP/IASLC/AMP accepts cytology for molecular testing, endorses IHC as an alternative to FISH for ALK, and supports cell-free DNA to rule in targetable alterations when tissue is limited. [^32]",
+   "source_ids": [
+    "s32"
+   ],
+   "location": "[32] Abstract only. Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-19",
+   "file": "evidence.md",
+   "section": "Diagnosis",
+   "source_line": 19,
+   "text": "- The common fusion partner is EML4; variant 1 and variant 3 were the most frequent in a 129-patient series (43% and 40%). Variant is recorded but does not currently select the drug (see Commercial tests). [^28]",
+   "source_ids": [
+    "s28"
+   ],
+   "location": "[28] Abstract only. Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-23",
+   "file": "evidence.md",
+   "section": "Staging and risk classification",
+   "source_line": 23,
+   "text": "- Stage by AJCC version 9 TNM; ALK status does not change anatomic stage. [^38]",
+   "source_ids": [
+    "s38"
+   ],
+   "location": "[38] Molecular features (ALK frequency), staging table captions (AJCC version 9), evaluation of brain metastasis. Partial text read 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-24",
+   "file": "evidence.md",
+   "section": "Staging and risk classification",
+   "source_line": 24,
+   "text": "- Baseline CNS disease is common and changes drug choice (label populations): present in 40% of ALEX [^1], 35% of ALTA-1L [^2], 26% of CROWN [^3] and 36% of eXalt3 [^4] patients.",
+   "source_ids": [
+    "s1",
+    "s2",
+    "s3",
+    "s4"
+   ],
+   "location": "[1] Sections 1, 2.1 to 2.4, 5.1 to 5.8, 6.1, 8.2, 8.3, 8.6, 8.7, 12.3, 14.2, 17. Retrieved 2026-12-13.; [2] Sections 1, 2.1 to 2.7, 5.1 to 5.10, 6.1, 7.1, 8.2, 8.3, 8.6, 8.7, 14. Retrieved 2026-12-13.; [3] Sections 1, 2.1 to 2.6, 4, 5.1 to 5.8, 6.1, 7, 8.2, 8.3, 8.6, 8.7, 14. Retrieved 2026-12-13.; [4] Sections 1, 2.1 to 2.4, 4, 5.1 to 5.10, 6.1, 7.1, 8.2, 8.3, 8.6, 14.1. Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-25",
+   "file": "evidence.md",
+   "section": "Staging and risk classification",
+   "source_line": 25,
+   "text": "- In CROWN at 5 years (investigator-assessed, post hoc), lorlatinib 5-year PFS was 53% with and 63% without baseline brain metastases; crizotinib median PFS was 6.0 and 10.8 months. [^20]",
+   "source_ids": [
+    "s20"
+   ],
+   "location": "[20] Open-access full text: Methods, Results, Tables 1, 2, A1, Discussion. Supplement not retrieved. Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-26",
+   "file": "evidence.md",
+   "section": "Staging and risk classification",
+   "source_line": 26,
+   "text": "- Prognostic molecular features: in ALTA-1L, EML4-ALK variant 3 and TP53 mutation in baseline plasma were associated with poorer PFS, and brigatinib was superior to crizotinib regardless. In CROWN (post hoc), crizotinib median PFS was 7.4 months with variant 1 and 5.6 months with variant 3a/b. These are exploratory biomarker analyses, not treatment-selection rules. [^18][^20]",
+   "source_ids": [
+    "s18",
+    "s20"
+   ],
+   "location": "[18] Abstract only. Retrieved 2026-12-13.; [20] Open-access full text: Methods, Results, Tables 1, 2, A1, Discussion. Supplement not retrieved. Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-27",
+   "file": "evidence.md",
+   "section": "Staging and risk classification",
+   "source_line": 27,
+   "text": "- Performance status: ALEX, ALTA-1L, CROWN and eXalt3 enrolled ECOG 0 to 2. ECOG 0 to 1 was 93% in ALEX [^1], 95% in ALTA-1L [^2] and 96% in CROWN [^3] (label populations); eXalt3 eligibility ECOG 0 to 2 [^4]. ALKOVE-1 (neladalkib) required ECOG 0 to 1 [^6].",
+   "source_ids": [
+    "s1",
+    "s2",
+    "s3",
+    "s4",
+    "s6"
+   ],
+   "location": "[1] Sections 1, 2.1 to 2.4, 5.1 to 5.8, 6.1, 8.2, 8.3, 8.6, 8.7, 12.3, 14.2, 17. Retrieved 2026-12-13.; [2] Sections 1, 2.1 to 2.7, 5.1 to 5.10, 6.1, 7.1, 8.2, 8.3, 8.6, 8.7, 14. Retrieved 2026-12-13.; [3] Sections 1, 2.1 to 2.6, 4, 5.1 to 5.8, 6.1, 7, 8.2, 8.3, 8.6, 8.7, 14. Retrieved 2026-12-13.; [4] Sections 1, 2.1 to 2.4, 4, 5.1 to 5.10, 6.1, 7.1, 8.2, 8.3, 8.6, 14.1. Retrieved 2026-12-13.; [6] Sections 1, 2.1 to 2.3, 4, 5.1 to 5.5, 6.1, 7.1, 8.2, 8.3, 12.3, 14.1. Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-31",
+   "file": "evidence.md",
+   "section": "Workup",
+   "source_line": 31,
+   "text": "- Tissue sufficient for histology, PD-L1 and broad molecular testing including fusion detection. Obtain driver results before first-line systemic therapy where feasible; PD-1/PD-L1 monotherapy had no responses in ALK-positive disease (see PD-L1 row). [^30][^32]",
+   "source_ids": [
+    "s30",
+    "s32"
+   ],
+   "location": "[30] Abstract only. Retrieved 2026-12-13.; [32] Abstract only. Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-32",
+   "file": "evidence.md",
+   "section": "Workup",
+   "source_line": 32,
+   "text": "- Baseline gadolinium brain MRI and chest/abdomen/pelvis CT. CROWN performed brain MRI every 8 weeks in all patients. Evidence for MRI over CT in staging comes from 332 potentially operable patients only (trend, P = .069). [^20][^38]",
+   "source_ids": [
+    "s20",
+    "s38"
+   ],
+   "location": "[20] Open-access full text: Methods, Results, Tables 1, 2, A1, Discussion. Supplement not retrieved. Retrieved 2026-12-13.; [38] Molecular features (ALK frequency), staging table captions (AJCC version 9), evaluation of brain metastasis. Partial text read 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-33",
+   "file": "evidence.md",
+   "section": "Workup",
+   "source_line": 33,
+   "text": "- Before starting, per label: cholesterol, triglycerides, ECG, fasting glucose and controlled blood pressure (lorlatinib); triglycerides (alectinib); fasting glucose and controlled blood pressure (brigatinib); liver tests, fasting glucose and uric acid (ensartinib); liver tests, serum creatinine and CPK (neladalkib). On-treatment checks are in the monitoring table. [^1][^2][^3][^4][^6]",
+   "source_ids": [
+    "s1",
+    "s2",
+    "s3",
+    "s4",
+    "s6"
+   ],
+   "location": "[1] Sections 1, 2.1 to 2.4, 5.1 to 5.8, 6.1, 8.2, 8.3, 8.6, 8.7, 12.3, 14.2, 17. Retrieved 2026-12-13.; [2] Sections 1, 2.1 to 2.7, 5.1 to 5.10, 6.1, 7.1, 8.2, 8.3, 8.6, 8.7, 14. Retrieved 2026-12-13.; [3] Sections 1, 2.1 to 2.6, 4, 5.1 to 5.8, 6.1, 7, 8.2, 8.3, 8.6, 8.7, 14. Retrieved 2026-12-13.; [4] Sections 1, 2.1 to 2.4, 4, 5.1 to 5.10, 6.1, 7.1, 8.2, 8.3, 8.6, 14.1. Retrieved 2026-12-13.; [6] Sections 1, 2.1 to 2.3, 4, 5.1 to 5.5, 6.1, 7.1, 8.2, 8.3, 12.3, 14.1. Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-34",
+   "file": "evidence.md",
+   "section": "Workup",
+   "source_line": 34,
+   "text": "- Reconcile drug interactions before prescribing (strong CYP3A inducers are contraindicated with lorlatinib) and confirm pregnancy status and a contraception plan (nonhormonal with lorlatinib and neladalkib). [^3][^6]",
+   "source_ids": [
+    "s3",
+    "s6"
+   ],
+   "location": "[3] Sections 1, 2.1 to 2.6, 4, 5.1 to 5.8, 6.1, 7, 8.2, 8.3, 8.6, 8.7, 14. Retrieved 2026-12-13.; [6] Sections 1, 2.1 to 2.3, 4, 5.1 to 5.5, 6.1, 7.1, 8.2, 8.3, 12.3, 14.1. Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-40",
+   "file": "evidence.md",
+   "section": "Commercial tests",
+   "source_line": 40,
+   "text": "| ALK IHC (VENTANA ALK D5F3 CDx) on tissue at diagnosis | ALK protein expression as a stand-alone test | FDA companion diagnostic for alectinib, lorlatinib, crizotinib and ceritinib; ALEX and CROWN selected patients by D5F3 IHC. CAP/IASLC/AMP lists IHC as an alternative to FISH [^1][^3][^10][^32] | A D5F3 CDx-positive result supports first-line ALK TKI without FISH confirmation. IHC does not name the partner, variant or co-mutations; send NGS in parallel when tissue allows [^1][^3][^10] |",
+   "source_ids": [
+    "s1",
+    "s3",
+    "s10",
+    "s32"
+   ],
+   "location": "[1] Sections 1, 2.1 to 2.4, 5.1 to 5.8, 6.1, 8.2, 8.3, 8.6, 8.7, 12.3, 14.2, 17. Retrieved 2026-12-13.; [3] Sections 1, 2.1 to 2.6, 4, 5.1 to 5.8, 6.1, 7, 8.2, 8.3, 8.6, 8.7, 14. Retrieved 2026-12-13.; [10] ALK NSCLC rows. Retrieved 2026-12-13.; [32] Abstract only. Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-41",
+   "file": "evidence.md",
+   "section": "Commercial tests",
+   "source_line": 41,
+   "text": "| Break-apart FISH (Vysis ALK) | ALK rearrangement by cytogenetics | Companion diagnostic for crizotinib, brigatinib and ensartinib; PROFILE 1014 selected by FISH. Central Vysis testing was negative in 20 of 275 locally selected ALTA-1L patients and in 9 local-positive eXalt3 patients [^2][^4][^5][^10][^22] | Discordance between local selection and central FISH occurs; the ITT results of ALTA-1L and eXalt3 include such patients [^2][^22] |",
+   "source_ids": [
+    "s2",
+    "s4",
+    "s5",
+    "s10",
+    "s22"
+   ],
+   "location": "[2] Sections 1, 2.1 to 2.7, 5.1 to 5.10, 6.1, 7.1, 8.2, 8.3, 8.6, 8.7, 14. Retrieved 2026-12-13.; [4] Sections 1, 2.1 to 2.4, 4, 5.1 to 5.10, 6.1, 7.1, 8.2, 8.3, 8.6, 14.1. Retrieved 2026-12-13.; [5] Sections 1.1, 2.1 to 2.9, 5.3 to 5.5, 8.6, 8.7, 14.1 (Study 1, PROFILE 1014). Retrieved 2026-12-13.; [10] ALK NSCLC rows. Retrieved 2026-12-13.; [22] Open-access full text: Methods, Results, Table, Discussion. Supplement not retrieved. Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-42",
+   "file": "evidence.md",
+   "section": "Commercial tests",
+   "source_line": 42,
+   "text": "| Tissue DNA NGS panel (for example FoundationOne CDx) | ALK fusion plus partner, variant and co-alterations | FDA companion diagnostic (tissue) for alectinib, brigatinib, crizotinib and ceritinib [^10] | Broad panel detects competing drivers; an ALK fusion directs first-line ALK TKI [^10][^32] |",
+   "source_ids": [
+    "s10",
+    "s32"
+   ],
+   "location": "[10] ALK NSCLC rows. Retrieved 2026-12-13.; [32] Abstract only. Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-43",
+   "file": "evidence.md",
+   "section": "Commercial tests",
+   "source_line": 43,
+   "text": "| RNA fusion NGS, or RNA after DNA-negative NGS | Was a fusion missed by DNA sequencing? | MSK: targeted RNAseq of 254 DNA driver-negative adenocarcinomas found a previously undetected alteration in 14%; fusions were enriched with TMB ≤5 mut/Mb (31% vs 7%) [^33] | Request RNA fusion testing when DNA NGS is driver-negative, especially with low TMB. Single-center detection study, not an outcome comparison [^33] |",
+   "source_ids": [
+    "s33"
+   ],
+   "location": "[33] Abstract only. Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-44",
+   "file": "evidence.md",
+   "section": "Commercial tests",
+   "source_line": 44,
+   "text": "| Plasma cfDNA NGS (FoundationOne Liquid CDx) | Fusion detection when tissue is limited | FDA plasma companion diagnostic for alectinib; the alectinib label permits plasma selection and directs tissue testing if plasma is negative. BFAST (single-arm): alectinib ORR 87.4% (95% CI 78.5 to 93.5) in 87 plasma-selected patients [^1][^10][^34] | Plasma is rule-in only. In ALTA-2/J-ALTA, ALK fusion was detectable in plasma in only 61% of 131 evaluable post-alectinib patients [^1][^29][^32] |",
+   "source_ids": [
+    "s1",
+    "s10",
+    "s29",
+    "s32",
+    "s34"
+   ],
+   "location": "[1] Sections 1, 2.1 to 2.4, 5.1 to 5.8, 6.1, 8.2, 8.3, 8.6, 8.7, 12.3, 14.2, 17. Retrieved 2026-12-13.; [10] ALK NSCLC rows. Retrieved 2026-12-13.; [29] Abstract only. Retrieved 2026-12-13.; [32] Abstract only. Retrieved 2026-12-13.; [34] Abstract only. Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-45",
+   "file": "evidence.md",
+   "section": "Commercial tests",
+   "source_line": 45,
+   "text": "| EML4-ALK variant (v1 vs v3) from NGS | Prognosis; resistance pattern | Variant 3 had more ALK resistance mutations than variant 1 after TKI (57% vs 30%), notably G1202R (32% vs 0%), in a retrospective 77-biopsy series. In CROWN (5-year, post hoc), lorlatinib median PFS was 64.3 months (v1) and 60.0 months (v3a/b) vs 7.4 and 5.6 months with crizotinib [^20][^28] | Prognostic and hypothesis-generating; no prospective trial has assigned first-line drug by variant. Do not delay treatment waiting for variant [^18][^20][^28] |",
+   "source_ids": [
+    "s18",
+    "s20",
+    "s28"
+   ],
+   "location": "[18] Abstract only. Retrieved 2026-12-13.; [20] Open-access full text: Methods, Results, Tables 1, 2, A1, Discussion. Supplement not retrieved. Retrieved 2026-12-13.; [28] Abstract only. Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-46",
+   "file": "evidence.md",
+   "section": "Commercial tests",
+   "source_line": 46,
+   "text": "| Resistance NGS at progression (tissue preferred; plasma acceptable) | On-target mutation, compound mutation, bypass, histologic change | ALK mutations in 20% of post-crizotinib vs 56% of post-second-generation biopsies; G1202R 2% vs 29% after alectinib (17 biopsies, all after prior crizotinib, i.e. second-line alectinib; the spectrum after first-line alectinib was not addressed) [^26]. After sequential TKIs including lorlatinib, 7 of 20 lorlatinib-resistant biopsies (35%) had compound ALK mutations [^27] | After a second-generation TKI, lorlatinib benefit concentrated in tumors with a tissue-detected ALK mutation (ORR 69% vs 27%; PFS 11.0 vs 5.4 months); plasma genotype did not separate PFS (7.3 vs 5.5 months, HR 0.81); after crizotinib only, efficacy was comparable with or without mutations [^25]. Plasma negativity does not exclude resistance mutations; rebiopsy tissue if transformation is suspected [^25][^29][^32] |",
+   "source_ids": [
+    "s25",
+    "s26",
+    "s27",
+    "s29",
+    "s32"
+   ],
+   "location": "[25] Abstract only. Retrieved 2026-12-13.; [26] Open-access full text: Results. Retrieved 2026-12-13.; [27] Abstract only. Retrieved 2026-12-13.; [29] Abstract only. Retrieved 2026-12-13.; [32] Abstract only. Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-47",
+   "file": "evidence.md",
+   "section": "Commercial tests",
+   "source_line": 47,
+   "text": "| PD-L1 IHC | Immunotherapy eligibility | IMMUNOTARGET: ORR 0% in 23 ALK-positive patients on PD-1/PD-L1 monotherapy (retrospective) [^30] | PD-L1 does not override an ALK fusion; reserve immunotherapy after targeted therapy and chemotherapy, if at all [^30] |",
+   "source_ids": [
+    "s30"
+   ],
+   "location": "[30] Abstract only. Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-51",
+   "file": "evidence.md",
+   "section": "Treatment selection and sequencing",
+   "source_line": 51,
+   "text": "Lorlatinib, alectinib, brigatinib and ensartinib each beat crizotinib in randomized first-line trials. None has been compared with another in a completed randomized trial; ALKAZAR (neladalkib vs alectinib) is recruiting. All post-progression efficacy figures below are single-arm. [^1][^2][^3][^4][^36]",
+   "source_ids": [
+    "s1",
+    "s2",
+    "s3",
+    "s4",
+    "s36"
+   ],
+   "location": "[1] Sections 1, 2.1 to 2.4, 5.1 to 5.8, 6.1, 8.2, 8.3, 8.6, 8.7, 12.3, 14.2, 17. Retrieved 2026-12-13.; [2] Sections 1, 2.1 to 2.7, 5.1 to 5.10, 6.1, 7.1, 8.2, 8.3, 8.6, 8.7, 14. Retrieved 2026-12-13.; [3] Sections 1, 2.1 to 2.6, 4, 5.1 to 5.8, 6.1, 7, 8.2, 8.3, 8.6, 8.7, 14. Retrieved 2026-12-13.; [4] Sections 1, 2.1 to 2.4, 4, 5.1 to 5.10, 6.1, 7.1, 8.2, 8.3, 8.6, 14.1. Retrieved 2026-12-13.; [36] Status, arms, primary outcome, eligibility. Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-55",
+   "file": "evidence.md",
+   "section": "Treatment selection and sequencing",
+   "source_line": 55,
+   "text": "| ALK TKI-naïve, no or asymptomatic CNS disease | Lorlatinib, alectinib or brigatinib (all labeled); ensartinib (labeled for ALK inhibitor-naïve). Crizotinib [^5] and ceritinib [^7] remain labeled, but crizotinib was the inferior comparator in every modern trial [^1][^2][^3][^4] | Versus crizotinib, PFS HR: lorlatinib 0.19 (5-year, investigator, post hoc; 5-year PFS 60% vs 8%) [^20], alectinib 0.43 (mature investigator PFS, median 34.8 vs 10.9 months) [^13], brigatinib 0.48 (BIRC, 24.0 vs 11.1 months) [^18], ensartinib 0.56 (label BICR, 25.8 vs 12.7 months) [^4]. OS: alectinib final HR 0.78 (0.56 to 1.08) [^14], brigatinib 0.81 (0.53 to 1.22) [^18], ensartinib 0.88 (0.63 to 1.23) [^4]; CROWN OS immature at 7 years [^21]. Cross-trial comparison only |",
+   "source_ids": [
+    "s1",
+    "s2",
+    "s3",
+    "s4",
+    "s5",
+    "s7",
+    "s13",
+    "s14",
+    "s18",
+    "s20",
+    "s21"
+   ],
+   "location": "[1] Sections 1, 2.1 to 2.4, 5.1 to 5.8, 6.1, 8.2, 8.3, 8.6, 8.7, 12.3, 14.2, 17. Retrieved 2026-12-13.; [2] Sections 1, 2.1 to 2.7, 5.1 to 5.10, 6.1, 7.1, 8.2, 8.3, 8.6, 8.7, 14. Retrieved 2026-12-13.; [3] Sections 1, 2.1 to 2.6, 4, 5.1 to 5.8, 6.1, 7, 8.2, 8.3, 8.6, 8.7, 14. Retrieved 2026-12-13.; [4] Sections 1, 2.1 to 2.4, 4, 5.1 to 5.10, 6.1, 7.1, 8.2, 8.3, 8.6, 14.1. Retrieved 2026-12-13.; [5] Sections 1.1, 2.1 to 2.9, 5.3 to 5.5, 8.6, 8.7, 14.1 (Study 1, PROFILE 1014). Retrieved 2026-12-13.; [7] Section 1 and recommended dosage only. Retrieved 2026-12-13.; [13] Abstract only. Retrieved 2026-12-13.; [14] Abstract only. Retrieved 2026-12-13.; [18] Abstract only. Retrieved 2026-12-13.; [20] Open-access full text: Methods, Results, Tables 1, 2, A1, Discussion. Supplement not retrieved. Retrieved 2026-12-13.; [21] Abstract only. Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-56",
+   "file": "evidence.md",
+   "section": "Treatment selection and sequencing",
+   "source_line": 56,
+   "text": "| Choosing lorlatinib vs a second-generation TKI | Shared decision: lorlatinib for the longest reported PFS and CNS protection, accepting CNS, mood and lipid toxicity; alectinib or brigatinib when that toxicity is unacceptable or psychiatric history is significant [^3][^20] | CROWN excluded severe psychiatric illness and recent or active suicidal ideation. Grade 3 to 4 adverse events 77% vs 57% with crizotinib at 5 years, mostly lipids, weight and blood pressure. No randomized lorlatinib vs alectinib data; MAIC analyses conflict and are not used for selection [^3][^20] |",
+   "source_ids": [
+    "s3",
+    "s20"
+   ],
+   "location": "[3] Sections 1, 2.1 to 2.6, 4, 5.1 to 5.8, 6.1, 7, 8.2, 8.3, 8.6, 8.7, 14. Retrieved 2026-12-13.; [20] Open-access full text: Methods, Results, Tables 1, 2, A1, Discussion. Supplement not retrieved. Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-57",
+   "file": "evidence.md",
+   "section": "Treatment selection and sequencing",
+   "source_line": 57,
+   "text": "| Baseline brain metastases | Favor a CNS-active agent; lorlatinib has the largest CNS data set [^20]. Local therapy for symptomatic lesions per multidisciplinary review | Intracranial ORR in measurable CNS disease vs crizotinib (labels): lorlatinib 82% vs 23% (n=17/13) [^3], alectinib 81% vs 50% (21/22) [^1], brigatinib 78% vs 26% (18/23) [^2], ensartinib 59% vs 21% (17/24) [^4]. CROWN 5-year (investigator, post hoc): freedom from intracranial progression 83% with lorlatinib in patients with baseline brain metastases [^20] |",
+   "source_ids": [
+    "s1",
+    "s2",
+    "s3",
+    "s4",
+    "s20"
+   ],
+   "location": "[1] Sections 1, 2.1 to 2.4, 5.1 to 5.8, 6.1, 8.2, 8.3, 8.6, 8.7, 12.3, 14.2, 17. Retrieved 2026-12-13.; [2] Sections 1, 2.1 to 2.7, 5.1 to 5.10, 6.1, 7.1, 8.2, 8.3, 8.6, 8.7, 14. Retrieved 2026-12-13.; [3] Sections 1, 2.1 to 2.6, 4, 5.1 to 5.8, 6.1, 7, 8.2, 8.3, 8.6, 8.7, 14. Retrieved 2026-12-13.; [4] Sections 1, 2.1 to 2.4, 4, 5.1 to 5.10, 6.1, 7.1, 8.2, 8.3, 8.6, 14.1. Retrieved 2026-12-13.; [20] Open-access full text: Methods, Results, Tables 1, 2, A1, Discussion. Supplement not retrieved. Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-58",
+   "file": "evidence.md",
+   "section": "Treatment selection and sequencing",
+   "source_line": 58,
+   "text": "| CNS protection (no baseline brain metastases) | Any CNS-active first-line agent [^1][^20][^22] | CROWN: 4 of 114 lorlatinib patients developed brain lesions (investigator; 96% estimated free of brain metastases at 5 years vs 27%) [^20]. ALEX: CNS as first progression 12% vs 45% with crizotinib [^1]. eXalt3 (interim, centrally confirmed mITT, no baseline brain metastases): new brain metastases at 12 months 4.2% vs 23.9% with crizotinib [^22] |",
+   "source_ids": [
+    "s1",
+    "s20",
+    "s22"
+   ],
+   "location": "[1] Sections 1, 2.1 to 2.4, 5.1 to 5.8, 6.1, 8.2, 8.3, 8.6, 8.7, 12.3, 14.2, 17. Retrieved 2026-12-13.; [20] Open-access full text: Methods, Results, Tables 1, 2, A1, Discussion. Supplement not retrieved. Retrieved 2026-12-13.; [22] Open-access full text: Methods, Results, Table, Discussion. Supplement not retrieved. Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-59",
+   "file": "evidence.md",
+   "section": "Treatment selection and sequencing",
+   "source_line": 59,
+   "text": "| Fusion found during first-line chemotherapy, or after one prior chemotherapy | Switch to an ALK TKI; timing is a clinical judgment [^2][^4] | ALTA-1L (27%), eXalt3 (32% per label; 76 of 290, 26%, in the JAMA Oncol report) and J-ALEX allowed one prior chemotherapy regimen; ALEX and CROWN did not allow prior systemic therapy for advanced disease. No data on switch timing [^1][^2][^3][^4][^15] |",
+   "source_ids": [
+    "s1",
+    "s2",
+    "s3",
+    "s4",
+    "s15"
+   ],
+   "location": "[1] Sections 1, 2.1 to 2.4, 5.1 to 5.8, 6.1, 8.2, 8.3, 8.6, 8.7, 12.3, 14.2, 17. Retrieved 2026-12-13.; [2] Sections 1, 2.1 to 2.7, 5.1 to 5.10, 6.1, 7.1, 8.2, 8.3, 8.6, 8.7, 14. Retrieved 2026-12-13.; [3] Sections 1, 2.1 to 2.6, 4, 5.1 to 5.8, 6.1, 7, 8.2, 8.3, 8.6, 8.7, 14. Retrieved 2026-12-13.; [4] Sections 1, 2.1 to 2.4, 4, 5.1 to 5.10, 6.1, 7.1, 8.2, 8.3, 8.6, 14.1. Retrieved 2026-12-13.; [15] Abstract only. Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-60",
+   "file": "evidence.md",
+   "section": "Treatment selection and sequencing",
+   "source_line": 60,
+   "text": "| Progression on alectinib (or another second-generation TKI) with ALK resistance mutation | Lorlatinib or neladalkib (labeled after alectinib as the only prior ALK TKI); resistance NGS first [^3][^6][^25] | Neladalkib after alectinib alone: ORR 49% (95% CI 37 to 62), n=67; G1202R subset 10/13. Lorlatinib after a second-generation TKI: ORR 69% with vs 27% without a tissue ALK mutation; label exploratory ORR 31% (n=13) after alectinib only. No randomized comparison [^3][^6][^25] |",
+   "source_ids": [
+    "s3",
+    "s6",
+    "s25"
+   ],
+   "location": "[3] Sections 1, 2.1 to 2.6, 4, 5.1 to 5.8, 6.1, 7, 8.2, 8.3, 8.6, 8.7, 14. Retrieved 2026-12-13.; [6] Sections 1, 2.1 to 2.3, 4, 5.1 to 5.5, 6.1, 7.1, 8.2, 8.3, 12.3, 14.1. Retrieved 2026-12-13.; [25] Abstract only. Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-61",
+   "file": "evidence.md",
+   "section": "Treatment selection and sequencing",
+   "source_line": 61,
+   "text": "| Progression on alectinib without an ALK mutation (bypass or unknown) | Clinical trial; lorlatinib, neladalkib or brigatinib are options with modest data; histology-appropriate chemotherapy [^3][^6][^25][^29] | Lorlatinib ORR 27% (tissue) without an ALK mutation. Brigatinib after alectinib (ALTA-2/J-ALTA, n=133): ORR 31%, median PFS 5.2 months; PFS 11.0 vs 3.5 months when plasma ALK fusion was undetectable vs detectable [^25][^29] |",
+   "source_ids": [
+    "s3",
+    "s6",
+    "s25",
+    "s29"
+   ],
+   "location": "[3] Sections 1, 2.1 to 2.6, 4, 5.1 to 5.8, 6.1, 7, 8.2, 8.3, 8.6, 8.7, 14. Retrieved 2026-12-13.; [6] Sections 1, 2.1 to 2.3, 4, 5.1 to 5.5, 6.1, 7.1, 8.2, 8.3, 12.3, 14.1. Retrieved 2026-12-13.; [25] Abstract only. Retrieved 2026-12-13.; [29] Abstract only. Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-62",
+   "file": "evidence.md",
+   "section": "Treatment selection and sequencing",
+   "source_line": 62,
+   "text": "| Progression on first-line lorlatinib | Resistance NGS; clinical trial; neladalkib only if the patient also has two or more prior ALK TKIs plus platinum (label); otherwise histology-appropriate chemotherapy [^6][^20] | CROWN end-of-treatment ctDNA (n=31): no new ALK mutations; bypass alterations predominated. No prospective data after first-line lorlatinib; neladalkib data come from patients who mostly had received both alectinib and lorlatinib (84%; order not reported) [^6][^20] |",
+   "source_ids": [
+    "s6",
+    "s20"
+   ],
+   "location": "[6] Sections 1, 2.1 to 2.3, 4, 5.1 to 5.5, 6.1, 7.1, 8.2, 8.3, 12.3, 14.1. Retrieved 2026-12-13.; [20] Open-access full text: Methods, Results, Tables 1, 2, A1, Discussion. Supplement not retrieved. Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-63",
+   "file": "evidence.md",
+   "section": "Treatment selection and sequencing",
+   "source_line": 63,
+   "text": "| Progression after two or more ALK TKIs (often both alectinib and lorlatinib) | Neladalkib if platinum chemotherapy has also been given (label); trial; platinum-pemetrexed if chemotherapy-naïve [^6][^8] | Neladalkib ORR 32% (24 to 40), n=155 (84% had both alectinib and lorlatinib; order not reported); G1202R ORR 71% (n=35), including compound mutations. Not approved after two TKIs without platinum; do not generalize to unrestricted second line [^6][^8] |",
+   "source_ids": [
+    "s6",
+    "s8"
+   ],
+   "location": "[6] Sections 1, 2.1 to 2.3, 4, 5.1 to 5.5, 6.1, 7.1, 8.2, 8.3, 12.3, 14.1. Retrieved 2026-12-13.; [8] Indication, ALKOVE-1 efficacy and dose paragraphs. Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-64",
+   "file": "evidence.md",
+   "section": "Treatment selection and sequencing",
+   "source_line": 64,
+   "text": "| Compound ALK mutations (for example G1202R plus L1196M) after sequential TKIs | Neladalkib (within label branches) or trial [^6][^27] | 16 neladalkib responders had G1202R with additional ALK mutations including compound mutations; denominators by compound genotype not reported in the label [^6]. Compound mutations arose in 35% of lorlatinib-resistant biopsies after sequential TKIs [^27] |",
+   "source_ids": [
+    "s6",
+    "s27"
+   ],
+   "location": "[6] Sections 1, 2.1 to 2.3, 4, 5.1 to 5.5, 6.1, 7.1, 8.2, 8.3, 12.3, 14.1. Retrieved 2026-12-13.; [27] Abstract only. Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-65",
+   "file": "evidence.md",
+   "section": "Treatment selection and sequencing",
+   "source_line": 65,
+   "text": "| Oligoprogression or CNS-only progression on an effective TKI | Local therapy (SRS, SBRT or surgery) and continue the same TKI; see lung/nsclc/cns-oligometastatic-progression [^31] | Retrospective series (crizotinib or erlotinib): after local therapy and TKI continuation, median PFS2 6.2 months (25 patients, 15 ALK-positive). No ALK-specific randomized evidence [^31] |",
+   "source_ids": [
+    "s31"
+   ],
+   "location": "[31] Abstract only. Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-66",
+   "file": "evidence.md",
+   "section": "Treatment selection and sequencing",
+   "source_line": 66,
+   "text": "| Intolerance without progression | Label dose reduction first; switch to another ALK TKI with a different toxicity profile [^1][^2][^3][^4] | CROWN: lorlatinib dose reduction within 16 weeks did not appear to shorten PFS or time to intracranial progression (post hoc) [^20]. No prospective intolerance-switch ALK cohort retrieved |",
+   "source_ids": [
+    "s1",
+    "s2",
+    "s3",
+    "s4",
+    "s20"
+   ],
+   "location": "[1] Sections 1, 2.1 to 2.4, 5.1 to 5.8, 6.1, 8.2, 8.3, 8.6, 8.7, 12.3, 14.2, 17. Retrieved 2026-12-13.; [2] Sections 1, 2.1 to 2.7, 5.1 to 5.10, 6.1, 7.1, 8.2, 8.3, 8.6, 8.7, 14. Retrieved 2026-12-13.; [3] Sections 1, 2.1 to 2.6, 4, 5.1 to 5.8, 6.1, 7, 8.2, 8.3, 8.6, 8.7, 14. Retrieved 2026-12-13.; [4] Sections 1, 2.1 to 2.4, 4, 5.1 to 5.10, 6.1, 7.1, 8.2, 8.3, 8.6, 14.1. Retrieved 2026-12-13.; [20] Open-access full text: Methods, Results, Tables 1, 2, A1, Discussion. Supplement not retrieved. Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-67",
+   "file": "evidence.md",
+   "section": "Treatment selection and sequencing",
+   "source_line": 67,
+   "text": "| ALK TKI options exhausted | Platinum-pemetrexed (nonsquamous) or trial; avoid PD-1/PD-L1 monotherapy [^23][^30] | First-line pemetrexed-platinum ORR 45% and PFS 7.0 months in PROFILE 1014 (before TKI exposure). IMMUNOTARGET ALK ORR 0% (n=23). No randomized chemotherapy or chemoimmunotherapy data after modern ALK TKIs were retrieved; ALK-positive subgroup results from chemoimmunotherapy trials could not be verified from open-access sources (gap) [^23][^30] |",
+   "source_ids": [
+    "s23",
+    "s30"
+   ],
+   "location": "[23] Abstract only. Retrieved 2026-12-13.; [30] Abstract only. Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-71",
+   "file": "evidence.md",
+   "section": "Approved drugs and regimens",
+   "source_line": 71,
+   "text": "All agents are continuous oral monotherapy until progression or unacceptable toxicity, with no fixed duration in the metastatic setting. None is approved in combination. Neladalkib is the only accelerated approval; no ALK drug appears on the FDA withdrawn accelerated-approval list (content current 5 October 2026). [^1][^2][^3][^4][^5][^6][^11]",
+   "source_ids": [
+    "s1",
+    "s2",
+    "s3",
+    "s4",
+    "s5",
+    "s6",
+    "s11"
+   ],
+   "location": "[1] Sections 1, 2.1 to 2.4, 5.1 to 5.8, 6.1, 8.2, 8.3, 8.6, 8.7, 12.3, 14.2, 17. Retrieved 2026-12-13.; [2] Sections 1, 2.1 to 2.7, 5.1 to 5.10, 6.1, 7.1, 8.2, 8.3, 8.6, 8.7, 14. Retrieved 2026-12-13.; [3] Sections 1, 2.1 to 2.6, 4, 5.1 to 5.8, 6.1, 7, 8.2, 8.3, 8.6, 8.7, 14. Retrieved 2026-12-13.; [4] Sections 1, 2.1 to 2.4, 4, 5.1 to 5.10, 6.1, 7.1, 8.2, 8.3, 8.6, 14.1. Retrieved 2026-12-13.; [5] Sections 1.1, 2.1 to 2.9, 5.3 to 5.5, 8.6, 8.7, 14.1 (Study 1, PROFILE 1014). Retrieved 2026-12-13.; [6] Sections 1, 2.1 to 2.3, 4, 5.1 to 5.5, 6.1, 7.1, 8.2, 8.3, 12.3, 14.1. Retrieved 2026-12-13.; [11] Full list checked for ALK agents. Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-75",
+   "file": "evidence.md",
+   "section": "Approved drugs and regimens",
+   "source_line": 75,
+   "text": "| Lorlatinib. Adults with metastatic ALK-positive NSCLC detected by an FDA-approved test | 100 mg once daily with or without food. Missed dose: take unless the next dose is due within 4 hours; vomiting: no extra dose [^3] | 75 then 50 mg; stop if 50 mg not tolerated. Severe hepatic impairment (Child-Pugh C) 50 mg; CLcr 15 to <30 mL/min 75 mg [^3] | Strong CYP3A inducers contraindicated (severe hepatotoxicity with rifampin); stop them 3 half-lives before. Moderate inducers: avoid or 125 mg. Strong inhibitors or fluconazole: avoid or 75 mg. Lorlatinib is a moderate CYP3A and P-gp inducer: review CYP3A and P-gp substrate co-medications (avoid certain sensitive substrates; if unavoidable, adjust the substrate per its label), and hormonal contraceptives may be ineffective: nonhormonal contraception during and 6 months after (female), 3 months (male partner); no breastfeeding for 7 days [^3] |",
+   "source_ids": [
+    "s3"
+   ],
+   "location": "[3] Sections 1, 2.1 to 2.6, 4, 5.1 to 5.8, 6.1, 7, 8.2, 8.3, 8.6, 8.7, 14. Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-76",
+   "file": "evidence.md",
+   "section": "Approved drugs and regimens",
+   "source_line": 76,
+   "text": "| Alectinib. Adults with metastatic ALK-positive NSCLC detected by an FDA-approved test (tissue or plasma) | 600 mg twice daily with food; swallow whole. Missed or vomited dose: take the next at the scheduled time [^1] | 450 then 300 mg twice daily; stop if 300 mg not tolerated. Child-Pugh C: 450 mg twice daily. Severe renal impairment not studied [^1] | No clinically meaningful exposure change with posaconazole, rifampin or esomeprazole. Sun protection during and 7 days after. Contraception 5 weeks (female), 3 months (male partner); no breastfeeding for 1 week [^1] |",
+   "source_ids": [
+    "s1"
+   ],
+   "location": "[1] Sections 1, 2.1 to 2.4, 5.1 to 5.8, 6.1, 8.2, 8.3, 8.6, 8.7, 12.3, 14.2, 17. Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-77",
+   "file": "evidence.md",
+   "section": "Approved drugs and regimens",
+   "source_line": 77,
+   "text": "| Brigatinib. Adults with metastatic ALK-positive NSCLC detected by an FDA-approved test | 90 mg once daily for 7 days, then 180 mg once daily, with or without food. Restart at 90 mg for 7 days after an interruption of 14 days or more for reasons other than adverse reactions. Missed or vomited dose: no extra dose [^2] | 180 to 120 to 90 to 60 mg; no re-escalation after reduction. Child-Pugh C: reduce about 40%. CLcr 15 to 29 mL/min: reduce about 50% [^2] | Avoid strong or moderate CYP3A inhibitors (reduce about 50% or 40% if unavoidable) and strong inducers. Avoid moderate inducers; if unavoidable, increase in 30 mg steps after 7 days at the current dose, up to twice the dose tolerated before the inducer. Sun protection during and 5 days after. Contraception at least 4 months (female), 3 months (male partner); no breastfeeding for 1 week [^2] |",
+   "source_ids": [
+    "s2"
+   ],
+   "location": "[2] Sections 1, 2.1 to 2.7, 5.1 to 5.10, 6.1, 7.1, 8.2, 8.3, 8.6, 8.7, 14. Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-78",
+   "file": "evidence.md",
+   "section": "Approved drugs and regimens",
+   "source_line": 78,
+   "text": "| Ensartinib. Adults with locally advanced or metastatic ALK-positive NSCLC detected by an FDA-approved test, without a prior ALK inhibitor. Approved 18 December 2024 | 225 mg once daily with or without food. Missed dose: take unless the next dose is due within 12 hours [^4][^9] | 200 then 150 mg; no re-escalation. Avoid in severe hepatic impairment; monitor in moderate. Contains tartrazine; contraindicated with prior severe hypersensitivity to it [^4] | Avoid strong or moderate CYP3A inhibitors and inducers and P-gp inhibitors (not clinically studied). Limit sun for 1 week after stopping. Contraception and no breastfeeding for 1 week after the last dose [^4] |",
+   "source_ids": [
+    "s4",
+    "s9"
+   ],
+   "location": "[4] Sections 1, 2.1 to 2.4, 4, 5.1 to 5.10, 6.1, 7.1, 8.2, 8.3, 8.6, 14.1. Retrieved 2026-12-13.; [9] Indication and eXalt3 paragraphs. Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-79",
+   "file": "evidence.md",
+   "section": "Approved drugs and regimens",
+   "source_line": 79,
+   "text": "| Neladalkib. Adults with locally advanced or metastatic ALK-positive NSCLC after alectinib as the only prior ALK TKI, or after two or more ALK TKIs and platinum chemotherapy, in the unresectable or metastatic setting. Accelerated approval 17 November 2026 on ORR and DOR; continued approval contingent on confirmatory trial | 150 mg once daily with or without food. Missed by more than 12 hours: skip; vomiting: no extra dose [^6][^8] | 100 then 50 mg; stop if 50 mg not tolerated. Severe hepatic impairment, eGFR <30 and dialysis not studied [^6] | Avoid strong or moderate CYP3A inhibitors and inducers. Nonhormonal contraception during and 2 weeks after (effect on hormonal contraception unknown); male partner 2 weeks; no breastfeeding for 2 weeks [^6] |",
+   "source_ids": [
+    "s6",
+    "s8"
+   ],
+   "location": "[6] Sections 1, 2.1 to 2.3, 4, 5.1 to 5.5, 6.1, 7.1, 8.2, 8.3, 12.3, 14.1. Retrieved 2026-12-13.; [8] Indication, ALKOVE-1 efficacy and dose paragraphs. Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-80",
+   "file": "evidence.md",
+   "section": "Approved drugs and regimens",
+   "source_line": 80,
+   "text": "| Crizotinib. Adults with metastatic ALK- or ROS1-positive NSCLC detected by an FDA-approved test. Historical first-line standard and trial comparator | 250 mg twice daily with or without food. Missed dose: make up unless the next is due within 6 hours [^5] | 200 mg twice daily, then 250 mg daily. Moderate hepatic impairment 200 mg twice daily; severe hepatic impairment or CLcr <30 without dialysis 250 mg daily [^5] | Avoid strong CYP3A inhibitors (or 250 mg daily) and bradycardic drugs (beta-blockers, nondihydropyridine calcium-channel blockers, clonidine, digoxin) [^5] |",
+   "source_ids": [
+    "s5"
+   ],
+   "location": "[5] Sections 1.1, 2.1 to 2.9, 5.3 to 5.5, 8.6, 8.7, 14.1 (Study 1, PROFILE 1014). Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-82",
+   "file": "evidence.md",
+   "section": "Approved drugs and regimens",
+   "source_line": 82,
+   "text": "- Ceritinib (450 mg daily with food) remains labeled for metastatic ALK-positive NSCLC but has no first-line randomized comparison with a newer agent in the retrieved evidence; it is not detailed further. [^7]",
+   "source_ids": [
+    "s7"
+   ],
+   "location": "[7] Section 1 and recommended dosage only. Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-83",
+   "file": "evidence.md",
+   "section": "Approved drugs and regimens",
+   "source_line": 83,
+   "text": "- J-ALEX used alectinib 300 mg twice daily, not the US label dose of 600 mg twice daily. [^1][^15]",
+   "source_ids": [
+    "s1",
+    "s15"
+   ],
+   "location": "[1] Sections 1, 2.1 to 2.4, 5.1 to 5.8, 6.1, 8.2, 8.3, 8.6, 8.7, 12.3, 14.2, 17. Retrieved 2026-12-13.; [15] Abstract only. Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-87",
+   "file": "evidence.md",
+   "section": "Counseling, toxicity, and monitoring",
+   "source_line": 87,
+   "text": "- Benefit framing: treatment aims for prolonged disease control, not cure. Randomized benefit is versus crizotinib; there is no head-to-head comparison among lorlatinib, alectinib, brigatinib and ensartinib. [^1][^2][^3][^4]",
+   "source_ids": [
+    "s1",
+    "s2",
+    "s3",
+    "s4"
+   ],
+   "location": "[1] Sections 1, 2.1 to 2.4, 5.1 to 5.8, 6.1, 8.2, 8.3, 8.6, 8.7, 12.3, 14.2, 17. Retrieved 2026-12-13.; [2] Sections 1, 2.1 to 2.7, 5.1 to 5.10, 6.1, 7.1, 8.2, 8.3, 8.6, 8.7, 14. Retrieved 2026-12-13.; [3] Sections 1, 2.1 to 2.6, 4, 5.1 to 5.8, 6.1, 7, 8.2, 8.3, 8.6, 8.7, 14. Retrieved 2026-12-13.; [4] Sections 1, 2.1 to 2.4, 4, 5.1 to 5.10, 6.1, 7.1, 8.2, 8.3, 8.6, 14.1. Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-88",
+   "file": "evidence.md",
+   "section": "Counseling, toxicity, and monitoring",
+   "source_line": 88,
+   "text": "- Lorlatinib: alive without progression at 5 years about 60 in 100 vs 8 in 100 with crizotinib, and 55 vs 3 in 100 at 7 years (investigator-assessed, post hoc); overall survival not yet reported. [^20][^21]",
+   "source_ids": [
+    "s20",
+    "s21"
+   ],
+   "location": "[20] Open-access full text: Methods, Results, Tables 1, 2, A1, Discussion. Supplement not retrieved. Retrieved 2026-12-13.; [21] Abstract only. Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-89",
+   "file": "evidence.md",
+   "section": "Counseling, toxicity, and monitoring",
+   "source_line": 89,
+   "text": "- Alectinib: median PFS 34.8 vs 10.9 months with crizotinib; final median overall survival 81.1 vs 54.2 months (HR 0.78, 95% CI 0.56 to 1.08; not statistically confirmed). [^13][^14]",
+   "source_ids": [
+    "s13",
+    "s14"
+   ],
+   "location": "[13] Abstract only. Retrieved 2026-12-13.; [14] Abstract only. Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-90",
+   "file": "evidence.md",
+   "section": "Counseling, toxicity, and monitoring",
+   "source_line": 90,
+   "text": "- Brigatinib: 3-year PFS 43% vs 19% with crizotinib (BIRC); OS HR 0.81, not significant. Ensartinib: median PFS 25.8 vs 12.7 months; OS HR 0.88, not significant. [^4][^18]",
+   "source_ids": [
+    "s4",
+    "s18"
+   ],
+   "location": "[4] Sections 1, 2.1 to 2.4, 4, 5.1 to 5.10, 6.1, 7.1, 8.2, 8.3, 8.6, 14.1. Retrieved 2026-12-13.; [18] Abstract only. Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-91",
+   "file": "evidence.md",
+   "section": "Counseling, toxicity, and monitoring",
+   "source_line": 91,
+   "text": "- Neladalkib after alectinib: tumor shrinkage in 49 in 100 (single-arm, no randomized comparator); after two or more ALK TKIs plus chemotherapy, 32 in 100. [^6]",
+   "source_ids": [
+    "s6"
+   ],
+   "location": "[6] Sections 1, 2.1 to 2.3, 4, 5.1 to 5.5, 6.1, 7.1, 8.2, 8.3, 12.3, 14.1. Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-95",
+   "file": "evidence.md",
+   "section": "Counseling, toxicity, and monitoring",
+   "source_line": 95,
+   "text": "| Lorlatinib (CROWN n=149, label and 5-year) | Label: serious 34%, fatal 3.4%. 5-year all-cause grade 3 to 4 77% vs 57% with crizotinib [^3][^20] | Label 6.7%; dose reduction 21%. 5-year all-cause 11% (both arms) [^3][^20] | 5-year any grade: hypercholesterolemia 72% (grade 3 to 4 21%), hypertriglyceridemia 66% (25%), edema 57%, peripheral neuropathy 44%, weight gain 44% (grade 3 23%), cognitive 28%, hypertension 26% (12%), mood 21% [^20]. Pooled label: CNS effects 52%, psychotic effects 7%, seizures 1.9%, AV block 1.9%, ILD 1.9% [^3] |",
+   "source_ids": [
+    "s3",
+    "s20"
+   ],
+   "location": "[3] Sections 1, 2.1 to 2.6, 4, 5.1 to 5.8, 6.1, 7, 8.2, 8.3, 8.6, 8.7, 14. Retrieved 2026-12-13.; [20] Open-access full text: Methods, Results, Tables 1, 2, A1, Discussion. Supplement not retrieved. Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-96",
+   "file": "evidence.md",
+   "section": "Counseling, toxicity, and monitoring",
+   "source_line": 96,
+   "text": "| Alectinib (ALEX n=152, label) | Serious 28%; grade ≥3 41%; fatal 3.3% [^1] | 11%; dose reduction 17% [^1] | Pooled label: hepatotoxicity 41% (grade ≥3 8%), CPK increase 56%, myalgia 31%, edema 29%, bradycardia 11%, renal impairment 12%, ILD 1.3%; hypertriglyceridemia 57% in NP28761 [^1] |",
+   "source_ids": [
+    "s1"
+   ],
+   "location": "[1] Sections 1, 2.1 to 2.4, 5.1 to 5.8, 6.1, 8.2, 8.3, 8.6, 8.7, 12.3, 14.2, 17. Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-97",
+   "file": "evidence.md",
+   "section": "Counseling, toxicity, and monitoring",
+   "source_line": 97,
+   "text": "| Brigatinib (ALTA-1L n=136, label) | Serious 33%; fatal 2.9% [^2] | 13%; dose reduction 38% [^2] | CPK increase 81% (grade 3 to 4 24%), lipase 59% (17%), AST 72%, hyperglycemia 56%, hypertension 32% (grade 3 13%), ILD 5.1% (2.9% within 8 days), heart rate <50 8.1%, visual disturbance 7.4% [^2] |",
+   "source_ids": [
+    "s2"
+   ],
+   "location": "[2] Sections 1, 2.1 to 2.7, 5.1 to 5.10, 6.1, 7.1, 8.2, 8.3, 8.6, 8.7, 14. Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-98",
+   "file": "evidence.md",
+   "section": "Counseling, toxicity, and monitoring",
+   "source_line": 98,
+   "text": "| Ensartinib (eXalt3 n=143, label; pooled n=458) | Serious 23%; fatal 0.7% (eXalt3) [^4] | 12% (eXalt3) [^4] | Pooled: rash 72% (grade 3 12%), pruritus 32%, ALT increase 59%, ILD 5%, increased glucose 44%, CPK increase 43%, bradycardia 6%, visual disturbance 8% [^4] |",
+   "source_ids": [
+    "s4"
+   ],
+   "location": "[4] Sections 1, 2.1 to 2.4, 4, 5.1 to 5.10, 6.1, 7.1, 8.2, 8.3, 8.6, 14.1. Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-99",
+   "file": "evidence.md",
+   "section": "Counseling, toxicity, and monitoring",
+   "source_line": 99,
+   "text": "| Neladalkib (label; serious, fatal, discontinuation and reduction rates from the NSCLC set n=656; toxicities from the pooled set n=700) | Serious 30%; fatal 1.1% (NSCLC set) [^6] | 5%; dose reduction 17% (NSCLC set) [^6] | Pooled: hepatotoxicity 56% (grade 3 18%, grade 4 7%), musculoskeletal pain 33%, dysgeusia 24%, peripheral neuropathy 23%, CPK increase 28%, creatinine increase 24%, ocular toxicity 14% [^6] |",
+   "source_ids": [
+    "s6"
+   ],
+   "location": "[6] Sections 1, 2.1 to 2.3, 4, 5.1 to 5.5, 6.1, 7.1, 8.2, 8.3, 12.3, 14.1. Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-100",
+   "file": "evidence.md",
+   "section": "Counseling, toxicity, and monitoring",
+   "source_line": 100,
+   "text": "| Crizotinib (comparator) | 5-year CROWN all-cause grade 3 to 4 57% [^20] | 11% (CROWN all-cause) [^20] | Vision disorder 40%, diarrhea 53%, nausea 53%, edema 43% in CROWN; bradycardia 13% and QTcF ≥500 ms 2.1% across NSCLC trials [^5][^20] |",
+   "source_ids": [
+    "s5",
+    "s20"
+   ],
+   "location": "[5] Sections 1.1, 2.1 to 2.9, 5.3 to 5.5, 8.6, 8.7, 14.1 (Study 1, PROFILE 1014). Retrieved 2026-12-13.; [20] Open-access full text: Methods, Results, Tables 1, 2, A1, Discussion. Supplement not retrieved. Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-102",
+   "file": "evidence.md",
+   "section": "Counseling, toxicity, and monitoring",
+   "source_line": 102,
+   "text": "These rates come from separate safety populations with different definitions (label adverse reactions vs all-causality trial events); compare like with like only. [^1][^2][^3][^4][^6][^20]",
+   "source_ids": [
+    "s1",
+    "s2",
+    "s3",
+    "s4",
+    "s6",
+    "s20"
+   ],
+   "location": "[1] Sections 1, 2.1 to 2.4, 5.1 to 5.8, 6.1, 8.2, 8.3, 8.6, 8.7, 12.3, 14.2, 17. Retrieved 2026-12-13.; [2] Sections 1, 2.1 to 2.7, 5.1 to 5.10, 6.1, 7.1, 8.2, 8.3, 8.6, 8.7, 14. Retrieved 2026-12-13.; [3] Sections 1, 2.1 to 2.6, 4, 5.1 to 5.8, 6.1, 7, 8.2, 8.3, 8.6, 8.7, 14. Retrieved 2026-12-13.; [4] Sections 1, 2.1 to 2.4, 4, 5.1 to 5.10, 6.1, 7.1, 8.2, 8.3, 8.6, 14.1. Retrieved 2026-12-13.; [6] Sections 1, 2.1 to 2.3, 4, 5.1 to 5.5, 6.1, 7.1, 8.2, 8.3, 12.3, 14.1. Retrieved 2026-12-13.; [20] Open-access full text: Methods, Results, Tables 1, 2, A1, Discussion. Supplement not retrieved. Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-108",
+   "file": "evidence.md",
+   "section": "On-treatment monitoring",
+   "source_line": 108,
+   "text": "| Lorlatinib | Cholesterol and triglycerides before, at 1 and 2 months, then periodically; ECG before and periodically; blood pressure after 2 weeks then at least monthly; fasting glucose before and periodically [^3] | Lipid rise median onset 15 days; 83% started lipid-lowering drugs (median day 17); label: initiate or increase lipid-lowering agents. The CROWN investigators' pragmatic guide (not the label) advises a statin such as rosuvastatin or pravastatin at the first sign of hyperlipidemia, escalating the dose or adding a second agent if lipids stay high [^3][^20]. Grade 4 lipids: hold, resume same dose. CNS effects: grade 1 continue or hold; grade 2 to 3 hold then reduce; grade 4 stop. Second-degree AV block: hold until PR <200 ms, reduce. Any treatment-related ILD: stop permanently [^3] |",
+   "source_ids": [
+    "s3",
+    "s20"
+   ],
+   "location": "[3] Sections 1, 2.1 to 2.6, 4, 5.1 to 5.8, 6.1, 7, 8.2, 8.3, 8.6, 8.7, 14. Retrieved 2026-12-13.; [20] Open-access full text: Methods, Results, Tables 1, 2, A1, Discussion. Supplement not retrieved. Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-109",
+   "file": "evidence.md",
+   "section": "On-treatment monitoring",
+   "source_line": 109,
+   "text": "| Alectinib | Liver tests every 2 weeks for 3 months then monthly; CPK every 2 weeks in month 1; triglycerides before and periodically; heart rate and blood pressure regularly [^1] | ALT/AST >5 times ULN: hold, resume reduced; >3 times ULN with bilirubin >2 times ULN: stop. Symptomatic bradycardia: hold, review rate-slowing drugs. Any treatment-related ILD: stop. Triglycerides ≥500 mg/dL: hold. Suspected hemolytic anemia: hold [^1] |",
+   "source_ids": [
+    "s1"
+   ],
+   "location": "[1] Sections 1, 2.1 to 2.4, 5.1 to 5.8, 6.1, 8.2, 8.3, 8.6, 8.7, 12.3, 14.2, 17. Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-110",
+   "file": "evidence.md",
+   "section": "On-treatment monitoring",
+   "source_line": 110,
+   "text": "| Brigatinib | Blood pressure after 2 weeks then monthly; heart rate; CPK, lipase, amylase and liver tests (especially first 3 months); fasting glucose before and periodically [^2] | New cough or dyspnea in the first week: hold and evaluate before escalating to 180 mg; grade 3 to 4 ILD: stop. Grade 2 to 3 visual disturbance: hold and refer, resume reduced. Grade 3 to 4 CPK with grade ≥2 muscle symptoms: hold [^2] |",
+   "source_ids": [
+    "s2"
+   ],
+   "location": "[2] Sections 1, 2.1 to 2.7, 5.1 to 5.10, 6.1, 7.1, 8.2, 8.3, 8.6, 8.7, 14. Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-111",
+   "file": "evidence.md",
+   "section": "On-treatment monitoring",
+   "source_line": 111,
+   "text": "| Ensartinib | Liver tests at baseline, every 2 weeks in cycle 1, then monthly; fasting glucose at baseline; uric acid before and periodically; heart rate; CPK [^4] | Rash: topical then oral steroids; grade 3 hold, grade 4 stop. Any confirmed ILD: stop. Grade 3 to 4 ALT/AST with bilirubin ≤2 times ULN: hold, resume reduced. Life-threatening bradycardia without a contributing drug, or grade 4 visual disturbance: stop [^4] |",
+   "source_ids": [
+    "s4"
+   ],
+   "location": "[4] Sections 1, 2.1 to 2.4, 4, 5.1 to 5.10, 6.1, 7.1, 8.2, 8.3, 8.6, 14.1. Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-112",
+   "file": "evidence.md",
+   "section": "On-treatment monitoring",
+   "source_line": 112,
+   "text": "| Neladalkib | Liver tests every 2 weeks for 2 months then monthly; creatinine every 2 weeks in month 1; CPK every 2 weeks for 2 months; vision at regular intervals [^6] | ALT/AST >3 times ULN (grade 2 to 3) with bilirubin ≤2 times ULN: hold until grade ≤1 or baseline, resume the same dose, reduce on recurrence at grade ≥2. Grade 4 (>20 times ULN): hold, resume reduced; stop on recurrent grade ≥3. ALT/AST >3 times ULN with bilirubin >2 times ULN without cholestasis or hemolysis: stop. Grade 3 renal toxicity: hold; grade 4: stop. Visual symptoms: refer to eye care; retinal pigment epithelium detachment persisting beyond 14 days: reduce [^6] |",
+   "source_ids": [
+    "s6"
+   ],
+   "location": "[6] Sections 1, 2.1 to 2.3, 4, 5.1 to 5.5, 6.1, 7.1, 8.2, 8.3, 12.3, 14.1. Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-113",
+   "file": "evidence.md",
+   "section": "On-treatment monitoring",
+   "source_line": 113,
+   "text": "| Crizotinib | Liver tests every 2 weeks for 2 months then monthly; CBC with differential weekly in month 1 then monthly; heart rate and blood pressure; monthly visual symptom review; ECG if at QT risk [^5] | Symptomatic bradycardia: hold and review drugs. Grade 3 to 4 ocular disorder or severe visual loss without another cause: stop [^5] |",
+   "source_ids": [
+    "s5"
+   ],
+   "location": "[5] Sections 1.1, 2.1 to 2.9, 5.3 to 5.5, 8.6, 8.7, 14.1 (Study 1, PROFILE 1014). Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-115",
+   "file": "evidence.md",
+   "section": "On-treatment monitoring",
+   "source_line": 115,
+   "text": "- Urgent contact: new cough or breathlessness (especially in the first week of brigatinib), fainting or slow pulse, confusion, mood change, hallucinations or suicidal thoughts on lorlatinib, sudden vision change, jaundice or dark urine, reduced urine output, severe muscle pain, or abdominal pain with vomiting. [^1][^2][^3][^4][^6]",
+   "source_ids": [
+    "s1",
+    "s2",
+    "s3",
+    "s4",
+    "s6"
+   ],
+   "location": "[1] Sections 1, 2.1 to 2.4, 5.1 to 5.8, 6.1, 8.2, 8.3, 8.6, 8.7, 12.3, 14.2, 17. Retrieved 2026-12-13.; [2] Sections 1, 2.1 to 2.7, 5.1 to 5.10, 6.1, 7.1, 8.2, 8.3, 8.6, 8.7, 14. Retrieved 2026-12-13.; [3] Sections 1, 2.1 to 2.6, 4, 5.1 to 5.8, 6.1, 7, 8.2, 8.3, 8.6, 8.7, 14. Retrieved 2026-12-13.; [4] Sections 1, 2.1 to 2.4, 4, 5.1 to 5.10, 6.1, 7.1, 8.2, 8.3, 8.6, 14.1. Retrieved 2026-12-13.; [6] Sections 1, 2.1 to 2.3, 4, 5.1 to 5.5, 6.1, 7.1, 8.2, 8.3, 12.3, 14.1. Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-116",
+   "file": "evidence.md",
+   "section": "On-treatment monitoring",
+   "source_line": 116,
+   "text": "- Timing to discuss: with lorlatinib, any-grade hyperlipidemia began at a median of 0.5 months, and edema, weight gain, CNS adverse events and peripheral neuropathy at medians of 2 to 4 months (CROWN post hoc). [^37]",
+   "source_ids": [
+    "s37"
+   ],
+   "location": "[37] Abstract only. Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-122",
+   "file": "evidence.md",
+   "section": "Surveillance and treatment de-escalation",
+   "source_line": 122,
+   "text": "| CROWN | Tumor assessments including brain MRI every 8 weeks in all patients [^20] |",
+   "source_ids": [
+    "s20"
+   ],
+   "location": "[20] Open-access full text: Methods, Results, Tables 1, 2, A1, Discussion. Supplement not retrieved. Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-123",
+   "file": "evidence.md",
+   "section": "Surveillance and treatment de-escalation",
+   "source_line": 123,
+   "text": "| eXalt3 | Chest, abdomen, pelvis, head and bone imaging every 8 weeks for up to 19 months, then every 12 weeks [^22] |",
+   "source_ids": [
+    "s22"
+   ],
+   "location": "[22] Open-access full text: Methods, Results, Table, Discussion. Supplement not retrieved. Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-125",
+   "file": "evidence.md",
+   "section": "Surveillance and treatment de-escalation",
+   "source_line": 125,
+   "text": "- These are trial schedules, not a validated surveillance cadence; include brain MRI given the CNS relapse pattern, and image early for neurologic or respiratory symptoms. [^20][^22]",
+   "source_ids": [
+    "s20",
+    "s22"
+   ],
+   "location": "[20] Open-access full text: Methods, Results, Tables 1, 2, A1, Discussion. Supplement not retrieved. Retrieved 2026-12-13.; [22] Open-access full text: Methods, Results, Table, Discussion. Supplement not retrieved. Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-126",
+   "file": "evidence.md",
+   "section": "Surveillance and treatment de-escalation",
+   "source_line": 126,
+   "text": "- Continue an effective TKI indefinitely. CROWN investigators reported that patients without progression at 24 months on lorlatinib had a 79% probability of remaining progression-free at year 7, which supports continuation, not stopping. [^21]",
+   "source_ids": [
+    "s21"
+   ],
+   "location": "[21] Abstract only. Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-127",
+   "file": "evidence.md",
+   "section": "Surveillance and treatment de-escalation",
+   "source_line": 127,
+   "text": "- Reduce the dose for toxicity before switching (see Intolerance without progression; post hoc CROWN analysis). [^20]",
+   "source_ids": [
+    "s20"
+   ],
+   "location": "[20] Open-access full text: Methods, Results, Tables 1, 2, A1, Discussion. Supplement not retrieved. Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-134",
+   "file": "evidence.md",
+   "section": "Landmark evidence",
+   "source_line": 134,
+   "text": "| CROWN (lorlatinib) | No prior systemic therapy for advanced disease; ECOG 0 to 2; D5F3 IHC; asymptomatic CNS metastases allowed; severe psychiatric illness excluded | 296 randomized (149 vs 147) | 100 mg daily until progression | Crizotinib 250 mg twice daily | Interim BICR PFS NR vs 9.3 months, HR 0.28 (0.19 to 0.41). 5-year investigator PFS 60% vs 8%, HR 0.19 (0.13 to 0.27). 7-year PFS 55% vs 3%. OS immature [^3][^19][^20][^21] | Investigator DOR NR vs 9.2 months. Median follow-up 60.2 months (5-year) and 83.0 months (7-year) in the lorlatinib arm; 55.1 and 77.2 months with crizotinib [^20][^21] | All-cause grade 3 to 4 77% vs 57%; lipids, weight, hypertension, CNS effects [^20] | Strongest first-line PFS and CNS-protection data; post hoc updates are investigator-assessed without formal testing. No prior chemotherapy allowed [^20] |",
+   "source_ids": [
+    "s3",
+    "s19",
+    "s20",
+    "s21"
+   ],
+   "location": "[3] Sections 1, 2.1 to 2.6, 4, 5.1 to 5.8, 6.1, 7, 8.2, 8.3, 8.6, 8.7, 14. Retrieved 2026-12-13.; [19] Abstract only. Retrieved 2026-12-13.; [20] Open-access full text: Methods, Results, Tables 1, 2, A1, Discussion. Supplement not retrieved. Retrieved 2026-12-13.; [21] Abstract only. Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-135",
+   "file": "evidence.md",
+   "section": "Landmark evidence",
+   "source_line": 135,
+   "text": "| ALEX (alectinib) | No prior systemic therapy; ECOG 0 to 2; D5F3 IHC; neurologically stable CNS disease including leptomeningeal allowed; QTc >470 ms excluded | 303 (152 vs 151) | 600 mg twice daily until progression | Crizotinib 250 mg twice daily | Investigator PFS HR 0.47 (0.34 to 0.65) primary; mature PFS 34.8 vs 10.9 months, HR 0.43 (0.32 to 0.58). Final OS 81.1 vs 54.2 months, HR 0.78 (0.56 to 1.08) [^12][^13][^14] | Final DOR 42.3 vs 11.1 months; OS follow-up 53.5 vs 23.3 months [^14] | Grade 3 to 5 41% vs 50% [^12] | Mature OS available. An interim OS HR of 0.67 (0.46 to 0.98) attenuated to 0.78 at final analysis; the label states OS was not formally tested [^1][^13][^14] |",
+   "source_ids": [
+    "s1",
+    "s12",
+    "s13",
+    "s14"
+   ],
+   "location": "[1] Sections 1, 2.1 to 2.4, 5.1 to 5.8, 6.1, 8.2, 8.3, 8.6, 8.7, 12.3, 14.2, 17. Retrieved 2026-12-13.; [12] Abstract only. Retrieved 2026-12-13.; [13] Abstract only. Retrieved 2026-12-13.; [14] Abstract only. Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-136",
+   "file": "evidence.md",
+   "section": "Landmark evidence",
+   "source_line": 136,
+   "text": "| J-ALEX (alectinib 300 mg) | Japanese, ALK inhibitor-naïve; chemotherapy-naïve or one prior regimen; enrolled Nov 2013 to Aug 2015 | 207 (103 vs 104) | 300 mg twice daily (non-US dose) | Crizotinib 250 mg twice daily | IRF PFS HR 0.34 (99.7% CI 0.17 to 0.71) interim; mature HR 0.37, 34.1 vs 10.2 months. Final OS HR 1.03; 5-year OS 60.9% vs 64.1% [^15][^16] | Not in the retrieved abstracts; OS follow-up about 68 months [^16] | Grade 3 to 4 26% vs 52% [^15] | Contrary OS result likely confounded by 78.8% crossover to alectinib; dose differs from US label [^16] |",
+   "source_ids": [
+    "s15",
+    "s16"
+   ],
+   "location": "[15] Abstract only. Retrieved 2026-12-13.; [16] Abstract only. Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-137",
+   "file": "evidence.md",
+   "section": "Landmark evidence",
+   "source_line": 137,
+   "text": "| ALTA-1L (brigatinib) | ALK inhibitor-naïve; up to one prior chemotherapy; ECOG 0 to 2; local ALK testing; prior ILD excluded | 275 (137 vs 138) | 90 mg 7 days then 180 mg daily until progression | Crizotinib 250 mg twice daily (crossover allowed) | Final BIRC PFS 24.0 vs 11.1 months, HR 0.48 (0.35 to 0.66); 3-year PFS 43% vs 19%. OS HR 0.81 (0.53 to 1.22) [^18] | Label DOR 33.1 vs 13.8 months; follow-up 40.4 months [^2][^18] | CPK, lipase, early ILD 5.1%, hypertension [^2] | Allowed one prior chemotherapy (as did eXalt3 and J-ALEX); post hoc OS benefit with brain metastases (HR 0.43) is exploratory [^2][^18] |",
+   "source_ids": [
+    "s2",
+    "s18"
+   ],
+   "location": "[2] Sections 1, 2.1 to 2.7, 5.1 to 5.10, 6.1, 7.1, 8.2, 8.3, 8.6, 8.7, 14. Retrieved 2026-12-13.; [18] Abstract only. Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-138",
+   "file": "evidence.md",
+   "section": "Landmark evidence",
+   "source_line": 138,
+   "text": "| eXalt3 (ensartinib) | ALK inhibitor-naïve; up to one prior chemotherapy; no prior PD-1/PD-L1; ECOG 0 to 2; leptomeningeal disease excluded | 290 (143 vs 147); mITT 247 centrally confirmed | 225 mg daily until progression | Crizotinib 250 mg twice daily (no crossover) | Label BICR PFS 25.8 vs 12.7 months, HR 0.56 (0.40 to 0.79); JAMA Oncol interim HR 0.51 (0.35 to 0.72). Final OS 63.2 vs 55.7 months, HR 0.88 (0.63 to 1.23) [^4][^22] | DOR NR vs 27.3 months; follow-up 23.8 months (interim) [^4][^22] | Rash 67.8% treatment-related (grade 3 11.2%) [^22] | Labeled only for ALK inhibitor-naïve disease. Label and journal HRs differ by analysis; do not combine [^4][^22] |",
+   "source_ids": [
+    "s4",
+    "s22"
+   ],
+   "location": "[4] Sections 1, 2.1 to 2.4, 4, 5.1 to 5.10, 6.1, 7.1, 8.2, 8.3, 8.6, 14.1. Retrieved 2026-12-13.; [22] Open-access full text: Methods, Results, Table, Discussion. Supplement not retrieved. Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-139",
+   "file": "evidence.md",
+   "section": "Landmark evidence",
+   "source_line": 139,
+   "text": "| PROFILE 1014 (crizotinib, historical) | Untreated advanced nonsquamous ALK-positive (FISH) | 343 (172 vs 171) | 250 mg twice daily | Pemetrexed-platinum up to 6 cycles; crossover allowed | IRR PFS 10.9 vs 7.0 months, HR 0.45 (0.35 to 0.60); ORR 74% vs 45%. Final OS HR 0.76 (0.55 to 1.05), not significant; 84% of the chemotherapy arm later received crizotinib (label) [^5][^23] | DOR 11.3 vs 5.3 months [^5] | Vision disorders, GI, edema [^23] | Established TKI over chemotherapy; crizotinib is now an inferior comparator [^5][^23] |",
+   "source_ids": [
+    "s5",
+    "s23"
+   ],
+   "location": "[5] Sections 1.1, 2.1 to 2.9, 5.3 to 5.5, 8.6, 8.7, 14.1 (Study 1, PROFILE 1014). Retrieved 2026-12-13.; [23] Abstract only. Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-140",
+   "file": "evidence.md",
+   "section": "Landmark evidence",
+   "source_line": 140,
+   "text": "| Lorlatinib phase 2 (pretreated) | ALK-positive, ECOG 0 to 2, prior ALK TKI cohorts | 198 with ≥1 prior TKI | 100 mg daily | None (single-arm) | ORR 47.0% overall (published correction PMID 30614467 not read; human check needed); 32.1% (9/28) after one non-crizotinib TKI; 38.7% (43/111) after two or more TKIs. Intracranial 63.0% (51/81) [^24] | Label DOR 12.5 months (8.4 to 23.7), n=215 [^3] | Treatment-related grade 3 to 4 hypercholesterolemia 16% and hypertriglyceridemia 16% (all 275 patients) [^24] | Basis for post-second-generation use; benefit concentrated in tumors with a tissue-detected ALK mutation after a second-generation TKI [^24][^25] |",
+   "source_ids": [
+    "s3",
+    "s24",
+    "s25"
+   ],
+   "location": "[3] Sections 1, 2.1 to 2.6, 4, 5.1 to 5.8, 6.1, 7, 8.2, 8.3, 8.6, 8.7, 14. Retrieved 2026-12-13.; [24] Abstract only. Retrieved 2026-12-13.; [25] Abstract only. Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-141",
+   "file": "evidence.md",
+   "section": "Landmark evidence",
+   "source_line": 141,
+   "text": "| ALKOVE-1 (neladalkib) | Prior ALK TKI; ECOG 0 to 1; measurable disease; other drivers excluded | 67 (alectinib only) and 155 (≥2 TKIs plus platinum) | 150 mg daily | None (single-arm) | BICR ORR 49% (37 to 62) and 32% (24 to 40). Intracranial ORR 55% (n=20) and 26% (n=53) [^6] | Median DOR NE and 17.3 months (8.9 to NE); ≥12 months 52% and 51% of responders [^6] | Hepatotoxicity 57% (grade 3 to 4 25%), NSCLC set n=656 [^6] | Accelerated approval; no peer-reviewed publication of the registrational ALKOVE-1 efficacy sets found in PubMed on 2026-12-13; label-reported efficacy only [^6][^8] |",
+   "source_ids": [
+    "s6",
+    "s8"
+   ],
+   "location": "[6] Sections 1, 2.1 to 2.3, 4, 5.1 to 5.5, 6.1, 7.1, 8.2, 8.3, 12.3, 14.1. Retrieved 2026-12-13.; [8] Indication, ALKOVE-1 efficacy and dose paragraphs. Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-142",
+   "file": "evidence.md",
+   "section": "Landmark evidence",
+   "source_line": 142,
+   "text": "| IMMUNOTARGET (contrary) | Driver-positive NSCLC on ICI monotherapy, retrospective | 23 ALK of 551 | PD-1/PD-L1 monotherapy | None | ALK ORR 0%; median PFS 2.5 months [^30] | Not applicable | Not reported by driver [^30] | Supports avoiding ICI monotherapy in ALK-positive disease [^30] |",
+   "source_ids": [
+    "s30"
+   ],
+   "location": "[30] Abstract only. Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-147",
+   "file": "evidence.md",
+   "section": "Eligibility and analyzed subsets",
+   "source_line": 147,
+   "text": "- ALEX: ECOG 0 to 2, VENTANA D5F3 CDx-positive, no prior systemic therapy for metastatic disease; patients with neurologic symptoms needed whole-brain or radiosurgery completed at least 14 days before. Label IRC efficacy (n=303) and investigator analyses differ by assessor; the 2017, 2020 and 2026 reports describe the same 303 patients at successive cutoffs and are not additive. [^1][^12][^13][^14]",
+   "source_ids": [
+    "s1",
+    "s12",
+    "s13",
+    "s14"
+   ],
+   "location": "[1] Sections 1, 2.1 to 2.4, 5.1 to 5.8, 6.1, 8.2, 8.3, 8.6, 8.7, 12.3, 14.2, 17. Retrieved 2026-12-13.; [12] Abstract only. Retrieved 2026-12-13.; [13] Abstract only. Retrieved 2026-12-13.; [14] Abstract only. Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-148",
+   "file": "evidence.md",
+   "section": "Eligibility and analyzed subsets",
+   "source_line": 148,
+   "text": "- CROWN: no prior systemic therapy for metastatic disease; radiation completed 2 weeks (stereotactic or partial) or 4 weeks (whole brain) before randomization; psychiatric exclusions. BICR assessment stopped after 3 years, so 5- and 7-year analyses are investigator-only and post hoc. [^3][^20][^21]",
+   "source_ids": [
+    "s3",
+    "s20",
+    "s21"
+   ],
+   "location": "[3] Sections 1, 2.1 to 2.6, 4, 5.1 to 5.8, 6.1, 7, 8.2, 8.3, 8.6, 8.7, 14. Retrieved 2026-12-13.; [20] Open-access full text: Methods, Results, Tables 1, 2, A1, Discussion. Supplement not retrieved. Retrieved 2026-12-13.; [21] Abstract only. Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-149",
+   "file": "evidence.md",
+   "section": "Eligibility and analyzed subsets",
+   "source_line": 149,
+   "text": "- ALTA-1L: local testing; 239 of 275 were central Vysis FISH-positive, 20 negative and 16 unavailable; 27% had prior chemotherapy. [^2]",
+   "source_ids": [
+    "s2"
+   ],
+   "location": "[2] Sections 1, 2.1 to 2.7, 5.1 to 5.10, 6.1, 7.1, 8.2, 8.3, 8.6, 8.7, 14. Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-150",
+   "file": "evidence.md",
+   "section": "Eligibility and analyzed subsets",
+   "source_line": 150,
+   "text": "- eXalt3: local IHC, NGS, PCR or FISH before protocol amendment 2.0, central FISH after; mITT of 247 excluded 43 patients without central confirmation (9 negative). The label OS analysis is the final analysis; the JAMA Oncol publication is the interim. [^4][^22]",
+   "source_ids": [
+    "s4",
+    "s22"
+   ],
+   "location": "[4] Sections 1, 2.1 to 2.4, 4, 5.1 to 5.10, 6.1, 7.1, 8.2, 8.3, 8.6, 14.1. Retrieved 2026-12-13.; [22] Open-access full text: Methods, Results, Table, Discussion. Supplement not retrieved. Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-151",
+   "file": "evidence.md",
+   "section": "Eligibility and analyzed subsets",
+   "source_line": 151,
+   "text": "- ALKOVE-1: label efficacy sets are restricted to the two approved prior-therapy branches; the ≥2 TKI branch was mostly patients who had received both alectinib and lorlatinib (84%; 95% any lorlatinib); treatment order is not reported in the label. Pooled safety (n=700) includes non-lung ALK tumors. Current registry eligibility (NCT05384626) is not historical eligibility. [^6][^35]",
+   "source_ids": [
+    "s6",
+    "s35"
+   ],
+   "location": "[6] Sections 1, 2.1 to 2.3, 4, 5.1 to 5.5, 6.1, 7.1, 8.2, 8.3, 12.3, 14.1. Retrieved 2026-12-13.; [35] Status, phase, enrollment. Current registry only. Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-152",
+   "file": "evidence.md",
+   "section": "Eligibility and analyzed subsets",
+   "source_line": 152,
+   "text": "- Gaps: full protocols and supplements for ALEX, CROWN, ALTA-1L and ALKOVE-1 were not retrieved; amendment-to-enrollment mapping is not certified. ALEX, ALTA-1L and CROWN enrollment periods were not verified from primary text. [^12][^17][^19][^35]",
+   "source_ids": [
+    "s12",
+    "s17",
+    "s19",
+    "s35"
+   ],
+   "location": "[12] Abstract only. Retrieved 2026-12-13.; [17] Abstract only. Retrieved 2026-12-13.; [19] Abstract only. Retrieved 2026-12-13.; [35] Status, phase, enrollment. Current registry only. Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-158",
+   "file": "evidence.md",
+   "section": "Upcoming research",
+   "source_line": 158,
+   "text": "| ALKAZAR, NCT06765109 | Phase 3, neladalkib 150 mg daily vs alectinib 600 mg twice daily, ALK TKI-naïve; primary endpoint BICR PFS | Recruiting since July 2025; estimated primary completion December 2029; no results [^36] |",
+   "source_ids": [
+    "s36"
+   ],
+   "location": "[36] Status, arms, primary outcome, eligibility. Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-159",
+   "file": "evidence.md",
+   "section": "Upcoming research",
+   "source_line": 159,
+   "text": "| ALKOVE-1, NCT05384626 | Phase 1/2 neladalkib, pretreated and other ALK-positive tumors | Recruiting; estimated primary completion December 2027; efficacy available only from the label [^6][^35] |",
+   "source_ids": [
+    "s6",
+    "s35"
+   ],
+   "location": "[6] Sections 1, 2.1 to 2.3, 4, 5.1 to 5.5, 6.1, 7.1, 8.2, 8.3, 12.3, 14.1. Retrieved 2026-12-13.; [35] Status, phase, enrollment. Current registry only. Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-160",
+   "file": "evidence.md",
+   "section": "Upcoming research",
+   "source_line": 160,
+   "text": "| CROWN overall survival | Protocol-specified OS analysis at ≥139 deaths | Event threshold not met at 7 years [^20][^21] |",
+   "source_ids": [
+    "s20",
+    "s21"
+   ],
+   "location": "[20] Open-access full text: Methods, Results, Tables 1, 2, A1, Discussion. Supplement not retrieved. Retrieved 2026-12-13.; [21] Abstract only. Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-169",
+   "file": "evidence.md",
+   "section": "Guideline references",
+   "source_line": 169,
+   "text": "- CAP/IASLC/AMP 2018 molecular testing guideline (abstract) informs testing scope. NCI PDQ (latest updates 27 October 2026, partially retrieved) was used only for ALK frequency, staging version and brain-imaging evidence. ESMO and ASCO ALK recommendations were not reviewed. [^32][^38]",
+   "source_ids": [
+    "s32",
+    "s38"
+   ],
+   "location": "[32] Abstract only. Retrieved 2026-12-13.; [38] Molecular features (ALK frequency), staging table captions (AJCC version 9), evaluation of brain metastasis. Partial text read 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "dotphrase-line-2",
+   "file": "dotphrase.md",
+   "section": "phrase",
+   "source_line": 2,
+   "text": "- Counseling. Advanced ALK-positive NSCLC; goal is long-term disease control, not cure. Each first-line pill was compared with crizotinib, not with each other. Lorlatinib: about 60 in 100 alive without progression at 5 years vs 8 in 100 with crizotinib (55 vs 3 at 7 years) (investigator-assessed later follow-up, not the main analysis); survival results not yet reported. Alectinib: median progression-free survival about 35 vs 11 months with crizotinib; median survival about 81 vs 54 months (not statistically confirmed). Brigatinib: about 43 vs 19 in 100 progression-free at 3 years with crizotinib. Ensartinib: median progression-free survival about 26 vs 13 months with crizotinib. Brain: lorlatinib, alectinib, brigatinib and ensartinib all shrank measurable brain metastases more often than crizotinib; lorlatinib, alectinib and ensartinib lowered brain progression. Discussed lorlatinib trade-off: mood, thinking and sleep changes, high cholesterol and triglycerides, weight gain, swelling. [^1][^2][^3][^4][^13][^14][^18][^20][^21][^22]",
+   "source_ids": [
+    "s1",
+    "s2",
+    "s3",
+    "s4",
+    "s13",
+    "s14",
+    "s18",
+    "s20",
+    "s21",
+    "s22"
+   ],
+   "location": "[1] Sections 1, 2.1 to 2.4, 5.1 to 5.8, 6.1, 8.2, 8.3, 8.6, 8.7, 12.3, 14.2, 17. Retrieved 2026-12-13.; [2] Sections 1, 2.1 to 2.7, 5.1 to 5.10, 6.1, 7.1, 8.2, 8.3, 8.6, 8.7, 14. Retrieved 2026-12-13.; [3] Sections 1, 2.1 to 2.6, 4, 5.1 to 5.8, 6.1, 7, 8.2, 8.3, 8.6, 8.7, 14. Retrieved 2026-12-13.; [4] Sections 1, 2.1 to 2.4, 4, 5.1 to 5.10, 6.1, 7.1, 8.2, 8.3, 8.6, 14.1. Retrieved 2026-12-13.; [13] Abstract only. Retrieved 2026-12-13.; [14] Abstract only. Retrieved 2026-12-13.; [18] Abstract only. Retrieved 2026-12-13.; [20] Open-access full text: Methods, Results, Tables 1, 2, A1, Discussion. Supplement not retrieved. Retrieved 2026-12-13.; [21] Abstract only. Retrieved 2026-12-13.; [22] Open-access full text: Methods, Results, Table, Discussion. Supplement not retrieved. Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "dotphrase-line-3",
+   "file": "dotphrase.md",
+   "section": "phrase",
+   "source_line": 3,
+   "text": "- Decision. ALK assay and specimen (IHC D5F3, FISH, DNA or RNA NGS, plasma), partner/variant if reported ***. Brain MRI result ***. Psychiatric history (relevant to lorlatinib) ***. Prior chemotherapy, immunotherapy and each ALK inhibitor with dates and reason stopped (progression vs intolerance) ***. Resistance testing result (G1202R, compound ALK mutation, no ALK mutation/bypass, small cell change) ***. Chosen drug ***. Neladalkib is labeled only after alectinib as the sole prior ALK inhibitor, or after two or more ALK inhibitors plus platinum chemotherapy (single-arm; ORR 49 in 100 and 32 in 100). Ensartinib is labeled only if no prior ALK inhibitor. [^3][^4][^6][^25][^26]",
+   "source_ids": [
+    "s3",
+    "s4",
+    "s6",
+    "s25",
+    "s26"
+   ],
+   "location": "[3] Sections 1, 2.1 to 2.6, 4, 5.1 to 5.8, 6.1, 7, 8.2, 8.3, 8.6, 8.7, 14. Retrieved 2026-12-13.; [4] Sections 1, 2.1 to 2.4, 4, 5.1 to 5.10, 6.1, 7.1, 8.2, 8.3, 8.6, 14.1. Retrieved 2026-12-13.; [6] Sections 1, 2.1 to 2.3, 4, 5.1 to 5.5, 6.1, 7.1, 8.2, 8.3, 12.3, 14.1. Retrieved 2026-12-13.; [25] Abstract only. Retrieved 2026-12-13.; [26] Open-access full text: Results. Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "dotphrase-line-4",
+   "file": "dotphrase.md",
+   "section": "phrase",
+   "source_line": 4,
+   "text": "- Labs/NGS. Tissue NGS with RNA fusion testing if DNA panel negative ***. Plasma positive is enough to start alectinib; plasma negative needs tissue ***. At progression: tissue (or plasma) NGS for ALK mutations; rebiopsy if transformation suspected ***. Baseline per drug: lipids, ECG, fasting glucose, blood pressure (lorlatinib); triglycerides, heart rate (alectinib); fasting glucose, blood pressure (brigatinib); liver tests, glucose, uric acid (ensartinib); liver tests, creatinine, CPK (neladalkib). Pregnancy test where applicable. [^1][^2][^3][^4][^6][^25][^32][^33]",
+   "source_ids": [
+    "s1",
+    "s2",
+    "s3",
+    "s4",
+    "s6",
+    "s25",
+    "s32",
+    "s33"
+   ],
+   "location": "[1] Sections 1, 2.1 to 2.4, 5.1 to 5.8, 6.1, 8.2, 8.3, 8.6, 8.7, 12.3, 14.2, 17. Retrieved 2026-12-13.; [2] Sections 1, 2.1 to 2.7, 5.1 to 5.10, 6.1, 7.1, 8.2, 8.3, 8.6, 8.7, 14. Retrieved 2026-12-13.; [3] Sections 1, 2.1 to 2.6, 4, 5.1 to 5.8, 6.1, 7, 8.2, 8.3, 8.6, 8.7, 14. Retrieved 2026-12-13.; [4] Sections 1, 2.1 to 2.4, 4, 5.1 to 5.10, 6.1, 7.1, 8.2, 8.3, 8.6, 14.1. Retrieved 2026-12-13.; [6] Sections 1, 2.1 to 2.3, 4, 5.1 to 5.5, 6.1, 7.1, 8.2, 8.3, 12.3, 14.1. Retrieved 2026-12-13.; [25] Abstract only. Retrieved 2026-12-13.; [32] Abstract only. Retrieved 2026-12-13.; [33] Abstract only. Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "dotphrase-line-5",
+   "file": "dotphrase.md",
+   "section": "phrase",
+   "source_line": 5,
+   "text": "- Meds. Agent and dose ***. Lorlatinib 100 mg daily (no strong CYP3A inducers such as rifampin; nonhormonal contraception). Alectinib 600 mg twice daily with food. Brigatinib 90 mg daily for 7 days then 180 mg daily. Ensartinib 225 mg daily. Neladalkib 150 mg daily (nonhormonal contraception). Missed dose: lorlatinib take unless next dose within 4 hours; alectinib and brigatinib skip to the next scheduled dose; ensartinib take unless within 12 hours of next; neladalkib skip if more than 12 hours late. Interaction review: CYP3A inhibitors and inducers (not clinically relevant for alectinib); lorlatinib lowers levels of CYP3A and P-gp substrate drugs; rate-slowing drugs with alectinib, brigatinib, ensartinib, crizotinib ***. Renal/hepatic dose review ***. Lorlatinib lipid plan: start or increase lipid-lowering therapy when lipids rise (median onset about 2 weeks); CROWN investigators suggest a statin such as rosuvastatin or pravastatin first, then escalate or add a second agent ***. [^1][^2][^3][^4][^6][^20]",
+   "source_ids": [
+    "s1",
+    "s2",
+    "s3",
+    "s4",
+    "s6",
+    "s20"
+   ],
+   "location": "[1] Sections 1, 2.1 to 2.4, 5.1 to 5.8, 6.1, 8.2, 8.3, 8.6, 8.7, 12.3, 14.2, 17. Retrieved 2026-12-13.; [2] Sections 1, 2.1 to 2.7, 5.1 to 5.10, 6.1, 7.1, 8.2, 8.3, 8.6, 8.7, 14. Retrieved 2026-12-13.; [3] Sections 1, 2.1 to 2.6, 4, 5.1 to 5.8, 6.1, 7, 8.2, 8.3, 8.6, 8.7, 14. Retrieved 2026-12-13.; [4] Sections 1, 2.1 to 2.4, 4, 5.1 to 5.10, 6.1, 7.1, 8.2, 8.3, 8.6, 14.1. Retrieved 2026-12-13.; [6] Sections 1, 2.1 to 2.3, 4, 5.1 to 5.5, 6.1, 7.1, 8.2, 8.3, 12.3, 14.1. Retrieved 2026-12-13.; [20] Open-access full text: Methods, Results, Tables 1, 2, A1, Discussion. Supplement not retrieved. Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "dotphrase-line-6",
+   "file": "dotphrase.md",
+   "section": "phrase",
+   "source_line": 6,
+   "text": "- Safety. Call for new cough or breathlessness (especially in the first week of brigatinib), fainting, dizziness or slow pulse, confusion, mood change, hallucinations or suicidal thoughts (lorlatinib), vision change, yellow skin or dark urine, less urine, severe muscle pain or weakness, severe rash, abdominal pain with vomiting. Sun protection with alectinib, brigatinib and ensartinib. Contraception and breastfeeding interval per drug ***. [^1][^2][^3][^4][^6]",
+   "source_ids": [
+    "s1",
+    "s2",
+    "s3",
+    "s4",
+    "s6"
+   ],
+   "location": "[1] Sections 1, 2.1 to 2.4, 5.1 to 5.8, 6.1, 8.2, 8.3, 8.6, 8.7, 12.3, 14.2, 17. Retrieved 2026-12-13.; [2] Sections 1, 2.1 to 2.7, 5.1 to 5.10, 6.1, 7.1, 8.2, 8.3, 8.6, 8.7, 14. Retrieved 2026-12-13.; [3] Sections 1, 2.1 to 2.6, 4, 5.1 to 5.8, 6.1, 7, 8.2, 8.3, 8.6, 8.7, 14. Retrieved 2026-12-13.; [4] Sections 1, 2.1 to 2.4, 4, 5.1 to 5.10, 6.1, 7.1, 8.2, 8.3, 8.6, 14.1. Retrieved 2026-12-13.; [6] Sections 1, 2.1 to 2.3, 4, 5.1 to 5.5, 6.1, 7.1, 8.2, 8.3, 12.3, 14.1. Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "dotphrase-line-7",
+   "file": "dotphrase.md",
+   "section": "phrase",
+   "source_line": 7,
+   "text": "- Follow-up. Lorlatinib: lipids at 1 and 2 months then periodically, blood pressure at 2 weeks then monthly, periodic ECG and glucose. Alectinib: liver tests every 2 weeks for 3 months then monthly, CPK every 2 weeks in month 1, heart rate and blood pressure. Brigatinib: blood pressure at 2 weeks then monthly, CPK, lipase, amylase, liver tests, glucose. Ensartinib: liver tests every 2 weeks in cycle 1 then monthly. Neladalkib: liver tests every 2 weeks for 2 months then monthly, creatinine every 2 weeks in month 1, CPK every 2 weeks for 2 months, eye symptoms. Imaging with brain MRI about every 8 weeks initially, as in CROWN, then per response ***. Limited progression: discuss local therapy and continuing the same pill ***. Continue while effective and tolerated; reduce dose for toxicity before switching. [^1][^2][^3][^4][^6][^20][^31]",
+   "source_ids": [
+    "s1",
+    "s2",
+    "s3",
+    "s4",
+    "s6",
+    "s20",
+    "s31"
+   ],
+   "location": "[1] Sections 1, 2.1 to 2.4, 5.1 to 5.8, 6.1, 8.2, 8.3, 8.6, 8.7, 12.3, 14.2, 17. Retrieved 2026-12-13.; [2] Sections 1, 2.1 to 2.7, 5.1 to 5.10, 6.1, 7.1, 8.2, 8.3, 8.6, 8.7, 14. Retrieved 2026-12-13.; [3] Sections 1, 2.1 to 2.6, 4, 5.1 to 5.8, 6.1, 7, 8.2, 8.3, 8.6, 8.7, 14. Retrieved 2026-12-13.; [4] Sections 1, 2.1 to 2.4, 4, 5.1 to 5.10, 6.1, 7.1, 8.2, 8.3, 8.6, 14.1. Retrieved 2026-12-13.; [6] Sections 1, 2.1 to 2.3, 4, 5.1 to 5.5, 6.1, 7.1, 8.2, 8.3, 12.3, 14.1. Retrieved 2026-12-13.; [20] Open-access full text: Methods, Results, Tables 1, 2, A1, Discussion. Supplement not retrieved. Retrieved 2026-12-13.; [31] Abstract only. Retrieved 2026-12-13.",
+   "verification": "author-source-checked-review-pending"
+  }
+ ],
+ "readouts": [
+  {
+   "id": "crown",
+   "trial": "CROWN",
+   "n": "296 (149 vs 147)",
+   "population": "No prior systemic therapy for advanced ALK+ NSCLC, ECOG 0-2, D5F3 IHC, psychiatric exclusions",
+   "design": "Phase 3 randomized open-label",
+   "intervention": "Lorlatinib 100 mg daily until progression",
+   "comparator": "Crizotinib 250 mg BID",
+   "endpoint": "BICR PFS",
+   "result": "Interim BICR HR 0.28 (0.19-0.41), crizotinib 9.3 mo; 5-y INV PFS 60% vs 8%, HR 0.19 (0.13-0.27); 7-y PFS 55% vs 3%, HR 0.19 (0.13-0.26); IC ORR 82% vs 23% (label n=17/13); OS immature",
+   "source_ids": [
+    "s3",
+    "s19",
+    "s20",
+    "s21"
+   ],
+   "location": "Lorbrena USPI 14 Table 6-7; NEJM 2020 abstract; JCO 2024 Results/Table 1/2; Ann Oncol 2026 abstract",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "alex",
+   "trial": "ALEX",
+   "n": "303 (152 vs 151)",
+   "population": "No prior systemic therapy, ECOG 0-2, D5F3 IHC, stable CNS incl leptomeningeal allowed",
+   "design": "Phase 3 randomized open-label",
+   "intervention": "Alectinib 600 mg BID",
+   "comparator": "Crizotinib 250 mg BID",
+   "endpoint": "INV PFS",
+   "result": "Primary HR 0.47 (0.34-0.65); mature PFS 34.8 vs 10.9 mo HR 0.43 (0.32-0.58); label IRC PFS 25.7 vs 10.4 HR 0.53; interim OS HR 0.67 (0.46-0.98); final OS 81.1 vs 54.2 mo HR 0.78 (0.56-1.08); final DOR 42.3 vs 11.1 mo; CNS ORR 81% vs 50%",
+   "source_ids": [
+    "s1",
+    "s12",
+    "s13",
+    "s14"
+   ],
+   "location": "Alecensa USPI 14.2 Tables 11-12; NEJM 2017, Ann Oncol 2020, Ann Oncol 2026 abstracts",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "jalex",
+   "trial": "J-ALEX",
+   "n": "207 (103 vs 104)",
+   "population": "Japanese ALK inhibitor-naive, chemo-naive or 1 prior regimen",
+   "design": "Phase 3 randomized open-label",
+   "intervention": "Alectinib 300 mg BID",
+   "comparator": "Crizotinib 250 mg BID",
+   "endpoint": "IRF PFS",
+   "result": "Interim HR 0.34 (99.7% CI 0.17-0.71); mature HR 0.37, 34.1 vs 10.2 mo; final OS HR 1.03, 5-y OS 60.9% vs 64.1%; 78.8% crossover",
+   "source_ids": [
+    "s15",
+    "s16"
+   ],
+   "location": "Lancet 2017 and ESMO Open 2022 abstracts",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "alta1l",
+   "trial": "ALTA-1L",
+   "n": "275 (137 vs 138)",
+   "population": "ALK inhibitor-naive, <=1 prior chemo, ECOG 0-2, local testing",
+   "design": "Phase 3 randomized open-label",
+   "intervention": "Brigatinib 90 mg x7d then 180 mg daily",
+   "comparator": "Crizotinib 250 mg BID",
+   "endpoint": "BIRC PFS",
+   "result": "Final PFS 24.0 vs 11.1 mo HR 0.48 (0.35-0.66); 3-y PFS 43% vs 19%; OS HR 0.81 (0.53-1.22); IC ORR 78% vs 26% (label n=18/23); label DOR 33.1 vs 13.8 mo",
+   "source_ids": [
+    "s2",
+    "s17",
+    "s18"
+   ],
+   "location": "Alunbrig USPI 14 Tables 7-8; JTO 2021 abstract",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "exalt3",
+   "trial": "eXalt3",
+   "n": "290 (143 vs 147); mITT 247",
+   "population": "ALK inhibitor-naive, <=1 prior chemo, no prior PD-1/PD-L1, ECOG 0-2, no leptomeningeal",
+   "design": "Phase 3 randomized open-label",
+   "intervention": "Ensartinib 225 mg daily",
+   "comparator": "Crizotinib 250 mg BID",
+   "endpoint": "BICR PFS",
+   "result": "Label PFS 25.8 vs 12.7 mo HR 0.56 (0.40-0.79); JAMA Oncol interim HR 0.51 (0.35-0.72); final OS 63.2 vs 55.7 mo HR 0.88 (0.63-1.23); CNS ORR 59% vs 21% (label 17/24)",
+   "source_ids": [
+    "s4",
+    "s9",
+    "s22"
+   ],
+   "location": "Ensacove USPI 14.1 Tables 6-7; JAMA Oncol 2021 full text",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "profile1014",
+   "trial": "PROFILE 1014",
+   "n": "343 (172 vs 171)",
+   "population": "Untreated advanced nonsquamous ALK+ (FISH)",
+   "design": "Phase 3 randomized",
+   "intervention": "Crizotinib 250 mg BID",
+   "comparator": "Pemetrexed-platinum up to 6 cycles",
+   "endpoint": "IRR PFS",
+   "result": "PFS 10.9 vs 7.0 mo HR 0.45 (0.35-0.60); ORR 74% vs 45%; final OS HR 0.76 (0.55-1.05), 84% crossover",
+   "source_ids": [
+    "s5",
+    "s23"
+   ],
+   "location": "Xalkori USPI 14.1 Table 16; NEJM 2014 abstract",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "lorl_ph2",
+   "trial": "Lorlatinib phase 2 (B7461001)",
+   "n": "198 ALK+ with >=1 prior TKI",
+   "population": "ALK+ ECOG 0-2 pretreated cohorts",
+   "design": "Single-arm phase 2",
+   "intervention": "Lorlatinib 100 mg daily",
+   "comparator": "None",
+   "endpoint": "ORR (ICR)",
+   "result": "ORR 47.0%; 32.1% after one non-crizotinib TKI; 38.7% after >=2 TKIs; IC 63.0%; label pooled n=215 ORR 48%, DOR 12.5 mo; alectinib-only exploratory ORR 31% (n=13); ALK-mutant vs not after 2G TKI tissue 69% vs 27%",
+   "source_ids": [
+    "s3",
+    "s24",
+    "s25"
+   ],
+   "location": "Lorbrena USPI 14 Tables 8-10; Lancet Oncol 2018 and JCO 2019 abstracts",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "alkove1",
+   "trial": "ALKOVE-1",
+   "n": "67 and 155",
+   "population": "Prior alectinib only; or >=2 ALK TKIs plus platinum; ECOG 0-1",
+   "design": "Single-arm phase 1/2",
+   "intervention": "Neladalkib 150 mg daily",
+   "comparator": "None",
+   "endpoint": "BICR ORR, DOR",
+   "result": "ORR 49% (37-62) and 32% (24-40); DOR NE and 17.3 mo; IC ORR 55% (n=20) and 26% (n=53); G1202R ORR 77% (n=13) and 71% (n=35)",
+   "source_ids": [
+    "s6",
+    "s8"
+   ],
+   "location": "Nelkarmi USPI 14.1 Table 5; FDA notice",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "alta2_jalta",
+   "trial": "ALTA-2 + J-ALTA",
+   "n": "133",
+   "population": "Progression on alectinib",
+   "design": "Pooled single-arm phase 2",
+   "intervention": "Brigatinib 180 mg after lead-in",
+   "comparator": "None",
+   "endpoint": "IRC ORR",
+   "result": "ORR 31% (23-39); DOR 9.2 mo; PFS 5.2 mo; plasma ALK-negative 11.0 vs positive 3.5 mo",
+   "source_ids": [
+    "s29"
+   ],
+   "location": "Lung Cancer 2025 abstract",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "immunotarget",
+   "trial": "IMMUNOTARGET",
+   "n": "23 ALK of 551",
+   "population": "Driver+ NSCLC on ICI monotherapy",
+   "design": "Retrospective registry",
+   "intervention": "PD-1/PD-L1 monotherapy",
+   "comparator": "None",
+   "endpoint": "ORR, PFS",
+   "result": "ALK ORR 0%; PFS 2.5 mo",
+   "source_ids": [
+    "s30"
+   ],
+   "location": "Ann Oncol 2019 abstract",
+   "verification": "author-source-checked-review-pending"
+  }
+ ],
+ "regimens": [
+  {
+   "id": "lorlatinib",
+   "name": "lorlatinib",
+   "population": "Adults, metastatic ALK+ NSCLC, FDA-approved test; no line restriction",
+   "dose": "100 mg daily",
+   "schedule": "Oral with or without food",
+   "missed_dose": "Take unless next due within 4 h",
+   "duration": "Until progression or unacceptable toxicity",
+   "reductions": "75 then 50 mg; Child-Pugh C 50 mg; CLcr 15-<30 75 mg",
+   "monitoring": "Lipids baseline, 1 and 2 mo, periodic (onset median 15 d; 83% lipid-lowering, median day 17); ECG; BP at 2 wk then monthly; glucose; review CYP3A/P-gp substrates (7.2); CROWN authors statin guide rosuvastatin/pravastatin",
+   "safety": "CROWN label: serious 34%, fatal 3.4%, discontinuation 6.7%",
+   "source_ids": [
+    "s3"
+   ],
+   "location": "USPI sections 1, 2, 5, 6.1, 7, 8",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "alectinib",
+   "name": "alectinib",
+   "population": "Adults, metastatic ALK+ NSCLC, FDA-approved test (tissue or plasma)",
+   "dose": "600 mg BID with food",
+   "schedule": "Oral",
+   "missed_dose": "Take next at scheduled time",
+   "duration": "Until progression or unacceptable toxicity (metastatic)",
+   "reductions": "450 then 300 mg BID; Child-Pugh C 450 mg BID",
+   "monitoring": "LFT q2w x3 mo then monthly; CPK q2w month 1; TG; HR/BP",
+   "safety": "ALEX label: serious 28%, grade>=3 41%, fatal 3.3%, discontinuation 11%",
+   "source_ids": [
+    "s1"
+   ],
+   "location": "USPI sections 1, 2, 5, 6.1, 7, 8",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "brigatinib",
+   "name": "brigatinib",
+   "population": "Adults, metastatic ALK+ NSCLC, FDA-approved test",
+   "dose": "90 mg x7 d then 180 mg daily",
+   "schedule": "Oral with or without food",
+   "missed_dose": "No extra dose",
+   "duration": "Until progression or unacceptable toxicity",
+   "reductions": "120, 90, 60 mg; Child-Pugh C ~40% reduction; CLcr 15-29 ~50% reduction",
+   "monitoring": "BP at 2 wk then monthly; HR; CPK, lipase/amylase, LFT; glucose",
+   "safety": "ALTA-1L label: serious 33%, fatal 2.9%, discontinuation 13%",
+   "source_ids": [
+    "s2"
+   ],
+   "location": "USPI sections 1, 2, 5, 6.1, 7, 8",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "ensartinib",
+   "name": "ensartinib",
+   "population": "Adults, locally advanced or metastatic ALK+ NSCLC, FDA-approved test, no prior ALK inhibitor",
+   "dose": "225 mg daily",
+   "schedule": "Oral with or without food",
+   "missed_dose": "Take unless next due within 12 h",
+   "duration": "Until progression or unacceptable toxicity",
+   "reductions": "200 then 150 mg",
+   "monitoring": "LFT baseline, q2w cycle 1, monthly; glucose; uric acid; HR; CPK",
+   "safety": "eXalt3 label: serious 23%, fatal 0.7%, discontinuation 12%",
+   "source_ids": [
+    "s4",
+    "s9"
+   ],
+   "location": "USPI sections 1, 2, 5, 6.1, 7, 8",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "neladalkib",
+   "name": "neladalkib",
+   "population": "Adults, locally advanced or metastatic ALK+ NSCLC after alectinib as sole prior ALK TKI, or >=2 ALK TKIs plus platinum; accelerated approval",
+   "dose": "150 mg daily",
+   "schedule": "Oral with or without food",
+   "missed_dose": "Skip if >12 h late",
+   "duration": "Until progression or unacceptable toxicity",
+   "reductions": "100 then 50 mg",
+   "monitoring": "LFT q2w x2 mo then monthly; creatinine q2w month 1; CPK q2w x2 mo; vision",
+   "safety": "NSCLC set n=656: serious 30%, fatal 1.1%, discontinuation 5%, reduction 17%; pooled n=700 hepatotoxicity 56%",
+   "source_ids": [
+    "s6",
+    "s8"
+   ],
+   "location": "USPI sections 1, 2, 5, 6.1, 7, 8",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "crizotinib",
+   "name": "crizotinib",
+   "population": "Adults, metastatic ALK+ or ROS1+ NSCLC, FDA-approved test",
+   "dose": "250 mg BID",
+   "schedule": "Oral with or without food",
+   "missed_dose": "Make up unless next due within 6 h",
+   "duration": "Until progression or unacceptable toxicity",
+   "reductions": "200 mg BID then 250 mg daily",
+   "monitoring": "LFT q2w x2 mo then monthly; CBC weekly month 1 then monthly; HR/BP; vision monthly",
+   "safety": "Historical comparator",
+   "source_ids": [
+    "s5"
+   ],
+   "location": "USPI sections 1, 2, 5, 6.1, 7, 8",
+   "verification": "author-source-checked-review-pending"
+  }
+ ],
+ "eligibility_review": [
+  {
+   "trials": [
+    "CROWN",
+    "ALEX",
+    "J-ALEX",
+    "ALTA-1L",
+    "eXalt3",
+    "PROFILE 1014",
+    "Lorlatinib phase 2",
+    "ALKOVE-1"
+   ],
+   "source_ids": [
+    "s1",
+    "s2",
+    "s3",
+    "s4",
+    "s5",
+    "s6",
+    "s12",
+    "s15",
+    "s16",
+    "s18",
+    "s20",
+    "s22",
+    "s24",
+    "s35"
+   ],
+   "parent_eligibility": "CROWN: no prior systemic therapy for metastatic disease, ECOG 0-2, D5F3 IHC, asymptomatic CNS allowed incl leptomeningeal, RT completed 2 wk (SRS/partial) or 4 wk (WBRT), severe psychiatric illness or recent/active suicidal ideation excluded (USPI 14). ALEX: no prior systemic therapy, ECOG 0-2, D5F3 CDx, neurologically stable CNS incl leptomeningeal allowed, symptomatic CNS required WBRT/GK >=14 d before, QTc >470 ms excluded (USPI 14.2). ALTA-1L: ALK inhibitor-naive, <=1 prior chemo, ECOG 0-2, local testing, prior ILD/drug or radiation pneumonitis excluded (USPI 14). eXalt3: >=18 y, stage IIIB not amenable or IV, <=1 prior chemo, no prior ALK TKI or PD-1/PD-L1, ECOG 0-2, asymptomatic brain mets allowed, leptomeningeal excluded, RT >=2 wk/chemo >=4 wk before (USPI 14.1; JAMA Oncol Methods). J-ALEX: Japanese, chemo-naive or 1 prior regimen (Lancet abstract). ALKOVE-1 label sets: ECOG <=1, measurable, other drivers excluded, local ALK testing (USPI 14.1).",
+   "enrolled_vs_analyzed": "ALEX label/NEJM/Ann Oncol 2020/Ann Oncol 2026 = same 303 patients at successive cutoffs (not additive). CROWN 2020 interim BICR, 2024 5-y and 2026 7-y = same 296 patients; 5/7-y investigator-only post hoc. ALTA-1L: 239/275 central FISH+, 20 negative, 16 unavailable; 27% prior chemo. eXalt3: ITT 290, mITT 247 (43 excluded: 27 insufficient, 7 uninterpretable, 9 central-negative); label OS = final, JAMA = interim; label PFS HR 0.56 vs journal 0.51 differ by analysis. ALKOVE-1 efficacy 67 + 155 drawn from 656 NSCLC; safety pool 700 includes 44 non-NSCLC. Lorlatinib label pooled pretreated n=215 differs from Lancet Oncol 2018 EXP2-5 n=198.",
+   "protocol_vs_enrollment": "J-ALEX enrollment Nov 2013-Aug 2015 (abstract). eXalt3 enrollment Jul 2016-Nov 2018 with central FISH required after protocol amendment 2.0 (full text). ALEX, CROWN, ALTA-1L enrollment periods and amendment history not verified from primary text; registry start dates only (ALEX 2014-08, ALTA-1L 2016-05, CROWN 2017-04).",
+   "unresolved_gaps": "Protocols/SAPs and supplements not retrieved for ALEX, CROWN, ALTA-1L, ALKOVE-1. CROWN 7-year and ALEX final OS read as abstracts only. ALKOVE-1 registrational efficacy unpublished (label only). Lorlatinib phase 2 correction (PMID 30614467) not read."
+  }
+ ],
+ "limitations": [
+  "Most publications read at abstract level; numbers restricted to abstract, label or open full text content.",
+  "NCCN not used (license); ESMO/ASCO ALK guidance not reviewed.",
+  "NCI PDQ page only partially retrieved (first 100k characters).",
+  "No randomized head-to-head data among next-generation ALK TKIs; MAIC studies retrieved (PMIDs 41014855, 41392951) but not used for ranking.",
+  "Chemotherapy and chemoimmunotherapy after modern ALK TKIs: no randomized source retrieved; IMpower150 ALK subgroup not retrieved.",
+  "Ceritinib covered at indication level only.",
+  "IMpower150 key-subgroup abstract (PMID 30922878) reports EGFR subgroups only; no ALK-positive chemoimmunotherapy subgroup result verified from open-access sources.",
+  "Lorlatinib phase 2 correction (PMID 30614467) unread; human with institutional access must check the ORRs.",
+  "Oligoprogression evidence limited to a pointer and one retrospective series; detail belongs to lung/nsclc/cns-oligometastatic-progression."
+ ],
+ "review_response": [
+  {
+   "review": "independent disease specialist, REQUESTED CHANGES at 4bc83ccb",
+   "handled": "Round 2 (approved at 7ffc67af with minors s06, s08, s14, ed-01 to ed-09): each verified against label or PMC8414368/CROWN 7-year abstract before applying; ECOG bullet keeps [^4] beside the eXalt3 eligibility fact it supports. Round 1: Each of 13 findings verified against label or publication text before applying; 05 not upheld because Xalkori USPI 14.1 states 84% of the chemotherapy arm received crizotinib at final OS; 13 retained as gap; 12 retained as explicit unread-correction note."
+  }
+ ],
+ "guideline_coverage": {
+  "nccn": "license-restricted-not-used-by-ai",
+  "version": null,
+  "bibliography_reconciled": false,
+  "note": "No NCCN content, category or citation used. Reconciliation pending licensed human review; never claimed complete.",
+  "other": {
+   "cap_iaslc_amp_2018": "abstract read; testing scope",
+   "nci_pdq": "partial full text (latest updates 10/27/2026); frequency, AJCC v9, brain imaging only",
+   "esmo": "not reviewed",
+   "asco": "not reviewed"
+  }
+ },
+ "coordinator_notices": {
+  "CURRENT_002": "Confirmed against FDA notice (17 Nov 2026) and full USPI section 1 and 14.1 (DailyMed SPL v4, 23 Nov 2026): accelerated approval limited to 1 prior ALK TKI consisting of alectinib, or >=2 prior ALK TKIs plus platinum chemotherapy, in the unresectable locally advanced or metastatic setting. Chapter does not generalize to unrestricted second line."
+ },
+ "publication_status": "approved-ai-review",
+ "publication_status_note": "Approved by separate AI disease-specialist and journal-editor review agents; see review.json for the approved content hash."
+}

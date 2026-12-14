@@ -1,0 +1,1849 @@
+{
+  "schema_version": 1,
+  "setting_id": "gu/kidney/non-clear-cell",
+  "searched_at": "2026-10-21",
+  "review_scope": "2026-10-21 diagnostic/staging/workup, testing and practical-prescribing additions; prior audited trial readouts retained. Independent specialist/editor review pending.",
+  "queries": [
+    {
+      "query": "PAPMET",
+      "source": "PubMed Entrez; Life Sciences Databases ncbi-entrez script",
+      "date": "2026-10-19",
+      "status": "retrieved"
+    },
+    {
+      "query": "KEYNOTE B61 pembrolizumab lenvatinib",
+      "source": "PubMed Entrez; Life Sciences Databases ncbi-entrez script",
+      "date": "2026-10-19",
+      "status": "retrieved"
+    },
+    {
+      "query": "SUNNIFORECAST",
+      "source": "PubMed Entrez; Life Sciences Databases ncbi-entrez script",
+      "date": "2026-10-19",
+      "status": "retrieved"
+    },
+    {
+      "query": "CONTACT-03[Title]",
+      "source": "PubMed Entrez; Life Sciences Databases ncbi-entrez script",
+      "date": "2026-10-19",
+      "status": "retrieved"
+    },
+    {
+      "query": "TiNivo-2[Title]",
+      "source": "PubMed Entrez; Life Sciences Databases ncbi-entrez script",
+      "date": "2026-10-19",
+      "status": "retrieved"
+    },
+    {
+      "query": "\"germ cell\" AND paclitaxel AND ifosfamide AND salvage AND (long-term OR second-line)",
+      "source": "PubMed Entrez; Life Sciences Databases ncbi-entrez script",
+      "date": "2026-10-19",
+      "status": "retrieved"
+    },
+    {
+      "query": "\"TIGER\" AND \"germ cell\"",
+      "source": "PubMed Entrez; Life Sciences Databases ncbi-entrez script",
+      "date": "2026-10-19",
+      "status": "retrieved"
+    },
+    {
+      "query": "\"Surgery in Early Metastatic Seminoma\"",
+      "source": "PubMed Entrez; Life Sciences Databases ncbi-entrez script",
+      "date": "2026-10-19",
+      "status": "retrieved"
+    },
+    {
+      "query": "\"TRISST\" AND randomized",
+      "source": "PubMed Entrez; Life Sciences Databases ncbi-entrez script",
+      "date": "2026-10-19",
+      "status": "retrieved"
+    },
+    {
+      "query": "testicular cancer survivorship cardiovascular ototoxicity follow-up guideline",
+      "source": "PubMed Entrez; Life Sciences Databases ncbi-entrez script",
+      "date": "2026-10-19",
+      "status": "empty"
+    },
+    {
+      "query": "paclitaxel ifosfamide cisplatin salvage germ cell long term",
+      "source": "PubMed Entrez; Life Sciences Databases ncbi-entrez script",
+      "date": "2026-10-19",
+      "status": "failed HTTP429, narrower query succeeded"
+    },
+    {
+      "query": "EAU 2026 RCC/testicular disease-management and follow-up chapters",
+      "source": "EAU official full-text guideline",
+      "date": "2026-10-19",
+      "status": "retrieved"
+    },
+    {
+      "query": "FDA renal cell carcinoma approvals2026; eviQ BEP/TIP",
+      "source": "Web search, source text and current manufacturer label",
+      "date": "2026-10-19",
+      "status": "retrieved"
+    },
+    {
+      "query": "EAU 2026 diagnostic/staging/genetics; current official prescribing information and eviQ setting-specific protocols",
+      "source": "Official full-text guidance and prescribing documents",
+      "date": "2026-10-21",
+      "status": "passages retrieved and read; no new trial efficacy estimates inferred"
+    },
+    {
+      "query": "ESMO 2026 kidney program REPRINT–MeetURO 4/25",
+      "source": "ESMO primary abstracts and PubMed concurrent-publication lookup",
+      "date": "2026-10-27",
+      "status": "completed for listed readouts"
+    }
+  ],
+  "sources": [
+    {
+      "id": "local-1",
+      "citation_number": 1,
+      "title": "EAU RCC guideline 2026",
+      "url": "https://uroweb.org/guidelines/renal-cell-carcinoma/chapter/disease-management",
+      "location": "§§ 7.5.4.b.1–4 and 7.5.4.c.1–2",
+      "access": "guideline-full-text",
+      "retrieved_at": "2026-10-19"
+    },
+    {
+      "id": "local-2",
+      "citation_number": 2,
+      "title": "Pal et al. PAPMET primary analysis, Lancet 2021",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/33592176/",
+      "location": "Methods: Procedures and Outcomes; Results and safety table",
+      "access": "full-text",
+      "retrieved_at": "2026-10-19",
+      "pmid": "33592176",
+      "doi": "10.1016/S0140-6736(21)00152-5",
+      "retrieval_history": [
+        {
+          "date": "2026-10-21",
+          "location": "PMC8687736 Methods: Procedures/Outcomes; Results (DOR not supplied)",
+          "access": "full-text BioC"
+        }
+      ]
+    },
+    {
+      "id": "local-3",
+      "citation_number": 3,
+      "title": "Barata et al. PAPMET final OS, JCO 2024",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/39255440/",
+      "location": "Results; OS analysis and figure",
+      "access": "full-text",
+      "retrieved_at": "2026-10-19",
+      "pmid": "39255440",
+      "doi": "10.1200/JCO.24.00767",
+      "retrieval_history": [
+        {
+          "date": "2026-10-21",
+          "location": "PMC11575905 Methods/Results (DOR not supplied)",
+          "access": "full-text BioC"
+        }
+      ]
+    },
+    {
+      "id": "local-4",
+      "citation_number": 4,
+      "title": "Albiges et al. KEYNOTE-B61 primary analysis, Lancet Oncology 2023",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37451291/",
+      "location": "Abstract: Methods and Results",
+      "access": "abstract-only",
+      "retrieved_at": "2026-10-19",
+      "pmid": "37451291",
+      "doi": "10.1016/S1470-2045(23)00276-0",
+      "retrieval_history": [
+        {
+          "date": "2026-10-21",
+          "location": "PubMed Methods",
+          "access": "abstract-only; no PMCID"
+        }
+      ]
+    },
+    {
+      "id": "local-5",
+      "citation_number": 5,
+      "title": "Voss et al. KEYNOTE-B61 update, European Urology 2025",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40707309/",
+      "location": "Abstract: Methods and Results",
+      "access": "abstract-only",
+      "retrieved_at": "2026-10-19",
+      "pmid": "40707309",
+      "doi": "10.1016/j.eururo.2025.05.019",
+      "retrieval_history": [
+        {
+          "date": "2026-10-21",
+          "location": "PubMed Methods/Results: median DOR19.5",
+          "access": "abstract-only; no PMCID"
+        }
+      ]
+    },
+    {
+      "id": "local-6",
+      "citation_number": 6,
+      "title": "Bergmann et al. SUNNIFORECAST, Annals of Oncology 2025",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40180121/",
+      "location": "Abstract: Methods and Results",
+      "access": "abstract-only",
+      "retrieved_at": "2026-10-19",
+      "pmid": "40180121",
+      "doi": "10.1016/j.annonc.2025.03.016"
+    },
+    {
+      "id": "local-7",
+      "citation_number": 7,
+      "title": "Srinivasan et al. Bevacizumab and erlotinib, NEJM 2025",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40532152/",
+      "location": "Abstract: Methods and Results",
+      "access": "abstract-only",
+      "retrieved_at": "2026-10-19",
+      "pmid": "40532152",
+      "doi": "10.1056/NEJMoa2200900"
+    },
+    {
+      "id": "local-8",
+      "citation_number": 8,
+      "title": "EAU hereditary and syndrome-specific RCC 2026",
+      "url": "https://uroweb.org/guidelines/renal-cell-carcinoma/chapter/hereditary-and-syndrome-specific-rcc",
+      "location": "Hereditary syndromes, genetic assessment and treatment sections",
+      "access": "guideline-full-text",
+      "retrieved_at": "2026-10-19"
+    },
+    {
+      "id": "local-9",
+      "citation_number": 9,
+      "title": "CABOMETYX US prescribing information, DailyMed",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=3850cce2-6137-42e5-a792-d318c4a4b3b5",
+      "location": "§ 2 dose modification; § 5 hypertension, diarrhea, palmar-plantar syndrome, proteinuria and thyroid monitoring",
+      "access": "full-text",
+      "retrieved_at": "2026-10-19"
+    },
+    {
+      "id": "local-10",
+      "citation_number": 10,
+      "title": "LENVIMA US prescribing information, September 2026",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=f4bedd21-efde-44c6-9d9c-b48b78d7ed1e",
+      "location": "§§ 5.1, 5.4–5.6, 5.13 BP, liver, renal, proteinuria and thyroid monitoring",
+      "access": "full-text",
+      "retrieved_at": "2026-10-19"
+    },
+    {
+      "id": "local-11",
+      "citation_number": 11,
+      "title": "OPDIVO US prescribing information, DailyMed",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=f570b9c4-6846-4de2-abfa-4d0a4ae4e394",
+      "location": "§ 5.1 immune toxicity evaluation and monitoring",
+      "access": "full-text",
+      "retrieved_at": "2026-10-19"
+    },
+    {
+      "id": "local-12",
+      "citation_number": 12,
+      "title": "Ahrens et al. Papillary SUNNIFORECAST exploratory analysis, EJCA 2026",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42235464/",
+      "location": "Abstract: Methods / Results",
+      "access": "abstract-only",
+      "retrieved_at": "2026-10-19",
+      "pmid": "42235464",
+      "doi": "10.1016/j.ejca.2026.116816"
+    },
+    {
+      "id": "local-13",
+      "citation_number": 13,
+      "title": "Ahrens et al. FH-deficient SUNNIFORECAST exploratory analysis, CTARC 2026",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42470850/",
+      "location": "Abstract: Methods / Results",
+      "access": "abstract-only",
+      "retrieved_at": "2026-10-19",
+      "pmid": "42470850",
+      "doi": "10.1016/j.ctarc.2026.101319"
+    },
+    {
+      "id": "local-14",
+      "citation_number": 14,
+      "title": "SUNNIFORECAST primary publication full text, Bergmann et al. 2025",
+      "url": "https://scientiasalut.gencat.cat/bitstream/handle/11351/13837/prospective-randomized-phase-ii-trial-ipilimumab-nivolumab-versus-standard-care-non-clear-cell-renal-cell-cancer-results-sunniforecast-trial-2025.pdf?isAllowed=y&sequence=1",
+      "location": "Patients and methods: Study procedures; Results (no median DOR supplied)",
+      "access": "full-text",
+      "retrieved_at": "2026-10-21",
+      "retrieval_history": [
+        {
+          "date": "2026-10-21",
+          "location": "Primary PDF pp797–803 Study procedures/Results; no DOR supplied",
+          "access": "full-text institutional repository"
+        }
+      ]
+    },
+    {
+      "id": "local-15",
+      "citation_number": 15,
+      "title": "SUNNIFORECAST NCT03075423",
+      "url": "https://clinicaltrials.gov/study/NCT03075423",
+      "location": "Arms and interventions; nivolumab maintenance until progression",
+      "access": "registry API v2",
+      "retrieved_at": "2026-10-21",
+      "retrieval_history": [
+        {
+          "date": "2026-10-21",
+          "location": "ArmsInterventionsModule: maintenance until progression",
+          "access": "registry API"
+        }
+      ]
+    },
+    {
+      "id": "local-16",
+      "citation_number": 16,
+      "title": "Srinivasan et al. 2025 primary full text; DOI 10.1056/NEJMoa2200900",
+      "url": "https://www.nejm.org/doi/full/10.1056/NEJMoa2200900",
+      "location": "Methods: Study design; Results: Efficacy and Table 2",
+      "access": "full text via indexed publisher page; direct open returned 403",
+      "retrieved_at": "2026-10-21",
+      "retrieval_history": [
+        {
+          "date": "2026-10-21",
+          "location": "Publisher primary Table2: DOR19.3vs18.4; Methods regimen",
+          "access": "indexed full-text; direct fetch403"
+        }
+      ]
+    },
+    {
+      "id": "local-17",
+      "citation_number": 17,
+      "title": "Bevacizumab/erlotinib NCT01130519",
+      "url": "https://clinicaltrials.gov/study/NCT01130519",
+      "location": "Brief summary treatment stopping rules; arms and interventions",
+      "access": "registry API v2",
+      "retrieved_at": "2026-10-21",
+      "retrieval_history": [
+        {
+          "date": "2026-10-21",
+          "location": "DescriptionModule brief summary treatment stopping rules",
+          "access": "registry API"
+        }
+      ]
+    },
+    {
+      "id": "handbook-rcc-18",
+      "citation_number": 18,
+      "title": "EAU Renal Cell Carcinoma Guidelines 2026",
+      "url": "https://d56bochluxqnz.cloudfront.net/documents/full-guideline/EAU-Guidelines-on-Renal-Cell-Carcinoma-2026.pdf",
+      "access": "full-text",
+      "retrieved_at": "2026-10-21",
+      "reviewed_at": "2026-10-21",
+      "location": "Chapters 4–6: TNM, diagnostic evaluation, genetic assessment, molecular markers and Table 6.3 prognostic models; Chapter 7 treatment"
+    },
+    {
+      "id": "handbook-pembro-19",
+      "citation_number": 19,
+      "title": "KEYTRUDA US prescribing information, current October 2026",
+      "url": "https://www.merck.com/product/usa/pi_circulars/k/keytruda/keytruda_pi.pdf",
+      "access": "full-text",
+      "retrieved_at": "2026-10-21",
+      "reviewed_at": "2026-10-21",
+      "location": "§§1.16,2.2–2.3,5.1: RCC indications, dose/duration and immune-toxicity management"
+    },
+    {
+      "id": "handbook-nivo-20",
+      "citation_number": 20,
+      "title": "OPDIVO US prescribing information",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=f570b9c4-6846-4de2-abfa-4d0a4ae4e394",
+      "access": "full-text",
+      "retrieved_at": "2026-10-19",
+      "reviewed_at": "2026-10-21",
+      "location": "§§1 RCC,2.2–2.3,5.1: indication, dosing, component stopping and immune-toxicity management"
+    },
+    {
+      "id": "handbook-cabo-21",
+      "citation_number": 21,
+      "title": "CABOMETYX US prescribing information",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=3850cce2-6137-42e5-a792-d318c4a4b3b5",
+      "access": "full-text",
+      "retrieved_at": "2026-10-19",
+      "reviewed_at": "2026-10-21",
+      "location": "§§1.1,2.1–2.6/Tables1–4,5: RCC dosing, food/interactions, organ function and toxicity modifications"
+    },
+    {
+      "id": "handbook-len-22",
+      "citation_number": 22,
+      "title": "LENVIMA US prescribing information, September 2026",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=f4bedd21-efde-44c6-9d9c-b48b78d7ed1e",
+      "access": "full-text",
+      "retrieved_at": "2026-10-19",
+      "reviewed_at": "2026-10-21",
+      "location": "§§1.2,2.3–2.6/Tables1–3,5.1–5.14: dosing, BP/liver/thyroid monitoring, proteinuria, cardiac and organ-function precautions"
+    },
+    {
+      "id": "handbook-bel-23",
+      "citation_number": 23,
+      "title": "WELIREG US prescribing information, September 2026",
+      "url": "https://www.merck.com/product/usa/pi_circulars/w/welireg/welireg_pi.pdf",
+      "access": "full-text",
+      "retrieved_at": "2026-10-19",
+      "reviewed_at": "2026-10-21",
+      "location": "§§1.2,2.1–2.2/Table2,5.1–5.4,7: indication, duration, setting-specific anemia thresholds, hypoxia and interactions"
+    },
+    {
+      "id": "handbook-axi-24",
+      "citation_number": 24,
+      "title": "INLYTA US prescribing information",
+      "url": "https://labeling.pfizer.com/ShowLabeling.aspx?id=759",
+      "access": "full-text",
+      "retrieved_at": "2026-10-21",
+      "reviewed_at": "2026-10-21",
+      "location": "§§1,2.1–2.4/Tables1–3,5,7: RCC eligibility, dose/schedule, combination liver-toxicity and BP rules"
+    },
+    {
+      "id": "local-25",
+      "citation_number": 25,
+      "title": "Procopio et al. REPRINT, ESMO 2026 abstract 3612RO",
+      "url": "https://s3.eu-central-1.amazonaws.com/m-anage.com.storage.esmo/static/esmo2026_abstracts/3612RO.html.pdf",
+      "access": "conference abstract PDF",
+      "retrieved_at": "2026-10-27",
+      "location": "Methods and Results"
+    },
+    {
+      "id": "local-26",
+      "citation_number": 26,
+      "title": "SWOG S2200/PAPMET2, ESMO 2026 3591RO",
+      "url": "https://s3.eu-central-1.amazonaws.com/m-anage.com.storage.esmo/static/esmo2026_abstracts/3591RO.html.pdf",
+      "access": "conference abstract PDF",
+      "retrieved_at": "2026-10-27",
+      "location": "Page 1 Methods and Results"
+    }
+  ],
+  "claims": [
+    {
+      "id": "claim-001",
+      "text": "- Unresectable or metastatic RCC without a conventional clear-cell component. Obtain expert genitourinary pathology review: papillary, chromophobe, FH-deficient, translocation-associated, collecting-duct and renal-medullary cancers have different evidence bases. Document sarcomatoid differentiation, disease tempo and prior treatment.[^1]",
+      "source_ids": [
+        "local-1"
+      ],
+      "location": "§§ 7.5.4.b.1–4 and 7.5.4.c.1–2",
+      "chapter_section": "Who this applies to",
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "claim-002",
+      "text": "- Record IMDC factors for prognostic discussion and trial stratification; they do not substitute for histology. Clear-cell registration-trial effect sizes should not be copied into these subtypes.[^1][^6]",
+      "source_ids": [
+        "local-1",
+        "local-6"
+      ],
+      "location": "§§ 7.5.4.b.1–4 and 7.5.4.c.1–2; Abstract: Methods and Results",
+      "chapter_section": "Who this applies to",
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "claim-003",
+      "text": "| Papillary RCC | Cabozantinib 60 mg orally daily; reduce to 40 then 20 mg for tolerability. Pembrolizumab/lenvatinib or nivolumab/cabozantinib are alternatives in appropriate patients.[^1][^2][^4] | Cabozantinib has randomized papillary-specific PFS evidence against sunitinib. IO/TKI data are predominantly single-arm; there is no randomized ranking of these three choices.[^1][^2][^4] |",
+      "source_ids": [
+        "local-1",
+        "local-2",
+        "local-4"
+      ],
+      "location": "§§ 7.5.4.b.1–4 and 7.5.4.c.1–2; Methods: Procedures and Outcomes; Results and safety table; Abstract: Methods and Results",
+      "chapter_section": "Standard options",
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "claim-004",
+      "text": "| Broad nccRCC, including selected chromophobe | Pembrolizumab 400 mg IV every 6 weeks for up to 18 cycles plus lenvatinib 20 mg orally daily; lenvatinib may continue beyond 2 years until progression/toxicity.[^4] | KEYNOTE-B61 was single-arm; response varies by subtype. Confirm immune fitness and hypertension/proteinuria risk.[^4][^5] |",
+      "source_ids": [
+        "local-4",
+        "local-5"
+      ],
+      "location": "Abstract: Methods and Results; Abstract: Methods and Results",
+      "chapter_section": "Standard options",
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "claim-005",
+      "text": "| Broad nccRCC, candidate for dual ICI | Nivolumab 3 mg/kg plus ipilimumab 1 mg/kg every 3 weeks × 4, then nivolumab 240 mg every 2 weeks or 480 mg every 4 weeks.[^6] | SUNNIFORECAST was randomized against a heterogeneous investigator-selected standard-care arm; the 12-month OS endpoint was positive, but median-OS and PFS comparisons were not statistically significant.[^6] |",
+      "source_ids": [
+        "local-6"
+      ],
+      "location": "Abstract: Methods and Results",
+      "chapter_section": "Standard options",
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "claim-006",
+      "text": "| Chromophobe | Discuss a trial; lenvatinib/pembrolizumab, nivolumab/ipilimumab or sunitinib may be considered with subtype-specific uncertainty.[^1] | Do not use the papillary/unclassified nivolumab/cabozantinib response estimate as evidence of efficacy in chromophobe disease.[^1] |",
+      "source_ids": [
+        "local-1"
+      ],
+      "location": "§§ 7.5.4.b.1–4 and 7.5.4.c.1–2",
+      "chapter_section": "Standard options",
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "claim-007",
+      "text": "| FH-deficient / HLRCC-associated | Specialist review and germline FH counseling; bevacizumab 10 mg/kg IV every 2 weeks plus erlotinib 150 mg orally daily is supported by a dedicated phase II cohort.[^7][^8] | HLRCC-associated and sporadic papillary cohorts were separate, nonrandomized populations. The 72% HLRCC response rate is not a response estimate for all papillary RCC.[^7] |",
+      "source_ids": [
+        "local-7",
+        "local-8"
+      ],
+      "location": "Abstract: Methods and Results; Hereditary syndromes, genetic assessment and treatment sections",
+      "chapter_section": "Standard options",
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "claim-008",
+      "text": "| SMARCB1-deficient renal medullary carcinoma | Urgent rare-tumor expertise; cytotoxic platinum-based combination and trial evaluation.[^1] | Antiangiogenic monotherapy and pembrolizumab monotherapy should not be presumed equivalent to treatment of clear-cell RCC.[^1] |",
+      "source_ids": [
+        "local-1"
+      ],
+      "location": "§§ 7.5.4.b.1–4 and 7.5.4.c.1–2",
+      "chapter_section": "Standard options",
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "claim-009",
+      "text": "| Collecting-duct, translocation or ALK-rearranged RCC | Expert pathology, molecular assessment and subtype-specific trial discussion; chemotherapy, targeted approaches or systemic RCC therapy depend on the confirmed entity.[^1] | Evidence is sparse; no universal preferred regimen is established by the retrieved guideline. Do not use a generic nccRCC row as a chemotherapy order.[^1] |",
+      "source_ids": [
+        "local-1"
+      ],
+      "location": "§§ 7.5.4.b.1–4 and 7.5.4.c.1–2",
+      "chapter_section": "Standard options",
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "claim-010",
+      "text": "| Cabozantinib alone | Reassess for ICI-containing therapy or a subtype-specific trial if immune fit.[^1] | No randomized nccRCC sequence establishes a preferred second line.[^1] |",
+      "source_ids": [
+        "local-1"
+      ],
+      "location": "§§ 7.5.4.b.1–4 and 7.5.4.c.1–2",
+      "chapter_section": "Therapy sequencing",
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "claim-011",
+      "text": "| IO/TKI or dual ICI | Consider an unused VEGFR-directed agent or trial, accounting for histology and prior intolerance.[^1] | Clear-cell post-ICI trial results and approvals are not automatically nccRCC evidence.[^1] |",
+      "source_ids": [
+        "local-1"
+      ],
+      "location": "§§ 7.5.4.b.1–4 and 7.5.4.c.1–2",
+      "chapter_section": "Therapy sequencing",
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "claim-012",
+      "text": "| FH-deficient, medullary or molecularly defined tumor | Re-review pathology/NGS and rare-cancer trial access before cycling empirically through common clear-cell regimens.[^1][^8] | Histology-specific evidence remains limited.[^1] |",
+      "source_ids": [
+        "local-1",
+        "local-8"
+      ],
+      "location": "§§ 7.5.4.b.1–4 and 7.5.4.c.1–2; Hereditary syndromes, genetic assessment and treatment sections",
+      "chapter_section": "Therapy sequencing",
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "claim-013",
+      "text": "| Cabozantinib under PAPMET-style assessment | Imaging every 12 weeks in the trial; evaluate earlier for clinical deterioration. Baseline and serial BP, CBC, chemistry and urine protein are needed for tolerability.[^2][^9] | Continue while beneficial; dose reduction for toxicity is distinct from elective treatment interruption.[^2] |",
+      "source_ids": [
+        "local-2",
+        "local-9"
+      ],
+      "location": "Methods: Procedures and Outcomes; Results and safety table; § 2 dose modification; § 5 hypertension, diarrhea, palmar-plantar syndrome, proteinuria and thyroid monitoring",
+      "chapter_section": "Surveillance and treatment de-escalation",
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "claim-014",
+      "text": "| Pembrolizumab/lenvatinib | Reassess response and organ toxicity on the protocol/local imaging schedule; pembrolizumab was capped at approximately 2 years, while lenvatinib could continue.[^4] | No randomized nccRCC evidence establishes an elective treatment-free interval.[^4] |",
+      "source_ids": [
+        "local-4"
+      ],
+      "location": "Abstract: Methods and Results",
+      "chapter_section": "Surveillance and treatment de-escalation",
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "claim-015",
+      "text": "| Molecularly defined rare tumor | Set imaging cadence with the expert team according to tempo and treatment; rapidly progressive medullary disease requires prompt assessment.[^1] | A standard surveillance interval for all rare histologies was not found in the retrieved sources.[^1] |",
+      "source_ids": [
+        "local-1"
+      ],
+      "location": "§§ 7.5.4.b.1–4 and 7.5.4.c.1–2",
+      "chapter_section": "Surveillance and treatment de-escalation",
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "claim-016",
+      "text": "| PAPMET/SWOG S1500, primary | 152 randomized; 147 eligible; metastatic papillary RCC, ≤ 1 prior systemic therapy excluding VEGF/MET agents.[^2] | Cabozantinib 60 mg daily (44 eligible).[^2] | Sunitinib 50 mg daily, 4 weeks on/2 off (46 eligible); savolitinib/crizotinib arms stopped for futility.[^2] | PFS.[^2] | Median PFS 9.0 vs 5.6 months; HR 0.60 (95% CI 0.37–0.97); ORR 23% vs 4% with sunitinib.[^2] | Papillary-specific randomized phase II; not an IO-combination comparison.[^2] |",
+      "source_ids": [
+        "local-2"
+      ],
+      "location": "Methods: Procedures and Outcomes; Results and safety table",
+      "chapter_section": "Landmark evidence",
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "claim-017",
+      "text": "| PAPMET, final OS | Same trial; updated OS readout.[^3] | Cabozantinib.[^3] | Sunitinib.[^3] | OS secondary update.[^3] | Median OS 21.5 vs 17.3 months; HR 0.83 (95% CI 0.51–1.36), P = 0.46; no significant OS benefit.[^3] | Retain separately from the positive primary PFS result.[^3] |",
+      "source_ids": [
+        "local-3"
+      ],
+      "location": "Results; OS analysis and figure",
+      "chapter_section": "Landmark evidence",
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "claim-018",
+      "text": "| KEYNOTE-B61, 2025 update | 158 previously untreated advanced nccRCC; single-arm phase II; median follow-up 22.8 months.[^5] | Pembrolizumab/lenvatinib.[^5] | None; single-arm.[^5] | ORR by blinded central review.[^5] | ORR 51% (95% CI 43–59); median response duration 19.5 months among responders.[^5] | Histology-mixed cohort; cannot establish superiority to cabozantinib or dual ICI.[^5] |",
+      "source_ids": [
+        "local-5"
+      ],
+      "location": "Abstract: Methods and Results",
+      "chapter_section": "Landmark evidence",
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "claim-019",
+      "text": "| SUNNIFORECAST, 2025 publication | 309 untreated advanced nccRCC; randomized phase II, central pathology review.[^6] | Nivolumab/ipilimumab (157).[^6] | Investigator-selected standard care (152).[^6] | 12-month OS rate.[^6] | 12-month OS 78% vs 68% (P = 0.026); median OS 33.2 vs 25.2 months, HR 0.81 (95% CI 0.61–1.099); PFS HR 0.99 (0.77–1.28); ORR 32.8% vs 19.3%.[^6] | Heterogeneous comparator; published numbers differ from the EAU web summary. This page uses the primary publication.[^1][^6] |",
+      "source_ids": [
+        "local-6",
+        "local-1"
+      ],
+      "location": "Abstract: Methods and Results; §§ 7.5.4.b.1–4 and 7.5.4.c.1–2",
+      "chapter_section": "Landmark evidence",
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "claim-020",
+      "text": "| Bevacizumab/erlotinib, 2025 | 43 HLRCC-associated and 40 sporadic papillary RCC; nonrandomized separate cohorts.[^7] | Bevacizumab/erlotinib.[^7] | None; single-arm cohorts.[^7] | Response.[^7] | HLRCC: ORR 72% (95% CI 57–83), median PFS 21.1 months; sporadic papillary: ORR 35% (22–51), median PFS 8.9 months.[^7] | These are different populations, not comparative treatment arms.[^7] |",
+      "source_ids": [
+        "local-7"
+      ],
+      "location": "Abstract: Methods and Results",
+      "chapter_section": "Landmark evidence",
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "claim-021",
+      "text": "| Histology, FH/SMARCB1 loss and molecularly defined subtype | Expert diagnosis; hereditary evaluation when appropriate.[^1][^8] | Molecularly selected trials.[^1] | Can change the treatment family and genetic counseling.[^1][^8] | NGS alone does not replace expert morphologic/IHC review.[^8] |",
+      "source_ids": [
+        "local-1",
+        "local-8"
+      ],
+      "location": "§§ 7.5.4.b.1–4 and 7.5.4.c.1–2; Hereditary syndromes, genetic assessment and treatment sections",
+      "chapter_section": "Biomarkers",
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "claim-022",
+      "text": "| MET | Relevant biology in papillary RCC; selected MET-directed trials.[^1] | Savolitinib combinations.[^1] | PAPMET cabozantinib selection did not require a MET alteration.[^2] | A MET alteration is not proof that a MET-selective regimen outperforms current alternatives.[^1] |",
+      "source_ids": [
+        "local-1",
+        "local-2"
+      ],
+      "location": "§§ 7.5.4.b.1–4 and 7.5.4.c.1–2; Methods: Procedures and Outcomes; Results and safety table",
+      "chapter_section": "Biomarkers",
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "claim-023",
+      "text": "| PD-L1 CPS | Not an established universal selection requirement.[^6] | SUNNIFORECAST CPS ≥ 1 analysis was exploratory.[^6] | Do not exclude dual ICI solely on this exploratory biomarker.[^6] | No prospectively validated treatment-selection rule established here.[^6] |",
+      "source_ids": [
+        "local-6"
+      ],
+      "location": "Abstract: Methods and Results",
+      "chapter_section": "Biomarkers",
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "claim-024",
+      "text": "- Central pathology review in the SUNNIFORECAST papillary analysis changed 56 of 173 local papillary diagnoses. Among 127 confirmed cases, 12-month OS was 74.77% with nivolumab/ipilimumab versus 63.44% with standard care (P = 0.085); this is exploratory subgroup evidence, not a separate positive randomized trial.[^12]",
+      "source_ids": [
+        "local-12"
+      ],
+      "location": "Abstract: Methods / Results",
+      "chapter_section": "2026 subtype updates",
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "claim-025",
+      "text": "- In 30 FH-deficient cases, 12-month OS was 85.7% with nivolumab/ipilimumab versus 73.3% with standard care; median-OS HR 0.46 (95% CI 0.17–1.20). The small exploratory population and wide interval preclude a definitive treatment ranking against bevacizumab/erlotinib.[^13]",
+      "source_ids": [
+        "local-13"
+      ],
+      "location": "Abstract: Methods / Results",
+      "chapter_section": "2026 subtype updates",
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "claim-026",
+      "text": "| KEYNOTE-B61, NCT04704219 | Durability and histology-specific outcomes with IO/TKI.[^4][^5] | Published single-arm results and update; no randomized comparator.[^4][^5] |",
+      "source_ids": [
+        "local-4",
+        "local-5"
+      ],
+      "location": "Abstract: Methods and Results; Abstract: Methods and Results",
+      "chapter_section": "Upcoming research",
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "claim-027",
+      "text": "| SUNNIFORECAST | Longer-term and subtype-specific dual-ICI outcomes and predictive biomarkers.[^6] | Published randomized phase II; exploratory PD-L1 finding requires validation.[^6] |",
+      "source_ids": [
+        "local-6"
+      ],
+      "location": "Abstract: Methods and Results",
+      "chapter_section": "Upcoming research",
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "claim-028",
+      "text": "| MET-directed papillary programs, including CALYPSO/SAVOIR | Whether molecular selection improves the utility of MET-directed treatment.[^1] | Phase II evidence; no superiority claim from this page.[^1] |",
+      "source_ids": [
+        "local-1"
+      ],
+      "location": "§§ 7.5.4.b.1–4 and 7.5.4.c.1–2",
+      "chapter_section": "Upcoming research",
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "claim-029",
+      "text": "| Cabozantinib vs sunitinib, PAPMET | Grade 3–4 AEs 74% vs 69%; cabozantinib safety N = 43 and sunitinib N = 45.[^2] | BP, diarrhea, palmar-plantar symptoms and weight loss can require holds/reductions.[^2] |",
+      "source_ids": [
+        "local-2"
+      ],
+      "location": "Methods: Procedures and Outcomes; Results and safety table",
+      "chapter_section": "Toxicity",
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "claim-030",
+      "text": "| Pembrolizumab/lenvatinib | Grade 3–4 treatment-related AEs 58% in the 2025 update; single-arm, no randomized comparator.[^5] | Hypertension/proteinuria and immune toxicities require separate assessment.[^4][^5] |",
+      "source_ids": [
+        "local-5",
+        "local-4"
+      ],
+      "location": "Abstract: Methods and Results; Abstract: Methods and Results",
+      "chapter_section": "Toxicity",
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "claim-031",
+      "text": "| Nivolumab/ipilimumab vs standard care | Discontinuation due to toxicity 17% vs 9%; aggregate grade ≥ 3 and individual immune-event rates were not available in the retrieved primary abstract.[^6] | New bowel, pulmonary, hepatic or endocrine symptoms need prompt assessment; use the current regimen label for hold/steroid criteria.[^6][^11] |",
+      "source_ids": [
+        "local-6",
+        "local-11"
+      ],
+      "location": "Abstract: Methods and Results; § 5.1 immune toxicity evaluation and monitoring",
+      "chapter_section": "Toxicity",
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "claim-032",
+      "text": "| Bevacizumab/erlotinib | Across both cohorts, grade ≥ 3 hypertension 34% and proteinuria 17%; rash 93% and diarrhea 89% any grade; single-arm safety, no randomized comparator.[^7] | Monitor BP, urine protein, skin and hydration; do not import these percentages into a different RCC regimen.[^7] |",
+      "source_ids": [
+        "local-7"
+      ],
+      "location": "Abstract: Methods and Results",
+      "chapter_section": "Toxicity",
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "claim-033",
+      "text": "| Cabozantinib | BP, CBC/chemistry, urine protein, diarrhea and hand-foot symptoms.[^2][^9] | Hold/reduce for clinically significant toxicity; PAPMET dose steps 60 → 40 → 20 mg.[^2] |",
+      "source_ids": [
+        "local-2",
+        "local-9"
+      ],
+      "location": "Methods: Procedures and Outcomes; Results and safety table; § 2 dose modification; § 5 hypertension, diarrhea, palmar-plantar syndrome, proteinuria and thyroid monitoring",
+      "chapter_section": "On-treatment monitoring",
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "claim-034",
+      "text": "| Pembrolizumab/lenvatinib | BP, renal/liver tests, urine protein, thyroid function; diarrhea, dyspnea, rash and fatigue review.[^4][^10] | In the original nccRCC cohort grade 3–4 hypertension was 23%; single-arm. Separate TKI toxicity from suspected immune injury before resuming treatment.[^4] |",
+      "source_ids": [
+        "local-4",
+        "local-10"
+      ],
+      "location": "Abstract: Methods and Results; §§ 5.1, 5.4–5.6, 5.13 BP, liver, renal, proteinuria and thyroid monitoring",
+      "chapter_section": "On-treatment monitoring",
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "claim-035",
+      "text": "| Nivolumab/ipilimumab | Review bowel, lung, liver and endocrine symptoms before infusions.[^6][^11] | Prompt evaluation and regimen-specific immune toxicity management; no nccRCC individual-event rate was verified from the accessible abstract.[^6] |",
+      "source_ids": [
+        "local-6",
+        "local-11"
+      ],
+      "location": "Abstract: Methods and Results; § 5.1 immune toxicity evaluation and monitoring",
+      "chapter_section": "On-treatment monitoring",
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "claim-036",
+      "text": "| Bevacizumab/erlotinib | BP, urine protein, rash and diarrhea.[^7] | New severe headache, edema, dehydration or extensive rash warrants contact and treatment reassessment; use regimen-specific prescribing guidance.[^7] |",
+      "source_ids": [
+        "local-7"
+      ],
+      "location": "Abstract: Methods and Results",
+      "chapter_section": "On-treatment monitoring",
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "claim-037",
+      "text": "EAU 2026 RCC disease management §§ 7.5.4.b–c and hereditary RCC chapter were retrieved in full. NCCN/ESMO proprietary current-text categories were not verified in this focused review; no category is assigned from an index page.[^1][^8]",
+      "source_ids": [
+        "local-1",
+        "local-8"
+      ],
+      "location": "§§ 7.5.4.b.1–4 and 7.5.4.c.1–2; Hereditary syndromes, genetic assessment and treatment sections",
+      "chapter_section": "Guideline references",
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "duration-20261021-001",
+      "text": "| PAPMET/SWOG S1500, primary | 152 randomized; 147 eligible; metastatic papillary RCC, ≤1 prior systemic therapy excluding VEGF/MET agents.[^2] | Cabozantinib 60 mg daily (44 eligible), continued until radiographic progression, clinical deterioration or unacceptable toxicity; no fixed course.[^2] | Sunitinib 50 mg daily, 4 weeks on/2 off (46 eligible), with the same progression/deterioration/toxicity stopping rule; savolitinib/crizotinib arms stopped for futility.[^2] | PFS.[^2] | Median PFS 9.0 vs 5.6 months; HR 0.60 (95% CI 0.37–0.97); ORR 23% vs 4% with sunitinib. Median DOR is not supplied in the retrieved primary report.[^2] | Papillary-specific randomized phase II; not an IO-combination comparison.[^2] |",
+      "source_ids": [
+        "local-2",
+        "local-2",
+        "local-2",
+        "local-2",
+        "local-2",
+        "local-2"
+      ],
+      "chapter_section": "Landmark evidence",
+      "verification": "verified",
+      "location": "[2] PMC8687736 Methods: Procedures/Outcomes; Results (DOR not supplied)",
+      "limitations": [
+        "Scoped verification: new duration/DOR wording only; unchanged row outcomes retain prior review."
+      ]
+    },
+    {
+      "id": "duration-20261021-002",
+      "text": "| PAPMET, final OS | Same trial; updated OS readout.[^3] | Cabozantinib 60 mg daily until progression, clinical deterioration or unacceptable toxicity.[^2][^3] | Sunitinib 50 mg daily, 4 weeks on/2 off, with the same stopping rule.[^2][^3] | OS secondary update.[^3] | Median OS 21.5 vs 17.3 months; HR 0.83 (95% CI 0.51–1.36), P=.46; no significant OS benefit. Median DOR is not supplied in this final OS report.[^3] | Retain separately from the positive primary PFS result.[^3] |",
+      "source_ids": [
+        "local-3",
+        "local-2",
+        "local-3",
+        "local-2",
+        "local-3",
+        "local-3",
+        "local-3",
+        "local-3"
+      ],
+      "chapter_section": "Landmark evidence",
+      "verification": "verified",
+      "location": "[2] PMC8687736 Methods: Procedures/Outcomes; Results (DOR not supplied); [3] PMC11575905 Methods/Results (DOR not supplied)",
+      "limitations": [
+        "Scoped verification: new duration/DOR wording only; unchanged row outcomes retain prior review."
+      ]
+    },
+    {
+      "id": "duration-20261021-003",
+      "text": "| KEYNOTE-B61, 2025 update | 158 previously untreated advanced nccRCC; single-arm phase II; median follow-up 22.8 months.[^5] | Pembrolizumab 400 mg IV every 6 weeks for ≤18 cycles (approximately 2 years) + lenvatinib 20 mg daily; stop earlier for progression, unacceptable toxicity or withdrawal. Lenvatinib may continue beyond 2 years.[^4][^5] | None; single-arm.[^5] | ORR by blinded central review.[^5] | ORR 51% (95% CI 43–59); median response duration 19.5 months among responders.[^5] | Histology-mixed cohort; cannot establish superiority to cabozantinib or dual ICI.[^5] |",
+      "source_ids": [
+        "local-5",
+        "local-4",
+        "local-5",
+        "local-5",
+        "local-5",
+        "local-5",
+        "local-5"
+      ],
+      "chapter_section": "Landmark evidence",
+      "verification": "verified",
+      "location": "[4] PubMed Methods; [5] PubMed Methods/Results: median DOR19.5",
+      "limitations": [
+        "Scoped verification: new duration/DOR wording only; unchanged row outcomes retain prior review."
+      ]
+    },
+    {
+      "id": "duration-20261021-004",
+      "text": "| SUNNIFORECAST, 2025 publication | 309 untreated advanced nccRCC; randomized phase II, central pathology review.[^6] | Nivolumab 3 mg/kg + ipilimumab 1 mg/kg every 3 weeks ×4 → nivolumab 240 mg every 2 weeks or 480 mg every 4 weeks until progression (157); no fixed maintenance cap in the retrieved registry.[^6][^14][^15] | Investigator-selected approved standard care (152); duration follows the chosen regimen, with no uniform fixed course.[^6][^14] | 12-month OS rate.[^6] | 12-month OS 78% vs 68% (P=.026); median OS 33.2 vs 25.2 months, HR 0.81 (95% CI 0.61–1.099); PFS HR 0.99 (0.77–1.28); ORR 32.8% vs 19.3%. Median DOR is not supplied in the retrieved full primary report.[^6][^14] | Heterogeneous comparator; published numbers differ from the EAU web summary. This page uses the primary publication.[^1][^6] |",
+      "source_ids": [
+        "local-6",
+        "local-6",
+        "local-14",
+        "local-15",
+        "local-6",
+        "local-14",
+        "local-6",
+        "local-6",
+        "local-14",
+        "local-1",
+        "local-6"
+      ],
+      "chapter_section": "Landmark evidence",
+      "verification": "verified",
+      "location": "[1] Existing source location; unchanged statement retained; [6] Existing source location; unchanged statement retained; [14] Primary PDF pp797–803 Study procedures/Results; no DOR supplied; [15] ArmsInterventionsModule: maintenance until progression",
+      "limitations": [
+        "Scoped verification: new duration/DOR wording only; unchanged row outcomes retain prior review."
+      ]
+    },
+    {
+      "id": "duration-20261021-005",
+      "text": "| Bevacizumab/erlotinib, 2025 | 43 HLRCC-associated and 40 sporadic papillary RCC; nonrandomized separate cohorts.[^7] | Bevacizumab 10 mg/kg IV every 2 weeks + erlotinib 150 mg daily in 28-day cycles until progression, intolerable toxicity or another protocol withdrawal criterion; no fixed course.[^7][^16][^17] | None; single-arm cohorts.[^7] | Response.[^7] | HLRCC: ORR 72% (95% CI 57–83), median PFS 21.1 months; sporadic papillary: ORR 35% (22–51), median PFS 8.9 months. Median DOR among responders: 19.3 months (95% CI 12.9–35.9) in HLRCC versus 18.4 (13.8–49.7) in sporadic papillary RCC; separate single-arm populations, not randomized comparators.[^7][^16] | These are different populations, not comparative treatment arms.[^7] |",
+      "source_ids": [
+        "local-7",
+        "local-7",
+        "local-16",
+        "local-17",
+        "local-7",
+        "local-7",
+        "local-7",
+        "local-16",
+        "local-7"
+      ],
+      "chapter_section": "Landmark evidence",
+      "verification": "verified",
+      "location": "[7] Existing source location; unchanged statement retained; [16] Publisher primary Table2: DOR19.3vs18.4; Methods regimen; [17] DescriptionModule brief summary treatment stopping rules",
+      "limitations": [
+        "Scoped verification: new duration/DOR wording only; unchanged row outcomes retain prior review."
+      ]
+    },
+    {
+      "id": "handbook-20261021-4",
+      "text": "| Anatomic stage | EAU 2026 Table 4.1 uses the 2017 TNM system (AJCC eighth edition): record T category (including venous extension), nodes and M status. T4 M0 is stage IV but is not distant metastatic disease. [^18] |",
+      "source_ids": [
+        "handbook-rcc-18"
+      ],
+      "citation_numbers": [
+        18
+      ],
+      "location": "Clinical section; exact supporting source sections in source records",
+      "verification": "source-verified",
+      "limitations": []
+    },
+    {
+      "id": "handbook-20261021-5",
+      "text": "| Metastatic prognosis: IMDC | Six factors: KPS <80%; diagnosis-to-systemic-treatment interval <1 year; hemoglobin below laboratory LLN; corrected calcium, neutrophils or platelets above laboratory ULN. Favorable = 0, intermediate = 1–2, poor = 3–6. Use for prognosis and regimen eligibility, not as a molecular test. [^18] |",
+      "source_ids": [
+        "handbook-rcc-18"
+      ],
+      "citation_numbers": [
+        18
+      ],
+      "location": "Clinical section; exact supporting source sections in source records",
+      "verification": "source-verified",
+      "limitations": []
+    },
+    {
+      "id": "handbook-20261021-13",
+      "text": "| Pathology | Confirm RCC histology before systemic treatment when no previous pathological diagnosis exists; review atypical/non-clear-cell morphology with GU pathology. [^18] |",
+      "source_ids": [
+        "handbook-rcc-18"
+      ],
+      "citation_numbers": [
+        18
+      ],
+      "location": "Clinical section; exact supporting source sections in source records",
+      "verification": "source-verified",
+      "limitations": []
+    },
+    {
+      "id": "handbook-20261021-14",
+      "text": "| Cross-sectional staging | Contrast-enhanced multiphasic abdominal CT and chest CT; MRI when venous thrombus extent is unclear or CT contrast cannot be used. Map all sites before a local-treatment-only decision. [^18] |",
+      "source_ids": [
+        "handbook-rcc-18"
+      ],
+      "citation_numbers": [
+        18
+      ],
+      "location": "Clinical section; exact supporting source sections in source records",
+      "verification": "source-verified",
+      "limitations": []
+    },
+    {
+      "id": "handbook-20261021-15",
+      "text": "| Brain / skeletal assessment | Offer brain CT/MRI when considering systemic treatment or cytoreductive nephrectomy in metastatic disease. Investigate focal bone or neurologic symptoms; routine bone scan/FDG-PET is not standard primary staging. [^18] |",
+      "source_ids": [
+        "handbook-rcc-18"
+      ],
+      "citation_numbers": [
+        18
+      ],
+      "location": "Clinical section; exact supporting source sections in source records",
+      "verification": "source-verified",
+      "limitations": []
+    },
+    {
+      "id": "handbook-20261021-16",
+      "text": "| Pretreatment baseline | Record performance status, CBC, renal function, corrected calcium and treatment history. Add drug-specific BP, urine protein, liver/thyroid tests, oxygenation and cardiac assessment as below. [^18][^19] |",
+      "source_ids": [
+        "handbook-rcc-18",
+        "handbook-pembro-19"
+      ],
+      "citation_numbers": [
+        18,
+        19
+      ],
+      "location": "Clinical section; exact supporting source sections in source records",
+      "verification": "source-verified",
+      "limitations": []
+    },
+    {
+      "id": "handbook-20261021-23",
+      "text": "| Commercial hereditary RCC multigene panel | Refer for genetic assessment at age ≤46 years, bilateral/multifocal tumors, relevant family history or suggestive histology; syndrome-directed germline testing can change surveillance and family counseling. Use the laboratory's validated panel/version and record genes and specimen. [^18] | A tumor-only alteration is not proof of a germline variant; genetic counseling and appropriate germline confirmation are separate steps. [^18] |",
+      "source_ids": [
+        "handbook-rcc-18"
+      ],
+      "citation_numbers": [
+        18
+      ],
+      "location": "Clinical section; exact supporting source sections in source records",
+      "verification": "source-verified",
+      "limitations": []
+    },
+    {
+      "id": "handbook-20261021-24",
+      "text": "| Tumor molecular profiling / expression signatures | Histology-directed testing can clarify a molecularly defined tumor and support trial matching. [^18] | EAU does not recommend routine molecular-marker testing for RCC prognosis or selection among usual metastatic regimens; an exploratory signature should not choose an IO/TKI doublet or replace clinical risk assessment. [^18] |",
+      "source_ids": [
+        "handbook-rcc-18"
+      ],
+      "citation_numbers": [
+        18
+      ],
+      "location": "Clinical section; exact supporting source sections in source records",
+      "verification": "source-verified",
+      "limitations": []
+    },
+    {
+      "id": "handbook-20261021-25",
+      "text": "| PD-L1 assay | The RCC regimens below do not require a positive PD-L1 companion test. [^19][^20] | Do not apply positivity cutoffs from another cancer to RCC treatment selection. [^19][^20] |",
+      "source_ids": [
+        "handbook-pembro-19",
+        "handbook-nivo-20"
+      ],
+      "citation_numbers": [
+        19,
+        20
+      ],
+      "location": "Clinical section; exact supporting source sections in source records",
+      "verification": "source-verified",
+      "limitations": []
+    },
+    {
+      "id": "handbook-20261021-32",
+      "text": "Cabozantinib's advanced-RCC indication and the first-line pembrolizumab/lenvatinib and nivolumab/cabozantinib indications do not specify clear-cell histology. That breadth does not make their registration-trial effect sizes applicable to every non-clear subtype. Nivolumab/ipilimumab requires first-line intermediate/poor-risk advanced RCC in the US label. [^21][^19][^20][^18]",
+      "source_ids": [
+        "handbook-cabo-21",
+        "handbook-pembro-19",
+        "handbook-nivo-20",
+        "handbook-rcc-18"
+      ],
+      "citation_numbers": [
+        21,
+        19,
+        20,
+        18
+      ],
+      "location": "Clinical section; exact supporting source sections in source records",
+      "verification": "source-verified",
+      "limitations": []
+    },
+    {
+      "id": "handbook-20261021-36",
+      "text": "| Cabozantinib | 60 mg orally daily until progression/toxicity; reduce 40 then 20 mg. [^21] | Papillary-specific randomized evidence; take on empty stomach, review CYP3A4 and hepatic impairment. [^18][^21] |",
+      "source_ids": [
+        "handbook-cabo-21",
+        "handbook-rcc-18"
+      ],
+      "citation_numbers": [
+        21,
+        18
+      ],
+      "location": "Clinical section; exact supporting source sections in source records",
+      "verification": "source-verified",
+      "limitations": []
+    },
+    {
+      "id": "handbook-20261021-37",
+      "text": "| Pembrolizumab/lenvatinib | Pembrolizumab 200 mg IV every 3 weeks or 400 mg every 6 weeks, up to 24 months; lenvatinib 20 mg orally daily until progression/toxicity. [^19][^22] | Histology-specific response and limitations are below; severe renal/hepatic impairment changes lenvatinib starting dose to 10 mg. [^22][^18] |",
+      "source_ids": [
+        "handbook-pembro-19",
+        "handbook-len-22",
+        "handbook-rcc-18"
+      ],
+      "citation_numbers": [
+        19,
+        22,
+        18
+      ],
+      "location": "Clinical section; exact supporting source sections in source records",
+      "verification": "source-verified",
+      "limitations": []
+    },
+    {
+      "id": "handbook-20261021-38",
+      "text": "| Nivolumab/cabozantinib | Nivolumab 240 mg IV every 2 weeks or 480 mg every 4 weeks (up to 2 years) + cabozantinib 40 mg orally daily until progression/toxicity. [^21][^20] | Do not transfer papillary/unclassified activity to chromophobe disease. [^18] |",
+      "source_ids": [
+        "handbook-cabo-21",
+        "handbook-nivo-20",
+        "handbook-rcc-18"
+      ],
+      "citation_numbers": [
+        21,
+        20,
+        18
+      ],
+      "location": "Clinical section; exact supporting source sections in source records",
+      "verification": "source-verified",
+      "limitations": []
+    },
+    {
+      "id": "handbook-20261021-39",
+      "text": "| Nivolumab/ipilimumab | Nivolumab 3 mg/kg IV + ipilimumab 1 mg/kg IV every 3 weeks ×4 → nivolumab 240 mg every 2 weeks or 480 mg every 4 weeks until progression/toxicity. [^20] | Broader SUNNIFORECAST eligibility is distinct from the intermediate/poor-risk label restriction. [^20] |",
+      "source_ids": [
+        "handbook-nivo-20"
+      ],
+      "citation_numbers": [
+        20
+      ],
+      "location": "Clinical section; exact supporting source sections in source records",
+      "verification": "source-verified",
+      "limitations": []
+    },
+    {
+      "id": "handbook-20261021-43",
+      "text": "FH-deficient/HLRCC-associated RCC: bevacizumab 10 mg/kg IV every 2 weeks + erlotinib 150 mg orally daily until progression/unacceptable toxicity; this is a disease-specific evidence-supported off-label combination, not an FDA-approved RCC combination. Use the dedicated study and protocol below; do not extrapolate its response rate to all papillary RCC.[^7][^16][^17]",
+      "source_ids": [
+        "local-7",
+        "local-16",
+        "local-17"
+      ],
+      "citation_numbers": [
+        7,
+        16,
+        17
+      ],
+      "location": "Clinical section; exact supporting source sections in source records",
+      "verification": "source-verified",
+      "limitations": []
+    },
+    {
+      "id": "handbook-20261021-45",
+      "text": "Collecting-duct/SMARCB1-deficient medullary and other rare molecular entities require a specialist histology-specific protocol; ordinary clear-cell IO/TKI sequencing is not a universal substitute. [^18]",
+      "source_ids": [
+        "handbook-rcc-18"
+      ],
+      "citation_numbers": [
+        18
+      ],
+      "location": "Clinical section; exact supporting source sections in source records",
+      "verification": "source-verified",
+      "limitations": []
+    },
+    {
+      "id": "handbook-20261021-54",
+      "text": "| Pembrolizumab or nivolumab (± ipilimumab) | Liver enzymes, creatinine and thyroid function at baseline and periodically; symptom review throughout treatment and after stopping. [^19][^20] | No dose reduction for the ICI. Withhold for grade 2 pneumonitis; permanently stop for grade 3–4 pneumonitis. Other organ events use their own label thresholds; severe/recurrent immune events can require permanent cessation and corticosteroids. Report new dyspnea, persistent diarrhea, jaundice, severe rash or marked fatigue promptly; endocrine replacement may be lifelong. [^19][^20] |",
+      "source_ids": [
+        "handbook-pembro-19",
+        "handbook-nivo-20"
+      ],
+      "citation_numbers": [
+        19,
+        20
+      ],
+      "location": "Clinical section; exact supporting source sections in source records",
+      "verification": "source-verified",
+      "limitations": []
+    },
+    {
+      "id": "handbook-20261021-55",
+      "text": "| Cabozantinib | BP, liver tests, urine protein, thyroid function and diarrhea/skin assessment; liver tests need particular attention with nivolumab. [^21] | Hold for intolerable grade 2 or grade 3–4 toxicity, restart after recovery at the next dose level (60→40→20 mg monotherapy; 40→20→20 mg every other day with nivolumab). Grade 2–4 diarrhea requires a hold until ≤grade 1. Permanently stop for nephrotic syndrome or hypertensive crisis. Hold ≥3 weeks before elective surgery and ≥2 weeks after major surgery until healed. [^21] |",
+      "source_ids": [
+        "handbook-cabo-21"
+      ],
+      "citation_numbers": [
+        21
+      ],
+      "location": "Clinical section; exact supporting source sections in source records",
+      "verification": "source-verified",
+      "limitations": []
+    },
+    {
+      "id": "handbook-20261021-56",
+      "text": "| Lenvatinib | Control BP first; check after 1 week, every 2 weeks for the first 2 months, then at least monthly. Liver tests before therapy, every 2 weeks for 2 months, then monthly; thyroid tests at least monthly; urine protein, renal function and electrolytes periodically. Consider baseline LVEF and reassess with heart-failure symptoms. [^22] | Hold for grade 3 hypertension despite optimal therapy or proteinuria ≥2 g/24 h; resume reduced after recovery. Stop for grade 4 hypertension/nephrotic syndrome. RCC reductions 20→14→10→8 mg daily. New edema, dyspnea, severe headache, chest pain, bleeding or dehydration needs prompt assessment. Hold ≥1 week before elective surgery and ≥2 weeks after major surgery until healed. [^22] |",
+      "source_ids": [
+        "handbook-len-22"
+      ],
+      "citation_numbers": [
+        22
+      ],
+      "location": "Clinical section; exact supporting source sections in source records",
+      "verification": "source-verified",
+      "limitations": []
+    },
+    {
+      "id": "handbook-20261021-62",
+      "text": "| Cabozantinib vs sunitinib, PAPMET | Grade 3–4 AEs 74% vs 69%; cabozantinib safety N=43 and sunitinib N=45.[^2] | BP, diarrhea, palmar-plantar symptoms and weight loss can require holds/reductions.[^2] |",
+      "source_ids": [
+        "local-2"
+      ],
+      "citation_numbers": [
+        2
+      ],
+      "location": "Clinical section; exact supporting source sections in source records",
+      "verification": "source-verified",
+      "limitations": []
+    },
+    {
+      "id": "handbook-20261021-63",
+      "text": "| Pembrolizumab/lenvatinib | Grade 3–4 treatment-related AEs 58% in the 2025 update; single-arm, no randomized comparator.[^5] | Hypertension/proteinuria and immune toxicities require separate assessment.[^4][^5] |",
+      "source_ids": [
+        "local-5",
+        "local-4"
+      ],
+      "citation_numbers": [
+        5,
+        4
+      ],
+      "location": "Clinical section; exact supporting source sections in source records",
+      "verification": "source-verified",
+      "limitations": []
+    },
+    {
+      "id": "handbook-20261021-64",
+      "text": "| Nivolumab/ipilimumab vs standard care | Discontinuation due to toxicity 17% vs 9%; aggregate grade ≥3 and individual immune-event rates were not available in the retrieved primary abstract.[^6] | New bowel, pulmonary, hepatic or endocrine symptoms need prompt assessment; use the current regimen label for hold/steroid criteria.[^6][^11] |",
+      "source_ids": [
+        "local-6",
+        "local-11"
+      ],
+      "citation_numbers": [
+        6,
+        11
+      ],
+      "location": "Clinical section; exact supporting source sections in source records",
+      "verification": "source-verified",
+      "limitations": []
+    },
+    {
+      "id": "handbook-20261021-65",
+      "text": "| Bevacizumab/erlotinib | Across both cohorts, grade ≥3 hypertension 34% and proteinuria 17%; rash 93% and diarrhea 89% any grade; single-arm safety, no randomized comparator.[^7] | Monitor BP, urine protein, skin and hydration; do not import these percentages into a different RCC regimen.[^7] |",
+      "source_ids": [
+        "local-7"
+      ],
+      "citation_numbers": [
+        7
+      ],
+      "location": "Clinical section; exact supporting source sections in source records",
+      "verification": "source-verified",
+      "limitations": []
+    },
+    {
+      "id": "handbook-20261021-71",
+      "text": "| Cabozantinib | BP, CBC/chemistry, urine protein, diarrhea and hand-foot symptoms.[^2][^9] | Hold/reduce for clinically significant toxicity; PAPMET dose steps 60 → 40 → 20 mg.[^2] |",
+      "source_ids": [
+        "local-2",
+        "local-9"
+      ],
+      "citation_numbers": [
+        2,
+        9
+      ],
+      "location": "Clinical section; exact supporting source sections in source records",
+      "verification": "source-verified",
+      "limitations": []
+    },
+    {
+      "id": "handbook-20261021-72",
+      "text": "| Pembrolizumab/lenvatinib | BP, renal/liver tests, urine protein, thyroid function; diarrhea, dyspnea, rash and fatigue review.[^4][^10] | In the original nccRCC cohort grade 3–4 hypertension was 23%; single-arm. Separate TKI toxicity from suspected immune injury before resuming treatment.[^4] |",
+      "source_ids": [
+        "local-4",
+        "local-10"
+      ],
+      "citation_numbers": [
+        4,
+        10
+      ],
+      "location": "Clinical section; exact supporting source sections in source records",
+      "verification": "source-verified",
+      "limitations": []
+    },
+    {
+      "id": "handbook-20261021-73",
+      "text": "| Nivolumab/ipilimumab | Review bowel, lung, liver and endocrine symptoms before infusions.[^6][^11] | Prompt evaluation and regimen-specific immune toxicity management; no nccRCC individual-event rate was verified from the accessible abstract.[^6] |",
+      "source_ids": [
+        "local-6",
+        "local-11"
+      ],
+      "citation_numbers": [
+        6,
+        11
+      ],
+      "location": "Clinical section; exact supporting source sections in source records",
+      "verification": "source-verified",
+      "limitations": []
+    },
+    {
+      "id": "handbook-20261021-74",
+      "text": "| Bevacizumab/erlotinib | BP, urine protein, rash and diarrhea.[^7] | New severe headache, edema, dehydration or extensive rash warrants contact and treatment reassessment; use regimen-specific prescribing guidance.[^7] |",
+      "source_ids": [
+        "local-7"
+      ],
+      "citation_numbers": [
+        7
+      ],
+      "location": "Clinical section; exact supporting source sections in source records",
+      "verification": "source-verified",
+      "limitations": []
+    },
+    {
+      "id": "reprint-esmo2026",
+      "text": "ORR 2/9 (22%), both RCCU-MP; 0/7 CDC responses; median PFS 5.2 months (3.4–NR); no G3–4 AEs observed",
+      "source_ids": [
+        "local-25"
+      ],
+      "location": "ESMO abstract Methods, Results and table where present",
+      "verification": "verified",
+      "limitations": [
+        "ESMO abstract full text retrieved; concurrent journal abstract where available, full journal text not retrieved."
+      ]
+    },
+    {
+      "id": "papmet2-esmo2026",
+      "text": "33 eligible versus 180 planned. PFS HR0.46 (90% CI0.22–0.97), one-sided P=.043. OS HR1.67 (90% CI0.59–4.7), P=.79. Grade3/4 AE65% vs75%.",
+      "source_ids": [
+        "local-26"
+      ],
+      "location": "Page 1 Methods and Results",
+      "verification": "verified",
+      "limitations": [
+        "Severe under-accrual",
+        "Conference abstract only",
+        "90% confidence intervals",
+        "No OS benefit demonstrated"
+      ]
+    }
+  ],
+  "readouts": [
+    {
+      "id": "papmet-primary",
+      "trial": "SWOG S1500/PAPMET",
+      "population": "Advanced papillary RCC; 147 eligible of 152 randomized",
+      "design": "Randomized phase II",
+      "n": 147,
+      "intervention": "Cabozantinib 60 mg daily",
+      "comparator": "Sunitinib 50 mg, 4 weeks on / 2 weeks off",
+      "analysis": "Primary PFS",
+      "endpoint": "PFS",
+      "result": "Median 9.0 vs 5.6 months; HR 0.60, 95% CI 0.37–0.97; ORR 23% vs 4%",
+      "source_ids": [
+        "local-2"
+      ],
+      "location": "Abstract Findings; Results; duration/DOR source locations in chapter duration-ledger.json (2026-10-21)",
+      "planned_intervention_duration": "Cabozantinib 60 mg daily until progression, clinical deterioration or unacceptable toxicity",
+      "planned_comparator_duration": "Sunitinib 50 mg daily, 4 weeks on/2 weeks off, with the same stopping rule",
+      "duration_of_response": "Median DOR not supplied in the retrieved primary report.",
+      "duration_reviewed_at": "2026-10-21"
+    },
+    {
+      "id": "sunniforecast-2025",
+      "trial": "SUNNIFORECAST",
+      "population": "Untreated advanced nccRCC",
+      "design": "Randomized phase II",
+      "n": 309,
+      "intervention": "Nivolumab/ipilimumab",
+      "comparator": "Investigator standard care",
+      "analysis": "2025 primary publication",
+      "endpoint": "12-month OS",
+      "result": "78% vs 68%, P = 0.026; median OS 33.2 vs 25.2 months, HR 0.81 (95% CI 0.61–1.099); PFS HR 0.99 (0.77–1.28)",
+      "source_ids": [
+        "local-6",
+        "local-14",
+        "local-15"
+      ],
+      "location": "Abstract Results; duration/DOR source locations in chapter duration-ledger.json (2026-10-21)",
+      "planned_intervention_duration": "Nivolumab 3 mg/kg + ipilimumab 1 mg/kg every 3 weeks ×4, then nivolumab 240 mg every 2 weeks or 480 mg every 4 weeks until progression",
+      "planned_comparator_duration": "Investigator-selected approved care; no uniform fixed course",
+      "duration_of_response": "Median DOR not supplied in the retrieved full report.",
+      "duration_reviewed_at": "2026-10-21"
+    },
+    {
+      "id": "b61-update",
+      "trial": "KEYNOTE-B61",
+      "population": "Untreated advanced nccRCC",
+      "design": "Single-arm phase II",
+      "n": 158,
+      "intervention": "Pembrolizumab/lenvatinib",
+      "comparator": "None",
+      "analysis": "2025 update; median follow-up 22.8 months",
+      "endpoint": "ORR",
+      "result": "51% (95% CI 43–59); median DoR 19.5 months among responders; grade 3–4 TRAEs 58%",
+      "source_ids": [
+        "local-5",
+        "local-4"
+      ],
+      "location": "Abstract Key Findings; duration/DOR source locations in chapter duration-ledger.json (2026-10-21)",
+      "planned_intervention_duration": "Pembrolizumab 400 mg every 6 weeks for ≤18 cycles (approximately 2 years); lenvatinib 20 mg daily until progression/toxicity, permitted beyond 2 years",
+      "planned_comparator_duration": "None; single-arm",
+      "duration_of_response": "Median DOR 19.5 months among responders.",
+      "duration_reviewed_at": "2026-10-21"
+    },
+    {
+      "id": "papmet-finalos",
+      "trial": "PAPMET/SWOG S1500",
+      "population": "Advanced papillary RCC",
+      "design": "Randomized phase II",
+      "n": 147,
+      "intervention": "Cabozantinib",
+      "comparator": "Sunitinib",
+      "analysis": "Final OS, 2024",
+      "endpoint": "OS",
+      "result": "Median 21.5 vs 17.3 months; HR 0.83, 95% CI 0.51–1.36, P = 0.46; 24-month OS 50% vs 39%; 36-month OS 32% vs 28%",
+      "source_ids": [
+        "local-3",
+        "local-2"
+      ],
+      "location": "Abstract: Results; full-text Results; duration/DOR source locations in chapter duration-ledger.json (2026-10-21)",
+      "planned_intervention_duration": "Cabozantinib 60 mg daily until progression, clinical deterioration or unacceptable toxicity",
+      "planned_comparator_duration": "Sunitinib 50 mg daily, 4 weeks on/2 weeks off, with the same stopping rule",
+      "duration_of_response": "Median DOR not supplied in the final OS report.",
+      "duration_reviewed_at": "2026-10-21"
+    },
+    {
+      "id": "fh-bev-erlotinib",
+      "trial": "NCT01130519",
+      "population": "HLRCC-associated papillary RCC: 43; sporadic papillary RCC: 40",
+      "design": "Single-arm separate cohorts",
+      "n": 83,
+      "intervention": "Bevacizumab 10 mg/kg every 2 weeks + erlotinib 150 mg daily",
+      "comparator": "None; cohorts are different populations",
+      "analysis": "NEJM 2025",
+      "endpoint": "ORR",
+      "result": "HLRCC: 72% (95% CI 57–83), PFS 21.1 months; sporadic: 35% (22–51), PFS 8.9 months; not a randomized comparison",
+      "source_ids": [
+        "local-7",
+        "local-16",
+        "local-17"
+      ],
+      "location": "Abstract Results; duration/DOR source locations in chapter duration-ledger.json (2026-10-21)",
+      "planned_intervention_duration": "Bevacizumab 10 mg/kg every 2 weeks + erlotinib 150 mg daily until progression, intolerable toxicity or withdrawal",
+      "planned_comparator_duration": "None; separate single-arm cohorts",
+      "duration_of_response": "Median DOR 19.3 months (95% CI 12.9–35.9) in HLRCC; 18.4 (13.8–49.7) in sporadic papillary RCC.",
+      "duration_reviewed_at": "2026-10-21"
+    },
+    {
+      "id": "sunniforecast-papillary2026",
+      "trial": "SUNNIFORECAST",
+      "population": "Centrally confirmed papillary RCC",
+      "design": "Exploratory randomized-trial subgroup",
+      "n": 127,
+      "intervention": "Nivolumab/ipilimumab",
+      "comparator": "Standard care",
+      "analysis": "2026 subtype analysis",
+      "endpoint": "12-month OS",
+      "result": "74.77% vs 63.44%, P = 0.085; median OS 24.89 vs 18.88 months",
+      "source_ids": [
+        "local-12"
+      ],
+      "location": "Abstract Results"
+    },
+    {
+      "id": "sunniforecast-fh2026",
+      "trial": "SUNNIFORECAST",
+      "population": "Centrally confirmed FH-deficient RCC",
+      "design": "Exploratory randomized-trial subgroup",
+      "n": 30,
+      "intervention": "Nivolumab/ipilimumab",
+      "comparator": "Standard care",
+      "analysis": "2026 subtype analysis",
+      "endpoint": "12-month OS",
+      "result": "85.7% vs 73.3%; median OS 35.7 vs 24.7 months, HR 0.46 (95% CI 0.17–1.20)",
+      "source_ids": [
+        "local-13"
+      ],
+      "location": "Abstract Results"
+    },
+    {
+      "id": "reprint-esmo2026",
+      "trial": "REPRINT–MeetURO 4/25",
+      "population": "7 CDC and 2 RCCU-MP evaluable after central review",
+      "design": "Single-center single-arm phase II first Simon stage",
+      "n": 9,
+      "intervention": "EV/pembrolizumab",
+      "comparator": "None",
+      "analysis": "ESMO 2026, median follow-up 3.9 months",
+      "endpoint": "ORR",
+      "result": "ORR 2/9 (22%), both RCCU-MP; 0/7 CDC responses; median PFS 5.2 months (3.4–NR); no G3–4 AEs observed",
+      "source_ids": [
+        "local-25"
+      ],
+      "location": "ESMO abstract Methods, Results and table where present",
+      "planned_intervention_duration": "Three 21-day combination cycles then pembrolizumab maintenance; maintenance cap not specified; EV reintroduction allowed at progression",
+      "planned_comparator_duration": "Not applicable",
+      "duration_of_response": "Not reported",
+      "duration_reviewed_at": "2026-10-27"
+    },
+    {
+      "id": "papmet2-esmo2026",
+      "trial": "SWOG S2200/PAPMET2",
+      "population": "Metastatic papillary RCC, ≤1 previous line excluding cabozantinib or ICI",
+      "design": "Randomized phase II, early closure for poor accrual",
+      "n": 33,
+      "intervention": "Cabozantinib 60 mg daily plus atezolizumab 1200 mg IV Q3W",
+      "comparator": "Cabozantinib 60 mg daily",
+      "analysis": "ESMO 2026, median follow-up24 months",
+      "endpoint": "PFS",
+      "result": "PFS HR0.46 (90%CI0.22–0.97), one-sided P=.043; OS HR1.67 (90%CI0.59–4.7), one-sided P=.79",
+      "source_ids": [
+        "local-26"
+      ],
+      "location": "Page 1 Methods and Results",
+      "planned_intervention_duration": "Not specified in retrieved abstract",
+      "planned_comparator_duration": "Not specified in retrieved abstract",
+      "duration_of_response": "Not reported in retrieved abstract",
+      "duration_reviewed_at": "2026-10-27"
+    }
+  ],
+  "limitations": [
+    "Primary SUNNIFORECAST abstract disagrees with EAU web quantitative summary; primary values retained.",
+    "KEYNOTE-B61, SUNNIFORECAST and bevacizumab/erlotinib full articles were not available in this retrieval; abstract-only evidence labeled.",
+    "This chapter does not constitute a complete order set for every rare histology.",
+    "2026 SUNNIFORECAST subtype reports are exploratory and abstract-only; main-trial and subtype readouts are not pooled."
+  ],
+  "regimens": [
+    {
+      "id": "papmet-cabozantinib",
+      "name": "Cabozantinib (PAPMET)",
+      "population": "Advanced papillary RCC",
+      "dose": "60 mg orally daily; reductions to 40 mg, then 20 mg",
+      "schedule": "Daily",
+      "duration": "Until progression or unacceptable toxicity per protocol",
+      "monitoring": "BP, CBC/chemistry, diarrhea, hands/feet; response imaging every 12 weeks",
+      "holds": "Protocol-specific adverse-event hold/reduction",
+      "source_ids": [
+        "local-2"
+      ],
+      "location": "Methods: Procedures; Safety"
+    },
+    {
+      "id": "b61-pembro-lenvatinib",
+      "name": "Pembrolizumab + lenvatinib (KEYNOTE-B61)",
+      "population": "Untreated advanced non-clear-cell RCC",
+      "dose": "Pembrolizumab 400 mg IV + lenvatinib 20 mg orally daily",
+      "schedule": "Pembrolizumab every 6 weeks",
+      "duration": "Pembrolizumab up to 18 cycles (approximately 2 years); lenvatinib may continue beyond 2 years",
+      "monitoring": "BP, urine protein, renal/liver/thyroid function; immune symptoms",
+      "holds": "Regimen-specific toxicity assessment; not a complete order set",
+      "source_ids": [
+        "local-4"
+      ],
+      "location": "Abstract: Methods and Findings"
+    },
+    {
+      "id": "handbook-prescribing-7",
+      "name": "Cabozantinib",
+      "population": "non-clear-cell",
+      "dose": "60 mg orally daily until progression/toxicity; reduce 40 then 20 mg. [^21]",
+      "schedule": "60 mg orally daily until progression/toxicity; reduce 40 then 20 mg. [^21]",
+      "duration": "60 mg orally daily until progression/toxicity; reduce 40 then 20 mg. [^21]",
+      "monitoring": "Papillary-specific randomized evidence; take on empty stomach, review CYP3A4 and hepatic impairment. [^18][^21]",
+      "holds": "Component-specific actions in Counseling, toxicity, and monitoring; follow cited full protocol/label.",
+      "source_ids": [
+        "handbook-cabo-21",
+        "handbook-rcc-18"
+      ],
+      "location": "Approved drugs and regimens",
+      "verified_at": "2026-10-21"
+    },
+    {
+      "id": "handbook-prescribing-8",
+      "name": "Pembrolizumab/lenvatinib",
+      "population": "non-clear-cell",
+      "dose": "Pembrolizumab 200 mg IV every 3 weeks or 400 mg every 6 weeks, up to 24 months; lenvatinib 20 mg orally daily until progression/toxicity. [^19][^22]",
+      "schedule": "Pembrolizumab 200 mg IV every 3 weeks or 400 mg every 6 weeks, up to 24 months; lenvatinib 20 mg orally daily until progression/toxicity. [^19][^22]",
+      "duration": "Pembrolizumab 200 mg IV every 3 weeks or 400 mg every 6 weeks, up to 24 months; lenvatinib 20 mg orally daily until progression/toxicity. [^19][^22]",
+      "monitoring": "Histology-specific response and limitations are below; severe renal/hepatic impairment changes lenvatinib starting dose to 10 mg. [^22][^18]",
+      "holds": "Component-specific actions in Counseling, toxicity, and monitoring; follow cited full protocol/label.",
+      "source_ids": [
+        "handbook-pembro-19",
+        "handbook-len-22",
+        "handbook-rcc-18"
+      ],
+      "location": "Approved drugs and regimens",
+      "verified_at": "2026-10-21"
+    },
+    {
+      "id": "handbook-prescribing-9",
+      "name": "Nivolumab/cabozantinib",
+      "population": "non-clear-cell",
+      "dose": "Nivolumab 240 mg IV every 2 weeks or 480 mg every 4 weeks (up to 2 years) + cabozantinib 40 mg orally daily until progression/toxicity. [^21][^20]",
+      "schedule": "Nivolumab 240 mg IV every 2 weeks or 480 mg every 4 weeks (up to 2 years) + cabozantinib 40 mg orally daily until progression/toxicity. [^21][^20]",
+      "duration": "Nivolumab 240 mg IV every 2 weeks or 480 mg every 4 weeks (up to 2 years) + cabozantinib 40 mg orally daily until progression/toxicity. [^21][^20]",
+      "monitoring": "Do not transfer papillary/unclassified activity to chromophobe disease. [^18]",
+      "holds": "Component-specific actions in Counseling, toxicity, and monitoring; follow cited full protocol/label.",
+      "source_ids": [
+        "handbook-cabo-21",
+        "handbook-nivo-20",
+        "handbook-rcc-18"
+      ],
+      "location": "Approved drugs and regimens",
+      "verified_at": "2026-10-21"
+    },
+    {
+      "id": "handbook-prescribing-10",
+      "name": "Nivolumab/ipilimumab",
+      "population": "non-clear-cell",
+      "dose": "Nivolumab 3 mg/kg IV + ipilimumab 1 mg/kg IV every 3 weeks ×4 → nivolumab 240 mg every 2 weeks or 480 mg every 4 weeks until progression/toxicity. [^20]",
+      "schedule": "Nivolumab 3 mg/kg IV + ipilimumab 1 mg/kg IV every 3 weeks ×4 → nivolumab 240 mg every 2 weeks or 480 mg every 4 weeks until progression/toxicity. [^20]",
+      "duration": "Nivolumab 3 mg/kg IV + ipilimumab 1 mg/kg IV every 3 weeks ×4 → nivolumab 240 mg every 2 weeks or 480 mg every 4 weeks until progression/toxicity. [^20]",
+      "monitoring": "Broader SUNNIFORECAST eligibility is distinct from the intermediate/poor-risk label restriction. [^20]",
+      "holds": "Component-specific actions in Counseling, toxicity, and monitoring; follow cited full protocol/label.",
+      "source_ids": [
+        "handbook-nivo-20"
+      ],
+      "location": "Approved drugs and regimens",
+      "verified_at": "2026-10-21"
+    }
+  ],
+  "scoped_updates": [
+    {
+      "date": "2026-10-21",
+      "scope": "Landmark planned intervention/comparator duration, DOR applicability/results, and disease-state definition",
+      "note": "Added component-specific total duration/stopping rules and response-duration reporting for every landmark row; distinguished absent DOR reporting from unreached estimates.",
+      "retrieval_log": "duration-ledger.json (chapter-local); supporting retrieval artifacts in Clinical/work/gu-durations-other-20261021",
+      "claims": [
+        {
+          "id": "duration-20261021-001",
+          "text": "| PAPMET/SWOG S1500, primary | 152 randomized; 147 eligible; metastatic papillary RCC, ≤1 prior systemic therapy excluding VEGF/MET agents.[^2] | Cabozantinib 60 mg daily (44 eligible), continued until radiographic progression, clinical deterioration or unacceptable toxicity; no fixed course.[^2] | Sunitinib 50 mg daily, 4 weeks on/2 off (46 eligible), with the same progression/deterioration/toxicity stopping rule; savolitinib/crizotinib arms stopped for futility.[^2] | PFS.[^2] | Median PFS 9.0 vs 5.6 months; HR 0.60 (95% CI 0.37–0.97); ORR 23% vs 4% with sunitinib. Median DOR is not supplied in the retrieved primary report.[^2] | Papillary-specific randomized phase II; not an IO-combination comparison.[^2] |",
+          "source_ids": [
+            "local-2",
+            "local-2",
+            "local-2",
+            "local-2",
+            "local-2",
+            "local-2"
+          ],
+          "chapter_section": "Landmark evidence",
+          "verification": "verified",
+          "location": "[2] PMC8687736 Methods: Procedures/Outcomes; Results (DOR not supplied)",
+          "limitations": [
+            "Scoped verification: new duration/DOR wording only; unchanged row outcomes retain prior review."
+          ]
+        },
+        {
+          "id": "duration-20261021-002",
+          "text": "| PAPMET, final OS | Same trial; updated OS readout.[^3] | Cabozantinib 60 mg daily until progression, clinical deterioration or unacceptable toxicity.[^2][^3] | Sunitinib 50 mg daily, 4 weeks on/2 off, with the same stopping rule.[^2][^3] | OS secondary update.[^3] | Median OS 21.5 vs 17.3 months; HR 0.83 (95% CI 0.51–1.36), P=.46; no significant OS benefit. Median DOR is not supplied in this final OS report.[^3] | Retain separately from the positive primary PFS result.[^3] |",
+          "source_ids": [
+            "local-3",
+            "local-2",
+            "local-3",
+            "local-2",
+            "local-3",
+            "local-3",
+            "local-3",
+            "local-3"
+          ],
+          "chapter_section": "Landmark evidence",
+          "verification": "verified",
+          "location": "[2] PMC8687736 Methods: Procedures/Outcomes; Results (DOR not supplied); [3] PMC11575905 Methods/Results (DOR not supplied)",
+          "limitations": [
+            "Scoped verification: new duration/DOR wording only; unchanged row outcomes retain prior review."
+          ]
+        },
+        {
+          "id": "duration-20261021-003",
+          "text": "| KEYNOTE-B61, 2025 update | 158 previously untreated advanced nccRCC; single-arm phase II; median follow-up 22.8 months.[^5] | Pembrolizumab 400 mg IV every 6 weeks for ≤18 cycles (approximately 2 years) + lenvatinib 20 mg daily; stop earlier for progression, unacceptable toxicity or withdrawal. Lenvatinib may continue beyond 2 years.[^4][^5] | None; single-arm.[^5] | ORR by blinded central review.[^5] | ORR 51% (95% CI 43–59); median response duration 19.5 months among responders.[^5] | Histology-mixed cohort; cannot establish superiority to cabozantinib or dual ICI.[^5] |",
+          "source_ids": [
+            "local-5",
+            "local-4",
+            "local-5",
+            "local-5",
+            "local-5",
+            "local-5",
+            "local-5"
+          ],
+          "chapter_section": "Landmark evidence",
+          "verification": "verified",
+          "location": "[4] PubMed Methods; [5] PubMed Methods/Results: median DOR19.5",
+          "limitations": [
+            "Scoped verification: new duration/DOR wording only; unchanged row outcomes retain prior review."
+          ]
+        },
+        {
+          "id": "duration-20261021-004",
+          "text": "| SUNNIFORECAST, 2025 publication | 309 untreated advanced nccRCC; randomized phase II, central pathology review.[^6] | Nivolumab 3 mg/kg + ipilimumab 1 mg/kg every 3 weeks ×4 → nivolumab 240 mg every 2 weeks or 480 mg every 4 weeks until progression (157); no fixed maintenance cap in the retrieved registry.[^6][^14][^15] | Investigator-selected approved standard care (152); duration follows the chosen regimen, with no uniform fixed course.[^6][^14] | 12-month OS rate.[^6] | 12-month OS 78% vs 68% (P=.026); median OS 33.2 vs 25.2 months, HR 0.81 (95% CI 0.61–1.099); PFS HR 0.99 (0.77–1.28); ORR 32.8% vs 19.3%. Median DOR is not supplied in the retrieved full primary report.[^6][^14] | Heterogeneous comparator; published numbers differ from the EAU web summary. This page uses the primary publication.[^1][^6] |",
+          "source_ids": [
+            "local-6",
+            "local-6",
+            "local-14",
+            "local-15",
+            "local-6",
+            "local-14",
+            "local-6",
+            "local-6",
+            "local-14",
+            "local-1",
+            "local-6"
+          ],
+          "chapter_section": "Landmark evidence",
+          "verification": "verified",
+          "location": "[1] Existing source location; unchanged statement retained; [6] Existing source location; unchanged statement retained; [14] Primary PDF pp797–803 Study procedures/Results; no DOR supplied; [15] ArmsInterventionsModule: maintenance until progression",
+          "limitations": [
+            "Scoped verification: new duration/DOR wording only; unchanged row outcomes retain prior review."
+          ]
+        },
+        {
+          "id": "duration-20261021-005",
+          "text": "| Bevacizumab/erlotinib, 2025 | 43 HLRCC-associated and 40 sporadic papillary RCC; nonrandomized separate cohorts.[^7] | Bevacizumab 10 mg/kg IV every 2 weeks + erlotinib 150 mg daily in 28-day cycles until progression, intolerable toxicity or another protocol withdrawal criterion; no fixed course.[^7][^16][^17] | None; single-arm cohorts.[^7] | Response.[^7] | HLRCC: ORR 72% (95% CI 57–83), median PFS 21.1 months; sporadic papillary: ORR 35% (22–51), median PFS 8.9 months. Median DOR among responders: 19.3 months (95% CI 12.9–35.9) in HLRCC versus 18.4 (13.8–49.7) in sporadic papillary RCC; separate single-arm populations, not randomized comparators.[^7][^16] | These are different populations, not comparative treatment arms.[^7] |",
+          "source_ids": [
+            "local-7",
+            "local-7",
+            "local-16",
+            "local-17",
+            "local-7",
+            "local-7",
+            "local-7",
+            "local-16",
+            "local-7"
+          ],
+          "chapter_section": "Landmark evidence",
+          "verification": "verified",
+          "location": "[7] Existing source location; unchanged statement retained; [16] Publisher primary Table2: DOR19.3vs18.4; Methods regimen; [17] DescriptionModule brief summary treatment stopping rules",
+          "limitations": [
+            "Scoped verification: new duration/DOR wording only; unchanged row outcomes retain prior review."
+          ]
+        }
+      ],
+      "limitations": [
+        "Durations are planned protocol courses; approximate weeks include cycle recovery and are not observed time on treatment.",
+        "Absent DOR values are labeled by the actual retrieved source boundary; unreached estimates are distinguished from unavailable results.",
+        "Unchanged sections were not recertified."
+      ],
+      "source_locations": {
+        "2": {
+          "location": "PMC8687736 Methods: Procedures/Outcomes; Results (DOR not supplied)",
+          "access": "full-text BioC"
+        },
+        "3": {
+          "location": "PMC11575905 Methods/Results (DOR not supplied)",
+          "access": "full-text BioC"
+        },
+        "4": {
+          "location": "PubMed Methods",
+          "access": "abstract-only; no PMCID"
+        },
+        "5": {
+          "location": "PubMed Methods/Results: median DOR19.5",
+          "access": "abstract-only; no PMCID"
+        },
+        "14": {
+          "location": "Primary PDF pp797–803 Study procedures/Results; no DOR supplied",
+          "access": "full-text institutional repository"
+        },
+        "15": {
+          "location": "ArmsInterventionsModule: maintenance until progression",
+          "access": "registry API"
+        },
+        "16": {
+          "location": "Publisher primary Table2: DOR19.3vs18.4; Methods regimen",
+          "access": "indexed full-text; direct fetch403"
+        },
+        "17": {
+          "location": "DescriptionModule brief summary treatment stopping rules",
+          "access": "registry API"
+        }
+      }
+    }
+  ],
+  "prior_review_scopes": [
+    "Review scope: Landmark treatment/response duration and explicit disease-state definition; unchanged sections retain their prior review."
+  ],
+  "revision_history": [
+    {
+      "date": "2026-10-21",
+      "reason": "Independent specialist review removed clear-cell-only belzutifan and recurrence-model material from the advanced non-clear-cell chapter.",
+      "changes": [
+        {
+          "file": "evidence.md",
+          "previous_lines": [
+            "| After complete resection | Use pathological stage/grade and validated recurrence models (Leibovich for clear-cell RCC); adjuvant trial eligibility is a separate decision. [^18] |",
+            "| Belzutifan | CBC and oxygen saturation before and periodically during treatment. [^23] | Advanced-disease Hb <8 g/dL or transfusion indication: hold until Hb ≥8; adjuvant Hb <9 g/dL: hold until Hb ≥9. Resting O2 saturation <88% or urgent intervention: hold; life-threatening/recurrent symptomatic hypoxia: stop. Dose reductions 120→80→40 mg daily. Discuss anemia/hypoxia, embryo-fetal harm, reduced hormonal-contraceptive effectiveness and interactions with UGT2B17/CYP2C19 inhibitors. [^23] |"
+          ],
+          "replacement_lines": []
+        },
+        {
+          "file": "dotphrase.md",
+          "previous_lines": [
+            "- If belzutifan: baseline CBC/oxygen saturation ***, repeat plan ***, anemia/hypoxia hold thresholds reviewed for adjuvant versus advanced disease; contraception and interacting medicines reviewed. [^23]"
+          ],
+          "replacement_lines": []
+        }
+      ]
+    }
+  ],
+  "historical_claims": [
+    {
+      "id": "handbook-20261021-6",
+      "text": "| After complete resection | Use pathological stage/grade and validated recurrence models (Leibovich for clear-cell RCC); adjuvant trial eligibility is a separate decision. [^18] |",
+      "source_ids": [
+        "handbook-rcc-18"
+      ],
+      "citation_numbers": [
+        18
+      ],
+      "location": "Clinical section; exact supporting source sections in source records",
+      "verification": "source-verified",
+      "limitations": [],
+      "current_status": "superseded-by-independent-review",
+      "archived_at": "2026-10-21"
+    },
+    {
+      "id": "handbook-20261021-57",
+      "text": "| Belzutifan | CBC and oxygen saturation before and periodically during treatment. [^23] | Advanced-disease Hb <8 g/dL or transfusion indication: hold until Hb ≥8; adjuvant Hb <9 g/dL: hold until Hb ≥9. Resting O2 saturation <88% or urgent intervention: hold; life-threatening/recurrent symptomatic hypoxia: stop. Dose reductions 120→80→40 mg daily. Discuss anemia/hypoxia, embryo-fetal harm, reduced hormonal-contraceptive effectiveness and interactions with UGT2B17/CYP2C19 inhibitors. [^23] |",
+      "source_ids": [
+        "handbook-bel-23"
+      ],
+      "citation_numbers": [
+        23
+      ],
+      "location": "Clinical section; exact supporting source sections in source records",
+      "verification": "source-verified",
+      "limitations": [],
+      "current_status": "superseded-by-independent-review",
+      "archived_at": "2026-10-21"
+    }
+  ],
+  "conference_update_scope": {
+    "date": "2026-10-27",
+    "preference_revision": "2026-10-27.2",
+    "scope": "ESMO 2026 additions only. Legacy claims not recertified.",
+    "review_status": "independent reviews pending"
+  }
+}

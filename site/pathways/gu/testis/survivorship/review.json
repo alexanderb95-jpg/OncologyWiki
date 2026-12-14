@@ -1,0 +1,55 @@
+{
+  "reviews": [
+    {
+      "role": "disease-specialist",
+      "reviewer_id": "/root/run176_specialist_review",
+      "status": "approved",
+      "content_hash": "380e732e05e47ba0daf6f20d4fe0d6957cd58cce29f643791e1606291a4a1e68",
+      "reviewed_at": "2026-10-28T19:21:13Z",
+      "preferences_revision": "2026-10-27.2",
+      "preferences_sha256": "bf6b06fe4f00cfc502135a6266062a4b23cdf0f2229506beb9c3231a85125970",
+      "scope": "Scoped independent review of new histology-specific biology, stage I relapse versus mortality, contemporary IGCCCG prognostic outcomes, and RPLND evidence/limitations in the final testis survivorship evidence, paired phrase and source ledger. Prior surveillance and late-effect material was read for context but not recertified; NCCN bibliography completeness was not newly attested.",
+      "checks": [
+        "Read final evidence.md, dotphrase.md and source-audit.json and independently retrieved EAU 2026, NCI PDQ, PMC8099402, PMC8099394, AH 01/94 PMID 18458040 and SEMS PMID 36913642",
+        "Verified EP-001 through EP-012 within scope and EP-014 conference stability; EP-013 was not applicable to this limited non-NCCN update",
+        "Checked histology and AFP boundaries, teratoma limitation, stage I relapse estimates, IGCCCG group outcomes and no poor-prognosis seminoma group",
+        "Checked AH 01/94 and SEMS populations, named comparators/design, planned one-cycle/one-operation duration, salvage boundary and DOR nonapplicability",
+        "Checked source-adjacent citations, paired counseling, exact ledger locations/access limits and portable provenance",
+        "Re-read corrected PMID 33822655 in official PMC8099402 and both final occurrences after the editor finding",
+        "Confirmed the final publication-state wording truthfully records completed independent review"
+      ],
+      "findings": []
+    },
+    {
+      "role": "journal-editor",
+      "reviewer_id": "/root/run176_editor_review",
+      "status": "approved",
+      "content_hash": "380e732e05e47ba0daf6f20d4fe0d6957cd58cce29f643791e1606291a4a1e68",
+      "reviewed_at": "2026-10-28T19:21:02Z",
+      "preferences_revision": "2026-10-27.2",
+      "preferences_sha256": "bf6b06fe4f00cfc502135a6266062a4b23cdf0f2229506beb9c3231a85125970",
+      "scope": "Independent journal-editor review of the final histology/prognosis/RPLND addition, paired counseling and ledger for concise specialist utility, evidence boundaries and citation integrity. Unchanged legacy survivorship material and NCCN-reference completeness were not newly recertified.",
+      "checks": [
+        "Read final evidence.md, dotphrase.md and source-audit.json and independently retrieved the same official/primary sources",
+        "Applied EP-001 through EP-012 within scope and confirmed EP-014 conference stability; EP-013 was not directly applicable",
+        "Checked restrained emphasis, clinical distinctions, named comparators, duration/DOR boundaries and source-adjacent numbered citations",
+        "Checked paired counseling retained decision-changing limits and the ledger used truthful full-text versus abstract-level access labels",
+        "Verified corrected PMID 33822655 against PMCID PMC8099402 and DOI 10.1200/JCO.20.03296",
+        "Confirmed the only post-review semantic change was the truthful publication-state label"
+      ],
+      "findings": [
+        {
+          "id": "editor-testis-nsgct-pmid",
+          "severity": "major",
+          "status": "resolved",
+          "resolution": "Replaced unrelated PMID 34014896 with official PMID 33822655 in evidence.md and source-audit.json; both final occurrences and the official PMC/PubMed record were reread before approval."
+        }
+      ]
+    }
+  ],
+  "author_ids": [
+    "/root",
+    "/root/renal_other_author",
+    "/root/takeaways_nonprostate"
+  ]
+}

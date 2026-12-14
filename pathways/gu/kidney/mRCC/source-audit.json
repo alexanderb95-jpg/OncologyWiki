@@ -1,0 +1,1620 @@
+{
+  "schema_version": 1,
+  "setting_id": "gu/kidney/mRCC",
+  "searched_at": "2026-10-21",
+  "review_scope": "2026-10-21 diagnostic/staging/workup, testing and practical-prescribing additions; prior audited trial readouts retained. Independent specialist/editor review pending.",
+  "queries": [
+    {
+      "query": "FDA renal cell carcinoma approvals2026; current WELIREG prescribing information",
+      "source": "FDA source pages and manufacturer-hosted US label",
+      "date": "2026-10-19",
+      "status": "retrieved"
+    },
+    {
+      "query": "PubMed RCC CheckMate 214 426 9ER CLEAR COSMIC313 TiNivo2 long-term DOR; CARMENA SURTIME MDT oligometastatic oligoprogressive RCC; EAU2026; ClinicalTrials.gov PROBE NORDICSUN",
+      "source": "PubMed/PMC EFetch, primary congress abstract, current label, official EAU and trial registry",
+      "date": "2026-10-21",
+      "status": "retrieved with explicit full-text access gaps"
+    },
+    {
+      "query": "EAU 2026 diagnostic/staging/genetics; current official prescribing information and eviQ setting-specific protocols",
+      "source": "Official full-text guidance and prescribing documents",
+      "date": "2026-10-21",
+      "status": "passages retrieved and read; no new trial efficacy estimates inferred"
+    },
+    {
+      "query": "ESMO 2026 kidney program LITESPARK-012, LITESPARK-011, XmAb819",
+      "source": "ESMO primary abstracts and PubMed concurrent-publication lookup",
+      "date": "2026-10-27",
+      "status": "completed for listed readouts"
+    }
+  ],
+  "sources": [
+    {
+      "id": "local-10",
+      "citation_number": 10,
+      "title": "FDA September 24, 2026 approval",
+      "url": "https://www.fda.gov/drugs/resources-information-approved-drugs/fda-approves-belzutifan-combination-lenvatinib-advanced-renal-cell-carcinoma-clear-cell-component",
+      "access": "full-text",
+      "retrieved_at": "2026-10-19",
+      "location": "Efficacy and Safety; Recommended Dosage"
+    },
+    {
+      "id": "local-11",
+      "citation_number": 11,
+      "title": "Current WELIREG US prescribing information",
+      "url": "https://www.merck.com/product/usa/pi_circulars/w/welireg/welireg_pi.pdf",
+      "access": "full-text",
+      "retrieved_at": "2026-10-19",
+      "location": "§§ 1.2, 2.1–2.2, 5.1–5.3, 6.1/Tables 8–9, 14.2"
+    },
+    {
+      "id": "local-12",
+      "citation_number": 12,
+      "title": "Tannir et al. (2024). CheckMate 214 eight-year follow-up. Annals of Oncology. PMID 39098455",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11907766/",
+      "access": "full-text",
+      "retrieved_at": "2026-10-21",
+      "location": "Methods: Patients and study design; Results/Figures 1–2, DOR"
+    },
+    {
+      "id": "local-13",
+      "citation_number": 13,
+      "title": "Rini et al. (2025). KEYNOTE-426 five-year survival and biomarker analyses. Nature Medicine. PMID 40750932",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12532709/",
+      "access": "full-text",
+      "retrieved_at": "2026-10-21",
+      "location": "Methods: treatment/randomization; Results and Figure 2e"
+    },
+    {
+      "id": "local-14",
+      "citation_number": 14,
+      "title": "Motzer et al. (2026; ePub 2025). CheckMate 9ER final follow-up. Annals of Oncology. PMID 40998092",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40998092/",
+      "access": "abstract-only",
+      "retrieved_at": "2026-10-21",
+      "location": "Abstract: Methods/Results, 60-month response persistence; full text retrieval unsuccessful"
+    },
+    {
+      "id": "local-15",
+      "citation_number": 15,
+      "title": "Motzer et al. (2024). CLEAR final prespecified overall survival analysis. JCO. PMID 38227898",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11095851/",
+      "access": "full-text",
+      "retrieved_at": "2026-10-21",
+      "location": "Methods; Results treatment exposure and tumor response; Figure 1C"
+    },
+    {
+      "id": "local-16",
+      "citation_number": 16,
+      "title": "Choueiri et al. (2026). COSMIC-313 final results. Annals of Oncology. PMID 41720427",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13463394/",
+      "access": "full-text",
+      "retrieved_at": "2026-10-21",
+      "location": "Methods: treatment; Table 1: response duration; cutoff May 9, 2024"
+    },
+    {
+      "id": "local-17",
+      "citation_number": 17,
+      "title": "Rini et al. (2024). LITESPARK-005 final analysis. ESMO LBA74",
+      "url": "https://s3.eu-central-1.amazonaws.com/m-anage.com.storage.esmo/static/esmo2024_abstracts/LBA74.html.pdf",
+      "access": "conference-abstract",
+      "retrieved_at": "2026-10-21",
+      "location": "Results/table; cutoff April 15, 2024; congress-level evidence"
+    },
+    {
+      "id": "local-18",
+      "citation_number": 18,
+      "title": "Motzer et al. (2020). CheckMate 025 long-term follow-up. Cancer. PMID 32673417",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8415096/",
+      "access": "full-text",
+      "retrieved_at": "2026-10-21",
+      "location": "Methods; Results antitumor activity/Figure 2"
+    },
+    {
+      "id": "local-19",
+      "citation_number": 19,
+      "title": "Choueiri et al. (2024). TiNivo-2. Lancet. PMID 39284329",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12208211/",
+      "access": "full-text",
+      "retrieved_at": "2026-10-21",
+      "location": "Methods procedures; response table and treatment exposure"
+    },
+    {
+      "id": "local-20",
+      "citation_number": 20,
+      "title": "EAU Renal Cell Carcinoma Guidelines (2026)",
+      "url": "https://d56bochluxqnz.cloudfront.net/documents/full-guideline/EAU-Guidelines-on-Renal-Cell-Carcinoma-2026.pdf",
+      "access": "full-text",
+      "retrieved_at": "2026-10-21",
+      "location": "Chapter 4 TNM; §§7.4.1–7.4.2, CN and local therapy recommendations"
+    },
+    {
+      "id": "local-21",
+      "citation_number": 21,
+      "title": "Méjean et al. (2021). Updated CARMENA analysis. European Urology. PMID 34187771",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/34187771/",
+      "access": "abstract-only",
+      "retrieved_at": "2026-10-21",
+      "location": "Abstract: updated survival and limitations; stopping rules unavailable"
+    },
+    {
+      "id": "local-22",
+      "citation_number": 22,
+      "title": "Bex et al. (2019). SURTIME. JAMA Oncology. PMID 30543350",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6439568/",
+      "access": "full-text",
+      "retrieved_at": "2026-10-21",
+      "location": "Methods trial design/treatments; Results primary and secondary outcomes"
+    },
+    {
+      "id": "local-23",
+      "citation_number": 23,
+      "title": "Tang et al. (2025). MDT without systemic therapy for oligometastatic ccRCC. Lancet Oncology. PMID 40915303",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40915303/",
+      "access": "abstract-only",
+      "retrieved_at": "2026-10-21",
+      "location": "Abstract Methods/Findings; full-text fractionation details inaccessible"
+    },
+    {
+      "id": "local-24",
+      "citation_number": 24,
+      "title": "Hannan et al. (2022). SAbR for oligoprogressive metastatic kidney cancer. European Urology Oncology. PMID 34986993",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9090939/",
+      "access": "full-text",
+      "retrieved_at": "2026-10-21",
+      "location": "Methods eligibility/SAbR; Results primary and secondary outcomes"
+    },
+    {
+      "id": "local-25",
+      "citation_number": 25,
+      "title": "PROBE registry NCT04510597",
+      "url": "https://clinicaltrials.gov/study/NCT04510597",
+      "access": "registry",
+      "retrieved_at": "2026-10-21",
+      "location": "Status module and design/intervention; recruiting October 21, 2026"
+    },
+    {
+      "id": "local-26",
+      "citation_number": 26,
+      "title": "NORDICSUN registry NCT03977571",
+      "url": "https://clinicaltrials.gov/study/NCT03977571",
+      "access": "registry",
+      "retrieved_at": "2026-10-21",
+      "location": "Status module and design/intervention; recruiting October 21, 2026"
+    },
+    {
+      "id": "local-27",
+      "citation_number": 27,
+      "title": "CARMENA registry",
+      "url": "https://clinicaltrials.gov/study/NCT00930033",
+      "location": "Detailed description dose/schedule/stopping rule",
+      "access": "registry",
+      "retrieved_at": "2026-10-21"
+    },
+    {
+      "id": "local-28",
+      "citation_number": 28,
+      "title": "Motzer LITESPARK011 ASCOGU2026",
+      "url": "https://www.eisaimedicalinformation.com/-/media/Files/EisaiMedicalInformation/Oncology/Congress-Materials/ASCO-GU-2026/Motzer_LS011_ASCO-GU-2026_Presented.pdf?hash=1b715df1-384d-4b8a-aaaf-bc65a9f6dd93",
+      "location": "Slide12, IA2 cutoff April9,2025",
+      "access": "conference-presentation",
+      "retrieved_at": "2026-10-21"
+    },
+    {
+      "id": "handbook-rcc-29",
+      "citation_number": 29,
+      "title": "EAU Renal Cell Carcinoma Guidelines 2026",
+      "url": "https://d56bochluxqnz.cloudfront.net/documents/full-guideline/EAU-Guidelines-on-Renal-Cell-Carcinoma-2026.pdf",
+      "access": "full-text",
+      "retrieved_at": "2026-10-21",
+      "reviewed_at": "2026-10-21",
+      "location": "Chapters 4–6: TNM, diagnostic evaluation, genetic assessment, molecular markers and Table 6.3 prognostic models; Chapter 7 treatment"
+    },
+    {
+      "id": "handbook-pembro-30",
+      "citation_number": 30,
+      "title": "KEYTRUDA US prescribing information, current October 2026",
+      "url": "https://www.merck.com/product/usa/pi_circulars/k/keytruda/keytruda_pi.pdf",
+      "access": "full-text",
+      "retrieved_at": "2026-10-21",
+      "reviewed_at": "2026-10-21",
+      "location": "§§1.16,2.2–2.3,5.1: RCC indications, dose/duration and immune-toxicity management"
+    },
+    {
+      "id": "handbook-nivo-31",
+      "citation_number": 31,
+      "title": "OPDIVO US prescribing information",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=f570b9c4-6846-4de2-abfa-4d0a4ae4e394",
+      "access": "full-text",
+      "retrieved_at": "2026-10-19",
+      "reviewed_at": "2026-10-21",
+      "location": "§§1 RCC,2.2–2.3,5.1: indication, dosing, component stopping and immune-toxicity management"
+    },
+    {
+      "id": "handbook-cabo-32",
+      "citation_number": 32,
+      "title": "CABOMETYX US prescribing information",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=3850cce2-6137-42e5-a792-d318c4a4b3b5",
+      "access": "full-text",
+      "retrieved_at": "2026-10-19",
+      "reviewed_at": "2026-10-21",
+      "location": "§§1.1,2.1–2.6/Tables1–4,5: RCC dosing, food/interactions, organ function and toxicity modifications"
+    },
+    {
+      "id": "handbook-len-33",
+      "citation_number": 33,
+      "title": "LENVIMA US prescribing information, September 2026",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=f4bedd21-efde-44c6-9d9c-b48b78d7ed1e",
+      "access": "full-text",
+      "retrieved_at": "2026-10-21",
+      "reviewed_at": "2026-10-21",
+      "location": "LENVIMA current US label §2.2 starting doses and Tables2–3 dose modifications/reductions."
+    },
+    {
+      "id": "handbook-bel-34",
+      "citation_number": 34,
+      "title": "WELIREG US prescribing information, September 2026",
+      "url": "https://www.merck.com/product/usa/pi_circulars/w/welireg/welireg_pi.pdf",
+      "access": "full-text",
+      "retrieved_at": "2026-10-21",
+      "reviewed_at": "2026-10-21",
+      "location": "WELIREG September2026 Table2 anemia/hypoxia; Table3 cardiac dysfunction with lenvatinib, printed pp5–6; §§5.1–5.3."
+    },
+    {
+      "id": "handbook-axi-35",
+      "citation_number": 35,
+      "title": "INLYTA US prescribing information",
+      "url": "https://labeling.pfizer.com/ShowLabeling.aspx?id=759",
+      "access": "full-text",
+      "retrieved_at": "2026-10-21",
+      "reviewed_at": "2026-10-21",
+      "location": "§§1,2.1–2.4/Tables1–3,5,7: RCC eligibility, dose/schedule, combination liver-toxicity and BP rules"
+    },
+    {
+      "id": "local-36",
+      "citation_number": 36,
+      "title": "LITESPARK-012, ESMO 2026 abstract 3586O",
+      "url": "https://s3.eu-central-1.amazonaws.com/m-anage.com.storage.esmo/static/esmo2026_abstracts/3586O.html.pdf",
+      "access": "conference abstract PDF",
+      "retrieved_at": "2026-10-27",
+      "location": "Methods; Results including table"
+    },
+    {
+      "id": "local-37",
+      "citation_number": 37,
+      "title": "Rini et al. LITESPARK-012, Annals of Oncology 2026, PMID 42927856",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42927856/",
+      "access": "journal abstract only",
+      "retrieved_at": "2026-10-27",
+      "location": "Abstract Participants and methods, Results and Conclusions; DOI 10.1016/j.annonc.2026.10.1281"
+    },
+    {
+      "id": "local-38",
+      "citation_number": 38,
+      "title": "LITESPARK-011 final analysis, ESMO 2026 abstract 3587O",
+      "url": "https://s3.eu-central-1.amazonaws.com/m-anage.com.storage.esmo/static/esmo2026_abstracts/3587O.html.pdf",
+      "access": "conference abstract PDF",
+      "retrieved_at": "2026-10-27",
+      "location": "Methods; Results and table"
+    },
+    {
+      "id": "local-39",
+      "citation_number": 39,
+      "title": "Heng et al. LITESPARK-011 final analysis, Annals of Oncology 2026, PMID 42927855",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42927855/",
+      "access": "journal abstract only",
+      "retrieved_at": "2026-10-27",
+      "location": "Abstract Participants and methods; Results; DOI 10.1016/j.annonc.2026.10.109"
+    },
+    {
+      "id": "local-40",
+      "citation_number": 40,
+      "title": "Pal et al. XmAb819, ESMO 2026 abstract 3588O",
+      "url": "https://s3.eu-central-1.amazonaws.com/m-anage.com.storage.esmo/static/esmo2026_abstracts/3588O.html.pdf",
+      "access": "conference abstract PDF",
+      "retrieved_at": "2026-10-27",
+      "location": "Methods and Results"
+    }
+  ],
+  "claims": [
+    {
+      "id": "postpd1-combination",
+      "text": "Belzutifan/lenvatinib approved after PD-(L)1 for RCC with a clear-cell component, without mandatory prior VEGFR therapy",
+      "source_ids": [
+        "local-10",
+        "local-11"
+      ],
+      "location": "Indication; FDA eligibility",
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "litespark011-efficacy",
+      "text": "PFS 14.6 vs 10.6 months, HR 0.74; OS 33.7 vs 28.6 months, HR 0.85, not statistically significant",
+      "source_ids": [
+        "local-10"
+      ],
+      "location": "FDA Efficacy and Safety",
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "metastatic-anemia",
+      "text": "Hb < 8 g/dL or transfusion indication requires a hold; resume at Hb ≥ 8 based on severity",
+      "source_ids": [
+        "local-11"
+      ],
+      "location": "Label Table 2",
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "combination-safety",
+      "text": "Hypoxia 16% vs 0%, grade 3–4: 12% vs 0%; decreased Hb 87% vs 50%, grade 3–4: 17% vs 7%",
+      "source_ids": [
+        "local-11"
+      ],
+      "location": "Label Tables 8–9",
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "checkmate-duration-20261021",
+      "text": "Nivolumab maintenance until progression/unacceptable toxicity; no fixed cap specified in the retrieved eight-year report.[^12] Comparator: Repeat 6-week cycles until progression/unacceptable toxicity.[^12] **Eight-year readout:** median DOR 76.2 vs 25.1 months (ITT responders); intermediate/poor-risk responders 82.8 vs 19.8 months.[^12]",
+      "source_ids": [
+        "local-12"
+      ],
+      "location": "See source-specific Methods/response table locations",
+      "verification": "verified within retrieved source scope",
+      "limitations": [
+        "Different response analyses are not head-to-head regimen comparisons; abstract-only gaps retained where specified."
+      ]
+    },
+    {
+      "id": "keynote-426-duration-20261021",
+      "text": "Pembrolizumab up to 35 cycles (~2 years); axitinib continuous until progression/toxicity or other protocol stopping decision; one component may continue if the other stops for toxicity.[^13] Comparator: Repeat 6-week cycles until stopping criterion.[^13] **Five-year readout:** median DOR 23.6 vs 15.3 months; ongoing response at 60 months 26.0% vs 14.4%.[^13]",
+      "source_ids": [
+        "local-13"
+      ],
+      "location": "See source-specific Methods/response table locations",
+      "verification": "verified within retrieved source scope",
+      "limitations": [
+        "Different response analyses are not head-to-head regimen comparisons; abstract-only gaps retained where specified."
+      ]
+    },
+    {
+      "id": "checkmate-duration-20261021-6",
+      "text": "Nivolumab maximum 2 years; cabozantinib until progression/unacceptable toxicity.[^14] Comparator: Repeat 6-week cycles until progression/unacceptable toxicity.[^14] **Final 5.6-year follow-up:** response ongoing at 60 months 22.0% vs 10.0%; median DOR not available in retrieved final abstract (not classified as not reported in the full paper).[^14]",
+      "source_ids": [
+        "local-14"
+      ],
+      "location": "See source-specific Methods/response table locations",
+      "verification": "verified within retrieved source scope",
+      "limitations": [
+        "Different response analyses are not head-to-head regimen comparisons; abstract-only gaps retained where specified."
+      ]
+    },
+    {
+      "id": "clear-duration-20261021",
+      "text": "Pembrolizumab up to 35 cycles (~2 years); lenvatinib may continue thereafter; earlier progression/toxicity can end treatment.[^15] Comparator: Repeat 6-week cycles; no fixed total cap for sunitinib specified in the retrieved final report.[^15] **Final prespecified OS-analysis report (cutoff July 2022):** median DOR 26.7 vs 14.7 months; median actual treatment duration 22.6 vs 7.8 months (a separate endpoint).[^15]",
+      "source_ids": [
+        "local-15"
+      ],
+      "location": "See source-specific Methods/response table locations",
+      "verification": "verified within retrieved source scope",
+      "limitations": [
+        "Different response analyses are not head-to-head regimen comparisons; abstract-only gaps retained where specified."
+      ]
+    },
+    {
+      "id": "cosmic-313-duration-20261021",
+      "text": "Nivolumab 3 mg/kg + ipilimumab 1 mg/kg q3wk ×4, then nivolumab 480 mg q4wk (maximum 2 years); cabozantinib until loss of clinical benefit/intolerable toxicity.[^16] Comparator: Same IO induction/maintenance and nivolumab cap; placebo follows the cabozantinib stopping rule.[^16] **Final report:** median DOR 31.1 months vs not estimable; this does not establish superior durability for the triplet.[^16]",
+      "source_ids": [
+        "local-16"
+      ],
+      "location": "See source-specific Methods/response table locations",
+      "verification": "verified within retrieved source scope",
+      "limitations": [
+        "Different response analyses are not head-to-head regimen comparisons; abstract-only gaps retained where specified."
+      ]
+    },
+    {
+      "id": "litespark-005-duration-20261021",
+      "text": "Until progression/unacceptable toxicity, no fixed maximum.[^11] Comparator: Until progression/unacceptable toxicity, no fixed maximum.[^11] **Final ESMO 2024 congress analysis (April 2024 cutoff):** median DOR 19.3 vs 13.7 months; actual median treatment duration 7.6 vs 3.9 months. Separate from the earlier label analysis above.[^17]",
+      "source_ids": [
+        "local-11",
+        "local-17"
+      ],
+      "location": "See source-specific Methods/response table locations",
+      "verification": "verified within retrieved source scope",
+      "limitations": [
+        "Different response analyses are not head-to-head regimen comparisons; abstract-only gaps retained where specified."
+      ]
+    },
+    {
+      "id": "litespark-011;-duration-20261021",
+      "text": "Both daily until progression/unacceptable toxicity, no fixed maximum.[^11] Comparator: 60 mg orally daily until progression/unacceptable toxicity, no fixed maximum.[^11] **Current label response-duration landmark:** 122/195 combination responders (63%) maintained response ≥12 months; this cited label passage does not supply paired comparator DOR or a median.[^11]",
+      "source_ids": [
+        "local-11"
+      ],
+      "location": "See source-specific Methods/response table locations",
+      "verification": "verified within retrieved source scope",
+      "limitations": [
+        "Different response analyses are not head-to-head regimen comparisons; abstract-only gaps retained where specified."
+      ]
+    },
+    {
+      "id": "checkmate-duration-20261021-11",
+      "text": "Until progression/toxicity/withdrawal; selected treatment beyond progression allowed with clinical benefit.[^18] Comparator: Until progression/toxicity/withdrawal; no fixed total cap.[^18] **Long-term follow-up (median 72 months):** median DOR 18.2 vs 14.0 months.[^18]",
+      "source_ids": [
+        "local-18"
+      ],
+      "location": "See source-specific Methods/response table locations",
+      "verification": "verified within retrieved source scope",
+      "limitations": [
+        "Different response analyses are not head-to-head regimen comparisons; abstract-only gaps retained where specified."
+      ]
+    },
+    {
+      "id": "tinivo-2-duration-20261021",
+      "text": "Tivozanib days 1–21 every 28 days until progression/toxicity; nivolumab maximum 2 years.[^19] Comparator: Days 1–21 every 28 days until progression/toxicity.[^19] Median DOR 15.8 vs not reached months, immature at median 12-month follow-up; not evidence of superiority. Actual median treatment duration 6.3 vs 7.4 months.[^19]",
+      "source_ids": [
+        "local-19"
+      ],
+      "location": "See source-specific Methods/response table locations",
+      "verification": "verified within retrieved source scope",
+      "limitations": [
+        "Different response analyses are not head-to-head regimen comparisons; abstract-only gaps retained where specified."
+      ]
+    },
+    {
+      "id": "definition-20261021",
+      "text": "M1 distant metastasis distinguishes metastatic from T4 M0 stage IV; oligometastatic definitions vary",
+      "source_ids": [
+        "local-20"
+      ],
+      "location": "Source locations above",
+      "verification": "verified",
+      "limitations": [
+        "CN randomized evidence is sunitinib-era; MDT data single-arm; no asserted IO-era randomized OS benefit."
+      ]
+    },
+    {
+      "id": "cn-selection-20261021",
+      "text": "Avoid routine CN for poor risk; systemic first for asymptomatic intermediate risk requiring treatment; consider selected delayed surgery after benefit",
+      "source_ids": [
+        "local-20",
+        "local-21",
+        "local-22"
+      ],
+      "location": "Source locations above",
+      "verification": "verified",
+      "limitations": [
+        "CN randomized evidence is sunitinib-era; MDT data single-arm; no asserted IO-era randomized OS benefit."
+      ]
+    },
+    {
+      "id": "cn-trials-20261021",
+      "text": "CARMENA updated OS19.8 vs15.6mo SUNalone vsCN+SUN; SURTIME28wk PFR42 vs43%, secondary OS15.0 vs32.4mo immediate vsdeferred",
+      "source_ids": [
+        "local-21",
+        "local-22"
+      ],
+      "location": "Source locations above",
+      "verification": "verified",
+      "limitations": [
+        "CN randomized evidence is sunitinib-era; MDT data single-arm; no asserted IO-era randomized OS benefit."
+      ]
+    },
+    {
+      "id": "mdt-delay-20261021",
+      "text": "Tang selected single-arm phaseII PFS17.7mo, systemic-therapy-free34.0mo; Hannan oligoprogression currenttherapy extension>6mo70%, time to next systemic/death11.1mo",
+      "source_ids": [
+        "local-23",
+        "local-24"
+      ],
+      "location": "Source locations above",
+      "verification": "verified",
+      "limitations": [
+        "CN randomized evidence is sunitinib-era; MDT data single-arm; no asserted IO-era randomized OS benefit."
+      ]
+    },
+    {
+      "id": "carmena-course",
+      "text": "Sunitinib50mg4weeks on/2off untilPD/unacceptabletoxicity/withdrawal in both arms",
+      "source_ids": [
+        "local-27"
+      ],
+      "location": "Registry detailedDescription",
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "litespark011-dor-ia2",
+      "text": "Congress IA2 DOR23.0 vs12.3mo among195 vs151responders",
+      "source_ids": [
+        "local-28"
+      ],
+      "location": "Slide12; April9,2025 cutoff",
+      "verification": "verified",
+      "limitations": [
+        "Congress-level; separate from later label analysis."
+      ]
+    },
+    {
+      "id": "handbook-20261021-4",
+      "text": "| Anatomic stage | EAU 2026 Table 4.1 uses the 2017 TNM system (AJCC eighth edition): record T category (including venous extension), nodes and M status. T4 M0 is stage IV but is not distant metastatic disease. [^29] |",
+      "source_ids": [
+        "handbook-rcc-29"
+      ],
+      "citation_numbers": [
+        29
+      ],
+      "location": "Clinical section; exact supporting source sections in source records",
+      "verification": "source-verified",
+      "limitations": []
+    },
+    {
+      "id": "handbook-20261021-5",
+      "text": "| Metastatic prognosis: IMDC | Six factors: KPS <80%; diagnosis-to-systemic-treatment interval <1 year; hemoglobin below laboratory LLN; corrected calcium, neutrophils or platelets above laboratory ULN. Favorable = 0, intermediate = 1–2, poor = 3–6. Use for prognosis and regimen eligibility, not as a molecular test. [^29] |",
+      "source_ids": [
+        "handbook-rcc-29"
+      ],
+      "citation_numbers": [
+        29
+      ],
+      "location": "Clinical section; exact supporting source sections in source records",
+      "verification": "source-verified",
+      "limitations": []
+    },
+    {
+      "id": "handbook-20261021-6",
+      "text": "| After complete resection | Use pathological stage/grade and validated recurrence models (Leibovich for clear-cell RCC); adjuvant trial eligibility is a separate decision. [^29] |",
+      "source_ids": [
+        "handbook-rcc-29"
+      ],
+      "citation_numbers": [
+        29
+      ],
+      "location": "Clinical section; exact supporting source sections in source records",
+      "verification": "source-verified",
+      "limitations": []
+    },
+    {
+      "id": "handbook-20261021-13",
+      "text": "| Pathology | Confirm RCC histology before systemic treatment when no previous pathological diagnosis exists; review atypical/non-clear-cell morphology with GU pathology. [^29] |",
+      "source_ids": [
+        "handbook-rcc-29"
+      ],
+      "citation_numbers": [
+        29
+      ],
+      "location": "Clinical section; exact supporting source sections in source records",
+      "verification": "source-verified",
+      "limitations": []
+    },
+    {
+      "id": "handbook-20261021-14",
+      "text": "| Cross-sectional staging | Contrast-enhanced multiphasic abdominal CT and chest CT; MRI when venous thrombus extent is unclear or CT contrast cannot be used. Map all sites before a local-treatment-only decision. [^29] |",
+      "source_ids": [
+        "handbook-rcc-29"
+      ],
+      "citation_numbers": [
+        29
+      ],
+      "location": "Clinical section; exact supporting source sections in source records",
+      "verification": "source-verified",
+      "limitations": []
+    },
+    {
+      "id": "handbook-20261021-15",
+      "text": "| Brain / skeletal assessment | Offer brain CT/MRI when considering systemic treatment or cytoreductive nephrectomy in metastatic disease. Investigate focal bone or neurologic symptoms; routine bone scan/FDG-PET is not standard primary staging. [^29] |",
+      "source_ids": [
+        "handbook-rcc-29"
+      ],
+      "citation_numbers": [
+        29
+      ],
+      "location": "Clinical section; exact supporting source sections in source records",
+      "verification": "source-verified",
+      "limitations": []
+    },
+    {
+      "id": "handbook-20261021-16",
+      "text": "| Pretreatment baseline | Record performance status, CBC, renal function, corrected calcium and treatment history. Add drug-specific BP, urine protein, liver/thyroid tests, oxygenation and cardiac assessment as below. [^29][^30] |",
+      "source_ids": [
+        "handbook-rcc-29",
+        "handbook-pembro-30"
+      ],
+      "citation_numbers": [
+        29,
+        30
+      ],
+      "location": "Clinical section; exact supporting source sections in source records",
+      "verification": "source-verified",
+      "limitations": []
+    },
+    {
+      "id": "handbook-20261021-23",
+      "text": "| Commercial hereditary RCC multigene panel | Refer for genetic assessment at age ≤46 years, bilateral/multifocal tumors, relevant family history or suggestive histology; syndrome-directed germline testing can change surveillance and family counseling. Use the laboratory's validated panel/version and record genes and specimen. [^29] | A tumor-only alteration is not proof of a germline variant; genetic counseling and appropriate germline confirmation are separate steps. [^29] |",
+      "source_ids": [
+        "handbook-rcc-29"
+      ],
+      "citation_numbers": [
+        29
+      ],
+      "location": "Clinical section; exact supporting source sections in source records",
+      "verification": "source-verified",
+      "limitations": []
+    },
+    {
+      "id": "handbook-20261021-24",
+      "text": "| Tumor molecular profiling / expression signatures | Histology-directed testing can clarify a molecularly defined tumor and support trial matching. [^29] | EAU does not recommend routine molecular-marker testing for RCC prognosis or selection among usual metastatic regimens; an exploratory signature should not choose an IO/TKI doublet or replace clinical risk assessment. [^29] |",
+      "source_ids": [
+        "handbook-rcc-29"
+      ],
+      "citation_numbers": [
+        29
+      ],
+      "location": "Clinical section; exact supporting source sections in source records",
+      "verification": "source-verified",
+      "limitations": []
+    },
+    {
+      "id": "handbook-20261021-25",
+      "text": "| PD-L1 assay | The RCC regimens below do not require a positive PD-L1 companion test. [^30][^31] | Do not apply positivity cutoffs from another cancer to RCC treatment selection. [^30][^31] |",
+      "source_ids": [
+        "handbook-pembro-30",
+        "handbook-nivo-31"
+      ],
+      "citation_numbers": [
+        30,
+        31
+      ],
+      "location": "Clinical section; exact supporting source sections in source records",
+      "verification": "source-verified",
+      "limitations": []
+    },
+    {
+      "id": "handbook-20261021-34",
+      "text": "| Nivolumab/ipilimumab: first-line intermediate/poor-risk advanced RCC | Nivolumab 3 mg/kg IV + ipilimumab 1 mg/kg IV every 3 weeks ×4; then nivolumab 240 mg IV every 2 weeks or 480 mg every 4 weeks until progression/unacceptable toxicity. [^31] | Confirm immune fitness; no routine ICI dose reduction. Do not substitute a two-year 9ER cap for the IO/IO maintenance label. [^31] |",
+      "source_ids": [
+        "handbook-nivo-31"
+      ],
+      "citation_numbers": [
+        31
+      ],
+      "location": "Clinical section; exact supporting source sections in source records",
+      "verification": "source-verified",
+      "limitations": []
+    },
+    {
+      "id": "handbook-20261021-35",
+      "text": "| Pembrolizumab/axitinib: first-line advanced RCC | Pembrolizumab 200 mg IV every 3 weeks or 400 mg every 6 weeks, up to 24 months; axitinib 5 mg orally twice daily until progression/unacceptable toxicity. [^30][^35] | Axitinib with/without food; reduce 5→3→2 mg twice daily for toxicity. Avoid strong CYP3A4/5 inhibitors/inducers where possible; approximately halve starting dose with Child–Pugh B impairment. [^35] |",
+      "source_ids": [
+        "handbook-pembro-30",
+        "handbook-axi-35"
+      ],
+      "citation_numbers": [
+        30,
+        35
+      ],
+      "location": "Clinical section; exact supporting source sections in source records",
+      "verification": "source-verified",
+      "limitations": []
+    },
+    {
+      "id": "handbook-20261021-36",
+      "text": "| Nivolumab/cabozantinib: first-line advanced RCC | Nivolumab 240 mg IV every 2 weeks or 480 mg every 4 weeks, up to 2 years; cabozantinib 40 mg orally daily until progression/unacceptable toxicity. [^32][^31] | Cabozantinib empty stomach (≥1 hour before or ≥2 hours after food); adjust for strong CYP3A4 interactions and moderate hepatic impairment; avoid severe hepatic impairment. [^32] |",
+      "source_ids": [
+        "handbook-cabo-32",
+        "handbook-nivo-31"
+      ],
+      "citation_numbers": [
+        32,
+        31
+      ],
+      "location": "Clinical section; exact supporting source sections in source records",
+      "verification": "source-verified",
+      "limitations": []
+    },
+    {
+      "id": "handbook-20261021-37",
+      "text": "| Pembrolizumab/lenvatinib: first-line advanced RCC | Pembrolizumab as above, up to 24 months; lenvatinib 20 mg orally daily with/without food until progression/unacceptable toxicity; lenvatinib can continue after the ICI cap. [^30][^33] | RCC starting dose is 10 mg daily with severe renal impairment (CrCl <30 mL/min) or severe hepatic impairment (Child–Pugh C). Review QT-prolonging drugs/electrolytes. [^33] |",
+      "source_ids": [
+        "handbook-pembro-30",
+        "handbook-len-33"
+      ],
+      "citation_numbers": [
+        30,
+        33
+      ],
+      "location": "Clinical section; exact supporting source sections in source records",
+      "verification": "source-verified",
+      "limitations": []
+    },
+    {
+      "id": "handbook-20261021-38",
+      "text": "| Belzutifan/lenvatinib: advanced RCC with a clear-cell component after PD-(L)1 | Belzutifan 120 mg + lenvatinib 20 mg orally daily until progression/unacceptable toxicity, no fixed cap. [^34][^33] | The September 2026 combination indication does not require prior VEGFR treatment. Prior adjuvant belzutifan exposure remains an evidence gap. [^34] |",
+      "source_ids": [
+        "handbook-bel-34",
+        "handbook-len-33"
+      ],
+      "citation_numbers": [
+        34,
+        33
+      ],
+      "location": "Clinical section; exact supporting source sections in source records",
+      "verification": "source-verified",
+      "limitations": []
+    },
+    {
+      "id": "handbook-20261021-39",
+      "text": "| Belzutifan alone: advanced RCC with a clear-cell component after PD-(L)1 and a VEGF-TKI | 120 mg orally daily until progression/unacceptable toxicity. [^34] | Both prior exposures are required for this monotherapy indication; anemia/hypoxia precautions below. [^34] |",
+      "source_ids": [
+        "handbook-bel-34"
+      ],
+      "citation_numbers": [
+        34
+      ],
+      "location": "Clinical section; exact supporting source sections in source records",
+      "verification": "source-verified",
+      "limitations": []
+    },
+    {
+      "id": "handbook-20261021-40",
+      "text": "| Cabozantinib alone: advanced RCC | 60 mg orally daily until progression/unacceptable toxicity. [^32] | Active option when an unused VEGFR agent is appropriate; label eligibility is broader than individual clear-cell trial populations. [^32] |",
+      "source_ids": [
+        "handbook-cabo-32"
+      ],
+      "citation_numbers": [
+        32
+      ],
+      "location": "Clinical section; exact supporting source sections in source records",
+      "verification": "source-verified",
+      "limitations": []
+    },
+    {
+      "id": "handbook-20261021-41",
+      "text": "| Lenvatinib/everolimus: advanced RCC after one prior antiangiogenic therapy | Lenvatinib 18 mg + everolimus 5 mg orally daily until progression/unacceptable toxicity. [^33] | Distinct from lenvatinib 20 mg combinations; apply both products' interaction/organ-function and stomatitis/pneumonitis monitoring requirements. [^33] |",
+      "source_ids": [
+        "handbook-len-33"
+      ],
+      "citation_numbers": [
+        33
+      ],
+      "location": "Clinical section; exact supporting source sections in source records",
+      "verification": "source-verified",
+      "limitations": []
+    },
+    {
+      "id": "handbook-20261021-50",
+      "text": "| Pembrolizumab or nivolumab (± ipilimumab) | Liver enzymes, creatinine and thyroid function at baseline and periodically; symptom review throughout treatment and after stopping. [^30][^31] | No dose reduction for the ICI. Withhold for grade 2 pneumonitis; permanently stop for grade 3–4 pneumonitis. Other organ events use their own label thresholds; severe/recurrent immune events can require permanent cessation and corticosteroids. Report new dyspnea, persistent diarrhea, jaundice, severe rash or marked fatigue promptly; endocrine replacement may be lifelong. [^30][^31] |",
+      "source_ids": [
+        "handbook-pembro-30",
+        "handbook-nivo-31"
+      ],
+      "citation_numbers": [
+        30,
+        31
+      ],
+      "location": "Clinical section; exact supporting source sections in source records",
+      "verification": "source-verified",
+      "limitations": []
+    },
+    {
+      "id": "handbook-20261021-51",
+      "text": "| Axitinib with pembrolizumab | Control BP first; BP, urine protein, thyroid and liver tests during therapy. SBP >160 or DBP >105 mmHg: hold until <150/100, then reduce. [^35] | With ALT/AST ≥3 to <10×ULN and bilirubin <2×ULN, hold both agents until grade 0–1; consider corticosteroids and carefully sequenced rechallenge. ALT/AST ≥10×ULN, or >3×ULN with bilirubin ≥2×ULN: permanently stop both. Persistent diarrhea needs attribution to TKI versus immune colitis. [^35] |",
+      "source_ids": [
+        "handbook-axi-35"
+      ],
+      "citation_numbers": [
+        35
+      ],
+      "location": "Clinical section; exact supporting source sections in source records",
+      "verification": "source-verified",
+      "limitations": []
+    },
+    {
+      "id": "handbook-20261021-52",
+      "text": "| Cabozantinib | BP, liver tests, urine protein, thyroid function and diarrhea/skin assessment; liver tests need particular attention with nivolumab. [^32] | Hold for intolerable grade 2 or grade 3–4 toxicity, restart after recovery at the next dose level (60→40→20 mg monotherapy; 40→20→20 mg every other day with nivolumab). Grade 2–4 diarrhea requires a hold until ≤grade 1. Permanently stop for nephrotic syndrome or hypertensive crisis. Hold ≥3 weeks before elective surgery and ≥2 weeks after major surgery until healed. [^32] |",
+      "source_ids": [
+        "handbook-cabo-32"
+      ],
+      "citation_numbers": [
+        32
+      ],
+      "location": "Clinical section; exact supporting source sections in source records",
+      "verification": "source-verified",
+      "limitations": []
+    },
+    {
+      "id": "handbook-20261021-59",
+      "text": "| Nivolumab plus ipilimumab versus sunitinib, CheckMate 214 | Discontinuation for treatment-related AEs 22% vs 12%[^1]. | Promptly report diarrhea, abdominal pain, cough/dyspnea, rash, jaundice, fatigue, or endocrine symptoms; immune effects can persist[^1]. |",
+      "source_ids": [],
+      "citation_numbers": [
+        1
+      ],
+      "location": "Clinical section; exact supporting source sections in source records",
+      "verification": "retained-source-linked",
+      "limitations": [
+        "Unchanged legacy lines retain prior verification scope."
+      ]
+    },
+    {
+      "id": "handbook-20261021-60",
+      "text": "| Nivolumab plus cabozantinib versus sunitinib, CheckMate 9ER | Grade ≥3 AEs 75.3% vs 70.6%[^3]. | Review hypertension, diarrhea, hand-foot/skin changes, hepatic symptoms, proteinuria, and immune toxicity[^3]. |",
+      "source_ids": [],
+      "citation_numbers": [
+        3
+      ],
+      "location": "Clinical section; exact supporting source sections in source records",
+      "verification": "retained-source-linked",
+      "limitations": [
+        "Unchanged legacy lines retain prior verification scope."
+      ]
+    },
+    {
+      "id": "handbook-20261021-61",
+      "text": "| Lenvatinib plus pembrolizumab versus sunitinib, CLEAR | Grade ≥3 AEs 82.4% vs 71.8%[^4]. | Review hypertension, diarrhea, fatigue, hepatic symptoms, and immune toxicity; dose holds are common management tools[^4]. |",
+      "source_ids": [],
+      "citation_numbers": [
+        4
+      ],
+      "location": "Clinical section; exact supporting source sections in source records",
+      "verification": "retained-source-linked",
+      "limitations": [
+        "Unchanged legacy lines retain prior verification scope."
+      ]
+    },
+    {
+      "id": "handbook-20261021-62",
+      "text": "| Belzutifan versus everolimus, LITESPARK-005 | Grade ≥3 any-cause AEs 61.8% vs 62.5%[^5]. | Review anemia/hypoxia symptoms and urgent dyspnea; use regimen-specific monitoring[^5]. |",
+      "source_ids": [],
+      "citation_numbers": [
+        5
+      ],
+      "location": "Clinical section; exact supporting source sections in source records",
+      "verification": "retained-source-linked",
+      "limitations": [
+        "Unchanged legacy lines retain prior verification scope."
+      ]
+    },
+    {
+      "id": "handbook-20261021-68",
+      "text": "| Nivolumab plus ipilimumab | CheckMate 214: diarrhea 27%, grade 3–4 4%; hypothyroidism 16%, grade 3–4 <1%; increased lipase 16%, grade 3–4 10%; grade 3–4 treatment-related AEs 46% vs 63%[^1]. | Review bowel, lung, liver, skin, and endocrine symptoms before each infusion. Persistent diarrhea/abdominal pain, cough/dyspnea, jaundice, severe rash, or marked fatigue needs prompt contact; immune effects can persist and may require corticosteroids or hormone replacement[^1]. |",
+      "source_ids": [],
+      "citation_numbers": [
+        1
+      ],
+      "location": "Clinical section; exact supporting source sections in source records",
+      "verification": "retained-source-linked",
+      "limitations": [
+        "Unchanged legacy lines retain prior verification scope."
+      ]
+    },
+    {
+      "id": "handbook-20261021-69",
+      "text": "| Pembrolizumab plus axitinib | KEYNOTE-426: hypertension 44.5%, grade 3–5 22.1%; ALT increase 26.8%, grade 3–5 13.3%; diarrhea 54.3%, grade 3–5 9.1%; proteinuria 17.5%, grade 3–5 2.8%[^2]. | Check blood pressure and liver tests and review diarrhea, hand-foot/skin effects, proteinuria, and immune symptoms; severe headache/chest symptoms, jaundice, persistent diarrhea, or dyspnea needs prompt contact[^2]. |",
+      "source_ids": [],
+      "citation_numbers": [
+        2
+      ],
+      "location": "Clinical section; exact supporting source sections in source records",
+      "verification": "retained-source-linked",
+      "limitations": [
+        "Unchanged legacy lines retain prior verification scope."
+      ]
+    },
+    {
+      "id": "handbook-20261021-70",
+      "text": "| Nivolumab plus cabozantinib | CheckMate 9ER: diarrhea 63.8%, grade ≥3 6.9%; hypertension 34.7%, grade ≥3 12.5%; hand-foot syndrome 40.0%, grade ≥3 7.5%; ALT increase 28.1%, grade ≥3 5.3%[^3]. | Monitor blood pressure, renal protein loss, diarrhea, hand-foot/skin changes, liver tests, thyroid function, and immune symptoms; severe diarrhea, bleeding, chest symptoms, jaundice, or dyspnea needs prompt contact[^3]. |",
+      "source_ids": [],
+      "citation_numbers": [
+        3
+      ],
+      "location": "Clinical section; exact supporting source sections in source records",
+      "verification": "retained-source-linked",
+      "limitations": [
+        "Unchanged legacy lines retain prior verification scope."
+      ]
+    },
+    {
+      "id": "handbook-20261021-71",
+      "text": "| Pembrolizumab plus lenvatinib | CLEAR: hypertension 55.4%, grade ≥3 27.6%; diarrhea 61.4%, grade ≥3 9.7%; proteinuria 29.5%, grade ≥3 7.7%; hypothyroidism 47.2%, grade ≥3 1.4%[^4]. | Monitor blood pressure, renal protein loss, diarrhea, hand-foot/skin changes, liver tests, thyroid function, and immune symptoms; severe diarrhea, bleeding, chest symptoms, jaundice, or dyspnea needs prompt contact[^4]. |",
+      "source_ids": [],
+      "citation_numbers": [
+        4
+      ],
+      "location": "Clinical section; exact supporting source sections in source records",
+      "verification": "retained-source-linked",
+      "limitations": [
+        "Unchanged legacy lines retain prior verification scope."
+      ]
+    },
+    {
+      "id": "handbook-20261021-78",
+      "text": "| Hypoxia | 16% vs 0%; grade 3–4 12% vs 0%.[^11] | Check oxygen saturation; resting saturation <88% or urgent intervention requires a hold until resolved, then reduced dose/discontinuation by severity. Life-threatening or recurrent symptomatic hypoxia requires discontinuation.[^11] |",
+      "source_ids": [
+        "local-11"
+      ],
+      "citation_numbers": [
+        11
+      ],
+      "location": "Clinical section; exact supporting source sections in source records",
+      "verification": "source-verified",
+      "limitations": []
+    },
+    {
+      "id": "handbook-20261021-79",
+      "text": "| Decreased hemoglobin | Laboratory table: 87% vs 50%, grade 3–4 17% vs 7%.[^11] | CBC before and periodically during therapy; metastatic belzutifan hold at Hb<8 g/dL or transfusion indication, until Hb≥8 g/dL.[^11] |",
+      "source_ids": [
+        "local-11"
+      ],
+      "citation_numbers": [
+        11
+      ],
+      "location": "Clinical section; exact supporting source sections in source records",
+      "verification": "source-verified",
+      "limitations": []
+    },
+    {
+      "id": "handbook-20261021-80",
+      "text": "| Hypertension / proteinuria | Hypertension 60% vs 58%, grade 3–4 33% vs 30%; proteinuria 38% vs 20%, grade 3–4 10% vs 3.5%.[^11] | BP, urine protein and renal testing; manage lenvatinib dose by current label. Assess new edema, severe headache, chest symptoms or dyspnea.[^11] |",
+      "source_ids": [
+        "local-11"
+      ],
+      "citation_numbers": [
+        11
+      ],
+      "location": "Clinical section; exact supporting source sections in source records",
+      "verification": "source-verified",
+      "limitations": []
+    },
+    {
+      "id": "handbook-20261021-81",
+      "text": "| Regimen-level safety | Serious adverse reactions 54%; belzutifan discontinued for adverse reactions in 17%—treatment-arm label rates without a paired cabozantinib rate in the cited narrative.[^11] | Discuss the additional cardiac-dysfunction warning, anemia/hypoxia and separate component holds; do not equate these percentages with discontinuation of both drugs.[^11] |",
+      "source_ids": [
+        "local-11"
+      ],
+      "citation_numbers": [
+        11
+      ],
+      "location": "Clinical section; exact supporting source sections in source records",
+      "verification": "source-verified",
+      "limitations": []
+    },
+    {
+      "id": "reviewer-fix-1-0-0",
+      "text": "| Lenvatinib | Control BP first; check after 1 week, every 2 weeks for the first 2 months, then at least monthly. Liver tests before therapy, every 2 weeks for 2 months, then monthly; thyroid tests at least monthly; urine protein, renal function and electrolytes periodically. Consider baseline LVEF and reassess with heart-failure symptoms. [^33] | Hold for grade 3 hypertension despite optimal therapy or proteinuria ≥2 g/24 h; resume reduced after recovery. Stop for grade 4 hypertension/nephrotic syndrome. RCC starting dose is 20 mg daily with pembrolizumab/belzutifan or 18 mg daily with everolimus; reductions are 14→10→8 mg daily. New edema, dyspnea, severe headache, chest pain, bleeding or dehydration needs prompt assessment. Hold ≥1 week before elective surgery and ≥2 weeks after major surgery until healed. [^33] |",
+      "source_ids": [
+        "handbook-len-33",
+        "handbook-len-33"
+      ],
+      "location": "LENVIMA current US label §2.2 starting doses and Tables2–3 dose modifications/reductions.; LENVIMA current US label §2.2 starting doses and Tables2–3 dose modifications/reductions.",
+      "chapter_location": "evidence.md",
+      "verification": "reviewed-source-supported",
+      "limitations": [
+        "Independent review revision; source-specific access boundaries retained."
+      ]
+    },
+    {
+      "id": "reviewer-fix-1-0-1",
+      "text": "| Belzutifan | CBC and oxygen saturation before and periodically during treatment. [^34] | Advanced-disease Hb <8 g/dL or transfusion indication: hold until Hb ≥8; adjuvant Hb <9 g/dL: hold until Hb ≥9. Resting O2 saturation <88% or urgent intervention: hold; life-threatening/recurrent symptomatic hypoxia: stop. Dose reductions 120→80→40 mg daily. Discuss anemia/hypoxia, embryo-fetal harm, reduced hormonal-contraceptive effectiveness and interactions with UGT2B17/CYP2C19 inhibitors. [^34]  With belzutifan/lenvatinib, grade 3 cardiac dysfunction requires holding both drugs until LVEF returns to baseline/grade 1, then reducing both or discontinuing according to severity/persistence; grade 4 requires permanently stopping both.[^34] |",
+      "source_ids": [
+        "handbook-bel-34",
+        "handbook-bel-34",
+        "handbook-bel-34"
+      ],
+      "location": "WELIREG September2026 Table2 anemia/hypoxia; Table3 cardiac dysfunction with lenvatinib, printed pp5–6; §§5.1–5.3.; WELIREG September2026 Table2 anemia/hypoxia; Table3 cardiac dysfunction with lenvatinib, printed pp5–6; §§5.1–5.3.; WELIREG September2026 Table2 anemia/hypoxia; Table3 cardiac dysfunction with lenvatinib, printed pp5–6; §§5.1–5.3.",
+      "chapter_location": "evidence.md",
+      "verification": "reviewed-source-supported",
+      "limitations": [
+        "Independent review revision; source-specific access boundaries retained."
+      ]
+    },
+    {
+      "id": "reviewer-fix-1-1-0",
+      "text": "- Belzutifan/lenvatinib: new dyspnea, edema or other heart-failure symptoms requires prompt assessment. Grade 3 cardiac dysfunction requires holding both components; grade 4 requires permanent discontinuation of both. Restart/reduction follows recovery of LVEF and the label.[^34]",
+      "source_ids": [
+        "handbook-bel-34"
+      ],
+      "location": "WELIREG September2026 Table2 anemia/hypoxia; Table3 cardiac dysfunction with lenvatinib, printed pp5–6; §§5.1–5.3.",
+      "chapter_location": "dotphrase.md",
+      "verification": "reviewed-source-supported",
+      "limitations": [
+        "Independent review revision; source-specific access boundaries retained."
+      ]
+    },
+    {
+      "id": "litespark012-esmo2026",
+      "text": "PFS 20.8/20.7 vs 23.7 months; HR 1.08/1.07; OS HR 1.04/1.12; no benefit; Not reported in retrieved abstracts",
+      "source_ids": [
+        "local-36",
+        "local-37"
+      ],
+      "location": "ESMO abstract Methods, Results and table where present",
+      "verification": "verified",
+      "limitations": [
+        "ESMO abstract full text retrieved; concurrent journal abstract where available, full journal text not retrieved."
+      ]
+    },
+    {
+      "id": "litespark011-esmo2026-final",
+      "text": "PFS 14.8 vs 10.8 months, HR 0.74 (0.62–0.88); ORR 53.1% vs 40.2%; OS 33.7 vs 28.6 months, HR 0.85 (0.70–1.03), one-sided P=.04689 exceeds .0223 boundary; Median 22.0 vs 11.9 months among responders",
+      "source_ids": [
+        "local-38",
+        "local-39"
+      ],
+      "location": "ESMO abstract Methods, Results and table where present",
+      "verification": "verified",
+      "limitations": [
+        "ESMO abstract full text retrieved; concurrent journal abstract where available, full journal text not retrieved."
+      ]
+    },
+    {
+      "id": "xmab819-esmo2026",
+      "text": "ORR 27% confirmed+unconfirmed in target-dose postbaseline-scan subset N=60; grade ≥3 TRAEs 61% in IV safety N=101; Not reported. Ongoing-responder median follow-up 21 weeks is not DOR",
+      "source_ids": [
+        "local-40"
+      ],
+      "location": "ESMO abstract Methods, Results and table where present",
+      "verification": "verified",
+      "limitations": [
+        "ESMO abstract full text retrieved; concurrent journal abstract where available, full journal text not retrieved."
+      ]
+    }
+  ],
+  "readouts": [
+    {
+      "id": "litespark011-fda",
+      "trial": "LITESPARK-011",
+      "population": "Advanced ccRCC after PD-(L)1",
+      "design": "Randomized phase III",
+      "n": 747,
+      "intervention": "Belzutifan/lenvatinib",
+      "comparator": "Cabozantinib",
+      "analysis": "FDA, September 24, 2026; final OS",
+      "endpoint": "PFS/OS",
+      "result": "PFS 14.6 vs 10.6 months, HR 0.74 (95% CI 0.61–0.89); OS 33.7 vs 28.6 months, HR 0.85 (0.70–1.03), not statistically significant; ORR 53% vs 40%",
+      "source_ids": [
+        "local-10"
+      ],
+      "location": "FDA: Efficacy and Safety"
+    },
+    {
+      "id": "duration-checkmate-214-nct02231749",
+      "trial": "CheckMate 214 NCT02231749",
+      "population": "Untreated cc aRCC; N=1096; int/poor n=425 vs 422[^1]",
+      "intervention": "Nivo 3 mg/kg + ipi 1 mg/kg q3wk ×4 → nivo[^1] Nivolumab maintenance until progression/unacceptable toxicity; no fixed cap specified in the retrieved eight-year report.[^12]",
+      "comparator": "Sunitinib 50 mg 4 wk on / 2 wk off[^1] Repeat 6-week cycles until progression/unacceptable toxicity.[^12]",
+      "analysis": "Duration/DOR addition, October21,2026; specific readout dates retained in result",
+      "endpoint": "DOR and planned treatment course",
+      "result": "Int/poor: 18-mo OS 75% vs 60%; median OS NR vs 26.0 mo; ORR 42% vs 27%; CR 9% vs 1%; PFS 11.6 vs 8.4 mo. 9.3-y ITT OS 31.4% vs 19.5% at 108 mo[^1] **Eight-year readout:** median DOR 76.2 vs 25.1 months (ITT responders); intermediate/poor-risk responders 82.8 vs 19.8 months.[^12]",
+      "source_ids": [
+        "local-12"
+      ],
+      "location": "Individual Methods/response locations in source ledger",
+      "limitations": [
+        "Legacy efficacy retained under original citations; new audit scoped to duration/DOR."
+      ]
+    },
+    {
+      "id": "duration-keynote-426-nct02853331",
+      "trial": "KEYNOTE-426 NCT02853331",
+      "population": "Untreated cc aRCC; N=861[^2]",
+      "intervention": "Pembro 200 mg q3wk + axitinib 5 mg BID[^2] Pembrolizumab up to 35 cycles (~2 years); axitinib continuous until progression/toxicity or other protocol stopping decision; one component may continue if the other stops for toxicity.[^13]",
+      "comparator": "Sunitinib 50 mg 4/2[^2] Repeat 6-week cycles until stopping criterion.[^13]",
+      "analysis": "Duration/DOR addition, October21,2026; specific readout dates retained in result",
+      "endpoint": "DOR and planned treatment course",
+      "result": "12-mo OS 89.9% vs 78.3%; PFS 15.1 vs 11.1 mo; ORR 59.3% vs 35.7%. ≥5 y ORR 60.6% vs 39.6%[^2] **Five-year readout:** median DOR 23.6 vs 15.3 months; ongoing response at 60 months 26.0% vs 14.4%.[^13]",
+      "source_ids": [
+        "local-13"
+      ],
+      "location": "Individual Methods/response locations in source ledger",
+      "limitations": [
+        "Legacy efficacy retained under original citations; new audit scoped to duration/DOR."
+      ]
+    },
+    {
+      "id": "duration-checkmate-9er",
+      "trial": "CheckMate 9ER",
+      "population": "Untreated cc aRCC; N=651[^3]",
+      "intervention": "Nivo 240 mg q2wk + cabo 40 mg daily[^3] Nivolumab maximum 2 years; cabozantinib until progression/unacceptable toxicity.[^14]",
+      "comparator": "Sunitinib 50 mg 4/2[^3] Repeat 6-week cycles until progression/unacceptable toxicity.[^14]",
+      "analysis": "Duration/DOR addition, October21,2026; specific readout dates retained in result",
+      "endpoint": "DOR and planned treatment course",
+      "result": "PFS 16.6 vs 8.3 mo; 12-mo OS 85.7% vs 75.6%; ORR 55.7% vs 27.1%; grade ≥3 AE 75.3% vs 70.6%[^3] **Final 5.6-year follow-up:** response ongoing at 60 months 22.0% vs 10.0%; median DOR not available in retrieved final abstract (not classified as not reported in the full paper).[^14]",
+      "source_ids": [
+        "local-14"
+      ],
+      "location": "Individual Methods/response locations in source ledger",
+      "limitations": [
+        "Legacy efficacy retained under original citations; new audit scoped to duration/DOR."
+      ]
+    },
+    {
+      "id": "duration-clear",
+      "trial": "CLEAR",
+      "population": "Untreated aRCC; N=1069 (3-arm)[^4]",
+      "intervention": "Lenvatinib 20 mg daily + pembro 200 mg q3wk[^4] Pembrolizumab up to 35 cycles (~2 years); lenvatinib may continue thereafter; earlier progression/toxicity can end treatment.[^15]",
+      "comparator": "Sunitinib 50 mg 4/2 (also lenvatinib 18 mg + everolimus arm)[^4] Repeat 6-week cycles; no fixed total cap for sunitinib specified in the retrieved final report.[^15]",
+      "analysis": "Duration/DOR addition, October21,2026; specific readout dates retained in result",
+      "endpoint": "DOR and planned treatment course",
+      "result": "PFS 23.9 vs 9.2 mo; grade ≥3 AE 82.4% vs 71.8%. Lenvatinib+everolimus OS not improved[^4] **Final prespecified OS-analysis report (cutoff July 2022):** median DOR 26.7 vs 14.7 months; median actual treatment duration 22.6 vs 7.8 months (a separate endpoint).[^15]",
+      "source_ids": [
+        "local-15"
+      ],
+      "location": "Individual Methods/response locations in source ledger",
+      "limitations": [
+        "Legacy efficacy retained under original citations; new audit scoped to duration/DOR."
+      ]
+    },
+    {
+      "id": "duration-cosmic-313",
+      "trial": "COSMIC-313",
+      "population": "Untreated IMDC int/poor ccRCC; N=855[^6]",
+      "intervention": "Cabo 40 mg + nivo + ipi[^6] Nivolumab 3 mg/kg + ipilimumab 1 mg/kg q3wk ×4, then nivolumab 480 mg q4wk (maximum 2 years); cabozantinib until loss of clinical benefit/intolerable toxicity.[^16]",
+      "comparator": "Placebo + nivo + ipi[^6] Same IO induction/maintenance and nivolumab cap; placebo follows the cabozantinib stopping rule.[^16]",
+      "analysis": "Duration/DOR addition, October21,2026; specific readout dates retained in result",
+      "endpoint": "DOR and planned treatment course",
+      "result": "Primary 12-mo PFS 57% vs 49%; final PFS 16.6 vs 11.2 mo; grade 3/4 TRAE 75% vs 43% at final[^6] **Final report:** median DOR 31.1 months vs not estimable; this does not establish superior durability for the triplet.[^16]",
+      "source_ids": [
+        "local-16"
+      ],
+      "location": "Individual Methods/response locations in source ledger",
+      "limitations": [
+        "Legacy efficacy retained under original citations; new audit scoped to duration/DOR."
+      ]
+    },
+    {
+      "id": "duration-litespark-005",
+      "trial": "LITESPARK-005",
+      "population": "ccRCC after ICI + antiangiogenic; N=746[^5]",
+      "intervention": "Belzutifan 120 mg daily[^5] Until progression/unacceptable toxicity, no fixed maximum.[^11]",
+      "comparator": "Everolimus 10 mg daily[^5] Until progression/unacceptable toxicity, no fixed maximum.[^11]",
+      "analysis": "Duration/DOR addition, October21,2026; specific readout dates retained in result",
+      "endpoint": "DOR and planned treatment course",
+      "result": "Median PFS 5.6 vs 5.6 mo; 18-mo PFS 24.0% vs 8.3%; ORR 21.9% vs 3.5%; OS 21.4 vs 18.1 mo[^5] **Final ESMO 2024 congress analysis (April 2024 cutoff):** median DOR 19.3 vs 13.7 months; actual median treatment duration 7.6 vs 3.9 months. Separate from the earlier label analysis above.[^17]",
+      "source_ids": [
+        "local-11",
+        "local-17"
+      ],
+      "location": "Individual Methods/response locations in source ledger",
+      "limitations": [
+        "Legacy efficacy retained under original citations; new audit scoped to duration/DOR."
+      ]
+    },
+    {
+      "id": "duration-litespark-011-n-747",
+      "trial": "LITESPARK-011; N=747",
+      "population": "Advanced ccRCC after PD-(L)1, including early post-adjuvant PD1 relapse.[^10]",
+      "intervention": "Belzutifan 120 mg + lenvatinib 20 mg daily.[^10] Both daily until progression/unacceptable toxicity, no fixed maximum.[^11]",
+      "comparator": "Cabozantinib.[^10] 60 mg orally daily until progression/unacceptable toxicity, no fixed maximum.[^11]",
+      "analysis": "Duration/DOR addition, October21,2026; specific readout dates retained in result",
+      "endpoint": "DOR and planned treatment course",
+      "result": "PFS 14.6 vs 10.6 months; ORR 53% vs 40%; final OS 33.7 vs 28.6 months.[^10] **Earlier ASCO GU 2026 congress IA2 (April 9, 2025 cutoff):** median DOR **23.0 vs 12.3 months** among 195 vs 151 responders, combination vs cabozantinib; congress-level evidence.[^28] **Current label response-duration landmark:** 122/195 combination responders (63%) maintained response ≥12 months; this cited label passage does not supply paired comparator DOR or a median.[^11]",
+      "source_ids": [
+        "local-10",
+        "local-11",
+        "local-28"
+      ],
+      "location": "Individual Methods/response locations in source ledger",
+      "limitations": [
+        "Legacy efficacy retained under original citations; new audit scoped to duration/DOR."
+      ]
+    },
+    {
+      "id": "duration-checkmate-025-nct01668784",
+      "trial": "CheckMate 025 NCT01668784",
+      "population": "ccRCC after 1–2 antiangiogenic; N=821[^6]",
+      "intervention": "Nivo 3 mg/kg q2wk[^6] Until progression/toxicity/withdrawal; selected treatment beyond progression allowed with clinical benefit.[^18]",
+      "comparator": "Everolimus 10 mg daily[^6] Until progression/toxicity/withdrawal; no fixed total cap.[^18]",
+      "analysis": "Duration/DOR addition, October21,2026; specific readout dates retained in result",
+      "endpoint": "DOR and planned treatment course",
+      "result": "OS 25.0 vs 19.6 mo; ORR 25% vs 5%; PFS 4.6 vs 4.4 mo[^6] **Long-term follow-up (median 72 months):** median DOR 18.2 vs 14.0 months.[^18]",
+      "source_ids": [
+        "local-18"
+      ],
+      "location": "Individual Methods/response locations in source ledger",
+      "limitations": [
+        "Legacy efficacy retained under original citations; new audit scoped to duration/DOR."
+      ]
+    },
+    {
+      "id": "duration-tinivo-2-nct04987203",
+      "trial": "TiNivo-2 NCT04987203",
+      "population": "aRCC after 1–2 lines including ICI; N=343[^6]",
+      "intervention": "Tivozanib 0.89 mg + nivo 480 mg q4wk[^6] Tivozanib days 1–21 every 28 days until progression/toxicity; nivolumab maximum 2 years.[^19]",
+      "comparator": "Tivozanib 1.34 mg[^6] Days 1–21 every 28 days until progression/toxicity.[^19]",
+      "analysis": "Duration/DOR addition, October21,2026; specific readout dates retained in result",
+      "endpoint": "DOR and planned treatment course",
+      "result": "PFS 5.7 vs 7.4 mo[^6] Median DOR 15.8 vs not reached months, immature at median 12-month follow-up; not evidence of superiority. Actual median treatment duration 6.3 vs 7.4 months.[^19]",
+      "source_ids": [
+        "local-19"
+      ],
+      "location": "Individual Methods/response locations in source ledger",
+      "limitations": [
+        "Legacy efficacy retained under original citations; new audit scoped to duration/DOR."
+      ]
+    },
+    {
+      "id": "litespark012-esmo2026",
+      "trial": "LITESPARK-012",
+      "population": "Untreated advanced ccRCC",
+      "design": "Randomized phase III",
+      "n": 1688,
+      "intervention": "Pembrolizumab/lenvatinib plus belzutifan or quavonlimab",
+      "comparator": "Pembrolizumab/lenvatinib",
+      "analysis": "ESMO 2026, cutoff 2026-02-04, median follow-up 43.6 months",
+      "endpoint": "PFS/OS",
+      "result": "PFS 20.8/20.7 vs 23.7 months; HR 1.08/1.07; OS HR 1.04/1.12; no benefit",
+      "source_ids": [
+        "local-36",
+        "local-37"
+      ],
+      "location": "ESMO abstract Methods, Results and table where present",
+      "planned_intervention_duration": "Until progression/toxicity/withdrawal; pembrolizumab or coformulation ≤18 cycles (~2 years)",
+      "planned_comparator_duration": "Until progression/toxicity/withdrawal; pembrolizumab or coformulation ≤18 cycles (~2 years)",
+      "duration_of_response": "Not reported in retrieved abstracts",
+      "duration_reviewed_at": "2026-10-27"
+    },
+    {
+      "id": "litespark011-esmo2026-final",
+      "trial": "LITESPARK-011",
+      "population": "Advanced ccRCC following anti-PD-(L)1",
+      "design": "Randomized phase III",
+      "n": 747,
+      "intervention": "Belzutifan/lenvatinib",
+      "comparator": "Cabozantinib",
+      "analysis": "Final analysis, cutoff 2026-02-02, median follow-up 38.8 months",
+      "endpoint": "PFS/OS",
+      "result": "PFS 14.8 vs 10.8 months, HR 0.74 (0.62–0.88); ORR 53.1% vs 40.2%; OS 33.7 vs 28.6 months, HR 0.85 (0.70–1.03), one-sided P=.04689 exceeds .0223 boundary",
+      "source_ids": [
+        "local-38",
+        "local-39"
+      ],
+      "location": "ESMO abstract Methods, Results and table where present",
+      "planned_intervention_duration": "Until progression/unacceptable adverse events",
+      "planned_comparator_duration": "Until progression/unacceptable adverse events",
+      "duration_of_response": "Median 22.0 vs 11.9 months among responders",
+      "duration_reviewed_at": "2026-10-27"
+    },
+    {
+      "id": "xmab819-esmo2026",
+      "trial": "XmAb819",
+      "population": "Advanced ccRCC after ICI and VEGFR-TKI",
+      "design": "Single-arm phase I",
+      "n": 101,
+      "intervention": "XmAb819",
+      "comparator": "None",
+      "analysis": "ESMO 2026, cutoff 2026-04-02",
+      "endpoint": "Safety/response",
+      "result": "ORR 27% confirmed+unconfirmed in target-dose postbaseline-scan subset N=60; grade ≥3 TRAEs 61% in IV safety N=101",
+      "source_ids": [
+        "local-40"
+      ],
+      "location": "ESMO abstract Methods, Results and table where present",
+      "planned_intervention_duration": "Weekly priming, then Q2W from cycle 2 until progression/toxicity",
+      "planned_comparator_duration": "Not applicable",
+      "duration_of_response": "Not reported. Ongoing-responder median follow-up 21 weeks is not DOR",
+      "duration_reviewed_at": "2026-10-27"
+    }
+  ],
+  "regimens": [
+    {
+      "id": "belzutifan-lenvatinib",
+      "name": "Belzutifan + lenvatinib",
+      "population": "Advanced RCC with a clear-cell component after PD-(L)1",
+      "dose": "Belzutifan 120 mg + lenvatinib 20 mg orally daily",
+      "schedule": "Daily",
+      "duration": "Until progression or unacceptable toxicity",
+      "monitoring": "CBC, oxygenation, BP, urine protein, renal/liver/thyroid function, cardiac function/symptoms",
+      "holds": "Metastatic Hb < 8 g/dL or transfusion — hold until Hb ≥ 8; hypoxia: severity-specific hold/reduction/discontinuation",
+      "source_ids": [
+        "local-10",
+        "local-11"
+      ],
+      "location": "Label §§ 2.1–2.2, 5.1–5.3"
+    },
+    {
+      "id": "handbook-prescribing-5",
+      "name": "Nivolumab/ipilimumab: first-line intermediate/poor-risk advanced RCC",
+      "population": "mRCC",
+      "dose": "Nivolumab 3 mg/kg IV + ipilimumab 1 mg/kg IV every 3 weeks ×4; then nivolumab 240 mg IV every 2 weeks or 480 mg every 4 weeks until progression/unacceptable toxicity. [^31]",
+      "schedule": "Nivolumab 3 mg/kg IV + ipilimumab 1 mg/kg IV every 3 weeks ×4; then nivolumab 240 mg IV every 2 weeks or 480 mg every 4 weeks until progression/unacceptable toxicity. [^31]",
+      "duration": "Nivolumab 3 mg/kg IV + ipilimumab 1 mg/kg IV every 3 weeks ×4; then nivolumab 240 mg IV every 2 weeks or 480 mg every 4 weeks until progression/unacceptable toxicity. [^31]",
+      "monitoring": "Confirm immune fitness; no routine ICI dose reduction. Do not substitute a two-year 9ER cap for the IO/IO maintenance label. [^31]",
+      "holds": "Component-specific actions in Counseling, toxicity, and monitoring; follow cited full protocol/label.",
+      "source_ids": [
+        "handbook-nivo-31"
+      ],
+      "location": "Approved drugs and regimens",
+      "verified_at": "2026-10-21"
+    },
+    {
+      "id": "handbook-prescribing-6",
+      "name": "Pembrolizumab/axitinib: first-line advanced RCC",
+      "population": "mRCC",
+      "dose": "Pembrolizumab 200 mg IV every 3 weeks or 400 mg every 6 weeks, up to 24 months; axitinib 5 mg orally twice daily until progression/unacceptable toxicity. [^30][^35]",
+      "schedule": "Pembrolizumab 200 mg IV every 3 weeks or 400 mg every 6 weeks, up to 24 months; axitinib 5 mg orally twice daily until progression/unacceptable toxicity. [^30][^35]",
+      "duration": "Pembrolizumab 200 mg IV every 3 weeks or 400 mg every 6 weeks, up to 24 months; axitinib 5 mg orally twice daily until progression/unacceptable toxicity. [^30][^35]",
+      "monitoring": "Axitinib with/without food; reduce 5→3→2 mg twice daily for toxicity. Avoid strong CYP3A4/5 inhibitors/inducers where possible; approximately halve starting dose with Child–Pugh B impairment. [^35]",
+      "holds": "Component-specific actions in Counseling, toxicity, and monitoring; follow cited full protocol/label.",
+      "source_ids": [
+        "handbook-pembro-30",
+        "handbook-axi-35"
+      ],
+      "location": "Approved drugs and regimens",
+      "verified_at": "2026-10-21"
+    },
+    {
+      "id": "handbook-prescribing-7",
+      "name": "Nivolumab/cabozantinib: first-line advanced RCC",
+      "population": "mRCC",
+      "dose": "Nivolumab 240 mg IV every 2 weeks or 480 mg every 4 weeks, up to 2 years; cabozantinib 40 mg orally daily until progression/unacceptable toxicity. [^32][^31]",
+      "schedule": "Nivolumab 240 mg IV every 2 weeks or 480 mg every 4 weeks, up to 2 years; cabozantinib 40 mg orally daily until progression/unacceptable toxicity. [^32][^31]",
+      "duration": "Nivolumab 240 mg IV every 2 weeks or 480 mg every 4 weeks, up to 2 years; cabozantinib 40 mg orally daily until progression/unacceptable toxicity. [^32][^31]",
+      "monitoring": "Cabozantinib empty stomach (≥1 hour before or ≥2 hours after food); adjust for strong CYP3A4 interactions and moderate hepatic impairment; avoid severe hepatic impairment. [^32]",
+      "holds": "Component-specific actions in Counseling, toxicity, and monitoring; follow cited full protocol/label.",
+      "source_ids": [
+        "handbook-cabo-32",
+        "handbook-nivo-31"
+      ],
+      "location": "Approved drugs and regimens",
+      "verified_at": "2026-10-21"
+    },
+    {
+      "id": "handbook-prescribing-8",
+      "name": "Pembrolizumab/lenvatinib: first-line advanced RCC",
+      "population": "mRCC",
+      "dose": "Pembrolizumab as above, up to 24 months; lenvatinib 20 mg orally daily with/without food until progression/unacceptable toxicity; lenvatinib can continue after the ICI cap. [^30][^33]",
+      "schedule": "Pembrolizumab as above, up to 24 months; lenvatinib 20 mg orally daily with/without food until progression/unacceptable toxicity; lenvatinib can continue after the ICI cap. [^30][^33]",
+      "duration": "Pembrolizumab as above, up to 24 months; lenvatinib 20 mg orally daily with/without food until progression/unacceptable toxicity; lenvatinib can continue after the ICI cap. [^30][^33]",
+      "monitoring": "RCC starting dose is 10 mg daily with severe renal impairment (CrCl <30 mL/min) or severe hepatic impairment (Child–Pugh C). Review QT-prolonging drugs/electrolytes. [^33]",
+      "holds": "Component-specific actions in Counseling, toxicity, and monitoring; follow cited full protocol/label.",
+      "source_ids": [
+        "handbook-pembro-30",
+        "handbook-len-33"
+      ],
+      "location": "Approved drugs and regimens",
+      "verified_at": "2026-10-21"
+    },
+    {
+      "id": "handbook-prescribing-9",
+      "name": "Belzutifan/lenvatinib: advanced RCC with a clear-cell component after PD-(L)1",
+      "population": "mRCC",
+      "dose": "Belzutifan 120 mg + lenvatinib 20 mg orally daily until progression/unacceptable toxicity, no fixed cap. [^34][^33]",
+      "schedule": "Belzutifan 120 mg + lenvatinib 20 mg orally daily until progression/unacceptable toxicity, no fixed cap. [^34][^33]",
+      "duration": "Belzutifan 120 mg + lenvatinib 20 mg orally daily until progression/unacceptable toxicity, no fixed cap. [^34][^33]",
+      "monitoring": "The September 2026 combination indication does not require prior VEGFR treatment. Prior adjuvant belzutifan exposure remains an evidence gap. [^34]",
+      "holds": "Component-specific actions in Counseling, toxicity, and monitoring; follow cited full protocol/label.",
+      "source_ids": [
+        "handbook-bel-34",
+        "handbook-len-33"
+      ],
+      "location": "Approved drugs and regimens",
+      "verified_at": "2026-10-21"
+    },
+    {
+      "id": "handbook-prescribing-10",
+      "name": "Belzutifan alone: advanced RCC with a clear-cell component after PD-(L)1 and a VEGF-TKI",
+      "population": "mRCC",
+      "dose": "120 mg orally daily until progression/unacceptable toxicity. [^34]",
+      "schedule": "120 mg orally daily until progression/unacceptable toxicity. [^34]",
+      "duration": "120 mg orally daily until progression/unacceptable toxicity. [^34]",
+      "monitoring": "Both prior exposures are required for this monotherapy indication; anemia/hypoxia precautions below. [^34]",
+      "holds": "Component-specific actions in Counseling, toxicity, and monitoring; follow cited full protocol/label.",
+      "source_ids": [
+        "handbook-bel-34"
+      ],
+      "location": "Approved drugs and regimens",
+      "verified_at": "2026-10-21"
+    },
+    {
+      "id": "handbook-prescribing-11",
+      "name": "Cabozantinib alone: advanced RCC",
+      "population": "mRCC",
+      "dose": "60 mg orally daily until progression/unacceptable toxicity. [^32]",
+      "schedule": "60 mg orally daily until progression/unacceptable toxicity. [^32]",
+      "duration": "60 mg orally daily until progression/unacceptable toxicity. [^32]",
+      "monitoring": "Active option when an unused VEGFR agent is appropriate; label eligibility is broader than individual clear-cell trial populations. [^32]",
+      "holds": "Component-specific actions in Counseling, toxicity, and monitoring; follow cited full protocol/label.",
+      "source_ids": [
+        "handbook-cabo-32"
+      ],
+      "location": "Approved drugs and regimens",
+      "verified_at": "2026-10-21"
+    },
+    {
+      "id": "handbook-prescribing-12",
+      "name": "Lenvatinib/everolimus: advanced RCC after one prior antiangiogenic therapy",
+      "population": "mRCC",
+      "dose": "Lenvatinib 18 mg + everolimus 5 mg orally daily until progression/unacceptable toxicity. [^33]",
+      "schedule": "Lenvatinib 18 mg + everolimus 5 mg orally daily until progression/unacceptable toxicity. [^33]",
+      "duration": "Lenvatinib 18 mg + everolimus 5 mg orally daily until progression/unacceptable toxicity. [^33]",
+      "monitoring": "Distinct from lenvatinib 20 mg combinations; apply both products' interaction/organ-function and stomatitis/pneumonitis monitoring requirements. [^33]",
+      "holds": "Component-specific actions in Counseling, toxicity, and monitoring; follow cited full protocol/label.",
+      "source_ids": [
+        "handbook-len-33"
+      ],
+      "location": "Approved drugs and regimens",
+      "verified_at": "2026-10-21"
+    }
+  ],
+  "limitations": [
+    "Legacy clinical content outside this update has not been source-verified by this audit.",
+    "FDA text retrieved through browser; raw requests returned 404. The current manufacturer US label independently confirms these indications, doses and study results.",
+    "CM9ER final, CARMENA update and Tang2025 were abstract-only despite retrieval attempts; absent details are labeled inaccessible, not globally unreported.",
+    "DOR among responders, time on treatment, PFS and systemic-therapy-free survival are distinct endpoints.",
+    "LITESPARK005 final DOR is congress-level evidence."
+  ],
+  "prior_review_scopes": [
+    "Review scope: October 21, 2026 verified disease definition, treatment-course and response-duration additions, and cytoreductive nephrectomy/MDT. October 19 belzutifan regulatory update is retained. Other legacy efficacy/safety readouts and figures retain their prior scope; different follow-up analyses are explicitly labeled."
+  ],
+  "revision_history": [
+    {
+      "date": "2026-10-21",
+      "reason": "Independent specialist review clarified lenvatinib starting doses and both-component cardiac-dysfunction actions.",
+      "changes": [
+        {
+          "file": "evidence.md",
+          "previous_lines": [
+            "| Lenvatinib | Control BP first; check after 1 week, every 2 weeks for the first 2 months, then at least monthly. Liver tests before therapy, every 2 weeks for 2 months, then monthly; thyroid tests at least monthly; urine protein, renal function and electrolytes periodically. Consider baseline LVEF and reassess with heart-failure symptoms. [^33] | Hold for grade 3 hypertension despite optimal therapy or proteinuria ≥2 g/24 h; resume reduced after recovery. Stop for grade 4 hypertension/nephrotic syndrome. RCC reductions 20→14→10→8 mg daily. New edema, dyspnea, severe headache, chest pain, bleeding or dehydration needs prompt assessment. Hold ≥1 week before elective surgery and ≥2 weeks after major surgery until healed. [^33] |",
+            "| Belzutifan | CBC and oxygen saturation before and periodically during treatment. [^34] | Advanced-disease Hb <8 g/dL or transfusion indication: hold until Hb ≥8; adjuvant Hb <9 g/dL: hold until Hb ≥9. Resting O2 saturation <88% or urgent intervention: hold; life-threatening/recurrent symptomatic hypoxia: stop. Dose reductions 120→80→40 mg daily. Discuss anemia/hypoxia, embryo-fetal harm, reduced hormonal-contraceptive effectiveness and interactions with UGT2B17/CYP2C19 inhibitors. [^34] |",
+            "| Belzutifan | LITESPARK-005 label treatment-arm rates (single-arm label rates for named events; no paired everolimus % in the retained label row): decreased hemoglobin 88%, grade 3–4 29%; hypoxia 15%, grade 3–4 10%[^5]. LITESPARK-005 trial: grade ≥3 any-cause AEs 61.8% vs 62.5% with everolimus; discontinuation 5.9% vs 14.7% with everolimus[^5]. | Check CBC and oxygen saturation; new fatigue, lightheadedness, palpitations, or shortness of breath should prompt contact and marked breathing difficulty needs urgent assessment[^5]. |"
+          ],
+          "replacement_lines": [
+            "| Lenvatinib | Control BP first; check after 1 week, every 2 weeks for the first 2 months, then at least monthly. Liver tests before therapy, every 2 weeks for 2 months, then monthly; thyroid tests at least monthly; urine protein, renal function and electrolytes periodically. Consider baseline LVEF and reassess with heart-failure symptoms. [^33] | Hold for grade 3 hypertension despite optimal therapy or proteinuria ≥2 g/24 h; resume reduced after recovery. Stop for grade 4 hypertension/nephrotic syndrome. RCC starting dose is 20 mg daily with pembrolizumab/belzutifan or 18 mg daily with everolimus; reductions are 14→10→8 mg daily. New edema, dyspnea, severe headache, chest pain, bleeding or dehydration needs prompt assessment. Hold ≥1 week before elective surgery and ≥2 weeks after major surgery until healed. [^33] |",
+            "| Belzutifan | CBC and oxygen saturation before and periodically during treatment. [^34] | Advanced-disease Hb <8 g/dL or transfusion indication: hold until Hb ≥8; adjuvant Hb <9 g/dL: hold until Hb ≥9. Resting O2 saturation <88% or urgent intervention: hold; life-threatening/recurrent symptomatic hypoxia: stop. Dose reductions 120→80→40 mg daily. Discuss anemia/hypoxia, embryo-fetal harm, reduced hormonal-contraceptive effectiveness and interactions with UGT2B17/CYP2C19 inhibitors. [^34]  With belzutifan/lenvatinib, grade 3 cardiac dysfunction requires holding both drugs until LVEF returns to baseline/grade 1, then reducing both or discontinuing according to severity/persistence; grade 4 requires permanently stopping both.[^34] |",
+            "| Belzutifan | LITESPARK-005 label treatment-arm rates (single-arm label rates for named events; no paired everolimus % in the retained label row): decreased hemoglobin 88%, grade 3–4 29%; hypoxia 15%, grade 3–4 10%[^5]. LITESPARK-005 trial: grade ≥3 any-cause AEs 61.8% vs 62.5% with everolimus; discontinuation 5.9% vs 14.7% with everolimus[^5]. | Check CBC and oxygen saturation; new fatigue, lightheadedness, palpitations, or shortness of breath should prompt contact and marked breathing difficulty needs urgent assessment[^5].  With belzutifan/lenvatinib, grade 3 cardiac dysfunction requires holding both drugs until LVEF returns to baseline/grade 1, then reducing both or discontinuing according to severity/persistence; grade 4 requires permanently stopping both.[^34] |"
+          ]
+        },
+        {
+          "file": "dotphrase.md",
+          "previous_lines": [],
+          "replacement_lines": [
+            "- Belzutifan/lenvatinib: new dyspnea, edema or other heart-failure symptoms requires prompt assessment. Grade 3 cardiac dysfunction requires holding both components; grade 4 requires permanent discontinuation of both. Restart/reduction follows recovery of LVEF and the label.[^34]"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-10-21",
+      "reason": "Independent journal editor consolidated repeated treatment-selection and cardiac-monitoring text without changing the retained rules.",
+      "changes": [
+        {
+          "file": "evidence.md",
+          "previous_lines": [
+            "- IMDC intermediate/poor, goal durability / CR: nivo 3 mg/kg + ipi 1 mg/kg q3wk ×4 then nivo (CheckMate 214)[^1]. Higher-grade irAE than TKI monotherapy; lower grade 3–4 TRAE than sunitinib in the primary paper[^1].",
+            "- Any IMDC, need response / TKI partner acceptable: pembro + axitinib (KEYNOTE-426)[^2], nivo + cabo 40 mg (CheckMate 9ER)[^3], or pembro + lenvatinib 20 mg (CLEAR)[^4]. Hypertension, diarrhea, hand-foot, hepatic toxicity[^2][^3][^4].",
+            "| Belzutifan | LITESPARK-005 label treatment-arm rates (single-arm label rates for named events; no paired everolimus % in the retained label row): decreased hemoglobin 88%, grade 3–4 29%; hypoxia 15%, grade 3–4 10%[^5]. LITESPARK-005 trial: grade ≥3 any-cause AEs 61.8% vs 62.5% with everolimus; discontinuation 5.9% vs 14.7% with everolimus[^5]. | Check CBC and oxygen saturation; new fatigue, lightheadedness, palpitations, or shortness of breath should prompt contact and marked breathing difficulty needs urgent assessment[^5].  With belzutifan/lenvatinib, grade 3 cardiac dysfunction requires holding both drugs until LVEF returns to baseline/grade 1, then reducing both or discontinuing according to severity/persistence; grade 4 requires permanently stopping both.[^34] |"
+          ],
+          "replacement_lines": [
+            "| Belzutifan | LITESPARK-005 label treatment-arm rates (single-arm label rates for named events; no paired everolimus % in the retained label row): decreased hemoglobin 88%, grade 3–4 29%; hypoxia 15%, grade 3–4 10%[^5]. LITESPARK-005 trial: grade ≥3 any-cause AEs 61.8% vs 62.5% with everolimus; discontinuation 5.9% vs 14.7% with everolimus[^5]. | Check CBC and oxygen saturation; new fatigue, lightheadedness, palpitations, or shortness of breath should prompt contact and marked breathing difficulty needs urgent assessment[^5].  |"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-10-26",
+      "scope": "Landmark table takeaways reorganized from existing cited outcomes and treatment-selection text. Clinical review dates retained.",
+      "presentation_mappings": [
+        {
+          "trial": "CheckMate 214 NCT02231749",
+          "takeaway": "Supports first-line IO/IO for intermediate/poor-risk ccRCC. No direct comparison with IO/TKI doublets.[^1][^6]",
+          "provenance": "Existing cited landmark row and treatment selection/sequencing. Original source access and verification scope unchanged."
+        },
+        {
+          "trial": "KEYNOTE-426 NCT02853331",
+          "takeaway": "OS/PFS benefit versus sunitinib supports an IO/TKI option. Does not rank IO/TKI doublets.[^2][^6]",
+          "provenance": "Existing cited landmark row and treatment selection/sequencing. Original source access and verification scope unchanged."
+        },
+        {
+          "trial": "CheckMate 9ER",
+          "takeaway": "OS/PFS benefit versus sunitinib supports an IO/TKI option. Balance response need against TKI and immune toxicity.[^3][^6]",
+          "provenance": "Existing cited landmark row and treatment selection/sequencing. Original source access and verification scope unchanged."
+        },
+        {
+          "trial": "CLEAR",
+          "takeaway": "OS/PFS benefit versus sunitinib with substantial toxicity. Not a head-to-head comparison with other IO/TKI doublets.[^4][^6]",
+          "provenance": "Existing cited landmark row and treatment selection/sequencing. Original source access and verification scope unchanged."
+        },
+        {
+          "trial": "COSMIC-313",
+          "takeaway": "PFS improvement without OS gain and greater toxicity does not support routinely adding cabozantinib to IO/IO.[^6][^7]",
+          "provenance": "Existing cited landmark row and treatment selection/sequencing. Original source access and verification scope unchanged."
+        },
+        {
+          "trial": "LITESPARK-005",
+          "takeaway": "Post-ICI/antiangiogenic option with PFS/response benefit, without a demonstrated OS advantage.[^5]",
+          "provenance": "Existing cited landmark row and treatment selection/sequencing. Original source access and verification scope unchanged."
+        },
+        {
+          "trial": "LITESPARK-011; N=747",
+          "takeaway": "Post-PD-(L)1 combination option. PFS improved versus cabozantinib, but final OS was not significant.[^10][^11]",
+          "provenance": "Existing cited landmark row and treatment selection/sequencing. Original source access and verification scope unchanged."
+        },
+        {
+          "trial": "CheckMate 025 NCT01668784",
+          "takeaway": "OS benefit in the historical post-VEGFR setting does not establish benefit from ICI rechallenge.[^6][^7]",
+          "provenance": "Existing cited landmark row and treatment selection/sequencing. Original source access and verification scope unchanged."
+        },
+        {
+          "trial": "TiNivo-2 NCT04987203",
+          "takeaway": "Adding nivolumab after prior ICI did not improve PFS. Routine ICI rechallenge is not supported.[^6][^7]",
+          "provenance": "Existing cited landmark row and treatment selection/sequencing. Original source access and verification scope unchanged."
+        }
+      ]
+    }
+  ],
+  "historical_claims": [
+    {
+      "id": "handbook-20261021-53",
+      "text": "| Lenvatinib | Control BP first; check after 1 week, every 2 weeks for the first 2 months, then at least monthly. Liver tests before therapy, every 2 weeks for 2 months, then monthly; thyroid tests at least monthly; urine protein, renal function and electrolytes periodically. Consider baseline LVEF and reassess with heart-failure symptoms. [^33] | Hold for grade 3 hypertension despite optimal therapy or proteinuria ≥2 g/24 h; resume reduced after recovery. Stop for grade 4 hypertension/nephrotic syndrome. RCC reductions 20→14→10→8 mg daily. New edema, dyspnea, severe headache, chest pain, bleeding or dehydration needs prompt assessment. Hold ≥1 week before elective surgery and ≥2 weeks after major surgery until healed. [^33] |",
+      "source_ids": [
+        "handbook-len-33"
+      ],
+      "citation_numbers": [
+        33
+      ],
+      "location": "Clinical section; exact supporting source sections in source records",
+      "verification": "source-verified",
+      "limitations": [],
+      "current_status": "superseded-by-independent-review",
+      "archived_at": "2026-10-21"
+    },
+    {
+      "id": "handbook-20261021-54",
+      "text": "| Belzutifan | CBC and oxygen saturation before and periodically during treatment. [^34] | Advanced-disease Hb <8 g/dL or transfusion indication: hold until Hb ≥8; adjuvant Hb <9 g/dL: hold until Hb ≥9. Resting O2 saturation <88% or urgent intervention: hold; life-threatening/recurrent symptomatic hypoxia: stop. Dose reductions 120→80→40 mg daily. Discuss anemia/hypoxia, embryo-fetal harm, reduced hormonal-contraceptive effectiveness and interactions with UGT2B17/CYP2C19 inhibitors. [^34] |",
+      "source_ids": [
+        "handbook-bel-34"
+      ],
+      "citation_numbers": [
+        34
+      ],
+      "location": "Clinical section; exact supporting source sections in source records",
+      "verification": "source-verified",
+      "limitations": [],
+      "current_status": "superseded-by-independent-review",
+      "archived_at": "2026-10-21"
+    },
+    {
+      "id": "handbook-20261021-72",
+      "text": "| Belzutifan | LITESPARK-005 label treatment-arm rates (single-arm label rates for named events; no paired everolimus % in the retained label row): decreased hemoglobin 88%, grade 3–4 29%; hypoxia 15%, grade 3–4 10%[^5]. LITESPARK-005 trial: grade ≥3 any-cause AEs 61.8% vs 62.5% with everolimus; discontinuation 5.9% vs 14.7% with everolimus[^5]. | Check CBC and oxygen saturation; new fatigue, lightheadedness, palpitations, or shortness of breath should prompt contact and marked breathing difficulty needs urgent assessment[^5]. |",
+      "source_ids": [],
+      "citation_numbers": [
+        5
+      ],
+      "location": "Clinical section; exact supporting source sections in source records",
+      "verification": "retained-source-linked",
+      "limitations": [
+        "Unchanged legacy lines retain prior verification scope."
+      ],
+      "current_status": "superseded-by-independent-review",
+      "archived_at": "2026-10-21"
+    },
+    {
+      "id": "reviewer-fix-1-0-2",
+      "text": "| Belzutifan | LITESPARK-005 label treatment-arm rates (single-arm label rates for named events; no paired everolimus % in the retained label row): decreased hemoglobin 88%, grade 3–4 29%; hypoxia 15%, grade 3–4 10%[^5]. LITESPARK-005 trial: grade ≥3 any-cause AEs 61.8% vs 62.5% with everolimus; discontinuation 5.9% vs 14.7% with everolimus[^5]. | Check CBC and oxygen saturation; new fatigue, lightheadedness, palpitations, or shortness of breath should prompt contact and marked breathing difficulty needs urgent assessment[^5].  With belzutifan/lenvatinib, grade 3 cardiac dysfunction requires holding both drugs until LVEF returns to baseline/grade 1, then reducing both or discontinuing according to severity/persistence; grade 4 requires permanently stopping both.[^34] |",
+      "source_ids": [
+        "handbook-bel-34"
+      ],
+      "location": "WELIREG September2026 Table2 anemia/hypoxia; Table3 cardiac dysfunction with lenvatinib, printed pp5–6; §§5.1–5.3.",
+      "chapter_location": "evidence.md",
+      "verification": "reviewed-source-supported",
+      "limitations": [
+        "Independent review revision; source-specific access boundaries retained."
+      ],
+      "current_status": "superseded-by-independent-review",
+      "archived_at": "2026-10-21"
+    }
+  ],
+  "conference_update_scope": {
+    "date": "2026-10-27",
+    "preference_revision": "2026-10-27.2",
+    "scope": "ESMO 2026 additions only. Legacy claims not recertified.",
+    "review_status": "independent reviews pending"
+  }
+}

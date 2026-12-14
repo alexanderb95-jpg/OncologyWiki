@@ -1,0 +1,47 @@
+{
+  "reviews": [
+    {
+      "role": "disease-specialist",
+      "reviewer_id": "/root/takeaway_specialist",
+      "status": "approved",
+      "content_hash": "008ef52d1c752a2a74be3a1a2e3c322bc5d34f649159bb0ced4d0cd54084a955",
+      "reviewed_at": "2026-10-26T15:11:59.463937+00:00",
+      "preferences_revision": "2026-10-26.3",
+      "preferences_sha256": "a19bf8d926bb6f141246c312095afce5af48350d4053b54e5f5005fcddb214e9",
+      "scope": "Presentation-only landmark evidence header relabeling and changelog. Compared final evidence, paired phrase and ledger against pre-edit baseline. Retained clinical content is not newly recertified; NCCN bibliography completeness is not certified.",
+      "checks": [
+        "EP-001, EP-004, EP-005, EP-006, EP-009, EP-012 and EP-013 read and applied within scope",
+        "No numerical outcome, comparator, duration, applicability qualification or source citation changed",
+        "Paired phrase and clinical ledger unchanged",
+        "Clinical review dates retained; source-access limits retained"
+      ],
+      "findings": []
+    },
+    {
+      "role": "journal-editor",
+      "reviewer_id": "/root/takeaway_editor",
+      "status": "approved",
+      "content_hash": "008ef52d1c752a2a74be3a1a2e3c322bc5d34f649159bb0ced4d0cd54084a955",
+      "reviewed_at": "2026-10-26T15:15:38.655411+00:00",
+      "scope": "Scoped editorial review of landmark/key evidence table headings and cited takeaway reorganization against /tmp/handbook-takeaway-baseline. Checked current table text, retained outcome/duration/comparator cells, paired phrase preservation and presentation provenance mappings where added. Does not recertify legacy claims or NCCN bibliography completeness.",
+      "checks": [
+        "EP-001 concise specialist utility",
+        "EP-002 restrained emphasis",
+        "EP-004 source-adjacent citation preservation",
+        "EP-005 comparator and applicability limits retained",
+        "EP-006 planned duration and DOR unchanged",
+        "EP-009 interpretation does not imply equivalence or causality",
+        "EP-012 explicit takeaway/interpretation table content",
+        "EP-013 no claim of completed NCCN audit",
+        "Inspected changed row structure and interpretation in context; no new malformed landmark row found"
+      ],
+      "findings": [],
+      "preferences_revision": "2026-10-26.3",
+      "preferences_sha256": "a19bf8d926bb6f141246c312095afce5af48350d4053b54e5f5005fcddb214e9"
+    }
+  ],
+  "author_ids": [
+    "/root",
+    "/root/takeaways_nonprostate"
+  ]
+}

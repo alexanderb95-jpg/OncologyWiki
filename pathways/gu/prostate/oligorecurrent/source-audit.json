@@ -1,0 +1,1601 @@
+{
+  "sources": [
+    {
+      "id": "local-1",
+      "citation_number": 1,
+      "title": "EAU Prostate Cancer Guidelines 2026: treatment",
+      "url": "https://uroweb.org/guidelines/prostate-cancer/chapter/treatment",
+      "access": "guideline-full-text",
+      "retrieved_at": "2026-10-19",
+      "location": "Treatment §§6.4.5 nodal recurrence, 6.6.7 MDT, 6.7.12 cord compression",
+      "local_cache": "/Users/Alex/Documents/ChatGPT/Clinical/work/prostate-expansion-20261019/eau-treatment.txt",
+      "local_cache_sha256": "3f00c0c041cc9d7a64e3e36d91e3c058011392ac97f68371036100a516cac2bc"
+    },
+    {
+      "id": "local-2",
+      "citation_number": 2,
+      "title": "Surveillance or Metastasis-Directed Therapy for Oligometastatic Prostate Cancer Recurrence: A Prospective, Randomized, Multicenter Phase II Trial.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/29240541/",
+      "pmid": "29240541",
+      "doi": "10.1200/JCO.2017.75.4853",
+      "access": "abstract-only",
+      "retrieved_at": "2026-10-19",
+      "location": "Abstract Patients/Methods and Results: surveillance schedule, ADT triggers, 80% CI",
+      "support_notes": "",
+      "local_cache": "/Users/Alex/Documents/ChatGPT/Clinical/work/prostate-expansion-20261019/additional-abstracts.xml",
+      "full_text_attempted": "PubMed record checked; no PMCID supplied",
+      "local_cache_sha256": "1c34bbe30f4c55879ff36f25bf14ce7e6b059e37117d6cdb654cad70e99918e8"
+    },
+    {
+      "id": "local-3",
+      "citation_number": 3,
+      "title": "Outcomes of Observation vs Stereotactic Ablative Radiation for Oligometastatic Prostate Cancer: The ORIOLE Phase 2 Randomized Clinical Trial.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/32215577/",
+      "pmid": "32215577",
+      "doi": "10.1001/jamaoncol.2020.0147",
+      "access": "full-text",
+      "retrieved_at": "2026-10-19",
+      "location": "Methods/Results: primary six-month progression, PFS, toxicity",
+      "support_notes": "",
+      "local_cache": "/Users/Alex/Documents/ChatGPT/Clinical/work/prostate-expansion-20261019/selected-abstracts.xml",
+      "pmcid": "PMC7225913",
+      "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7225913/",
+      "full_text_attempted": true,
+      "local_full_text": "/Users/Alex/Documents/ChatGPT/Clinical/work/prostate-expansion-20261019/PMC7225913.txt",
+      "local_cache_sha256": "437de297af175a6c044c310ed51750a25a2335e9e7c7694ae440abd5f80be639",
+      "local_full_text_sha256": "c6143805b9e973aa6057a6ab983459a5f0d2ab6546696ba7c902f48f9dee61b2"
+    },
+    {
+      "id": "local-4",
+      "citation_number": 4,
+      "title": "ADT with SBRT versus SBRT alone for hormone-sensitive oligorecurrent prostate cancer (RADIOSA): a randomised, open-label, phase 2 clinical trial.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40049196/",
+      "pmid": "40049196",
+      "doi": "10.1016/S1470-2045(24)00730-7",
+      "access": "abstract-only",
+      "retrieved_at": "2026-10-19",
+      "location": "Abstract Methods/Findings: 105 randomized; 102 analyzed; six-month ADT; cPFS and toxicity",
+      "support_notes": "Abstract lists incorrect NCT02680587; protocol PMID 31500605 gives NCT03940235.",
+      "local_cache": "/Users/Alex/Documents/ChatGPT/Clinical/work/prostate-expansion-20261019/selected-abstracts.xml",
+      "full_text_attempted": "PubMed record checked; no PMCID supplied",
+      "local_cache_sha256": "437de297af175a6c044c310ed51750a25a2335e9e7c7694ae440abd5f80be639"
+    },
+    {
+      "id": "local-5",
+      "citation_number": 5,
+      "title": "Salvage metastasis-directed therapy versus elective nodal radiotherapy for oligorecurrent nodal prostate cancer metastases (PEACE V-STORM): a phase 2, open-label, randomised controlled trial.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40339593/",
+      "pmid": "40339593",
+      "doi": "10.1016/S1470-2045(25)00197-4",
+      "access": "abstract-only",
+      "retrieved_at": "2026-10-19",
+      "location": "Abstract Methods/Findings: 196 randomized; 190 evaluable; PET MFS; 80% CI; toxicity",
+      "support_notes": "",
+      "local_cache": "/Users/Alex/Documents/ChatGPT/Clinical/work/prostate-expansion-20261019/additional-abstracts.xml",
+      "full_text_attempted": "PubMed record checked; no PMCID supplied",
+      "local_cache_sha256": "1c34bbe30f4c55879ff36f25bf14ce7e6b059e37117d6cdb654cad70e99918e8"
+    },
+    {
+      "id": "local-6",
+      "citation_number": 6,
+      "title": "Long-Term Outcomes and Genetic Predictors of Response to Metastasis-Directed Therapy Versus Observation in Oligometastatic Prostate Cancer: Analysis of STOMP and ORIOLE Trials.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/36001857/",
+      "pmid": "36001857",
+      "doi": "10.1200/JCO.22.00644",
+      "access": "full-text",
+      "retrieved_at": "2026-10-19",
+      "location": "Results exploratory mutation analysis and interaction P=0.12",
+      "support_notes": "",
+      "local_cache": "/Users/Alex/Documents/ChatGPT/Clinical/work/prostate-expansion-20261019/selected-abstracts.xml",
+      "pmcid": "PMC10166371",
+      "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10166371/",
+      "full_text_attempted": true,
+      "local_full_text": "/Users/Alex/Documents/ChatGPT/Clinical/work/prostate-expansion-20261019/PMC10166371.txt",
+      "local_cache_sha256": "437de297af175a6c044c310ed51750a25a2335e9e7c7694ae440abd5f80be639",
+      "local_full_text_sha256": "8ccaef44788c54f936bbd2773f07d13661ca311364fb5319a208c9b705422036"
+    },
+    {
+      "id": "local-7",
+      "citation_number": 7,
+      "title": "Continuous Androgen Deprivation Therapy with or Without Metastasis-directed Therapy for Oligometastatic Prostate Cancer: The Multicenter Phase 2 Randomized EXTEND Trial.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40750497/",
+      "pmid": "40750497",
+      "doi": "10.1016/j.eururo.2025.07.006",
+      "access": "abstract-only",
+      "retrieved_at": "2026-10-19",
+      "location": "Abstract Results continuous ADT basket and study design",
+      "support_notes": "PMC12921538 BioC attempted twice; service did not return parseable full text.",
+      "local_cache": "/Users/Alex/Documents/ChatGPT/Clinical/work/prostate-expansion-20261019/selected-abstracts.xml",
+      "pmcid": "PMC12921538",
+      "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12921538/",
+      "full_text_attempted": true,
+      "local_cache_sha256": "437de297af175a6c044c310ed51750a25a2335e9e7c7694ae440abd5f80be639"
+    },
+    {
+      "id": "local-8",
+      "citation_number": 8,
+      "title": "NCT05053152 registry",
+      "url": "https://clinicaltrials.gov/study/NCT05053152",
+      "access": "registry-full-text",
+      "retrieved_at": "2026-10-19",
+      "location": "protocolSection: identificationModule, statusModule, armsInterventionsModule, eligibilityModule",
+      "support_notes": "NRG-GU011 active not recruiting; SABR + 180 days relugolix versus placebo; estimated primary completion 2029",
+      "local_cache": "/Users/Alex/Documents/ChatGPT/Clinical/work/prostate-expansion-20261019/oligo-trials.json",
+      "local_cache_sha256": "4f518e25f5f304eb78a9fc0b7d6942e51b6f316cd3ec0ac4b5f53a83107d8eab"
+    },
+    {
+      "id": "local-9",
+      "citation_number": 9,
+      "title": "Radioablation +/- hormonotherapy for prostate cancer oligorecurrences (Radiosa trial): potential of imaging and biology (AIRC IG-22159).",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/31500605/",
+      "pmid": "31500605",
+      "doi": "10.1186/s12885-019-6117-z",
+      "access": "full-text",
+      "retrieved_at": "2026-10-19",
+      "location": "Methods phase 2 follow-up: PSA/testosterone every 3 months; exam at 3 and 6 months, then every 6 months; registration",
+      "support_notes": "",
+      "local_cache": "/Users/Alex/Documents/ChatGPT/Clinical/work/prostate-expansion-20261019/additional-abstracts.xml",
+      "pmcid": "PMC6734417",
+      "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6734417/",
+      "full_text_attempted": true,
+      "local_full_text": "/Users/Alex/Documents/ChatGPT/Clinical/work/prostate-expansion-20261019/PMC6734417.txt",
+      "local_cache_sha256": "1c34bbe30f4c55879ff36f25bf14ce7e6b059e37117d6cdb654cad70e99918e8",
+      "local_full_text_sha256": "56dbe3be88d52a289e7b4519f89fa3d5f33cf5cd2b97515be6049621df3f9777"
+    },
+    {
+      "id": "local-10",
+      "citation_number": 10,
+      "title": "EAU Prostate Cancer Guidelines 2026: follow-up",
+      "url": "https://uroweb.org/guidelines/prostate-cancer/chapter/followup",
+      "access": "guideline-full-text",
+      "retrieved_at": "2026-10-19",
+      "location": "Follow-up §7.4 hormonal monitoring",
+      "local_cache": "/Users/Alex/Documents/ChatGPT/Clinical/work/prostate-expansion-20261019/eau-followup.txt",
+      "local_cache_sha256": "211e99c2373139f8797d3159ea8f115958b4810929f1df40fb98e9d8289ac843"
+    },
+    {
+      "id": "artera-mhspc",
+      "title": "External validation of a digital pathology-based multimodal artificial intelligence-derived prognostic model in patients with advanced prostate cancer starting long-term androgen deprivation therapy: a post-hoc ancillary biomarker study of four phase 3 randomised controlled trials of the STAMPEDE platform protocol.",
+      "pmid": "40467357",
+      "doi": "10.1016/j.landig.2025.100885",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40467357/",
+      "source_year": 2025,
+      "access": "abstract-only; publisher full text unavailable",
+      "location": "Abstract Methods/Findings: mixed M0/M1 STAMPEDE prognostic validation",
+      "retrieved_at": "2026-10-19",
+      "citation_number": 11
+    },
+    {
+      "id": "decipher-stampede",
+      "title": "Tumor transcriptome-wide expression classifiers predict treatment sensitivity in advanced prostate cancers.",
+      "pmid": "40865526",
+      "doi": "10.1016/j.cell.2025.07.042",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40865526/",
+      "source_year": 2025,
+      "access": "abstract-only; publisher full text unavailable",
+      "location": "Abstract: prespecified Decipher/docetaxel interaction in metastatic STAMPEDE samples",
+      "retrieved_at": "2026-10-19",
+      "citation_number": 12
+    },
+    {
+      "id": "asco-genomics",
+      "title": "Germline and Somatic Genomic Testing for Metastatic Prostate Cancer: ASCO Guideline.",
+      "pmid": "39787437",
+      "doi": "10.1200/jco-24-02608",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/39787437/",
+      "source_year": 2025,
+      "access": "guideline-abstract; publisher full text unavailable",
+      "location": "Abstract Recommendations: both germline and somatic panels; repeat testing and prognostic-only boundary",
+      "retrieved_at": "2026-10-19",
+      "citation_number": 13
+    },
+    {
+      "id": "durations-eau-definitions",
+      "title": "EAU Prostate Cancer Guidelines 2026",
+      "url": "https://d56bochluxqnz.cloudfront.net/documents/full-guideline/EAU-EANM-ESTRO-ESUR-ISUP-SIOG-Guidelines-on-Prostate-Cancer-2026_2026-03-12-221052_zxex.pdf",
+      "location": "Table 4.3 p21; §§6.3.6.a p98, 6.4.2 p101, 6.6 pp120–129, 6.7.1/6.7.4 pp130–131, 6.7.9 p140 (printed pages)",
+      "access": "official full guideline PDF; chapter webpage unavailable",
+      "retrieved_at": "2026-10-21",
+      "citation_number": 14
+    },
+    {
+      "id": "durations-pmid-32215577",
+      "title": "Phillips R et al. ORIOLE. JAMA Oncology 2020. [PMID 32215577](https://pubmed.ncbi.nlm.nih.gov/32215577/); [full text PMC7225913](https://pmc.ncbi.nlm.nih.gov/articles/PMC7225913/); [DOI 10.1001/jamaoncol.2020.0147](https://doi.org/10.1001/jamaoncol.2020.0147). Methods and Results; accessed 2026-10-19.",
+      "pmid": "32215577",
+      "doi": "10.1001/jamaoncol.2020.0147",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7225913/",
+      "citation_number": 3,
+      "access": "primary full text (PMC/BioC/efetch/Europe PMC)",
+      "location": "Methods/Procedures or abstract Methods for treatment schedule; Results/main-text response endpoints for DOR availability. Only newly added duration claims checked.",
+      "retrieved_at": "2026-10-21"
+    },
+    {
+      "id": "durations-pmid-40049196",
+      "title": "Marvaso G et al. RADIOSA. Lancet Oncology 2025. [PMID 40049196](https://pubmed.ncbi.nlm.nih.gov/40049196/); [DOI 10.1016/S1470-2045(24)00730-7](https://doi.org/10.1016/S1470-2045(24)00730-7). Abstract Methods/Findings; abstract-only access 2026-10-19. Abstract's trial identifier conflicts with the protocol; correct RADIOSA identifier is NCT03940235.[^9]",
+      "pmid": "40049196",
+      "doi": null,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40049196/",
+      "citation_number": 4,
+      "access": "primary abstract only; no usable PMC manuscript retrieved",
+      "location": "Methods/Procedures or abstract Methods for treatment schedule; Results/main-text response endpoints for DOR availability. Only newly added duration claims checked.",
+      "retrieved_at": "2026-10-21"
+    },
+    {
+      "id": "durations-pmid-40339593",
+      "title": "Ost P et al. PEACE V-STORM. Lancet Oncology 2025. [PMID 40339593](https://pubmed.ncbi.nlm.nih.gov/40339593/); [DOI 10.1016/S1470-2045(25)00197-4](https://doi.org/10.1016/S1470-2045(25)00197-4). Abstract Methods/Findings, including 80% CI; abstract-only access 2026-10-19.",
+      "pmid": "40339593",
+      "doi": null,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40339593/",
+      "citation_number": 5,
+      "access": "primary abstract only; no usable PMC manuscript retrieved",
+      "location": "Methods/Procedures or abstract Methods for treatment schedule; Results/main-text response endpoints for DOR availability. Only newly added duration claims checked.",
+      "retrieved_at": "2026-10-21"
+    },
+    {
+      "id": "durations-pmid-36001857",
+      "title": "Deek MP et al. Pooled STOMP/ORIOLE long-term outcomes. JCO 2022. [PMID 36001857](https://pubmed.ncbi.nlm.nih.gov/36001857/); [full text PMC10166371](https://pmc.ncbi.nlm.nih.gov/articles/PMC10166371/). Results, mutation analysis; full text retrieved 2026-10-19.",
+      "pmid": "36001857",
+      "doi": "10.1200/JCO.22.00644",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10166371/",
+      "citation_number": 6,
+      "access": "primary full text (PMC/BioC/efetch/Europe PMC)",
+      "location": "Methods/Procedures or abstract Methods for treatment schedule; Results/main-text response endpoints for DOR availability. Only newly added duration claims checked.",
+      "retrieved_at": "2026-10-21"
+    },
+    {
+      "id": "durations-pmid-31500605",
+      "title": "Marvaso G et al. RADIOSA protocol. BMC Cancer 2019. [PMID 31500605](https://pubmed.ncbi.nlm.nih.gov/31500605/); [full text PMC6734417](https://pmc.ncbi.nlm.nih.gov/articles/PMC6734417/); [DOI 10.1186/s12885-019-6117-z](https://doi.org/10.1186/s12885-019-6117-z). Eligibility, follow-up, trial registration; accessed 2026-10-19.",
+      "pmid": "31500605",
+      "doi": "10.1186/s12885-019-6117-z",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6734417/",
+      "citation_number": 9,
+      "access": "primary full text (PMC/BioC/efetch/Europe PMC)",
+      "location": "Methods/Procedures or abstract Methods for treatment schedule; Results/main-text response endpoints for DOR availability. Only newly added duration claims checked.",
+      "retrieved_at": "2026-10-21"
+    },
+    {
+      "id": "handbook-eau-clinical",
+      "title": "EAU Prostate Cancer Guidelines 2026",
+      "url": "https://d56bochluxqnz.cloudfront.net/documents/full-guideline/EAU-EANM-ESTRO-ESUR-ISUP-SIOG-Guidelines-on-Prostate-Cancer-2026_2026-03-12-221052_zxex.pdf",
+      "location": "Table 4.3; §§5.3.3–5.3.4, 5.8.5, 6.3, 6.4.2–6.4.7, 6.6, 6.7.1–6.7.9, 7.4.3–7.4.5; exact setting-specific passages read from full PDF",
+      "access": "primary full text",
+      "retrieved_at": "2026-10-21",
+      "citation_number": 15
+    },
+    {
+      "id": "handbook-orgovyx",
+      "title": "ORGOVYX US prescribing information",
+      "url": "https://www.orgovyx.com/content/pdfs/orgovyx-prescribing-information.pdf",
+      "location": "§§1–2, 5, 7, 12.3; oral ADT dosing, interruption, interactions and QT monitoring",
+      "access": "US regulatory prescribing information, full text",
+      "retrieved_at": "2026-10-21",
+      "citation_number": 16
+    },
+    {
+      "id": "handbook-lupron",
+      "title": "LUPRON DEPOT US prescribing information",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=cbc8f94e-7330-4465-05ad-16d64493a5dd",
+      "location": "§§1, 2.2, 5.1–5.4; advanced prostate indication, 22.5-mg IM 12-week formulation, flare and metabolic/QT precautions",
+      "citation_number": 17,
+      "access": "US regulatory prescribing information, full text",
+      "retrieved_at": "2026-10-21"
+    },
+    {
+      "id": "handbook-firmagon",
+      "title": "FIRMAGON US prescribing information",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=ab11dd8a-0fd9-4013-89ab-e114557c7e4b",
+      "location": "§§1–2, 5, 8.6–8.7; 240-mg loading/80-mg maintenance SC, QT and renal/hepatic cautions",
+      "citation_number": 18,
+      "access": "US regulatory prescribing information, full text",
+      "retrieved_at": "2026-10-21"
+    }
+  ],
+  "queries": [
+    {
+      "query": "(RADIOSA OR PEACE V STORM OR ORIOLE OR STOMP) prostate randomized",
+      "source": "PubMed via Life Science Research / Life Sciences Databases ncbi-entrez skill",
+      "date": "2026-10-19",
+      "status": "success"
+    },
+    {
+      "query": "Surveillance metastasis directed oligometastatic prostate prospective randomized Ost 2018",
+      "source": "PubMed via Life Science Research / Life Sciences Databases ncbi-entrez skill",
+      "date": "2026-10-19",
+      "status": "success"
+    },
+    {
+      "query": "PEACE V STORM elective nodal randomised Ost",
+      "source": "PubMed via Life Science Research / Life Sciences Databases ncbi-entrez skill",
+      "date": "2026-10-19",
+      "status": "no results; punctuation-sensitive query"
+    },
+    {
+      "query": "site:pubmed.ncbi.nlm.nih.gov \"PEACE V\" \"STORM\" 2025 Ost",
+      "source": "Web search restricted to primary PubMed record",
+      "date": "2026-10-19",
+      "status": "success"
+    },
+    {
+      "query": "site:pubmed.ncbi.nlm.nih.gov \"RADIOSA\" \"NCT03940235\"",
+      "source": "Primary PubMed protocol retrieval",
+      "date": "2026-10-19",
+      "status": "success"
+    },
+    {
+      "query": "NRG-GU011",
+      "source": "ClinicalTrials.gov Life Science Research skill",
+      "date": "2026-10-19",
+      "status": "success"
+    }
+  ],
+  "readouts": [
+    {
+      "id": "stomp",
+      "trial": "STOMP",
+      "population": "Asymptomatic recurrence ≤3 choline-PET lesions",
+      "design": "Randomized phase II",
+      "n": 62,
+      "intervention": "MDT surgery/SBRT",
+      "comparator": "Surveillance",
+      "analysis": "Median follow-up 3 years",
+      "endpoint": "ADT-free survival",
+      "result": "Median 21 vs 13 months; HR 0.60 (80% CI 0.40–0.90), P=0.11.",
+      "source_ids": [
+        "local-2"
+      ],
+      "location": "Abstract Results"
+    },
+    {
+      "id": "oriole",
+      "trial": "ORIOLE",
+      "population": "1–3 conventional-imaging lesions; hormone sensitive",
+      "design": "Randomized phase II 2:1",
+      "n": 54,
+      "intervention": "SABR n=36",
+      "comparator": "Observation n=18",
+      "analysis": "Primary six-month analysis",
+      "endpoint": "Composite progression at 6 months",
+      "result": "Progression 19% vs 61%; PFS HR 0.30 (95% CI 0.11–0.81), median NR vs 5.8 months.",
+      "source_ids": [
+        "local-3"
+      ],
+      "location": "Results"
+    },
+    {
+      "id": "radiosa",
+      "trial": "RADIOSA",
+      "population": "≤3 metachronous nodal/bone lesions; next-generation imaging",
+      "design": "Randomized phase II",
+      "n": 105,
+      "intervention": "SBRT + 6 months ADT",
+      "comparator": "SBRT alone",
+      "analysis": "102 assessed; median follow-up 31 months",
+      "endpoint": "Clinical PFS",
+      "result": "Median 32.2 vs 15.1 months; HR 0.43 (95% CI 0.26–0.72), P=0.0010.",
+      "source_ids": [
+        "local-4"
+      ],
+      "location": "Abstract Findings"
+    },
+    {
+      "id": "peacev",
+      "trial": "PEACE V-STORM",
+      "population": "≤5 PET-positive pelvic nodes after local treatment",
+      "design": "Randomized phase II",
+      "n": 196,
+      "intervention": "Elective nodal RT + involved-site treatment + 6 months ADT",
+      "comparator": "Focal MDT + 6 months ADT",
+      "analysis": "190 evaluable; median follow-up 50 months",
+      "endpoint": "PET-defined MFS/death",
+      "result": "4-year MFS 76% vs 63%; HR 0.62 (80% CI 0.44–0.86), P=0.063.",
+      "source_ids": [
+        "local-5"
+      ],
+      "location": "Abstract Findings"
+    },
+    {
+      "id": "extend-continuous",
+      "trial": "EXTEND continuous ADT basket",
+      "population": "Oligometastatic PCa, broader than strictly metachronous",
+      "design": "Independently randomized phase II basket",
+      "n": 87,
+      "intervention": "MDT + continuous ADT",
+      "comparator": "Continuous ADT",
+      "analysis": "2025 primary analysis of the continuous ADT basket",
+      "endpoint": "PFS",
+      "result": "Median 47 vs 22 months; HR 0.50, one-sided P=0.036; CI not in abstract.",
+      "source_ids": [
+        "local-7"
+      ],
+      "location": "Abstract Results"
+    }
+  ],
+  "regimens": [
+    {
+      "id": "radiosa-sbrt-adt",
+      "name": "SBRT + finite ADT (RADIOSA)",
+      "population": "Metachronous hormone-sensitive recurrence ≤3 lesions",
+      "dose": "Trial SBRT 30 Gy/3 fractions or anatomically equivalent schedule; LHRH analog",
+      "schedule": "SBRT every other day; ADT within 1 week before SBRT",
+      "duration": "6 months ADT",
+      "monitoring": "PSA/testosterone every 3 months; examination at 3 and 6 months then every 6 months per protocol",
+      "holds": "Individual RT constraints/clinical toxicity; no universal drug-hold threshold verified",
+      "source_ids": [
+        "local-4",
+        "local-9"
+      ],
+      "location": "RADIOSA abstract Methods; protocol phase 2 follow-up"
+    },
+    {
+      "id": "handbook-regimen-4",
+      "name": "Relugolix (oral ADT example)",
+      "population": "FDA advanced-prostate indication; use as the castration backbone when ADT is indicated in this chapter. It does not independently establish a finite RT-associated duration.[^16]",
+      "dose": "360 mg PO day 1, then 120 mg PO daily, with or without food. If interrupted >7 days, repeat loading dose. Avoid oral P-gp inhibitors; if unavoidable, give relugolix first and separate ≥6 hours. Avoid combined P-gp/strong CYP3A inducers; if unavoidable, increase relugolix to 240 mg/day while coadministered.[^16]",
+      "duration": "Duration follows the disease-setting plan below. Check adherence before interpreting testosterone escape; ESRD/dialysis and severe hepatic impairment lack established pharmacokinetic data.[^15][^16]",
+      "monitoring": "See chapter Counseling, toxicity, and monitoring",
+      "source_ids": [
+        "handbook-orgovyx",
+        "handbook-eau-clinical"
+      ],
+      "location": "Exact label/trial/guideline sections in linked source records"
+    },
+    {
+      "id": "handbook-regimen-5",
+      "name": "Leuprolide depot — injectable ADT",
+      "population": "FDA advanced-prostate indication; select the formulation and disease-specific ADT course.[^17][^15]",
+      "dose": "LUPRON DEPOT 22.5 mg IM every 12 weeks (one specified formulation); other depot strengths have different intervals and are not interchangeable by splitting doses.[^17]",
+      "duration": "Finite duration with local RT when selected; continuous castration in metastatic/CRPC care. Initial agonist flare can worsen pain, urinary obstruction or spinal disease; consider an antagonist when rapid suppression is needed and monitor closely.[^17][^15]",
+      "monitoring": "See chapter Counseling, toxicity, and monitoring",
+      "source_ids": [
+        "handbook-lupron",
+        "handbook-eau-clinical"
+      ],
+      "location": "Exact label/trial/guideline sections in linked source records"
+    },
+    {
+      "id": "handbook-regimen-6",
+      "name": "Degarelix — injectable ADT",
+      "population": "FDA advanced-prostate indication; GnRH antagonist option when ADT is indicated.[^18]",
+      "dose": "240 mg SC as two 120-mg abdominal injections initially, then 80 mg SC every 28 days, beginning day 28.[^18]",
+      "duration": "Follow the selected disease-state duration. Injection-site reactions and QT risk need counseling; caution if CrCl <50 mL/min. In hepatic impairment, monitor testosterone monthly until castration, then consider every other month.[^18]",
+      "monitoring": "See chapter Counseling, toxicity, and monitoring",
+      "source_ids": [
+        "handbook-firmagon"
+      ],
+      "location": "Exact label/trial/guideline sections in linked source records"
+    }
+  ],
+  "limitations": [
+    "STOMP, RADIOSA, PEACE V and EXTEND 2025 outcome claims abstract-access only; confidence levels retained.",
+    "RADIOSA outcome abstract trial ID conflicts with verified protocol registration; used NCT03940235.",
+    "PFS/ADT-free results do not prove OS benefit or equivalence to modern systemic intensification.",
+    "No fabricated curves; only reported landmarks plotted.",
+    "NCCN text not retrieved."
+  ],
+  "schema_version": 1,
+  "setting_id": "gu/prostate/oligorecurrent",
+  "searched_at": "2026-10-21",
+  "review_scope": "2026-10-21 practical clinical chapter additions; independent review pending. Preserve earlier scoped claims and access limitations.",
+  "claims": [
+    {
+      "id": "evidence-line-13",
+      "text": "| Disease state | Metachronous, hormone-sensitive recurrence after definitive local treatment. Separate this from de novo metastatic disease and from oligoprogression while castration resistant.[^1][^2][^3] |",
+      "source_ids": [
+        "local-1",
+        "local-2",
+        "local-3"
+      ],
+      "location": "local-1: Treatment §§6.4.5 nodal recurrence, 6.6.7 MDT, 6.7.12 cord compression; local-2: Abstract Patients/Methods and Results: surveillance schedule, ADT triggers, 80% CI; local-3: Methods/Results: primary six-month progression, PFS, toxicity",
+      "verification": "verified",
+      "limitations": [
+        "At least one supporting primary outcome source was abstract-only; no unreported details inferred."
+      ],
+      "chapter_location": "evidence.md:13",
+      "section": "Who this applies to"
+    },
+    {
+      "id": "evidence-line-14",
+      "text": "| Number and sites | Record every lesion and imaging method. STOMP/ORIOLE studied ≤3 lesions; RADIOSA allowed ≤3 nodal/bone lesions on next-generation imaging; PEACE V-STORM studied ≤5 pelvic nodes. These are different populations.[^2][^3][^4][^5] |",
+      "source_ids": [
+        "local-2",
+        "local-3",
+        "local-4",
+        "local-5"
+      ],
+      "location": "local-2: Abstract Patients/Methods and Results: surveillance schedule, ADT triggers, 80% CI; local-3: Methods/Results: primary six-month progression, PFS, toxicity; local-4: Abstract Methods/Findings: 105 randomized; 102 analyzed; six-month ADT; cPFS and toxicity; local-5: Abstract Methods/Findings: 196 randomized; 190 evaluable; PET MFS; 80% CI; toxicity",
+      "verification": "verified",
+      "limitations": [
+        "At least one supporting primary outcome source was abstract-only; no unreported details inferred."
+      ],
+      "chapter_location": "evidence.md:14",
+      "section": "Who this applies to"
+    },
+    {
+      "id": "evidence-line-15",
+      "text": "| Regional pelvic nodes versus M1 | Pelvic-only nodal recurrence has a regional-treatment question; extrapelvic nodes or bone disease require a metastatic-systemic-treatment discussion. Record conventional and PSMA-PET stage separately.[^1][^5] |",
+      "source_ids": [
+        "local-1",
+        "local-5"
+      ],
+      "location": "local-1: Treatment §§6.4.5 nodal recurrence, 6.6.7 MDT, 6.7.12 cord compression; local-5: Abstract Methods/Findings: 196 randomized; 190 evaluable; PET MFS; 80% CI; toxicity",
+      "verification": "verified",
+      "limitations": [
+        "At least one supporting primary outcome source was abstract-only; no unreported details inferred."
+      ],
+      "chapter_location": "evidence.md:15",
+      "section": "Who this applies to"
+    },
+    {
+      "id": "evidence-line-16",
+      "text": "| Prior exposure | Review prior prostate-bed/pelvic RT, ADT/ARPI, testosterone recovery, PSADT, symptoms and whether all visible lesions can safely be treated.[^1][^2][^3][^4][^5] |",
+      "source_ids": [
+        "local-1",
+        "local-2",
+        "local-3",
+        "local-4",
+        "local-5"
+      ],
+      "location": "local-1: Treatment §§6.4.5 nodal recurrence, 6.6.7 MDT, 6.7.12 cord compression; local-2: Abstract Patients/Methods and Results: surveillance schedule, ADT triggers, 80% CI; local-3: Methods/Results: primary six-month progression, PFS, toxicity; local-4: Abstract Methods/Findings: 105 randomized; 102 analyzed; six-month ADT; cPFS and toxicity; local-5: Abstract Methods/Findings: 196 randomized; 190 evaluable; PET MFS; 80% CI; toxicity",
+      "verification": "verified",
+      "limitations": [
+        "At least one supporting primary outcome source was abstract-only; no unreported details inferred."
+      ],
+      "chapter_location": "evidence.md:16",
+      "section": "Who this applies to"
+    },
+    {
+      "id": "evidence-line-22",
+      "text": "| PET-detected pelvic nodal oligorecurrence, appropriate for pelvic RT | Discuss elective nodal RT with treatment of involved nodes + 6 months ADT versus focal MDT + 6 months ADT.[^5] | PEACE V-STORM favors elective nodal treatment for MFS in a phase II study. Account for prior fields and organs at risk; it is not an OS-positive phase III comparison.[^5] |",
+      "source_ids": [
+        "local-5"
+      ],
+      "location": "local-5: Abstract Methods/Findings: 196 randomized; 190 evaluable; PET MFS; 80% CI; toxicity",
+      "verification": "verified",
+      "limitations": [
+        "At least one supporting primary outcome source was abstract-only; no unreported details inferred.",
+        "Evidence boundary or clinical interpretation is stated in the claim."
+      ],
+      "chapter_location": "evidence.md:22",
+      "section": "Standard options"
+    },
+    {
+      "id": "evidence-line-23",
+      "text": "| ≤3 metachronous nodal/bone lesions, hormone sensitive | Discuss SBRT to all visible disease + 6 months ADT.[^4] | RADIOSA improved clinical PFS versus SBRT alone. SBRT alone can be considered after explaining the shorter disease-control interval and absence of demonstrated OS equivalence.[^4] |",
+      "source_ids": [
+        "local-4"
+      ],
+      "location": "local-4: Abstract Methods/Findings: 105 randomized; 102 analyzed; six-month ADT; cPFS and toxicity",
+      "verification": "verified",
+      "limitations": [
+        "At least one supporting primary outcome source was abstract-only; no unreported details inferred."
+      ],
+      "chapter_location": "evidence.md:23",
+      "section": "Standard options"
+    },
+    {
+      "id": "evidence-line-24",
+      "text": "| Asymptomatic, selected patient prioritizing ADT deferral | MDT alone or surveillance after a documented systemic-treatment discussion, preferably within a trial/prospective program.[^1][^2][^3] | STOMP/ORIOLE support delayed progression/ADT, not proof of cure or equivalence to modern ADT + ARPI therapy.[^2][^3] |",
+      "source_ids": [
+        "local-1",
+        "local-2",
+        "local-3"
+      ],
+      "location": "local-1: Treatment §§6.4.5 nodal recurrence, 6.6.7 MDT, 6.7.12 cord compression; local-2: Abstract Patients/Methods and Results: surveillance schedule, ADT triggers, 80% CI; local-3: Methods/Results: primary six-month progression, PFS, toxicity",
+      "verification": "verified",
+      "limitations": [
+        "At least one supporting primary outcome source was abstract-only; no unreported details inferred."
+      ],
+      "chapter_location": "evidence.md:24",
+      "section": "Standard options"
+    },
+    {
+      "id": "evidence-line-25",
+      "text": "| Conventional-imaging M1, symptomatic/broader burden or disease unsuitable for complete MDT | Use [mHSPC systemic therapy](../mHSPC/evidence.md); consider MDT as an addition in an appropriate multidisciplinary plan.[^1][^7] | EXTEND tests adding MDT to hormonal therapy; it does not justify omitting effective systemic therapy in an unselected M1 population.[^7] |",
+      "source_ids": [
+        "local-1",
+        "local-7"
+      ],
+      "location": "local-1: Treatment §§6.4.5 nodal recurrence, 6.6.7 MDT, 6.7.12 cord compression; local-7: Abstract Results continuous ADT basket and study design",
+      "verification": "verified",
+      "limitations": [
+        "At least one supporting primary outcome source was abstract-only; no unreported details inferred."
+      ],
+      "chapter_location": "evidence.md:25",
+      "section": "Standard options"
+    },
+    {
+      "id": "evidence-line-31",
+      "text": "| Pelvic-only recurrence after local therapy | Map prior RT and nodal distribution → compare elective nodal RT with focal MDT → decide a finite ADT course and monitoring before starting.[^5] |",
+      "source_ids": [
+        "local-5"
+      ],
+      "location": "local-5: Abstract Methods/Findings: 196 randomized; 190 evaluable; PET MFS; 80% CI; toxicity",
+      "verification": "verified",
+      "limitations": [
+        "At least one supporting primary outcome source was abstract-only; no unreported details inferred."
+      ],
+      "chapter_location": "evidence.md:31",
+      "section": "Therapy sequencing"
+    },
+    {
+      "id": "evidence-line-32",
+      "text": "| Oligorecurrence after prior systemic treatment | Confirm recovered/noncastrate testosterone and treatment-free interval. If progression occurs with castrate testosterone, use a CRPC framework; this chapter's hormone-sensitive trial results do not apply directly.[^1][^4] |",
+      "source_ids": [
+        "local-1",
+        "local-4"
+      ],
+      "location": "local-1: Treatment §§6.4.5 nodal recurrence, 6.6.7 MDT, 6.7.12 cord compression; local-4: Abstract Methods/Findings: 105 randomized; 102 analyzed; six-month ADT; cPFS and toxicity",
+      "verification": "verified",
+      "limitations": [
+        "At least one supporting primary outcome source was abstract-only; no unreported details inferred.",
+        "Evidence boundary or clinical interpretation is stated in the claim."
+      ],
+      "chapter_location": "evidence.md:32",
+      "section": "Therapy sequencing"
+    },
+    {
+      "id": "evidence-line-33",
+      "text": "| Recurrence after MDT | Restage all disease, reassess systemic therapy and symptoms, and reconsider trial eligibility. Repeated lesion treatment has no established OS-equivalence rule that permits indefinite avoidance of systemic therapy.[^1][^2][^3] |",
+      "source_ids": [
+        "local-1",
+        "local-2",
+        "local-3"
+      ],
+      "location": "local-1: Treatment §§6.4.5 nodal recurrence, 6.6.7 MDT, 6.7.12 cord compression; local-2: Abstract Patients/Methods and Results: surveillance schedule, ADT triggers, 80% CI; local-3: Methods/Results: primary six-month progression, PFS, toxicity",
+      "verification": "verified",
+      "limitations": [
+        "At least one supporting primary outcome source was abstract-only; no unreported details inferred."
+      ],
+      "chapter_location": "evidence.md:33",
+      "section": "Therapy sequencing"
+    },
+    {
+      "id": "evidence-line-39",
+      "text": "| STOMP-style surveillance or MDT without ADT | PSA every 3 months; repeat imaging for PSA progression or clinical suspicion.[^2] | Trial ADT initiation at symptoms, >3 metastases, or progression of known lesions. These are trial triggers, not a requirement to wait in a patient for whom systemic treatment is indicated.[^2] |",
+      "source_ids": [
+        "local-2"
+      ],
+      "location": "local-2: Abstract Patients/Methods and Results: surveillance schedule, ADT triggers, 80% CI",
+      "verification": "verified",
+      "limitations": [
+        "At least one supporting primary outcome source was abstract-only; no unreported details inferred.",
+        "Evidence boundary or clinical interpretation is stated in the claim."
+      ],
+      "chapter_location": "evidence.md:39",
+      "section": "Surveillance and treatment de-escalation"
+    },
+    {
+      "id": "evidence-line-40",
+      "text": "| RADIOSA SBRT ± finite ADT | Protocol PSA/testosterone every 3 months; clinical examination at 3 and 6 months, then every 6 months, with restaging for suspected biochemical/clinical progression.[^9] | Six-month ADT was the experimental schedule; subsequent progression requires restaging, not automatically another identical holiday.[^4][^9] |",
+      "source_ids": [
+        "local-4",
+        "local-9"
+      ],
+      "location": "local-4: Abstract Methods/Findings: 105 randomized; 102 analyzed; six-month ADT; cPFS and toxicity; local-9: Methods phase 2 follow-up: PSA/testosterone every 3 months; exam at 3 and 6 months, then every 6 months; registration",
+      "verification": "verified",
+      "limitations": [
+        "At least one supporting primary outcome source was abstract-only; no unreported details inferred.",
+        "Evidence boundary or clinical interpretation is stated in the claim."
+      ],
+      "chapter_location": "evidence.md:40",
+      "section": "Surveillance and treatment de-escalation"
+    },
+    {
+      "id": "evidence-line-41",
+      "text": "| ADT-containing plan | Review every 3–6 months; testosterone, renal/liver/metabolic tests and bone assessment. EAU advises monthly reviews during the first 3 months when an ARPI is added.[^10] | New pain, neurologic symptoms or functional deterioration warrants prompt assessment even with stable PSA; define intended ADT end date before treatment.[^1][^10] |",
+      "source_ids": [
+        "local-1",
+        "local-10"
+      ],
+      "location": "local-1: Treatment §§6.4.5 nodal recurrence, 6.6.7 MDT, 6.7.12 cord compression; local-10: Follow-up §7.4 hormonal monitoring",
+      "verification": "verified",
+      "limitations": [],
+      "chapter_location": "evidence.md:41",
+      "section": "Surveillance and treatment de-escalation"
+    },
+    {
+      "id": "evidence-line-45",
+      "text": "These trials differ in imaging, lesion number, nodal fields, concurrent hormonal therapy and endpoint. Their numerical outcomes are not a ranking of treatment efficacy.[^2][^3][^4][^5][^7]",
+      "source_ids": [
+        "local-2",
+        "local-3",
+        "local-4",
+        "local-5",
+        "local-7"
+      ],
+      "location": "local-2: Abstract Patients/Methods and Results: surveillance schedule, ADT triggers, 80% CI; local-3: Methods/Results: primary six-month progression, PFS, toxicity; local-4: Abstract Methods/Findings: 105 randomized; 102 analyzed; six-month ADT; cPFS and toxicity; local-5: Abstract Methods/Findings: 196 randomized; 190 evaluable; PET MFS; 80% CI; toxicity; local-7: Abstract Results continuous ADT basket and study design",
+      "verification": "verified",
+      "limitations": [
+        "At least one supporting primary outcome source was abstract-only; no unreported details inferred.",
+        "Evidence boundary or clinical interpretation is stated in the claim."
+      ],
+      "chapter_location": "evidence.md:45",
+      "section": "Landmark evidence"
+    },
+    {
+      "id": "evidence-line-50",
+      "text": "| STOMP, N=62[^2] | Asymptomatic BCR, ≤3 extracranial choline-PET lesions[^2] | Surgery/SBRT to all lesions[^2] | Surveillance[^2] | ADT-free survival[^2] | Median 21 vs 13 months; HR 0.60 (80% CI 0.40–0.90), P=0.11.[^2] | Phase II, 80% CI; no modern intensified systemic comparator.[^2] |",
+      "source_ids": [
+        "local-2"
+      ],
+      "location": "local-2: Abstract Patients/Methods and Results: surveillance schedule, ADT triggers, 80% CI",
+      "verification": "verified",
+      "limitations": [
+        "At least one supporting primary outcome source was abstract-only; no unreported details inferred."
+      ],
+      "chapter_location": "evidence.md:50",
+      "section": "Landmark evidence"
+    },
+    {
+      "id": "evidence-line-51",
+      "text": "| ORIOLE, N=54[^3] | Recurrent hormone-sensitive disease, 1–3 conventional-imaging lesions; no ADT within 6 months[^3] | SABR, n=36[^3] | Observation, n=18[^3] | Composite progression at 6 months[^3] | Progression 19% vs 61%; PFS HR 0.30 (95% CI 0.11–0.81), median not reached vs 5.8 months.[^3] | Small phase II; PSMA PET was used as a research correlate; no OS-equivalence conclusion.[^3] |",
+      "source_ids": [
+        "local-3"
+      ],
+      "location": "local-3: Methods/Results: primary six-month progression, PFS, toxicity",
+      "verification": "verified",
+      "limitations": [],
+      "chapter_location": "evidence.md:51",
+      "section": "Landmark evidence"
+    },
+    {
+      "id": "evidence-line-52",
+      "text": "| RADIOSA, N=105 randomized; 102 assessed[^4] | ≤3 metachronous nodal/bone lesions on next-generation imaging, ECOG 0–1[^4] | SBRT + 6 months ADT[^4] | SBRT alone[^4] | Clinical PFS[^4] | Median 32.2 vs 15.1 months; HR 0.43 (95% CI 0.26–0.72), P=0.0010; median follow-up 31 months.[^4] | Single-center phase II; not a comparison with continuous ADT + ARPI.[^4] |",
+      "source_ids": [
+        "local-4"
+      ],
+      "location": "local-4: Abstract Methods/Findings: 105 randomized; 102 analyzed; six-month ADT; cPFS and toxicity",
+      "verification": "verified",
+      "limitations": [
+        "At least one supporting primary outcome source was abstract-only; no unreported details inferred.",
+        "Evidence boundary or clinical interpretation is stated in the claim."
+      ],
+      "chapter_location": "evidence.md:52",
+      "section": "Landmark evidence"
+    },
+    {
+      "id": "evidence-line-53",
+      "text": "| PEACE V-STORM, N=196 randomized; 190 evaluable[^5] | PET-detected recurrence in ≤5 pelvic nodes[^5] | Elective nodal RT + involved-site treatment + 6 months ADT[^5] | Focal MDT + 6 months ADT[^5] | PET-defined MFS or death[^5] | Four-year MFS 76% vs 63%; HR 0.62 (80% CI 0.44–0.86), P=0.063, median follow-up 50 months.[^5] | Phase II uses 80% CI; P=0.063 is not conventional two-sided P<0.05 evidence. Phase III confirmation remains needed.[^5] |",
+      "source_ids": [
+        "local-5"
+      ],
+      "location": "local-5: Abstract Methods/Findings: 196 randomized; 190 evaluable; PET MFS; 80% CI; toxicity",
+      "verification": "verified",
+      "limitations": [
+        "At least one supporting primary outcome source was abstract-only; no unreported details inferred."
+      ],
+      "chapter_location": "evidence.md:53",
+      "section": "Landmark evidence"
+    },
+    {
+      "id": "evidence-line-54",
+      "text": "| EXTEND continuous-ADT basket, N=87[^7] | Oligometastatic prostate cancer, broader than the strictly metachronous subgroup[^7] | MDT + continuous ADT[^7] | Continuous ADT[^7] | PFS[^7] | Median 47 vs 22 months; HR 0.50, one-sided P=0.036. Abstract did not supply a CI.[^7] | Independently randomized basket; separate from the intermittent basket. No OS claim.[^7] |",
+      "source_ids": [
+        "local-7"
+      ],
+      "location": "local-7: Abstract Results continuous ADT basket and study design",
+      "verification": "verified",
+      "limitations": [
+        "At least one supporting primary outcome source was abstract-only; no unreported details inferred."
+      ],
+      "chapter_location": "evidence.md:54",
+      "section": "Landmark evidence"
+    },
+    {
+      "id": "evidence-line-64",
+      "text": "| PSMA PET and lesion distribution | Stage and plan complete treatment[^1][^3] | Detecting disease beyond conventional imaging[^3] | Reveals untreated sites and regional versus M1 branches[^1][^3] | Improved detection alone does not prove benefit of any specific treatment sequence.[^1] |",
+      "source_ids": [
+        "local-1",
+        "local-3"
+      ],
+      "location": "local-1: Treatment §§6.4.5 nodal recurrence, 6.6.7 MDT, 6.7.12 cord compression; local-3: Methods/Results: primary six-month progression, PFS, toxicity",
+      "verification": "verified",
+      "limitations": [],
+      "chapter_location": "evidence.md:64",
+      "section": "Biomarkers"
+    },
+    {
+      "id": "evidence-line-65",
+      "text": "| PSADT / testosterone | Risk context and hormonal-state classification[^2][^4][^10] | Selection of patients who might avoid ADT[^4] | Rapid kinetics and symptoms inform treatment discussion; check testosterone with progression[^2][^10] | No validated biomarker identifies patients cured by MDT alone.[^1][^4] |",
+      "source_ids": [
+        "local-1",
+        "local-2",
+        "local-4",
+        "local-10"
+      ],
+      "location": "local-1: Treatment §§6.4.5 nodal recurrence, 6.6.7 MDT, 6.7.12 cord compression; local-2: Abstract Patients/Methods and Results: surveillance schedule, ADT triggers, 80% CI; local-4: Abstract Methods/Findings: 105 randomized; 102 analyzed; six-month ADT; cPFS and toxicity; local-10: Follow-up §7.4 hormonal monitoring",
+      "verification": "verified",
+      "limitations": [
+        "At least one supporting primary outcome source was abstract-only; no unreported details inferred."
+      ],
+      "chapter_location": "evidence.md:65",
+      "section": "Biomarkers"
+    },
+    {
+      "id": "evidence-line-66",
+      "text": "| ATM, BRCA1/2, RB1 or TP53 mutation signature | Not a validated MDT-selection assay[^6] | Pooled STOMP/ORIOLE exploratory analysis[^6] | May inform trial discussion; do not withhold standard therapy solely on this signature[^6] | Interaction P=0.12; prognostic association does not establish a predictive treatment test.[^6] |",
+      "source_ids": [
+        "local-6"
+      ],
+      "location": "local-6: Results exploratory mutation analysis and interaction P=0.12",
+      "verification": "verified",
+      "limitations": [],
+      "chapter_location": "evidence.md:66",
+      "section": "Biomarkers"
+    },
+    {
+      "id": "evidence-line-70",
+      "text": "NRG-GU011 / PROMETHEAN, [NCT05053152](https://clinicaltrials.gov/study/NCT05053152), compares SABR + 180 days relugolix with SABR + placebo. Registry status was active, not recruiting on 2026-10-19, with estimated primary completion in 2029. It addresses the value of finite hormonal therapy alongside MDT.[^8]",
+      "source_ids": [
+        "local-8"
+      ],
+      "location": "local-8: protocolSection: identificationModule, statusModule, armsInterventionsModule, eligibilityModule",
+      "verification": "verified",
+      "limitations": [],
+      "chapter_location": "evidence.md:70",
+      "section": "Upcoming research"
+    },
+    {
+      "id": "evidence-line-76",
+      "text": "| Focal SABR / MDT alone | ORIOLE reported no grade ≥3 toxicity; STOMP reported six grade 1 events and no grade 2–5 toxicity in the MDT arm.[^2][^3] | Small samples do not exclude serious late injury; prior RT and target proximity matter.[^3][^9] |",
+      "source_ids": [
+        "local-2",
+        "local-3",
+        "local-9"
+      ],
+      "location": "local-2: Abstract Patients/Methods and Results: surveillance schedule, ADT triggers, 80% CI; local-3: Methods/Results: primary six-month progression, PFS, toxicity; local-9: Methods phase 2 follow-up: PSA/testosterone every 3 months; exam at 3 and 6 months, then every 6 months; registration",
+      "verification": "verified",
+      "limitations": [
+        "At least one supporting primary outcome source was abstract-only; no unreported details inferred."
+      ],
+      "chapter_location": "evidence.md:76",
+      "section": "Toxicity"
+    },
+    {
+      "id": "evidence-line-77",
+      "text": "| SBRT + short ADT | RADIOSA reported one grade 3 ureteric stenosis in the SBRT + ADT arm and no treatment-related deaths; 22 grade 1 ADT-related events resolved by last follow-up. Events are counts, not a comparative incidence estimate.[^4] | Discuss urinary/bowel injury and temporary hormonal symptoms without promising full or rapid testosterone recovery.[^4][^10] |",
+      "source_ids": [
+        "local-4",
+        "local-10"
+      ],
+      "location": "local-4: Abstract Methods/Findings: 105 randomized; 102 analyzed; six-month ADT; cPFS and toxicity; local-10: Follow-up §7.4 hormonal monitoring",
+      "verification": "verified",
+      "limitations": [
+        "At least one supporting primary outcome source was abstract-only; no unreported details inferred.",
+        "Evidence boundary or clinical interpretation is stated in the claim."
+      ],
+      "chapter_location": "evidence.md:77",
+      "section": "Toxicity"
+    },
+    {
+      "id": "evidence-line-78",
+      "text": "| Elective nodal RT versus focal MDT, both + ADT | PEACE V-STORM grade 3 urinary incontinence 10% with elective nodal treatment versus 6% with MDT; grade 3 diarrhea 2% versus 1%. No treatment-related deaths.[^5] | Discuss baseline continence and pelvic RT morbidity before field selection.[^5] |",
+      "source_ids": [
+        "local-5"
+      ],
+      "location": "local-5: Abstract Methods/Findings: 196 randomized; 190 evaluable; PET MFS; 80% CI; toxicity",
+      "verification": "verified",
+      "limitations": [
+        "At least one supporting primary outcome source was abstract-only; no unreported details inferred."
+      ],
+      "chapter_location": "evidence.md:78",
+      "section": "Toxicity"
+    },
+    {
+      "id": "evidence-line-84",
+      "text": "| MDT/RT: urinary or bowel injury | Ask about hematuria, retention, diarrhea or rectal bleeding; escalating symptoms need radiation-oncology assessment. For reirradiation, review cumulative dose before treatment.[^5][^9] |",
+      "source_ids": [
+        "local-5",
+        "local-9"
+      ],
+      "location": "local-5: Abstract Methods/Findings: 196 randomized; 190 evaluable; PET MFS; 80% CI; toxicity; local-9: Methods phase 2 follow-up: PSA/testosterone every 3 months; exam at 3 and 6 months, then every 6 months; registration",
+      "verification": "verified",
+      "limitations": [
+        "At least one supporting primary outcome source was abstract-only; no unreported details inferred."
+      ],
+      "chapter_location": "evidence.md:84",
+      "section": "Toxicity"
+    },
+    {
+      "id": "evidence-line-85",
+      "text": "| ADT: fatigue, bone and metabolic harm | Baseline bone and cardiovascular/metabolic review; monitor every 3–6 months. Same-trial overall comparable toxicity rates were not available for every hormonal schedule; do not import rates from another setting.[^4][^10] |",
+      "source_ids": [
+        "local-4",
+        "local-10"
+      ],
+      "location": "local-4: Abstract Methods/Findings: 105 randomized; 102 analyzed; six-month ADT; cPFS and toxicity; local-10: Follow-up §7.4 hormonal monitoring",
+      "verification": "verified",
+      "limitations": [
+        "At least one supporting primary outcome source was abstract-only; no unreported details inferred.",
+        "Evidence boundary or clinical interpretation is stated in the claim."
+      ],
+      "chapter_location": "evidence.md:85",
+      "section": "Toxicity"
+    },
+    {
+      "id": "evidence-line-86",
+      "text": "| New focal pain or neurologic symptoms | Prompt evaluation rather than waiting for scheduled PSA/imaging; suspected cord compression is an emergency.[^1] |",
+      "source_ids": [
+        "local-1"
+      ],
+      "location": "local-1: Treatment §§6.4.5 nodal recurrence, 6.6.7 MDT, 6.7.12 cord compression",
+      "verification": "verified",
+      "limitations": [],
+      "chapter_location": "evidence.md:86",
+      "section": "Toxicity"
+    },
+    {
+      "id": "evidence-line-90",
+      "text": "EAU 2026 treatment sections on PET-positive nodal recurrence and MDT support careful selection and clinical-trial/prospective evaluation. The phase II trials above inform discussion; they do not establish OS equivalence to contemporary intensified systemic treatment. NCCN text was not retrieved.[^1][^4][^5][^7]",
+      "source_ids": [
+        "local-1",
+        "local-4",
+        "local-5",
+        "local-7"
+      ],
+      "location": "local-1: Treatment §§6.4.5 nodal recurrence, 6.6.7 MDT, 6.7.12 cord compression; local-4: Abstract Methods/Findings: 105 randomized; 102 analyzed; six-month ADT; cPFS and toxicity; local-5: Abstract Methods/Findings: 196 randomized; 190 evaluable; PET MFS; 80% CI; toxicity; local-7: Abstract Results continuous ADT basket and study design",
+      "verification": "verified",
+      "limitations": [
+        "At least one supporting primary outcome source was abstract-only; no unreported details inferred."
+      ],
+      "chapter_location": "evidence.md:90",
+      "section": "Guideline references"
+    },
+    {
+      "id": "dotphrase-line-3",
+      "text": "- Counseling: Recurrence is hormone-sensitive ***, testosterone ***, PSADT ***, prior ADT/ARPI ***, prior RT ***. Sites/number *** on *** imaging; conventional stage *** and PSMA stage ***. We distinguished pelvic-only recurrence from M1 disease.[^1][^2][^4][^5]",
+      "source_ids": [
+        "local-1",
+        "local-2",
+        "local-4",
+        "local-5"
+      ],
+      "location": "local-1: Treatment §§6.4.5 nodal recurrence, 6.6.7 MDT, 6.7.12 cord compression; local-2: Abstract Patients/Methods and Results: surveillance schedule, ADT triggers, 80% CI; local-4: Abstract Methods/Findings: 105 randomized; 102 analyzed; six-month ADT; cPFS and toxicity; local-5: Abstract Methods/Findings: 196 randomized; 190 evaluable; PET MFS; 80% CI; toxicity",
+      "verification": "verified",
+      "limitations": [
+        "At least one supporting primary outcome source was abstract-only; no unreported details inferred."
+      ],
+      "chapter_location": "dotphrase.md:3",
+      "section": "Header"
+    },
+    {
+      "id": "dotphrase-line-4",
+      "text": "- Counseling: ORIOLE reported progression by 6 months in 19% with SABR versus 61% with observation. RADIOSA reported median clinical PFS 32.2 months with SBRT + 6 months ADT versus 15.1 months with SBRT alone (HR 0.43, 95% CI 0.26–0.72). These phase II results do not prove cure or equivalent survival to modern systemic treatment.[^3][^4]",
+      "source_ids": [
+        "local-3",
+        "local-4"
+      ],
+      "location": "local-3: Methods/Results: primary six-month progression, PFS, toxicity; local-4: Abstract Methods/Findings: 105 randomized; 102 analyzed; six-month ADT; cPFS and toxicity",
+      "verification": "verified",
+      "limitations": [
+        "At least one supporting primary outcome source was abstract-only; no unreported details inferred."
+      ],
+      "chapter_location": "dotphrase.md:4",
+      "section": "Header"
+    },
+    {
+      "id": "dotphrase-line-5",
+      "text": "- Counseling: For pelvic nodal recurrence, PEACE V-STORM reported 4-year MFS 76% with elective nodal treatment versus 63% with focal MDT, both with 6 months ADT (HR 0.62, 80% CI 0.44–0.86; P=0.063). Grade 3 urinary incontinence was 10% versus 6%, and diarrhea 2% versus 1%, respectively.[^5]",
+      "source_ids": [
+        "local-5"
+      ],
+      "location": "local-5: Abstract Methods/Findings: 196 randomized; 190 evaluable; PET MFS; 80% CI; toxicity",
+      "verification": "verified",
+      "limitations": [
+        "At least one supporting primary outcome source was abstract-only; no unreported details inferred."
+      ],
+      "chapter_location": "dotphrase.md:5",
+      "section": "Header"
+    },
+    {
+      "id": "dotphrase-line-6",
+      "text": "- Decision: *** (elective nodal RT + finite ADT / focal SBRT + finite ADT / selected MDT alone / systemic mHSPC therapy / trial). All-lesion coverage and prior-dose review ***; systemic therapy rationale ***.[^1][^4][^5]",
+      "source_ids": [
+        "local-1",
+        "local-4",
+        "local-5"
+      ],
+      "location": "local-1: Treatment §§6.4.5 nodal recurrence, 6.6.7 MDT, 6.7.12 cord compression; local-4: Abstract Methods/Findings: 105 randomized; 102 analyzed; six-month ADT; cPFS and toxicity; local-5: Abstract Methods/Findings: 196 randomized; 190 evaluable; PET MFS; 80% CI; toxicity",
+      "verification": "verified",
+      "limitations": [
+        "At least one supporting primary outcome source was abstract-only; no unreported details inferred."
+      ],
+      "chapter_location": "dotphrase.md:6",
+      "section": "Header"
+    },
+    {
+      "id": "dotphrase-line-7",
+      "text": "- Monitoring: PSA/testosterone and clinical review approximately every 3 months in the finite-ADT/MDT plan, restaging for biochemical or clinical progression. Intended ADT stop date ***; criteria for treatment change ***.[^2][^9]",
+      "source_ids": [
+        "local-2",
+        "local-9"
+      ],
+      "location": "local-2: Abstract Patients/Methods and Results: surveillance schedule, ADT triggers, 80% CI; local-9: Methods phase 2 follow-up: PSA/testosterone every 3 months; exam at 3 and 6 months, then every 6 months; registration",
+      "verification": "verified",
+      "limitations": [
+        "At least one supporting primary outcome source was abstract-only; no unreported details inferred."
+      ],
+      "chapter_location": "dotphrase.md:7",
+      "section": "Header"
+    },
+    {
+      "id": "dotphrase-line-8",
+      "text": "- Counseling: Report urinary retention, bleeding, severe diarrhea, new pain or neurologic symptoms promptly. ADT can cause fatigue, sexual, metabolic and bone effects; testosterone recovery is variable. Bone/metabolic assessment *** and next visit ***.[^1][^5][^10]",
+      "source_ids": [
+        "local-1",
+        "local-5",
+        "local-10"
+      ],
+      "location": "local-1: Treatment §§6.4.5 nodal recurrence, 6.6.7 MDT, 6.7.12 cord compression; local-5: Abstract Methods/Findings: 196 randomized; 190 evaluable; PET MFS; 80% CI; toxicity; local-10: Follow-up §7.4 hormonal monitoring",
+      "verification": "verified",
+      "limitations": [
+        "At least one supporting primary outcome source was abstract-only; no unreported details inferred."
+      ],
+      "chapter_location": "dotphrase.md:8",
+      "section": "Header"
+    },
+    {
+      "id": "commercial-evidence.md-72",
+      "text": "First document imaging modality, pelvic-only versus M1 distribution and prior systemic exposure in the treatment pathway above. Artera mHSPC prognostic validation and Decipher's STAMPEDE docetaxel interaction do not test whether MDT alone is curative or establish an assay-defined duration of ADT after MDT.[^11][^12]",
+      "source_ids": [
+        "artera-mhspc",
+        "decipher-stampede"
+      ],
+      "location": "Abstract Methods/Findings: mixed M0/M1 STAMPEDE prognostic validation; Abstract: prespecified Decipher/docetaxel interaction in metastatic STAMPEDE samples",
+      "verification": "verified",
+      "chapter_location": "evidence.md:72",
+      "section": "Biomarkers",
+      "limitations": [
+        "Scoped clinical interpretation; preserve the source-specific access and study-design limitations."
+      ]
+    },
+    {
+      "id": "commercial-evidence.md-74",
+      "text": "Clinical interpretation: use a classifier, if obtained, as additional risk context while preserving the specific MDT trial's population and endpoint. In metastatic disease, arrange germline and somatic testing for actionable alterations; the purpose differs from predicting prognosis after focal treatment.[^13]",
+      "source_ids": [
+        "asco-genomics"
+      ],
+      "location": "Abstract Recommendations: both germline and somatic panels; repeat testing and prognostic-only boundary",
+      "verification": "verified",
+      "chapter_location": "evidence.md:74",
+      "section": "Biomarkers",
+      "limitations": [
+        "Scoped clinical interpretation; preserve the source-specific access and study-design limitations."
+      ]
+    },
+    {
+      "id": "commercial-dotphrase.md-9",
+      "text": "- Commercial testing: A commercial prognostic score was not interpreted as proof of cure with MDT or as a validated ADT stopping rule. Genomic testing for metastatic disease was considered separately.[^11][^13]",
+      "source_ids": [
+        "artera-mhspc",
+        "asco-genomics"
+      ],
+      "location": "Abstract Methods/Findings: mixed M0/M1 STAMPEDE prognostic validation; Abstract Recommendations: both germline and somatic panels; repeat testing and prognostic-only boundary",
+      "verification": "verified",
+      "chapter_location": "dotphrase.md:9",
+      "section": "Header",
+      "limitations": [
+        "Scoped clinical interpretation; preserve the source-specific access and study-design limitations."
+      ]
+    },
+    {
+      "id": "duration-20261021-stomp",
+      "text": "Finite local procedure/course; exact SBRT schedule not verified in the accessed primary abstract.[^2] Ongoing surveillance; no planned drug course.[^2]",
+      "source_ids": [
+        "local-2"
+      ],
+      "section": "Landmark evidence",
+      "chapter_location": "evidence.md: Landmark evidence row STOMP",
+      "location": "Source-specific Methods/Procedures, regulatory label Clinical Studies, or named registry Results outcome; see source records",
+      "verification": "verified-with-limitations",
+      "limitations": [
+        "Only added duration/DOR content was checked; preexisting table outcomes are outside this scoped audit.",
+        "No DOR value is inferred from PFS or time on treatment."
+      ]
+    },
+    {
+      "id": "duration-20261021-oriole",
+      "text": "One SABR course to all lesions: 19.5–48 Gy in 3–5 fractions.[^3] Observation; no protocol ADT course.[^3]",
+      "source_ids": [
+        "local-3",
+        "durations-pmid-32215577"
+      ],
+      "section": "Landmark evidence",
+      "chapter_location": "evidence.md: Landmark evidence row ORIOLE",
+      "location": "Source-specific Methods/Procedures, regulatory label Clinical Studies, or named registry Results outcome; see source records",
+      "verification": "verified",
+      "limitations": [
+        "Only added duration/DOR content was checked; preexisting table outcomes are outside this scoped audit.",
+        "No DOR value is inferred from PFS or time on treatment."
+      ]
+    },
+    {
+      "id": "duration-20261021-radiosa",
+      "text": "SBRT 30 Gy/3 alternate-day fractions (site-adapted alternatives allowed) + total ADT 6 months.[^4] Same finite SBRT alone.[^4]",
+      "source_ids": [
+        "local-4",
+        "durations-pmid-40049196"
+      ],
+      "section": "Landmark evidence",
+      "chapter_location": "evidence.md: Landmark evidence row RADIOSA",
+      "location": "Source-specific Methods/Procedures, regulatory label Clinical Studies, or named registry Results outcome; see source records",
+      "verification": "verified",
+      "limitations": [
+        "Only added duration/DOR content was checked; preexisting table outcomes are outside this scoped audit.",
+        "No DOR value is inferred from PFS or time on treatment."
+      ]
+    },
+    {
+      "id": "duration-20261021-peace-v-storm",
+      "text": "Pelvis 45 Gy/25 fractions with nodal boost to 65 Gy or surgery; ADT total 6 months.[^5] Salvage node surgery or SBRT 30 Gy/3 alternate-day fractions; ADT total 6 months.[^5]",
+      "source_ids": [
+        "local-5",
+        "durations-pmid-40339593"
+      ],
+      "section": "Landmark evidence",
+      "chapter_location": "evidence.md: Landmark evidence row PEACE V-STORM",
+      "location": "Source-specific Methods/Procedures, regulatory label Clinical Studies, or named registry Results outcome; see source records",
+      "verification": "verified",
+      "limitations": [
+        "Only added duration/DOR content was checked; preexisting table outcomes are outside this scoped audit.",
+        "No DOR value is inferred from PFS or time on treatment."
+      ]
+    },
+    {
+      "id": "duration-20261021-extend-continuous",
+      "text": "Finite MDT course + continuous ADT; no fixed cessation date in retrieved abstract.[^7] Continuous ADT; no fixed cessation date in retrieved abstract.[^7]",
+      "source_ids": [
+        "local-7"
+      ],
+      "section": "Landmark evidence",
+      "chapter_location": "evidence.md: Landmark evidence row EXTEND continuous",
+      "location": "Source-specific Methods/Procedures, regulatory label Clinical Studies, or named registry Results outcome; see source records",
+      "verification": "verified",
+      "limitations": [
+        "Only added duration/DOR content was checked; preexisting table outcomes are outside this scoped audit.",
+        "No DOR value is inferred from PFS or time on treatment."
+      ]
+    },
+    {
+      "id": "definition-20261021",
+      "text": "Metachronous hormone-sensitive recurrence with a limited number of lesions after definitive local therapy. Lesion limits depend on the study/imaging method; regional pelvic-only nodal relapse and distant M1 recurrence must be distinguished.",
+      "source_ids": [
+        "durations-eau-definitions"
+      ],
+      "section": "Who this applies to",
+      "chapter_location": "evidence.md: Disease-state definition/reference scope",
+      "location": "EAU 2026 sections specified in source record",
+      "verification": "verified",
+      "limitations": [
+        "Risk/eligibility classifications are not interchangeable across trials."
+      ]
+    },
+    {
+      "id": "duration-counseling-20261021",
+      "text": "- Treatment duration: MDT is a finite local course; in RADIOSA the hormonal component lasted 6 months, and PEACE V-STORM used 6 months ADT in both arms. ADT-free/PFS/MFS outcomes do not show that all future systemic therapy can safely be omitted.[^2][^3][^4][^5]",
+      "source_ids": [
+        "local-2",
+        "local-3",
+        "local-4",
+        "local-5",
+        "durations-pmid-32215577",
+        "durations-pmid-40049196",
+        "durations-pmid-40339593"
+      ],
+      "section": "Paired counseling",
+      "chapter_location": "dotphrase.md: Treatment duration/Duration interpretation",
+      "location": "Same trial Methods and source limitations as the evidence-page duration review",
+      "verification": "verified",
+      "limitations": [
+        "No duration-of-response estimate is used as a mandatory stopping date."
+      ]
+    },
+    {
+      "id": "handbook-final-0",
+      "text": "| Disease state | Metachronous, hormone-sensitive recurrence after definitive local treatment. Separate this from de novo metastatic disease and from oligoprogression while castration resistant.[^1][^2][^3] |",
+      "source_ids": [
+        "local-1",
+        "local-2",
+        "durations-pmid-32215577"
+      ],
+      "location": "Treatment §§6.4.5 nodal recurrence, 6.6.7 MDT, 6.7.12 cord compression; Abstract Patients/Methods and Results: surveillance schedule, ADT triggers, 80% CI; Methods/Procedures or abstract Methods for treatment schedule; Results/main-text response endpoints for DOR availability. Only newly added duration claims checked.",
+      "chapter_location": "evidence.md:21",
+      "section": "Staging and risk classification",
+      "verification": "source-scope-retained",
+      "limitations": [
+        "Preserve source-specific access and prior audit scope; mixed clinical interpretation is not an independent review approval."
+      ]
+    },
+    {
+      "id": "handbook-final-1",
+      "text": "| Number and sites | Record every lesion and imaging method. STOMP/ORIOLE studied ≤3 lesions; RADIOSA allowed ≤3 nodal/bone lesions on next-generation imaging; PEACE V-STORM studied ≤5 pelvic nodes. These are different populations.[^2][^3][^4][^5] |",
+      "source_ids": [
+        "local-2",
+        "durations-pmid-32215577",
+        "durations-pmid-40049196",
+        "durations-pmid-40339593"
+      ],
+      "location": "Abstract Patients/Methods and Results: surveillance schedule, ADT triggers, 80% CI; Methods/Procedures or abstract Methods for treatment schedule; Results/main-text response endpoints for DOR availability. Only newly added duration claims checked.; Methods/Procedures or abstract Methods for treatment schedule; Results/main-text response endpoints for DOR availability. Only newly added duration claims checked.; Methods/Procedures or abstract Methods for treatment schedule; Results/main-text response endpoints for DOR availability. Only newly added duration claims checked.",
+      "chapter_location": "evidence.md:22",
+      "section": "Staging and risk classification",
+      "verification": "source-scope-retained",
+      "limitations": [
+        "Preserve source-specific access and prior audit scope; mixed clinical interpretation is not an independent review approval."
+      ]
+    },
+    {
+      "id": "handbook-final-2",
+      "text": "| Regional pelvic nodes versus M1 | Pelvic-only nodal recurrence has a regional-treatment question; extrapelvic nodes or bone disease require a metastatic-systemic-treatment discussion. Record conventional and PSMA-PET stage separately.[^1][^5] |",
+      "source_ids": [
+        "local-1",
+        "durations-pmid-40339593"
+      ],
+      "location": "Treatment §§6.4.5 nodal recurrence, 6.6.7 MDT, 6.7.12 cord compression; Methods/Procedures or abstract Methods for treatment schedule; Results/main-text response endpoints for DOR availability. Only newly added duration claims checked.",
+      "chapter_location": "evidence.md:23",
+      "section": "Staging and risk classification",
+      "verification": "source-scope-retained",
+      "limitations": [
+        "Preserve source-specific access and prior audit scope; mixed clinical interpretation is not an independent review approval."
+      ]
+    },
+    {
+      "id": "handbook-final-3",
+      "text": "| Prior exposure | Review prior prostate-bed/pelvic RT, ADT/ARPI, testosterone recovery, PSADT, symptoms and whether all visible lesions can safely be treated.[^1][^2][^3][^4][^5] |",
+      "source_ids": [
+        "local-1",
+        "local-2",
+        "durations-pmid-32215577",
+        "durations-pmid-40049196",
+        "durations-pmid-40339593"
+      ],
+      "location": "Treatment §§6.4.5 nodal recurrence, 6.6.7 MDT, 6.7.12 cord compression; Abstract Patients/Methods and Results: surveillance schedule, ADT triggers, 80% CI; Methods/Procedures or abstract Methods for treatment schedule; Results/main-text response endpoints for DOR availability. Only newly added duration claims checked.; Methods/Procedures or abstract Methods for treatment schedule; Results/main-text response endpoints for DOR availability. Only newly added duration claims checked.; Methods/Procedures or abstract Methods for treatment schedule; Results/main-text response endpoints for DOR availability. Only newly added duration claims checked.",
+      "chapter_location": "evidence.md:24",
+      "section": "Staging and risk classification",
+      "verification": "source-scope-retained",
+      "limitations": [
+        "Preserve source-specific access and prior audit scope; mixed clinical interpretation is not an independent review approval."
+      ]
+    },
+    {
+      "id": "handbook-final-4",
+      "text": "Record regional pelvic N1 versus nonregional nodes M1a, bone M1b or other distant sites M1c; document PSMA-PET and conventional-imaging findings separately. No single lesion-count definition applies across STOMP, ORIOLE, RADIOSA and PEACE V-STORM.[^15]",
+      "source_ids": [
+        "handbook-eau-clinical"
+      ],
+      "location": "Table 4.3; §§5.3.3–5.3.4, 5.8.5, 6.3, 6.4.2–6.4.7, 6.6, 6.7.1–6.7.9, 7.4.3–7.4.5; exact setting-specific passages read from full PDF",
+      "chapter_location": "evidence.md:26",
+      "section": "Staging and risk classification",
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "handbook-final-5",
+      "text": "| Complete lesion mapping[^15] | Review PSA kinetics, testosterone, PSMA PET/CT and prior radiation dose maps; establish whether every target is safely treatable.[^15] | Distinguish pelvic nodal RT from distant MDT and from a systemic mHSPC indication.[^15] |",
+      "source_ids": [
+        "handbook-eau-clinical"
+      ],
+      "location": "Table 4.3; §§5.3.3–5.3.4, 5.8.5, 6.3, 6.4.2–6.4.7, 6.6, 6.7.1–6.7.9, 7.4.3–7.4.5; exact setting-specific passages read from full PDF",
+      "chapter_location": "evidence.md:32",
+      "section": "Workup",
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "handbook-final-6",
+      "text": "| Prior treatment and fitness[^15] | Record prior ADT/ARPI, interval off therapy, symptoms and organ/bone health.[^15] | Castrate progression belongs to CRPC; finite ADT in an MDT trial is not proof that continuous modern metastatic therapy can be omitted.[^15] |",
+      "source_ids": [
+        "handbook-eau-clinical"
+      ],
+      "location": "Table 4.3; §§5.3.3–5.3.4, 5.8.5, 6.3, 6.4.2–6.4.7, 6.6, 6.7.1–6.7.9, 7.4.3–7.4.5; exact setting-specific passages read from full PDF",
+      "chapter_location": "evidence.md:33",
+      "section": "Workup",
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "handbook-final-7",
+      "text": "Before ADT, assess cardiovascular/metabolic health, medications, fracture risk/DXA, sexual function and fertility priorities. Obtain PSA/testosterone, creatinine, liver tests, glucose/HbA1c and lipids; ECG before ADT, cardiology assessment for established cardiovascular disease.[^15]",
+      "source_ids": [
+        "handbook-eau-clinical"
+      ],
+      "location": "Table 4.3; §§5.3.3–5.3.4, 5.8.5, 6.3, 6.4.2–6.4.7, 6.6, 6.7.1–6.7.9, 7.4.3–7.4.5; exact setting-specific passages read from full PDF",
+      "chapter_location": "evidence.md:35",
+      "section": "Workup",
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "handbook-final-8",
+      "text": "| Decipher / Artera localized models | These models are not validated selectors for this chapter’s treatment question; do not use an archival favorable score to justify treatment omission.[^15] | Use disease-state criteria, pathology, kinetics and the relevant trial population; localized prognostic assays are not substitutes for staging.[^15] |",
+      "source_ids": [
+        "handbook-eau-clinical"
+      ],
+      "location": "Table 4.3; §§5.3.3–5.3.4, 5.8.5, 6.3, 6.4.2–6.4.7, 6.6, 6.7.1–6.7.9, 7.4.3–7.4.5; exact setting-specific passages read from full PDF",
+      "chapter_location": "evidence.md:41",
+      "section": "Commercial tests",
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "handbook-final-10",
+      "text": "First document imaging modality, pelvic-only versus M1 distribution and prior systemic exposure in the treatment pathway above. Artera mHSPC prognostic validation and Decipher's STAMPEDE docetaxel interaction do not test whether MDT alone is curative or establish an assay-defined duration of ADT after MDT.[^11][^12]",
+      "source_ids": [
+        "artera-mhspc",
+        "decipher-stampede"
+      ],
+      "location": "Abstract Methods/Findings: mixed M0/M1 STAMPEDE prognostic validation; Abstract: prespecified Decipher/docetaxel interaction in metastatic STAMPEDE samples",
+      "chapter_location": "evidence.md:48",
+      "section": "Commercial tests",
+      "verification": "source-scope-retained",
+      "limitations": [
+        "Preserve source-specific access and prior audit scope; mixed clinical interpretation is not an independent review approval."
+      ]
+    },
+    {
+      "id": "handbook-final-11",
+      "text": "Clinical interpretation: use a classifier, if obtained, as additional risk context while preserving the specific MDT trial's population and endpoint. In metastatic disease, arrange germline and somatic testing for actionable alterations; the purpose differs from predicting prognosis after focal treatment.[^13]",
+      "source_ids": [
+        "asco-genomics"
+      ],
+      "location": "Abstract Recommendations: both germline and somatic panels; repeat testing and prognostic-only boundary",
+      "chapter_location": "evidence.md:50",
+      "section": "Commercial tests",
+      "verification": "source-scope-retained",
+      "limitations": [
+        "Preserve source-specific access and prior audit scope; mixed clinical interpretation is not an independent review approval."
+      ]
+    },
+    {
+      "id": "handbook-final-12",
+      "text": "| Relugolix (oral ADT example) | FDA advanced-prostate indication; use as the castration backbone when ADT is indicated in this chapter. It does not independently establish a finite RT-associated duration.[^16] | 360 mg PO day 1, then 120 mg PO daily, with or without food. If interrupted >7 days, repeat loading dose. Avoid oral P-gp inhibitors; if unavoidable, give relugolix first and separate ≥6 hours. Avoid combined P-gp/strong CYP3A inducers; if unavoidable, increase relugolix to 240 mg/day while coadministered.[^16] | Duration follows the disease-setting plan below. Check adherence before interpreting testosterone escape; ESRD/dialysis and severe hepatic impairment lack established pharmacokinetic data.[^15][^16] |",
+      "source_ids": [
+        "handbook-orgovyx",
+        "handbook-eau-clinical"
+      ],
+      "location": "§§1–2, 5, 7, 12.3; oral ADT dosing, interruption, interactions and QT monitoring; Table 4.3; §§5.3.3–5.3.4, 5.8.5, 6.3, 6.4.2–6.4.7, 6.6, 6.7.1–6.7.9, 7.4.3–7.4.5; exact setting-specific passages read from full PDF",
+      "chapter_location": "evidence.md:75",
+      "section": "Approved drugs and regimens",
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "handbook-final-13",
+      "text": "| Leuprolide depot — injectable ADT | FDA advanced-prostate indication; select the formulation and disease-specific ADT course.[^17][^15] | LUPRON DEPOT 22.5 mg IM every 12 weeks (one specified formulation); other depot strengths have different intervals and are not interchangeable by splitting doses.[^17] | Finite duration with local RT when selected; continuous castration in metastatic/CRPC care. Initial agonist flare can worsen pain, urinary obstruction or spinal disease; consider an antagonist when rapid suppression is needed and monitor closely.[^17][^15] |",
+      "source_ids": [
+        "handbook-lupron",
+        "handbook-eau-clinical"
+      ],
+      "location": "§§1, 2.2, 5.1–5.4; advanced prostate indication, 22.5-mg IM 12-week formulation, flare and metabolic/QT precautions; Table 4.3; §§5.3.3–5.3.4, 5.8.5, 6.3, 6.4.2–6.4.7, 6.6, 6.7.1–6.7.9, 7.4.3–7.4.5; exact setting-specific passages read from full PDF",
+      "chapter_location": "evidence.md:76",
+      "section": "Approved drugs and regimens",
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "handbook-final-14",
+      "text": "| Degarelix — injectable ADT | FDA advanced-prostate indication; GnRH antagonist option when ADT is indicated.[^18] | 240 mg SC as two 120-mg abdominal injections initially, then 80 mg SC every 28 days, beginning day 28.[^18] | Follow the selected disease-state duration. Injection-site reactions and QT risk need counseling; caution if CrCl <50 mL/min. In hepatic impairment, monitor testosterone monthly until castration, then consider every other month.[^18] |",
+      "source_ids": [
+        "handbook-firmagon"
+      ],
+      "location": "§§1–2, 5, 8.6–8.7; 240-mg loading/80-mg maintenance SC, QT and renal/hepatic cautions",
+      "chapter_location": "evidence.md:77",
+      "section": "Approved drugs and regimens",
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "handbook-final-15",
+      "text": "RADIOSA and PEACE V-STORM tested 6 months ADT with lesion-directed or pelvic treatment; these are selected trial strategies, not an FDA-defined oligometastatic drug indication. For conventional-imaging M1 requiring systemic therapy, use the mHSPC approved-regimen section; MDT alone does not establish equivalence to ADT + ARPI.[^4][^5][^15]",
+      "source_ids": [
+        "durations-pmid-40049196",
+        "durations-pmid-40339593",
+        "handbook-eau-clinical"
+      ],
+      "location": "Methods/Procedures or abstract Methods for treatment schedule; Results/main-text response endpoints for DOR availability. Only newly added duration claims checked.; Methods/Procedures or abstract Methods for treatment schedule; Results/main-text response endpoints for DOR availability. Only newly added duration claims checked.; Table 4.3; §§5.3.3–5.3.4, 5.8.5, 6.3, 6.4.2–6.4.7, 6.6, 6.7.1–6.7.9, 7.4.3–7.4.5; exact setting-specific passages read from full PDF",
+      "chapter_location": "evidence.md:81",
+      "section": "Approved drugs and regimens",
+      "verification": "source-scope-retained",
+      "limitations": [
+        "Preserve source-specific access and prior audit scope; mixed clinical interpretation is not an independent review approval."
+      ]
+    },
+    {
+      "id": "handbook-final-16",
+      "text": "| ADT[^15] | PSA/testosterone, creatinine, liver/metabolic tests every 3–6 months; baseline glucose/HbA1c, lipids, ECG and DXA. Review cardiovascular disease, falls, mood, fatigue and sexual function. DXA at least every 2 years if no bone-protective drug.[^15] | Explain hot flushes, sexual dysfunction, bone/muscle loss and delayed testosterone recovery after finite therapy. Correct electrolytes; consider ECG/electrolyte monitoring with QT risk. New weakness, sensory loss or urinary retention requires urgent assessment; do not wait for PSA review.[^15][^16] |",
+      "source_ids": [
+        "handbook-eau-clinical",
+        "handbook-orgovyx"
+      ],
+      "location": "Table 4.3; §§5.3.3–5.3.4, 5.8.5, 6.3, 6.4.2–6.4.7, 6.6, 6.7.1–6.7.9, 7.4.3–7.4.5; exact setting-specific passages read from full PDF; §§1–2, 5, 7, 12.3; oral ADT dosing, interruption, interactions and QT monitoring",
+      "chapter_location": "evidence.md:87",
+      "section": "Counseling, toxicity, and monitoring",
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "handbook-final-17",
+      "text": "| Focal SABR / MDT alone | ORIOLE reported no grade ≥3 toxicity; STOMP reported six grade 1 events and no grade 2–5 toxicity in the MDT arm.[^2][^3] | Small samples do not exclude serious late injury; prior RT and target proximity matter.[^3][^9] |",
+      "source_ids": [
+        "local-2",
+        "durations-pmid-32215577",
+        "durations-pmid-31500605"
+      ],
+      "location": "Abstract Patients/Methods and Results: surveillance schedule, ADT triggers, 80% CI; Methods/Procedures or abstract Methods for treatment schedule; Results/main-text response endpoints for DOR availability. Only newly added duration claims checked.; Methods/Procedures or abstract Methods for treatment schedule; Results/main-text response endpoints for DOR availability. Only newly added duration claims checked.",
+      "chapter_location": "evidence.md:92",
+      "section": "Counseling, toxicity, and monitoring",
+      "verification": "source-scope-retained",
+      "limitations": [
+        "Preserve source-specific access and prior audit scope; mixed clinical interpretation is not an independent review approval."
+      ]
+    },
+    {
+      "id": "handbook-final-18",
+      "text": "| SBRT + short ADT | RADIOSA reported one grade 3 ureteric stenosis in the SBRT + ADT arm and no treatment-related deaths; 22 grade 1 ADT-related events resolved by last follow-up. Events are counts, not a comparative incidence estimate.[^4] | Discuss urinary/bowel injury and temporary hormonal symptoms without promising full or rapid testosterone recovery.[^4][^10] |",
+      "source_ids": [
+        "durations-pmid-40049196",
+        "local-10"
+      ],
+      "location": "Methods/Procedures or abstract Methods for treatment schedule; Results/main-text response endpoints for DOR availability. Only newly added duration claims checked.; Follow-up §7.4 hormonal monitoring",
+      "chapter_location": "evidence.md:93",
+      "section": "Counseling, toxicity, and monitoring",
+      "verification": "source-scope-retained",
+      "limitations": [
+        "Preserve source-specific access and prior audit scope; mixed clinical interpretation is not an independent review approval."
+      ]
+    },
+    {
+      "id": "handbook-final-19",
+      "text": "| Elective nodal RT versus focal MDT, both + ADT | PEACE V-STORM grade 3 urinary incontinence 10% with elective nodal treatment versus 6% with MDT; grade 3 diarrhea 2% versus 1%. No treatment-related deaths.[^5] | Discuss baseline continence and pelvic RT morbidity before field selection.[^5] |",
+      "source_ids": [
+        "durations-pmid-40339593"
+      ],
+      "location": "Methods/Procedures or abstract Methods for treatment schedule; Results/main-text response endpoints for DOR availability. Only newly added duration claims checked.",
+      "chapter_location": "evidence.md:94",
+      "section": "Counseling, toxicity, and monitoring",
+      "verification": "source-scope-retained",
+      "limitations": [
+        "Preserve source-specific access and prior audit scope; mixed clinical interpretation is not an independent review approval."
+      ]
+    },
+    {
+      "id": "handbook-final-20",
+      "text": "| MDT/RT: urinary or bowel injury | Ask about hematuria, retention, diarrhea or rectal bleeding; escalating symptoms need radiation-oncology assessment. For reirradiation, review cumulative dose before treatment.[^5][^9] |",
+      "source_ids": [
+        "durations-pmid-40339593",
+        "durations-pmid-31500605"
+      ],
+      "location": "Methods/Procedures or abstract Methods for treatment schedule; Results/main-text response endpoints for DOR availability. Only newly added duration claims checked.; Methods/Procedures or abstract Methods for treatment schedule; Results/main-text response endpoints for DOR availability. Only newly added duration claims checked.",
+      "chapter_location": "evidence.md:100",
+      "section": "Counseling, toxicity, and monitoring",
+      "verification": "source-scope-retained",
+      "limitations": [
+        "Preserve source-specific access and prior audit scope; mixed clinical interpretation is not an independent review approval."
+      ]
+    },
+    {
+      "id": "handbook-final-21",
+      "text": "| ADT: fatigue, bone and metabolic harm | Baseline bone and cardiovascular/metabolic review; monitor every 3–6 months. Same-trial overall comparable toxicity rates were not available for every hormonal schedule; do not import rates from another setting.[^4][^10] |",
+      "source_ids": [
+        "durations-pmid-40049196",
+        "local-10"
+      ],
+      "location": "Methods/Procedures or abstract Methods for treatment schedule; Results/main-text response endpoints for DOR availability. Only newly added duration claims checked.; Follow-up §7.4 hormonal monitoring",
+      "chapter_location": "evidence.md:101",
+      "section": "Counseling, toxicity, and monitoring",
+      "verification": "source-scope-retained",
+      "limitations": [
+        "Preserve source-specific access and prior audit scope; mixed clinical interpretation is not an independent review approval."
+      ]
+    },
+    {
+      "id": "handbook-final-22",
+      "text": "| New focal pain or neurologic symptoms | Prompt evaluation rather than waiting for scheduled PSA/imaging; suspected cord compression is an emergency.[^1] |",
+      "source_ids": [
+        "local-1"
+      ],
+      "location": "Treatment §§6.4.5 nodal recurrence, 6.6.7 MDT, 6.7.12 cord compression",
+      "chapter_location": "evidence.md:102",
+      "section": "Counseling, toxicity, and monitoring",
+      "verification": "source-scope-retained",
+      "limitations": [
+        "Preserve source-specific access and prior audit scope; mixed clinical interpretation is not an independent review approval."
+      ]
+    },
+    {
+      "id": "reviewer-fix-1-0-1",
+      "text": "| Germline / somatic panels | For established metastatic disease, assess HRR and MMR alterations using appropriate tissue or ctDNA and germline testing.[^15] | Actionable variants and hereditary risk are separate from MDT curability.[^15] |",
+      "source_ids": [
+        "handbook-eau-clinical",
+        "handbook-eau-clinical"
+      ],
+      "location": "Table 4.3; §§5.3.3–5.3.4, 5.8.5, 6.3, 6.4.2–6.4.7, 6.6, 6.7.1–6.7.9, 7.4.3–7.4.5; exact setting-specific passages read from full PDF; Table 4.3; §§5.3.3–5.3.4, 5.8.5, 6.3, 6.4.2–6.4.7, 6.6, 6.7.1–6.7.9, 7.4.3–7.4.5; exact setting-specific passages read from full PDF",
+      "chapter_location": "evidence.md",
+      "verification": "reviewed-source-supported",
+      "limitations": [
+        "Independent review revision; source-specific access boundaries retained."
+      ]
+    },
+    {
+      "id": "reviewer-fix-1-1-0",
+      "text": "- Prescribing/monitoring: selected regimen ***, regulatory status ***, component dose/schedule ***, planned stop date/rule ***, baseline safety checks ***, next monitoring ***.[^15]",
+      "source_ids": [
+        "handbook-eau-clinical"
+      ],
+      "location": "Table 4.3; §§5.3.3–5.3.4, 5.8.5, 6.3, 6.4.2–6.4.7, 6.6, 6.7.1–6.7.9, 7.4.3–7.4.5; exact setting-specific passages read from full PDF",
+      "chapter_location": "dotphrase.md",
+      "verification": "reviewed-source-supported",
+      "limitations": [
+        "Independent review revision; source-specific access boundaries retained."
+      ]
+    }
+  ],
+  "revision_history": [
+    {
+      "date": "2026-10-21",
+      "reason": "Independent journal-editor review consolidated repeated prose and paired counseling while retaining setting-specific guidance, source limits and prescribing details.",
+      "changes": [
+        {
+          "file": "evidence.md",
+          "previous_lines": [
+            "Review scope: 2026-10-21 new diagnosis/staging/workup organization, commercial-test decision context, prescribing and monitoring additions; prior clinical text retained with its existing source-specific limitations. Independent review pending; no blanket recertification of legacy outcomes.",
+            "| Germline / somatic panels | For established metastatic disease, assess HRR and MMR alterations using appropriate tissue or ctDNA and germline testing.[^15] | Actionable variants and hereditary risk are separate from MDT curability, selection among nmCRPC ARPIs, or confirmation of histologic transformation.[^15] |"
+          ],
+          "replacement_lines": [
+            "Review scope: 2026-10-21 new diagnosis/staging/workup organization, commercial-test decision context, prescribing and monitoring additions; prior clinical text retained with its existing source-specific limitations. Independent review status is recorded separately; no blanket recertification of legacy outcomes.",
+            "| Germline / somatic panels | For established metastatic disease, assess HRR and MMR alterations using appropriate tissue or ctDNA and germline testing.[^15] | Actionable variants and hereditary risk are separate from MDT curability.[^15] |"
+          ]
+        },
+        {
+          "file": "dotphrase.md",
+          "previous_lines": [
+            "- Disease-state review: diagnosis ***, stage/imaging ***, risk group ***, workup completed ***, and commercial-test question/result ***; testing interpreted within the validated setting.[^15]",
+            "- Prescribing/monitoring: selected regimen ***, regulatory status ***, component dose/schedule ***, planned stop date/rule ***, baseline safety checks ***, next monitoring ***. Discussed common burdens, urgent toxicity symptoms and persistent functional effects using the chapter’s regimen-specific counseling.[^15]"
+          ],
+          "replacement_lines": [
+            "- Prescribing/monitoring: selected regimen ***, regulatory status ***, component dose/schedule ***, planned stop date/rule ***, baseline safety checks ***, next monitoring ***.[^15]"
+          ]
+        }
+      ]
+    }
+  ],
+  "historical_claims": [
+    {
+      "id": "handbook-final-9",
+      "text": "| Germline / somatic panels | For established metastatic disease, assess HRR and MMR alterations using appropriate tissue or ctDNA and germline testing.[^15] | Actionable variants and hereditary risk are separate from MDT curability, selection among nmCRPC ARPIs, or confirmation of histologic transformation.[^15] |",
+      "source_ids": [
+        "handbook-eau-clinical"
+      ],
+      "location": "Table 4.3; §§5.3.3–5.3.4, 5.8.5, 6.3, 6.4.2–6.4.7, 6.6, 6.7.1–6.7.9, 7.4.3–7.4.5; exact setting-specific passages read from full PDF",
+      "chapter_location": "evidence.md:42",
+      "section": "Commercial tests",
+      "verification": "verified",
+      "limitations": [],
+      "current_status": "superseded-by-independent-review",
+      "archived_at": "2026-10-21"
+    }
+  ],
+  "presentation_revisions": [
+    {
+      "date": "2026-10-26",
+      "scope": "Landmark table takeaways condensed from existing cited outcomes/clinical selection text. Original source-verification scope retained; not a new re-extraction of legacy evidence.",
+      "row_mappings": [
+        {
+          "original": "| STOMP, N=62[^2] | Asymptomatic BCR, ≤3 extracranial choline-PET lesions[^2] | Surgery/SBRT to all lesions[^2] Finite local procedure/course; exact SBRT schedule not verified in the accessed primary abstract.[^2] | Surveillance[^2] Ongoing surveillance; no planned drug course.[^2] | ADT-free survival[^2] | Median 21 vs 13 months; HR 0.60 (80% CI 0.40–0.90), P=0.11.[^2] | Phase II, 80% CI; no modern intensified systemic comparator.[^2] |",
+          "reorganized": "| STOMP, N=62[^2] | Asymptomatic BCR, ≤3 extracranial choline-PET lesions[^2] | Surgery/SBRT to all lesions[^2] Finite local procedure/course; exact SBRT schedule not verified in the accessed primary abstract.[^2] | Surveillance[^2] Ongoing surveillance; no planned drug course.[^2] | ADT-free survival[^2] | Median 21 vs 13 months; HR 0.60 (80% CI 0.40–0.90), P=0.11.[^2] | MDT showed an ADT-delay signal versus surveillance.[^2] Phase II, 80% CI; no modern intensified systemic comparator.[^2] |"
+        },
+        {
+          "original": "| ORIOLE, N=54[^3] | Recurrent hormone-sensitive disease, 1–3 conventional-imaging lesions; no ADT within 6 months[^3] | SABR, n=36[^3] One SABR course to all lesions: 19.5–48 Gy in 3–5 fractions.[^3] | Observation, n=18[^3] Observation; no protocol ADT course.[^3] | Composite progression at 6 months[^3] | Progression 19% vs 61%; PFS HR 0.30 (95% CI 0.11–0.81), median not reached vs 5.8 months.[^3] | Small phase II; PSMA PET was used as a research correlate; no OS-equivalence conclusion.[^3] |",
+          "reorganized": "| ORIOLE, N=54[^3] | Recurrent hormone-sensitive disease, 1–3 conventional-imaging lesions; no ADT within 6 months[^3] | SABR, n=36[^3] One SABR course to all lesions: 19.5–48 Gy in 3–5 fractions.[^3] | Observation, n=18[^3] Observation; no protocol ADT course.[^3] | Composite progression at 6 months[^3] | Progression 19% vs 61%; PFS HR 0.30 (95% CI 0.11–0.81), median not reached vs 5.8 months.[^3] | SABR reduced early progression compared with observation.[^3] Small phase II; PSMA PET was used as a research correlate; no OS-equivalence conclusion.[^3] |"
+        },
+        {
+          "original": "| RADIOSA, N=105 randomized; 102 assessed[^4] | ≤3 metachronous nodal/bone lesions on next-generation imaging, ECOG 0–1[^4] | SBRT + 6 months ADT[^4] SBRT 30 Gy/3 alternate-day fractions (site-adapted alternatives allowed) + total ADT 6 months.[^4] | SBRT alone[^4] Same finite SBRT alone.[^4] | Clinical PFS[^4] | Median 32.2 vs 15.1 months; HR 0.43 (95% CI 0.26–0.72), P=0.0010; median follow-up 31 months.[^4] | Single-center phase II; not a comparison with continuous ADT + ARPI.[^4] |",
+          "reorganized": "| RADIOSA, N=105 randomized; 102 assessed[^4] | ≤3 metachronous nodal/bone lesions on next-generation imaging, ECOG 0–1[^4] | SBRT + 6 months ADT[^4] SBRT 30 Gy/3 alternate-day fractions (site-adapted alternatives allowed) + total ADT 6 months.[^4] | SBRT alone[^4] Same finite SBRT alone.[^4] | Clinical PFS[^4] | Median 32.2 vs 15.1 months; HR 0.43 (95% CI 0.26–0.72), P=0.0010; median follow-up 31 months.[^4] | Adding finite ADT improved clinical PFS over SBRT alone.[^4] Single-center phase II; not a comparison with continuous ADT + ARPI.[^4] |"
+        },
+        {
+          "original": "| EXTEND continuous-ADT basket, N=87[^7] | Oligometastatic prostate cancer, broader than the strictly metachronous subgroup[^7] | MDT + continuous ADT[^7] Finite MDT course + continuous ADT; no fixed cessation date in retrieved abstract.[^7] | Continuous ADT[^7] Continuous ADT; no fixed cessation date in retrieved abstract.[^7] | PFS[^7] | Median 47 vs 22 months; HR 0.50, one-sided P=0.036. Abstract did not supply a CI.[^7] | Independently randomized basket; separate from the intermittent basket. No OS claim.[^7] |",
+          "reorganized": "| EXTEND continuous-ADT basket, N=87[^7] | Oligometastatic prostate cancer, broader than the strictly metachronous subgroup[^7] | MDT + continuous ADT[^7] Finite MDT course + continuous ADT; no fixed cessation date in retrieved abstract.[^7] | Continuous ADT[^7] Continuous ADT; no fixed cessation date in retrieved abstract.[^7] | PFS[^7] | Median 47 vs 22 months; HR 0.50, one-sided P=0.036. Abstract did not supply a CI.[^7] | Adding MDT improved PFS in the continuous-ADT basket.[^7] Independently randomized basket; separate from the intermittent basket. No OS claim.[^7] |"
+        }
+      ]
+    }
+  ]
+}

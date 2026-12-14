@@ -1,0 +1,1266 @@
+{
+  "sources": [
+    {
+      "id": "decipher-salvage",
+      "title": "Validation of a 22-Gene Genomic Classifier in Patients With Recurrent Prostate Cancer: An Ancillary Study of the NRG/RTOG 9601 Randomized Clinical Trial.",
+      "pmid": "33570548",
+      "doi": "10.1001/jamaoncol.2020.7671",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/33570548/",
+      "source_year": 2021,
+      "access": "full-text",
+      "location": "Methods GC analysis and power; Results interaction analysis; Discussion limitations",
+      "retrieved_at": "2026-10-19",
+      "citation_number": 9
+    },
+    {
+      "id": "artera-postrp",
+      "title": "Development and Validation of a Multimodal Artificial Intelligence-derived Digital Pathology-based Biomarker Predicting Metastasis Among Patients with Biochemical Recurrence After Radical Prostatectomy in NRG/RTOG Trials.",
+      "pmid": "41436315",
+      "doi": "10.1016/j.eururo.2025.12.007",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41436315/",
+      "source_year": 2025,
+      "access": "full-text",
+      "location": "Methods development/validation split; Results Figure 4 (SRT-only vs SRT+HT) and interaction P=.3; Discussion",
+      "retrieved_at": "2026-10-19",
+      "citation_number": 10,
+      "current_review_limitation": "2026-10-21: original abstract read; PMID42816308 corrigendum text unavailable. Original full-text audit remains historical, not newly recertified."
+    },
+    {
+      "id": "hd-long",
+      "title": "Duration of androgen deprivation therapy with postoperative radiotherapy for prostate cancer: a comparison of long-course versus short-course androgen deprivation therapy in the RADICALS-HD randomised trial.",
+      "pmid": "38763153",
+      "doi": "10.1016/s0140-6736(24)00549-x",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38763153/",
+      "source_year": 2024,
+      "access": "abstract quantitative extraction; PMC Methods also retrieved",
+      "location": "Abstract Methods/Findings; postoperative RT, MFS includes death from any cause, grade ≥3 toxicity",
+      "retrieved_at": "2026-10-19",
+      "citation_number": 11
+    },
+    {
+      "id": "hd-short",
+      "title": "Adding 6 months of androgen deprivation therapy to postoperative radiotherapy for prostate cancer: a comparison of short-course versus no androgen deprivation therapy in the RADICALS-HD randomised controlled trial.",
+      "pmid": "38763154",
+      "doi": "10.1016/s0140-6736(24)00548-8",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38763154/",
+      "source_year": 2024,
+      "access": "abstract quantitative extraction; PMC Methods also retrieved",
+      "location": "Abstract Methods/Findings: N=1480, six months vs no ADT, MFS and grade ≥3 toxicity",
+      "retrieved_at": "2026-10-19",
+      "citation_number": 12
+    },
+    {
+      "id": "port-ipd",
+      "title": "Hormone therapy use and duration with postoperative radiotherapy for recurrent prostate cancer: an individual patient data meta-analysis.",
+      "pmid": "41765025",
+      "doi": "10.1016/s0140-6736(26)00137-6",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41765025/",
+      "source_year": 2026,
+      "access": "abstract-only; PMC full-text attempt unsuccessful",
+      "location": "Abstract Methods/Findings: six-trial IPD analysis; OS and PSA/duration interactions",
+      "retrieved_at": "2026-10-19",
+      "citation_number": 13
+    },
+    {
+      "id": "durations-eau-definitions",
+      "title": "EAU Prostate Cancer Guidelines 2026",
+      "url": "https://d56bochluxqnz.cloudfront.net/documents/full-guideline/EAU-EANM-ESTRO-ESUR-ISUP-SIOG-Guidelines-on-Prostate-Cancer-2026_2026-03-12-221052_zxex.pdf",
+      "location": "Table 4.3 p21; §§6.3.6.a p98, 6.4.2 p101, 6.6 pp120–129, 6.7.1/6.7.4 pp130–131, 6.7.9 p140 (printed pages)",
+      "access": "official full guideline PDF; chapter webpage unavailable",
+      "retrieved_at": "2026-10-21",
+      "citation_number": 14
+    },
+    {
+      "id": "durations-pmid-31629656",
+      "title": "[Carrie et al. (2019). GETUG-AFU 16. *Lancet Oncology*. PMID: 31629656](https://pubmed.ncbi.nlm.nih.gov/31629656/)",
+      "pmid": "31629656",
+      "doi": null,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/31629656/",
+      "citation_number": 1,
+      "access": "primary abstract only; no usable PMC manuscript retrieved",
+      "location": "Methods/Procedures or abstract Methods for treatment schedule; Results/main-text response endpoints for DOR availability. Only newly added duration claims checked.",
+      "retrieved_at": "2026-10-21"
+    },
+    {
+      "id": "durations-pmid-28146658",
+      "title": "[Shipley et al. (2017). RTOG 9601. *New England Journal of Medicine*. PMID: 28146658](https://pmc.ncbi.nlm.nih.gov/articles/PMC5444881/)",
+      "pmid": "28146658",
+      "doi": "10.1056/NEJMoa1607529",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5444881/",
+      "citation_number": 2,
+      "access": "primary full text (PMC/BioC/efetch/Europe PMC)",
+      "location": "Methods/Procedures or abstract Methods for treatment schedule; Results/main-text response endpoints for DOR availability. Only newly added duration claims checked.",
+      "retrieved_at": "2026-10-21"
+    },
+    {
+      "id": "durations-pmid-35569466",
+      "title": "[Pollack et al. (2022). SPPORT. *Lancet*. PMID: 35569466](https://pubmed.ncbi.nlm.nih.gov/35569466/)",
+      "pmid": "35569466",
+      "doi": "10.1016/S0140-6736(21)01790-6",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9819649/",
+      "citation_number": 3,
+      "access": "primary full text (PMC/BioC/efetch/Europe PMC)",
+      "location": "Methods/Procedures or abstract Methods for treatment schedule; Results/main-text response endpoints for DOR availability. Only newly added duration claims checked.",
+      "retrieved_at": "2026-10-21"
+    },
+    {
+      "id": "durations-pmid-33570548",
+      "title": "[Validation of a 22-Gene Genomic Classifier in Patients With Recurrent Prostate Cancer: An Ancillary Study of the NRG/RTOG 9601 Randomized Clinical Trial. (2021). PMID 33570548](https://pubmed.ncbi.nlm.nih.gov/33570548/); [DOI 10.1001/jamaoncol.2020.7671](https://doi.org/10.1001/jamaoncol.2020.7671); [PMC full text](https://pmc.ncbi.nlm.nih.gov/articles/PMC7879385/). Methods GC analysis and power; Results interaction analysis; Discussion limitations; full-text, retrieved 2026-10-19.",
+      "pmid": "33570548",
+      "doi": "10.1001/jamaoncol.2020.7671",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7879385/",
+      "citation_number": 9,
+      "access": "primary full text (PMC/BioC/efetch/Europe PMC)",
+      "location": "Methods/Procedures or abstract Methods for treatment schedule; Results/main-text response endpoints for DOR availability. Only newly added duration claims checked.",
+      "retrieved_at": "2026-10-21"
+    },
+    {
+      "id": "durations-pmid-38763153",
+      "title": "[Duration of androgen deprivation therapy with postoperative radiotherapy for prostate cancer: a comparison of long-course versus short-course androgen deprivation therapy in the RADICALS-HD randomised trial. (2024). PMID 38763153](https://pubmed.ncbi.nlm.nih.gov/38763153/); [DOI 10.1016/s0140-6736(24)00549-x](https://doi.org/10.1016/s0140-6736(24)00549-x); [PMC full text](https://pmc.ncbi.nlm.nih.gov/articles/PMC7616389/). Abstract Methods/Findings; postoperative RT, MFS includes death from any cause, grade ≥3 toxicity; abstract quantitative extraction; PMC Methods also retrieved, retrieved 2026-10-19.",
+      "pmid": "38763153",
+      "doi": "10.1016/S0140-6736(24)00549-X",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7616389/",
+      "citation_number": 11,
+      "access": "primary full text (PMC/BioC/efetch/Europe PMC)",
+      "location": "Methods/Procedures or abstract Methods for treatment schedule; Results/main-text response endpoints for DOR availability. Only newly added duration claims checked.",
+      "retrieved_at": "2026-10-21"
+    },
+    {
+      "id": "durations-pmid-38763154",
+      "title": "[Adding 6 months of androgen deprivation therapy to postoperative radiotherapy for prostate cancer: a comparison of short-course versus no androgen deprivation therapy in the RADICALS-HD randomised controlled trial. (2024). PMID 38763154](https://pubmed.ncbi.nlm.nih.gov/38763154/); [DOI 10.1016/s0140-6736(24)00548-8](https://doi.org/10.1016/s0140-6736(24)00548-8); [PMC full text](https://pmc.ncbi.nlm.nih.gov/articles/PMC7616360/). Abstract Methods/Findings: N=1480, six months vs no ADT, MFS and grade ≥3 toxicity; abstract quantitative extraction; PMC Methods also retrieved, retrieved 2026-10-19.",
+      "pmid": "38763154",
+      "doi": "10.1016/S0140-6736(24)00548-8",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7616360/",
+      "citation_number": 12,
+      "access": "primary full text (PMC/BioC/efetch/Europe PMC)",
+      "location": "Methods/Procedures or abstract Methods for treatment schedule; Results/main-text response endpoints for DOR availability. Only newly added duration claims checked.",
+      "retrieved_at": "2026-10-21"
+    },
+    {
+      "id": "durations-pmid-41765025",
+      "title": "[Hormone therapy use and duration with postoperative radiotherapy for recurrent prostate cancer: an individual patient data meta-analysis. (2026). PMID 41765025](https://pubmed.ncbi.nlm.nih.gov/41765025/); [DOI 10.1016/s0140-6736(26)00137-6](https://doi.org/10.1016/s0140-6736(26)00137-6); [PMC full text](https://pmc.ncbi.nlm.nih.gov/articles/PMC13637963/). Abstract Methods/Findings: six-trial IPD analysis; OS and PSA/duration interactions; abstract-only; PMC full-text attempt unsuccessful, retrieved 2026-10-19.",
+      "pmid": "41765025",
+      "doi": "10.1016/S0140-6736(26)00137-6",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13637963/",
+      "citation_number": 13,
+      "access": "primary full text (PMC/BioC/efetch/Europe PMC)",
+      "location": "Methods/Procedures or abstract Methods for treatment schedule; Results/main-text response endpoints for DOR availability. Only newly added duration claims checked.",
+      "retrieved_at": "2026-10-21"
+    },
+    {
+      "id": "handbook-eau-clinical",
+      "title": "EAU Prostate Cancer Guidelines 2026",
+      "url": "https://d56bochluxqnz.cloudfront.net/documents/full-guideline/EAU-EANM-ESTRO-ESUR-ISUP-SIOG-Guidelines-on-Prostate-Cancer-2026_2026-03-12-221052_zxex.pdf",
+      "location": "Table 4.3; §§5.3.3–5.3.4, 5.8.5, 6.3, 6.4.2–6.4.7, 6.6, 6.7.1–6.7.9, 7.4.3–7.4.5; exact setting-specific passages read from full PDF",
+      "access": "primary full text",
+      "retrieved_at": "2026-10-21",
+      "citation_number": 15
+    },
+    {
+      "id": "handbook-orgovyx",
+      "title": "ORGOVYX US prescribing information",
+      "url": "https://www.orgovyx.com/content/pdfs/orgovyx-prescribing-information.pdf",
+      "location": "§§1–2, 5, 7, 12.3; oral ADT dosing, interruption, interactions and QT monitoring",
+      "access": "US regulatory prescribing information, full text",
+      "retrieved_at": "2026-10-21",
+      "citation_number": 16
+    },
+    {
+      "id": "handbook-lupron",
+      "title": "LUPRON DEPOT US prescribing information",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=cbc8f94e-7330-4465-05ad-16d64493a5dd",
+      "location": "§§1, 2.2, 5.1–5.4; advanced prostate indication, 22.5-mg IM 12-week formulation, flare and metabolic/QT precautions",
+      "citation_number": 17,
+      "access": "US regulatory prescribing information, full text",
+      "retrieved_at": "2026-10-21"
+    },
+    {
+      "id": "handbook-firmagon",
+      "title": "FIRMAGON US prescribing information",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=ab11dd8a-0fd9-4013-89ab-e114557c7e4b",
+      "location": "§§1–2, 5, 8.6–8.7; 240-mg loading/80-mg maintenance SC, QT and renal/hepatic cautions",
+      "citation_number": 18,
+      "access": "US regulatory prescribing information, full text",
+      "retrieved_at": "2026-10-21"
+    },
+    {
+      "id": "handbook-artera-correction",
+      "title": "Morgan et al. (2026). Corrigendum to Post-RP MMAI validation. European Urology. PMID42816308; DOI10.1016/j.eururo.2026.02.015",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42816308/",
+      "location": "PubMed correction link/metadata checked; correction text unavailable after publisher/PMC/EuropePMC/BioC attempts",
+      "citation_number": 19,
+      "access": "correction metadata only; full text unavailable",
+      "retrieved_at": "2026-10-21"
+    },
+    {
+      "id": "legacy-4",
+      "citation_number": 4,
+      "title": "[AUA/ASTRO/SUO Salvage Therapy guideline](https://www.auanet.org/guidelines-and-quality/guidelines/salvage-therapy-for-prostate-cancer)",
+      "url": "https://www.auanet.org/guidelines-and-quality/guidelines/salvage-therapy-for-prostate-cancer",
+      "access": "legacy citation retained; not newly recertified",
+      "location": "Original chapter source record",
+      "retrieved_at": null
+    },
+    {
+      "id": "legacy-5",
+      "citation_number": 5,
+      "title": "[NCCN Prostate Cancer](https://www.nccn.org/guidelines/guidelines-detail?id=1459)",
+      "url": "https://www.nccn.org/guidelines/guidelines-detail?id=1459",
+      "access": "legacy citation retained; not newly recertified",
+      "location": "Original chapter source record",
+      "retrieved_at": null
+    },
+    {
+      "id": "legacy-6",
+      "citation_number": 6,
+      "title": "[EAU Prostate Cancer treatment guideline](https://uroweb.org/guidelines/prostate-cancer/chapter/treatment)",
+      "url": "https://uroweb.org/guidelines/prostate-cancer/chapter/treatment",
+      "access": "legacy citation retained; not newly recertified",
+      "location": "Original chapter source record",
+      "retrieved_at": null
+    },
+    {
+      "id": "legacy-7",
+      "citation_number": 7,
+      "title": "[ESMO local and locoregional prostate cancer guideline](https://doi.org/10.1016/j.annonc.2025.12.009)",
+      "url": "https://doi.org/10.1016/j.annonc.2025.12.009",
+      "access": "legacy citation retained; not newly recertified",
+      "location": "Original chapter source record",
+      "retrieved_at": null
+    },
+    {
+      "id": "legacy-8",
+      "citation_number": 8,
+      "title": "[EA8191 / INDICATE](https://clinicaltrials.gov/study/NCT04423211)",
+      "url": "https://clinicaltrials.gov/study/NCT04423211",
+      "access": "legacy citation retained; not newly recertified",
+      "location": "Original chapter source record",
+      "retrieved_at": null
+    },
+    {
+      "id": "pet-20261026-condor",
+      "citation_number": 20,
+      "title": "Morris et al. CONDOR (2021). Diagnostic performance of 18F-DCFPyL PET/CT in BCR.",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8382991/",
+      "location": "Results, Diagnostic performance by PSA (Figure 2); Change in intended management; Discussion limitations",
+      "source_year": 2021,
+      "retrieved_at": "2026-10-26",
+      "access": "full-text",
+      "local_cache": "/tmp/handbook-oct26-pet/PMC8382991.txt",
+      "local_cache_sha256": "e1c2876b83441f13508c8cb6e8f9882313fda1ea632abcc0ac4ad6cffaabe2f2",
+      "pmid": "33622706",
+      "doi": "10.1158/1078-0432.CCR-20-4573",
+      "full_text_attempted": "PMC webpage challenged; full text retrieved through NCBI BioC XML."
+    },
+    {
+      "id": "pet-20261026-spotlight",
+      "citation_number": 21,
+      "title": "Jani et al. SPOTLIGHT (2023). Diagnostic performance and safety of 18F-rhPSMA-7.3 in suspected recurrence.",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12721651/",
+      "location": "Results detection, verified detection (Figure 2), crPPV (Figure 3); Discussion limitations",
+      "source_year": 2023,
+      "retrieved_at": "2026-10-26",
+      "access": "full-text",
+      "local_cache": "/tmp/handbook-oct26-pet/PMC12721651.txt",
+      "local_cache_sha256": "c811f7e0698a12d5463c153b4204b0d30b2b8bcf87c3e7ce6e1615a421e91a5e",
+      "pmid": "37126069",
+      "doi": "10.1097/JU.0000000000003493"
+    },
+    {
+      "id": "pet-20261026-spotlight-lowpsa",
+      "citation_number": 22,
+      "title": "SPOTLIGHT exploratory clinical-factor analysis (2024).",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11298587/",
+      "location": "Results, impact of baseline PSA, Figure 2A and Table 1",
+      "source_year": 2024,
+      "retrieved_at": "2026-10-26",
+      "access": "full-text",
+      "local_cache": "/tmp/handbook-oct26-pet/PMC11298587.txt",
+      "local_cache_sha256": "4c66f57f5a80f6828c1b584582e5dbf888b05a3ab1690cc7f002f89624b4931d",
+      "doi": "10.1016/j.adro.2024.101532",
+      "full_text_attempted": "PMC webpage challenged; full text retrieved through NCBI BioC XML."
+    },
+    {
+      "id": "pet-20261026-pylarify-label",
+      "citation_number": 23,
+      "title": "Pylarify US prescribing information, revised March 2023.",
+      "url": "https://www.pylarify.com/sites/default/files/resources/prescribing-information.pdf",
+      "location": "Sections 1, 2.2–2.4, 5, 7 and 17",
+      "source_year": 2023,
+      "retrieved_at": "2026-10-26",
+      "access": "full-text",
+      "local_cache": "/tmp/handbook-oct26-pet/pylarify.txt",
+      "local_cache_sha256": "5b4524ac19479fb30da45ae07fee8b0207065488e32495c477b451d3a063e156"
+    },
+    {
+      "id": "pet-20261026-posluma-label",
+      "citation_number": 24,
+      "title": "Posluma US prescribing information, revised May 2023. DailyMed listing updated July 25, 2026.",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=907ac4a4-a088-4826-ab50-cfc31985c9d4",
+      "location": "Sections 1, 2.2–2.4, 5, 7 and 17",
+      "source_year": 2023,
+      "retrieved_at": "2026-10-26",
+      "access": "full-text",
+      "local_cache": "/tmp/handbook-oct26-pet/posluma.txt",
+      "local_cache_sha256": "ea9973d30fcbfe1e57fc0ed2bafb67e575bb6d8053ccec142378085ad2a164d0"
+    },
+    {
+      "id": "pet-20261026-aua-pet",
+      "citation_number": 25,
+      "title": "AUA/ASTRO/SUO Salvage Therapy Guideline (2024).",
+      "url": "https://www.auanet.org/documents/Guidelines/PDF/2024%20Guidelines/STPC%20Unabridged%20Final.pdf",
+      "location": "Statements 1–3 and Statement 12 discussion, printed page 16",
+      "source_year": 2024,
+      "retrieved_at": "2026-10-26",
+      "access": "Official full guideline text cached 2026-10-21 and reread 2026-10-26; fresh URLs returned 403/login redirect.",
+      "local_cache": "/tmp/handbook-oct26-pet/aua.txt",
+      "local_cache_sha256": "be4b68b3ed89bfcbbbe375d051b311f3fb99f2c2da0e7d70ef3ff5f1942d543c"
+    },
+    {
+      "id": "dasl-hicap-esmo-2026",
+      "title": "Niazi et al. DASL-HiCaP / ANZUP1801. ESMO 2026 LBA4",
+      "url": "https://s3.eu-central-1.amazonaws.com/m-anage.com.storage.esmo/static/esmo2026_abstracts/LBA4.html.pdf",
+      "registry_id": "NCT04136353",
+      "source_year": 2026,
+      "access": "primary conference abstract PDF read; full journal report not located in targeted search",
+      "location": "Page 1 Background, Methods, Results and endpoint table",
+      "retrieved_at": "2026-10-27",
+      "citation_number": 26
+    }
+  ],
+  "claims": [
+    {
+      "id": "commercial-evidence.md-53",
+      "text": "The choice to add ADT and the choice to extend it are separate questions. These trials were not selected by Decipher or Artera; use their population, PSA distribution, endpoints and morbidity when discussing a commercial result.[^11][^12][^13]",
+      "source_ids": [
+        "hd-long",
+        "hd-short",
+        "port-ipd"
+      ],
+      "location": "Abstract Methods/Findings; postoperative RT, MFS includes death from any cause, grade ≥3 toxicity; Abstract Methods/Findings: N=1480, six months vs no ADT, MFS and grade ≥3 toxicity; Abstract Methods/Findings: six-trial IPD analysis; OS and PSA/duration interactions",
+      "verification": "verified",
+      "chapter_location": "evidence.md:57",
+      "section": "Landmark evidence",
+      "limitations": [
+        "Scoped clinical interpretation; preserve the source-specific access and study-design limitations."
+      ]
+    },
+    {
+      "id": "commercial-evidence.md-58",
+      "text": "| MARCAP IPD meta-analysis, 2026 | Six postoperative-RT randomized trials, N=6,057; hormone therapy addition | OS HR 0.87 (95% CI 0.76–1.01), P=.06. OS interaction by pre-RT PSA >0.5 versus ≤0.5: P=.02; duration interaction P=.17.[^13] | Overall OS benefit not statistically established. PSA modifies the discussion; do not delay salvage RT to cross 0.5 or turn a subgroup/model threshold into a treatment prerequisite. Abstract-only extraction.[^13] |",
+      "source_ids": [
+        "port-ipd"
+      ],
+      "location": "Abstract Methods/Findings: six-trial IPD analysis; OS and PSA/duration interactions",
+      "verification": "verified",
+      "chapter_location": "evidence.md:62",
+      "section": "Landmark evidence",
+      "limitations": [
+        "Scoped clinical interpretation; preserve the source-specific access and study-design limitations."
+      ]
+    },
+    {
+      "id": "commercial-evidence.md-59",
+      "text": "| RADICALS-HD long versus short, 2024 | N=1,523, postoperative RT, M0, PSA <5; 24 versus 6 months ADT | 10-year MFS 78.1% versus 71.9%; HR 0.773 (95% CI 0.612–0.975). Grade ≥3 toxicity 19% versus 14%.[^11] | Longer treatment improved MFS at additional morbidity; MFS includes death from any cause. Not a biomarker-selected trial.[^11] |",
+      "source_ids": [
+        "hd-long"
+      ],
+      "location": "Abstract Methods/Findings; postoperative RT, MFS includes death from any cause, grade ≥3 toxicity",
+      "verification": "verified",
+      "chapter_location": "evidence.md:63",
+      "section": "Landmark evidence",
+      "limitations": [
+        "Scoped clinical interpretation; preserve the source-specific access and study-design limitations."
+      ]
+    },
+    {
+      "id": "commercial-evidence.md-60",
+      "text": "| RADICALS-HD short versus none, 2024 | N=1,480, postoperative RT; 6 months ADT versus none | 10-year MFS 80.4% versus 79.2%; HR 0.886 (95% CI 0.688–1.140), P=.35.[^12] | No significant MFS improvement in this comparison; different case mix from the long-versus-short comparison. Do not compare their control-arm rates as if randomized together.[^12][^11] |",
+      "source_ids": [
+        "hd-long",
+        "hd-short"
+      ],
+      "location": "Abstract Methods/Findings; postoperative RT, MFS includes death from any cause, grade ≥3 toxicity; Abstract Methods/Findings: N=1480, six months vs no ADT, MFS and grade ≥3 toxicity",
+      "verification": "verified",
+      "chapter_location": "evidence.md:64",
+      "section": "Landmark evidence",
+      "limitations": [
+        "Scoped clinical interpretation; preserve the source-specific access and study-design limitations."
+      ]
+    },
+    {
+      "id": "commercial-evidence.md-82",
+      "text": "Decipher RP: RTOG 9601 supports independent metastatic-risk prognosis, but hormone-treatment interactions were nonsignificant (DM P=.80; OS P=.76). The tested intervention was two years bicalutamide, so it does not prescribe a current GnRH-based duration.[^9]",
+      "source_ids": [
+        "decipher-salvage"
+      ],
+      "location": "Methods GC analysis and power; Results interaction analysis; Discussion limitations",
+      "verification": "verified",
+      "chapter_location": "evidence.md:86",
+      "section": "Biomarkers",
+      "limitations": [
+        "Scoped clinical interpretation; preserve the source-specific access and study-design limitations."
+      ]
+    },
+    {
+      "id": "commercial-dotphrase.md-13",
+      "text": "- ADT-duration counseling: RADICALS-HD reported 10-year MFS 78.1% with 24 months versus 71.9% with 6 months ADT; grade ≥3 toxicity 19% versus 14%. The 2026 postoperative IPD analysis did not show a statistically significant overall OS benefit from adding hormone therapy (HR 0.87, 95% CI 0.76–1.01). Discuss disease-control benefit and morbidity separately.[^11][^13]",
+      "source_ids": [
+        "hd-long",
+        "port-ipd"
+      ],
+      "location": "Abstract Methods/Findings; postoperative RT, MFS includes death from any cause, grade ≥3 toxicity; Abstract Methods/Findings: six-trial IPD analysis; OS and PSA/duration interactions",
+      "verification": "verified",
+      "chapter_location": "dotphrase.md:13",
+      "section": "Header",
+      "limitations": [
+        "Scoped clinical interpretation; preserve the source-specific access and study-design limitations."
+      ]
+    },
+    {
+      "id": "duration-20261021-getug-afu-16",
+      "text": "RT 66 Gy/33 fractions over 7 weeks; goserelin 10.8 mg at RT start and month 3 (6-month ADT course).[^1] Same finite RT course without goserelin.[^1]",
+      "source_ids": [
+        "durations-pmid-31629656"
+      ],
+      "section": "Landmark evidence",
+      "chapter_location": "evidence.md: Landmark evidence row GETUG-AFU 16",
+      "location": "Source-specific Methods/Procedures, regulatory label Clinical Studies, or named registry Results outcome; see source records",
+      "verification": "verified",
+      "limitations": [
+        "Only added duration/DOR content was checked; preexisting table outcomes are outside this scoped audit.",
+        "No DOR value is inferred from PFS or time on treatment."
+      ]
+    },
+    {
+      "id": "duration-20261021-rtog-9601",
+      "text": "RT 64.8 Gy/36 fractions; bicalutamide 150 mg/day for 24 months.[^2] Same RT plus placebo for 24 months.[^2]",
+      "source_ids": [
+        "durations-pmid-28146658"
+      ],
+      "section": "Landmark evidence",
+      "chapter_location": "evidence.md: Landmark evidence row RTOG 9601",
+      "location": "Source-specific Methods/Procedures, regulatory label Clinical Studies, or named registry Results outcome; see source records",
+      "verification": "verified",
+      "limitations": [
+        "Only added duration/DOR content was checked; preexisting table outcomes are outside this scoped audit.",
+        "No DOR value is inferred from PFS or time on treatment."
+      ]
+    },
+    {
+      "id": "duration-20261021-spport",
+      "text": "Prostate-bed 64.8–70.2 Gy in 1.8-Gy fractions; pelvic nodes 45 Gy; total ADT 4–6 months.[^3] Same finite prostate-bed RT alone; intermediate arm adds 4–6 months ADT.[^3]",
+      "source_ids": [
+        "durations-pmid-35569466"
+      ],
+      "section": "Landmark evidence",
+      "chapter_location": "evidence.md: Landmark evidence row SPPORT",
+      "location": "Source-specific Methods/Procedures, regulatory label Clinical Studies, or named registry Results outcome; see source records",
+      "verification": "verified",
+      "limitations": [
+        "Only added duration/DOR content was checked; preexisting table outcomes are outside this scoped audit.",
+        "No DOR value is inferred from PFS or time on treatment."
+      ]
+    },
+    {
+      "id": "definition-20261021",
+      "text": "Post-prostatectomy persistent or recurrent PSA prompting potentially curative postoperative RT, without established distant metastatic disease. Salvage describes treatment of suspected recurrence; trial PSA windows are eligibility criteria, not universal definitions.",
+      "source_ids": [
+        "durations-eau-definitions"
+      ],
+      "section": "Who this applies to",
+      "chapter_location": "evidence.md: Disease-state definition/reference scope",
+      "location": "EAU 2026 sections specified in source record",
+      "verification": "verified",
+      "limitations": [
+        "Risk/eligibility classifications are not interchangeable across trials."
+      ]
+    },
+    {
+      "id": "duration-counseling-20261021",
+      "text": "- Treatment duration: Name the selected RT course and total hormonal duration: GETUG-AFU 16 used 6 months goserelin exposure; SPPORT 4–6 months ADT; RTOG 9601 24 months bicalutamide. RADICALS-HD compared 24 versus 6 months; this is separate from the decision to add any ADT.[^1][^2][^3][^11]",
+      "source_ids": [
+        "hd-long",
+        "durations-pmid-31629656",
+        "durations-pmid-28146658",
+        "durations-pmid-35569466",
+        "durations-pmid-38763153"
+      ],
+      "section": "Paired counseling",
+      "chapter_location": "dotphrase.md: Treatment duration/Duration interpretation",
+      "location": "Same trial Methods and source limitations as the evidence-page duration review",
+      "verification": "verified",
+      "limitations": [
+        "No duration-of-response estimate is used as a mandatory stopping date."
+      ]
+    },
+    {
+      "id": "duration-special-15",
+      "text": "MARCAP IPD meta-analysis, 2026: Six postoperative-RT randomized trials, N=6,057; hormone therapy addition; protocol-specific finite courses, not one uniform intervention duration",
+      "source_ids": [
+        "port-ipd",
+        "durations-pmid-41765025"
+      ],
+      "location": "Methods treatment schedules or assay-study design; original efficacy not recertified",
+      "chapter_location": "evidence.md Landmark evidence row MARCAP IPD meta-analysis, 2026",
+      "section": "Landmark evidence",
+      "verification": "verified-with-limitations",
+      "limitations": [
+        "Observational assay studies do not assign a uniform treatment duration.",
+        "Some source reports remain abstract-only as documented in source records."
+      ]
+    },
+    {
+      "id": "duration-special-16",
+      "text": "RADICALS-HD long versus short, 2024: N=1,523, postoperative RT, M0, PSA <5; 24 versus 6 months total ADT; RT in both groups 52.5 Gy/20 fractions over 4 weeks or 66 Gy/33 fractions over 6.5 weeks[^11]",
+      "source_ids": [
+        "hd-long",
+        "durations-pmid-38763153"
+      ],
+      "location": "Methods treatment schedules or assay-study design; original efficacy not recertified",
+      "chapter_location": "evidence.md Landmark evidence row RADICALS-HD long versus short, 2024",
+      "section": "Landmark evidence",
+      "verification": "verified-with-limitations",
+      "limitations": [
+        "Observational assay studies do not assign a uniform treatment duration.",
+        "Some source reports remain abstract-only as documented in source records."
+      ]
+    },
+    {
+      "id": "duration-special-17",
+      "text": "RADICALS-HD short versus none, 2024: N=1,480, postoperative RT; 6 months total ADT versus none; RT in both groups 52.5 Gy/20 fractions over 4 weeks or 66 Gy/33 fractions over 6.5 weeks[^12]",
+      "source_ids": [
+        "hd-long",
+        "hd-short",
+        "durations-pmid-38763153",
+        "durations-pmid-38763154"
+      ],
+      "location": "Methods treatment schedules or assay-study design; original efficacy not recertified",
+      "chapter_location": "evidence.md Landmark evidence row RADICALS-HD short versus none, 2024",
+      "section": "Landmark evidence",
+      "verification": "verified-with-limitations",
+      "limitations": [
+        "Observational assay studies do not assign a uniform treatment duration.",
+        "Some source reports remain abstract-only as documented in source records."
+      ]
+    },
+    {
+      "id": "handbook-final-0",
+      "text": "| Detectable or rising PSA after prostatectomy | Confirm PSA trajectory, pathology, testosterone, conventional/PSMA imaging when clinically appropriate, and absence of known metastases[^4][^5]. | Do not treat disparate PSA entry windows as identical populations[^1][^2]. |",
+      "source_ids": [
+        "legacy-4",
+        "legacy-5",
+        "durations-pmid-31629656",
+        "durations-pmid-28146658"
+      ],
+      "location": "Original chapter source record; Original chapter source record; Methods/Procedures or abstract Methods for treatment schedule; Results/main-text response endpoints for DOR availability. Only newly added duration claims checked.; Methods/Procedures or abstract Methods for treatment schedule; Results/main-text response endpoints for DOR availability. Only newly added duration claims checked.",
+      "chapter_location": "evidence.md:21",
+      "section": "Staging and risk classification",
+      "verification": "source-scope-retained",
+      "limitations": [
+        "Preserve source-specific access and prior audit scope; mixed clinical interpretation is not an independent review approval."
+      ]
+    },
+    {
+      "id": "handbook-final-1",
+      "text": "| GETUG-AFU 16 population | pT2–4a, pN0/x, rising PSA 0.1–2.0 ng/mL, no clinical disease[^1]. | Node-positive, overt metastatic, or PSA-outside-window disease[^1]. |",
+      "source_ids": [
+        "durations-pmid-31629656"
+      ],
+      "location": "Methods/Procedures or abstract Methods for treatment schedule; Results/main-text response endpoints for DOR availability. Only newly added duration claims checked.",
+      "chapter_location": "evidence.md:22",
+      "section": "Staging and risk classification",
+      "verification": "source-scope-retained",
+      "limitations": [
+        "Preserve source-specific access and prior audit scope; mixed clinical interpretation is not an independent review approval."
+      ]
+    },
+    {
+      "id": "handbook-final-2",
+      "text": "| RTOG 9601 population | pT2 margin-positive or pT3, N0, PSA 0.2–4.0 ng/mL[^2]. | An exclusively very-low-PSA population[^2]. |",
+      "source_ids": [
+        "durations-pmid-28146658"
+      ],
+      "location": "Methods/Procedures or abstract Methods for treatment schedule; Results/main-text response endpoints for DOR availability. Only newly added duration claims checked.",
+      "chapter_location": "evidence.md:23",
+      "section": "Staging and risk classification",
+      "verification": "source-scope-retained",
+      "limitations": [
+        "Preserve source-specific access and prior audit scope; mixed clinical interpretation is not an independent review approval."
+      ]
+    },
+    {
+      "id": "handbook-final-3",
+      "text": "Document pT, margin status, grade group, seminal-vesicle invasion, pN and number of involved/examined nodes, then separately record postoperative PSA kinetics and imaging. Undetectable PSA/adjuvant assessment, persistent PSA and later BCR are separate states.[^15]",
+      "source_ids": [
+        "handbook-eau-clinical"
+      ],
+      "location": "Table 4.3; §§5.3.3–5.3.4, 5.8.5, 6.3, 6.4.2–6.4.7, 6.6, 6.7.1–6.7.9, 7.4.3–7.4.5; exact setting-specific passages read from full PDF",
+      "chapter_location": "evidence.md:25",
+      "section": "Staging and risk classification",
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "handbook-final-4",
+      "text": "| PSA and pathology review[^15] | Reconcile operative pathology, PSA timing/trend, PSADT and prior ADT/testosterone recovery before assigning a recurrence branch.[^15] | Avoid classifying an isolated very early postoperative PSA as established persistence; do not delay potentially curative salvage solely to meet systemic-trial thresholds.[^15] |",
+      "source_ids": [
+        "handbook-eau-clinical"
+      ],
+      "location": "Table 4.3; §§5.3.3–5.3.4, 5.8.5, 6.3, 6.4.2–6.4.7, 6.6, 6.7.1–6.7.9, 7.4.3–7.4.5; exact setting-specific passages read from full PDF",
+      "chapter_location": "evidence.md:31",
+      "section": "Workup",
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "handbook-final-6",
+      "text": "Before ADT, assess cardiovascular/metabolic health, medications, fracture risk/DXA, sexual function and fertility priorities. Obtain PSA/testosterone, creatinine, liver tests, glucose/HbA1c and lipids; ECG before ADT, cardiology assessment for established cardiovascular disease.[^15]",
+      "source_ids": [
+        "handbook-eau-clinical"
+      ],
+      "location": "Table 4.3; §§5.3.3–5.3.4, 5.8.5, 6.3, 6.4.2–6.4.7, 6.6, 6.7.1–6.7.9, 7.4.3–7.4.5; exact setting-specific passages read from full PDF",
+      "chapter_location": "evidence.md:34",
+      "section": "Workup",
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "handbook-final-8",
+      "text": "| Decipher RP (22-gene) | FFPE prostatectomy tissue; refine metastatic-risk prognosis before postoperative decisions.[^9] | RTOG 9601 involved recurrent N0 disease and was underpowered for treatment interaction; it does not validate an assay-only ADT omission, pN1 observation or routine adjuvant RT policy.[^9] |",
+      "source_ids": [
+        "durations-pmid-33570548"
+      ],
+      "location": "Methods/Procedures or abstract Methods for treatment schedule; Results/main-text response endpoints for DOR availability. Only newly added duration claims checked.",
+      "chapter_location": "evidence.md:42",
+      "section": "Commercial tests",
+      "verification": "source-scope-retained",
+      "limitations": [
+        "Preserve source-specific access and prior audit scope; mixed clinical interpretation is not an independent review approval."
+      ]
+    },
+    {
+      "id": "handbook-final-10",
+      "text": "Decipher RP: RTOG 9601 supports independent metastatic-risk prognosis, but hormone-treatment interactions were nonsignificant (DM P=.80; OS P=.76). The tested intervention was two years bicalutamide, so it does not prescribe a current GnRH-based duration.[^9]",
+      "source_ids": [
+        "durations-pmid-33570548"
+      ],
+      "location": "Methods/Procedures or abstract Methods for treatment schedule; Results/main-text response endpoints for DOR availability. Only newly added duration claims checked.",
+      "chapter_location": "evidence.md:49",
+      "section": "Commercial tests",
+      "verification": "source-scope-retained",
+      "limitations": [
+        "Preserve source-specific access and prior audit scope; mixed clinical interpretation is not an independent review approval."
+      ]
+    },
+    {
+      "id": "handbook-final-13",
+      "text": "| Relugolix (oral ADT example) | FDA advanced-prostate indication; use as the castration backbone when ADT is indicated in this chapter. It does not independently establish a finite RT-associated duration.[^16] | 360 mg PO day 1, then 120 mg PO daily, with or without food. If interrupted >7 days, repeat loading dose. Avoid oral P-gp inhibitors; if unavoidable, give relugolix first and separate ≥6 hours. Avoid combined P-gp/strong CYP3A inducers; if unavoidable, increase relugolix to 240 mg/day while coadministered.[^16] | Duration follows the disease-setting plan below. Check adherence before interpreting testosterone escape; ESRD/dialysis and severe hepatic impairment lack established pharmacokinetic data.[^15][^16] |",
+      "source_ids": [
+        "handbook-orgovyx",
+        "handbook-eau-clinical"
+      ],
+      "location": "§§1–2, 5, 7, 12.3; oral ADT dosing, interruption, interactions and QT monitoring; Table 4.3; §§5.3.3–5.3.4, 5.8.5, 6.3, 6.4.2–6.4.7, 6.6, 6.7.1–6.7.9, 7.4.3–7.4.5; exact setting-specific passages read from full PDF",
+      "chapter_location": "evidence.md:78",
+      "section": "Approved drugs and regimens",
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "handbook-final-14",
+      "text": "| Leuprolide depot — injectable ADT | FDA advanced-prostate indication; select the formulation and disease-specific ADT course.[^17][^15] | LUPRON DEPOT 22.5 mg IM every 12 weeks (one specified formulation); other depot strengths have different intervals and are not interchangeable by splitting doses.[^17] | Finite duration with local RT when selected; continuous castration in metastatic/CRPC care. Initial agonist flare can worsen pain, urinary obstruction or spinal disease; consider an antagonist when rapid suppression is needed and monitor closely.[^17][^15] |",
+      "source_ids": [
+        "handbook-lupron",
+        "handbook-eau-clinical"
+      ],
+      "location": "§§1, 2.2, 5.1–5.4; advanced prostate indication, 22.5-mg IM 12-week formulation, flare and metabolic/QT precautions; Table 4.3; §§5.3.3–5.3.4, 5.8.5, 6.3, 6.4.2–6.4.7, 6.6, 6.7.1–6.7.9, 7.4.3–7.4.5; exact setting-specific passages read from full PDF",
+      "chapter_location": "evidence.md:79",
+      "section": "Approved drugs and regimens",
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "handbook-final-15",
+      "text": "| Degarelix — injectable ADT | FDA advanced-prostate indication; GnRH antagonist option when ADT is indicated.[^18] | 240 mg SC as two 120-mg abdominal injections initially, then 80 mg SC every 28 days, beginning day 28.[^18] | Follow the selected disease-state duration. Injection-site reactions and QT risk need counseling; caution if CrCl <50 mL/min. In hepatic impairment, monitor testosterone monthly until castration, then consider every other month.[^18] |",
+      "source_ids": [
+        "handbook-firmagon"
+      ],
+      "location": "§§1–2, 5, 8.6–8.7; 240-mg loading/80-mg maintenance SC, QT and renal/hepatic cautions",
+      "chapter_location": "evidence.md:80",
+      "section": "Approved drugs and regimens",
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "handbook-final-16",
+      "text": "Select RT ± ADT by adverse features, PSA and morbidity. GETUG-AFU16 used goserelin 10.8 mg SC on RT day 1 and at 3 months (6 months total); SPPORT used 4–6 months hormonal therapy. RTOG9601 used bicalutamide 150 mg PO daily for 24 months, an off-label dose/regimen whose benefit–harm balance depends on entry PSA. These courses are not interchangeable.[^1][^2][^3]",
+      "source_ids": [
+        "durations-pmid-31629656",
+        "durations-pmid-28146658",
+        "durations-pmid-35569466"
+      ],
+      "location": "Methods/Procedures or abstract Methods for treatment schedule; Results/main-text response endpoints for DOR availability. Only newly added duration claims checked.; Methods/Procedures or abstract Methods for treatment schedule; Results/main-text response endpoints for DOR availability. Only newly added duration claims checked.; Methods/Procedures or abstract Methods for treatment schedule; Results/main-text response endpoints for DOR availability. Only newly added duration claims checked.",
+      "chapter_location": "evidence.md:84",
+      "section": "Approved drugs and regimens",
+      "verification": "source-scope-retained",
+      "limitations": [
+        "Preserve source-specific access and prior audit scope; mixed clinical interpretation is not an independent review approval."
+      ]
+    },
+    {
+      "id": "handbook-final-17",
+      "text": "| ADT[^15] | PSA/testosterone, creatinine, liver/metabolic tests every 3–6 months; baseline glucose/HbA1c, lipids, ECG and DXA. Review cardiovascular disease, falls, mood, fatigue and sexual function. DXA at least every 2 years if no bone-protective drug.[^15] | Explain hot flushes, sexual dysfunction, bone/muscle loss and delayed testosterone recovery after finite therapy. Correct electrolytes; consider ECG/electrolyte monitoring with QT risk. New weakness, sensory loss or urinary retention requires urgent assessment; do not wait for PSA review.[^15][^16] |",
+      "source_ids": [
+        "handbook-eau-clinical",
+        "handbook-orgovyx"
+      ],
+      "location": "Table 4.3; §§5.3.3–5.3.4, 5.8.5, 6.3, 6.4.2–6.4.7, 6.6, 6.7.1–6.7.9, 7.4.3–7.4.5; exact setting-specific passages read from full PDF; §§1–2, 5, 7, 12.3; oral ADT dosing, interruption, interactions and QT monitoring",
+      "chapter_location": "evidence.md:90",
+      "section": "Counseling, toxicity, and monitoring",
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "handbook-final-18",
+      "text": "| Salvage radiotherapy plus goserelin versus radiotherapy, [GETUG-AFU 16](https://pubmed.ncbi.nlm.nih.gov/31629656/) | Late grade ≥3 GU events: 7% vs 8%[^1]. | Grade ≥2 hot flushes 8% vs none; sexual disorders 8% vs 5%[^1]. | Counsel on hot flashes, sexual effects, urinary symptoms, and treatment-related fatigue[^1]. |",
+      "source_ids": [
+        "durations-pmid-31629656"
+      ],
+      "location": "Methods/Procedures or abstract Methods for treatment schedule; Results/main-text response endpoints for DOR availability. Only newly added duration claims checked.",
+      "chapter_location": "evidence.md:95",
+      "section": "Counseling, toxicity, and monitoring",
+      "verification": "source-scope-retained",
+      "limitations": [
+        "Preserve source-specific access and prior audit scope; mixed clinical interpretation is not an independent review approval."
+      ]
+    },
+    {
+      "id": "handbook-final-19",
+      "text": "| Salvage radiotherapy plus bicalutamide versus radiotherapy, [RTOG 9601](https://pmc.ncbi.nlm.nih.gov/articles/PMC5444881/) | The retrieved source set does not provide a table-wide grade ≥3 rate[^2]. | Gynecomastia 69.7% vs 10.9%[^2]. | Discuss breast symptoms, sexual effects, urinary/bowel toxicity, and prompt review of troublesome effects[^2]. |",
+      "source_ids": [
+        "durations-pmid-28146658"
+      ],
+      "location": "Methods/Procedures or abstract Methods for treatment schedule; Results/main-text response endpoints for DOR availability. Only newly added duration claims checked.",
+      "chapter_location": "evidence.md:96",
+      "section": "Counseling, toxicity, and monitoring",
+      "verification": "source-scope-retained",
+      "limitations": [
+        "Preserve source-specific access and prior audit scope; mixed clinical interpretation is not an independent review approval."
+      ]
+    },
+    {
+      "id": "handbook-final-20",
+      "text": "| SPPORT intensification, [SPPORT](https://pubmed.ncbi.nlm.nih.gov/35569466/) | Acute grade ≥2 AEs 18%, 36%, and 44% across the three arms[^3]. | Grade ≥3 event values were not supplied in the retrieved abstract[^3]. | Discuss added acute urinary/bowel effects with pelvic-node treatment and ADT[^3]. |",
+      "source_ids": [
+        "durations-pmid-35569466"
+      ],
+      "location": "Methods/Procedures or abstract Methods for treatment schedule; Results/main-text response endpoints for DOR availability. Only newly added duration claims checked.",
+      "chapter_location": "evidence.md:97",
+      "section": "Counseling, toxicity, and monitoring",
+      "verification": "source-scope-retained",
+      "limitations": [
+        "Preserve source-specific access and prior audit scope; mixed clinical interpretation is not an independent review approval."
+      ]
+    },
+    {
+      "id": "handbook-final-21",
+      "text": "| Salvage radiotherapy plus goserelin | GETUG-AFU 16: late grade ≥3 GU events 7% vs 8%; grade ≥2 hot flushes 8% vs none[^1]. | Monitor urinary/bowel symptoms, hot flashes, sexual function, fatigue, metabolic and bone effects; urinary retention, heavy bleeding, or severe bowel symptoms needs prompt contact[^1]. |",
+      "source_ids": [
+        "durations-pmid-31629656"
+      ],
+      "location": "Methods/Procedures or abstract Methods for treatment schedule; Results/main-text response endpoints for DOR availability. Only newly added duration claims checked.",
+      "chapter_location": "evidence.md:103",
+      "section": "Counseling, toxicity, and monitoring",
+      "verification": "source-scope-retained",
+      "limitations": [
+        "Preserve source-specific access and prior audit scope; mixed clinical interpretation is not an independent review approval."
+      ]
+    },
+    {
+      "id": "handbook-final-22",
+      "text": "| Salvage radiotherapy plus bicalutamide | RTOG 9601: gynecomastia 69.7% vs 10.9%[^2]. | Review breast symptoms, sexual effects, urinary/bowel symptoms, and fatigue; troublesome breast pain or swelling, retention, heavy bleeding, or severe bowel symptoms needs prompt contact[^2]. |",
+      "source_ids": [
+        "durations-pmid-28146658"
+      ],
+      "location": "Methods/Procedures or abstract Methods for treatment schedule; Results/main-text response endpoints for DOR availability. Only newly added duration claims checked.",
+      "chapter_location": "evidence.md:104",
+      "section": "Counseling, toxicity, and monitoring",
+      "verification": "source-scope-retained",
+      "limitations": [
+        "Preserve source-specific access and prior audit scope; mixed clinical interpretation is not an independent review approval."
+      ]
+    },
+    {
+      "id": "handbook-final-23",
+      "text": "| Prostate-bed plus pelvic-node radiotherapy with short-course ADT | SPPORT: acute grade ≥2 AEs 18%, 36%, and 44% across the three arms; the retrieved abstract did not report a comparable grade ≥3 named rate[^3]. | Monitor added acute urinary/bowel symptoms and ADT effects; severe diarrhea, retention, heavy bleeding, or dehydration needs prompt contact[^3]. |",
+      "source_ids": [
+        "durations-pmid-35569466"
+      ],
+      "location": "Methods/Procedures or abstract Methods for treatment schedule; Results/main-text response endpoints for DOR availability. Only newly added duration claims checked.",
+      "chapter_location": "evidence.md:105",
+      "section": "Counseling, toxicity, and monitoring",
+      "verification": "source-scope-retained",
+      "limitations": [
+        "Preserve source-specific access and prior audit scope; mixed clinical interpretation is not an independent review approval."
+      ]
+    },
+    {
+      "id": "independent-review-correction-0",
+      "text": "Source-status note: the Post-RP MMAI publication has an unread September 2026 corrigendum. Its effect estimates and treatment-interaction interpretation are withheld pending correction review; do not use this unresolved evidence to select or omit hormonal therapy.[^19]",
+      "source_ids": [
+        "handbook-artera-correction"
+      ],
+      "location": "PubMed correction link/metadata checked; correction text unavailable after publisher/PMC/EuropePMC/BioC attempts",
+      "chapter_location": "evidence.md",
+      "verification": "source-access-limited",
+      "limitations": [
+        "Corrigendum full text unavailable; quantitative interpretation withheld."
+      ]
+    },
+    {
+      "id": "independent-review-correction-1",
+      "text": "| Artera Post-RP | Digital prostatectomy histology plus clinical variables; studied retrospectively in salvage-RT cohorts.[^10] | Correction review pending. Do not use the unresolved validation to select hormonal therapy or extrapolate to undetectable-PSA adjuvant or pN1 decisions.[^19] |",
+      "source_ids": [
+        "artera-postrp",
+        "handbook-artera-correction"
+      ],
+      "location": "Methods development/validation split; Results Figure 4 (SRT-only vs SRT+HT) and interaction P=.3; Discussion; PubMed correction link/metadata checked; correction text unavailable after publisher/PMC/EuropePMC/BioC attempts",
+      "chapter_location": "evidence.md",
+      "verification": "source-access-limited",
+      "limitations": [
+        "Corrigendum full text unavailable; quantitative interpretation withheld."
+      ]
+    },
+    {
+      "id": "independent-review-correction-3",
+      "text": "- Commercial testing: Decipher may refine postoperative prognosis; its cited salvage analysis did not establish a statistically significant hormone-treatment interaction.[^9] Artera Post-RP interpretation is withheld pending correction review. RT field and hormonal duration were discussed separately; the unresolved assay evidence was not used to select or omit HT.[^19]",
+      "source_ids": [
+        "durations-pmid-33570548",
+        "handbook-artera-correction"
+      ],
+      "location": "Methods/Procedures or abstract Methods for treatment schedule; Results/main-text response endpoints for DOR availability. Only newly added duration claims checked.; PubMed correction link/metadata checked; correction text unavailable after publisher/PMC/EuropePMC/BioC attempts",
+      "chapter_location": "dotphrase.md",
+      "verification": "source-access-limited",
+      "limitations": [
+        "Corrigendum full text unavailable; quantitative interpretation withheld."
+      ]
+    },
+    {
+      "id": "reviewer-fix-2-0-1",
+      "text": "| Imaging and local salvage assessment[^15] | After RP, PSMA PET/CT when PSA >0.2 ng/mL if results change management.[^15] | Map prostate-bed, regional-nodal and distant disease; negative imaging does not exclude microscopic disease or justify delaying otherwise indicated salvage.[^15] |",
+      "source_ids": [
+        "handbook-eau-clinical",
+        "handbook-eau-clinical",
+        "handbook-eau-clinical"
+      ],
+      "location": "Table 4.3; §§5.3.3–5.3.4, 5.8.5, 6.3, 6.4.2–6.4.7, 6.6, 6.7.1–6.7.9, 7.4.3–7.4.5; exact setting-specific passages read from full PDF; Table 4.3; §§5.3.3–5.3.4, 5.8.5, 6.3, 6.4.2–6.4.7, 6.6, 6.7.1–6.7.9, 7.4.3–7.4.5; exact setting-specific passages read from full PDF; Table 4.3; §§5.3.3–5.3.4, 5.8.5, 6.3, 6.4.2–6.4.7, 6.6, 6.7.1–6.7.9, 7.4.3–7.4.5; exact setting-specific passages read from full PDF",
+      "chapter_location": "evidence.md",
+      "verification": "reviewed-source-supported",
+      "limitations": [
+        "Independent review revision; source-specific access boundaries retained."
+      ]
+    },
+    {
+      "id": "reviewer-fix-2-1-1",
+      "text": "- Prescribing/monitoring: selected regimen ***, regulatory status ***, component dose/schedule ***, planned stop date/rule ***, baseline safety checks ***, next monitoring ***.[^15]",
+      "source_ids": [
+        "handbook-eau-clinical"
+      ],
+      "location": "Table 4.3; §§5.3.3–5.3.4, 5.8.5, 6.3, 6.4.2–6.4.7, 6.6, 6.7.1–6.7.9, 7.4.3–7.4.5; exact setting-specific passages read from full PDF",
+      "chapter_location": "dotphrase.md",
+      "verification": "reviewed-source-supported",
+      "limitations": [
+        "Independent review revision; source-specific access boundaries retained."
+      ]
+    },
+    {
+      "id": "pet-20261026-evidence.md-38",
+      "text": "Pylarify (piflufolastat F 18) and Posluma (flotufolastat F 18) are US-authorized PET agents for suspected recurrence based on elevated PSA.[^23][^24] CONDOR reported 36.2% detection at PSA <0.5 ng/mL. SPOTLIGHT's exploratory analysis reported 64% scan positivity (77/121) at PSA <0.5, whereas its primary report found 31% verified detection (33/105) in the corresponding evaluable subset. These are different endpoints and populations, not a head-to-head tracer comparison.[^20][^21][^22]",
+      "source_ids": [
+        "pet-20261026-pylarify-label",
+        "pet-20261026-posluma-label",
+        "pet-20261026-condor",
+        "pet-20261026-spotlight",
+        "pet-20261026-spotlight-lowpsa"
+      ],
+      "location": "Sections 1, 2.2–2.4, 5, 7 and 17 | Sections 1, 2.2–2.4, 5, 7 and 17 | Results, Diagnostic performance by PSA (Figure 2); Change in intended management; Discussion limitations | Results detection, verified detection (Figure 2), crPPV (Figure 3); Discussion limitations | Results, impact of baseline PSA, Figure 2A and Table 1",
+      "verification": "verified",
+      "chapter_location": "evidence.md:38",
+      "section": "PSMA PET at low PSA",
+      "limitations": [
+        "LIGHTHOUSE remains abstract-only when cited. Diagnostic evidence does not establish survival utility."
+      ]
+    },
+    {
+      "id": "pet-20261026-evidence.md-40",
+      "text": "A negative scan does not exclude microscopic recurrence. Do not withhold otherwise indicated salvage prostate-bed RT because PET/CT is negative, or wait for PSA to rise solely to make imaging more likely to be positive.[^25] See [PSMA PET tracers and pivotal trials](../commercial-tests/evidence.md#psma-pet-commercial-tracers) for CONDOR, OSPREY, SPOTLIGHT and LIGHTHOUSE, including initial-staging versus recurrence boundaries.",
+      "source_ids": [
+        "pet-20261026-aua-pet"
+      ],
+      "location": "Statements 1–3 and Statement 12 discussion, printed page 16",
+      "verification": "verified",
+      "chapter_location": "evidence.md:40",
+      "section": "PSMA PET at low PSA",
+      "limitations": [
+        "LIGHTHOUSE remains abstract-only when cited. Diagnostic evidence does not establish survival utility."
+      ]
+    },
+    {
+      "id": "pet-20261026-dotphrase.md-18",
+      "text": "- PSMA PET counseling. A negative scan can miss microscopic recurrence and does not rule out benefit from indicated early salvage prostate-bed RT.[^25] Results may change staging or RT fields, but detection rates are not proof of improved survival.[^20] The selected tracer, PSA and intended management consequence were reviewed. ***",
+      "source_ids": [
+        "pet-20261026-aua-pet",
+        "pet-20261026-condor"
+      ],
+      "location": "Statements 1–3 and Statement 12 discussion, printed page 16 | Results, Diagnostic performance by PSA (Figure 2); Change in intended management; Discussion limitations",
+      "verification": "verified",
+      "chapter_location": "dotphrase.md:18",
+      "section": "postprostatectomysalvage",
+      "limitations": [
+        "LIGHTHOUSE remains abstract-only when cited. Diagnostic evidence does not establish survival utility."
+      ]
+    },
+    {
+      "id": "dasl-hicap-esmo-2026",
+      "text": "### DASL-HiCaP (ESMO 2026)\n\nDASL-HiCaP included postoperative persistence/recurrence within 1 year, but only 15% had prior RP. Its positive combined-population result does not establish salvage-specific benefit.[^26] See the [trial table](localized-high-risk.html#dasl-hicap-esmo-2026) and [Conference Highlights](../../conference-highlights.html#dasl-hicap).",
+      "source_ids": [
+        "dasl-hicap-esmo-2026"
+      ],
+      "location": "Page 1 Background, Methods, Results and endpoint table",
+      "chapter_location": "Upcoming research / DASL-HiCaP (ESMO 2026)",
+      "section": "Upcoming research",
+      "verification": "verified",
+      "limitations": [
+        "Conference abstract only. Combined definitive/salvage population. Subgroup-specific efficacy not reported in abstract. Full journal report not located. No abiraterone comparator."
+      ]
+    }
+  ],
+  "readouts": [
+    {
+      "id": "port-ipd",
+      "trial": "MARCAP postoperative hormone therapy IPD 2026",
+      "n": 6057,
+      "population": "M0 postoperative RT; source-specific trial eligibility",
+      "design": "IPD meta-analysis of six randomized trials",
+      "intervention": "MARCAP postoperative hormone therapy IPD 2026",
+      "comparator": "Hormone therapy vs none",
+      "endpoint": "OS",
+      "result": "OS HR 0.87 (95% CI 0.76–1.01), P=.06; pre-PORT PSA interaction P=.02; duration interaction P=.17.",
+      "source_ids": [
+        "port-ipd"
+      ],
+      "location": "Abstract Methods/Findings: six-trial IPD analysis; OS and PSA/duration interactions",
+      "source_year": 2026
+    },
+    {
+      "id": "hd-long",
+      "trial": "RADICALS-HD 24 vs 6 months",
+      "n": 1523,
+      "population": "M0 postoperative RT; source-specific trial eligibility",
+      "design": "Phase III randomized trial comparison",
+      "intervention": "RADICALS-HD 24 vs 6 months",
+      "comparator": "6 months ADT",
+      "endpoint": "MFS (metastasis or death from any cause)",
+      "result": "10-year MFS 78.1% vs 71.9%; HR 0.773 (95% CI 0.612–0.975); grade ≥3 toxicity 19% vs 14%.",
+      "source_ids": [
+        "hd-long"
+      ],
+      "location": "Abstract Methods/Findings; postoperative RT, MFS includes death from any cause, grade ≥3 toxicity",
+      "source_year": 2024
+    },
+    {
+      "id": "hd-short",
+      "trial": "RADICALS-HD 6 months vs none",
+      "n": 1480,
+      "population": "M0 postoperative RT; source-specific trial eligibility",
+      "design": "Phase III randomized trial comparison",
+      "intervention": "RADICALS-HD 6 months vs none",
+      "comparator": "No ADT",
+      "endpoint": "MFS (metastasis or death from any cause)",
+      "result": "10-year MFS 80.4% vs 79.2%; HR 0.886 (95% CI 0.688–1.140), P=.35.",
+      "source_ids": [
+        "hd-short"
+      ],
+      "location": "Abstract Methods/Findings: N=1480, six months vs no ADT, MFS and grade ≥3 toxicity",
+      "source_year": 2024
+    }
+  ],
+  "limitations": [
+    "Unchanged legacy content has not been recertified in this scoped update.",
+    "Post-RP MMAI source PMID41436315 has corrigendum PMID42816308 (2026-09-30); correction text unavailable. Source-adjacent caveat added; no assay-directed omission rule endorsed.",
+    "2026-10-26 LIGHTHOUSE publisher full text unavailable. Quantitative extraction confined to primary abstract. AUA 2024 official cached full text reread after fresh access failed. No head-to-head tracer efficacy or survival inference.",
+    "DASL-HiCaP source is ESMO 2026 LBA4, not a full peer-reviewed trial report. Automated UroToday retrieval returned HTTP 403 on 2026-10-27 and 2026-10-28. The article text was successfully accessed and read through Chrome on 2026-10-28. UroToday is secondary coverage. The primary ESMO abstract remains the verification source for clinical claims."
+  ],
+  "review_scope": "2026-10-26 PSMA PET registration studies, low-PSA interpretation and diagnostic-label counseling. Generated figure displays removed, cited numerical outcomes retained. Unchanged legacy claims retain prior review status. Added 2026-10-27 DASL-HiCaP conference abstract only. Independent final-hash reviews pending.",
+  "searched_at": "2026-10-27",
+  "regimens": [
+    {
+      "id": "handbook-regimen-4",
+      "name": "Relugolix (oral ADT example)",
+      "population": "FDA advanced-prostate indication; use as the castration backbone when ADT is indicated in this chapter. It does not independently establish a finite RT-associated duration.[^16]",
+      "dose": "360 mg PO day 1, then 120 mg PO daily, with or without food. If interrupted >7 days, repeat loading dose. Avoid oral P-gp inhibitors; if unavoidable, give relugolix first and separate ≥6 hours. Avoid combined P-gp/strong CYP3A inducers; if unavoidable, increase relugolix to 240 mg/day while coadministered.[^16]",
+      "duration": "Duration follows the disease-setting plan below. Check adherence before interpreting testosterone escape; ESRD/dialysis and severe hepatic impairment lack established pharmacokinetic data.[^15][^16]",
+      "monitoring": "See chapter Counseling, toxicity, and monitoring",
+      "source_ids": [
+        "handbook-orgovyx",
+        "handbook-eau-clinical"
+      ],
+      "location": "Exact label/trial/guideline sections in linked source records"
+    },
+    {
+      "id": "handbook-regimen-5",
+      "name": "Leuprolide depot — injectable ADT",
+      "population": "FDA advanced-prostate indication; select the formulation and disease-specific ADT course.[^17][^15]",
+      "dose": "LUPRON DEPOT 22.5 mg IM every 12 weeks (one specified formulation); other depot strengths have different intervals and are not interchangeable by splitting doses.[^17]",
+      "duration": "Finite duration with local RT when selected; continuous castration in metastatic/CRPC care. Initial agonist flare can worsen pain, urinary obstruction or spinal disease; consider an antagonist when rapid suppression is needed and monitor closely.[^17][^15]",
+      "monitoring": "See chapter Counseling, toxicity, and monitoring",
+      "source_ids": [
+        "handbook-lupron",
+        "handbook-eau-clinical"
+      ],
+      "location": "Exact label/trial/guideline sections in linked source records"
+    },
+    {
+      "id": "handbook-regimen-6",
+      "name": "Degarelix — injectable ADT",
+      "population": "FDA advanced-prostate indication; GnRH antagonist option when ADT is indicated.[^18]",
+      "dose": "240 mg SC as two 120-mg abdominal injections initially, then 80 mg SC every 28 days, beginning day 28.[^18]",
+      "duration": "Follow the selected disease-state duration. Injection-site reactions and QT risk need counseling; caution if CrCl <50 mL/min. In hepatic impairment, monitor testosterone monthly until castration, then consider every other month.[^18]",
+      "monitoring": "See chapter Counseling, toxicity, and monitoring",
+      "source_ids": [
+        "handbook-firmagon"
+      ],
+      "location": "Exact label/trial/guideline sections in linked source records"
+    }
+  ],
+  "revision_history": [
+    {
+      "date": "2026-10-21",
+      "reason": "Independent specialist: withhold corrigendum-affected interpretation",
+      "changes": [
+        {
+          "file": "evidence.md",
+          "previous_text": "Source-status note: the Post-RP MMAI report has a September 2026 corrigendum. Its text was not retrievable in this review; the original quantitative and treatment-interaction statements below are retained provisionally and must not be used as an independent basis for omitting hormonal therapy until the correction is checked.[^19]",
+          "replacement": "Source-status note: the Post-RP MMAI publication has an unread September 2026 corrigendum. Its effect estimates and treatment-interaction interpretation are withheld pending correction review; do not use this unresolved evidence to select or omit hormonal therapy.[^19]"
+        },
+        {
+          "file": "evidence.md",
+          "previous_text": "| Artera Post-RP | Prostate histopathology images plus clinical variables; validated for prognosis in BCR receiving salvage RT ±HT.[^10] | This is a recurrence/salvage model; do not apply it as a universal undetectable-PSA adjuvant or pN1 selector. Detailed interpretation below retains the original source limitations.[^10] |",
+          "replacement": "| Artera Post-RP | Digital prostatectomy histology plus clinical variables; studied retrospectively in salvage-RT cohorts.[^10] | Correction review pending. Do not use the unresolved validation to select hormonal therapy or extrapolate to undetectable-PSA adjuvant or pN1 decisions.[^19] |"
+        },
+        {
+          "file": "evidence.md",
+          "previous_text": "Artera Post-RP: the 533-patient validation from RTOG 9601/0534 showed prognostic separation, but the HT interaction was nonsignificant (P=.30). In the high-risk group, 10-year DM was 38% with salvage RT alone versus 17% with RT+HT; in the low-risk group, 10% versus 7.8%. These subgroup findings support risk counseling but are not a definitive rule to omit HT.[^10]",
+          "replacement": "Artera Post-RP concerns recurrence after prostatectomy. Its original retrospective validation and treatment-interaction interpretation require rechecking against the unread corrigendum; this handbook therefore withholds those results and does not use them to select or omit HT.[^10][^19]"
+        },
+        {
+          "file": "dotphrase.md",
+          "previous_text": "- Commercial testing: A postoperative assay may refine prognosis. Neither the cited Decipher nor Artera salvage analysis had a statistically significant hormone-treatment interaction; RT field and ADT duration were discussed separately.[^9][^10]",
+          "replacement": "- Commercial testing: Decipher may refine postoperative prognosis; its cited salvage analysis did not establish a statistically significant hormone-treatment interaction.[^9] Artera Post-RP interpretation is withheld pending correction review. RT field and hormonal duration were discussed separately; the unresolved assay evidence was not used to select or omit HT.[^19]"
+        }
+      ]
+    },
+    {
+      "date": "2026-10-21",
+      "reason": "Independent journal-editor review consolidated repeated prose and paired counseling while retaining setting-specific guidance, source limits and prescribing details.",
+      "changes": [
+        {
+          "file": "evidence.md",
+          "previous_lines": [
+            "Review scope: 2026-10-21 new diagnosis/staging/workup organization, commercial-test decision context, prescribing and monitoring additions; prior clinical text retained with its existing source-specific limitations. Independent review pending; no blanket recertification of legacy outcomes.",
+            "| Imaging and local salvage assessment[^15] | After RP, PSMA PET/CT when PSA >0.2 ng/mL if results change management. After RT, PSMA PET/CT and prostate MRI for patients fit for curative salvage; biopsy confirms local recurrence before local salvage.[^15] | Map prostate-bed, regional-nodal and distant disease; negative imaging does not exclude microscopic disease or justify delaying otherwise indicated salvage.[^15] |",
+            "Artera Post-RP concerns recurrence after prostatectomy. Its original retrospective validation and treatment-interaction interpretation require rechecking against the unread corrigendum; this handbook therefore withholds those results and does not use them to select or omit HT.[^10][^19]"
+          ],
+          "replacement_lines": [
+            "Review scope: 2026-10-21 new diagnosis/staging/workup organization, commercial-test decision context, prescribing and monitoring additions; prior clinical text retained with its existing source-specific limitations. Independent review status is recorded separately; no blanket recertification of legacy outcomes.",
+            "| Imaging and local salvage assessment[^15] | After RP, PSMA PET/CT when PSA >0.2 ng/mL if results change management.[^15] | Map prostate-bed, regional-nodal and distant disease; negative imaging does not exclude microscopic disease or justify delaying otherwise indicated salvage.[^15] |"
+          ]
+        },
+        {
+          "file": "dotphrase.md",
+          "previous_lines": [
+            "- Counseling: Reviewed surveillance and de-escalation: treat at low PSA (≤0.5 ng/mL when feasible); complete planned short or long ADT per trial boundary; post-salvage PSA every 3–6 months; imaging-confirmed metastases → systemic pathway. GETUG-AFU 16 published 120-month PFS about 64% vs 49% with RT alone when short ADT was added (not a full KM curve).",
+            "- Disease-state review: diagnosis ***, stage/imaging ***, risk group ***, workup completed ***, and commercial-test question/result ***; testing interpreted within the validated setting.[^15]",
+            "- Prescribing/monitoring: selected regimen ***, regulatory status ***, component dose/schedule ***, planned stop date/rule ***, baseline safety checks ***, next monitoring ***. Discussed common burdens, urgent toxicity symptoms and persistent functional effects using the chapter’s regimen-specific counseling.[^15]"
+          ],
+          "replacement_lines": [
+            "- Counseling: Reviewed surveillance and de-escalation: treat at low PSA (≤0.5 ng/mL when feasible); complete planned short or long ADT per trial boundary; post-salvage PSA every 3–6 months; imaging-confirmed metastases → systemic pathway.",
+            "- Prescribing/monitoring: selected regimen ***, regulatory status ***, component dose/schedule ***, planned stop date/rule ***, baseline safety checks ***, next monitoring ***.[^15]"
+          ]
+        }
+      ]
+    }
+  ],
+  "historical_claims": [
+    {
+      "id": "commercial-evidence.md-84",
+      "text": "Artera Post-RP: the 533-patient validation from RTOG 9601/0534 showed prognostic separation, but the HT interaction was nonsignificant (P=.30). In the high-risk group, 10-year DM was 38% with salvage RT alone versus 17% with RT+HT; in the low-risk group, 10% versus 7.8%. These subgroup findings support risk counseling but are not a definitive rule to omit HT.[^10]",
+      "source_ids": [
+        "artera-postrp"
+      ],
+      "location": "Methods development/validation split; Results Figure 4 (SRT-only vs SRT+HT) and interaction P=.3; Discussion",
+      "verification": "correction-pending",
+      "chapter_location": "evidence.md:88",
+      "section": "Biomarkers",
+      "limitations": [
+        "Scoped clinical interpretation; preserve the source-specific access and study-design limitations.",
+        "PMID42816308 corrigendum metadata verified; text unavailable; do not newly certify quantitative/predictive interpretation."
+      ],
+      "current_status": "withheld-pending-corrigendum",
+      "archived_at": "2026-10-21"
+    },
+    {
+      "id": "commercial-evidence.md-86",
+      "text": "Clinic interpretation: decide the RT indication, field and hormonal duration separately. A test adds context to PSA, grade, margins, SVI and morbidity; it does not replace the randomized duration evidence below or establish a universal negative-test omission policy.[^9][^10][^11]",
+      "source_ids": [
+        "decipher-salvage",
+        "artera-postrp",
+        "hd-long"
+      ],
+      "location": "Methods GC analysis and power; Results interaction analysis; Discussion limitations; Methods development/validation split; Results Figure 4 (SRT-only vs SRT+HT) and interaction P=.3; Discussion; Abstract Methods/Findings; postoperative RT, MFS includes death from any cause, grade ≥3 toxicity",
+      "verification": "correction-pending",
+      "chapter_location": "evidence.md:90",
+      "section": "Biomarkers",
+      "limitations": [
+        "Scoped clinical interpretation; preserve the source-specific access and study-design limitations.",
+        "PMID42816308 corrigendum metadata verified; text unavailable; do not newly certify quantitative/predictive interpretation."
+      ],
+      "current_status": "withheld-pending-corrigendum",
+      "archived_at": "2026-10-21"
+    },
+    {
+      "id": "commercial-dotphrase.md-11",
+      "text": "- Commercial testing: A postoperative assay may refine prognosis. Neither the cited Decipher nor Artera salvage analysis had a statistically significant hormone-treatment interaction; RT field and ADT duration were discussed separately.[^9][^10]",
+      "source_ids": [
+        "decipher-salvage",
+        "artera-postrp"
+      ],
+      "location": "Methods GC analysis and power; Results interaction analysis; Discussion limitations; Methods development/validation split; Results Figure 4 (SRT-only vs SRT+HT) and interaction P=.3; Discussion",
+      "verification": "correction-pending",
+      "chapter_location": "dotphrase.md:11",
+      "section": "Header",
+      "limitations": [
+        "Scoped clinical interpretation; preserve the source-specific access and study-design limitations.",
+        "PMID42816308 corrigendum metadata verified; text unavailable; do not newly certify quantitative/predictive interpretation."
+      ],
+      "current_status": "withheld-pending-corrigendum",
+      "archived_at": "2026-10-21"
+    },
+    {
+      "id": "handbook-final-7",
+      "text": "Source-status note: the Post-RP MMAI report has a September 2026 corrigendum. Its text was not retrievable in this review; the original quantitative and treatment-interaction statements below are retained provisionally and must not be used as an independent basis for omitting hormonal therapy until the correction is checked.[^19]",
+      "source_ids": [
+        "handbook-artera-correction"
+      ],
+      "location": "PubMed correction link/metadata checked; correction text unavailable after publisher/PMC/EuropePMC/BioC attempts",
+      "chapter_location": "evidence.md:38",
+      "section": "Commercial tests",
+      "verification": "source-scope-retained",
+      "limitations": [
+        "Preserve source-specific access and prior audit scope; mixed clinical interpretation is not an independent review approval."
+      ],
+      "current_status": "withheld-pending-corrigendum",
+      "archived_at": "2026-10-21"
+    },
+    {
+      "id": "handbook-final-9",
+      "text": "| Artera Post-RP | Prostate histopathology images plus clinical variables; validated for prognosis in BCR receiving salvage RT ±HT.[^10] | This is a recurrence/salvage model; do not apply it as a universal undetectable-PSA adjuvant or pN1 selector. Detailed interpretation below retains the original source limitations.[^10] |",
+      "source_ids": [
+        "artera-postrp"
+      ],
+      "location": "Methods development/validation split; Results Figure 4 (SRT-only vs SRT+HT) and interaction P=.3; Discussion",
+      "chapter_location": "evidence.md:43",
+      "section": "Commercial tests",
+      "verification": "source-scope-retained",
+      "limitations": [
+        "Preserve source-specific access and prior audit scope; mixed clinical interpretation is not an independent review approval."
+      ],
+      "current_status": "withheld-pending-corrigendum",
+      "archived_at": "2026-10-21"
+    },
+    {
+      "id": "handbook-final-11",
+      "text": "Artera Post-RP: the 533-patient validation from RTOG 9601/0534 showed prognostic separation, but the HT interaction was nonsignificant (P=.30). In the high-risk group, 10-year DM was 38% with salvage RT alone versus 17% with RT+HT; in the low-risk group, 10% versus 7.8%. These subgroup findings support risk counseling but are not a definitive rule to omit HT.[^10]",
+      "source_ids": [
+        "artera-postrp"
+      ],
+      "location": "Methods development/validation split; Results Figure 4 (SRT-only vs SRT+HT) and interaction P=.3; Discussion",
+      "chapter_location": "evidence.md:51",
+      "section": "Commercial tests",
+      "verification": "source-scope-retained",
+      "limitations": [
+        "Preserve source-specific access and prior audit scope; mixed clinical interpretation is not an independent review approval."
+      ],
+      "current_status": "withheld-pending-corrigendum",
+      "archived_at": "2026-10-21"
+    },
+    {
+      "id": "handbook-final-12",
+      "text": "Clinic interpretation: decide the RT indication, field and hormonal duration separately. A test adds context to PSA, grade, margins, SVI and morbidity; it does not replace the randomized duration evidence below or establish a universal negative-test omission policy.[^9][^10][^11]",
+      "source_ids": [
+        "durations-pmid-33570548",
+        "artera-postrp",
+        "durations-pmid-38763153"
+      ],
+      "location": "Methods/Procedures or abstract Methods for treatment schedule; Results/main-text response endpoints for DOR availability. Only newly added duration claims checked.; Methods development/validation split; Results Figure 4 (SRT-only vs SRT+HT) and interaction P=.3; Discussion; Methods/Procedures or abstract Methods for treatment schedule; Results/main-text response endpoints for DOR availability. Only newly added duration claims checked.",
+      "chapter_location": "evidence.md:53",
+      "section": "Commercial tests",
+      "verification": "source-scope-retained",
+      "limitations": [
+        "Preserve source-specific access and prior audit scope; mixed clinical interpretation is not an independent review approval."
+      ],
+      "current_status": "withheld-pending-corrigendum",
+      "archived_at": "2026-10-21"
+    },
+    {
+      "id": "handbook-final-5",
+      "text": "| Imaging and local salvage assessment[^15] | After RP, PSMA PET/CT when PSA >0.2 ng/mL if results change management. After RT, PSMA PET/CT and prostate MRI for patients fit for curative salvage; biopsy confirms local recurrence before local salvage.[^15] | Map prostate-bed, regional-nodal and distant disease; negative imaging does not exclude microscopic disease or justify delaying otherwise indicated salvage.[^15] |",
+      "source_ids": [
+        "handbook-eau-clinical"
+      ],
+      "location": "Table 4.3; §§5.3.3–5.3.4, 5.8.5, 6.3, 6.4.2–6.4.7, 6.6, 6.7.1–6.7.9, 7.4.3–7.4.5; exact setting-specific passages read from full PDF",
+      "chapter_location": "evidence.md:32",
+      "section": "Workup",
+      "verification": "verified",
+      "limitations": [],
+      "current_status": "superseded-by-independent-review",
+      "archived_at": "2026-10-21"
+    },
+    {
+      "id": "independent-review-correction-2",
+      "text": "Artera Post-RP concerns recurrence after prostatectomy. Its original retrospective validation and treatment-interaction interpretation require rechecking against the unread corrigendum; this handbook therefore withholds those results and does not use them to select or omit HT.[^10][^19]",
+      "source_ids": [
+        "artera-postrp",
+        "handbook-artera-correction"
+      ],
+      "location": "Methods development/validation split; Results Figure 4 (SRT-only vs SRT+HT) and interaction P=.3; Discussion; PubMed correction link/metadata checked; correction text unavailable after publisher/PMC/EuropePMC/BioC attempts",
+      "chapter_location": "evidence.md",
+      "verification": "source-access-limited",
+      "limitations": [
+        "Corrigendum full text unavailable; quantitative interpretation withheld."
+      ],
+      "current_status": "superseded-by-independent-review",
+      "archived_at": "2026-10-21"
+    }
+  ],
+  "presentation_revisions": [
+    {
+      "date": "2026-10-26",
+      "scope": "Landmark table takeaways condensed from existing cited outcomes/clinical selection text. Original source-verification scope retained; not a new re-extraction of legacy evidence.",
+      "row_mappings": [
+        {
+          "original": "| [GETUG-AFU 16](https://pubmed.ncbi.nlm.nih.gov/31629656/) | pT2–4a, pN0/x, PSA 0.1–2.0, no clinical disease[^1] | Salvage radiotherapy plus two goserelin injections[^1] RT 66 Gy/33 fractions over 7 weeks; goserelin 10.8 mg at RT start and month 3 (6-month ADT course).[^1] | Salvage radiotherapy[^1] Same finite RT course without goserelin.[^1] | Progression-free survival[^1] | 120-month PFS 64% vs 49%; HR 0.54 (0.43–0.68)[^1]. | Short-course ADT study; does not define long-course ADT value[^1]. |",
+          "reorganized": "| [GETUG-AFU 16](https://pubmed.ncbi.nlm.nih.gov/31629656/) | pT2–4a, pN0/x, PSA 0.1–2.0, no clinical disease[^1] | Salvage radiotherapy plus two goserelin injections[^1] RT 66 Gy/33 fractions over 7 weeks; goserelin 10.8 mg at RT start and month 3 (6-month ADT course).[^1] | Salvage radiotherapy[^1] Same finite RT course without goserelin.[^1] | Progression-free survival[^1] | 120-month PFS 64% vs 49%; HR 0.54 (0.43–0.68)[^1]. | Supports adding short-course ADT to salvage RT in the studied population.[^1] Short-course ADT study; does not define long-course ADT value[^1]. |"
+        },
+        {
+          "original": "| [RTOG 9601](https://pmc.ncbi.nlm.nih.gov/articles/PMC5444881/) | pT2 margin-positive or pT3, N0, PSA 0.2–4.0[^2] | Salvage radiotherapy plus 24 months bicalutamide[^2] RT 64.8 Gy/36 fractions; bicalutamide 150 mg/day for 24 months.[^2] | Salvage radiotherapy plus placebo[^2] Same RT plus placebo for 24 months.[^2] | Overall survival[^2] | 12-year OS 76.3% vs 71.3%; HR 0.77 (0.59–0.99)[^2]. | Higher PSA window and 24-month bicalutamide strategy; not an exclusively low-PSA trial[^2]. |",
+          "reorganized": "| [RTOG 9601](https://pmc.ncbi.nlm.nih.gov/articles/PMC5444881/) | pT2 margin-positive or pT3, N0, PSA 0.2–4.0[^2] | Salvage radiotherapy plus 24 months bicalutamide[^2] RT 64.8 Gy/36 fractions; bicalutamide 150 mg/day for 24 months.[^2] | Salvage radiotherapy plus placebo[^2] Same RT plus placebo for 24 months.[^2] | Overall survival[^2] | 12-year OS 76.3% vs 71.3%; HR 0.77 (0.59–0.99)[^2]. | Long-course antiandrogen treatment benefited the overall trial population, with applicability dependent on baseline PSA and morbidity.[^2] Higher PSA window and 24-month bicalutamide strategy; not an exclusively low-PSA trial[^2]. |"
+        },
+        {
+          "original": "| [SPPORT](https://pubmed.ncbi.nlm.nih.gov/35569466/) | pT2–3, N0/x, PSA 0.1–2.0[^3] | Pelvic-node plus prostate-bed radiotherapy plus 4–6 months ADT[^3] Prostate-bed 64.8–70.2 Gy in 1.8-Gy fractions; pelvic nodes 45 Gy; total ADT 4–6 months.[^3] | Prostate-bed radiotherapy alone[^3] Same finite prostate-bed RT alone; intermediate arm adds 4–6 months ADT.[^3] | Five-year freedom from progression[^3] | 87.4% vs 70.9%; intermediate arm with prostate-bed RT plus ADT was 81.3%[^3]. | Three-arm trial; the node-field benefit is not an isolated radiation-only comparison[^3]. |",
+          "reorganized": "| [SPPORT](https://pubmed.ncbi.nlm.nih.gov/35569466/) | pT2–3, N0/x, PSA 0.1–2.0[^3] | Pelvic-node plus prostate-bed radiotherapy plus 4–6 months ADT[^3] Prostate-bed 64.8–70.2 Gy in 1.8-Gy fractions; pelvic nodes 45 Gy; total ADT 4–6 months.[^3] | Prostate-bed radiotherapy alone[^3] Same finite prostate-bed RT alone; intermediate arm adds 4–6 months ADT.[^3] | Five-year freedom from progression[^3] | 87.4% vs 70.9%; intermediate arm with prostate-bed RT plus ADT was 81.3%[^3]. | Supports treatment intensification with short-term ADT and pelvic nodal RT in eligible salvage patients.[^3] Three-arm trial; the node-field benefit is not an isolated radiation-only comparison[^3]. |"
+        }
+      ]
+    }
+  ]
+}

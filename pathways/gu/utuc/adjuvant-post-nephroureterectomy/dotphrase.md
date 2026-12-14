@@ -8,3 +8,8 @@
 - Labs/NGS: CBC, CMP, renal function ***, pathology stage ***, postoperative imaging ***.
 - Procedures: *** intravesical recurrence-prevention discussion and multidisciplinary review.
 - Follow-up: *** treatment monitoring, cystoscopic/bladder surveillance, and imaging.
+
+- Treatment-duration counseling: POUT planned four 21-day chemotherapy cycles (~12 weeks), beginning within 90 days of nephroureterectomy. DOR is not a postoperative endpoint; discuss DFS and OS. See cited landmark rows.[^9][^10]
+
+- Workup / prescribing review: stage ***, risk ***, renal/hepatic function ***, prior drugs/last dose ***, selected regimen and planned total duration ***. Reviewed chapter-specific dose, stop rules and monitoring; discussed fertility/contraception when applicable. [^11][^12]
+- Testing / follow-up: reviewed Lynch history and MMR/MSI/germline referral ***; molecular testing does not replace local UTUC stage/risk. Report fever, flank pain, oliguria, hearing change or neuropathy promptly; preserve the planned local-treatment and bladder-surveillance strategy. [^11]

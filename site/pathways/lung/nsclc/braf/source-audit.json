@@ -1,0 +1,1928 @@
+{
+  "schema_version": 1,
+  "setting_id": "lung/nsclc/braf",
+  "searched_at": "2026-12-13",
+  "cutoff": "2026-12-13",
+  "author_agent_id": null,
+  "author_execution_id": "claude-author-braf-20261213",
+  "author_session_id": null,
+  "author_role": "clinical AUTHOR only",
+  "preferences_revision": "2026-12-13.1",
+  "preferences_sha256": "d35e3f021225b9e4c92eb49e3b6bb616de53e3855047b3f8a5d08efe983f2022",
+  "review_scope": "All evidence.md and dotphrase.md content re-authored from re-retrieved sources; earlier Codex draft used for discovery only. Separate source-first author recheck performed; independent specialist and editorial reviews pending. Revised 2026-12-13 in response to specialist requested changes (see review_responses); re-review required. Further revised for journal-editor requested changes at 036f88eb (see review_responses). | 2026-12-14 status-only pass (claude-author-lung-status-pass-20261214): header Status line replaced after independent approval; Changelog line added; no clinical content changed; review dates unchanged. | 2026-12-14 status correction pass (claude-author-lung-status-pass-20261214, second pass): Status line reworded to name separate AI review agents, the latest approval date and the open-finding state; leftover lung-chapter \"draft\" status wording changed (evidence line 162); review-status limitations items updated to the approved state, source-access items kept; first-pass Changelog bullet revised in place; no clinical content changed. | 2026-12-14 third pass (claude-author-lung-status-pass-20261214, after round-2 reviews): publication_status set to approved-ai-review with publication_status_note; no clinical content changed.",
+  "integrity_precheck": {
+    "ledger": "/Users/Alex/Documents/EpiAI/.claude/integrity-ledger/LEDGER.md",
+    "likely_root_causes": [
+      "RC3 qualifier loss in transit (assessor, cutoff, denominator moving between label, primary and update)",
+      "RC4 asymmetric scrutiny (single-arm targeted vs retrospective immunotherapy comparisons)"
+    ]
+  },
+  "prior_draft_corrections": [
+    "Removed unsupported statement that encorafenib must be stopped if binimetinib is permanently discontinued (Braftovi 2.5/5.9 only require encorafenib dose reduction; Mektovi 2.3 requires stopping binimetinib if encorafenib stops).",
+    "Removed NCI PDQ citation (not re-read in this run); guideline positioning taken only from primary publications.",
+    "Author revision after specialist review: LVEF thresholds restated per label (were paraphrased loosely, e.g. \"more than 10% below LLN\"); FRONT-BRAF \"most in smokers\" wording corrected; Ortiz-Cuaran progression cohort mis-described as BRAF/MEK only; workup interactions wrongly implied warfarin interaction for encorafenib."
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "citation_number": 1,
+      "title": "TAFINLAR (dabrafenib) USPI",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=fee1e6b1-e1a5-4254-9f2e-a70e0f8dbdea",
+      "location": "§§1.4,1.6,2.1-2.4 (Tables 3,5),5.1-5.12,6.1 Table 12,7,8.3,8.5,8.6,14.4 Table 23",
+      "access": "full SPL XML retrieved and read",
+      "retrieved_at": "2026-12-13",
+      "label_published_date": "2026-05-20 (SPL v37; DailyMed published 2026-05-21)"
+    },
+    {
+      "id": "s2",
+      "citation_number": 2,
+      "title": "MEKINIST (trametinib) USPI",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0002ad27-779d-42ab-83b5-bc65453412a1",
+      "location": "§§1,2.2-2.4 (Tables 3,5),5.1-5.13,7,8.3,8.6",
+      "access": "full SPL XML retrieved and read",
+      "retrieved_at": "2026-12-13",
+      "label_published_date": "2026-05-07 (SPL v35; DailyMed published 2026-05-20)"
+    },
+    {
+      "id": "s3",
+      "citation_number": 3,
+      "title": "BRAFTOVI (encorafenib) USPI",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=235dfc38-0f0b-4037-b501-7a9f4294740c",
+      "location": "§§1.3,2.1,2.2,2.4-2.6 (Tables 1,3,4),5.1-5.10,6.1 PHAROS Tables 13-14,7.1-7.3,8.3,8.5-8.7,14.3 Table 19",
+      "access": "full SPL XML retrieved and read; older setid 40e2f621 is a 50 mg packaging SPL only",
+      "retrieved_at": "2026-12-13",
+      "label_published_date": "2026-02-26 (SPL v23; revised 2/2026)"
+    },
+    {
+      "id": "s4",
+      "citation_number": 4,
+      "title": "MEKTOVI (binimetinib) USPI",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=6c3408ac-d401-4925-8a03-26591afbc240",
+      "location": "§§1.2,2.1-2.4 (Tables 1,2),5.2-5.9,6.1 PHAROS Tables 5-6,7,8.3,12.3",
+      "access": "full SPL XML retrieved and read",
+      "retrieved_at": "2026-12-13",
+      "label_published_date": "2025-03-20 (SPL v12)"
+    },
+    {
+      "id": "s5",
+      "citation_number": 5,
+      "title": "FDA notice: encorafenib with binimetinib for BRAF V600E metastatic NSCLC (11 Oct 2023)",
+      "url": "https://www.fda.gov/drugs/cancer-approvals/fda-approves-encorafenib-binimetinib-metastatic-non-small-cell-lung-cancer-braf-v600e-mutation",
+      "location": "indication, CDx and efficacy paragraphs",
+      "access": "page read via fetch",
+      "retrieved_at": "2026-12-13"
+    },
+    {
+      "id": "s6",
+      "citation_number": 6,
+      "title": "FDA list of authorized companion diagnostics",
+      "url": "https://www.fda.gov/medical-devices/in-vitro-diagnostics/list-fda-authorized-companion-diagnostic-devices-in-vitro-and-imaging-tools",
+      "location": "NSCLC BRAF V600E rows; full page read in two parts",
+      "access": "page read via fetch",
+      "retrieved_at": "2026-12-13"
+    },
+    {
+      "id": "s7",
+      "citation_number": 7,
+      "title": "Planchard 2016 Lancet Oncol cohort A (PMID 27080216, PMC5006181)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5006181/",
+      "location": "Findings; Methods; Results paras 31,39",
+      "access": "PMC full text (author manuscript)",
+      "retrieved_at": "2026-12-13"
+    },
+    {
+      "id": "s8",
+      "citation_number": 8,
+      "title": "Planchard 2016 Lancet Oncol cohort B (PMID 27283860, PMC4993103)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4993103/",
+      "location": "Summary Methods/Findings; Methods (eligibility, imaging schedule); Results paras 40-47; Table 2",
+      "access": "PMC full text (author manuscript)",
+      "retrieved_at": "2026-12-13"
+    },
+    {
+      "id": "s9",
+      "citation_number": 9,
+      "title": "Planchard 2017 Lancet Oncol cohort C (PMID 28919011)",
+      "url": "https://doi.org/10.1016/S1470-2045(17)30679-4",
+      "location": "Abstract (Methods, Findings)",
+      "access": "abstract only; full text access-limited",
+      "retrieved_at": "2026-12-13"
+    },
+    {
+      "id": "s10",
+      "citation_number": 10,
+      "title": "Planchard 2022 J Thorac Oncol 5-year update (PMID 34455067)",
+      "url": "https://doi.org/10.1016/j.jtho.2021.08.011",
+      "location": "Abstract (Results)",
+      "access": "abstract only; publisher full text HTTP 403",
+      "retrieved_at": "2026-12-13"
+    },
+    {
+      "id": "s11",
+      "citation_number": 11,
+      "title": "Riely 2023 J Clin Oncol PHAROS primary (PMID 37270692; correction PMID 38051975)",
+      "url": "https://doi.org/10.1200/JCO.23.00774",
+      "location": "Abstract (Results)",
+      "access": "abstract only; full text behind authentication (not bypassed)",
+      "retrieved_at": "2026-12-13"
+    },
+    {
+      "id": "s12",
+      "citation_number": 12,
+      "title": "Johnson 2025 J Clin Oncol PHAROS updated OS (PMID 41109959, PMC12680272)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12680272/",
+      "location": "Introduction; Results: Table 1, Antitumor Activity, Table 2, subsequent therapy, Safety; Discussion",
+      "access": "PMC open-access full text; appendix tables referenced but not separately read",
+      "retrieved_at": "2026-12-13"
+    },
+    {
+      "id": "s13",
+      "citation_number": 13,
+      "title": "PHAROS protocol version 6 (29 Jan 2025)",
+      "url": "https://cdn.clinicaltrials.gov/large-docs/51/NCT03915951/Prot_002.pdf",
+      "location": "version history p2; exclusion 4 (washout) and 17 (CNS); imaging per site SOC",
+      "access": "full PDF retrieved and text extracted",
+      "retrieved_at": "2026-12-13"
+    },
+    {
+      "id": "s14",
+      "citation_number": 14,
+      "title": "ClinicalTrials.gov NCT03915951",
+      "url": "https://clinicaltrials.gov/api/v2/studies/NCT03915951",
+      "location": "protocolSection eligibilityModule, statusModule (COMPLETED, last update 2026-11-27), designModule",
+      "access": "API JSON read; current registry only",
+      "retrieved_at": "2026-12-13"
+    },
+    {
+      "id": "s15",
+      "citation_number": 15,
+      "title": "ClinicalTrials.gov NCT01336634",
+      "url": "https://clinicaltrials.gov/api/v2/studies/NCT01336634",
+      "location": "statusModule (COMPLETED, last update 2022-04-04)",
+      "access": "API JSON read; current registry only",
+      "retrieved_at": "2026-12-13"
+    },
+    {
+      "id": "s16",
+      "citation_number": 16,
+      "title": "Di Federico 2025 Lancet Oncol FRONT-BRAF (PMID 41038185)",
+      "url": "https://doi.org/10.1016/S1470-2045(25)00409-7",
+      "location": "Abstract (Methods, Findings, Interpretation)",
+      "access": "abstract only; full text access-limited",
+      "retrieved_at": "2026-12-13"
+    },
+    {
+      "id": "s17",
+      "citation_number": 17,
+      "title": "Mazieres 2019 Ann Oncol IMMUNOTARGET (PMID 31125062, PMC7389252)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7389252/",
+      "location": "Methods; Results (cohort, response, OS, PFS paragraphs); Table 2; BRAF subgroup paragraph",
+      "access": "PMC full text",
+      "retrieved_at": "2026-12-13"
+    },
+    {
+      "id": "s18",
+      "citation_number": 18,
+      "title": "Dudnik 2018 J Thorac Oncol (PMID 29723688)",
+      "url": "https://doi.org/10.1016/j.jtho.2018.04.024",
+      "location": "Abstract",
+      "access": "abstract only",
+      "retrieved_at": "2026-12-13"
+    },
+    {
+      "id": "s19",
+      "citation_number": 19,
+      "title": "Dagogo-Jack 2019 Clin Cancer Res BRAF class (PMID 30224342)",
+      "url": "https://doi.org/10.1158/1078-0432.CCR-18-2062",
+      "location": "Abstract",
+      "access": "abstract only",
+      "retrieved_at": "2026-12-13"
+    },
+    {
+      "id": "s20",
+      "citation_number": 20,
+      "title": "Johnson 2020 Clin Cancer Res NCI-MATCH subprotocol R (PMID 31924734, PMC7165046)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7165046/",
+      "location": "Abstract; Methods; Results paras 37,40; Table 1",
+      "access": "PMC full text (author manuscript)",
+      "retrieved_at": "2026-12-13"
+    },
+    {
+      "id": "s21",
+      "citation_number": 21,
+      "title": "Mazieres 2020 Ann Oncol AcSé vemurafenib (PMID 31959346)",
+      "url": "https://doi.org/10.1016/j.annonc.2019.10.022",
+      "location": "Abstract",
+      "access": "abstract only",
+      "retrieved_at": "2026-12-13"
+    },
+    {
+      "id": "s22",
+      "citation_number": 22,
+      "title": "Ortiz-Cuaran 2020 Clin Cancer Res ctDNA resistance (PMID 32859654)",
+      "url": "https://doi.org/10.1158/1078-0432.CCR-20-1037",
+      "location": "Abstract",
+      "access": "abstract only",
+      "retrieved_at": "2026-12-13"
+    },
+    {
+      "id": "s23",
+      "citation_number": 23,
+      "title": "Paik 2011 J Clin Oncol (PMID 21483012)",
+      "url": "https://doi.org/10.1200/JCO.2010.33.1280",
+      "location": "Abstract",
+      "access": "abstract only",
+      "retrieved_at": "2026-12-13"
+    },
+    {
+      "id": "s24",
+      "citation_number": 24,
+      "title": "ClinicalTrials.gov NCT05503797 (plixorafenib)",
+      "url": "https://clinicaltrials.gov/api/v2/studies/NCT05503797",
+      "location": "eligibilityModule by subprotocol, armGroups, statusModule (RECRUITING, 2026-12-03)",
+      "access": "API JSON read; current registry only",
+      "retrieved_at": "2026-12-13"
+    },
+    {
+      "id": "s25",
+      "citation_number": 25,
+      "title": "ClinicalTrials.gov NCT04526782 (ENCO-BRAF)",
+      "url": "https://clinicaltrials.gov/api/v2/studies/NCT04526782",
+      "location": "eligibility, armGroups, status (ACTIVE_NOT_RECRUITING, 2026-08-11), enrollment 119 estimated",
+      "access": "API JSON read; current registry only",
+      "retrieved_at": "2026-12-13"
+    },
+    {
+      "id": "s26",
+      "citation_number": 26,
+      "title": "ClinicalTrials.gov NCT04913285 (KIN-2787)",
+      "url": "https://clinicaltrials.gov/api/v2/studies/NCT04913285",
+      "location": "eligibility (BRAF class I-III), arms, status RECRUITING",
+      "access": "API JSON read; current registry only",
+      "retrieved_at": "2026-12-13"
+    },
+    {
+      "id": "s27",
+      "citation_number": 27,
+      "title": "ClinicalTrials.gov NCT05355701 (PF-07799933)",
+      "url": "https://clinicaltrials.gov/api/v2/studies/NCT05355701",
+      "location": "summary, interventions, status ACTIVE_NOT_RECRUITING, enrollment 103 actual",
+      "access": "API JSON read; current registry only",
+      "retrieved_at": "2026-12-13"
+    }
+  ],
+  "claims": [
+    {
+      "id": "ev-line-11",
+      "file": "evidence.md",
+      "section": "Disease-state definition",
+      "text": "This chapter covers metastatic NSCLC with a BRAF mutation. Both lung-specific FDA indications (dabrafenib plus trametinib; encorafenib plus binimetinib) require metastatic NSCLC with BRAF V600E detected by an FDA-approved or FDA-authorized test. [^1][^2][^3][^4]",
+      "source_line": 11,
+      "source_ids": [
+        "s1",
+        "s2",
+        "s3",
+        "s4"
+      ],
+      "location": "[1] §§1.4,1.6,2.1-2.4 (Tables 3,5),5.1-5.12,6.1 Table 12,7,8.3,8.5,8.6,14.4 Table 23 | [2] §§1,2.2-2.4 (Tables 3,5),5.1-5.13,7,8.3,8.6,14 COMBI-MB,14 COMBI-MB,14 COMBI-MB | [3] §§1.3,2.1,2.2,2.4-2.6 (Tables 1,3,4),5.1-5.10 (incl. 5.3, 5.7, 5.9 COLUMBUS single-agent dermatologic) (incl. 5.3, 5.7, 5.9 COLUMBUS single-agent dermatologic) (incl. 5.3, 5.7, 5.9 COLUMBUS single-agent dermatologic),6.1 PHAROS Tables 13-14,7.1-7.3,8.3,8.5-8.7,14.3 Table 19; 2.5 Table 3 (cardiomyopathy, QTc recurrence); 2.5 Table 3 (cardiomyopathy, QTc recurrence); 2.5 Table 3 (cardiomyopathy, QTc recurrence) | [4] §§1.2,2.1-2.4 (Tables 1,2),5.2-5.9,6.1 PHAROS Tables 5-6,7,8.3,12.3; 2.3 Table 2 (cardiomyopathy); 2.3 Table 2 (cardiomyopathy); 2.3 Table 2 (cardiomyopathy)",
+      "verification": "author-source-checked-review-pending"
+    },
+    {
+      "id": "ev-line-12",
+      "file": "evidence.md",
+      "section": "Disease-state definition",
+      "text": "Keep three molecular groups separate. Class I comprises V600 mutations (kinase-activating monomers). Class II (kinase-activating dimers) and class III (kinase-inactivating heterodimers) are non-V600 mutations. BRAF fusions form a further group. Only V600E has an FDA lung indication. [^19][^20][^1][^3]",
+      "source_line": 12,
+      "source_ids": [
+        "s19",
+        "s20",
+        "s1",
+        "s3"
+      ],
+      "location": "[19] Abstract | [20] Abstract; Methods; Results paras 37,40; Table 1 | [1] §§1.4,1.6,2.1-2.4 (Tables 3,5),5.1-5.12,6.1 Table 12,7,8.3,8.5,8.6,14.4 Table 23 | [3] §§1.3,2.1,2.2,2.4-2.6 (Tables 1,3,4),5.1-5.10 (incl. 5.3, 5.7, 5.9 COLUMBUS single-agent dermatologic) (incl. 5.3, 5.7, 5.9 COLUMBUS single-agent dermatologic) (incl. 5.3, 5.7, 5.9 COLUMBUS single-agent dermatologic),6.1 PHAROS Tables 13-14,7.1-7.3,8.3,8.5-8.7,14.3 Table 19; 2.5 Table 3 (cardiomyopathy, QTc recurrence); 2.5 Table 3 (cardiomyopathy, QTc recurrence); 2.5 Table 3 (cardiomyopathy, QTc recurrence)",
+      "verification": "author-source-checked-review-pending"
+    },
+    {
+      "id": "ev-line-13",
+      "file": "evidence.md",
+      "section": "Disease-state definition",
+      "text": "Record separately: the exact variant and assay, the metastatic treatment line, prior platinum chemotherapy, prior PD-(L)1 inhibitor, any prior BRAF or MEK inhibitor, and the reason each was stopped (progression or intolerance). Both pivotal programs excluded prior BRAF or MEK inhibitor exposure. [^1][^3][^13]",
+      "source_line": 13,
+      "source_ids": [
+        "s1",
+        "s3",
+        "s13"
+      ],
+      "location": "[1] §§1.4,1.6,2.1-2.4 (Tables 3,5),5.1-5.12,6.1 Table 12,7,8.3,8.5,8.6,14.4 Table 23 | [3] §§1.3,2.1,2.2,2.4-2.6 (Tables 1,3,4),5.1-5.10 (incl. 5.3, 5.7, 5.9 COLUMBUS single-agent dermatologic) (incl. 5.3, 5.7, 5.9 COLUMBUS single-agent dermatologic) (incl. 5.3, 5.7, 5.9 COLUMBUS single-agent dermatologic),6.1 PHAROS Tables 13-14,7.1-7.3,8.3,8.5-8.7,14.3 Table 19; 2.5 Table 3 (cardiomyopathy, QTc recurrence); 2.5 Table 3 (cardiomyopathy, QTc recurrence); 2.5 Table 3 (cardiomyopathy, QTc recurrence) | [13] version history p2; exclusion 4 (washout) and 17 (CNS); imaging per site SOC",
+      "verification": "author-source-checked-review-pending"
+    },
+    {
+      "id": "ev-line-17",
+      "file": "evidence.md",
+      "section": "Diagnosis",
+      "text": "- Include BRAF V600 in routine molecular screening of advanced NSCLC (AcSé investigators' conclusion), using an FDA-approved or FDA-authorized assay for the chosen regimen when targeted therapy is planned. [^1][^3][^21]",
+      "source_line": 17,
+      "source_ids": [
+        "s1",
+        "s3",
+        "s21"
+      ],
+      "location": "[1] §§1.4,1.6,2.1-2.4 (Tables 3,5),5.1-5.12,6.1 Table 12,7,8.3,8.5,8.6,14.4 Table 23 | [3] §§1.3,2.1,2.2,2.4-2.6 (Tables 1,3,4),5.1-5.10 (incl. 5.3, 5.7, 5.9 COLUMBUS single-agent dermatologic) (incl. 5.3, 5.7, 5.9 COLUMBUS single-agent dermatologic) (incl. 5.3, 5.7, 5.9 COLUMBUS single-agent dermatologic),6.1 PHAROS Tables 13-14,7.1-7.3,8.3,8.5-8.7,14.3 Table 19; 2.5 Table 3 (cardiomyopathy, QTc recurrence); 2.5 Table 3 (cardiomyopathy, QTc recurrence); 2.5 Table 3 (cardiomyopathy, QTc recurrence) | [21] Abstract",
+      "verification": "author-source-checked-review-pending"
+    },
+    {
+      "id": "ev-line-18",
+      "file": "evidence.md",
+      "section": "Diagnosis",
+      "text": "- BRAF V600E accounts for about 1% to 2% of NSCLC. In a 697-patient single-institution adenocarcinoma series, 18 (3%) had any BRAF mutation: 50% V600E, 39% G469A and 11% D594G. Non-V600 variants are much more common in lung cancer than in melanoma. [^12][^23]",
+      "source_line": 18,
+      "source_ids": [
+        "s12",
+        "s23"
+      ],
+      "location": "[12] Introduction; Results: Table 1, Antitumor Activity, Table 2, subsequent therapy, Safety; Discussion; Table 2 (prior-IO subgroup); Discussion (sequencing safety); Appendix Tables A2, A3; Table 2 (prior-IO subgroup); Discussion (sequencing safety); Appendix Tables A2, A3; Table 2 (prior-IO subgroup); Discussion (sequencing safety); Appendix Tables A2, A3 | [23] Abstract",
+      "verification": "author-source-checked-review-pending"
+    },
+    {
+      "id": "ev-line-19",
+      "file": "evidence.md",
+      "section": "Diagnosis",
+      "text": "- A report that says only \"BRAF mutation\" is not enough to prescribe. Confirm the amino-acid change; the labels require V600E and warn of paradoxical MAPK activation in BRAF wild-type cells. [^1][^3]",
+      "source_line": 19,
+      "source_ids": [
+        "s1",
+        "s3"
+      ],
+      "location": "[1] §§1.4,1.6,2.1-2.4 (Tables 3,5),5.1-5.12,6.1 Table 12,7,8.3,8.5,8.6,14.4 Table 23 | [3] §§1.3,2.1,2.2,2.4-2.6 (Tables 1,3,4),5.1-5.10 (incl. 5.3, 5.7, 5.9 COLUMBUS single-agent dermatologic) (incl. 5.3, 5.7, 5.9 COLUMBUS single-agent dermatologic) (incl. 5.3, 5.7, 5.9 COLUMBUS single-agent dermatologic),6.1 PHAROS Tables 13-14,7.1-7.3,8.3,8.5-8.7,14.3 Table 19; 2.5 Table 3 (cardiomyopathy, QTc recurrence); 2.5 Table 3 (cardiomyopathy, QTc recurrence); 2.5 Table 3 (cardiomyopathy, QTc recurrence)",
+      "verification": "author-source-checked-review-pending"
+    },
+    {
+      "id": "ev-line-23",
+      "file": "evidence.md",
+      "section": "Staging and risk classification",
+      "text": "- Both FDA indications are for metastatic disease. Neither label covers BRAF-directed therapy for resectable stage I to III disease or alongside definitive chemoradiation, and no perioperative BRAF/MEK trial is cited in this chapter. Stage by standard TNM and use the stage-appropriate NSCLC pathway. [^1][^3]",
+      "source_line": 23,
+      "source_ids": [
+        "s1",
+        "s3"
+      ],
+      "location": "[1] §§1.4,1.6,2.1-2.4 (Tables 3,5),5.1-5.12,6.1 Table 12,7,8.3,8.5,8.6,14.4 Table 23 | [3] §§1.3,2.1,2.2,2.4-2.6 (Tables 1,3,4),5.1-5.10 (incl. 5.3, 5.7, 5.9 COLUMBUS single-agent dermatologic) (incl. 5.3, 5.7, 5.9 COLUMBUS single-agent dermatologic) (incl. 5.3, 5.7, 5.9 COLUMBUS single-agent dermatologic),6.1 PHAROS Tables 13-14,7.1-7.3,8.3,8.5-8.7,14.3 Table 19; 2.5 Table 3 (cardiomyopathy, QTc recurrence); 2.5 Table 3 (cardiomyopathy, QTc recurrence); 2.5 Table 3 (cardiomyopathy, QTc recurrence)",
+      "verification": "author-source-checked-review-pending"
+    },
+    {
+      "id": "ev-line-24",
+      "file": "evidence.md",
+      "section": "Staging and risk classification",
+      "text": "- Smoking history is common. In BRF113928, 60% of patients were former, 8% current and 32% never smokers. In PHAROS, 57% were former, 13% current and 30% never smokers. Smoking history does not exclude a BRAF driver. [^1][^3][^23]",
+      "source_line": 24,
+      "source_ids": [
+        "s1",
+        "s3",
+        "s23"
+      ],
+      "location": "[1] §§1.4,1.6,2.1-2.4 (Tables 3,5),5.1-5.12,6.1 Table 12,7,8.3,8.5,8.6,14.4 Table 23 | [3] §§1.3,2.1,2.2,2.4-2.6 (Tables 1,3,4),5.1-5.10 (incl. 5.3, 5.7, 5.9 COLUMBUS single-agent dermatologic) (incl. 5.3, 5.7, 5.9 COLUMBUS single-agent dermatologic) (incl. 5.3, 5.7, 5.9 COLUMBUS single-agent dermatologic),6.1 PHAROS Tables 13-14,7.1-7.3,8.3,8.5-8.7,14.3 Table 19; 2.5 Table 3 (cardiomyopathy, QTc recurrence); 2.5 Table 3 (cardiomyopathy, QTc recurrence); 2.5 Table 3 (cardiomyopathy, QTc recurrence) | [23] Abstract",
+      "verification": "author-source-checked-review-pending"
+    },
+    {
+      "id": "ev-line-25",
+      "file": "evidence.md",
+      "section": "Staging and risk classification",
+      "text": "- Prognostic class effect: in a two-institution retrospective series of 236 patients, median OS was 40.1 months for class I, 13.9 months for class II and 15.6 months for class III. Class II and III tumors had more brain metastases and more RAS co-alterations. The OS gap disappeared after excluding patients given targeted therapy and those with thoracic-only disease, so it reflects disease extent and treatment, not class alone (abstract only). [^19]",
+      "source_line": 25,
+      "source_ids": [
+        "s19"
+      ],
+      "location": "[19] Abstract",
+      "verification": "author-source-checked-review-pending"
+    },
+    {
+      "id": "ev-line-26",
+      "file": "evidence.md",
+      "section": "Staging and risk classification",
+      "text": "- Record ECOG performance status, CNS status and organ function. The trials enrolled ECOG PS 0 to 1 (PHAROS) and PS 0 to 2 (BRF113928; 11% PS 2). PS 3 or higher is outside prospective trial evidence. [^1][^3]",
+      "source_line": 26,
+      "source_ids": [
+        "s1",
+        "s3"
+      ],
+      "location": "[1] §§1.4,1.6,2.1-2.4 (Tables 3,5),5.1-5.12,6.1 Table 12,7,8.3,8.5,8.6,14.4 Table 23 | [3] §§1.3,2.1,2.2,2.4-2.6 (Tables 1,3,4),5.1-5.10 (incl. 5.3, 5.7, 5.9 COLUMBUS single-agent dermatologic) (incl. 5.3, 5.7, 5.9 COLUMBUS single-agent dermatologic) (incl. 5.3, 5.7, 5.9 COLUMBUS single-agent dermatologic),6.1 PHAROS Tables 13-14,7.1-7.3,8.3,8.5-8.7,14.3 Table 19; 2.5 Table 3 (cardiomyopathy, QTc recurrence); 2.5 Table 3 (cardiomyopathy, QTc recurrence); 2.5 Table 3 (cardiomyopathy, QTc recurrence)",
+      "verification": "author-source-checked-review-pending"
+    },
+    {
+      "id": "ev-line-30",
+      "file": "evidence.md",
+      "section": "Workup",
+      "text": "- Obtain a full NGS report (variant, class, co-alterations), PD-L1 tumor proportion score, and CNS status. PD-L1 does not change BRAF/MEK eligibility, but it informs the immunotherapy branch. [^16]",
+      "source_line": 30,
+      "source_ids": [
+        "s16"
+      ],
+      "location": "[16] Abstract (Methods, Findings incl. subgroup HRs and BRAF/MEK AE frequency first vs second line, Interpretation)",
+      "verification": "author-source-checked-review-pending"
+    },
+    {
+      "id": "ev-line-31",
+      "file": "evidence.md",
+      "section": "Workup",
+      "text": "- Before a BRAF/MEK combination, obtain: LVEF by echocardiogram or MUGA; blood pressure; CBC; liver and renal function; glucose; and a dermatologic examination. [^1][^2][^3][^4]",
+      "source_line": 31,
+      "source_ids": [
+        "s1",
+        "s2",
+        "s3",
+        "s4"
+      ],
+      "location": "[1] §§1.4,1.6,2.1-2.4 (Tables 3,5),5.1-5.12,6.1 Table 12,7,8.3,8.5,8.6,14.4 Table 23 | [2] §§1,2.2-2.4 (Tables 3,5),5.1-5.13,7,8.3,8.6,14 COMBI-MB,14 COMBI-MB,14 COMBI-MB | [3] §§1.3,2.1,2.2,2.4-2.6 (Tables 1,3,4),5.1-5.10 (incl. 5.3, 5.7, 5.9 COLUMBUS single-agent dermatologic) (incl. 5.3, 5.7, 5.9 COLUMBUS single-agent dermatologic) (incl. 5.3, 5.7, 5.9 COLUMBUS single-agent dermatologic),6.1 PHAROS Tables 13-14,7.1-7.3,8.3,8.5-8.7,14.3 Table 19; 2.5 Table 3 (cardiomyopathy, QTc recurrence); 2.5 Table 3 (cardiomyopathy, QTc recurrence); 2.5 Table 3 (cardiomyopathy, QTc recurrence) | [4] §§1.2,2.1-2.4 (Tables 1,2),5.2-5.9,6.1 PHAROS Tables 5-6,7,8.3,12.3; 2.3 Table 2 (cardiomyopathy); 2.3 Table 2 (cardiomyopathy); 2.3 Table 2 (cardiomyopathy)",
+      "verification": "author-source-checked-review-pending"
+    },
+    {
+      "id": "ev-line-32",
+      "file": "evidence.md",
+      "section": "Workup",
+      "text": "- Add for encorafenib/binimetinib: CPK, potassium and magnesium, ECG if QT risk exists, and a baseline ophthalmologic history. Safety is not established with baseline LVEF below 50% or below the institutional LLN, or with prior retinal vein occlusion (RVO). [^3][^4]",
+      "source_line": 32,
+      "source_ids": [
+        "s3",
+        "s4"
+      ],
+      "location": "[3] §§1.3,2.1,2.2,2.4-2.6 (Tables 1,3,4),5.1-5.10 (incl. 5.3, 5.7, 5.9 COLUMBUS single-agent dermatologic) (incl. 5.3, 5.7, 5.9 COLUMBUS single-agent dermatologic) (incl. 5.3, 5.7, 5.9 COLUMBUS single-agent dermatologic),6.1 PHAROS Tables 13-14,7.1-7.3,8.3,8.5-8.7,14.3 Table 19; 2.5 Table 3 (cardiomyopathy, QTc recurrence); 2.5 Table 3 (cardiomyopathy, QTc recurrence); 2.5 Table 3 (cardiomyopathy, QTc recurrence) | [4] §§1.2,2.1-2.4 (Tables 1,2),5.2-5.9,6.1 PHAROS Tables 5-6,7,8.3,12.3; 2.3 Table 2 (cardiomyopathy); 2.3 Table 2 (cardiomyopathy); 2.3 Table 2 (cardiomyopathy)",
+      "verification": "author-source-checked-review-pending"
+    },
+    {
+      "id": "ev-line-33",
+      "file": "evidence.md",
+      "section": "Workup",
+      "text": "- Add for dabrafenib/trametinib: known G6PD deficiency (monitor for hemolytic anemia; dabrafenib contains a sulfonamide moiety), and any history of ILD/pneumonitis or RVO (exclusions in BRF113928). [^1][^2]",
+      "source_line": 33,
+      "source_ids": [
+        "s1",
+        "s2"
+      ],
+      "location": "[1] §§1.4,1.6,2.1-2.4 (Tables 3,5),5.1-5.12,6.1 Table 12,7,8.3,8.5,8.6,14.4 Table 23 | [2] §§1,2.2-2.4 (Tables 3,5),5.1-5.13,7,8.3,8.6,14 COMBI-MB,14 COMBI-MB,14 COMBI-MB",
+      "verification": "author-source-checked-review-pending"
+    },
+    {
+      "id": "ev-line-34",
+      "file": "evidence.md",
+      "section": "Workup",
+      "text": "- Reconcile drug interactions by regimen before starting (CYP3A4/CYP2C8 for dabrafenib, with warfarin INR; CYP3A4 inhibitors and inducers, sensitive CYP3A4 substrates including hormonal contraceptives, OATP/BCRP substrates and QT drugs for encorafenib; the Braftovi label does not name warfarin). Details are under Approved drugs and regimens. Confirm pregnancy status. [^1][^3]",
+      "source_line": 34,
+      "source_ids": [
+        "s1",
+        "s3"
+      ],
+      "location": "[1] §§1.4,1.6,2.1-2.4 (Tables 3,5),5.1-5.12,6.1 Table 12,7,8.3,8.5,8.6,14.4 Table 23 | [3] §§1.3,2.1,2.2,2.4-2.6 (Tables 1,3,4),5.1-5.10 (incl. 5.3, 5.7, 5.9 COLUMBUS single-agent dermatologic) (incl. 5.3, 5.7, 5.9 COLUMBUS single-agent dermatologic) (incl. 5.3, 5.7, 5.9 COLUMBUS single-agent dermatologic),6.1 PHAROS Tables 13-14,7.1-7.3,8.3,8.5-8.7,14.3 Table 19; 2.5 Table 3 (cardiomyopathy, QTc recurrence); 2.5 Table 3 (cardiomyopathy, QTc recurrence); 2.5 Table 3 (cardiomyopathy, QTc recurrence)",
+      "verification": "author-source-checked-review-pending"
+    },
+    {
+      "id": "ev-line-40",
+      "file": "evidence.md",
+      "section": "Commercial tests",
+      "text": "| FoundationOne CDx, tumor tissue; before first systemic therapy | V600E present? | FDA companion diagnostic for both dabrafenib/trametinib and encorafenib/binimetinib in NSCLC. [^6] | In PHAROS, 68 of 92 patients enrolled on local tests were confirmed V600E on retrospective FoundationOne CDx; 5 were negative and 19 were unevaluable. [^3] |",
+      "source_line": 40,
+      "source_ids": [
+        "s6",
+        "s3"
+      ],
+      "location": "[6] NSCLC BRAF V600E rows; full page read in two parts | [3] §§1.3,2.1,2.2,2.4-2.6 (Tables 1,3,4),5.1-5.10 (incl. 5.3, 5.7, 5.9 COLUMBUS single-agent dermatologic) (incl. 5.3, 5.7, 5.9 COLUMBUS single-agent dermatologic) (incl. 5.3, 5.7, 5.9 COLUMBUS single-agent dermatologic),6.1 PHAROS Tables 13-14,7.1-7.3,8.3,8.5-8.7,14.3 Table 19; 2.5 Table 3 (cardiomyopathy, QTc recurrence); 2.5 Table 3 (cardiomyopathy, QTc recurrence); 2.5 Table 3 (cardiomyopathy, QTc recurrence)",
+      "verification": "author-source-checked-review-pending"
+    },
+    {
+      "id": "ev-line-41",
+      "file": "evidence.md",
+      "section": "Commercial tests",
+      "text": "| Oncomine Dx Target Test, tumor tissue | V600E present? | FDA companion diagnostic for dabrafenib/trametinib in NSCLC. In BRF113928, ORR in the centrally confirmed subgroup was similar to the overall result. [^1][^6] | Tissue only. [^6] |",
+      "source_line": 41,
+      "source_ids": [
+        "s1",
+        "s6"
+      ],
+      "location": "[1] §§1.4,1.6,2.1-2.4 (Tables 3,5),5.1-5.12,6.1 Table 12,7,8.3,8.5,8.6,14.4 Table 23 | [6] NSCLC BRAF V600E rows; full page read in two parts",
+      "verification": "author-source-checked-review-pending"
+    },
+    {
+      "id": "ev-line-42",
+      "file": "evidence.md",
+      "section": "Commercial tests",
+      "text": "| FoundationOne Liquid CDx, plasma | V600E present when tissue is scant or slow | Companion diagnostic for encorafenib/binimetinib only. The Braftovi label allows tumor or plasma selection; if plasma is negative, test tissue. The Tafinlar label specifies tumor specimens. [^1][^3][^6] | In PHAROS, 48 of 81 retrospectively tested plasma samples were V600E positive and 33 were negative. A negative plasma result does not exclude V600E. [^3] |",
+      "source_line": 42,
+      "source_ids": [
+        "s1",
+        "s3",
+        "s6"
+      ],
+      "location": "[1] §§1.4,1.6,2.1-2.4 (Tables 3,5),5.1-5.12,6.1 Table 12,7,8.3,8.5,8.6,14.4 Table 23 | [3] §§1.3,2.1,2.2,2.4-2.6 (Tables 1,3,4),5.1-5.10 (incl. 5.3, 5.7, 5.9 COLUMBUS single-agent dermatologic) (incl. 5.3, 5.7, 5.9 COLUMBUS single-agent dermatologic) (incl. 5.3, 5.7, 5.9 COLUMBUS single-agent dermatologic),6.1 PHAROS Tables 13-14,7.1-7.3,8.3,8.5-8.7,14.3 Table 19; 2.5 Table 3 (cardiomyopathy, QTc recurrence); 2.5 Table 3 (cardiomyopathy, QTc recurrence); 2.5 Table 3 (cardiomyopathy, QTc recurrence) | [6] NSCLC BRAF V600E rows; full page read in two parts",
+      "verification": "author-source-checked-review-pending"
+    },
+    {
+      "id": "ev-line-43",
+      "file": "evidence.md",
+      "section": "Commercial tests",
+      "text": "| Broad DNA/RNA NGS (tissue or plasma), any validated lab | Class II/III mutation or BRAF fusion, co-alterations | Identifies non-V600 biology, which has no FDA-approved targeted therapy, and routes the patient to standard systemic therapy or trials. [^20][^21] | Plasma detected V600E in 74% of BRAF-targeted-therapy-naive patients in a prospective ctDNA study; a negative plasma result needs tissue testing. [^3][^22] |",
+      "source_line": 43,
+      "source_ids": [
+        "s20",
+        "s21",
+        "s3",
+        "s22"
+      ],
+      "location": "[20] Abstract; Methods; Results paras 37,40; Table 1 | [21] Abstract | [3] §§1.3,2.1,2.2,2.4-2.6 (Tables 1,3,4),5.1-5.10 (incl. 5.3, 5.7, 5.9 COLUMBUS single-agent dermatologic) (incl. 5.3, 5.7, 5.9 COLUMBUS single-agent dermatologic) (incl. 5.3, 5.7, 5.9 COLUMBUS single-agent dermatologic),6.1 PHAROS Tables 13-14,7.1-7.3,8.3,8.5-8.7,14.3 Table 19; 2.5 Table 3 (cardiomyopathy, QTc recurrence); 2.5 Table 3 (cardiomyopathy, QTc recurrence); 2.5 Table 3 (cardiomyopathy, QTc recurrence) | [22] Abstract (Experimental design: PD on BRAF monotherapy 24/46, BRAF/MEK 22/46; Results)",
+      "verification": "author-source-checked-review-pending"
+    },
+    {
+      "id": "ev-line-44",
+      "file": "evidence.md",
+      "section": "Commercial tests",
+      "text": "| Plasma ctDNA or tissue NGS at progression on BRAF/MEK | Resistance mechanism; eligibility for trials | In a prospective French ctDNA study (78 patients; at progression, 24 were on BRAF inhibitor monotherapy and 22 on BRAF/MEK combination), possible resistance drivers were found in 46% (MAPK and PI3K effectors, among others). BRAF-mutant ctDNA positivity at first evaluation and at progression was associated with poor survival. [^22] | Exploratory. No resistance alteration has a validated next-line targeted therapy. Rebiopsy if transformation or a new driver is suspected. [^22] |",
+      "source_line": 44,
+      "source_ids": [
+        "s22"
+      ],
+      "location": "[22] Abstract (Experimental design: PD on BRAF monotherapy 24/46, BRAF/MEK 22/46; Results)",
+      "verification": "author-source-checked-review-pending"
+    },
+    {
+      "id": "ev-line-46",
+      "file": "evidence.md",
+      "section": "Commercial tests",
+      "text": "Discrepancy to note: the Braftovi label reports PHAROS local testing as 78% tissue and 22% blood. The updated PHAROS report tabulates local testing as 72% tissue NGS, 26% PCR and 1% plasma NGS. [^3][^12]",
+      "source_line": 46,
+      "source_ids": [
+        "s3",
+        "s12"
+      ],
+      "location": "[3] §§1.3,2.1,2.2,2.4-2.6 (Tables 1,3,4),5.1-5.10 (incl. 5.3, 5.7, 5.9 COLUMBUS single-agent dermatologic) (incl. 5.3, 5.7, 5.9 COLUMBUS single-agent dermatologic) (incl. 5.3, 5.7, 5.9 COLUMBUS single-agent dermatologic),6.1 PHAROS Tables 13-14,7.1-7.3,8.3,8.5-8.7,14.3 Table 19; 2.5 Table 3 (cardiomyopathy, QTc recurrence); 2.5 Table 3 (cardiomyopathy, QTc recurrence); 2.5 Table 3 (cardiomyopathy, QTc recurrence) | [12] Introduction; Results: Table 1, Antitumor Activity, Table 2, subsequent therapy, Safety; Discussion; Table 2 (prior-IO subgroup); Discussion (sequencing safety); Appendix Tables A2, A3; Table 2 (prior-IO subgroup); Discussion (sequencing safety); Appendix Tables A2, A3; Table 2 (prior-IO subgroup); Discussion (sequencing safety); Appendix Tables A2, A3",
+      "verification": "author-source-checked-review-pending"
+    },
+    {
+      "id": "ev-line-50",
+      "file": "evidence.md",
+      "section": "Treatment selection and sequencing",
+      "text": "No randomized trial has compared BRAF/MEK therapy with immunotherapy-based treatment, or dabrafenib/trametinib with encorafenib/binimetinib, in BRAF V600E NSCLC. All targeted efficacy data are single-arm, and the only head-to-head comparison is retrospective. [^11][^12][^16]",
+      "source_line": 50,
+      "source_ids": [
+        "s11",
+        "s12",
+        "s16"
+      ],
+      "location": "[11] Abstract (Results) | [12] Introduction; Results: Table 1, Antitumor Activity, Table 2, subsequent therapy, Safety; Discussion; Table 2 (prior-IO subgroup); Discussion (sequencing safety); Appendix Tables A2, A3; Table 2 (prior-IO subgroup); Discussion (sequencing safety); Appendix Tables A2, A3; Table 2 (prior-IO subgroup); Discussion (sequencing safety); Appendix Tables A2, A3 | [16] Abstract (Methods, Findings incl. subgroup HRs and BRAF/MEK AE frequency first vs second line, Interpretation)",
+      "verification": "author-source-checked-review-pending"
+    },
+    {
+      "id": "ev-line-54",
+      "file": "evidence.md",
+      "section": "Treatment selection and sequencing",
+      "text": "| V600E, no prior systemic therapy for metastatic disease, PS 0 to 1 | Encorafenib/binimetinib or dabrafenib/trametinib (FDA-labeled; described by the PHAROS authors as guideline-preferred). PD-L1-directed immunotherapy with or without chemotherapy is an alternative under general NSCLC indications, not a BRAF-specific approval. FRONT-BRAF exploratory subgroups favoring immunotherapy (smokers, PD-L1 at least 1%, age 70 or over, TP53 co-mutation, no brain metastases) are listed in the retrospective table below. [^1][^3][^12][^16] | Single-arm ORR 75% by IRR (PHAROS, n=59) and 61% by IRC (BRF113928 cohort C, n=36; investigator 64%). Retrospective FRONT-BRAF associated first-line immunotherapy with longer OS (HR 0.69), with more smokers and higher PD-L1 in the immunotherapy group. It is confounded and hypothesis-generating only. [^1][^3][^9][^16] |",
+      "source_line": 54,
+      "source_ids": [
+        "s1",
+        "s3",
+        "s12",
+        "s16",
+        "s9"
+      ],
+      "location": "[1] §§1.4,1.6,2.1-2.4 (Tables 3,5),5.1-5.12,6.1 Table 12,7,8.3,8.5,8.6,14.4 Table 23 | [3] §§1.3,2.1,2.2,2.4-2.6 (Tables 1,3,4),5.1-5.10 (incl. 5.3, 5.7, 5.9 COLUMBUS single-agent dermatologic) (incl. 5.3, 5.7, 5.9 COLUMBUS single-agent dermatologic) (incl. 5.3, 5.7, 5.9 COLUMBUS single-agent dermatologic),6.1 PHAROS Tables 13-14,7.1-7.3,8.3,8.5-8.7,14.3 Table 19; 2.5 Table 3 (cardiomyopathy, QTc recurrence); 2.5 Table 3 (cardiomyopathy, QTc recurrence); 2.5 Table 3 (cardiomyopathy, QTc recurrence) | [12] Introduction; Results: Table 1, Antitumor Activity, Table 2, subsequent therapy, Safety; Discussion; Table 2 (prior-IO subgroup); Discussion (sequencing safety); Appendix Tables A2, A3; Table 2 (prior-IO subgroup); Discussion (sequencing safety); Appendix Tables A2, A3; Table 2 (prior-IO subgroup); Discussion (sequencing safety); Appendix Tables A2, A3 | [16] Abstract (Methods, Findings incl. subgroup HRs and BRAF/MEK AE frequency first vs second line, Interpretation) | [9] Abstract (Methods, Findings)",
+      "verification": "author-source-checked-review-pending"
+    },
+    {
+      "id": "ev-line-55",
+      "file": "evidence.md",
+      "section": "Treatment selection and sequencing",
+      "text": "| Choosing a targeted combination | Choose by toxicity profile, interactions, pill burden and food rules. Pyrexia dominates with dabrafenib/trametinib (55% in BRF113928 vs 22% in PHAROS, cross-trial), and both drugs are taken fasting. Encorafenib/binimetinib labels emphasize GI, CK, liver, visual and QT monitoring, and it can be taken with food. [^1][^2][^3][^4] | No direct comparison. The longer PHAROS medians (PFS 30.4 vs 10.8 months in the 5-year dabrafenib/trametinib cohort C) come from different eras, cohorts and assessors and cannot rank the drugs. [^10][^12] |",
+      "source_line": 55,
+      "source_ids": [
+        "s1",
+        "s2",
+        "s3",
+        "s4",
+        "s10",
+        "s12"
+      ],
+      "location": "[1] §§1.4,1.6,2.1-2.4 (Tables 3,5),5.1-5.12,6.1 Table 12,7,8.3,8.5,8.6,14.4 Table 23 | [2] §§1,2.2-2.4 (Tables 3,5),5.1-5.13,7,8.3,8.6,14 COMBI-MB,14 COMBI-MB,14 COMBI-MB | [3] §§1.3,2.1,2.2,2.4-2.6 (Tables 1,3,4),5.1-5.10 (incl. 5.3, 5.7, 5.9 COLUMBUS single-agent dermatologic) (incl. 5.3, 5.7, 5.9 COLUMBUS single-agent dermatologic) (incl. 5.3, 5.7, 5.9 COLUMBUS single-agent dermatologic),6.1 PHAROS Tables 13-14,7.1-7.3,8.3,8.5-8.7,14.3 Table 19; 2.5 Table 3 (cardiomyopathy, QTc recurrence); 2.5 Table 3 (cardiomyopathy, QTc recurrence); 2.5 Table 3 (cardiomyopathy, QTc recurrence) | [4] §§1.2,2.1-2.4 (Tables 1,2),5.2-5.9,6.1 PHAROS Tables 5-6,7,8.3,12.3; 2.3 Table 2 (cardiomyopathy); 2.3 Table 2 (cardiomyopathy); 2.3 Table 2 (cardiomyopathy) | [10] Abstract (Results: follow-up 16.6/16.3 mo, ORR 68.4%/63.9%, OS 18.2/17.3 mo; re-read via PubMed 2026-12-13) | [12] Introduction; Results: Table 1, Antitumor Activity, Table 2, subsequent therapy, Safety; Discussion; Table 2 (prior-IO subgroup); Discussion (sequencing safety); Appendix Tables A2, A3; Table 2 (prior-IO subgroup); Discussion (sequencing safety); Appendix Tables A2, A3; Table 2 (prior-IO subgroup); Discussion (sequencing safety); Appendix Tables A2, A3",
+      "verification": "author-source-checked-review-pending"
+    },
+    {
+      "id": "ev-line-56",
+      "file": "evidence.md",
+      "section": "Treatment selection and sequencing",
+      "text": "| V600E reported after first-line chemoimmunotherapy has started | Either complete planned induction and maintenance and use BRAF/MEK at progression, or switch to BRAF/MEK early after multidisciplinary review. No source read compares these two approaches; it is a judgment call. [^3][^12][^16] | No prospective comparison. BRAF/MEK after 1 prior line including a PD-(L)1 inhibitor is supported by PHAROS (24 of 39 pretreated patients had prior immunotherapy; post hoc ORR 58% in that subgroup) and by BRF113928 cohort B (after platinum). Toxicity data for immunotherapy followed by BRAF/MEK are retrospective or small: in PHAROS, immune-related events after prior immunotherapy were low (pancreatitis and pneumonitis in 1 patient each), and in FRONT-BRAF, BRAF/MEK adverse-event frequencies were similar in first line and after immunotherapy. The PHAROS authors cite retrospective oncogene-driven NSCLC series reporting frequent immune-related events with immunotherapy followed by targeted therapy. [^3][^8][^12][^16] |",
+      "source_line": 56,
+      "source_ids": [
+        "s3",
+        "s12",
+        "s16",
+        "s8"
+      ],
+      "location": "[3] §§1.3,2.1,2.2,2.4-2.6 (Tables 1,3,4),5.1-5.10 (incl. 5.3, 5.7, 5.9 COLUMBUS single-agent dermatologic) (incl. 5.3, 5.7, 5.9 COLUMBUS single-agent dermatologic) (incl. 5.3, 5.7, 5.9 COLUMBUS single-agent dermatologic),6.1 PHAROS Tables 13-14,7.1-7.3,8.3,8.5-8.7,14.3 Table 19; 2.5 Table 3 (cardiomyopathy, QTc recurrence); 2.5 Table 3 (cardiomyopathy, QTc recurrence); 2.5 Table 3 (cardiomyopathy, QTc recurrence) | [12] Introduction; Results: Table 1, Antitumor Activity, Table 2, subsequent therapy, Safety; Discussion; Table 2 (prior-IO subgroup); Discussion (sequencing safety); Appendix Tables A2, A3; Table 2 (prior-IO subgroup); Discussion (sequencing safety); Appendix Tables A2, A3; Table 2 (prior-IO subgroup); Discussion (sequencing safety); Appendix Tables A2, A3 | [16] Abstract (Methods, Findings incl. subgroup HRs and BRAF/MEK AE frequency first vs second line, Interpretation) | [8] Summary Methods/Findings; Methods (eligibility, imaging schedule); Results paras 40-47 (grade 3/4 AEs 28/57, AE discontinuation 7/57) (grade 3/4 AEs 28/57, AE discontinuation 7/57) (grade 3/4 AEs 28/57, AE discontinuation 7/57); Table 2",
+      "verification": "author-source-checked-review-pending"
+    },
+    {
+      "id": "ev-line-57",
+      "file": "evidence.md",
+      "section": "Treatment selection and sequencing",
+      "text": "| Progression after chemotherapy and/or PD-(L)1 inhibitor, BRAF/MEK naive | Encorafenib/binimetinib or dabrafenib/trametinib. [^1][^3] | PHAROS allowed 1 prior metastatic line. ORR was 46% (18 of 39) in the label and primary analysis; the updated report's text says ORR was unchanged at the April 2024 update, but its March 2025 tables give 49% (32 to 65). BRF113928 cohort B required prior platinum and allowed up to 3 prior regimens (ORR 61% IRC, n=57). For prior-immunotherapy efficacy and sequencing toxicity, see the row above. [^1][^3][^12] |",
+      "source_line": 57,
+      "source_ids": [
+        "s1",
+        "s3",
+        "s12"
+      ],
+      "location": "[1] §§1.4,1.6,2.1-2.4 (Tables 3,5),5.1-5.12,6.1 Table 12,7,8.3,8.5,8.6,14.4 Table 23 | [3] §§1.3,2.1,2.2,2.4-2.6 (Tables 1,3,4),5.1-5.10 (incl. 5.3, 5.7, 5.9 COLUMBUS single-agent dermatologic) (incl. 5.3, 5.7, 5.9 COLUMBUS single-agent dermatologic) (incl. 5.3, 5.7, 5.9 COLUMBUS single-agent dermatologic),6.1 PHAROS Tables 13-14,7.1-7.3,8.3,8.5-8.7,14.3 Table 19; 2.5 Table 3 (cardiomyopathy, QTc recurrence); 2.5 Table 3 (cardiomyopathy, QTc recurrence); 2.5 Table 3 (cardiomyopathy, QTc recurrence) | [12] Introduction; Results: Table 1, Antitumor Activity, Table 2, subsequent therapy, Safety; Discussion; Table 2 (prior-IO subgroup); Discussion (sequencing safety); Appendix Tables A2, A3; Table 2 (prior-IO subgroup); Discussion (sequencing safety); Appendix Tables A2, A3; Table 2 (prior-IO subgroup); Discussion (sequencing safety); Appendix Tables A2, A3",
+      "verification": "author-source-checked-review-pending"
+    },
+    {
+      "id": "ev-line-58",
+      "file": "evidence.md",
+      "section": "Treatment selection and sequencing",
+      "text": "| Progression on BRAF/MEK | Reassess sites and adherence. Repeat NGS (ctDNA and/or tissue). Next step is histology- and PD-L1-appropriate chemoimmunotherapy, immunotherapy or chemotherapy, or a trial. [^12][^22] | No prospective data on switching to the other BRAF/MEK pair or rechallenge after progression. Both pivotal programs excluded prior BRAF/MEK. In PHAROS, 34 of 59 treatment-naive patients received later therapy: 19 received immunotherapy first, and 13 received a BRAF inhibitor with or without MEK inhibitor at some point, with outcomes not reported. [^1][^3][^12] |",
+      "source_line": 58,
+      "source_ids": [
+        "s12",
+        "s22",
+        "s1",
+        "s3"
+      ],
+      "location": "[12] Introduction; Results: Table 1, Antitumor Activity, Table 2, subsequent therapy, Safety; Discussion; Table 2 (prior-IO subgroup); Discussion (sequencing safety); Appendix Tables A2, A3; Table 2 (prior-IO subgroup); Discussion (sequencing safety); Appendix Tables A2, A3; Table 2 (prior-IO subgroup); Discussion (sequencing safety); Appendix Tables A2, A3 | [22] Abstract (Experimental design: PD on BRAF monotherapy 24/46, BRAF/MEK 22/46; Results) | [1] §§1.4,1.6,2.1-2.4 (Tables 3,5),5.1-5.12,6.1 Table 12,7,8.3,8.5,8.6,14.4 Table 23 | [3] §§1.3,2.1,2.2,2.4-2.6 (Tables 1,3,4),5.1-5.10 (incl. 5.3, 5.7, 5.9 COLUMBUS single-agent dermatologic) (incl. 5.3, 5.7, 5.9 COLUMBUS single-agent dermatologic) (incl. 5.3, 5.7, 5.9 COLUMBUS single-agent dermatologic),6.1 PHAROS Tables 13-14,7.1-7.3,8.3,8.5-8.7,14.3 Table 19; 2.5 Table 3 (cardiomyopathy, QTc recurrence); 2.5 Table 3 (cardiomyopathy, QTc recurrence); 2.5 Table 3 (cardiomyopathy, QTc recurrence)",
+      "verification": "author-source-checked-review-pending"
+    },
+    {
+      "id": "ev-line-59",
+      "file": "evidence.md",
+      "section": "Treatment selection and sequencing",
+      "text": "| Intolerance of a BRAF/MEK combination (not progression) | Dose-reduce per label first. Single-agent BRAF inhibitor is an off-label fallback in NSCLC. [^1][^2][^7][^21] | Monotherapy is less active: dabrafenib ORR 27% by IRC (n=78, pretreated); vemurafenib ORR estimated at 44.9% (V600 cohort, AcSé). Switching to the other BRAF/MEK pair for intolerance is untested in the cited trials. [^1][^21] |",
+      "source_line": 59,
+      "source_ids": [
+        "s1",
+        "s2",
+        "s7",
+        "s21"
+      ],
+      "location": "[1] §§1.4,1.6,2.1-2.4 (Tables 3,5),5.1-5.12,6.1 Table 12,7,8.3,8.5,8.6,14.4 Table 23 | [2] §§1,2.2-2.4 (Tables 3,5),5.1-5.13,7,8.3,8.6,14 COMBI-MB,14 COMBI-MB,14 COMBI-MB | [7] Findings; Methods; Results paras 31,39 | [21] Abstract",
+      "verification": "author-source-checked-review-pending"
+    },
+    {
+      "id": "ev-line-60",
+      "file": "evidence.md",
+      "section": "Treatment selection and sequencing",
+      "text": "| Brain metastases | Multidisciplinary review for local therapy. BRAF/MEK can be given with stable or small asymptomatic lesions per trial criteria. [^8][^13] | Active or symptomatic CNS disease was excluded in both programs; 6% (BRF113928) and 8% (PHAROS) had baseline brain metastases. No NSCLC intracranial response rate is reported in the sources read. In melanoma, dabrafenib/trametinib gave an intracranial response rate of 50% (95% CI 40 to 60; COMBI-MB, n=121); this is indirect and should not be transferred to NSCLC. [^1][^2][^3][^12] |",
+      "source_line": 60,
+      "source_ids": [
+        "s8",
+        "s13",
+        "s1",
+        "s2",
+        "s3",
+        "s12"
+      ],
+      "location": "[8] Summary Methods/Findings; Methods (eligibility, imaging schedule); Results paras 40-47 (grade 3/4 AEs 28/57, AE discontinuation 7/57) (grade 3/4 AEs 28/57, AE discontinuation 7/57) (grade 3/4 AEs 28/57, AE discontinuation 7/57); Table 2 | [13] version history p2; exclusion 4 (washout) and 17 (CNS); imaging per site SOC | [1] §§1.4,1.6,2.1-2.4 (Tables 3,5),5.1-5.12,6.1 Table 12,7,8.3,8.5,8.6,14.4 Table 23 | [2] §§1,2.2-2.4 (Tables 3,5),5.1-5.13,7,8.3,8.6,14 COMBI-MB,14 COMBI-MB,14 COMBI-MB | [3] §§1.3,2.1,2.2,2.4-2.6 (Tables 1,3,4),5.1-5.10 (incl. 5.3, 5.7, 5.9 COLUMBUS single-agent dermatologic) (incl. 5.3, 5.7, 5.9 COLUMBUS single-agent dermatologic) (incl. 5.3, 5.7, 5.9 COLUMBUS single-agent dermatologic),6.1 PHAROS Tables 13-14,7.1-7.3,8.3,8.5-8.7,14.3 Table 19; 2.5 Table 3 (cardiomyopathy, QTc recurrence); 2.5 Table 3 (cardiomyopathy, QTc recurrence); 2.5 Table 3 (cardiomyopathy, QTc recurrence) | [12] Introduction; Results: Table 1, Antitumor Activity, Table 2, subsequent therapy, Safety; Discussion; Table 2 (prior-IO subgroup); Discussion (sequencing safety); Appendix Tables A2, A3; Table 2 (prior-IO subgroup); Discussion (sequencing safety); Appendix Tables A2, A3; Table 2 (prior-IO subgroup); Discussion (sequencing safety); Appendix Tables A2, A3",
+      "verification": "author-source-checked-review-pending"
+    },
+    {
+      "id": "ev-line-61",
+      "file": "evidence.md",
+      "section": "Treatment selection and sequencing",
+      "text": "| Non-E V600 (V600K, V600D) | Off-label targeted use only after molecular tumor board review. [^1][^3] | The FDA indications require V600E. The PHAROS protocol permitted other V600 variants, but all 98 analyzed patients had V600E. The AcSé V600 cohort did not separate V600E in the abstract. [^3][^12][^14][^21] |",
+      "source_line": 61,
+      "source_ids": [
+        "s1",
+        "s3",
+        "s12",
+        "s14",
+        "s21"
+      ],
+      "location": "[1] §§1.4,1.6,2.1-2.4 (Tables 3,5),5.1-5.12,6.1 Table 12,7,8.3,8.5,8.6,14.4 Table 23 | [3] §§1.3,2.1,2.2,2.4-2.6 (Tables 1,3,4),5.1-5.10 (incl. 5.3, 5.7, 5.9 COLUMBUS single-agent dermatologic) (incl. 5.3, 5.7, 5.9 COLUMBUS single-agent dermatologic) (incl. 5.3, 5.7, 5.9 COLUMBUS single-agent dermatologic),6.1 PHAROS Tables 13-14,7.1-7.3,8.3,8.5-8.7,14.3 Table 19; 2.5 Table 3 (cardiomyopathy, QTc recurrence); 2.5 Table 3 (cardiomyopathy, QTc recurrence); 2.5 Table 3 (cardiomyopathy, QTc recurrence) | [12] Introduction; Results: Table 1, Antitumor Activity, Table 2, subsequent therapy, Safety; Discussion; Table 2 (prior-IO subgroup); Discussion (sequencing safety); Appendix Tables A2, A3; Table 2 (prior-IO subgroup); Discussion (sequencing safety); Appendix Tables A2, A3; Table 2 (prior-IO subgroup); Discussion (sequencing safety); Appendix Tables A2, A3 | [14] protocolSection eligibilityModule, statusModule (COMPLETED, last update 2026-11-27), designModule | [21] Abstract",
+      "verification": "author-source-checked-review-pending"
+    },
+    {
+      "id": "ev-line-62",
+      "file": "evidence.md",
+      "section": "Treatment selection and sequencing",
+      "text": "| Class II or III mutation, or BRAF fusion | Standard NSCLC systemic therapy by histology and PD-L1, or a class-matched trial. [^20][^21] | Trametinib monotherapy (NCI-MATCH R): ORR 3% (1 of 32, not in lung). Vemurafenib: 0 of 17 responses in non-V600 NSCLC. Retrospective immunotherapy activity: ORR 33% in 10 non-V600E patients. [^18][^20][^21] |",
+      "source_line": 62,
+      "source_ids": [
+        "s20",
+        "s21",
+        "s18"
+      ],
+      "location": "[20] Abstract; Methods; Results paras 37,40; Table 1 | [21] Abstract | [18] Abstract",
+      "verification": "author-source-checked-review-pending"
+    },
+    {
+      "id": "ev-line-66",
+      "file": "evidence.md",
+      "section": "Approved drugs and regimens",
+      "text": "Both regimens are FDA-approved only in combination for metastatic NSCLC with BRAF V600E. Treat continuously until progression or unacceptable toxicity; there is no fixed duration or cap. Dabrafenib also has an accelerated tumor-agnostic V600E indication after prior treatment, but lung prescribing uses the specific NSCLC indication. [^1][^2][^3][^4]",
+      "source_line": 66,
+      "source_ids": [
+        "s1",
+        "s2",
+        "s3",
+        "s4"
+      ],
+      "location": "[1] §§1.4,1.6,2.1-2.4 (Tables 3,5),5.1-5.12,6.1 Table 12,7,8.3,8.5,8.6,14.4 Table 23 | [2] §§1,2.2-2.4 (Tables 3,5),5.1-5.13,7,8.3,8.6,14 COMBI-MB,14 COMBI-MB,14 COMBI-MB | [3] §§1.3,2.1,2.2,2.4-2.6 (Tables 1,3,4),5.1-5.10 (incl. 5.3, 5.7, 5.9 COLUMBUS single-agent dermatologic) (incl. 5.3, 5.7, 5.9 COLUMBUS single-agent dermatologic) (incl. 5.3, 5.7, 5.9 COLUMBUS single-agent dermatologic),6.1 PHAROS Tables 13-14,7.1-7.3,8.3,8.5-8.7,14.3 Table 19; 2.5 Table 3 (cardiomyopathy, QTc recurrence); 2.5 Table 3 (cardiomyopathy, QTc recurrence); 2.5 Table 3 (cardiomyopathy, QTc recurrence) | [4] §§1.2,2.1-2.4 (Tables 1,2),5.2-5.9,6.1 PHAROS Tables 5-6,7,8.3,12.3; 2.3 Table 2 (cardiomyopathy); 2.3 Table 2 (cardiomyopathy); 2.3 Table 2 (cardiomyopathy)",
+      "verification": "author-source-checked-review-pending"
+    },
+    {
+      "id": "ev-line-70",
+      "file": "evidence.md",
+      "section": "Approved drugs and regimens",
+      "text": "| Dabrafenib plus trametinib. Metastatic NSCLC with BRAF V600E by an FDA-approved test (tissue test). Any line; no prior-therapy requirement. | Dabrafenib 150 mg by mouth twice daily, about 12 hours apart. Trametinib 2 mg by mouth once daily. Take both on an empty stomach (1 hour before or 2 hours after a meal). Do not take a missed dabrafenib dose within 6 hours of the next dose, or a missed trametinib dose within 12 hours. [^1][^2] | Dabrafenib: 100, then 75, then 50 mg twice daily; stop if 50 mg twice daily is not tolerated. Trametinib: 1.5 mg, then 1 mg daily; stop if two reductions are not tolerated. Holds are component-specific (see monitoring table). [^1][^2] |",
+      "source_line": 70,
+      "source_ids": [
+        "s1",
+        "s2"
+      ],
+      "location": "[1] §§1.4,1.6,2.1-2.4 (Tables 3,5),5.1-5.12,6.1 Table 12,7,8.3,8.5,8.6,14.4 Table 23 | [2] §§1,2.2-2.4 (Tables 3,5),5.1-5.13,7,8.3,8.6,14 COMBI-MB,14 COMBI-MB,14 COMBI-MB",
+      "verification": "author-source-checked-review-pending"
+    },
+    {
+      "id": "ev-line-71",
+      "file": "evidence.md",
+      "section": "Approved drugs and regimens",
+      "text": "| Encorafenib plus binimetinib. Adults with metastatic NSCLC with BRAF V600E by an FDA-authorized test (tumor or plasma; reflex to tissue if plasma is negative). Any line. | Encorafenib 450 mg (six 75 mg capsules) by mouth once daily. Binimetinib 45 mg (three 15 mg tablets) by mouth twice daily, about 12 hours apart. Take with or without food. Do not take a missed encorafenib dose within 12 hours, or a missed binimetinib dose within 6 hours. [^3][^4][^5] | Encorafenib: 300 mg, then 225 mg daily; stop if 225 mg is not tolerated. Binimetinib: one reduction to 30 mg twice daily; stop if that is not tolerated. While binimetinib is withheld, cap encorafenib at 300 mg daily. If binimetinib is permanently stopped, the Braftovi label directs reducing encorafenib, not stopping it. Single-agent encorafenib carries more skin toxicity (COLUMBUS melanoma: grade 3 to 4 dermatologic reactions 21% alone vs 2% with binimetinib), and the sources read contain no NSCLC efficacy data for encorafenib alone. If encorafenib is permanently stopped, stop binimetinib. [^3][^4] |",
+      "source_line": 71,
+      "source_ids": [
+        "s3",
+        "s4",
+        "s5"
+      ],
+      "location": "[3] §§1.3,2.1,2.2,2.4-2.6 (Tables 1,3,4),5.1-5.10 (incl. 5.3, 5.7, 5.9 COLUMBUS single-agent dermatologic) (incl. 5.3, 5.7, 5.9 COLUMBUS single-agent dermatologic) (incl. 5.3, 5.7, 5.9 COLUMBUS single-agent dermatologic),6.1 PHAROS Tables 13-14,7.1-7.3,8.3,8.5-8.7,14.3 Table 19; 2.5 Table 3 (cardiomyopathy, QTc recurrence); 2.5 Table 3 (cardiomyopathy, QTc recurrence); 2.5 Table 3 (cardiomyopathy, QTc recurrence) | [4] §§1.2,2.1-2.4 (Tables 1,2),5.2-5.9,6.1 PHAROS Tables 5-6,7,8.3,12.3; 2.3 Table 2 (cardiomyopathy); 2.3 Table 2 (cardiomyopathy); 2.3 Table 2 (cardiomyopathy) | [5] indication, CDx and efficacy paragraphs",
+      "verification": "author-source-checked-review-pending"
+    },
+    {
+      "id": "ev-line-75",
+      "file": "evidence.md",
+      "section": "Approved drugs and regimens",
+      "text": "- Dabrafenib: avoid strong CYP3A4 or CYP2C8 inhibitors (substitute; if unavoidable, monitor closely). Dabrafenib lowers exposure to CYP3A4, CYP2C8, CYP2C9, CYP2C19 and CYP2B6 substrates, including dexamethasone and hormonal contraceptives. Check INR more often on warfarin. No dose is established for moderate or severe hepatic impairment for dabrafenib or trametinib. [^1][^2]",
+      "source_line": 75,
+      "source_ids": [
+        "s1",
+        "s2"
+      ],
+      "location": "[1] §§1.4,1.6,2.1-2.4 (Tables 3,5),5.1-5.12,6.1 Table 12,7,8.3,8.5,8.6,14.4 Table 23 | [2] §§1,2.2-2.4 (Tables 3,5),5.1-5.13,7,8.3,8.6,14 COMBI-MB,14 COMBI-MB,14 COMBI-MB",
+      "verification": "author-source-checked-review-pending"
+    },
+    {
+      "id": "ev-line-76",
+      "file": "evidence.md",
+      "section": "Approved drugs and regimens",
+      "text": "- Encorafenib: avoid strong or moderate CYP3A4 inhibitors, including grapefruit. If unavoidable, reduce 450 mg to 225 mg (moderate inhibitor) or 150 mg (strong inhibitor), and resume the prior dose 3 to 5 half-lives after the inhibitor stops. Avoid strong CYP3A4 inducers. Encorafenib is itself a strong CYP3A4 inducer: avoid sensitive CYP3A4 substrates, including hormonal contraceptives. Doses of OATP1B1, OATP1B3 and BCRP substrates may need lowering. Avoid QT-prolonging drugs. [^3]",
+      "source_line": 76,
+      "source_ids": [
+        "s3"
+      ],
+      "location": "[3] §§1.3,2.1,2.2,2.4-2.6 (Tables 1,3,4),5.1-5.10 (incl. 5.3, 5.7, 5.9 COLUMBUS single-agent dermatologic) (incl. 5.3, 5.7, 5.9 COLUMBUS single-agent dermatologic) (incl. 5.3, 5.7, 5.9 COLUMBUS single-agent dermatologic),6.1 PHAROS Tables 13-14,7.1-7.3,8.3,8.5-8.7,14.3 Table 19; 2.5 Table 3 (cardiomyopathy, QTc recurrence); 2.5 Table 3 (cardiomyopathy, QTc recurrence); 2.5 Table 3 (cardiomyopathy, QTc recurrence)",
+      "verification": "author-source-checked-review-pending"
+    },
+    {
+      "id": "ev-line-77",
+      "file": "evidence.md",
+      "section": "Approved drugs and regimens",
+      "text": "- Binimetinib has no clinically important drug interactions. Use 30 mg twice daily for moderate or severe hepatic impairment. No encorafenib dose is established for moderate or severe hepatic impairment or for CLcr below 30 mL/min. [^3][^4]",
+      "source_line": 77,
+      "source_ids": [
+        "s3",
+        "s4"
+      ],
+      "location": "[3] §§1.3,2.1,2.2,2.4-2.6 (Tables 1,3,4),5.1-5.10 (incl. 5.3, 5.7, 5.9 COLUMBUS single-agent dermatologic) (incl. 5.3, 5.7, 5.9 COLUMBUS single-agent dermatologic) (incl. 5.3, 5.7, 5.9 COLUMBUS single-agent dermatologic),6.1 PHAROS Tables 13-14,7.1-7.3,8.3,8.5-8.7,14.3 Table 19; 2.5 Table 3 (cardiomyopathy, QTc recurrence); 2.5 Table 3 (cardiomyopathy, QTc recurrence); 2.5 Table 3 (cardiomyopathy, QTc recurrence) | [4] §§1.2,2.1-2.4 (Tables 1,2),5.2-5.9,6.1 PHAROS Tables 5-6,7,8.3,12.3; 2.3 Table 2 (cardiomyopathy); 2.3 Table 2 (cardiomyopathy); 2.3 Table 2 (cardiomyopathy)",
+      "verification": "author-source-checked-review-pending"
+    },
+    {
+      "id": "ev-line-78",
+      "file": "evidence.md",
+      "section": "Approved drugs and regimens",
+      "text": "- Contraception: use non-hormonal contraception during treatment and for 2 weeks after dabrafenib or encorafenib. Continue effective contraception for 4 months after trametinib and 30 days after binimetinib. On dabrafenib and trametinib, men use condoms for 2 weeks and 4 months, respectively. [^1][^2][^3][^4]",
+      "source_line": 78,
+      "source_ids": [
+        "s1",
+        "s2",
+        "s3",
+        "s4"
+      ],
+      "location": "[1] §§1.4,1.6,2.1-2.4 (Tables 3,5),5.1-5.12,6.1 Table 12,7,8.3,8.5,8.6,14.4 Table 23 | [2] §§1,2.2-2.4 (Tables 3,5),5.1-5.13,7,8.3,8.6,14 COMBI-MB,14 COMBI-MB,14 COMBI-MB | [3] §§1.3,2.1,2.2,2.4-2.6 (Tables 1,3,4),5.1-5.10 (incl. 5.3, 5.7, 5.9 COLUMBUS single-agent dermatologic) (incl. 5.3, 5.7, 5.9 COLUMBUS single-agent dermatologic) (incl. 5.3, 5.7, 5.9 COLUMBUS single-agent dermatologic),6.1 PHAROS Tables 13-14,7.1-7.3,8.3,8.5-8.7,14.3 Table 19; 2.5 Table 3 (cardiomyopathy, QTc recurrence); 2.5 Table 3 (cardiomyopathy, QTc recurrence); 2.5 Table 3 (cardiomyopathy, QTc recurrence) | [4] §§1.2,2.1-2.4 (Tables 1,2),5.2-5.9,6.1 PHAROS Tables 5-6,7,8.3,12.3; 2.3 Table 2 (cardiomyopathy); 2.3 Table 2 (cardiomyopathy); 2.3 Table 2 (cardiomyopathy)",
+      "verification": "author-source-checked-review-pending"
+    },
+    {
+      "id": "ev-line-79",
+      "file": "evidence.md",
+      "section": "Approved drugs and regimens",
+      "text": "- No premedication is required. For dabrafenib/trametinib, give antipyretics as secondary prophylaxis after a severe or complicated fever. [^1][^2]",
+      "source_line": 79,
+      "source_ids": [
+        "s1",
+        "s2"
+      ],
+      "location": "[1] §§1.4,1.6,2.1-2.4 (Tables 3,5),5.1-5.12,6.1 Table 12,7,8.3,8.5,8.6,14.4 Table 23 | [2] §§1,2.2-2.4 (Tables 3,5),5.1-5.13,7,8.3,8.6,14 COMBI-MB,14 COMBI-MB,14 COMBI-MB",
+      "verification": "author-source-checked-review-pending"
+    },
+    {
+      "id": "ev-line-85",
+      "file": "evidence.md",
+      "section": "Counseling, toxicity, and monitoring",
+      "text": "- Encorafenib/binimetinib as first treatment: about 75 in 100 respond. Median response duration is about 40 months, and median OS is 47.6 months at about 52 months of follow-up. After prior therapy: about 46 to 49 in 100 respond (46% in the label and primary analysis, 49% in the updated tables), with median OS 22.7 months. [^3][^12]",
+      "source_line": 85,
+      "source_ids": [
+        "s3",
+        "s12"
+      ],
+      "location": "[3] §§1.3,2.1,2.2,2.4-2.6 (Tables 1,3,4),5.1-5.10 (incl. 5.3, 5.7, 5.9 COLUMBUS single-agent dermatologic) (incl. 5.3, 5.7, 5.9 COLUMBUS single-agent dermatologic) (incl. 5.3, 5.7, 5.9 COLUMBUS single-agent dermatologic),6.1 PHAROS Tables 13-14,7.1-7.3,8.3,8.5-8.7,14.3 Table 19; 2.5 Table 3 (cardiomyopathy, QTc recurrence); 2.5 Table 3 (cardiomyopathy, QTc recurrence); 2.5 Table 3 (cardiomyopathy, QTc recurrence) | [12] Introduction; Results: Table 1, Antitumor Activity, Table 2, subsequent therapy, Safety; Discussion; Table 2 (prior-IO subgroup); Discussion (sequencing safety); Appendix Tables A2, A3; Table 2 (prior-IO subgroup); Discussion (sequencing safety); Appendix Tables A2, A3; Table 2 (prior-IO subgroup); Discussion (sequencing safety); Appendix Tables A2, A3",
+      "verification": "author-source-checked-review-pending"
+    },
+    {
+      "id": "ev-line-86",
+      "file": "evidence.md",
+      "section": "Counseling, toxicity, and monitoring",
+      "text": "- Dabrafenib/trametinib as first treatment: about 64 in 100 respond (investigator; 61% by IRC in the label). Median OS is 17.3 months; 22 in 100 are alive at 5 years. After platinum: about 68 in 100 respond (investigator; 61% by IRC in the label), median OS 18.2 months, 5-year OS 19%. [^1][^10]",
+      "source_line": 86,
+      "source_ids": [
+        "s1",
+        "s10"
+      ],
+      "location": "[1] §§1.4,1.6,2.1-2.4 (Tables 3,5),5.1-5.12,6.1 Table 12,7,8.3,8.5,8.6,14.4 Table 23 | [10] Abstract (Results: follow-up 16.6/16.3 mo, ORR 68.4%/63.9%, OS 18.2/17.3 mo; re-read via PubMed 2026-12-13)",
+      "verification": "author-source-checked-review-pending"
+    },
+    {
+      "id": "ev-line-87",
+      "file": "evidence.md",
+      "section": "Counseling, toxicity, and monitoring",
+      "text": "- Choosing between immunotherapy-based treatment and targeted therapy first rests on retrospective data only. Explain that the true order effect is unknown. [^16]",
+      "source_line": 87,
+      "source_ids": [
+        "s16"
+      ],
+      "location": "[16] Abstract (Methods, Findings incl. subgroup HRs and BRAF/MEK AE frequency first vs second line, Interpretation)",
+      "verification": "author-source-checked-review-pending"
+    },
+    {
+      "id": "ev-line-91",
+      "file": "evidence.md",
+      "section": "Counseling, toxicity, and monitoring",
+      "text": "| Dabrafenib/trametinib (BRF113928, n=93; no comparator) | Grade 3 to 4 AEs in 69% of first-line cohort C (n=36). Adverse reactions led to dabrafenib discontinuation in 18%, reduction in 35% and interruption in 62%. [^1][^9] | Pyrexia 55% (5%). Fatigue 51% (5%). Nausea 45%. Vomiting 33% (3.2%). Diarrhea 32% (2.2%). Dry skin 31%. Edema 28%. Rash 28% (3.2%). Chills 23%. Hemorrhage 23% (3.2%). Dyspnea 20% (5%). [^1] |",
+      "source_line": 91,
+      "source_ids": [
+        "s1",
+        "s9"
+      ],
+      "location": "[1] §§1.4,1.6,2.1-2.4 (Tables 3,5),5.1-5.12,6.1 Table 12,7,8.3,8.5,8.6,14.4 Table 23 | [9] Abstract (Methods, Findings)",
+      "verification": "author-source-checked-review-pending"
+    },
+    {
+      "id": "ev-line-92",
+      "file": "evidence.md",
+      "section": "Counseling, toxicity, and monitoring",
+      "text": "| Encorafenib/binimetinib (PHAROS, n=98; no comparator) | Treatment-related grade 3 to 4 AEs 46%. Treatment-related discontinuation 20%. Serious adverse reactions 38%. Fatal adverse reactions 2% (intracranial hemorrhage, MI). [^3][^12] | Fatigue 61% (8%). Nausea 58% (3.1%). Diarrhea 52% (7%). Musculoskeletal pain 48% (4.1%). Vomiting 37%. Visual impairment 29% (2%). Dyspnea 27% (8%). Rash 27% (3.1%). Pyrexia 22% (0%). Hemorrhage 12% (4.1%). Cardiomyopathy 11% (1%). Hypertension 10% (5%). CK increase 41% (3.3%). ALT increase 34% (9%). AST increase 31% (10%). Lipase increase 40% (14%). VTE 7%. [^3][^4] |",
+      "source_line": 92,
+      "source_ids": [
+        "s3",
+        "s12",
+        "s4"
+      ],
+      "location": "[3] §§1.3,2.1,2.2,2.4-2.6 (Tables 1,3,4),5.1-5.10 (incl. 5.3, 5.7, 5.9 COLUMBUS single-agent dermatologic) (incl. 5.3, 5.7, 5.9 COLUMBUS single-agent dermatologic) (incl. 5.3, 5.7, 5.9 COLUMBUS single-agent dermatologic),6.1 PHAROS Tables 13-14,7.1-7.3,8.3,8.5-8.7,14.3 Table 19; 2.5 Table 3 (cardiomyopathy, QTc recurrence); 2.5 Table 3 (cardiomyopathy, QTc recurrence); 2.5 Table 3 (cardiomyopathy, QTc recurrence) | [12] Introduction; Results: Table 1, Antitumor Activity, Table 2, subsequent therapy, Safety; Discussion; Table 2 (prior-IO subgroup); Discussion (sequencing safety); Appendix Tables A2, A3; Table 2 (prior-IO subgroup); Discussion (sequencing safety); Appendix Tables A2, A3; Table 2 (prior-IO subgroup); Discussion (sequencing safety); Appendix Tables A2, A3 | [4] §§1.2,2.1-2.4 (Tables 1,2),5.2-5.9,6.1 PHAROS Tables 5-6,7,8.3,12.3; 2.3 Table 2 (cardiomyopathy); 2.3 Table 2 (cardiomyopathy); 2.3 Table 2 (cardiomyopathy)",
+      "verification": "author-source-checked-review-pending"
+    },
+    {
+      "id": "ev-line-98",
+      "file": "evidence.md",
+      "section": "On-treatment monitoring",
+      "text": "| Pyrexia | Dabrafenib/trametinib: 55% in NSCLC; fever complicated by hypotension, dehydration, syncope or renal failure in 5% of the pooled population. Encorafenib/binimetinib: 22%. [^1][^3] | Teach patients to check temperature with chills or malaise. Check creatinine during and after severe fever. [^1] | At 100.4°F (38°C) or higher, hold both dabrafenib and trametinib; with recurrence, hold at the first symptom. Evaluate for infection. Restart at the same or lower dose after the fever resolves. If fever exceeds 104°F or is complicated, restart at a lower dose after at least 24 hours fever-free, or stop. If a second or later fever does not settle within 3 days, or fever is complicated without infection, give prednisone 10 mg daily (or equivalent) for at least 5 days. [^1][^2] |",
+      "source_line": 98,
+      "source_ids": [
+        "s1",
+        "s3",
+        "s2"
+      ],
+      "location": "[1] §§1.4,1.6,2.1-2.4 (Tables 3,5),5.1-5.12,6.1 Table 12,7,8.3,8.5,8.6,14.4 Table 23 | [3] §§1.3,2.1,2.2,2.4-2.6 (Tables 1,3,4),5.1-5.10 (incl. 5.3, 5.7, 5.9 COLUMBUS single-agent dermatologic) (incl. 5.3, 5.7, 5.9 COLUMBUS single-agent dermatologic) (incl. 5.3, 5.7, 5.9 COLUMBUS single-agent dermatologic),6.1 PHAROS Tables 13-14,7.1-7.3,8.3,8.5-8.7,14.3 Table 19; 2.5 Table 3 (cardiomyopathy, QTc recurrence); 2.5 Table 3 (cardiomyopathy, QTc recurrence); 2.5 Table 3 (cardiomyopathy, QTc recurrence) | [2] §§1,2.2-2.4 (Tables 3,5),5.1-5.13,7,8.3,8.6,14 COMBI-MB,14 COMBI-MB,14 COMBI-MB",
+      "verification": "author-source-checked-review-pending"
+    },
+    {
+      "id": "ev-line-99",
+      "file": "evidence.md",
+      "section": "On-treatment monitoring",
+      "text": "| LVEF decline | Pooled dabrafenib/trametinib 6%. PHAROS 11% (grade 3, 1%). [^1][^3] | Echocardiogram or MUGA at baseline, at 1 month, then every 2 to 3 months, for both regimens. [^1][^3] | Trametinib: for an asymptomatic absolute decrease from baseline of 10% or more that is also below LLN, hold up to 4 weeks; resume at a lower dose if LVEF returns to normal, and stop permanently if it does not. Stop trametinib for symptomatic cardiomyopathy or an absolute decrease of more than 20% from baseline below LLN. Dabrafenib: hold for symptomatic cardiomyopathy or an absolute decrease of more than 20% from baseline that is below LLN; resume at the same dose once LVEF is at least LLN and the decrease is 10% or less. Binimetinib: for an asymptomatic absolute decrease from baseline of more than 10% that is also below LLN, hold up to 4 weeks and check LVEF every 2 weeks; resume at a reduced dose when LVEF is at least LLN, the decrease is 10% or less and the patient is asymptomatic; stop permanently if not recovered within 4 weeks. Stop binimetinib for symptomatic heart failure or an absolute decrease of more than 20% from baseline below LLN. Encorafenib (same triggers): reduce one dose level and continue if LVEF recovers; otherwise hold until recovery, then resume reduced or reduce further. If binimetinib is stopped, see the encorafenib dose rule in the regimen table. [^1][^2][^3][^4] |",
+      "source_line": 99,
+      "source_ids": [
+        "s1",
+        "s3",
+        "s2",
+        "s4"
+      ],
+      "location": "[1] §§1.4,1.6,2.1-2.4 (Tables 3,5),5.1-5.12,6.1 Table 12,7,8.3,8.5,8.6,14.4 Table 23 | [3] §§1.3,2.1,2.2,2.4-2.6 (Tables 1,3,4),5.1-5.10 (incl. 5.3, 5.7, 5.9 COLUMBUS single-agent dermatologic) (incl. 5.3, 5.7, 5.9 COLUMBUS single-agent dermatologic) (incl. 5.3, 5.7, 5.9 COLUMBUS single-agent dermatologic),6.1 PHAROS Tables 13-14,7.1-7.3,8.3,8.5-8.7,14.3 Table 19; 2.5 Table 3 (cardiomyopathy, QTc recurrence); 2.5 Table 3 (cardiomyopathy, QTc recurrence); 2.5 Table 3 (cardiomyopathy, QTc recurrence) | [2] §§1,2.2-2.4 (Tables 3,5),5.1-5.13,7,8.3,8.6,14 COMBI-MB,14 COMBI-MB,14 COMBI-MB | [4] §§1.2,2.1-2.4 (Tables 1,2),5.2-5.9,6.1 PHAROS Tables 5-6,7,8.3,12.3; 2.3 Table 2 (cardiomyopathy); 2.3 Table 2 (cardiomyopathy); 2.3 Table 2 (cardiomyopathy)",
+      "verification": "author-source-checked-review-pending"
+    },
+    {
+      "id": "ev-line-100",
+      "file": "evidence.md",
+      "section": "On-treatment monitoring",
+      "text": "| Liver injury | PHAROS grade 3 to 4 AST 10%, ALT 9%. [^3] | Encorafenib/binimetinib: liver tests at baseline and monthly. [^3][^4] | Grade 2: continue. Hold binimetinib if no improvement in 2 weeks, and encorafenib if no improvement in 4 weeks, then resume at the same dose. First grade 3: hold up to 4 weeks and resume at a reduced dose if improved. Grade 4: stop, or hold up to 4 weeks and resume reduced if improved. [^3][^4] |",
+      "source_line": 100,
+      "source_ids": [
+        "s3",
+        "s4"
+      ],
+      "location": "[3] §§1.3,2.1,2.2,2.4-2.6 (Tables 1,3,4),5.1-5.10 (incl. 5.3, 5.7, 5.9 COLUMBUS single-agent dermatologic) (incl. 5.3, 5.7, 5.9 COLUMBUS single-agent dermatologic) (incl. 5.3, 5.7, 5.9 COLUMBUS single-agent dermatologic),6.1 PHAROS Tables 13-14,7.1-7.3,8.3,8.5-8.7,14.3 Table 19; 2.5 Table 3 (cardiomyopathy, QTc recurrence); 2.5 Table 3 (cardiomyopathy, QTc recurrence); 2.5 Table 3 (cardiomyopathy, QTc recurrence) | [4] §§1.2,2.1-2.4 (Tables 1,2),5.2-5.9,6.1 PHAROS Tables 5-6,7,8.3,12.3; 2.3 Table 2 (cardiomyopathy); 2.3 Table 2 (cardiomyopathy); 2.3 Table 2 (cardiomyopathy)",
+      "verification": "author-source-checked-review-pending"
+    },
+    {
+      "id": "ev-line-101",
+      "file": "evidence.md",
+      "section": "On-treatment monitoring",
+      "text": "| CK elevation, rhabdomyolysis | PHAROS CK increase 41%, no rhabdomyolysis. [^4] | CPK and creatinine at baseline and periodically. [^4] | Hold binimetinib up to 4 weeks for asymptomatic grade 4 CK, or any CK rise with symptoms or renal impairment. Resume at a reduced dose if improved. [^4] |",
+      "source_line": 101,
+      "source_ids": [
+        "s4"
+      ],
+      "location": "[4] §§1.2,2.1-2.4 (Tables 1,2),5.2-5.9,6.1 PHAROS Tables 5-6,7,8.3,12.3; 2.3 Table 2 (cardiomyopathy); 2.3 Table 2 (cardiomyopathy); 2.3 Table 2 (cardiomyopathy)",
+      "verification": "author-source-checked-review-pending"
+    },
+    {
+      "id": "ev-line-102",
+      "file": "evidence.md",
+      "section": "On-treatment monitoring",
+      "text": "| Eye toxicity | PHAROS: visual impairment 29%, serous retinopathy 2%, uveitis 1%. Trametinib: retinal pigment epithelial detachment (RPED) 5% in a monitored trial. [^2][^3][^4] | Ask about visual symptoms at every encorafenib/binimetinib visit and arrange regular eye exams. Same-day ophthalmology (within 24 hours) for vision loss on either MEK inhibitor. [^2][^4] | Permanently stop the MEK inhibitor for RVO (if binimetinib stops, reduce encorafenib; see regimen table). Hold binimetinib up to 10 days for symptomatic serous retinopathy, or trametinib up to 3 weeks for RPED. Uveitis not responding to eye drops, or severe: hold dabrafenib (trametinib unchanged), or hold both encorafenib and binimetinib, for up to 6 weeks. [^1][^2][^3][^4] |",
+      "source_line": 102,
+      "source_ids": [
+        "s2",
+        "s3",
+        "s4",
+        "s1"
+      ],
+      "location": "[2] §§1,2.2-2.4 (Tables 3,5),5.1-5.13,7,8.3,8.6,14 COMBI-MB,14 COMBI-MB,14 COMBI-MB | [3] §§1.3,2.1,2.2,2.4-2.6 (Tables 1,3,4),5.1-5.10 (incl. 5.3, 5.7, 5.9 COLUMBUS single-agent dermatologic) (incl. 5.3, 5.7, 5.9 COLUMBUS single-agent dermatologic) (incl. 5.3, 5.7, 5.9 COLUMBUS single-agent dermatologic),6.1 PHAROS Tables 13-14,7.1-7.3,8.3,8.5-8.7,14.3 Table 19; 2.5 Table 3 (cardiomyopathy, QTc recurrence); 2.5 Table 3 (cardiomyopathy, QTc recurrence); 2.5 Table 3 (cardiomyopathy, QTc recurrence) | [4] §§1.2,2.1-2.4 (Tables 1,2),5.2-5.9,6.1 PHAROS Tables 5-6,7,8.3,12.3; 2.3 Table 2 (cardiomyopathy); 2.3 Table 2 (cardiomyopathy); 2.3 Table 2 (cardiomyopathy) | [1] §§1.4,1.6,2.1-2.4 (Tables 3,5),5.1-5.12,6.1 Table 12,7,8.3,8.5,8.6,14.4 Table 23",
+      "verification": "author-source-checked-review-pending"
+    },
+    {
+      "id": "ev-line-103",
+      "file": "evidence.md",
+      "section": "On-treatment monitoring",
+      "text": "| QTc prolongation | PHAROS QTcF above 500 ms in 2.1% (2 of 95). [^3] | Check and correct potassium and magnesium before and during treatment. ECG if QT risk factors or QT-prolonging drugs. [^3] | QTcF above 500 ms with an increase of 60 ms or less: hold encorafenib until 500 ms or less, then resume at a reduced dose; stop permanently after more than one recurrence. With an increase of more than 60 ms: stop permanently. [^3] |",
+      "source_line": 103,
+      "source_ids": [
+        "s3"
+      ],
+      "location": "[3] §§1.3,2.1,2.2,2.4-2.6 (Tables 1,3,4),5.1-5.10 (incl. 5.3, 5.7, 5.9 COLUMBUS single-agent dermatologic) (incl. 5.3, 5.7, 5.9 COLUMBUS single-agent dermatologic) (incl. 5.3, 5.7, 5.9 COLUMBUS single-agent dermatologic),6.1 PHAROS Tables 13-14,7.1-7.3,8.3,8.5-8.7,14.3 Table 19; 2.5 Table 3 (cardiomyopathy, QTc recurrence); 2.5 Table 3 (cardiomyopathy, QTc recurrence); 2.5 Table 3 (cardiomyopathy, QTc recurrence)",
+      "verification": "author-source-checked-review-pending"
+    },
+    {
+      "id": "ev-line-104",
+      "file": "evidence.md",
+      "section": "On-treatment monitoring",
+      "text": "| Hemorrhage | Pooled dabrafenib/trametinib 17%, fatal 0.5%. PHAROS 12%, including fatal intracranial 1%. [^1][^3] | Ask about bleeding symptoms at visits. [^1][^3] | Grade 3: hold and resume at a lower dose if improved. Grade 4: stop permanently (dabrafenib/trametinib). [^1][^2] |",
+      "source_line": 104,
+      "source_ids": [
+        "s1",
+        "s3",
+        "s2"
+      ],
+      "location": "[1] §§1.4,1.6,2.1-2.4 (Tables 3,5),5.1-5.12,6.1 Table 12,7,8.3,8.5,8.6,14.4 Table 23 | [3] §§1.3,2.1,2.2,2.4-2.6 (Tables 1,3,4),5.1-5.10 (incl. 5.3, 5.7, 5.9 COLUMBUS single-agent dermatologic) (incl. 5.3, 5.7, 5.9 COLUMBUS single-agent dermatologic) (incl. 5.3, 5.7, 5.9 COLUMBUS single-agent dermatologic),6.1 PHAROS Tables 13-14,7.1-7.3,8.3,8.5-8.7,14.3 Table 19; 2.5 Table 3 (cardiomyopathy, QTc recurrence); 2.5 Table 3 (cardiomyopathy, QTc recurrence); 2.5 Table 3 (cardiomyopathy, QTc recurrence) | [2] §§1,2.2-2.4 (Tables 3,5),5.1-5.13,7,8.3,8.6,14 COMBI-MB,14 COMBI-MB,14 COMBI-MB",
+      "verification": "author-source-checked-review-pending"
+    },
+    {
+      "id": "ev-line-105",
+      "file": "evidence.md",
+      "section": "On-treatment monitoring",
+      "text": "| Pneumonitis or ILD | Trametinib with dabrafenib 1% (pooled). PHAROS pneumonitis 1%. [^2][^4] | Evaluate new cough, dyspnea or hypoxia promptly; distinguish from progression or infection. [^2][^4] | Trametinib: hold pending workup, and stop permanently for treatment-related ILD. Binimetinib: grade 2, hold up to 4 weeks; grade 3 to 4, stop (then reduce encorafenib; see regimen table). [^2][^3][^4] |",
+      "source_line": 105,
+      "source_ids": [
+        "s2",
+        "s4",
+        "s3"
+      ],
+      "location": "[2] §§1,2.2-2.4 (Tables 3,5),5.1-5.13,7,8.3,8.6,14 COMBI-MB,14 COMBI-MB,14 COMBI-MB | [4] §§1.2,2.1-2.4 (Tables 1,2),5.2-5.9,6.1 PHAROS Tables 5-6,7,8.3,12.3; 2.3 Table 2 (cardiomyopathy); 2.3 Table 2 (cardiomyopathy); 2.3 Table 2 (cardiomyopathy) | [3] §§1.3,2.1,2.2,2.4-2.6 (Tables 1,3,4),5.1-5.10 (incl. 5.3, 5.7, 5.9 COLUMBUS single-agent dermatologic) (incl. 5.3, 5.7, 5.9 COLUMBUS single-agent dermatologic) (incl. 5.3, 5.7, 5.9 COLUMBUS single-agent dermatologic),6.1 PHAROS Tables 13-14,7.1-7.3,8.3,8.5-8.7,14.3 Table 19; 2.5 Table 3 (cardiomyopathy, QTc recurrence); 2.5 Table 3 (cardiomyopathy, QTc recurrence); 2.5 Table 3 (cardiomyopathy, QTc recurrence)",
+      "verification": "author-source-checked-review-pending"
+    },
+    {
+      "id": "ev-line-106",
+      "file": "evidence.md",
+      "section": "On-treatment monitoring",
+      "text": "| VTE | PHAROS 7% (PE 1%). Pooled dabrafenib/trametinib 2%. [^2][^4] | Report leg swelling, chest pain or dyspnea urgently. [^2] | Uncomplicated DVT/PE: hold the MEK inhibitor and resume at a lower dose if improved. Life-threatening PE: stop permanently. [^2][^4] |",
+      "source_line": 106,
+      "source_ids": [
+        "s2",
+        "s4"
+      ],
+      "location": "[2] §§1,2.2-2.4 (Tables 3,5),5.1-5.13,7,8.3,8.6,14 COMBI-MB,14 COMBI-MB,14 COMBI-MB | [4] §§1.2,2.1-2.4 (Tables 1,2),5.2-5.9,6.1 PHAROS Tables 5-6,7,8.3,12.3; 2.3 Table 2 (cardiomyopathy); 2.3 Table 2 (cardiomyopathy); 2.3 Table 2 (cardiomyopathy)",
+      "verification": "author-source-checked-review-pending"
+    },
+    {
+      "id": "ev-line-107",
+      "file": "evidence.md",
+      "section": "On-treatment monitoring",
+      "text": "| Skin and new primaries | PHAROS cuSCC 2%. Pooled dabrafenib/trametinib cuSCC 2%. [^1][^3] | Skin exam at baseline, every 2 months on treatment, and for up to 6 months after stopping. [^1][^3] | Excise suspicious lesions. Stop the BRAF inhibitor for a RAS-mutant non-cutaneous malignancy. Stop both drugs for SJS or DRESS (dabrafenib/trametinib label). [^1][^3] |",
+      "source_line": 107,
+      "source_ids": [
+        "s1",
+        "s3"
+      ],
+      "location": "[1] §§1.4,1.6,2.1-2.4 (Tables 3,5),5.1-5.12,6.1 Table 12,7,8.3,8.5,8.6,14.4 Table 23 | [3] §§1.3,2.1,2.2,2.4-2.6 (Tables 1,3,4),5.1-5.10 (incl. 5.3, 5.7, 5.9 COLUMBUS single-agent dermatologic) (incl. 5.3, 5.7, 5.9 COLUMBUS single-agent dermatologic) (incl. 5.3, 5.7, 5.9 COLUMBUS single-agent dermatologic),6.1 PHAROS Tables 13-14,7.1-7.3,8.3,8.5-8.7,14.3 Table 19; 2.5 Table 3 (cardiomyopathy, QTc recurrence); 2.5 Table 3 (cardiomyopathy, QTc recurrence); 2.5 Table 3 (cardiomyopathy, QTc recurrence)",
+      "verification": "author-source-checked-review-pending"
+    },
+    {
+      "id": "ev-line-108",
+      "file": "evidence.md",
+      "section": "On-treatment monitoring",
+      "text": "| Glucose; HLH | Grade 3 to 4 hyperglycemia 2% (pooled dabrafenib/trametinib). HLH reported post-marketing. [^1] | Check glucose in diabetics. [^1] | Interrupt for suspected HLH and stop if confirmed. [^1] |",
+      "source_line": 108,
+      "source_ids": [
+        "s1"
+      ],
+      "location": "[1] §§1.4,1.6,2.1-2.4 (Tables 3,5),5.1-5.12,6.1 Table 12,7,8.3,8.5,8.6,14.4 Table 23",
+      "verification": "author-source-checked-review-pending"
+    },
+    {
+      "id": "ev-line-110",
+      "file": "evidence.md",
+      "section": "On-treatment monitoring",
+      "text": "Tell patients to call the same day for fever or rigors, light-headedness, reduced urine output, new vision change or eye pain, shortness of breath or chest pain, leg swelling, black stools or other bleeding, severe headache, severe muscle pain or dark urine, or blistering rash. Late effects can include persistent cardiomyopathy and visual loss after RVO. [^1][^2][^3][^4]",
+      "source_line": 110,
+      "source_ids": [
+        "s1",
+        "s2",
+        "s3",
+        "s4"
+      ],
+      "location": "[1] §§1.4,1.6,2.1-2.4 (Tables 3,5),5.1-5.12,6.1 Table 12,7,8.3,8.5,8.6,14.4 Table 23 | [2] §§1,2.2-2.4 (Tables 3,5),5.1-5.13,7,8.3,8.6,14 COMBI-MB,14 COMBI-MB,14 COMBI-MB | [3] §§1.3,2.1,2.2,2.4-2.6 (Tables 1,3,4),5.1-5.10 (incl. 5.3, 5.7, 5.9 COLUMBUS single-agent dermatologic) (incl. 5.3, 5.7, 5.9 COLUMBUS single-agent dermatologic) (incl. 5.3, 5.7, 5.9 COLUMBUS single-agent dermatologic),6.1 PHAROS Tables 13-14,7.1-7.3,8.3,8.5-8.7,14.3 Table 19; 2.5 Table 3 (cardiomyopathy, QTc recurrence); 2.5 Table 3 (cardiomyopathy, QTc recurrence); 2.5 Table 3 (cardiomyopathy, QTc recurrence) | [4] §§1.2,2.1-2.4 (Tables 1,2),5.2-5.9,6.1 PHAROS Tables 5-6,7,8.3,12.3; 2.3 Table 2 (cardiomyopathy); 2.3 Table 2 (cardiomyopathy); 2.3 Table 2 (cardiomyopathy)",
+      "verification": "author-source-checked-review-pending"
+    },
+    {
+      "id": "ev-line-114",
+      "file": "evidence.md",
+      "section": "Surveillance and treatment de-escalation",
+      "text": "- On-treatment imaging: BRF113928 cohort B scanned at baseline, week 6, every 6 weeks to week 36, then every 12 weeks. The current PHAROS protocol (version 6) uses site standard of care. No guideline imaging interval specific to BRAF-mutant NSCLC was source-verified, so record the patient's interval and bring scans forward for new symptoms. [^8][^13]",
+      "source_line": 114,
+      "source_ids": [
+        "s8",
+        "s13"
+      ],
+      "location": "[8] Summary Methods/Findings; Methods (eligibility, imaging schedule); Results paras 40-47 (grade 3/4 AEs 28/57, AE discontinuation 7/57) (grade 3/4 AEs 28/57, AE discontinuation 7/57) (grade 3/4 AEs 28/57, AE discontinuation 7/57); Table 2 | [13] version history p2; exclusion 4 (washout) and 17 (CNS); imaging per site SOC",
+      "verification": "author-source-checked-review-pending"
+    },
+    {
+      "id": "ev-line-115",
+      "file": "evidence.md",
+      "section": "Surveillance and treatment de-escalation",
+      "text": "- Continue therapy while it works and is tolerated. Observed median treatment exposure (16.3 months for treatment-naive patients in PHAROS) is not a planned duration. No source supports planned treatment breaks or stopping after a deep response. [^1][^3][^12]",
+      "source_line": 115,
+      "source_ids": [
+        "s1",
+        "s3",
+        "s12"
+      ],
+      "location": "[1] §§1.4,1.6,2.1-2.4 (Tables 3,5),5.1-5.12,6.1 Table 12,7,8.3,8.5,8.6,14.4 Table 23 | [3] §§1.3,2.1,2.2,2.4-2.6 (Tables 1,3,4),5.1-5.10 (incl. 5.3, 5.7, 5.9 COLUMBUS single-agent dermatologic) (incl. 5.3, 5.7, 5.9 COLUMBUS single-agent dermatologic) (incl. 5.3, 5.7, 5.9 COLUMBUS single-agent dermatologic),6.1 PHAROS Tables 13-14,7.1-7.3,8.3,8.5-8.7,14.3 Table 19; 2.5 Table 3 (cardiomyopathy, QTc recurrence); 2.5 Table 3 (cardiomyopathy, QTc recurrence); 2.5 Table 3 (cardiomyopathy, QTc recurrence) | [12] Introduction; Results: Table 1, Antitumor Activity, Table 2, subsequent therapy, Safety; Discussion; Table 2 (prior-IO subgroup); Discussion (sequencing safety); Appendix Tables A2, A3; Table 2 (prior-IO subgroup); Discussion (sequencing safety); Appendix Tables A2, A3; Table 2 (prior-IO subgroup); Discussion (sequencing safety); Appendix Tables A2, A3",
+      "verification": "author-source-checked-review-pending"
+    },
+    {
+      "id": "ev-line-116",
+      "file": "evidence.md",
+      "section": "Surveillance and treatment de-escalation",
+      "text": "- Continue dermatologic checks for 6 months after stopping a BRAF inhibitor. [^1][^3]",
+      "source_line": 116,
+      "source_ids": [
+        "s1",
+        "s3"
+      ],
+      "location": "[1] §§1.4,1.6,2.1-2.4 (Tables 3,5),5.1-5.12,6.1 Table 12,7,8.3,8.5,8.6,14.4 Table 23 | [3] §§1.3,2.1,2.2,2.4-2.6 (Tables 1,3,4),5.1-5.10 (incl. 5.3, 5.7, 5.9 COLUMBUS single-agent dermatologic) (incl. 5.3, 5.7, 5.9 COLUMBUS single-agent dermatologic) (incl. 5.3, 5.7, 5.9 COLUMBUS single-agent dermatologic),6.1 PHAROS Tables 13-14,7.1-7.3,8.3,8.5-8.7,14.3 Table 19; 2.5 Table 3 (cardiomyopathy, QTc recurrence); 2.5 Table 3 (cardiomyopathy, QTc recurrence); 2.5 Table 3 (cardiomyopathy, QTc recurrence)",
+      "verification": "author-source-checked-review-pending"
+    },
+    {
+      "id": "ev-line-123",
+      "file": "evidence.md",
+      "section": "Landmark evidence",
+      "text": "| BRF113928 cohort A, phase 2 single arm [^1][^7] | Pretreated V600E metastatic NSCLC; 78 analyzed (84 enrolled including 6 untreated) | Dabrafenib 150 mg twice daily until progression or toxicity | None | Investigator ORR | Investigator ORR 33% (23.1 to 44.9). Final label IRC ORR 27% (18 to 38), cutoff 24 Feb 2021. | IRC median 18.0 months (4.2 to 40.1), n=21 | 1 treatment-related fatal intracranial hemorrhage | Monotherapy activity. Not randomized against the combination. |",
+      "source_line": 123,
+      "source_ids": [
+        "s1",
+        "s7"
+      ],
+      "location": "[1] §§1.4,1.6,2.1-2.4 (Tables 3,5),5.1-5.12,6.1 Table 12,7,8.3,8.5,8.6,14.4 Table 23 | [7] Findings; Methods; Results paras 31,39",
+      "verification": "author-source-checked-review-pending"
+    },
+    {
+      "id": "ev-line-124",
+      "file": "evidence.md",
+      "section": "Landmark evidence",
+      "text": "| BRF113928 cohort B, phase 2 single arm [^1][^8][^10] | Progression after at least 1 platinum regimen, no more than 3 prior regimens; 57 analyzed | Dabrafenib 150 mg twice daily plus trametinib 2 mg daily until progression or toxicity | None | Investigator ORR | Primary: ORR 63.2% (49.3 to 75.6), PFS 9.7 months (6.9 to 19.6), median follow-up 11.6 months. 5-year update (median follow-up 16.6 months, range to 78.5): ORR 68.4% (54.8 to 80.1), PFS 10.2 months (6.9 to 16.7), OS 18.2 months (14.3 to 28.6), 4- and 5-year OS 26% and 19%. Label IRC ORR 61% (48 to 74). | IRC median 9.0 months (5.8 to 26.2), n=35, final label analysis | Grade 3 to 4 AEs 49% (28 of 57). Discontinuation for AEs 12% (7 of 57) (primary, full text). | Foundational pretreated evidence. Pre-dates routine first-line immunotherapy. |",
+      "source_line": 124,
+      "source_ids": [
+        "s1",
+        "s8",
+        "s10"
+      ],
+      "location": "[1] §§1.4,1.6,2.1-2.4 (Tables 3,5),5.1-5.12,6.1 Table 12,7,8.3,8.5,8.6,14.4 Table 23 | [8] Summary Methods/Findings; Methods (eligibility, imaging schedule); Results paras 40-47 (grade 3/4 AEs 28/57, AE discontinuation 7/57) (grade 3/4 AEs 28/57, AE discontinuation 7/57) (grade 3/4 AEs 28/57, AE discontinuation 7/57); Table 2 | [10] Abstract (Results: follow-up 16.6/16.3 mo, ORR 68.4%/63.9%, OS 18.2/17.3 mo; re-read via PubMed 2026-12-13)",
+      "verification": "author-source-checked-review-pending"
+    },
+    {
+      "id": "ev-line-125",
+      "file": "evidence.md",
+      "section": "Landmark evidence",
+      "text": "| BRF113928 cohort C, phase 2 single arm [^1][^9][^10] | No prior systemic therapy for metastatic disease; 36 analyzed | As cohort B | None | Investigator ORR | Primary: ORR 64% (46 to 79), follow-up 15.9 months. 5-year update (median follow-up 16.3 months, range to 80): ORR 63.9% (46.2 to 79.2), PFS 10.8 months (7.0 to 14.5), OS 17.3 months (12.3 to 40.2), 4- and 5-year OS 34% and 22%. Label IRC ORR 61% (44 to 77). | IRC median 15.2 months (7.8 to 23.5), n=22 | Grade 3 to 4 AEs 69% | Basis of first-line approval. Small cohort, wide CI. |",
+      "source_line": 125,
+      "source_ids": [
+        "s1",
+        "s9",
+        "s10"
+      ],
+      "location": "[1] §§1.4,1.6,2.1-2.4 (Tables 3,5),5.1-5.12,6.1 Table 12,7,8.3,8.5,8.6,14.4 Table 23 | [9] Abstract (Methods, Findings) | [10] Abstract (Results: follow-up 16.6/16.3 mo, ORR 68.4%/63.9%, OS 18.2/17.3 mo; re-read via PubMed 2026-12-13)",
+      "verification": "author-source-checked-review-pending"
+    },
+    {
+      "id": "ev-line-126",
+      "file": "evidence.md",
+      "section": "Landmark evidence",
+      "text": "| PHAROS, phase 2 single arm, treatment-naive [^3][^11][^12] | Stage IV V600E, ECOG 0 to 1, no prior BRAF/MEK; 59 | Encorafenib 450 mg daily plus binimetinib 45 mg twice daily (28-day cycles) until progression or toxicity | None | IRR ORR | Primary (cutoff 22 Sep 2022): ORR 75% (62 to 85). Updated (cutoff 14 Mar 2025): ORR 75% (62 to 85), PFS 30.4 months (15.7 to NE), OS 47.6 months (31.3 to NE), 4-year OS 49% (35 to 62), median OS follow-up 52.3 months. | Median 40.0 months (23.2 to NE), updated report. Label: 64% of 44 responders at 12 months or more. | Treatment-related grade 3 to 4 AEs 46%, discontinuation 20% (all 98) | Longest reported first-line targeted medians. No PD-L1 data; cross-trial only. |",
+      "source_line": 126,
+      "source_ids": [
+        "s3",
+        "s11",
+        "s12"
+      ],
+      "location": "[3] §§1.3,2.1,2.2,2.4-2.6 (Tables 1,3,4),5.1-5.10 (incl. 5.3, 5.7, 5.9 COLUMBUS single-agent dermatologic) (incl. 5.3, 5.7, 5.9 COLUMBUS single-agent dermatologic) (incl. 5.3, 5.7, 5.9 COLUMBUS single-agent dermatologic),6.1 PHAROS Tables 13-14,7.1-7.3,8.3,8.5-8.7,14.3 Table 19; 2.5 Table 3 (cardiomyopathy, QTc recurrence); 2.5 Table 3 (cardiomyopathy, QTc recurrence); 2.5 Table 3 (cardiomyopathy, QTc recurrence) | [11] Abstract (Results) | [12] Introduction; Results: Table 1, Antitumor Activity, Table 2, subsequent therapy, Safety; Discussion; Table 2 (prior-IO subgroup); Discussion (sequencing safety); Appendix Tables A2, A3; Table 2 (prior-IO subgroup); Discussion (sequencing safety); Appendix Tables A2, A3; Table 2 (prior-IO subgroup); Discussion (sequencing safety); Appendix Tables A2, A3",
+      "verification": "author-source-checked-review-pending"
+    },
+    {
+      "id": "ev-line-127",
+      "file": "evidence.md",
+      "section": "Landmark evidence",
+      "text": "| PHAROS, previously treated [^3][^11][^12] | 1 prior metastatic line (platinum and/or PD-(L)1); 39 | As above | None | IRR ORR | Primary and label ORR 46% (30 to 63; 18 of 39). Updated text says ORR unchanged at April 2024; March 2025 tables give 49% (32 to 65), PFS 9.3 months (6.2 to 24.8), OS 22.7 months (14.1 to 32.6), 4-year OS 31% (16 to 47). | Median 16.7 months (7.4 to NE). Label: 18 responders. | As above | Supports second-line use after immunotherapy and/or chemotherapy. |",
+      "source_line": 127,
+      "source_ids": [
+        "s3",
+        "s11",
+        "s12"
+      ],
+      "location": "[3] §§1.3,2.1,2.2,2.4-2.6 (Tables 1,3,4),5.1-5.10 (incl. 5.3, 5.7, 5.9 COLUMBUS single-agent dermatologic) (incl. 5.3, 5.7, 5.9 COLUMBUS single-agent dermatologic) (incl. 5.3, 5.7, 5.9 COLUMBUS single-agent dermatologic),6.1 PHAROS Tables 13-14,7.1-7.3,8.3,8.5-8.7,14.3 Table 19; 2.5 Table 3 (cardiomyopathy, QTc recurrence); 2.5 Table 3 (cardiomyopathy, QTc recurrence); 2.5 Table 3 (cardiomyopathy, QTc recurrence) | [11] Abstract (Results) | [12] Introduction; Results: Table 1, Antitumor Activity, Table 2, subsequent therapy, Safety; Discussion; Table 2 (prior-IO subgroup); Discussion (sequencing safety); Appendix Tables A2, A3; Table 2 (prior-IO subgroup); Discussion (sequencing safety); Appendix Tables A2, A3; Table 2 (prior-IO subgroup); Discussion (sequencing safety); Appendix Tables A2, A3",
+      "verification": "author-source-checked-review-pending"
+    },
+    {
+      "id": "ev-line-128",
+      "file": "evidence.md",
+      "section": "Landmark evidence",
+      "text": "| AcSé vemurafenib, phase 2 [^21] | BRAF-mutant NSCLC after 1 or more lines; 101 V600 (96 evaluable) and 17 non-V600 | Vemurafenib 960 mg twice daily | None | ORR every 8 weeks | V600: 43 of 96 responded; Bayesian ORR 44.9% (35.2 to 54.8); PFS 5.2 months (3.8 to 6.8); OS 10 months. Non-V600: no responses; cohort stopped. Follow-up 23.9 months. | Median 6.4 months | Consistent with known profile (abstract only) | Single-agent option after combination intolerance. Negative for non-V600. |",
+      "source_line": 128,
+      "source_ids": [
+        "s21"
+      ],
+      "location": "[21] Abstract",
+      "verification": "author-source-checked-review-pending"
+    },
+    {
+      "id": "ev-line-129",
+      "file": "evidence.md",
+      "section": "Landmark evidence",
+      "text": "| NCI-MATCH subprotocol R, phase 2 basket, negative [^20] | Non-V600 mutations or fusions, any solid tumor; 50 assigned, 32 evaluable (9 lung adenocarcinoma; 13 class II, 19 class III among mutations) | Trametinib 2 mg daily until progression or toxicity | Null ORR of 5% | ORR | ORR 3% (1 of 32; 90% CI 0.2 to 14), a breast cancer. PFS 1.8 months. | Not applicable (1 responder) | Not decision-changing | Do not use MEK monotherapy for class II/III outside a trial. |",
+      "source_line": 129,
+      "source_ids": [
+        "s20"
+      ],
+      "location": "[20] Abstract; Methods; Results paras 37,40; Table 1",
+      "verification": "author-source-checked-review-pending"
+    },
+    {
+      "id": "ev-line-134",
+      "file": "evidence.md",
+      "section": "Landmark evidence",
+      "text": "| FRONT-BRAF, retrospective, 17 centers [^16] | Treatment-naive stage IV V600E, ECOG 0 to 3, treated 2015 to 2024; 284 | First-line immunotherapy with or without chemotherapy (n=88) vs BRAF/MEK (n=196) | OS 40.9 months (33.3 to NR) vs 25.2 months (19.9 to 31.1); HR 0.69 (0.49 to 0.98). Median follow-up 45.0 months. Subgroups favoring immunotherapy: smokers HR 0.60, PD-L1 at least 1% HR 0.66, age 70 or over HR 0.54, TP53 co-mutation HR 0.46, no brain metastases HR 0.66. | Main comparative evidence for immunotherapy first. Immunotherapy group had more smokers (83% vs 60%) and more PD-L1 at least 50% (66% vs 39%). Authors call it exploratory. Abstract only. |",
+      "source_line": 134,
+      "source_ids": [
+        "s16"
+      ],
+      "location": "[16] Abstract (Methods, Findings incl. subgroup HRs and BRAF/MEK AE frequency first vs second line, Interpretation)",
+      "verification": "author-source-checked-review-pending"
+    },
+    {
+      "id": "ev-line-135",
+      "file": "evidence.md",
+      "section": "Landmark evidence",
+      "text": "| IMMUNOTARGET, retrospective registry [^17] | Single-agent PD-(L)1 for driver-positive NSCLC; BRAF n=43 (17 V600E, 18 other; the remaining 8 not classified in the text) | None | BRAF ORR 24%, PFS 3.1 months (1.8 to 4.6), 12-month PFS 18.0%, OS 13.6 months (7.4 to 22.5). PFS 1.8 months V600E vs 4.1 months other (P=0.20). PFS longer in smokers (4.1 vs 1.9 months). | Modest single-agent activity; line of therapy not restricted. Not chemoimmunotherapy. |",
+      "source_line": 135,
+      "source_ids": [
+        "s17"
+      ],
+      "location": "[17] Methods; Results (cohort, response, OS, PFS paragraphs); Table 2; BRAF subgroup paragraph; Results para 62 (BRAF n=43: V600E 17, other 18); Results para 62 (BRAF n=43: V600E 17, other 18); Results para 62 (BRAF n=43: V600E 17, other 18)",
+      "verification": "author-source-checked-review-pending"
+    },
+    {
+      "id": "ev-line-136",
+      "file": "evidence.md",
+      "section": "Landmark evidence",
+      "text": "| Israeli multicenter, retrospective [^18] | BRAF-mutant NSCLC; 39, of whom 22 received PD-(L)1 inhibitors | V600E (n=12) vs non-V600E (n=10) | ORR 25% vs 33%; PFS 3.7 months (1.6 to 6.6) vs 4.1 months (0.1 to 19.6). PD-L1 at least 50% in 8 of 19 V600E tumors. | Immunotherapy activity in both groups. Very small. Abstract only. |",
+      "source_line": 136,
+      "source_ids": [
+        "s18"
+      ],
+      "location": "[18] Abstract",
+      "verification": "author-source-checked-review-pending"
+    },
+    {
+      "id": "ev-line-137",
+      "file": "evidence.md",
+      "section": "Landmark evidence",
+      "text": "| BRAF class series, retrospective, 2 institutions [^19] | 236 (class I 107, II 75, III 54) | By class | OS 40.1 vs 13.9 vs 15.6 months. No OS difference after excluding targeted-therapy-treated and thoracic-only patients. | Prognostic, confounded by treatment. Abstract only. |",
+      "source_line": 137,
+      "source_ids": [
+        "s19"
+      ],
+      "location": "[19] Abstract",
+      "verification": "author-source-checked-review-pending"
+    },
+    {
+      "id": "ev-line-141",
+      "file": "evidence.md",
+      "section": "Eligibility and analyzed subsets",
+      "text": "- BRF113928 (NCT01336634): locally confirmed V600E metastatic NSCLC; no prior BRAF or MEK inhibitor; EGFR- or ALK-positive patients allowed only after progression on a TKI. Cohorts A and B required progression after platinum and no more than 3 prior regimens; cohort C allowed no prior metastatic systemic therapy. The label safety population excluded abnormal LVEF, recent ACS, NYHA class II or higher heart failure, QTc 480 ms or more, refractory hypertension, active brain metastases, ILD/pneumonitis and RVO. Cohort B allowed brain lesions only if asymptomatic, under 1 cm, and untreated or stable for more than 3 weeks after local therapy. Cohort B enrolled 20 Dec 2013 to 14 Jan 2015; 2 untreated patients enrolled by protocol deviation were excluded from the 57. Cohort C enrolled 16 Apr 2014 to 28 Dec 2015. [^1][^8][^9][^15]",
+      "source_line": 141,
+      "source_ids": [
+        "s1",
+        "s8",
+        "s9",
+        "s15"
+      ],
+      "location": "[1] §§1.4,1.6,2.1-2.4 (Tables 3,5),5.1-5.12,6.1 Table 12,7,8.3,8.5,8.6,14.4 Table 23 | [8] Summary Methods/Findings; Methods (eligibility, imaging schedule); Results paras 40-47 (grade 3/4 AEs 28/57, AE discontinuation 7/57) (grade 3/4 AEs 28/57, AE discontinuation 7/57) (grade 3/4 AEs 28/57, AE discontinuation 7/57); Table 2 | [9] Abstract (Methods, Findings) | [15] statusModule (COMPLETED, last update 2022-04-04)",
+      "verification": "author-source-checked-review-pending"
+    },
+    {
+      "id": "ev-line-142",
+      "file": "evidence.md",
+      "section": "Eligibility and analyzed subsets",
+      "text": "- Across the 171 enrolled in BRF113928, 58% of the 135 pretreated patients had 1 prior metastatic line; overall, 11% had adjuvant systemic therapy, 11% were ECOG PS 2, and 98% had nonsquamous histology. Prior-immunotherapy exposure is not reported in the retrieved sources (enrollment pre-dated routine first-line immunotherapy). [^1][^8]",
+      "source_line": 142,
+      "source_ids": [
+        "s1",
+        "s8"
+      ],
+      "location": "[1] §§1.4,1.6,2.1-2.4 (Tables 3,5),5.1-5.12,6.1 Table 12,7,8.3,8.5,8.6,14.4 Table 23 | [8] Summary Methods/Findings; Methods (eligibility, imaging schedule); Results paras 40-47 (grade 3/4 AEs 28/57, AE discontinuation 7/57) (grade 3/4 AEs 28/57, AE discontinuation 7/57) (grade 3/4 AEs 28/57, AE discontinuation 7/57); Table 2",
+      "verification": "author-source-checked-review-pending"
+    },
+    {
+      "id": "ev-line-143",
+      "file": "evidence.md",
+      "section": "Eligibility and analyzed subsets",
+      "text": "- PHAROS (NCT03915951): stage IV V600E; treatment-naive or 1 prior metastatic line (platinum and/or PD-(L)1); ECOG 0 to 1; measurable disease; no prior BRAF or MEK inhibitor; EGFR, ALK and ROS1 alterations excluded. Of 39 pretreated patients, 24 had prior immunotherapy and 18 chemotherapy. Brain metastases: 8 of 98. 97% had adenocarcinoma; 1 V600D co-occurred with V600E. [^3][^12][^14]",
+      "source_line": 143,
+      "source_ids": [
+        "s3",
+        "s12",
+        "s14"
+      ],
+      "location": "[3] §§1.3,2.1,2.2,2.4-2.6 (Tables 1,3,4),5.1-5.10 (incl. 5.3, 5.7, 5.9 COLUMBUS single-agent dermatologic) (incl. 5.3, 5.7, 5.9 COLUMBUS single-agent dermatologic) (incl. 5.3, 5.7, 5.9 COLUMBUS single-agent dermatologic),6.1 PHAROS Tables 13-14,7.1-7.3,8.3,8.5-8.7,14.3 Table 19; 2.5 Table 3 (cardiomyopathy, QTc recurrence); 2.5 Table 3 (cardiomyopathy, QTc recurrence); 2.5 Table 3 (cardiomyopathy, QTc recurrence) | [12] Introduction; Results: Table 1, Antitumor Activity, Table 2, subsequent therapy, Safety; Discussion; Table 2 (prior-IO subgroup); Discussion (sequencing safety); Appendix Tables A2, A3; Table 2 (prior-IO subgroup); Discussion (sequencing safety); Appendix Tables A2, A3; Table 2 (prior-IO subgroup); Discussion (sequencing safety); Appendix Tables A2, A3 | [14] protocolSection eligibilityModule, statusModule (COMPLETED, last update 2026-11-27), designModule",
+      "verification": "author-source-checked-review-pending"
+    },
+    {
+      "id": "ev-line-144",
+      "file": "evidence.md",
+      "section": "Eligibility and analyzed subsets",
+      "text": "- PHAROS protocol version 6 (29 Jan 2025) excludes symptomatic or active CNS disease. It allows treated brain metastases stable for at least 28 days, and untreated lesions under 5 mm that are asymptomatic and stable, with a 14-day washout from prior anticancer therapy. Version 6 post-dates enrollment and the primary analysis; versions 0 to 5 (Nov 2018 to Sep 2021) were not retrieved. These criteria are not certified for every enrolled patient. [^13]",
+      "source_line": 144,
+      "source_ids": [
+        "s13"
+      ],
+      "location": "[13] version history p2; exclusion 4 (washout) and 17 (CNS); imaging per site SOC",
+      "verification": "author-source-checked-review-pending"
+    },
+    {
+      "id": "ev-line-145",
+      "file": "evidence.md",
+      "section": "Eligibility and analyzed subsets",
+      "text": "- FRONT-BRAF, IMMUNOTARGET and the Israeli series are retrospective. PD-L1, smoking and burden were imbalanced, and treatment was not allocated by protocol. [^16][^17][^18]",
+      "source_line": 145,
+      "source_ids": [
+        "s16",
+        "s17",
+        "s18"
+      ],
+      "location": "[16] Abstract (Methods, Findings incl. subgroup HRs and BRAF/MEK AE frequency first vs second line, Interpretation) | [17] Methods; Results (cohort, response, OS, PFS paragraphs); Table 2; BRAF subgroup paragraph; Results para 62 (BRAF n=43: V600E 17, other 18); Results para 62 (BRAF n=43: V600E 17, other 18); Results para 62 (BRAF n=43: V600E 17, other 18) | [18] Abstract",
+      "verification": "author-source-checked-review-pending"
+    },
+    {
+      "id": "ev-line-151",
+      "file": "evidence.md",
+      "section": "Upcoming research",
+      "text": "| ENCO-BRAF, encorafenib plus binimetinib, NCT04526782 | Stage IV V600E NSCLC, first-line cohort and second-line (1 prior line) cohort, ECOG 0 to 1, central tissue confirmation | Phase 2, active, not recruiting; estimated 119 patients; ORR primary endpoint; no results located [^25] | Independent single-arm replication of PHAROS, still without a comparator. [^25] |",
+      "source_line": 151,
+      "source_ids": [
+        "s25"
+      ],
+      "location": "[25] eligibility, armGroups, status (ACTIVE_NOT_RECRUITING, 2026-08-11), enrollment 119 estimated",
+      "verification": "author-source-checked-review-pending"
+    },
+    {
+      "id": "ev-line-152",
+      "file": "evidence.md",
+      "section": "Upcoming research",
+      "text": "| Plixorafenib (FORE8394), NCT05503797 | Subprotocol A: BRAF fusions in solid or CNS tumors. NSCLC is excluded from the rare-tumor V600E subprotocol C. Subprotocol D covers other V600E solid tumors but excludes CNS metastases and RAS co-alterations. | Phase 2, recruiting [^24] | Possible trial route for BRAF-fusion NSCLC; check the subprotocol before referral. [^24] |",
+      "source_line": 152,
+      "source_ids": [
+        "s24"
+      ],
+      "location": "[24] eligibilityModule by subprotocol, armGroups, statusModule (RECRUITING, 2026-12-03)",
+      "verification": "author-source-checked-review-pending"
+    },
+    {
+      "id": "ev-line-153",
+      "file": "evidence.md",
+      "section": "Upcoming research",
+      "text": "| Exarafenib (KIN-2787), with or without binimetinib, NCT04913285 | Solid tumors with class I, II or III BRAF alterations | Phase 1/1b, recruiting [^26] | Class II/III targeting is investigational. [^26] |",
+      "source_line": 153,
+      "source_ids": [
+        "s26"
+      ],
+      "location": "[26] eligibility (BRAF class I-III), arms, status RECRUITING",
+      "verification": "author-source-checked-review-pending"
+    },
+    {
+      "id": "ev-line-154",
+      "file": "evidence.md",
+      "section": "Upcoming research",
+      "text": "| PF-07799933 (ARRY-440), with or without binimetinib, NCT05355701 | Advanced BRAF-altered solid tumors after available treatment | Phase 1, active, not recruiting; 103 patients [^27] | Next-generation BRAF inhibitor; no NSCLC efficacy reported in the registry. [^27] |",
+      "source_line": 154,
+      "source_ids": [
+        "s27"
+      ],
+      "location": "[27] summary, interventions, status ACTIVE_NOT_RECRUITING, enrollment 103 actual",
+      "verification": "author-source-checked-review-pending"
+    },
+    {
+      "id": "ev-line-163",
+      "file": "evidence.md",
+      "section": "Guideline references",
+      "text": "- Guideline positioning cited here comes only from published primary sources (for example, the PHAROS update's summary of guidelines). ESMO and ASCO guidelines were not retrieved in this author run. [^12]",
+      "source_line": 163,
+      "source_ids": [
+        "s12"
+      ],
+      "location": "[12] Introduction; Results: Table 1, Antitumor Activity, Table 2, subsequent therapy, Safety; Discussion; Table 2 (prior-IO subgroup); Discussion (sequencing safety); Appendix Tables A2, A3; Table 2 (prior-IO subgroup); Discussion (sequencing safety); Appendix Tables A2, A3; Table 2 (prior-IO subgroup); Discussion (sequencing safety); Appendix Tables A2, A3",
+      "verification": "author-source-checked-review-pending"
+    },
+    {
+      "id": "ph-line-2",
+      "file": "dotphrase.md",
+      "section": "Phrase",
+      "text": "- Counseling. BRAF variant *** (V600E vs class II/III vs fusion), assay *** (tissue/plasma), PD-L1 ***, smoking history ***. For V600E, discussed BRAF/MEK targeted therapy vs PD-L1-directed immunotherapy-based treatment first. No randomized comparison exists; a retrospective study favored immunotherapy first (HR 0.69 for OS), but the groups were imbalanced. [^16]",
+      "source_line": 2,
+      "source_ids": [
+        "s16"
+      ],
+      "location": "[16] Abstract (Methods, Findings incl. subgroup HRs and BRAF/MEK AE frequency first vs second line, Interpretation)",
+      "verification": "author-source-checked-review-pending"
+    },
+    {
+      "id": "ph-line-3",
+      "file": "dotphrase.md",
+      "section": "Phrase",
+      "text": "- Counseling, encorafenib/binimetinib (single-arm, no randomized comparator). First treatment: about 75 in 100 respond, median OS 47.6 months. After 1 prior line: about 46 to 49 in 100 respond, median OS 22.7 months. [^3][^12]",
+      "source_line": 3,
+      "source_ids": [
+        "s3",
+        "s12"
+      ],
+      "location": "[3] §§1.3,2.1,2.2,2.4-2.6 (Tables 1,3,4),5.1-5.10 (incl. 5.3, 5.7, 5.9 COLUMBUS single-agent dermatologic) (incl. 5.3, 5.7, 5.9 COLUMBUS single-agent dermatologic) (incl. 5.3, 5.7, 5.9 COLUMBUS single-agent dermatologic),6.1 PHAROS Tables 13-14,7.1-7.3,8.3,8.5-8.7,14.3 Table 19; 2.5 Table 3 (cardiomyopathy, QTc recurrence); 2.5 Table 3 (cardiomyopathy, QTc recurrence); 2.5 Table 3 (cardiomyopathy, QTc recurrence) | [12] Introduction; Results: Table 1, Antitumor Activity, Table 2, subsequent therapy, Safety; Discussion; Table 2 (prior-IO subgroup); Discussion (sequencing safety); Appendix Tables A2, A3; Table 2 (prior-IO subgroup); Discussion (sequencing safety); Appendix Tables A2, A3; Table 2 (prior-IO subgroup); Discussion (sequencing safety); Appendix Tables A2, A3",
+      "verification": "author-source-checked-review-pending"
+    },
+    {
+      "id": "ph-line-4",
+      "file": "dotphrase.md",
+      "section": "Phrase",
+      "text": "- Counseling, dabrafenib/trametinib (single-arm, no randomized comparator). First treatment: about 64 in 100 respond (investigator-assessed), median OS 17.3 months, 5-year OS 22% (different era and cohort from PHAROS; do not compare directly). After platinum: about 68 in 100 respond (investigator-assessed), median OS 18.2 months, 5-year OS 19%. [^10]",
+      "source_line": 4,
+      "source_ids": [
+        "s10"
+      ],
+      "location": "[10] Abstract (Results: follow-up 16.6/16.3 mo, ORR 68.4%/63.9%, OS 18.2/17.3 mo; re-read via PubMed 2026-12-13)",
+      "verification": "author-source-checked-review-pending"
+    },
+    {
+      "id": "ph-line-5",
+      "file": "dotphrase.md",
+      "section": "Phrase",
+      "text": "- Toxicity (single-arm rates). Dabrafenib/trametinib: fever 55%, fatigue 51%, nausea 45%; 18% stopped dabrafenib for side effects. Encorafenib/binimetinib: fatigue 61%, nausea 58%, diarrhea 52%, vision changes (any visual impairment) 29% (blurred vision alone 21%), CK rise 41%, heart-pump weakening 11%; treatment-related grade 3 to 4 events 46% and 20% stopped for treatment-related side effects in the PHAROS update (label: 16% stopped encorafenib). [^1][^3][^4][^12]",
+      "source_line": 5,
+      "source_ids": [
+        "s1",
+        "s3",
+        "s4",
+        "s12"
+      ],
+      "location": "[1] §§1.4,1.6,2.1-2.4 (Tables 3,5),5.1-5.12,6.1 Table 12,7,8.3,8.5,8.6,14.4 Table 23 | [3] §§1.3,2.1,2.2,2.4-2.6 (Tables 1,3,4),5.1-5.10 (incl. 5.3, 5.7, 5.9 COLUMBUS single-agent dermatologic) (incl. 5.3, 5.7, 5.9 COLUMBUS single-agent dermatologic) (incl. 5.3, 5.7, 5.9 COLUMBUS single-agent dermatologic),6.1 PHAROS Tables 13-14,7.1-7.3,8.3,8.5-8.7,14.3 Table 19; 2.5 Table 3 (cardiomyopathy, QTc recurrence); 2.5 Table 3 (cardiomyopathy, QTc recurrence); 2.5 Table 3 (cardiomyopathy, QTc recurrence) | [4] §§1.2,2.1-2.4 (Tables 1,2),5.2-5.9,6.1 PHAROS Tables 5-6,7,8.3,12.3; 2.3 Table 2 (cardiomyopathy); 2.3 Table 2 (cardiomyopathy); 2.3 Table 2 (cardiomyopathy) | [12] Introduction; Results: Table 1, Antitumor Activity, Table 2, subsequent therapy, Safety; Discussion; Table 2 (prior-IO subgroup); Discussion (sequencing safety); Appendix Tables A2, A3; Table 2 (prior-IO subgroup); Discussion (sequencing safety); Appendix Tables A2, A3; Table 2 (prior-IO subgroup); Discussion (sequencing safety); Appendix Tables A2, A3",
+      "verification": "author-source-checked-review-pending"
+    },
+    {
+      "id": "ph-line-6",
+      "file": "dotphrase.md",
+      "section": "Phrase",
+      "text": "- Decision. Line of therapy ***; prior platinum ***, PD-(L)1 *** and BRAF/MEK *** with reason stopped (progression vs intolerance) ***. ECOG ***. CNS status ***. Regimen chosen ***. If V600E is reported after chemoimmunotherapy has started: complete planned induction/maintenance and use BRAF/MEK at progression, or switch early after review (no prospective comparison) ***. Non-V600E: off-label, molecular tumor board, standard therapy or trial ***. [^1][^3][^12][^16][^20]",
+      "source_line": 6,
+      "source_ids": [
+        "s1",
+        "s3",
+        "s12",
+        "s16",
+        "s20"
+      ],
+      "location": "[1] §§1.4,1.6,2.1-2.4 (Tables 3,5),5.1-5.12,6.1 Table 12,7,8.3,8.5,8.6,14.4 Table 23 | [3] §§1.3,2.1,2.2,2.4-2.6 (Tables 1,3,4),5.1-5.10 (incl. 5.3, 5.7, 5.9 COLUMBUS single-agent dermatologic) (incl. 5.3, 5.7, 5.9 COLUMBUS single-agent dermatologic) (incl. 5.3, 5.7, 5.9 COLUMBUS single-agent dermatologic),6.1 PHAROS Tables 13-14,7.1-7.3,8.3,8.5-8.7,14.3 Table 19; 2.5 Table 3 (cardiomyopathy, QTc recurrence); 2.5 Table 3 (cardiomyopathy, QTc recurrence); 2.5 Table 3 (cardiomyopathy, QTc recurrence) | [12] Introduction; Results: Table 1, Antitumor Activity, Table 2, subsequent therapy, Safety; Discussion; Table 2 (prior-IO subgroup); Discussion (sequencing safety); Appendix Tables A2, A3; Table 2 (prior-IO subgroup); Discussion (sequencing safety); Appendix Tables A2, A3; Table 2 (prior-IO subgroup); Discussion (sequencing safety); Appendix Tables A2, A3 | [16] Abstract (Methods, Findings incl. subgroup HRs and BRAF/MEK AE frequency first vs second line, Interpretation) | [20] Abstract; Methods; Results paras 37,40; Table 1",
+      "verification": "author-source-checked-review-pending"
+    },
+    {
+      "id": "ph-line-7",
+      "file": "dotphrase.md",
+      "section": "Phrase",
+      "text": "- Labs/imaging before start. Echo or MUGA (LVEF) ***, BP, CBC, CMP with LFTs, glucose, skin exam ***. For encorafenib/binimetinib add CPK, K/Mg, ECG if QT risk ***. Pregnancy test if applicable ***. Interaction review *** (dabrafenib: CYP3A4/CYP2C8 inhibitors, warfarin INR, dexamethasone, hormonal contraceptives; encorafenib: CYP3A4 inhibitors/inducers, sensitive CYP3A4 substrates incl. hormonal contraceptives, OATP1B1/1B3/BCRP substrates, QT drugs). [^1][^2][^3][^4]",
+      "source_line": 7,
+      "source_ids": [
+        "s1",
+        "s2",
+        "s3",
+        "s4"
+      ],
+      "location": "[1] §§1.4,1.6,2.1-2.4 (Tables 3,5),5.1-5.12,6.1 Table 12,7,8.3,8.5,8.6,14.4 Table 23 | [2] §§1,2.2-2.4 (Tables 3,5),5.1-5.13,7,8.3,8.6,14 COMBI-MB,14 COMBI-MB,14 COMBI-MB | [3] §§1.3,2.1,2.2,2.4-2.6 (Tables 1,3,4),5.1-5.10 (incl. 5.3, 5.7, 5.9 COLUMBUS single-agent dermatologic) (incl. 5.3, 5.7, 5.9 COLUMBUS single-agent dermatologic) (incl. 5.3, 5.7, 5.9 COLUMBUS single-agent dermatologic),6.1 PHAROS Tables 13-14,7.1-7.3,8.3,8.5-8.7,14.3 Table 19; 2.5 Table 3 (cardiomyopathy, QTc recurrence); 2.5 Table 3 (cardiomyopathy, QTc recurrence); 2.5 Table 3 (cardiomyopathy, QTc recurrence) | [4] §§1.2,2.1-2.4 (Tables 1,2),5.2-5.9,6.1 PHAROS Tables 5-6,7,8.3,12.3; 2.3 Table 2 (cardiomyopathy); 2.3 Table 2 (cardiomyopathy); 2.3 Table 2 (cardiomyopathy)",
+      "verification": "author-source-checked-review-pending"
+    },
+    {
+      "id": "ph-line-8",
+      "file": "dotphrase.md",
+      "section": "Phrase",
+      "text": "- Meds. Dabrafenib 150 mg twice daily plus trametinib 2 mg daily, empty stomach. OR encorafenib 450 mg daily plus binimetinib 45 mg twice daily, with or without food. Continue until progression or intolerance. [^1][^2][^3][^4]",
+      "source_line": 8,
+      "source_ids": [
+        "s1",
+        "s2",
+        "s3",
+        "s4"
+      ],
+      "location": "[1] §§1.4,1.6,2.1-2.4 (Tables 3,5),5.1-5.12,6.1 Table 12,7,8.3,8.5,8.6,14.4 Table 23 | [2] §§1,2.2-2.4 (Tables 3,5),5.1-5.13,7,8.3,8.6,14 COMBI-MB,14 COMBI-MB,14 COMBI-MB | [3] §§1.3,2.1,2.2,2.4-2.6 (Tables 1,3,4),5.1-5.10 (incl. 5.3, 5.7, 5.9 COLUMBUS single-agent dermatologic) (incl. 5.3, 5.7, 5.9 COLUMBUS single-agent dermatologic) (incl. 5.3, 5.7, 5.9 COLUMBUS single-agent dermatologic),6.1 PHAROS Tables 13-14,7.1-7.3,8.3,8.5-8.7,14.3 Table 19; 2.5 Table 3 (cardiomyopathy, QTc recurrence); 2.5 Table 3 (cardiomyopathy, QTc recurrence); 2.5 Table 3 (cardiomyopathy, QTc recurrence) | [4] §§1.2,2.1-2.4 (Tables 1,2),5.2-5.9,6.1 PHAROS Tables 5-6,7,8.3,12.3; 2.3 Table 2 (cardiomyopathy); 2.3 Table 2 (cardiomyopathy); 2.3 Table 2 (cardiomyopathy)",
+      "verification": "author-source-checked-review-pending"
+    },
+    {
+      "id": "ph-line-9",
+      "file": "dotphrase.md",
+      "section": "Phrase",
+      "text": "- Fever plan (dabrafenib/trametinib). Hold both pills at 100.4°F (38°C) or higher and call the clinic. We check for infection, dehydration and kidney function, then restart after recovery at the same or lower dose. For repeat or complicated fever without infection: prednisone 10 mg daily for at least 5 days, and antipyretics when restarting. [^1][^2]",
+      "source_line": 9,
+      "source_ids": [
+        "s1",
+        "s2"
+      ],
+      "location": "[1] §§1.4,1.6,2.1-2.4 (Tables 3,5),5.1-5.12,6.1 Table 12,7,8.3,8.5,8.6,14.4 Table 23 | [2] §§1,2.2-2.4 (Tables 3,5),5.1-5.13,7,8.3,8.6,14 COMBI-MB,14 COMBI-MB,14 COMBI-MB",
+      "verification": "author-source-checked-review-pending"
+    },
+    {
+      "id": "ph-line-10",
+      "file": "dotphrase.md",
+      "section": "Phrase",
+      "text": "- Safety. Call the same day for fever or rigors, dizziness or low urine output, vision change or eye pain, shortness of breath, chest pain or leg swelling, bleeding or black stools, severe headache, severe muscle pain or dark urine, or blistering rash. Use non-hormonal contraception (2 weeks after dabrafenib or encorafenib; 4 months after trametinib; 30 days after binimetinib). [^1][^2][^3][^4]",
+      "source_line": 10,
+      "source_ids": [
+        "s1",
+        "s2",
+        "s3",
+        "s4"
+      ],
+      "location": "[1] §§1.4,1.6,2.1-2.4 (Tables 3,5),5.1-5.12,6.1 Table 12,7,8.3,8.5,8.6,14.4 Table 23 | [2] §§1,2.2-2.4 (Tables 3,5),5.1-5.13,7,8.3,8.6,14 COMBI-MB,14 COMBI-MB,14 COMBI-MB | [3] §§1.3,2.1,2.2,2.4-2.6 (Tables 1,3,4),5.1-5.10 (incl. 5.3, 5.7, 5.9 COLUMBUS single-agent dermatologic) (incl. 5.3, 5.7, 5.9 COLUMBUS single-agent dermatologic) (incl. 5.3, 5.7, 5.9 COLUMBUS single-agent dermatologic),6.1 PHAROS Tables 13-14,7.1-7.3,8.3,8.5-8.7,14.3 Table 19; 2.5 Table 3 (cardiomyopathy, QTc recurrence); 2.5 Table 3 (cardiomyopathy, QTc recurrence); 2.5 Table 3 (cardiomyopathy, QTc recurrence) | [4] §§1.2,2.1-2.4 (Tables 1,2),5.2-5.9,6.1 PHAROS Tables 5-6,7,8.3,12.3; 2.3 Table 2 (cardiomyopathy); 2.3 Table 2 (cardiomyopathy); 2.3 Table 2 (cardiomyopathy)",
+      "verification": "author-source-checked-review-pending"
+    },
+    {
+      "id": "ph-line-11",
+      "file": "dotphrase.md",
+      "section": "Phrase",
+      "text": "- Monitoring. LVEF at 1 month, then every 2 to 3 months. Skin exam every 2 months and for 6 months after stopping. Encorafenib/binimetinib: monthly LFTs, periodic CPK/creatinine, electrolytes, eye exams at regular intervals and visual symptom check each visit. Ophthalmology within 24 hours for vision loss. [^1][^2][^3][^4]",
+      "source_line": 11,
+      "source_ids": [
+        "s1",
+        "s2",
+        "s3",
+        "s4"
+      ],
+      "location": "[1] §§1.4,1.6,2.1-2.4 (Tables 3,5),5.1-5.12,6.1 Table 12,7,8.3,8.5,8.6,14.4 Table 23 | [2] §§1,2.2-2.4 (Tables 3,5),5.1-5.13,7,8.3,8.6,14 COMBI-MB,14 COMBI-MB,14 COMBI-MB | [3] §§1.3,2.1,2.2,2.4-2.6 (Tables 1,3,4),5.1-5.10 (incl. 5.3, 5.7, 5.9 COLUMBUS single-agent dermatologic) (incl. 5.3, 5.7, 5.9 COLUMBUS single-agent dermatologic) (incl. 5.3, 5.7, 5.9 COLUMBUS single-agent dermatologic),6.1 PHAROS Tables 13-14,7.1-7.3,8.3,8.5-8.7,14.3 Table 19; 2.5 Table 3 (cardiomyopathy, QTc recurrence); 2.5 Table 3 (cardiomyopathy, QTc recurrence); 2.5 Table 3 (cardiomyopathy, QTc recurrence) | [4] §§1.2,2.1-2.4 (Tables 1,2),5.2-5.9,6.1 PHAROS Tables 5-6,7,8.3,12.3; 2.3 Table 2 (cardiomyopathy); 2.3 Table 2 (cardiomyopathy); 2.3 Table 2 (cardiomyopathy)",
+      "verification": "author-source-checked-review-pending"
+    },
+    {
+      "id": "ph-line-12",
+      "file": "dotphrase.md",
+      "section": "Phrase",
+      "text": "- At progression. Repeat NGS (ctDNA and/or tissue) ***. Next-line therapy or trial ***. [^12][^22]",
+      "source_line": 12,
+      "source_ids": [
+        "s12",
+        "s22"
+      ],
+      "location": "[12] Introduction; Results: Table 1, Antitumor Activity, Table 2, subsequent therapy, Safety; Discussion; Table 2 (prior-IO subgroup); Discussion (sequencing safety); Appendix Tables A2, A3; Table 2 (prior-IO subgroup); Discussion (sequencing safety); Appendix Tables A2, A3; Table 2 (prior-IO subgroup); Discussion (sequencing safety); Appendix Tables A2, A3 | [22] Abstract (Experimental design: PD on BRAF monotherapy 24/46, BRAF/MEK 22/46; Results)",
+      "verification": "author-source-checked-review-pending"
+    },
+    {
+      "id": "ph-line-13",
+      "file": "dotphrase.md",
+      "section": "Phrase",
+      "text": "- Follow-up. Restaging CT and CNS plan ***. Return ***. [^8][^13]",
+      "source_line": 13,
+      "source_ids": [
+        "s8",
+        "s13"
+      ],
+      "location": "[8] Summary Methods/Findings; Methods (eligibility, imaging schedule); Results paras 40-47 (grade 3/4 AEs 28/57, AE discontinuation 7/57) (grade 3/4 AEs 28/57, AE discontinuation 7/57) (grade 3/4 AEs 28/57, AE discontinuation 7/57); Table 2 | [13] version history p2; exclusion 4 (washout) and 17 (CNS); imaging per site SOC",
+      "verification": "author-source-checked-review-pending"
+    }
+  ],
+  "readouts": [
+    {
+      "id": "brf-a",
+      "trial": "BRF113928 cohort A",
+      "n": 78,
+      "population": "Pretreated V600E metastatic NSCLC",
+      "design": "Phase 2 single-arm",
+      "intervention": "Dabrafenib 150 mg BID",
+      "comparator": "None",
+      "endpoint": "Investigator ORR; IRC ORR/DOR (label)",
+      "result": "Inv ORR 33% (23.1-44.9); label IRC ORR 27% (18-38), DOR 18.0 mo (4.2-40.1), n=21 responders, cutoff 24 Feb 2021",
+      "duration": "Until progression/toxicity",
+      "source_ids": [
+        "s1",
+        "s7"
+      ],
+      "location": "USPI 14.4 Table 23; cohort A Findings",
+      "verification": "author-source-checked-review-pending"
+    },
+    {
+      "id": "brf-b",
+      "trial": "BRF113928 cohort B",
+      "n": 57,
+      "population": "After >=1 platinum, <=3 prior regimens",
+      "design": "Phase 2 single-arm",
+      "intervention": "Dabrafenib 150 mg BID + trametinib 2 mg daily",
+      "comparator": "None",
+      "endpoint": "Investigator ORR",
+      "result": "Primary inv ORR 63.2% (49.3-75.6), inv PFS 9.7 mo (6.9-19.6), IRC DOR 9.0 (5.8-17.6), f/u 11.6 mo, cutoff 7 Oct 2015; 5-yr inv ORR 68.4% (54.8-80.1), PFS 10.2 (6.9-16.7), OS 18.2 (14.3-28.6), 4/5-yr OS 26%/19%; label IRC ORR 61% (48-74), DOR 9.0 (5.8-26.2), n=35; grade 3/4 AEs 28/57 (49%), AE discontinuation 7/57 (12%) (full text); 5-year update median f/u 16.6 mo (range 0.5-78.5)",
+      "duration": "Until progression/toxicity",
+      "source_ids": [
+        "s1",
+        "s8",
+        "s10"
+      ],
+      "location": "USPI 14.4 Table 23; cohort B Results paras 43-46; 5-yr abstract; 5-year abstract follow-up and ORR re-read 2026-12-13",
+      "verification": "author-source-checked-review-pending"
+    },
+    {
+      "id": "brf-c",
+      "trial": "BRF113928 cohort C",
+      "n": 36,
+      "population": "No prior metastatic systemic therapy",
+      "design": "Phase 2 single-arm",
+      "intervention": "Dabrafenib + trametinib",
+      "comparator": "None",
+      "endpoint": "Investigator ORR",
+      "result": "Primary inv ORR 64% (46-79), f/u 15.9 mo, cutoff 28 Apr 2017, grade 3-4 AE 69%; 5-yr ORR 63.9% (46.2-79.2), PFS 10.8 (7.0-14.5), OS 17.3 (12.3-40.2), 4/5-yr OS 34%/22%; label IRC ORR 61% (44-77), DOR 15.2 (7.8-23.5), n=22",
+      "duration": "Until progression/toxicity",
+      "source_ids": [
+        "s1",
+        "s9",
+        "s10"
+      ],
+      "location": "USPI 14.4 Table 23; cohort C abstract; 5-yr abstract; 5-year abstract follow-up and ORR re-read 2026-12-13",
+      "verification": "author-source-checked-review-pending"
+    },
+    {
+      "id": "pharos-naive",
+      "trial": "PHAROS treatment-naive",
+      "n": 59,
+      "population": "Stage IV V600E, ECOG 0-1",
+      "design": "Phase 2 single-arm",
+      "intervention": "Encorafenib 450 mg daily + binimetinib 45 mg BID",
+      "comparator": "None",
+      "endpoint": "IRR ORR",
+      "result": "Primary ORR 75% (62-85), DOR NE (23.1-NE); updated 14 Mar 2025: ORR 75% (62-85), DOR 40.0 (23.2-NE), PFS 30.4 (15.7-NE), OS 47.6 (31.3-NE), 4-yr OS 49% (35-62), OS f/u 52.3 mo",
+      "duration": "Until progression/toxicity; observed median 16.3 mo",
+      "source_ids": [
+        "s3",
+        "s5",
+        "s11",
+        "s12"
+      ],
+      "location": "USPI 14.3 Table 19; FDA notice; Riely abstract; Johnson Results",
+      "verification": "author-source-checked-review-pending"
+    },
+    {
+      "id": "pharos-pretreated",
+      "trial": "PHAROS previously treated",
+      "n": 39,
+      "population": "1 prior metastatic line",
+      "design": "Phase 2 single-arm",
+      "intervention": "Encorafenib + binimetinib",
+      "comparator": "None",
+      "endpoint": "IRR ORR",
+      "result": "Label/primary ORR 46% (30-63; 18/39 responders), DOR 16.7 (7.4-NE); updated report text: ORR unchanged at 1 Apr 2024 update; 14 Mar 2025 tables: ORR 49% (32-65), PFS 9.3 (6.2-24.8), OS 22.7 (14.1-32.6), 4-yr OS 31% (16-47); prior-IO subgroup n=24 ORR 58% (37-78), post hoc",
+      "duration": "Until progression/toxicity; observed median 5.5 mo",
+      "source_ids": [
+        "s3",
+        "s5",
+        "s11",
+        "s12"
+      ],
+      "location": "USPI 14.3 Table 19; Johnson Introduction, Results, Table 2",
+      "verification": "author-source-checked-review-pending"
+    },
+    {
+      "id": "acse",
+      "trial": "AcSé vemurafenib NSCLC",
+      "n": 118,
+      "population": "BRAF-mutant NSCLC after >=1 line; 101 V600, 17 non-V600",
+      "design": "Phase 2",
+      "intervention": "Vemurafenib 960 mg BID",
+      "comparator": "None",
+      "endpoint": "ORR",
+      "result": "V600 43/96, Bayesian ORR 44.9% (35.2-54.8), DOR 6.4, PFS 5.2 (3.8-6.8), OS 10 mo; non-V600 0 responses",
+      "duration": "Not stated in abstract",
+      "source_ids": [
+        "s21"
+      ],
+      "location": "Abstract",
+      "verification": "author-source-checked-review-pending"
+    },
+    {
+      "id": "match-r",
+      "trial": "NCI-MATCH subprotocol R",
+      "n": 32,
+      "population": "Non-V600 mutation or fusion, any solid tumor",
+      "design": "Phase 2 basket",
+      "intervention": "Trametinib 2 mg daily",
+      "comparator": "Null ORR 5%",
+      "endpoint": "ORR",
+      "result": "ORR 3% (1/32; 90% CI 0.2-14), PFS 1.8 mo; 9 lung adenocarcinoma",
+      "duration": "Until progression/toxicity",
+      "source_ids": [
+        "s20"
+      ],
+      "location": "Results paras 37,40; Table 1",
+      "verification": "author-source-checked-review-pending"
+    },
+    {
+      "id": "front-braf",
+      "trial": "FRONT-BRAF",
+      "n": 284,
+      "population": "Treatment-naive stage IV V600E, ECOG 0-3",
+      "design": "Retrospective cohort",
+      "intervention": "ICI +/- chemo (88)",
+      "comparator": "BRAF/MEK (196)",
+      "endpoint": "OS",
+      "result": "40.9 (33.3-NR) vs 25.2 (19.9-31.1); HR 0.69 (0.49-0.98); f/u 45.0 mo",
+      "duration": "NA",
+      "source_ids": [
+        "s16"
+      ],
+      "location": "Abstract",
+      "verification": "author-source-checked-review-pending"
+    },
+    {
+      "id": "immunotarget-braf",
+      "trial": "IMMUNOTARGET BRAF subgroup",
+      "n": 43,
+      "population": "ICI monotherapy, BRAF-mutant",
+      "design": "Retrospective registry",
+      "intervention": "PD-(L)1 monotherapy",
+      "comparator": "None",
+      "endpoint": "PFS",
+      "result": "ORR 24%, PFS 3.1 (1.8-4.6), OS 13.6 (7.4-22.5), 12-mo PFS 18.0%",
+      "duration": "NA",
+      "source_ids": [
+        "s17"
+      ],
+      "location": "Results; Table 2",
+      "verification": "author-source-checked-review-pending"
+    },
+    {
+      "id": "dudnik",
+      "trial": "Israeli BRAF ICI series",
+      "n": 22,
+      "population": "BRAF-mutant NSCLC treated with ICI",
+      "design": "Retrospective",
+      "intervention": "ICI",
+      "comparator": "V600E vs non-V600E",
+      "endpoint": "ORR/PFS",
+      "result": "ORR 25% vs 33%; PFS 3.7 vs 4.1 mo",
+      "duration": "NA",
+      "source_ids": [
+        "s18"
+      ],
+      "location": "Abstract",
+      "verification": "author-source-checked-review-pending"
+    },
+    {
+      "id": "class",
+      "trial": "BRAF class series",
+      "n": 236,
+      "population": "BRAF-mutant NSCLC, 2 institutions",
+      "design": "Retrospective",
+      "intervention": "NA",
+      "comparator": "Class I vs II vs III",
+      "endpoint": "OS",
+      "result": "40.1 vs 13.9 vs 15.6 mo; difference lost after exclusions",
+      "duration": "NA",
+      "source_ids": [
+        "s19"
+      ],
+      "location": "Abstract",
+      "verification": "author-source-checked-review-pending"
+    }
+  ],
+  "regimens": [
+    {
+      "id": "dab-tram",
+      "name": "dabrafenib + trametinib",
+      "population": "Metastatic NSCLC, BRAF V600E by FDA-approved test (tissue)",
+      "dose": "Dabrafenib 150 mg BID; trametinib 2 mg daily; fasting",
+      "schedule": "Oral continuous",
+      "duration": "Until progression or unacceptable toxicity",
+      "reductions": "Dab 100/75/50 mg BID; tram 1.5/1 mg",
+      "monitoring": "LVEF baseline, 1 mo, q2-3 mo; skin q2 mo and 6 mo after; fever algorithm; glucose in diabetics; urgent eye exam for vision loss",
+      "source_ids": [
+        "s1",
+        "s2"
+      ],
+      "location": "Tafinlar 1.4,2.1-2.4,5,7,8.3; Mekinist 1,2.2-2.4,5,8.3",
+      "verification": "author-source-checked-review-pending"
+    },
+    {
+      "id": "enc-bini",
+      "name": "encorafenib + binimetinib",
+      "population": "Adults, metastatic NSCLC, BRAF V600E by FDA-authorized test (tumor or plasma; tissue if plasma negative)",
+      "dose": "Encorafenib 450 mg daily; binimetinib 45 mg BID; with or without food",
+      "schedule": "Oral continuous",
+      "duration": "Until progression or unacceptable toxicity",
+      "reductions": "Enc 300/225 mg; bini 30 mg BID; enc max 300 mg while bini withheld; stop bini if enc permanently stopped",
+      "monitoring": "LVEF baseline, 1 mo, q2-3 mo; LFT monthly; CPK/creatinine periodic; K/Mg, QTc; eye exam regular; skin q2 mo",
+      "source_ids": [
+        "s3",
+        "s4",
+        "s5"
+      ],
+      "location": "Braftovi 1.3,2.1-2.6,5,7,8; Mektovi 1.2,2.1-2.4,5,7,8",
+      "verification": "author-source-checked-review-pending"
+    }
+  ],
+  "eligibility_review": {
+    "trials": [
+      "BRF113928",
+      "PHAROS",
+      "FRONT-BRAF",
+      "IMMUNOTARGET",
+      "Dudnik 2018",
+      "AcSé vemurafenib",
+      "NCI-MATCH R"
+    ],
+    "source_ids": [
+      "s1",
+      "s3",
+      "s8",
+      "s9",
+      "s12",
+      "s13",
+      "s14",
+      "s15",
+      "s16",
+      "s17",
+      "s18",
+      "s20",
+      "s21"
+    ],
+    "record": "BRF113928: parent eligibility from USPI 14.4 and cohort B Methods (local V600E, no prior BRAF/MEK, EGFR/ALK only after TKI progression; A/B >=1 platinum and <=3 regimens; C no prior metastatic therapy). Enrolled: 171 (A 78 pretreated + 6 untreated not in label denominator; B 57 + 2 untreated protocol deviations excluded; C 36). Analyzed: label IRC denominators 78/57/36; responder DOR denominators 21/35/22. Cohort B CNS: asymptomatic <1 cm untreated or stable >3 weeks after local therapy. Enrollment B 20 Dec 2013-14 Jan 2015; C 16 Apr 2014-28 Dec 2015. Prior ICI exposure not reported in sources read. PHAROS: registry and label eligibility (stage IV V600E; 0 or 1 prior line of platinum and/or PD-(L)1; ECOG 0-1; no prior BRAF/MEK; EGFR/ALK/ROS1 excluded). Registry permits other V600 but all 98 analyzed were V600E (1 V600D co-mutation). Analyzed 59 naive + 39 pretreated (24 prior IO, 18 chemo). Retrospective CDx subset concordance per label. Retrospective comparators (FRONT-BRAF, IMMUNOTARGET, Dudnik) are not trial cohorts; treatment allocation not protocol-defined; imbalance in smoking and PD-L1 recorded.",
+    "historical_protocol_gap": "PHAROS protocol v6 (29 Jan 2025) read; v0 (27 Nov 2018) to v5 (24 Sep 2021) not retrieved, so enrollment-era CNS and washout criteria are not certified. BRF113928 full protocol and amendments not retrieved; cohort A, B methods read; cohort C, 5-year and PHAROS primary full texts access-limited (abstract only). Intracranial efficacy not found in sources read.",
+    "discrepancies": [
+      "PHAROS local testing: label 78% tissue/22% blood vs updated paper 72% tissue NGS/26% PCR/1% plasma NGS (preserved).",
+      "PHAROS pretreated ORR 46% (label/primary, cutoff 22 Sep 2022) vs 49% (updated, 14 Mar 2025); both reported, not merged.",
+      "BRF113928 cohort B investigator ORR 63.2% (primary) vs 68.4% (5-year abstract); label IRC 61%. Assessor and cutoff stated beside each.",
+      "Mektovi label 12.3: smoking has no clinically important effect on binimetinib exposure, whereas the PHAROS update speculates smoking-induced CYP1A2 lowers binimetinib exposure; speculation not used in chapter."
+    ]
+  },
+  "limitations": "Approved 2026-12-13 at hash 56999e51 by separate AI disease-specialist and journal-editor review agents (not human specialist sign-off); remaining minor findings are listed in review.json. Several primary publications abstract-only (cohort C, 5-year, PHAROS primary, FRONT-BRAF, Dudnik, Dagogo-Jack, AcSé, Ortiz-Cuaran). No randomized comparison of BRAF/MEK vs immunotherapy or between BRAF/MEK combinations exists. FDA dabrafenib/trametinib NSCLC approval notice URL returned 404; approval date not stated in chapter. ESMO/ASCO guidelines not retrieved. NCCN not used (license restriction). Separate source-first author recheck performed (not an independent reviewer).",
+  "guideline_coverage": {
+    "nccn": "license-restricted-not-used-by-ai",
+    "version": null,
+    "bibliography_reconciled": false,
+    "note": "Coordinator correction 2026-12-13: NCCN license prohibits AI use. Any NCCN text opened earlier in this run was not used in the chapter or ledger; no NCCN reconciliation is claimed. Pending human/licensed review.",
+    "other_guidelines": "ESMO, ASCO not retrieved in this run"
+  },
+  "publication_status": "approved-ai-review",
+  "publication_status_note": "Approved by separate AI disease-specialist and journal-editor review agents; see review.json for the approved content hash.",
+  "review_responses": [
+    {
+      "review": "independent disease-specialist, requested changes at content hash 5dd4d1c412a7e5eaccfaa84e74229212a70b257a289c67cf8056e71d734241d6",
+      "items": [
+        {
+          "n": 1,
+          "status": "applied",
+          "note": "Braftovi 2.5/5.9 (reduce, not stop; COLUMBUS 21% vs 2% grade 3-4 dermatologic); Mektovi 2.3 rule kept; cross-referenced in LVEF, RVO and ILD rows. \"No NSCLC efficacy data for encorafenib alone\" scoped to sources read."
+        },
+        {
+          "n": 2,
+          "status": "applied",
+          "note": "Mektovi Table 2 (>10%), Mekinist Table 5 (>=10%), Tafinlar Table 5 dabrafenib hold/resume, Braftovi Table 3 one-level reduction."
+        },
+        {
+          "n": 3,
+          "status": "modified",
+          "note": "Row and dotphrase Decision line added; the two options are presented as a judgment call because no source read compares them. Added FRONT-BRAF abstract finding of similar BRAF/MEK AE frequencies first vs second line."
+        },
+        {
+          "n": 4,
+          "status": "applied",
+          "note": "Label 46% (18/39) vs update tables 49%; text says unchanged at April 2024 update."
+        },
+        {
+          "n": 5,
+          "status": "applied",
+          "note": "Braftovi Table 3."
+        },
+        {
+          "n": 6,
+          "status": "applied",
+          "note": "Visual impairment grouped term 29% (Braftovi/Mektovi PHAROS tables); vision blurred 21% all-causality (Johnson Appendix Table A3)."
+        },
+        {
+          "n": 7,
+          "status": "applied",
+          "note": "PHAROS update TR discontinuation 20%; Braftovi 16% encorafenib discontinuation; Tafinlar 6.1 BRF113928 dabrafenib discontinuation 18%."
+        },
+        {
+          "n": 8,
+          "status": "applied",
+          "note": "FRONT-BRAF abstract subgroup HRs."
+        },
+        {
+          "n": 9,
+          "status": "applied",
+          "note": "Tafinlar 7.2 and Braftovi 7.2; warfarin attributed to dabrafenib only."
+        },
+        {
+          "n": 10,
+          "status": "applied",
+          "note": "Ortiz-Cuaran abstract re-read via PubMed 2026-12-13."
+        },
+        {
+          "n": 11,
+          "status": "applied",
+          "note": "Mekinist 14 COMBI-MB intracranial RR 50% (40-60), melanoma, indirect."
+        },
+        {
+          "n": 12,
+          "status": "applied",
+          "note": "Johnson Appendix Table A2: 13/34 received >=1 subsequent BRAF +/- MEK; outcomes not reported."
+        },
+        {
+          "n": "cohort-B AEs",
+          "status": "confirmed",
+          "note": "PMC4993103 Results: 28/57 (49%) grade 3/4; 7/57 (12%) discontinued for AEs."
+        },
+        {
+          "n": "IMMUNOTARGET split",
+          "status": "confirmed-qualified",
+          "note": "PMC7389252 Results: BRAF n=43, V600E 17, other 18; remaining 8 unclassified in text, now stated."
+        }
+      ]
+    },
+    {
+      "review": "independent journal editor, requested changes at content hash 036f88eb3f271fd28037d5afe466bf0a3c746f88f8c47e78efc6ae67c00a9ae0 (specialist approved same hash with open minor braf-ds-13)",
+      "items": [
+        {
+          "n": "EJ-01/braf-ds-13",
+          "status": "applied",
+          "note": "Tafinlar dosage table: symptomatic cardiomyopathy or absolute decrease in LVEF >20% from baseline below LLN; withhold, resume same dose."
+        },
+        {
+          "n": "EJ-02",
+          "status": "applied",
+          "note": "Pointer wording; regimen-specific CYP/warfarin distinction and pregnancy check kept."
+        },
+        {
+          "n": "EJ-03a",
+          "status": "applied",
+          "note": "HRs retained in FRONT-BRAF table only."
+        },
+        {
+          "n": "EJ-03b",
+          "status": "applied",
+          "note": "Line 57 points to row above; full prior-IO subgroup and small-numbers caveat retained there."
+        },
+        {
+          "n": "EJ-04",
+          "status": "applied",
+          "note": "Assessor labels added (cohort C IRC 61%/inv 64%; cohort B inv 68.4%/label IRC 61%); median OS 18.2 mo cohort B from 5-year abstract; also labeled first-line counseling line for consistency."
+        },
+        {
+          "n": "EJ-05",
+          "status": "applied",
+          "note": "Median OS 17.3 mo and era/cohort caveat."
+        },
+        {
+          "n": "EJ-06",
+          "status": "applied",
+          "note": "Verified against PMID 34455067 abstract: f/u 16.6 (0.5-78.5) and 16.3 (0.4-80) mo; cohort C ORR 63.9% (46.2-79.2). Range for cohort C added for symmetry."
+        },
+        {
+          "n": "EJ-07",
+          "status": "applied",
+          "note": "Hold, matching Tafinlar/Mekinist wording."
+        },
+        {
+          "n": "EJ-08",
+          "status": "applied",
+          "note": "[^12] removed from NCCN line; kept on guideline-positioning line."
+        }
+      ]
+    }
+  ]
+}

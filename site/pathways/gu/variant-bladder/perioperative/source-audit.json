@@ -1,0 +1,699 @@
+{
+  "schema_version": 1,
+  "setting_id": "gu/variant-bladder/perioperative",
+  "sources": [
+    {
+      "id": "duration-20261021-10",
+      "citation_number": 10,
+      "title": "NCI PDQ: Bladder Cancer Treatment, health-professional version",
+      "url": "https://www.cancer.gov/types/bladder/hp/bladder-treatment-pdq",
+      "location": "Stage information, TNM tables and treatment-by-stage sections",
+      "access": "full text",
+      "pmid": null,
+      "doi": null,
+      "retrieved_at": "2026-10-21"
+    },
+    {
+      "id": "duration-20261021-11",
+      "citation_number": 11,
+      "title": "Neoadjuvant chemotherapy in small cell urothelial cancer improves pathologic downstaging and long-term outcomes: results from a retrospective study at the MD Anderson Cancer Center.",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3815632/",
+      "location": "Full text Table 3: observed chemotherapy cycles; Discussion: optimal number unknown",
+      "access": "PMC BioC full-text",
+      "pmid": "22564397",
+      "doi": "10.1016/j.eururo.2012.04.020",
+      "retrieved_at": "2026-10-21"
+    },
+    {
+      "id": "duration-20261021-12",
+      "citation_number": 12,
+      "title": "Phase II clinical trial of neoadjuvant alternating doublet chemotherapy with ifosfamide/doxorubicin and etoposide/cisplatin in small-cell urothelial cancer.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/19414678/",
+      "location": "Abstract Methods: resectable four cycles; unresectable two cycles beyond maximal response",
+      "access": "abstract-only",
+      "pmid": "19414678",
+      "doi": "10.1200/JCO.2008.19.0256",
+      "retrieved_at": "2026-10-21"
+    },
+    {
+      "id": "duration-20261021-13",
+      "citation_number": 13,
+      "title": "Neoadjuvant and Adjuvant Chemotherapy for Variant Histology Bladder Cancers: A Systematic Review and Meta-Analysis.",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9333064/",
+      "location": "Methods; heterogeneous observational cohorts, endpoint definitions",
+      "access": "PMC BioC full-text",
+      "pmid": "35912201",
+      "doi": "10.3389/fonc.2022.907454",
+      "retrieved_at": "2026-10-21"
+    },
+    {
+      "id": "handbook-20261021-mibc",
+      "citation_number": 14,
+      "title": "EAU 2026 MIBC full guideline",
+      "url": "https://d56bochluxqnz.cloudfront.net/documents/full-guideline/EAU-Guidelines-on-Muscle-invasive-and-Metastatic-Bladder-Cancer-2026_2026-03-30-080305_dfon.pdf",
+      "access": "full-text",
+      "retrieved_at": "2026-10-21",
+      "location": "§§4.2,4.9,5.1–5.6,6.2,6.5,6.8,9; printed pp11–20,22–29,42–44,49–57; staging: §§4.3–4.4/Table4.1, printed pp11–12",
+      "local_cache": "/Users/Alex/Documents/ChatGPT/Clinical/work/urothelial-handbook-20261021/mibc-guideline.txt"
+    },
+    {
+      "id": "handbook-20261021-smallcell",
+      "citation_number": 15,
+      "title": "CAGMO small-cell bladder consensus guideline,2013",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3650822/",
+      "access": "full-text",
+      "retrieved_at": "2026-10-21",
+      "location": "Staging investigations and treatment of limited SCCB recommendations; EP four cycles, reassessment after two cycles, carboplatin alternative",
+      "local_cache": "/Users/Alex/Documents/ChatGPT/Clinical/work/urothelial-handbook-20261021/smallcell.txt"
+    },
+    {
+      "id": "handbook-20261021-gc",
+      "citation_number": 16,
+      "title": "eviQ4036 perioperative gemcitabine/cisplatin protocol",
+      "url": "https://www.eviq.org.au/medical-oncology/urogenital/bladder-and-urothelial/4036-bladder-urothelial-neoadjuvant-adjuvant-cispl",
+      "access": "full-text",
+      "retrieved_at": "2026-10-21",
+      "location": "Treatment schedule, clinical information, dose modifications and POUT evidence; operational protocol, not US regulatory source",
+      "local_cache": "/Users/Alex/Documents/ChatGPT/Clinical/work/urothelial-handbook-20261021/eviq-gc.txt"
+    },
+    {
+      "id": "handbook-20261021-ep",
+      "citation_number": 17,
+      "title": "eviQ1220 cisplatin/etoposide protocol",
+      "url": "https://www.eviq.org.au/medical-oncology/upper-gastrointestinal/neuroendocrine/1220-neuroendocrine-advanced-cisplatin-and-etoposi",
+      "access": "full-text",
+      "retrieved_at": "2026-10-21",
+      "location": "Clinical information, blood tests and dose modification; supportive care extrapolation, not bladder efficacy evidence",
+      "local_cache": "/Users/Alex/Documents/ChatGPT/Clinical/work/urothelial-handbook-20261021/eviq-ep.txt"
+    },
+    {
+      "id": "handbook-20261021-durva",
+      "citation_number": 18,
+      "title": "IMFINZI US prescribing information, May2026 bladder indications",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=8baba4ea-2855-42fa-9bd9-5a7548d4cec3&type=display",
+      "access": "full-text",
+      "retrieved_at": "2026-10-21",
+      "location": "§§1,2,5.1,14 POTOMAC/NIAGARA: regimen, selection, response assessments",
+      "local_cache": "/Users/Alex/Documents/ChatGPT/Clinical/work/urothelial-handbook-20261021/imfinzi.txt"
+    },
+    {
+      "id": "handbook-20261021-nivo",
+      "citation_number": 19,
+      "title": "OPDIVO US prescribing information, current retrieved label",
+      "url": "https://packageinserts.bms.com/pi/pi_opdivo.pdf",
+      "access": "full-text",
+      "retrieved_at": "2026-10-21",
+      "location": "OPDIVO current US label §14.10 CheckMate274 eligible residual ypT2–ypT4a/ypN+ after neoadjuvant cisplatin and high-risk group without NAC; §§1.10,2.2–2.3 dosing/safety.",
+      "local_cache": "/Users/Alex/Documents/ChatGPT/Clinical/work/urothelial-handbook-20261021/opdivo.txt"
+    },
+    {
+      "id": "handbook-20261021-pembro",
+      "citation_number": 20,
+      "title": "KEYTRUDA US prescribing information, July2026",
+      "url": "https://www.merck.com/product/usa/pi_circulars/k/keytruda/keytruda_pi.pdf",
+      "access": "full-text",
+      "retrieved_at": "2026-10-21",
+      "location": "§§1.7,2.2–2.3,5.1,14.7; UC/NMIBC and perioperative MIBC dosing, immune-toxicity table; §2.3 Table3 pneumonitis recurrence and permanent discontinuation.",
+      "local_cache": "/Users/Alex/Documents/ChatGPT/Clinical/work/urothelial-handbook-20261021/keytruda.txt"
+    },
+    {
+      "id": "handbook-20261021-signatera",
+      "citation_number": 21,
+      "title": "Signatera CDx FDA technical document, P260004",
+      "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf26/P260004D.pdf",
+      "access": "full-text",
+      "retrieved_at": "2026-10-21",
+      "location": "§§1–5.2, pp1–4: intended use, contraindication, limitations, specimens, serial schedule and result interpretation",
+      "local_cache": "/Users/Alex/Documents/ChatGPT/Clinical/work/urothelial-handbook-20261021/signatera.txt"
+    },
+    {
+      "id": "handbook-20261021-atezo",
+      "citation_number": 22,
+      "title": "TECENTRIQ US prescribing information, current2026 label",
+      "url": "https://www.gene.com/download/pdf/tecentriq_prescribing.pdf",
+      "access": "full-text",
+      "retrieved_at": "2026-10-21",
+      "location": "§§1.6,2.1–2.3,5.1,14.6 IMvigor011; serial MRD selection and one-year adjuvant course",
+      "local_cache": "/Users/Alex/Documents/ChatGPT/Clinical/work/urothelial-handbook-20261021/atezo.txt"
+    },
+    {
+      "id": "handbook-20261021-ev",
+      "citation_number": 23,
+      "title": "PADCEV US prescribing information, July2026",
+      "url": "https://astellas.us/docs/padcev_label.pdf",
+      "access": "full-text",
+      "retrieved_at": "2026-10-21",
+      "location": "§§1,2.1–2.2 Tables1–4,5.1–5.5,7.1,8.6,14; setting-specific schedules and toxicity actions",
+      "local_cache": "/Users/Alex/Documents/ChatGPT/Clinical/work/urothelial-handbook-20261021/padcev.txt"
+    }
+  ],
+  "claims": [
+    {
+      "id": "duration-20261021-0",
+      "text": "This setting combines a pathologic subtype/differentiation diagnosis with a nonmetastatic perioperative stage. Variant histology is not itself a TNM stage; small-cell/neuroendocrine disease requires its own evidence interpretation rather than applying all urothelial regimens interchangeably.[^1][^2][^10]",
+      "citation_numbers": [
+        1,
+        2,
+        10
+      ],
+      "source_ids": [
+        "duration-20261021-10"
+      ],
+      "location": "Disease-state definition",
+      "verified_at": "2026-10-21",
+      "scope": "New definition/duration wording only; unchanged quantitative claims retain original provenance"
+    },
+    {
+      "id": "duration-20261021-1",
+      "text": "| [MD Anderson small-cell cohort](https://pmc.ncbi.nlm.nih.gov/articles/PMC3815632/) | Resectable small-cell component, ≤cT4aN0M0[^1] | NAC → cystectomy; observed median 4 cycles (range 1–5), heterogeneous regimens. No single prospectively assigned duration.[^11] | Initial surgery[^1] | Retrospective survival/pathologic comparison[^1] | Downstaging to ≤pT1N0: 62% vs 9%; median OS 159.5 vs 18.3 months[^1]. DOR not applicable to retrospective downstaging/OS comparison.[^11] | Retrospective, subtype-specific, and not a randomized comparison[^1]. |",
+      "citation_numbers": [
+        1,
+        11
+      ],
+      "source_ids": [
+        "duration-20261021-11"
+      ],
+      "location": "Landmark evidence: intervention/comparator and outcomes cells",
+      "verified_at": "2026-10-21",
+      "scope": "New definition/duration wording only; unchanged quantitative claims retain original provenance"
+    },
+    {
+      "id": "duration-20261021-2",
+      "text": "| [Small-cell phase 2](https://pmc.ncbi.nlm.nih.gov/articles/PMC4879720/) | Thirty pathology-confirmed small-cell urothelial cancers; resectable subgroup ≤cT4aN0M0[^2] | Alternating ifosfamide/doxorubicin and etoposide/cisplatin, 4 total neoadjuvant cycles → cystectomy in resectable cohort; calendar duration not verified from abstract.[^12] | No concurrent comparator[^2] | Pathologic downstaging[^2] | In resectable patients, 14/18 downstaged to ≤pT1N0M0; cT2N0M0 5-year OS 80%[^2]. DOR not applicable to resectable cohort pCR/downstaging endpoint.[^12] | Single-arm, small study; not proof against GC or ddMVAC[^2]. |",
+      "citation_numbers": [
+        2,
+        12
+      ],
+      "source_ids": [
+        "duration-20261021-12"
+      ],
+      "location": "Landmark evidence: intervention/comparator and outcomes cells",
+      "verified_at": "2026-10-21",
+      "scope": "New definition/duration wording only; unchanged quantitative claims retain original provenance"
+    },
+    {
+      "id": "duration-20261021-3",
+      "text": "| [Variant-histology meta-analysis](https://pmc.ncbi.nlm.nih.gov/articles/PMC9333064/) | Eighteen observational neoadjuvant-chemotherapy reports[^3] | Neoadjuvant chemotherapy with heterogeneous study regimens/durations; no common total course can be assigned to this meta-analysis.[^13] | No neoadjuvant chemotherapy[^3] | Cancer-specific and overall survival[^3] | Pooled OS HR 0.74; subgroup associations varied by subtype[^3]. No pooled DOR supplied for these perioperative survival comparisons.[^13] | Intermediate-to-high risk of bias; not a patient-level or uniform-variant estimate[^3]. |",
+      "citation_numbers": [
+        3,
+        13
+      ],
+      "source_ids": [
+        "duration-20261021-13"
+      ],
+      "location": "Landmark evidence: intervention/comparator and outcomes cells",
+      "verified_at": "2026-10-21",
+      "scope": "New definition/duration wording only; unchanged quantitative claims retain original provenance"
+    },
+    {
+      "id": "handbook-20261021-staging-0",
+      "text": "Use the 2025 UICC TNM, 9th edition, as presented in EAU 2026; distinguish clinical cTNM from postoperative pTNM and post-neoadjuvant ypTNM.[^14]",
+      "source_ids": [
+        "handbook-20261021-mibc"
+      ],
+      "location": "staging: §§4.2,4.9,5.1–5.6,6.2,6.5,6.8,9; printed pp11–20,22–29,42–44,49–57",
+      "verification": "verified-source-text",
+      "limitations": [
+        "Independent disease-specialist/editorial review pending; not an approval attestation."
+      ]
+    },
+    {
+      "id": "handbook-20261021-staging-2",
+      "text": "Anatomic group | Definition / decision boundary[^14]",
+      "source_ids": [
+        "handbook-20261021-mibc"
+      ],
+      "location": "staging: §§4.2,4.9,5.1–5.6,6.2,6.5,6.8,9; printed pp11–20,22–29,42–44,49–57",
+      "verification": "verified-source-text",
+      "limitations": [
+        "Independent disease-specialist/editorial review pending; not an approval attestation."
+      ]
+    },
+    {
+      "id": "handbook-20261021-staging-4",
+      "text": "T2 | Muscularis-propria invasion; T2a inner half, T2b outer half.[^14]",
+      "source_ids": [
+        "handbook-20261021-mibc"
+      ],
+      "location": "staging: §§4.2,4.9,5.1–5.6,6.2,6.5,6.8,9; printed pp11–20,22–29,42–44,49–57",
+      "verification": "verified-source-text",
+      "limitations": [
+        "Independent disease-specialist/editorial review pending; not an approval attestation."
+      ]
+    },
+    {
+      "id": "handbook-20261021-staging-5",
+      "text": "T3 | Perivesical tissue invasion; T3a microscopic, T3b macroscopic.[^14]",
+      "source_ids": [
+        "handbook-20261021-mibc"
+      ],
+      "location": "staging: §§4.2,4.9,5.1–5.6,6.2,6.5,6.8,9; printed pp11–20,22–29,42–44,49–57",
+      "verification": "verified-source-text",
+      "limitations": [
+        "Independent disease-specialist/editorial review pending; not an approval attestation."
+      ]
+    },
+    {
+      "id": "handbook-20261021-staging-6",
+      "text": "T4 | T4a adjacent prostate stroma/seminal vesicles/uterus/vagina; T4b pelvic or abdominal wall.[^14]",
+      "source_ids": [
+        "handbook-20261021-mibc"
+      ],
+      "location": "staging: §§4.2,4.9,5.1–5.6,6.2,6.5,6.8,9; printed pp11–20,22–29,42–44,49–57",
+      "verification": "verified-source-text",
+      "limitations": [
+        "Independent disease-specialist/editorial review pending; not an approval attestation."
+      ]
+    },
+    {
+      "id": "handbook-20261021-staging-7",
+      "text": "Regional nodes / metastases | N1 single true-pelvic node; N2 multiple true-pelvic nodes; N3 common iliac nodes. M1a nonregional nodes; M1b other distant sites.[^14]",
+      "source_ids": [
+        "handbook-20261021-mibc"
+      ],
+      "location": "staging: §§4.2,4.9,5.1–5.6,6.2,6.5,6.8,9; printed pp11–20,22–29,42–44,49–57",
+      "verification": "verified-source-text",
+      "limitations": [
+        "Independent disease-specialist/editorial review pending; not an approval attestation."
+      ]
+    },
+    {
+      "id": "handbook-20261021-staging-9",
+      "text": "Resectability, renal function and ECOG status determine treatment eligibility; they are not TNM categories.[^14]",
+      "source_ids": [
+        "handbook-20261021-mibc"
+      ],
+      "location": "staging: §§4.2,4.9,5.1–5.6,6.2,6.5,6.8,9; printed pp11–20,22–29,42–44,49–57",
+      "verification": "verified-source-text",
+      "limitations": [
+        "Independent disease-specialist/editorial review pending; not an approval attestation."
+      ]
+    },
+    {
+      "id": "handbook-20261021-staging-11",
+      "text": "For small-cell bladder carcinoma, also document limited disease (potentially encompassable in a curative local-treatment field) versus extensive disease; TNM is still recorded. This is a subtype-specific framework, not the conventional-UC trial population.[^15]",
+      "source_ids": [
+        "handbook-20261021-smallcell"
+      ],
+      "location": "staging: Staging investigations and treatment of limited SCCB recommendations; EP four cycles, reassessment after two cycles, carboplatin alternative",
+      "verification": "verified-source-text",
+      "limitations": [
+        "Independent disease-specialist/editorial review pending; not an approval attestation."
+      ]
+    },
+    {
+      "id": "handbook-20261021-workup-2",
+      "text": "Pathology / local assessment | Review TURBT with detrusor muscle, grade, CIS, lymphovascular invasion and subtype; expert GU review for variant histology. | Establish muscle invasion and whether conventional-UC evidence applies.[^14]",
+      "source_ids": [
+        "handbook-20261021-mibc"
+      ],
+      "location": "workup: §§4.2,4.9,5.1–5.6,6.2,6.5,6.8,9; printed pp11–20,22–29,42–44,49–57",
+      "verification": "verified-source-text",
+      "limitations": [
+        "Independent disease-specialist/editorial review pending; not an approval attestation."
+      ]
+    },
+    {
+      "id": "handbook-20261021-workup-3",
+      "text": "Anatomic staging | CT chest/abdomen/pelvis including urographic evaluation; MRI when needed for local extent or contrast limitations. | Separate local/regional M0 disease from distant spread; document sites before therapy.[^14]",
+      "source_ids": [
+        "handbook-20261021-mibc"
+      ],
+      "location": "workup: §§4.2,4.9,5.1–5.6,6.2,6.5,6.8,9; printed pp11–20,22–29,42–44,49–57",
+      "verification": "verified-source-text",
+      "limitations": [
+        "Independent disease-specialist/editorial review pending; not an approval attestation."
+      ]
+    },
+    {
+      "id": "handbook-20261021-workup-4",
+      "text": "Conditional imaging | Bone imaging for suspicious symptoms/findings; brain imaging for neurologic symptoms. | Routine bone/brain screening is not required for otherwise asymptomatic conventional MIBC; small-cell disease has a separate staging approach.[^14]",
+      "source_ids": [
+        "handbook-20261021-mibc"
+      ],
+      "location": "workup: §§4.2,4.9,5.1–5.6,6.2,6.5,6.8,9; printed pp11–20,22–29,42–44,49–57",
+      "verification": "verified-source-text",
+      "limitations": [
+        "Independent disease-specialist/editorial review pending; not an approval attestation."
+      ]
+    },
+    {
+      "id": "handbook-20261021-workup-5",
+      "text": "Treatment fitness | ECOG, frailty/comorbidity, renal function, hearing, neuropathy, cardiac status; CBC, chemistry/electrolytes and hepatic tests before systemic therapy. | Select cisplatin, ADC/ICI or local therapy; address obstruction and reassess renal function when relevant.[^14][^16]",
+      "source_ids": [
+        "handbook-20261021-mibc",
+        "handbook-20261021-gc"
+      ],
+      "location": "workup: §§4.2,4.9,5.1–5.6,6.2,6.5,6.8,9; printed pp11–20,22–29,42–44,49–57; Treatment schedule, clinical information, dose modifications and POUT evidence; operational protocol, not US regulatory source",
+      "verification": "verified-source-text",
+      "limitations": [
+        "Independent disease-specialist/editorial review pending; not an approval attestation."
+      ]
+    },
+    {
+      "id": "handbook-20261021-workup-7",
+      "text": "Small-cell/neuroendocrine branch: contrast CT chest/abdomen/pelvis and baseline brain MRI (contrast CT if MRI unavailable/contraindicated); bone scan for bone symptoms. Reassess after 2 chemotherapy cycles and before local consolidation. This additional brain staging follows small-cell-specific consensus, not routine conventional-MIBC screening.[^15]",
+      "source_ids": [
+        "handbook-20261021-smallcell"
+      ],
+      "location": "workup: Staging investigations and treatment of limited SCCB recommendations; EP four cycles, reassessment after two cycles, carboplatin alternative",
+      "verification": "verified-source-text",
+      "limitations": [
+        "Independent disease-specialist/editorial review pending; not an approval attestation."
+      ]
+    },
+    {
+      "id": "handbook-20261021-commercial-tests-2",
+      "text": "Signatera CDx, tumor-informed plasma MRD | FFPE tumor plus matched blood to construct the assay; serial plasma beginning ≥6 weeks after cystectomy, every 6 weeks for 9 months and final test at 1 year. | FDA-authorized selector for adjuvant atezolizumab after cystectomy when ctDNA MRD-positive; a positive result prompts imaging confirmation of no radiographic recurrence.[^21][^22] | Negative does not exclude MRD; continue serial testing. Not a germline assay, standalone diagnosis, or validated reason to omit cystectomy/chemoradiation. Contraindicated after allogeneic marrow transplant.[^21]",
+      "source_ids": [
+        "handbook-20261021-signatera",
+        "handbook-20261021-atezo"
+      ],
+      "location": "commercial-tests: §§1–5.2, pp1–4: intended use, contraindication, limitations, specimens, serial schedule and result interpretation; §§1.6,2.1–2.3,5.1,14.6 IMvigor011; serial MRD selection and one-year adjuvant course",
+      "verification": "verified-source-text",
+      "limitations": [
+        "Independent disease-specialist/editorial review pending; not an approval attestation."
+      ]
+    },
+    {
+      "id": "handbook-20261021-commercial-tests-3",
+      "text": "Commercial molecular subtyping / DDR panels | Tumor tissue; generally research or trial enrollment in localized disease. | Basal/luminal subtype and DNA-repair alterations have response associations; routine omission of definitive local therapy or selection of one perioperative regimen is not established.[^14] | Association with response is not proof of benefit from assay-directed treatment; do not substitute a branded classifier for stage/fitness-based planning.[^14]",
+      "source_ids": [
+        "handbook-20261021-mibc"
+      ],
+      "location": "commercial-tests: §§4.2,4.9,5.1–5.6,6.2,6.5,6.8,9; printed pp11–20,22–29,42–44,49–57",
+      "verification": "verified-source-text",
+      "limitations": [
+        "Independent disease-specialist/editorial review pending; not an approval attestation."
+      ]
+    },
+    {
+      "id": "handbook-20261021-commercial-tests-4",
+      "text": "PD-L1 IHC | Use only when the exact drug/jurisdiction requires it. | US nivolumab adjuvant and EV/pembrolizumab perioperative indications do not require PD-L1 positivity.[^19][^23] | European PD-L1 restrictions differ; no universal predictive cutoff across assays/settings.[^14]",
+      "source_ids": [
+        "handbook-20261021-mibc",
+        "handbook-20261021-nivo",
+        "handbook-20261021-ev"
+      ],
+      "location": "commercial-tests: §§4.2,4.9,5.1–5.6,6.2,6.5,6.8,9; printed pp11–20,22–29,42–44,49–57; §§1.10,2.1–2.3,5.1,14 urothelial studies; adjuvant and cisplatin/gemcitabine schedules; §§1,2.1–2.2 Tables1–4,5.1–5.5,7.1,8.6,14; setting-specific schedules and toxicity actions",
+      "verification": "verified-source-text",
+      "limitations": [
+        "Independent disease-specialist/editorial review pending; not an approval attestation."
+      ]
+    },
+    {
+      "id": "handbook-20261021-regimens-4",
+      "text": "Platinum–etoposide | Resectable small-cell/neuroendocrine bladder carcinoma; consensus/phase 2-retrospective evidence | Cisplatin 60–80 mg/m² IV day 1 + etoposide 100–120 mg/m² IV days 1–3 q21d; cisplatin-contraindicated: carboplatin AUC 5–6 day 1 + etoposide 100 mg/m² days 1–3; Four neoadjuvant cycles then definitive local consolidation; restage after 2 cycles and before surgery | This is small-cell consensus dosing, not proof of superiority to all UC regimens; hydration/antiemetics, renal/hepatic dose review and cytopenia monitoring[^15][^17]",
+      "source_ids": [
+        "handbook-20261021-smallcell",
+        "handbook-20261021-ep"
+      ],
+      "location": "regimens: Staging investigations and treatment of limited SCCB recommendations; EP four cycles, reassessment after two cycles, carboplatin alternative; Clinical information, blood tests and dose modification; supportive care extrapolation, not bladder efficacy evidence",
+      "verification": "verified-source-text",
+      "limitations": [
+        "Independent disease-specialist/editorial review pending; not an approval attestation."
+      ]
+    },
+    {
+      "id": "handbook-20261021-regimens-6",
+      "text": "For urothelial carcinoma with other subtypes/differentiation, use expert pathology to decide applicability of the conventional-MIBC regimen table. NIAGARA excluded any small-cell histology and pure non-UC; the inclusion of some variant UC does not establish efficacy separately for every subtype. See [MIBC approved regimens](../../bladder/neoadjuvant-mibc/evidence.md#approved-drugs-and-regimens).[^18][^14]",
+      "source_ids": [
+        "handbook-20261021-mibc",
+        "handbook-20261021-durva"
+      ],
+      "location": "regimens: §§4.2,4.9,5.1–5.6,6.2,6.5,6.8,9; printed pp11–20,22–29,42–44,49–57; §§1,2,5.1,14 POTOMAC/NIAGARA: regimen, selection, response assessments",
+      "verification": "verified-source-text",
+      "limitations": [
+        "Independent disease-specialist/editorial review pending; not an approval attestation."
+      ]
+    },
+    {
+      "id": "handbook-20261021-monitoring-2",
+      "text": "Platinum–etoposide | Baseline and each-cycle CBC, renal/electrolytes, liver tests; hearing/neuropathy review and antiemetic/hydration plan. Etoposide requires renal/hepatic adjustment review. | Hold significant cytopenia or febrile illness and reassess dose/G-CSF need. Report fever, bleeding, uncontrolled vomiting, reduced urine, hearing loss or progressive neuropathy promptly; discuss fertility before therapy. Avoid importing a six-cycle palliative NEC duration into the four-cycle cystectomy pathway.[^17][^15]",
+      "source_ids": [
+        "handbook-20261021-smallcell",
+        "handbook-20261021-ep"
+      ],
+      "location": "monitoring: Staging investigations and treatment of limited SCCB recommendations; EP four cycles, reassessment after two cycles, carboplatin alternative; Clinical information, blood tests and dose modification; supportive care extrapolation, not bladder efficacy evidence",
+      "verification": "verified-source-text",
+      "limitations": [
+        "Independent disease-specialist/editorial review pending; not an approval attestation."
+      ]
+    },
+    {
+      "id": "handbook-20261021-monitoring-3",
+      "text": "PD-1/PD-L1 component | Liver enzymes, creatinine and thyroid function at baseline and periodically; review bowel, respiratory, endocrine, skin and neurologic symptoms at each treatment encounter. | No dose reduction. Hold grade 2 pneumonitis; permanently stop grade 3–4 or recurrent grade 2 pneumonitis. Other organ events use the agent-specific table; endocrine replacement can be lasting. New dyspnea, persistent diarrhea, jaundice, severe weakness, chest pain or confusion requires urgent evaluation, including after treatment ends.[^19][^18][^20]",
+      "source_ids": [
+        "handbook-20261021-durva",
+        "handbook-20261021-nivo",
+        "handbook-20261021-pembro"
+      ],
+      "location": "monitoring: §§1,2,5.1,14 POTOMAC/NIAGARA: regimen, selection, response assessments; §§1.10,2.1–2.3,5.1,14 urothelial studies; adjuvant and cisplatin/gemcitabine schedules; §§1.7,2.2–2.3,5.1,14.7; UC/NMIBC and perioperative MIBC dosing, immune-toxicity table",
+      "verification": "verified-source-text",
+      "limitations": [
+        "Independent disease-specialist/editorial review pending; not an approval attestation."
+      ]
+    },
+    {
+      "id": "reviewer-fix-2-0-0",
+      "text": "| Signatera CDx, tumor-informed plasma MRD | FFPE tumor plus matched blood to construct the assay; serial plasma beginning ≥6 weeks after cystectomy, every 6 weeks for 9 months and final test at 1 year. | In trial-defined urothelial MIBC, FDA-authorized selector for adjuvant atezolizumab after cystectomy when ctDNA MRD-positive; utility is not established specifically for small-cell/pure non-urothelial histologies; a positive result prompts imaging confirmation of no radiographic recurrence.[^21][^22] | Negative does not exclude MRD; continue serial testing. Not a germline assay, standalone diagnosis, or validated reason to omit cystectomy/chemoradiation. Contraindicated after allogeneic marrow transplant.[^21] |",
+      "source_ids": [
+        "handbook-20261021-signatera",
+        "handbook-20261021-atezo",
+        "handbook-20261021-signatera"
+      ],
+      "location": "§§1–5.2, pp1–4: intended use, contraindication, limitations, specimens, serial schedule and result interpretation; §§1.6,2.1–2.3,5.1,14.6 IMvigor011; serial MRD selection and one-year adjuvant course; §§1–5.2, pp1–4: intended use, contraindication, limitations, specimens, serial schedule and result interpretation",
+      "chapter_location": "evidence.md",
+      "verification": "reviewed-source-supported",
+      "limitations": [
+        "Independent review revision; source-specific access boundaries retained."
+      ]
+    },
+    {
+      "id": "reviewer-fix-2-0-1",
+      "text": "- Consider adjuvant cisplatin combination when no neoadjuvant chemotherapy was given. Nivolumab may be considered for eligible residual high-risk UC after neoadjuvant cisplatin (ypT2–ypT4a or ypN+), or high-risk UC without neoadjuvant chemotherapy when adjuvant cisplatin is declined/ineligible; retain histology and prior-ICI applicability limits.[^19]",
+      "source_ids": [
+        "handbook-20261021-nivo"
+      ],
+      "location": "OPDIVO current US label §14.10 CheckMate274 eligible residual ypT2–ypT4a/ypN+ after neoadjuvant cisplatin and high-risk group without NAC; §§1.10,2.2–2.3 dosing/safety.",
+      "chapter_location": "evidence.md",
+      "verification": "reviewed-source-supported",
+      "limitations": [
+        "Independent review revision; source-specific access boundaries retained."
+      ]
+    },
+    {
+      "id": "reviewer-fix-2-1-0",
+      "text": "- Counseling: Reviewed surveillance and de-escalation: complete planned neoadjuvant cycles when feasible then local consolidation; post-cystectomy chest/abdomen/pelvis CT every 6 months through 36 months then annually through ~60 months (EAU MIBC framework; subtype may warrant longer clinical counseling without a separate numeric grid); adjuvant cisplatin combinations are considered without prior NAC; nivolumab can apply to eligible residual high-risk UC after NAC or to high-risk UC without NAC when adjuvant cisplatin is declined/ineligible. Histology and prior ICI exposure affect applicability.[^19]",
+      "source_ids": [
+        "handbook-20261021-nivo"
+      ],
+      "location": "OPDIVO current US label §14.10 CheckMate274 eligible residual ypT2–ypT4a/ypN+ after neoadjuvant cisplatin and high-risk group without NAC; §§1.10,2.2–2.3 dosing/safety.",
+      "chapter_location": "dotphrase.md",
+      "verification": "reviewed-source-supported",
+      "limitations": [
+        "Independent review revision; source-specific access boundaries retained."
+      ]
+    },
+    {
+      "id": "reviewer-fix-3-0-0",
+      "text": "| PD-1/PD-L1 component | Liver enzymes, creatinine and thyroid function at baseline and periodically; review bowel, respiratory, endocrine, skin and neurologic symptoms at each treatment encounter. | No dose reduction. Hold grade 2 pneumonitis; permanently stop grade 3–4. Pembrolizumab also requires permanent discontinuation for recurrent grade 2 pneumonitis.[^20] For other agents, use their own recurrence/restart table. Other organ events use the agent-specific table; endocrine replacement can be lasting. New dyspnea, persistent diarrhea, jaundice, severe weakness, chest pain or confusion requires urgent evaluation, including after treatment ends.[^19][^18][^20] |",
+      "source_ids": [
+        "handbook-20261021-pembro",
+        "handbook-20261021-nivo",
+        "handbook-20261021-durva",
+        "handbook-20261021-pembro"
+      ],
+      "location": "§§1.7,2.2–2.3,5.1,14.7; UC/NMIBC and perioperative MIBC dosing, immune-toxicity table; §2.3 Table3 pneumonitis recurrence and permanent discontinuation.; OPDIVO current US label §14.10 CheckMate274 eligible residual ypT2–ypT4a/ypN+ after neoadjuvant cisplatin and high-risk group without NAC; §§1.10,2.2–2.3 dosing/safety.; §§1,2,5.1,14 POTOMAC/NIAGARA: regimen, selection, response assessments; §§1.7,2.2–2.3,5.1,14.7; UC/NMIBC and perioperative MIBC dosing, immune-toxicity table; §2.3 Table3 pneumonitis recurrence and permanent discontinuation.",
+      "chapter_location": "evidence.md",
+      "verification": "reviewed-source-supported",
+      "limitations": [
+        "Independent review revision; source-specific access boundaries retained."
+      ]
+    },
+    {
+      "id": "reviewer-fix-4-0-0",
+      "text": "- Counseling: For small-cell/neuroendocrine disease, reviewed preoperative platinum-based systemic therapy → local consolidation. For other variants, reviewed pathology-directed cystectomy planning; postoperative options depend on histology, residual stage, prior cisplatin and prior ICI; eligible residual high-risk UC after NAC can receive nivolumab[^19] when appropriate. ***",
+      "source_ids": [
+        "handbook-20261021-nivo"
+      ],
+      "location": "OPDIVO current US label §14.10 CheckMate274 eligible residual ypT2–ypT4a/ypN+ after neoadjuvant cisplatin and high-risk group without NAC; §§1.10,2.2–2.3 dosing/safety.",
+      "chapter_location": "dotphrase.md",
+      "verification": "reviewed-source-supported",
+      "limitations": [
+        "Independent review revision; source-specific access boundaries retained."
+      ]
+    }
+  ],
+  "readouts": [],
+  "review_updates": [
+    {
+      "date": "2026-10-21",
+      "scope": "Disease-state definition and all landmark intervention duration/DOR fields",
+      "source_ids": [
+        "duration-20261021-10",
+        "duration-20261021-11",
+        "duration-20261021-12",
+        "duration-20261021-13"
+      ],
+      "limitations": [
+        "Planned course, observed exposure, and response duration are separate quantities. DOR omissions reflect the specified retrieved text only; they are not a claim that the study never reported DOR."
+      ]
+    },
+    {
+      "date": "2026-10-21",
+      "scope": "Review scope: 2026-10-21 diagnosis/staging/workup, commercial tests, practical prescribing and monitoring additions; unchanged legacy efficacy claims retain their prior audit scope.",
+      "author": "/root/urothelial_author",
+      "sources_read": [
+        "EAU 2026 MIBC full guideline",
+        "CAGMO small-cell bladder consensus guideline,2013",
+        "eviQ4036 perioperative gemcitabine/cisplatin protocol",
+        "eviQ1220 cisplatin/etoposide protocol",
+        "IMFINZI US prescribing information, May2026 bladder indications",
+        "OPDIVO US prescribing information, current retrieved label",
+        "KEYTRUDA US prescribing information, July2026",
+        "Signatera CDx FDA technical document, P260004",
+        "TECENTRIQ US prescribing information, current2026 label",
+        "PADCEV US prescribing information, July2026"
+      ]
+    }
+  ],
+  "searched_at": "2026-10-21",
+  "review_scope": "; 2026-10-21 scoped update: disease-state definition and all landmark planned treatment/response durations; other claims retain prior review scope; 2026-10-21 handbook clinical-front-matter and operational prescribing expansion; independent review pending",
+  "queries": [
+    {
+      "query": "Named landmark-trial PubMed/PMC primary reports and updates; treatment duration / stopping criteria / duration of response; NCI bladder TNM or EAU UTUC staging",
+      "source": "Web search, PubMed E-utilities XML, PMC HTML/XML/BioC, official labels and ClinicalTrials.gov where cited",
+      "date": "2026-10-21",
+      "status": "Retrieved and read sources listed in duration-20261021 records; access limitations and exact source locations retained per source. Restricted full-text failures are not treated as evidence that an endpoint was never reported."
+    }
+  ],
+  "regimens": [
+    {
+      "id": "handbook-20261021-platinum-etoposide",
+      "name": "Platinum–etoposide",
+      "setting": "Resectable small-cell/neuroendocrine bladder carcinoma; consensus/phase 2-retrospective evidence",
+      "dose": "Cisplatin 60–80 mg/m² IV day 1 + etoposide 100–120 mg/m² IV days 1–3 q21d; cisplatin-contraindicated: carboplatin AUC 5–6 day 1 + etoposide 100 mg/m² days 1–3",
+      "schedule": "Cisplatin 60–80 mg/m² IV day 1 + etoposide 100–120 mg/m² IV days 1–3 q21d; cisplatin-contraindicated: carboplatin AUC 5–6 day 1 + etoposide 100 mg/m² days 1–3",
+      "duration": "Four neoadjuvant cycles then definitive local consolidation; restage after 2 cycles and before surgery",
+      "administration": "This is small-cell consensus dosing, not proof of superiority to all UC regimens; hydration/antiemetics, renal/hepatic dose review and cytopenia monitoring",
+      "regulatory_status": "US FDA indication or separately labeled guideline use; see chapter",
+      "source_ids": [
+        "handbook-20261021-smallcell",
+        "handbook-20261021-ep"
+      ],
+      "location": "Staging investigations and treatment of limited SCCB recommendations; EP four cycles, reassessment after two cycles, carboplatin alternative; Clinical information, blood tests and dose modification; supportive care extrapolation, not bladder efficacy evidence",
+      "limitations": []
+    }
+  ],
+  "access_limitations": [
+    "2026-10-21: EAU public chapter HTML returned application-error content; official full PDF guidelines were read instead. EA8141 main article read; supplementary DOCX endpoint returned HTML, so component-day dosing is explicitly an eviQ protocol example. Manufacturer IMFINZI PDF was inaccessible; full DailyMed label read. ANKTIVA DailyMed displayed older CIS indication; October 2026 FDA expansion notice retained separately."
+  ],
+  "revision_history": [
+    {
+      "date": "2026-10-21",
+      "reason": "Independent specialist review clarified agent-specific pneumonitis recurrence and, where applicable, erdafitinib ocular restart/discontinuation rules.",
+      "changes": [
+        {
+          "file": "evidence.md",
+          "previous_lines": [
+            "| PD-1/PD-L1 component | Liver enzymes, creatinine and thyroid function at baseline and periodically; review bowel, respiratory, endocrine, skin and neurologic symptoms at each treatment encounter. | No dose reduction. Hold grade 2 pneumonitis; permanently stop grade 3–4 or recurrent grade 2 pneumonitis. Other organ events use the agent-specific table; endocrine replacement can be lasting. New dyspnea, persistent diarrhea, jaundice, severe weakness, chest pain or confusion requires urgent evaluation, including after treatment ends.[^19][^18][^20] |"
+          ],
+          "replacement_lines": [
+            "| PD-1/PD-L1 component | Liver enzymes, creatinine and thyroid function at baseline and periodically; review bowel, respiratory, endocrine, skin and neurologic symptoms at each treatment encounter. | No dose reduction. Hold grade 2 pneumonitis; permanently stop grade 3–4. For recurrence/restart use the specific agent’s label table. Other organ events use the agent-specific table; endocrine replacement can be lasting. New dyspnea, persistent diarrhea, jaundice, severe weakness, chest pain or confusion requires urgent evaluation, including after treatment ends.[^19][^18][^20] |"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-10-21",
+      "reason": "Independent specialist review corrected adjuvant nivolumab eligibility after NAC and restricted MRD utility to its studied histology.",
+      "changes": [
+        {
+          "file": "evidence.md",
+          "previous_lines": [
+            "| Signatera CDx, tumor-informed plasma MRD | FFPE tumor plus matched blood to construct the assay; serial plasma beginning ≥6 weeks after cystectomy, every 6 weeks for 9 months and final test at 1 year. | FDA-authorized selector for adjuvant atezolizumab after cystectomy when ctDNA MRD-positive; a positive result prompts imaging confirmation of no radiographic recurrence.[^21][^22] | Negative does not exclude MRD; continue serial testing. Not a germline assay, standalone diagnosis, or validated reason to omit cystectomy/chemoradiation. Contraindicated after allogeneic marrow transplant.[^21] |",
+            "- Adjuvant cisplatin or nivolumab only when perioperative therapy was not given and the patient meets conventional-MIUC criteria—explicit evidence boundary[^5][^6]."
+          ],
+          "replacement_lines": [
+            "| Signatera CDx, tumor-informed plasma MRD | FFPE tumor plus matched blood to construct the assay; serial plasma beginning ≥6 weeks after cystectomy, every 6 weeks for 9 months and final test at 1 year. | In trial-defined urothelial MIBC, FDA-authorized selector for adjuvant atezolizumab after cystectomy when ctDNA MRD-positive; utility is not established specifically for small-cell/pure non-urothelial histologies; a positive result prompts imaging confirmation of no radiographic recurrence.[^21][^22] | Negative does not exclude MRD; continue serial testing. Not a germline assay, standalone diagnosis, or validated reason to omit cystectomy/chemoradiation. Contraindicated after allogeneic marrow transplant.[^21] |",
+            "- Consider adjuvant cisplatin combination when no neoadjuvant chemotherapy was given. Nivolumab may be considered for eligible residual high-risk UC after neoadjuvant cisplatin (ypT2–ypT4a or ypN+), or high-risk UC without neoadjuvant chemotherapy when adjuvant cisplatin is declined/ineligible; retain histology and prior-ICI applicability limits.[^19]"
+          ]
+        },
+        {
+          "file": "dotphrase.md",
+          "previous_lines": [
+            "- Counseling: Reviewed surveillance and de-escalation: complete planned neoadjuvant cycles when feasible then local consolidation; post-cystectomy chest/abdomen/pelvis CT every 6 months through 36 months then annually through ~60 months (EAU MIBC framework; subtype may warrant longer clinical counseling without a separate numeric grid); adjuvant cisplatin or nivolumab only if no neoadjuvant given and conventional-MIUC criteria apply."
+          ],
+          "replacement_lines": [
+            "- Counseling: Reviewed surveillance and de-escalation: complete planned neoadjuvant cycles when feasible then local consolidation; post-cystectomy chest/abdomen/pelvis CT every 6 months through 36 months then annually through ~60 months (EAU MIBC framework; subtype may warrant longer clinical counseling without a separate numeric grid); adjuvant cisplatin combinations are considered without prior NAC; nivolumab can apply to eligible residual high-risk UC after NAC or to high-risk UC without NAC when adjuvant cisplatin is declined/ineligible. Histology and prior ICI exposure affect applicability.[^19]"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-10-21",
+      "reason": "Retained pembrolizumab’s recurrent-grade-2 pneumonitis rule with its own label citation.",
+      "changes": [
+        {
+          "file": "evidence.md",
+          "previous_lines": [
+            "| PD-1/PD-L1 component | Liver enzymes, creatinine and thyroid function at baseline and periodically; review bowel, respiratory, endocrine, skin and neurologic symptoms at each treatment encounter. | No dose reduction. Hold grade 2 pneumonitis; permanently stop grade 3–4. For recurrence/restart use the specific agent’s label table. Other organ events use the agent-specific table; endocrine replacement can be lasting. New dyspnea, persistent diarrhea, jaundice, severe weakness, chest pain or confusion requires urgent evaluation, including after treatment ends.[^19][^18][^20] |"
+          ],
+          "replacement_lines": [
+            "| PD-1/PD-L1 component | Liver enzymes, creatinine and thyroid function at baseline and periodically; review bowel, respiratory, endocrine, skin and neurologic symptoms at each treatment encounter. | No dose reduction. Hold grade 2 pneumonitis; permanently stop grade 3–4. Pembrolizumab also requires permanent discontinuation for recurrent grade 2 pneumonitis.[^20] For other agents, use their own recurrence/restart table. Other organ events use the agent-specific table; endocrine replacement can be lasting. New dyspnea, persistent diarrhea, jaundice, severe weakness, chest pain or confusion requires urgent evaluation, including after treatment ends.[^19][^18][^20] |"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-10-21",
+      "reason": "Reconciled the second paired-phrase postoperative statement with nivolumab eligibility after neoadjuvant cisplatin.",
+      "changes": [
+        {
+          "file": "dotphrase.md",
+          "previous_lines": [
+            "- Counseling: For small-cell/neuroendocrine disease, reviewed preoperative platinum-based systemic therapy → local consolidation. For other variants, reviewed pathology-directed cystectomy planning; adjuvant cisplatin or nivolumab is considered only after cystectomy without neoadjuvant therapy when appropriate. ***"
+          ],
+          "replacement_lines": [
+            "- Counseling: For small-cell/neuroendocrine disease, reviewed preoperative platinum-based systemic therapy → local consolidation. For other variants, reviewed pathology-directed cystectomy planning; postoperative options depend on histology, residual stage, prior cisplatin and prior ICI; eligible residual high-risk UC after NAC can receive nivolumab[^19] when appropriate. ***"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-10-21",
+      "reason": "Journal-editor review removed an uninformative assay row and repeated research-limit statement.",
+      "changes": [
+        {
+          "file": "evidence.md",
+          "previous_lines": [
+            "| SMARCB1 / INI1 | Not addressed as a perioperative selector in the retained sources for this page[^9] | — | No decision change stated from page sources[^9]. | Rhabdoid/SMARCB1 testing is outside the verified source pack for this setting; do not invent a cutoff[^9]. |",
+            "No named prospective variant-specific result was identified that is likely to change care[^9]. Do not use general-MIBC perioperative trials as variant-specific efficacy evidence without a reported subtype analysis[^9][^3]."
+          ],
+          "replacement_lines": []
+        }
+      ]
+    }
+  ],
+  "historical_claims": [
+    {
+      "id": "reviewer-fix-1-0-0",
+      "text": "| PD-1/PD-L1 component | Liver enzymes, creatinine and thyroid function at baseline and periodically; review bowel, respiratory, endocrine, skin and neurologic symptoms at each treatment encounter. | No dose reduction. Hold grade 2 pneumonitis; permanently stop grade 3–4. For recurrence/restart use the specific agent’s label table. Other organ events use the agent-specific table; endocrine replacement can be lasting. New dyspnea, persistent diarrhea, jaundice, severe weakness, chest pain or confusion requires urgent evaluation, including after treatment ends.[^19][^18][^20] |",
+      "source_ids": [
+        "handbook-20261021-nivo",
+        "handbook-20261021-durva",
+        "handbook-20261021-pembro"
+      ],
+      "location": "§§1.10,2.1–2.3,5.1,14 urothelial studies; adjuvant and cisplatin/gemcitabine schedules; §§1,2,5.1,14 POTOMAC/NIAGARA: regimen, selection, response assessments; §§1.7,2.2–2.3,5.1,14.7; UC/NMIBC and perioperative MIBC dosing, immune-toxicity table",
+      "chapter_location": "evidence.md",
+      "verification": "reviewed-source-supported",
+      "limitations": [
+        "Independent review revision; source-specific access boundaries retained."
+      ],
+      "current_status": "superseded-by-independent-review",
+      "archived_at": "2026-10-21"
+    }
+  ],
+  "limitations": []
+}

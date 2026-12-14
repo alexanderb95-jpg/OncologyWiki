@@ -1,0 +1,1725 @@
+{
+ "schema_version": 1,
+ "setting_id": "lung/nsclc/ret",
+ "searched_at": "2026-12-14",
+ "cutoff": "2026-12-14",
+ "author_agent_id": null,
+ "author_execution_id": "claude-author-ret-20261214",
+ "author_session_id": null,
+ "author_role": "clinical AUTHOR only (Claude subagent; no separate agent id exposed)",
+ "preferences_revision": "2026-12-13.1",
+ "preferences_sha256": "d35e3f021225b9e4c92eb49e3b6bb616de53e3855047b3f8a5d08efe983f2022",
+ "review_scope": "Author draft revised 2026-12-14 after specialist review RET-SPEC-01 to 11. Initial author draft built from re-retrieved current labels (Retevmo SPL v27, Gavreto SPL v9), FDA notices and lists, primary publications (PMC full text where open, otherwise abstracts) and current registries. Approved ALK and ROS1 chapters used for structure only. | 2026-12-14 status-only pass (claude-author-lung-status-pass-20261214): header Status line replaced after independent approval; Changelog line added; no clinical content changed; review dates unchanged. | 2026-12-14 status correction pass (claude-author-lung-status-pass-20261214, second pass): Status line reworded to name separate AI review agents, the latest approval date and the open-finding state; review-status limitations items updated to the approved state, source-access items kept; first-pass Changelog bullet revised in place; no clinical content changed. | 2026-12-14 third pass (claude-author-lung-status-pass-20261214, after round-2 reviews): publication_status set to approved-ai-review with publication_status_note; no clinical content changed.",
+ "sources": [
+  {
+   "id": "s1",
+   "citation_number": 1,
+   "title": "RETEVMO (selpercatinib) US prescribing information, DailyMed setid 7fa848ba-a59c-4144-9f52-64d090f4d828, SPL version 27 published 3 Dec 2026; label effective 16 Nov 2026; sections revised 07/2026",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=7fa848ba-a59c-4144-9f52-64d090f4d828",
+   "location": "Sections 1, 2.1 to 2.8, 5.1 to 5.11, 6.1 (LIBRETTO-001, LIBRETTO-121, LIBRETTO-431 tables), 7, 8, 12.3, 14.1, 17. Full SPL XML read 2026-12-14.",
+   "access": "full label SPL XML retrieved and read",
+   "retrieved_at": "2026-12-14",
+   "label_published_date": "2026-12-03 (SPL v27; effective 2026-11-16; sections revised 07/2026)"
+  },
+  {
+   "id": "s2",
+   "citation_number": 2,
+   "title": "GAVRETO (pralsetinib) US prescribing information, DailyMed setid 16edd46e-28b8-f06d-e063-6394a90ae31b, SPL version 9 published 23 Nov 2026; label effective 19 Nov 2026; boxed warning 11/2026",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=16edd46e-28b8-f06d-e063-6394a90ae31b",
+   "location": "Boxed warning, sections 1, 2.1 to 2.5, 5.1 to 5.8, 6.1 (ARROW and AcceleRET-Lung), 7, 8, 12.3, 14.1, 17. Full SPL XML read 2026-12-14.",
+   "access": "full label SPL XML retrieved and read",
+   "retrieved_at": "2026-12-14",
+   "label_published_date": "2026-11-23 (SPL v9; effective 2026-11-19; boxed warning 11/2026)"
+  },
+  {
+   "id": "s3",
+   "citation_number": 3,
+   "title": "FDA approves pralsetinib for non-small cell lung cancer with RET gene fusions. FDA notice, 9 Aug 2023",
+   "url": "https://www.fda.gov/drugs/drug-approvals-and-databases/fda-approves-pralsetinib-non-small-cell-lung-cancer-ret-gene-fusions",
+   "location": "Regular approval paragraph. Retrieved 2026-12-14.",
+   "access": "public web page read",
+   "retrieved_at": "2026-12-14"
+  },
+  {
+   "id": "s4",
+   "citation_number": 4,
+   "title": "FDA Withdrawn Cancer Accelerated Approvals (content current 5 Oct 2026)",
+   "url": "https://www.fda.gov/drugs/resources-information-approved-drugs/withdrawn-cancer-accelerated-approvals",
+   "location": "Gavreto MTC row; full list checked for RET agents. Retrieved 2026-12-14.",
+   "access": "public web page read",
+   "retrieved_at": "2026-12-14"
+  },
+  {
+   "id": "s5",
+   "citation_number": 5,
+   "title": "FDA List of Cleared or Approved Companion Diagnostic Devices (content current 3 Nov 2026)",
+   "url": "https://www.fda.gov/medical-devices/in-vitro-diagnostics/list-cleared-or-approved-companion-diagnostic-devices-in-vitro-and-imaging-tools",
+   "location": "RET rows. Retrieved 2026-12-14.",
+   "access": "public web page read",
+   "retrieved_at": "2026-12-14"
+  },
+  {
+   "id": "s6",
+   "citation_number": 6,
+   "title": "Rigel Pharmaceuticals acquires U.S. rights to GAVRETO. Rigel press release, 22 Feb 2024",
+   "url": "https://www.rigel.com/news-media/press-releases/detail/379/rigel-pharmaceuticals-acquires-u-s-rights-to-gavreto",
+   "location": "Deal and transition paragraphs. Retrieved 2026-12-14.",
+   "access": "public web page read",
+   "retrieved_at": "2026-12-14"
+  },
+  {
+   "id": "s7",
+   "citation_number": 7,
+   "title": "Zhou C, et al. First-line selpercatinib or chemotherapy and pembrolizumab in RET fusion-positive NSCLC. N Engl J Med 2023;389:1839-1850. DOI 10.1056/NEJMoa2309457; PMC10698285",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10698285/",
+   "location": "Full text: Methods, Results, Tables 1 to 3. Supplement and protocol not retrieved. Retrieved 2026-12-14.",
+   "access": "full text read (PMC, open/author manuscript)",
+   "retrieved_at": "2026-12-14"
+  },
+  {
+   "id": "s8",
+   "citation_number": 8,
+   "title": "Drilon A, et al. Efficacy of selpercatinib in RET fusion-positive non-small-cell lung cancer. N Engl J Med 2020;383:813-824. PMC7506467",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7506467/",
+   "location": "Author manuscript full text: Methods, Results. Retrieved 2026-12-14.",
+   "access": "author manuscript full text read (PMC)",
+   "retrieved_at": "2026-12-14"
+  },
+  {
+   "id": "s9",
+   "citation_number": 9,
+   "title": "Drilon A, et al. Selpercatinib in patients with RET fusion-positive non-small-cell lung cancer: updated safety and efficacy from the registrational LIBRETTO-001 phase I/II trial. J Clin Oncol 2023;41:385-394. PMC9839260",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9839260/",
+   "location": "Open-access full text: Methods, Results, safety. Retrieved 2026-12-14.",
+   "access": "open-access full text read (PMC)",
+   "retrieved_at": "2026-12-14"
+  },
+  {
+   "id": "s10",
+   "citation_number": 10,
+   "title": "Subbiah V, et al. Intracranial efficacy of selpercatinib in RET fusion-positive non-small cell lung cancers on the LIBRETTO-001 trial. Clin Cancer Res 2021;27:4160-4167. PMC8447251",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8447251/",
+   "location": "Abstract and methods. Retrieved 2026-12-14.",
+   "access": "abstract and methods read (PMC)",
+   "retrieved_at": "2026-12-14"
+  },
+  {
+   "id": "s11",
+   "citation_number": 11,
+   "title": "Pérol M, et al. CNS protective effect of selpercatinib in first-line RET fusion-positive advanced NSCLC. J Clin Oncol 2024;42:2500-2505. PMC11268557",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11268557/",
+   "location": "Abstract. Retrieved 2026-12-14.",
+   "access": "abstract only",
+   "retrieved_at": "2026-12-14"
+  },
+  {
+   "id": "s12",
+   "citation_number": 12,
+   "title": "Besse B, et al. Final efficacy and safety data from the phase I/II ARROW study of pralsetinib in advanced RET fusion-positive NSCLC. J Clin Oncol 2026;44:1190-1197. PMC13132094",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13132094/",
+   "location": "Open-access full text: Methods, Results, Table 2, appendix tables A1 to A4. Retrieved 2026-12-14.",
+   "access": "open-access full text read (PMC)",
+   "retrieved_at": "2026-12-14"
+  },
+  {
+   "id": "s13",
+   "citation_number": 13,
+   "title": "AcceleRET-Lung, NCT04222972, ClinicalTrials.gov (last update 5 Mar 2026), posted results",
+   "url": "https://clinicaltrials.gov/study/NCT04222972",
+   "location": "Status, why stopped, eligibility, outcome measures (PFS, ORR, OS). Retrieved 2026-12-14.",
+   "access": "registry record with posted results read (API v2)",
+   "retrieved_at": "2026-12-14"
+  },
+  {
+   "id": "s14",
+   "citation_number": 14,
+   "title": "Wu YL, et al. Selpercatinib in early-stage RET fusion-positive non-small-cell lung cancer. N Engl J Med 2026;395:660-670. PMID 42223087",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42223087/",
+   "location": "Abstract only. Retrieved 2026-12-14.",
+   "access": "abstract only",
+   "retrieved_at": "2026-12-14"
+  },
+  {
+   "id": "s15",
+   "citation_number": 15,
+   "title": "LIBRETTO-432, NCT04819100, ClinicalTrials.gov (last update 4 Mar 2026)",
+   "url": "https://clinicaltrials.gov/study/NCT04819100",
+   "location": "Status, eligibility. Current registry only. Retrieved 2026-12-14.",
+   "access": "registry record read (API v2)",
+   "retrieved_at": "2026-12-14"
+  },
+  {
+   "id": "s16",
+   "citation_number": 16,
+   "title": "Cui C, et al. First-line chemoimmunotherapy and chemotherapy outcomes in patients with RET fusion-positive lung cancer in LIBRETTO-431. J Thorac Oncol 2026;21:104086. PMID 42431264",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42431264/",
+   "location": "Abstract only. Retrieved 2026-12-14.",
+   "access": "abstract only",
+   "retrieved_at": "2026-12-14"
+  },
+  {
+   "id": "s17",
+   "citation_number": 17,
+   "title": "Duke ES, et al. Selpercatinib and the crossover conundrum: potential impact of postprogression therapies on overall survival. J Clin Oncol 2026;44:1457-1464. PMID 41996652",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41996652/",
+   "location": "Abstract only. Retrieved 2026-12-14.",
+   "access": "abstract only",
+   "retrieved_at": "2026-12-14"
+  },
+  {
+   "id": "s18",
+   "citation_number": 18,
+   "title": "Mazieres J, et al. Immune checkpoint inhibitors for patients with advanced lung cancer and oncogenic driver alterations: results from the IMMUNOTARGET registry. Ann Oncol 2019;30:1321-1328. PMC7389252",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7389252/",
+   "location": "Abstract. Retrieved 2026-12-14.",
+   "access": "abstract only",
+   "retrieved_at": "2026-12-14"
+  },
+  {
+   "id": "s19",
+   "citation_number": 19,
+   "title": "Hegde A, et al. Responsiveness to immune checkpoint inhibitors versus other systemic therapies in RET-aberrant malignancies. ESMO Open 2020;5:e000799. PMC7590373",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7590373/",
+   "location": "Abstract. Retrieved 2026-12-14.",
+   "access": "abstract only",
+   "retrieved_at": "2026-12-14"
+  },
+  {
+   "id": "s20",
+   "citation_number": 20,
+   "title": "McCoach CE, et al. Hypersensitivity reactions to selpercatinib treatment with or without prior immune checkpoint inhibitor therapy in patients with NSCLC in LIBRETTO-001. J Thorac Oncol 2022;17:768-778. PMC11083849",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11083849/",
+   "location": "Abstract. Retrieved 2026-12-14.",
+   "access": "abstract only",
+   "retrieved_at": "2026-12-14"
+  },
+  {
+   "id": "s21",
+   "citation_number": 21,
+   "title": "Kalchiem-Dekel O, et al. Brief report: chylothorax and chylous ascites during RET tyrosine kinase inhibitor therapy. J Thorac Oncol 2022;17:1130-1136. PMC9427698",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9427698/",
+   "location": "Abstract and Results (cohort 2). Retrieved 2026-12-14.",
+   "access": "full text partially read (PMC; abstract and Results cohort 2)",
+   "retrieved_at": "2026-12-14"
+  },
+  {
+   "id": "s22",
+   "citation_number": 22,
+   "title": "Lin JJ, et al. Mechanisms of resistance to selective RET tyrosine kinase inhibitors in RET fusion-positive non-small-cell lung cancer. Ann Oncol 2020;31:1725-1733. PMC9538591",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9538591/",
+   "location": "Abstract. Retrieved 2026-12-14.",
+   "access": "abstract only",
+   "retrieved_at": "2026-12-14"
+  },
+  {
+   "id": "s23",
+   "citation_number": 23,
+   "title": "Solomon BJ, et al. RET solvent front mutations mediate acquired resistance to selective RET inhibition in RET-driven malignancies. J Thorac Oncol 2020;15:541-549. PMC7430178",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7430178/",
+   "location": "Abstract. Retrieved 2026-12-14.",
+   "access": "abstract only",
+   "retrieved_at": "2026-12-14"
+  },
+  {
+   "id": "s24",
+   "citation_number": 24,
+   "title": "Rosen EY, et al. The evolution of RET inhibitor resistance in RET-driven lung and thyroid cancers. Nat Commun 2022;13:1450. PMC8933489",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8933489/",
+   "location": "Abstract and Results excerpts. Retrieved 2026-12-14.",
+   "access": "abstract and Results excerpts read (PMC)",
+   "retrieved_at": "2026-12-14"
+  },
+  {
+   "id": "s25",
+   "citation_number": 25,
+   "title": "Rosen EY, et al. Overcoming MET-dependent resistance to selective RET inhibition in patients with RET fusion-positive lung cancer by combining selpercatinib with crizotinib. Clin Cancer Res 2021;27:34-42. PMC8009613",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8009613/",
+   "location": "Abstract. Retrieved 2026-12-14.",
+   "access": "abstract only",
+   "retrieved_at": "2026-12-14"
+  },
+  {
+   "id": "s26",
+   "citation_number": 26,
+   "title": "Liu X, et al. Drug-specific resistance mechanisms to RET inhibitors in RET fusion-positive NSCLC. Clin Cancer Res 2026 (online ahead of print 8 Oct 2026). PMID 42848316",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42848316/",
+   "location": "Abstract only. Retrieved 2026-12-14.",
+   "access": "abstract only",
+   "retrieved_at": "2026-12-14"
+  },
+  {
+   "id": "s27",
+   "citation_number": 27,
+   "title": "Owen D, et al. Actionable structural variant detection via RNA-NGS and DNA-NGS in patients with advanced non-small cell lung cancer. JAMA Netw Open 2024;7:e2442970. PMC11536281",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11536281/",
+   "location": "Open-access full text: Results, Figures 1 to 3. Retrieved 2026-12-14.",
+   "access": "open-access full text read (PMC)",
+   "retrieved_at": "2026-12-14"
+  },
+  {
+   "id": "s28",
+   "citation_number": 28,
+   "title": "Paweletz CP, et al. Round-robin comparison of RET rearrangement detection in ctDNA. Clin Cancer Res 2025;31:2406-2412. PMC12163596",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12163596/",
+   "location": "Abstract. Retrieved 2026-12-14.",
+   "access": "abstract only",
+   "retrieved_at": "2026-12-14"
+  },
+  {
+   "id": "s29",
+   "citation_number": 29,
+   "title": "Supplee JG, et al. Sensitivity of next-generation sequencing assays detecting oncogenic fusions in plasma cell-free DNA. Lung Cancer 2019;134:96-99. PMID 31320002",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/31320002/",
+   "location": "Abstract only. Retrieved 2026-12-14.",
+   "access": "abstract only",
+   "retrieved_at": "2026-12-14"
+  },
+  {
+   "id": "s30",
+   "citation_number": 30,
+   "title": "Lindeman NI, et al. Updated molecular testing guideline for the selection of lung cancer patients for treatment with targeted tyrosine kinase inhibitors (CAP/IASLC/AMP). Arch Pathol Lab Med 2018;142:321-346. PMID 29355391",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/29355391/",
+   "location": "Abstract only. Retrieved 2026-12-14.",
+   "access": "abstract only",
+   "retrieved_at": "2026-12-14"
+  },
+  {
+   "id": "s31",
+   "citation_number": 31,
+   "title": "NCI PDQ Non-Small Cell Lung Cancer Treatment, Health Professional Version (Latest Updates to This Summary 10/27/2026)",
+   "url": "https://www.cancer.gov/types/lung/hp/non-small-cell-lung-treatment-pdq",
+   "location": "Stage Information (AJCC version 9); treatment option table. First 100,000 characters read 2026-12-14.",
+   "access": "full text partially read (first 100,000 characters)",
+   "retrieved_at": "2026-12-14"
+  },
+  {
+   "id": "s32",
+   "citation_number": 32,
+   "title": "LIBRETTO-431, NCT04194944, ClinicalTrials.gov (last update 21 Oct 2026)",
+   "url": "https://clinicaltrials.gov/study/NCT04194944",
+   "location": "Status, primary outcomes. Retrieved 2026-12-14.",
+   "access": "registry record read (API v2)",
+   "retrieved_at": "2026-12-14"
+  },
+  {
+   "id": "s33",
+   "citation_number": 33,
+   "title": "LIBRETTO-001, NCT03157128, ClinicalTrials.gov (last update 16 Apr 2026)",
+   "url": "https://clinicaltrials.gov/study/NCT03157128",
+   "location": "Status. Retrieved 2026-12-14.",
+   "access": "registry record read (API v2)",
+   "retrieved_at": "2026-12-14"
+  },
+  {
+   "id": "s34",
+   "citation_number": 34,
+   "title": "ARROW, NCT03037385, ClinicalTrials.gov (last update 31 May 2025)",
+   "url": "https://clinicaltrials.gov/study/NCT03037385",
+   "location": "Status. Retrieved 2026-12-14.",
+   "access": "registry record read (API v2)",
+   "retrieved_at": "2026-12-14"
+  },
+  {
+   "id": "s35",
+   "citation_number": 35,
+   "title": "MARGARET, NCT04683250, ClinicalTrials.gov (last update 19 Aug 2026)",
+   "url": "https://clinicaltrials.gov/study/NCT04683250",
+   "location": "Status, cohorts. Retrieved 2026-12-14.",
+   "access": "registry record read (API v2)",
+   "retrieved_at": "2026-12-14"
+  },
+  {
+   "id": "s36",
+   "citation_number": 36,
+   "title": "NCT05443126 (EP0031), ClinicalTrials.gov (last update 1 Jul 2026)",
+   "url": "https://clinicaltrials.gov/study/NCT05443126",
+   "location": "Status, arms. Retrieved 2026-12-14.",
+   "access": "registry record read (API v2)",
+   "retrieved_at": "2026-12-14"
+  },
+  {
+   "id": "s37",
+   "citation_number": 37,
+   "title": "NCT05241834 (LOXO-260), ClinicalTrials.gov (last update 21 Aug 2026)",
+   "url": "https://clinicaltrials.gov/study/NCT05241834",
+   "location": "Status, eligibility. Retrieved 2026-12-14.",
+   "access": "registry record read (API v2)",
+   "retrieved_at": "2026-12-14"
+  },
+  {
+   "id": "s38",
+   "citation_number": 38,
+   "title": "NCT05845671 (amivantamab with ALK, ROS1 or RET TKIs), ClinicalTrials.gov (last update 29 Sep 2026)",
+   "url": "https://clinicaltrials.gov/study/NCT05845671",
+   "location": "Status, arms. Retrieved 2026-12-14.",
+   "access": "registry record read (API v2)",
+   "retrieved_at": "2026-12-14"
+  },
+  {
+   "id": "s39",
+   "citation_number": 39,
+   "title": "FDA grants traditional approval to selpercatinib for locally advanced or metastatic RET fusion-positive solid tumors. FDA notice, 14 Jul 2026 (content current 07/14/2026)",
+   "url": "https://www.fda.gov/drugs/cancer-approvals/fda-grants-traditional-approval-selpercatinib-locally-advanced-or-metastatic-ret-fusion-positive",
+   "location": "Approval paragraph. Retrieved 2026-12-14.",
+   "access": "public web page read",
+   "retrieved_at": "2026-12-14"
+  }
+ ],
+ "claims": [
+  {
+   "id": "evidence-line-11",
+   "file": "evidence.md",
+   "section": "Disease-state definition",
+   "source_line": 11,
+   "text": "- Scope: locally advanced (not amenable to curative-intent therapy) or metastatic NSCLC with a RET gene fusion, from first systemic therapy through resistance. Resected or definitively treated early-stage disease is covered here only as a pointer to LIBRETTO-432. [^1][^7][^14]",
+   "source_ids": [
+    "s1",
+    "s7",
+    "s14"
+   ],
+   "location": "[1] Sections 1, 2.1 to 2.8, 5.1 to 5.11, 6.1 (LIBRETTO-001, LIBRETTO-121, LIBRETTO-431 tables), 7, 8, 12.3, 14.1, 17. Full SPL XML read 2026-12-14. | [7] Full text: Methods, Results, Tables 1 to 3. Supplement and protocol not retrieved. Retrieved 2026-12-14. | [14] Abstract only. Retrieved 2026-12-14.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-12",
+   "file": "evidence.md",
+   "section": "Disease-state definition",
+   "source_line": 12,
+   "text": "- A RET fusion is distinct from the RET point mutations of medullary thyroid cancer; the NSCLC trials and labels below apply to fusions only. [^1][^2]",
+   "source_ids": [
+    "s1",
+    "s2"
+   ],
+   "location": "[1] Sections 1, 2.1 to 2.8, 5.1 to 5.11, 6.1 (LIBRETTO-001, LIBRETTO-121, LIBRETTO-431 tables), 7, 8, 12.3, 14.1, 17. Full SPL XML read 2026-12-14. | [2] Boxed warning, sections 1, 2.1 to 2.5, 5.1 to 5.8, 6.1 (ARROW and AcceleRET-Lung), 7, 8, 12.3, 14.1, 17. Full SPL XML read 2026-12-14.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-13",
+   "file": "evidence.md",
+   "section": "Disease-state definition",
+   "source_line": 13,
+   "text": "- Label wording differs: selpercatinib is labeled for adults with locally advanced or metastatic RET fusion-positive NSCLC; pralsetinib for adults with metastatic RET fusion-positive NSCLC; both \"as detected by an FDA-approved test\". Neither label restricts line of therapy. [^1][^2]",
+   "source_ids": [
+    "s1",
+    "s2"
+   ],
+   "location": "[1] Sections 1, 2.1 to 2.8, 5.1 to 5.11, 6.1 (LIBRETTO-001, LIBRETTO-121, LIBRETTO-431 tables), 7, 8, 12.3, 14.1, 17. Full SPL XML read 2026-12-14. | [2] Boxed warning, sections 1, 2.1 to 2.5, 5.1 to 5.8, 6.1 (ARROW and AcceleRET-Lung), 7, 8, 12.3, 14.1, 17. Full SPL XML read 2026-12-14.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-14",
+   "file": "evidence.md",
+   "section": "Disease-state definition",
+   "source_line": 14,
+   "text": "- Record separately: histology, stage, baseline CNS status, RET assay, specimen and fusion partner, and each prior platinum, immune checkpoint inhibitor and RET inhibitor with dates, best response and whether it stopped for progression or intolerance. Trial cohorts were defined by prior platinum exposure, not by line number. [^1][^2][^7][^12]",
+   "source_ids": [
+    "s1",
+    "s2",
+    "s7",
+    "s12"
+   ],
+   "location": "[1] Sections 1, 2.1 to 2.8, 5.1 to 5.11, 6.1 (LIBRETTO-001, LIBRETTO-121, LIBRETTO-431 tables), 7, 8, 12.3, 14.1, 17. Full SPL XML read 2026-12-14. | [2] Boxed warning, sections 1, 2.1 to 2.5, 5.1 to 5.8, 6.1 (ARROW and AcceleRET-Lung), 7, 8, 12.3, 14.1, 17. Full SPL XML read 2026-12-14. | [7] Full text: Methods, Results, Tables 1 to 3. Supplement and protocol not retrieved. Retrieved 2026-12-14. | [12] Open-access full text: Methods, Results, Table 2, appendix tables A1 to A4. Retrieved 2026-12-14.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-18",
+   "file": "evidence.md",
+   "section": "Diagnosis",
+   "source_line": 18,
+   "text": "- RET fusions occur in 1% to 2% of NSCLC; prevalence was 1.1% in a 5570-patient tissue RNA plus DNA sequencing cohort. [^8][^12][^27]",
+   "source_ids": [
+    "s8",
+    "s12",
+    "s27"
+   ],
+   "location": "[8] Author manuscript full text: Methods, Results. Retrieved 2026-12-14. | [12] Open-access full text: Methods, Results, Table 2, appendix tables A1 to A4. Retrieved 2026-12-14. | [27] Open-access full text: Results, Figures 1 to 3. Retrieved 2026-12-14.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-19",
+   "file": "evidence.md",
+   "section": "Diagnosis",
+   "source_line": 19,
+   "text": "- Histology in the randomized trial was almost all adenocarcinoma (99% selpercatinib, 97% control); LIBRETTO-431 enrolled nonsquamous NSCLC only and excluded other validated drivers. [^7]",
+   "source_ids": [
+    "s7"
+   ],
+   "location": "[7] Full text: Methods, Results, Tables 1 to 3. Supplement and protocol not retrieved. Retrieved 2026-12-14.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-20",
+   "file": "evidence.md",
+   "section": "Diagnosis",
+   "source_line": 20,
+   "text": "- Fusion partners: KIF5B (70% to 71%) and CCDC6 (18% to 19%) were most common in the ARROW label cohorts. In ARROW, median DOR was longer with CCDC6 (47.9 months, n=36) than KIF5B (13.1 months, n=132); this is an exploratory single-arm association, not a reason to withhold a RET inhibitor. [^2][^12]",
+   "source_ids": [
+    "s2",
+    "s12"
+   ],
+   "location": "[2] Boxed warning, sections 1, 2.1 to 2.5, 5.1 to 5.8, 6.1 (ARROW and AcceleRET-Lung), 7, 8, 12.3, 14.1, 17. Full SPL XML read 2026-12-14. | [12] Open-access full text: Methods, Results, Table 2, appendix tables A1 to A4. Retrieved 2026-12-14.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-24",
+   "file": "evidence.md",
+   "section": "Staging and risk classification",
+   "source_line": 24,
+   "text": "- Stage by AJCC version 9 TNM; RET status does not change anatomic stage. [^31]",
+   "source_ids": [
+    "s31"
+   ],
+   "location": "[31] Stage Information (AJCC version 9); treatment option table. First 100,000 characters read 2026-12-14.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-25",
+   "file": "evidence.md",
+   "section": "Staging and risk classification",
+   "source_line": 25,
+   "text": "- Baseline brain metastases: about 20% (51/261) in LIBRETTO-431 by investigator; 22% (42/192) of the CNS-pembrolizumab population with baseline neuroradiologic blinded independent central review. ARROW label cohorts: history of or current CNS metastases in 41% (pretreated) and 28% (treatment-naive). [^2][^7]",
+   "source_ids": [
+    "s2",
+    "s7"
+   ],
+   "location": "[2] Boxed warning, sections 1, 2.1 to 2.5, 5.1 to 5.8, 6.1 (ARROW and AcceleRET-Lung), 7, 8, 12.3, 14.1, 17. Full SPL XML read 2026-12-14. | [7] Full text: Methods, Results, Tables 1 to 3. Supplement and protocol not retrieved. Retrieved 2026-12-14.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-26",
+   "file": "evidence.md",
+   "section": "Staging and risk classification",
+   "source_line": 26,
+   "text": "- Performance status: LIBRETTO-001 and LIBRETTO-431 allowed ECOG 0 to 2 (2% to 5% were ECOG 2 in LIBRETTO-431); ARROW allowed 0 to 2 until a July 2018 protocol amendment limited it to 0 to 1; AcceleRET-Lung required 0 to 1. Data in poorer performance status are minimal. [^7][^8][^12][^13]",
+   "source_ids": [
+    "s7",
+    "s8",
+    "s12",
+    "s13"
+   ],
+   "location": "[7] Full text: Methods, Results, Tables 1 to 3. Supplement and protocol not retrieved. Retrieved 2026-12-14. | [8] Author manuscript full text: Methods, Results. Retrieved 2026-12-14. | [12] Open-access full text: Methods, Results, Table 2, appendix tables A1 to A4. Retrieved 2026-12-14. | [13] Status, why stopped, eligibility, outcome measures (PFS, ORR, OS). Retrieved 2026-12-14.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-30",
+   "file": "evidence.md",
+   "section": "Workup",
+   "source_line": 30,
+   "text": "- Tissue adequate for histology, PD-L1 and broad molecular testing; CAP/IASLC/AMP lists RET among the genes for laboratories running NGS panels and allows cell-free DNA to rule in targetable alterations when tissue is limited. [^30]",
+   "source_ids": [
+    "s30"
+   ],
+   "location": "[30] Abstract only. Retrieved 2026-12-14.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-31",
+   "file": "evidence.md",
+   "section": "Workup",
+   "source_line": 31,
+   "text": "- Brain MRI at baseline: LIBRETTO-431 amended its protocol to require serial intracranial imaging for all patients, and CNS outcomes were a decision-relevant secondary endpoint. [^7][^11]",
+   "source_ids": [
+    "s7",
+    "s11"
+   ],
+   "location": "[7] Full text: Methods, Results, Tables 1 to 3. Supplement and protocol not retrieved. Retrieved 2026-12-14. | [11] Abstract. Retrieved 2026-12-14.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-32",
+   "file": "evidence.md",
+   "section": "Workup",
+   "source_line": 32,
+   "text": "- Before selpercatinib, per label: ALT and AST; blood pressure controlled before starting; ECG with QTc, electrolytes (correct potassium, magnesium, calcium) and TSH; thyroid function; pregnancy test. [^1]",
+   "source_ids": [
+    "s1"
+   ],
+   "location": "[1] Sections 1, 2.1 to 2.8, 5.1 to 5.11, 6.1 (LIBRETTO-001, LIBRETTO-121, LIBRETTO-431 tables), 7, 8, 12.3, 14.1, 17. Full SPL XML read 2026-12-14.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-33",
+   "file": "evidence.md",
+   "section": "Workup",
+   "source_line": 33,
+   "text": "- Before pralsetinib, per label: ALT and AST; blood pressure controlled; tuberculosis screening in patients at high risk; pregnancy test. [^2]",
+   "source_ids": [
+    "s2"
+   ],
+   "location": "[2] Boxed warning, sections 1, 2.1 to 2.5, 5.1 to 5.8, 6.1 (ARROW and AcceleRET-Lung), 7, 8, 12.3, 14.1, 17. Full SPL XML read 2026-12-14.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-34",
+   "file": "evidence.md",
+   "section": "Workup",
+   "source_line": 34,
+   "text": "- Reconcile interactions: selpercatinib with PPIs, H2 blockers, antacids, strong or moderate CYP3A inhibitors and inducers, sensitive CYP2C8, CYP3A, P-gp and BCRP substrates, and QT-prolonging drugs; pralsetinib with strong or moderate CYP3A inhibitors, P-gp inhibitors, CYP3A inducers and hormonal contraceptives. [^1][^2]",
+   "source_ids": [
+    "s1",
+    "s2"
+   ],
+   "location": "[1] Sections 1, 2.1 to 2.8, 5.1 to 5.11, 6.1 (LIBRETTO-001, LIBRETTO-121, LIBRETTO-431 tables), 7, 8, 12.3, 14.1, 17. Full SPL XML read 2026-12-14. | [2] Boxed warning, sections 1, 2.1 to 2.5, 5.1 to 5.8, 6.1 (ARROW and AcceleRET-Lung), 7, 8, 12.3, 14.1, 17. Full SPL XML read 2026-12-14.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-40",
+   "file": "evidence.md",
+   "section": "Commercial tests",
+   "source_line": 40,
+   "text": "| Tissue DNA NGS panel including RET at diagnosis of advanced nonsquamous NSCLC | Actionable RET fusion? | CAP/IASLC/AMP 2018 includes RET for NGS panels [^30] | A fusion directs first-line selective RET inhibition (see sequencing). PD-L1 does not override it [^7][^30] |",
+   "source_ids": [
+    "s7",
+    "s30"
+   ],
+   "location": "[7] Full text: Methods, Results, Tables 1 to 3. Supplement and protocol not retrieved. Retrieved 2026-12-14. | [30] Abstract only. Retrieved 2026-12-14.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-41",
+   "file": "evidence.md",
+   "section": "Commercial tests",
+   "source_line": 41,
+   "text": "| RNA NGS, concurrently or after a DNA-negative result | Was a fusion missed by DNA NGS? | Tempus cohort (5570 patients, tissue): concurrent RNA plus DNA sequencing found 14.3% more actionable fusions than DNA alone (376 vs 329). RET partner concordance between assays was 80.4% (45/56) [^27] | Add RNA fusion testing when DNA NGS finds no driver. Detection study only; time to next treatment did not differ by detection modality [^27] |",
+   "source_ids": [
+    "s27"
+   ],
+   "location": "[27] Open-access full text: Results, Figures 1 to 3. Retrieved 2026-12-14.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-42",
+   "file": "evidence.md",
+   "section": "Commercial tests",
+   "source_line": 42,
+   "text": "| FDA companion diagnostics (tissue) | Label-required test | Selpercatinib NSCLC: Oncomine Dx Target Test and TruSight Oncology Comprehensive (tissue); FoundationOne CDx is listed for selpercatinib in solid tumors (tissue). Pralsetinib NSCLC: Oncomine Dx Target Test (tissue) [^5] | Both labels require \"an FDA-approved test\"; trials enrolled by local NGS, PCR or FISH, and only 40% of the ARROW efficacy population was retrospectively tested with Oncomine. A validated laboratory result is clinically actionable; label wording matters for payer documentation [^1][^2][^5] |",
+   "source_ids": [
+    "s1",
+    "s2",
+    "s5"
+   ],
+   "location": "[1] Sections 1, 2.1 to 2.8, 5.1 to 5.11, 6.1 (LIBRETTO-001, LIBRETTO-121, LIBRETTO-431 tables), 7, 8, 12.3, 14.1, 17. Full SPL XML read 2026-12-14. | [2] Boxed warning, sections 1, 2.1 to 2.5, 5.1 to 5.8, 6.1 (ARROW and AcceleRET-Lung), 7, 8, 12.3, 14.1, 17. Full SPL XML read 2026-12-14. | [5] RET rows. Retrieved 2026-12-14.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-43",
+   "file": "evidence.md",
+   "section": "Commercial tests",
+   "source_line": 43,
+   "text": "| Plasma cell-free DNA NGS | Fusion detection when tissue is limited | No FDA-approved plasma companion test for selpercatinib. In LIBRETTO-431 baseline plasma from 60 tissue-positive patients, three commercial assays detected the RET fusion in 60% (24/40), 63.9% (23/36) and 67.6% (25/37); misses were usually below 0.5% allele fraction [^1][^28] | Plasma is a rule-in test: a negative plasma result should prompt tissue testing. A positive plasma result was accepted in trials (30.4% of LIBRETTO-001 treatment-naive patients were identified in blood) [^1][^28][^29][^30] |",
+   "source_ids": [
+    "s1",
+    "s28",
+    "s29",
+    "s30"
+   ],
+   "location": "[1] Sections 1, 2.1 to 2.8, 5.1 to 5.11, 6.1 (LIBRETTO-001, LIBRETTO-121, LIBRETTO-431 tables), 7, 8, 12.3, 14.1, 17. Full SPL XML read 2026-12-14. | [28] Abstract. Retrieved 2026-12-14. | [29] Abstract only. Retrieved 2026-12-14. | [30] Abstract only. Retrieved 2026-12-14.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-44",
+   "file": "evidence.md",
+   "section": "Commercial tests",
+   "source_line": 44,
+   "text": "| Break-apart FISH or RT-PCR | Fusion present | Used for 4% to 19% of trial cohorts (FISH) and up to 40% (PCR in LIBRETTO-431) [^1][^2] | FISH does not name the partner or co-alterations; confirm and profile by NGS when tissue allows [^1][^2] |",
+   "source_ids": [
+    "s1",
+    "s2"
+   ],
+   "location": "[1] Sections 1, 2.1 to 2.8, 5.1 to 5.11, 6.1 (LIBRETTO-001, LIBRETTO-121, LIBRETTO-431 tables), 7, 8, 12.3, 14.1, 17. Full SPL XML read 2026-12-14. | [2] Boxed warning, sections 1, 2.1 to 2.5, 5.1 to 5.8, 6.1 (ARROW and AcceleRET-Lung), 7, 8, 12.3, 14.1, 17. Full SPL XML read 2026-12-14.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-45",
+   "file": "evidence.md",
+   "section": "Commercial tests",
+   "source_line": 45,
+   "text": "| Resistance NGS at progression (tissue preferred, plasma acceptable) | On-target versus bypass resistance | Five-institution series (18 patients): RET G810 solvent-front mutation in 10% and MET amplification in 15% of resistant cases; no histologic transformation in 16 tissue specimens [^22] | Directs trial referral (G810) or MET-directed combination on trial. A negative plasma result does not exclude a mechanism; rebiopsy tissue when feasible [^22][^24][^28] |",
+   "source_ids": [
+    "s22",
+    "s24",
+    "s28"
+   ],
+   "location": "[22] Abstract. Retrieved 2026-12-14. | [24] Abstract and Results excerpts. Retrieved 2026-12-14. | [28] Abstract. Retrieved 2026-12-14.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-46",
+   "file": "evidence.md",
+   "section": "Commercial tests",
+   "source_line": 46,
+   "text": "| PD-L1 IHC | Immunotherapy selection | In LIBRETTO-431 PD-L1 was missing in about one third and ranged from <1% to ≥50%; selpercatinib was compared against chemotherapy plus pembrolizumab regardless of PD-L1 [^7] | PD-L1 level does not change first-line selection in RET fusion-positive disease; see immunotherapy row in sequencing [^7][^18] |",
+   "source_ids": [
+    "s7",
+    "s18"
+   ],
+   "location": "[7] Full text: Methods, Results, Tables 1 to 3. Supplement and protocol not retrieved. Retrieved 2026-12-14. | [18] Abstract. Retrieved 2026-12-14.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-50",
+   "file": "evidence.md",
+   "section": "Treatment selection and sequencing",
+   "source_line": 50,
+   "text": "Selpercatinib is the only RET inhibitor with peer-reviewed randomized first-line data. Pralsetinib first-line evidence is single-arm (ARROW) plus registry-posted results of a terminated randomized trial. No head-to-head RET inhibitor trial exists. [^7][^12][^13]",
+   "source_ids": [
+    "s7",
+    "s12",
+    "s13"
+   ],
+   "location": "[7] Full text: Methods, Results, Tables 1 to 3. Supplement and protocol not retrieved. Retrieved 2026-12-14. | [12] Open-access full text: Methods, Results, Table 2, appendix tables A1 to A4. Retrieved 2026-12-14. | [13] Status, why stopped, eligibility, outcome measures (PFS, ORR, OS). Retrieved 2026-12-14.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-54",
+   "file": "evidence.md",
+   "section": "Treatment selection and sequencing",
+   "source_line": 54,
+   "text": "| Advanced, no prior systemic therapy for advanced disease | Selpercatinib (FDA-labeled; randomized benefit in PFS over platinum-pemetrexed plus pembrolizumab). Pralsetinib is FDA-labeled for metastatic disease [^1][^2][^7] | LIBRETTO-431: PFS 24.8 vs 11.2 months, HR 0.46 (0.31 to 0.70) in the ITT-pembrolizumab population [^1][^7]; OS not improved at the updated descriptive ITT analysis (43% of prespecified events, HR 1.26, 0.78 to 2.04) [^1] and confounded by crossover [^7][^17]. Pralsetinib: single-arm ARROW ORR 78% (n=107 label) [^2][^12]. AcceleRET-Lung (vs platinum doublet with or without pembrolizumab): registry-posted investigator PFS 18.7 vs 9.0 months, HR 0.59 (0.42 to 0.84), not peer reviewed [^13]; infections 72% vs 52% (fatal in 7% with pralsetinib), now a boxed warning (11/2026) [^2] |",
+   "source_ids": [
+    "s1",
+    "s2",
+    "s7",
+    "s12",
+    "s13",
+    "s17"
+   ],
+   "location": "[1] Sections 1, 2.1 to 2.8, 5.1 to 5.11, 6.1 (LIBRETTO-001, LIBRETTO-121, LIBRETTO-431 tables), 7, 8, 12.3, 14.1, 17. Full SPL XML read 2026-12-14. | [2] Boxed warning, sections 1, 2.1 to 2.5, 5.1 to 5.8, 6.1 (ARROW and AcceleRET-Lung), 7, 8, 12.3, 14.1, 17. Full SPL XML read 2026-12-14. | [7] Full text: Methods, Results, Tables 1 to 3. Supplement and protocol not retrieved. Retrieved 2026-12-14. | [12] Open-access full text: Methods, Results, Table 2, appendix tables A1 to A4. Retrieved 2026-12-14. | [13] Status, why stopped, eligibility, outcome measures (PFS, ORR, OS). Retrieved 2026-12-14. | [17] Abstract only. Retrieved 2026-12-14.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-55",
+   "file": "evidence.md",
+   "section": "Treatment selection and sequencing",
+   "source_line": 55,
+   "text": "| Locally advanced stage IIIB to IIIC not eligible for curative therapy | Selpercatinib (label includes locally advanced) [^1] | 5% to 8% of LIBRETTO-431 patients had stage IIIB or IIIC. Curative-intent chemoradiation candidates follow the unresectable stage III pathway; no RET-specific consolidation data were reviewed [^1][^7] |",
+   "source_ids": [
+    "s1",
+    "s7"
+   ],
+   "location": "[1] Sections 1, 2.1 to 2.8, 5.1 to 5.11, 6.1 (LIBRETTO-001, LIBRETTO-121, LIBRETTO-431 tables), 7, 8, 12.3, 14.1, 17. Full SPL XML read 2026-12-14. | [7] Full text: Methods, Results, Tables 1 to 3. Supplement and protocol not retrieved. Retrieved 2026-12-14.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-56",
+   "file": "evidence.md",
+   "section": "Treatment selection and sequencing",
+   "source_line": 56,
+   "text": "| Fusion found after starting first-line chemotherapy with or without immunotherapy | Switch to a selective RET inhibitor; timing is a clinical judgment [^1][^2] | No RET data on timing. 58% of the LIBRETTO-001 platinum-pretreated cohort had prior anti-PD-1/PD-L1 therapy (ORR 63% in that exploratory subgroup). Hypersensitivity to selpercatinib occurred mostly after prior checkpoint inhibitor (17 of 22 events) [^1][^20] |",
+   "source_ids": [
+    "s1",
+    "s2",
+    "s20"
+   ],
+   "location": "[1] Sections 1, 2.1 to 2.8, 5.1 to 5.11, 6.1 (LIBRETTO-001, LIBRETTO-121, LIBRETTO-431 tables), 7, 8, 12.3, 14.1, 17. Full SPL XML read 2026-12-14. | [2] Boxed warning, sections 1, 2.1 to 2.5, 5.1 to 5.8, 6.1 (ARROW and AcceleRET-Lung), 7, 8, 12.3, 14.1, 17. Full SPL XML read 2026-12-14. | [20] Abstract. Retrieved 2026-12-14.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-57",
+   "file": "evidence.md",
+   "section": "Treatment selection and sequencing",
+   "source_line": 57,
+   "text": "| Platinum-pretreated (with or without immunotherapy), RET inhibitor-naive | Selpercatinib or pralsetinib (both labeled) [^1][^2] | Single-arm ORR: selpercatinib 61% (n=247), pralsetinib 63% (n=130); DOR 28.6 and 38.8 months in the labels. Cross-trial only [^1][^2] |",
+   "source_ids": [
+    "s1",
+    "s2"
+   ],
+   "location": "[1] Sections 1, 2.1 to 2.8, 5.1 to 5.11, 6.1 (LIBRETTO-001, LIBRETTO-121, LIBRETTO-431 tables), 7, 8, 12.3, 14.1, 17. Full SPL XML read 2026-12-14. | [2] Boxed warning, sections 1, 2.1 to 2.5, 5.1 to 5.8, 6.1 (ARROW and AcceleRET-Lung), 7, 8, 12.3, 14.1, 17. Full SPL XML read 2026-12-14.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-58",
+   "file": "evidence.md",
+   "section": "Treatment selection and sequencing",
+   "source_line": 58,
+   "text": "| Baseline brain metastases | Selpercatinib favored by the strongest CNS evidence; local therapy per multidisciplinary review for symptomatic lesions [^7][^10][^11] | Intracranial response 82% (14/17) with selpercatinib vs 58% (7/12) with chemotherapy plus pembrolizumab (LIBRETTO-431). LIBRETTO-001: 85% in 26 measurable. Pralsetinib: 53% (8/15) in ARROW final [^7][^9][^12] |",
+   "source_ids": [
+    "s7",
+    "s9",
+    "s10",
+    "s11",
+    "s12"
+   ],
+   "location": "[7] Full text: Methods, Results, Tables 1 to 3. Supplement and protocol not retrieved. Retrieved 2026-12-14. | [9] Open-access full text: Methods, Results, safety. Retrieved 2026-12-14. | [10] Abstract and methods. Retrieved 2026-12-14. | [11] Abstract. Retrieved 2026-12-14. | [12] Open-access full text: Methods, Results, Table 2, appendix tables A1 to A4. Retrieved 2026-12-14.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-59",
+   "file": "evidence.md",
+   "section": "Treatment selection and sequencing",
+   "source_line": 59,
+   "text": "| Role of immunotherapy | Not a substitute for a RET inhibitor. If chemotherapy is needed, pemetrexed-platinum with or without pembrolizumab [^7][^16][^18] | Retrospective ICI monotherapy ORR 6% and median PFS 2.1 months in 16 RET patients (IMMUNOTARGET). In the LIBRETTO-431 control arm, chemotherapy plus pembrolizumab (n=83) and chemotherapy alone (n=19) did not differ significantly in PFS or OS in a nonrandomized secondary analysis [^16][^18][^19] |",
+   "source_ids": [
+    "s7",
+    "s16",
+    "s18",
+    "s19"
+   ],
+   "location": "[7] Full text: Methods, Results, Tables 1 to 3. Supplement and protocol not retrieved. Retrieved 2026-12-14. | [16] Abstract only. Retrieved 2026-12-14. | [18] Abstract. Retrieved 2026-12-14. | [19] Abstract. Retrieved 2026-12-14.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-60",
+   "file": "evidence.md",
+   "section": "Treatment selection and sequencing",
+   "source_line": 60,
+   "text": "| Progression on selpercatinib or pralsetinib | Rebiopsy (tissue or plasma) NGS; clinical trial; platinum-pemetrexed with or without immunotherapy if not previously given [^22][^35][^36] | No approved post-RET-inhibitor therapy and no prospective sequence data. After LIBRETTO-431 progression, 62% of selpercatinib patients continued it and 23% received chemotherapy and/or immunotherapy; outcomes were not reported [^1] |",
+   "source_ids": [
+    "s1",
+    "s22",
+    "s35",
+    "s36"
+   ],
+   "location": "[1] Sections 1, 2.1 to 2.8, 5.1 to 5.11, 6.1 (LIBRETTO-001, LIBRETTO-121, LIBRETTO-431 tables), 7, 8, 12.3, 14.1, 17. Full SPL XML read 2026-12-14. | [22] Abstract. Retrieved 2026-12-14. | [35] Status, cohorts. Retrieved 2026-12-14. | [36] Status, arms. Retrieved 2026-12-14.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-61",
+   "file": "evidence.md",
+   "section": "Treatment selection and sequencing",
+   "source_line": 61,
+   "text": "| RET G810 solvent-front mutation | Clinical trial of a next-generation RET inhibitor (investigational) [^23][^35][^37] | G810R/S/C causes resistance to selpercatinib in patients and models. A preclinical study found G810 mutations resistant to both approved drugs; one patient with G810X after selpercatinib responded to pralsetinib (anecdote) [^23][^26] |",
+   "source_ids": [
+    "s23",
+    "s26",
+    "s35",
+    "s37"
+   ],
+   "location": "[23] Abstract. Retrieved 2026-12-14. | [26] Abstract only. Retrieved 2026-12-14. | [35] Status, cohorts. Retrieved 2026-12-14. | [37] Status, eligibility. Retrieved 2026-12-14.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-62",
+   "file": "evidence.md",
+   "section": "Treatment selection and sequencing",
+   "source_line": 62,
+   "text": "| MET amplification or other bypass (KRAS amplification) | Clinical trial; selpercatinib plus crizotinib only on protocol (investigational, off-label) [^22][^25] | MET amplification in 15% of resistant cases (five-institution series). Selpercatinib plus crizotinib in single-patient protocols: anecdotal activity, one response lasting 10 months [^22][^25] |",
+   "source_ids": [
+    "s22",
+    "s25"
+   ],
+   "location": "[22] Abstract. Retrieved 2026-12-14. | [25] Abstract. Retrieved 2026-12-14.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-63",
+   "file": "evidence.md",
+   "section": "Treatment selection and sequencing",
+   "source_line": 63,
+   "text": "| CNS-only or oligoprogression on a RET inhibitor | Local therapy with continuation of the RET inhibitor per multidisciplinary review [^7] | Continuation beyond progression was permitted in LIBRETTO-431 and LIBRETTO-001 with sponsor approval; no trial tested local therapy plus continuation [^7][^9] |",
+   "source_ids": [
+    "s7",
+    "s9"
+   ],
+   "location": "[7] Full text: Methods, Results, Tables 1 to 3. Supplement and protocol not retrieved. Retrieved 2026-12-14. | [9] Open-access full text: Methods, Results, safety. Retrieved 2026-12-14.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-64",
+   "file": "evidence.md",
+   "section": "Treatment selection and sequencing",
+   "source_line": 64,
+   "text": "| Intolerance without progression | Label dose reduction first; selpercatinib hypersensitivity has a steroid-cover rechallenge protocol. Switching to the other RET inhibitor is reasonable but unstudied [^1][^2][^20] | 19 of 22 patients with selpercatinib hypersensitivity resumed selpercatinib with dose modification and supportive care. No prospective cross-intolerance data [^20] |",
+   "source_ids": [
+    "s1",
+    "s2",
+    "s20"
+   ],
+   "location": "[1] Sections 1, 2.1 to 2.8, 5.1 to 5.11, 6.1 (LIBRETTO-001, LIBRETTO-121, LIBRETTO-431 tables), 7, 8, 12.3, 14.1, 17. Full SPL XML read 2026-12-14. | [2] Boxed warning, sections 1, 2.1 to 2.5, 5.1 to 5.8, 6.1 (ARROW and AcceleRET-Lung), 7, 8, 12.3, 14.1, 17. Full SPL XML read 2026-12-14. | [20] Abstract. Retrieved 2026-12-14.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-68",
+   "file": "evidence.md",
+   "section": "Approved drugs and regimens",
+   "source_line": 68,
+   "text": "Both agents are continuous oral monotherapy until progression or unacceptable toxicity, with no fixed duration. Neither is approved in combination or as adjuvant therapy. [^1][^2]",
+   "source_ids": [
+    "s1",
+    "s2"
+   ],
+   "location": "[1] Sections 1, 2.1 to 2.8, 5.1 to 5.11, 6.1 (LIBRETTO-001, LIBRETTO-121, LIBRETTO-431 tables), 7, 8, 12.3, 14.1, 17. Full SPL XML read 2026-12-14. | [2] Boxed warning, sections 1, 2.1 to 2.5, 5.1 to 5.8, 6.1 (ARROW and AcceleRET-Lung), 7, 8, 12.3, 14.1, 17. Full SPL XML read 2026-12-14.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-72",
+   "file": "evidence.md",
+   "section": "Approved drugs and regimens",
+   "source_line": 72,
+   "text": "| Selpercatinib (Retevmo, Lilly). Adults with locally advanced or metastatic RET fusion-positive NSCLC detected by an FDA-approved test. Section 1.1 carries no accelerated-approval statement [^1] | Age ≥12 years: <50 kg 120 mg twice daily; ≥50 kg 160 mg twice daily; with or without food (with food if on a PPI). Swallow whole; 40 mg tablets may be dispersed for oral or feeding-tube use. Missed dose: take only if more than 6 hours until the next; vomiting: no extra dose [^1] | 160 mg twice daily reduces to 120, 80, then 40 mg twice daily; stop if 3 reductions are not tolerated. Severe hepatic impairment: 80 mg twice daily (from 160). No change for eGFR ≥15; ESRD dose not established. Creatinine may rise (MATE1 inhibition; 18% in healthy subjects) [^1] | Avoid PPIs, H2 blockers and antacids; if unavoidable, take with food (PPI), 2 hours before or 10 hours after an H2 blocker, or 2 hours apart from antacids. Avoid strong/moderate CYP3A inhibitors (if unavoidable 160 mg reduces to 80 mg twice daily with strong or 120 mg with moderate inhibitors) and inducers. Contraception and no breastfeeding for 1 week after the last dose. Hold ≥7 days before elective surgery and for ≥2 weeks after major surgery until adequate wound healing [^1] |",
+   "source_ids": [
+    "s1"
+   ],
+   "location": "[1] Sections 1, 2.1 to 2.8, 5.1 to 5.11, 6.1 (LIBRETTO-001, LIBRETTO-121, LIBRETTO-431 tables), 7, 8, 12.3, 14.1, 17. Full SPL XML read 2026-12-14.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-73",
+   "file": "evidence.md",
+   "section": "Approved drugs and regimens",
+   "source_line": 73,
+   "text": "| Pralsetinib (Gavreto, US rights held by Rigel Pharmaceuticals since 2024). Adults with metastatic RET fusion-positive NSCLC detected by an FDA-approved test. Regular approval 9 August 2023. Boxed warning (11/2026): may increase the risk of serious bacterial, fungal, viral and opportunistic infections, including tuberculosis, which can lead to hospitalization or death [^2][^3][^6] | 400 mg once daily on an empty stomach (no food 2 hours before and 1 hour after). Missed dose: take the same day; vomiting: no extra dose [^2] | 300, 200, then 100 mg daily; stop if 100 mg is not tolerated. No hepatic dose adjustment (mild to severe). Not studied with CLcr <15 [^2] | Avoid strong/moderate CYP3A inhibitors and P-gp inhibitors (400 mg reduces to 300 mg, or to 200 mg with combined P-gp and strong CYP3A inhibitors) and strong/moderate CYP3A inducers (increase to 800 or 600 mg from day 7). No clinically significant acid-reducer interaction. Nonhormonal contraception for 2 weeks (female; hormonal contraception may fail) and 1 week (male); no breastfeeding for 1 week. Hold ≥5 days before elective surgery and for ≥2 weeks after major surgery until adequate wound healing [^2] |",
+   "source_ids": [
+    "s2",
+    "s3",
+    "s6"
+   ],
+   "location": "[2] Boxed warning, sections 1, 2.1 to 2.5, 5.1 to 5.8, 6.1 (ARROW and AcceleRET-Lung), 7, 8, 12.3, 14.1, 17. Full SPL XML read 2026-12-14. | [3] Regular approval paragraph. Retrieved 2026-12-14. | [6] Deal and transition paragraphs. Retrieved 2026-12-14.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-75",
+   "file": "evidence.md",
+   "section": "Approved drugs and regimens",
+   "source_line": 75,
+   "text": "- Regulatory history: pralsetinib's RET-mutant medullary thyroid cancer accelerated approval was withdrawn on 20 July 2023; its NSCLC indication is regular approval and its RET fusion thyroid indication remains accelerated. No selpercatinib indication appears on the FDA withdrawn accelerated-approval list (current 5 October 2026). [^2][^3][^4]",
+   "source_ids": [
+    "s2",
+    "s3",
+    "s4"
+   ],
+   "location": "[2] Boxed warning, sections 1, 2.1 to 2.5, 5.1 to 5.8, 6.1 (ARROW and AcceleRET-Lung), 7, 8, 12.3, 14.1, 17. Full SPL XML read 2026-12-14. | [3] Regular approval paragraph. Retrieved 2026-12-14. | [4] Gavreto MTC row; full list checked for RET agents. Retrieved 2026-12-14.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-76",
+   "file": "evidence.md",
+   "section": "Approved drugs and regimens",
+   "source_line": 76,
+   "text": "- Pralsetinib market status: Rigel acquired the US rights from Blueprint Medicines (announced 22 February 2024), and the current US label (November 2026) lists Rigel. AcceleRET-Lung was terminated because pralsetinib's global marketing and development were discontinued in all territories except the US and Greater China. [^2][^6][^13]",
+   "source_ids": [
+    "s2",
+    "s6",
+    "s13"
+   ],
+   "location": "[2] Boxed warning, sections 1, 2.1 to 2.5, 5.1 to 5.8, 6.1 (ARROW and AcceleRET-Lung), 7, 8, 12.3, 14.1, 17. Full SPL XML read 2026-12-14. | [6] Deal and transition paragraphs. Retrieved 2026-12-14. | [13] Status, why stopped, eligibility, outcome measures (PFS, ORR, OS). Retrieved 2026-12-14.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-77",
+   "file": "evidence.md",
+   "section": "Approved drugs and regimens",
+   "source_line": 77,
+   "text": "- The selpercatinib label lists 07/2026 revisions to section 1.4 (other RET fusion-positive solid tumors; traditional approval 14 July 2026 after accelerated approval in 2022 for adults and 2024 for children 2 years and older) and to warnings 5.1 to 5.5, 5.7 and 5.9; the NSCLC indication and dosing are unchanged. Adjuvant selpercatinib (LIBRETTO-432) is not in the current US label (effective 16 November 2026). [^1][^14][^39]",
+   "source_ids": [
+    "s1",
+    "s14",
+    "s39"
+   ],
+   "location": "[1] Sections 1, 2.1 to 2.8, 5.1 to 5.11, 6.1 (LIBRETTO-001, LIBRETTO-121, LIBRETTO-431 tables), 7, 8, 12.3, 14.1, 17. Full SPL XML read 2026-12-14. | [14] Abstract only. Retrieved 2026-12-14. | [39] Approval paragraph. Retrieved 2026-12-14.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-78",
+   "file": "evidence.md",
+   "section": "Approved drugs and regimens",
+   "source_line": 78,
+   "text": "- Off-label and investigational: selpercatinib plus crizotinib, next-generation RET inhibitors and amivantamab combinations are investigational. Multikinase inhibitors with RET activity are not covered. [^25][^35][^36][^37][^38]",
+   "source_ids": [
+    "s25",
+    "s35",
+    "s36",
+    "s37",
+    "s38"
+   ],
+   "location": "[25] Abstract. Retrieved 2026-12-14. | [35] Status, cohorts. Retrieved 2026-12-14. | [36] Status, arms. Retrieved 2026-12-14. | [37] Status, eligibility. Retrieved 2026-12-14. | [38] Status, arms. Retrieved 2026-12-14.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-82",
+   "file": "evidence.md",
+   "section": "Counseling, toxicity, and monitoring",
+   "source_line": 82,
+   "text": "- Benefit framing: treatment aims for prolonged disease control, not cure. Selpercatinib versus platinum-pemetrexed plus pembrolizumab (ITT-pembrolizumab population): median PFS 24.8 vs 11.2 months, response 84% vs 65% [^1][^7]. OS has not been shown to improve (updated descriptive OS in the overall ITT population at 43% of prespecified OS events: HR 1.26, 95% CI 0.78 to 2.04; 50 of 68 (74%) control patients who progressed received selpercatinib) [^1], and crossover and other post-progression therapies may confound OS [^7][^17]. Pralsetinib first-line response 78% is single-arm with no peer-reviewed randomized comparator [^2][^12].",
+   "source_ids": [
+    "s1",
+    "s2",
+    "s7",
+    "s12",
+    "s17"
+   ],
+   "location": "[1] Sections 1, 2.1 to 2.8, 5.1 to 5.11, 6.1 (LIBRETTO-001, LIBRETTO-121, LIBRETTO-431 tables), 7, 8, 12.3, 14.1, 17. Full SPL XML read 2026-12-14. | [2] Boxed warning, sections 1, 2.1 to 2.5, 5.1 to 5.8, 6.1 (ARROW and AcceleRET-Lung), 7, 8, 12.3, 14.1, 17. Full SPL XML read 2026-12-14. | [7] Full text: Methods, Results, Tables 1 to 3. Supplement and protocol not retrieved. Retrieved 2026-12-14. | [12] Open-access full text: Methods, Results, Table 2, appendix tables A1 to A4. Retrieved 2026-12-14. | [17] Abstract only. Retrieved 2026-12-14.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-83",
+   "file": "evidence.md",
+   "section": "Counseling, toxicity, and monitoring",
+   "source_line": 83,
+   "text": "- Quality of life: selpercatinib delayed confirmed worsening of lung symptoms versus chemotherapy plus pembrolizumab (median not reached vs 1.9 months; HR 0.34, 0.20 to 0.55). Only 71% vs 69% completed all NSCLC-SAQ items at baseline (above 80% at most later time points), and the authors advise caution for that reason. [^7]",
+   "source_ids": [
+    "s7"
+   ],
+   "location": "[7] Full text: Methods, Results, Tables 1 to 3. Supplement and protocol not retrieved. Retrieved 2026-12-14.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-87",
+   "file": "evidence.md",
+   "section": "Counseling, toxicity, and monitoring",
+   "source_line": 87,
+   "text": "| Selpercatinib, LIBRETTO-431 (n=158) vs chemotherapy with or without pembrolizumab (n=98) | Grade ≥3 adverse events 70% vs 57%; fatal adverse events 4.4% vs 0 (2 of 7 judged related) (NEJM). Label: serious 35% [^1][^7] | 10% vs 2%; dose reduction 51% vs 29% [^7] | Hypertension 48% (grade 3 20%) vs 7%; ALT increase (label laboratory abnormality) 81% (grade 3 to 4 21%) vs 63% (4.1%); AST 77% (10%) vs 46%; QT prolonged 20% (grade 3 9%) vs 1%; edema 41% vs 28%; diarrhea 44% vs 24%; dry mouth 39% vs 6%; ILD/pneumonitis 4.4%; chylous ascites, chylothorax and hypersensitivity each <2% [^1] |",
+   "source_ids": [
+    "s1",
+    "s7"
+   ],
+   "location": "[1] Sections 1, 2.1 to 2.8, 5.1 to 5.11, 6.1 (LIBRETTO-001, LIBRETTO-121, LIBRETTO-431 tables), 7, 8, 12.3, 14.1, 17. Full SPL XML read 2026-12-14. | [7] Full text: Methods, Results, Tables 1 to 3. Supplement and protocol not retrieved. Retrieved 2026-12-14.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-88",
+   "file": "evidence.md",
+   "section": "Counseling, toxicity, and monitoring",
+   "source_line": 88,
+   "text": "| Selpercatinib, LIBRETTO-001 all tumors (n=857, label) | Serious 58%; fatal 3% [^1] | 10%; dose reduction 45% [^1] | Hypertension 43% (grade 3 20%); AST 62% (grade 3 to 4 11%), ALT 58% (13%); QTcF >500 ms 8%, increase ≥60 ms 22%; hypersensitivity 6% (grade 3 2%); hypothyroidism 15%; grade ≥3 hemorrhage 4.3%; ILD 3% [^1] |",
+   "source_ids": [
+    "s1"
+   ],
+   "location": "[1] Sections 1, 2.1 to 2.8, 5.1 to 5.11, 6.1 (LIBRETTO-001, LIBRETTO-121, LIBRETTO-431 tables), 7, 8, 12.3, 14.1, 17. Full SPL XML read 2026-12-14.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-89",
+   "file": "evidence.md",
+   "section": "Counseling, toxicity, and monitoring",
+   "source_line": 89,
+   "text": "| Pralsetinib, ARROW NSCLC (n=281, label) | Serious 65%; fatal 7% (pneumonia 8 patients, sepsis 3, COVID 3) [^2] | 20%; dose reduction 51% [^2] | Pneumonia 24% (grade 3 to 4 13%); pneumonitis 14%; hypertension 38% (18%); AST 80% (3.2%), ALT 58% (3.9%); hemoglobin decrease 78% (18%); neutrophil decrease 70% (21%); CPK increase 19% (9%); tuberculosis 1.4% [^2] |",
+   "source_ids": [
+    "s2"
+   ],
+   "location": "[2] Boxed warning, sections 1, 2.1 to 2.5, 5.1 to 5.8, 6.1 (ARROW and AcceleRET-Lung), 7, 8, 12.3, 14.1, 17. Full SPL XML read 2026-12-14.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-90",
+   "file": "evidence.md",
+   "section": "Counseling, toxicity, and monitoring",
+   "source_line": 90,
+   "text": "| Pralsetinib vs chemotherapy with or without pembrolizumab, AcceleRET-Lung (n=108 vs 104, label) | Infections 72% vs 52%; fatal infections 7% with pralsetinib [^2] | Not reported in the label [^2] | Pneumonia 29% vs 6%, urinary infection 22% vs 8%, opportunistic infections (including Pneumocystis) 20% vs 6% [^2] |",
+   "source_ids": [
+    "s2"
+   ],
+   "location": "[2] Boxed warning, sections 1, 2.1 to 2.5, 5.1 to 5.8, 6.1 (ARROW and AcceleRET-Lung), 7, 8, 12.3, 14.1, 17. Full SPL XML read 2026-12-14.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-92",
+   "file": "evidence.md",
+   "section": "Counseling, toxicity, and monitoring",
+   "source_line": 92,
+   "text": "These rates come from different safety populations and event definitions; compare like with like only. [^1][^2][^7]",
+   "source_ids": [
+    "s1",
+    "s2",
+    "s7"
+   ],
+   "location": "[1] Sections 1, 2.1 to 2.8, 5.1 to 5.11, 6.1 (LIBRETTO-001, LIBRETTO-121, LIBRETTO-431 tables), 7, 8, 12.3, 14.1, 17. Full SPL XML read 2026-12-14. | [2] Boxed warning, sections 1, 2.1 to 2.5, 5.1 to 5.8, 6.1 (ARROW and AcceleRET-Lung), 7, 8, 12.3, 14.1, 17. Full SPL XML read 2026-12-14. | [7] Full text: Methods, Results, Tables 1 to 3. Supplement and protocol not retrieved. Retrieved 2026-12-14.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-98",
+   "file": "evidence.md",
+   "section": "Counseling, toxicity, and monitoring > On-treatment monitoring",
+   "source_line": 98,
+   "text": "| Selpercatinib | ALT/AST every 2 weeks for 3 months then monthly; blood pressure after 1 week then at least monthly; ECG, electrolytes and TSH at baseline and periodically (more often with CYP3A inhibitors, QT drugs or diarrhea); thyroid function periodically [^1] | Grade 3 to 4 ALT/AST: hold, check weekly, resume 2 dose levels lower and re-escalate stepwise. Grade 3 hypertension despite treatment: hold, resume reduced; grade 4: stop. Grade 3 QTc: hold, resume reduced or stop; grade 4: stop. Grade 2 ILD: hold, resume reduced; grade 3 to 4: stop. Grade 3 to 4 hemorrhage: hold until baseline or grade 0 to 1; stop for severe or life-threatening hemorrhage. Grade 3 to 4 hypothyroidism: hold until grade 1 or baseline; stop based on severity [^1] |",
+   "source_ids": [
+    "s1"
+   ],
+   "location": "[1] Sections 1, 2.1 to 2.8, 5.1 to 5.11, 6.1 (LIBRETTO-001, LIBRETTO-121, LIBRETTO-431 tables), 7, 8, 12.3, 14.1, 17. Full SPL XML read 2026-12-14.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-99",
+   "file": "evidence.md",
+   "section": "Counseling, toxicity, and monitoring > On-treatment monitoring",
+   "source_line": 99,
+   "text": "| Selpercatinib hypersensitivity | Median onset 1.9 weeks (range 5 days to 6.5 years): fever, rash, arthralgia or myalgia with low platelets or transaminitis [^1] | Grade 1 to 3 only: hold until resolved; prednisone 1 mg/kg (or equivalent); resume 3 dose levels lower while continuing steroids, increase 1 level weekly to the prior dose, then taper. Stop permanently for grade 4, recurrent grade 3, or any severe skin reaction including Stevens-Johnson syndrome; section 5.6 also says to stop for any recurrent hypersensitivity [^1] |",
+   "source_ids": [
+    "s1"
+   ],
+   "location": "[1] Sections 1, 2.1 to 2.8, 5.1 to 5.11, 6.1 (LIBRETTO-001, LIBRETTO-121, LIBRETTO-431 tables), 7, 8, 12.3, 14.1, 17. Full SPL XML read 2026-12-14.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-100",
+   "file": "evidence.md",
+   "section": "Counseling, toxicity, and monitoring > On-treatment monitoring",
+   "source_line": 100,
+   "text": "| Selpercatinib chylous effusion | New or enlarging effusion or ascites: sample fluid for triglycerides before calling progression [^21] | In a 96-patient selective RET inhibitor cohort, 7 (7%) developed chylous effusion, all on selpercatinib. Across the 22 patients with chylous effusion in the report, 76% of chylothoraces and 80% of chylous ascites needed further intervention after initial drainage; selpercatinib was dose-reduced in 47% and discontinued in none [^21] |",
+   "source_ids": [
+    "s21"
+   ],
+   "location": "[21] Abstract and Results (cohort 2). Retrieved 2026-12-14.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-101",
+   "file": "evidence.md",
+   "section": "Counseling, toxicity, and monitoring > On-treatment monitoring",
+   "source_line": 101,
+   "text": "| Selpercatinib growth plates (adolescents) | Monitor open growth plates; SCFE/SUFE in 1 of 36 adolescents (2.8%) in LIBRETTO-121 [^1] | New hip or knee pain or a painless limp: urgent assessment. The NSCLC indication is adult-only [^1] |",
+   "source_ids": [
+    "s1"
+   ],
+   "location": "[1] Sections 1, 2.1 to 2.8, 5.1 to 5.11, 6.1 (LIBRETTO-001, LIBRETTO-121, LIBRETTO-431 tables), 7, 8, 12.3, 14.1, 17. Full SPL XML read 2026-12-14.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-102",
+   "file": "evidence.md",
+   "section": "Counseling, toxicity, and monitoring > On-treatment monitoring",
+   "source_line": 102,
+   "text": "| Pralsetinib | ALT/AST every 2 weeks for 3 months then monthly; blood pressure after 1 week then at least monthly; CBC (the label sets no schedule; it reports grade 3 to 4 decreased hemoglobin 18% and decreased neutrophils 21%); infection surveillance per the 11/2026 boxed warning; screen for tuberculosis if at high risk [^2] | Grade 2 to 3 infection: hold, resume reduced; grade 4: stop. Grade 1 to 2 ILD: hold, resume reduced; stop if recurrent. Grade 3 to 4 ILD: the highlights say stop, while Table 2 lists only grade 4; treat grade 3 as permanent discontinuation per the highlights. Grade 3 to 4 ALT/AST: hold, resume reduced, stop if grade ≥3 recurs. Grade 3 hypertension persisting despite optimal antihypertensives: hold, resume reduced when controlled; grade 4: stop. Grade 3 to 4 hemorrhage: hold until baseline or grade 0 to 1; stop for severe or life-threatening hemorrhage [^2] |",
+   "source_ids": [
+    "s2"
+   ],
+   "location": "[2] Boxed warning, sections 1, 2.1 to 2.5, 5.1 to 5.8, 6.1 (ARROW and AcceleRET-Lung), 7, 8, 12.3, 14.1, 17. Full SPL XML read 2026-12-14.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-104",
+   "file": "evidence.md",
+   "section": "Counseling, toxicity, and monitoring > On-treatment monitoring",
+   "source_line": 104,
+   "text": "- Urgent contact: fever or other signs of infection (pralsetinib boxed warning), new cough or breathlessness, fainting or palpitations, jaundice or dark urine, bleeding, severe headache or very high home blood pressure, rash with fever in the first weeks (selpercatinib), new abdominal swelling or an enlarging effusion (chylous effusion with selpercatinib), and new hip or knee pain or limp in adolescents. [^1][^2][^21]",
+   "source_ids": [
+    "s1",
+    "s2",
+    "s21"
+   ],
+   "location": "[1] Sections 1, 2.1 to 2.8, 5.1 to 5.11, 6.1 (LIBRETTO-001, LIBRETTO-121, LIBRETTO-431 tables), 7, 8, 12.3, 14.1, 17. Full SPL XML read 2026-12-14. | [2] Boxed warning, sections 1, 2.1 to 2.5, 5.1 to 5.8, 6.1 (ARROW and AcceleRET-Lung), 7, 8, 12.3, 14.1, 17. Full SPL XML read 2026-12-14. | [21] Abstract and Results (cohort 2). Retrieved 2026-12-14.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-105",
+   "file": "evidence.md",
+   "section": "Counseling, toxicity, and monitoring > On-treatment monitoring",
+   "source_line": 105,
+   "text": "- Persistent effects to discuss: edema, dry mouth and diarrhea are common with selpercatinib, constipation and edema with pralsetinib; most hypertension is managed with antihypertensives rather than stopping the drug. [^1][^2]",
+   "source_ids": [
+    "s1",
+    "s2"
+   ],
+   "location": "[1] Sections 1, 2.1 to 2.8, 5.1 to 5.11, 6.1 (LIBRETTO-001, LIBRETTO-121, LIBRETTO-431 tables), 7, 8, 12.3, 14.1, 17. Full SPL XML read 2026-12-14. | [2] Boxed warning, sections 1, 2.1 to 2.5, 5.1 to 5.8, 6.1 (ARROW and AcceleRET-Lung), 7, 8, 12.3, 14.1, 17. Full SPL XML read 2026-12-14.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-111",
+   "file": "evidence.md",
+   "section": "Surveillance and treatment de-escalation",
+   "source_line": 111,
+   "text": "| LIBRETTO-431 | Weeks 6 and 12, then every 9 weeks for the first year, then every 12 weeks; intracranial imaging for all patients after a protocol amendment [^7] |",
+   "source_ids": [
+    "s7"
+   ],
+   "location": "[7] Full text: Methods, Results, Tables 1 to 3. Supplement and protocol not retrieved. Retrieved 2026-12-14.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-112",
+   "file": "evidence.md",
+   "section": "Surveillance and treatment de-escalation",
+   "source_line": 112,
+   "text": "| LIBRETTO-001 | Every 8 weeks for 1 year, then every 12 weeks; patients with baseline brain metastases had brain imaging at each assessment [^9][^10] |",
+   "source_ids": [
+    "s9",
+    "s10"
+   ],
+   "location": "[9] Open-access full text: Methods, Results, safety. Retrieved 2026-12-14. | [10] Abstract and methods. Retrieved 2026-12-14.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-114",
+   "file": "evidence.md",
+   "section": "Surveillance and treatment de-escalation",
+   "source_line": 114,
+   "text": "- These are trial assessment schedules, not a validated surveillance cadence. Include brain MRI given the CNS-progression data, and image early for new neurologic or respiratory symptoms. [^7][^10][^11]",
+   "source_ids": [
+    "s7",
+    "s10",
+    "s11"
+   ],
+   "location": "[7] Full text: Methods, Results, Tables 1 to 3. Supplement and protocol not retrieved. Retrieved 2026-12-14. | [10] Abstract and methods. Retrieved 2026-12-14. | [11] Abstract. Retrieved 2026-12-14.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-115",
+   "file": "evidence.md",
+   "section": "Surveillance and treatment de-escalation",
+   "source_line": 115,
+   "text": "- Continue an effective RET inhibitor indefinitely; no study supports elective stopping after response, fixed duration or ctDNA-guided discontinuation. [^1][^2]",
+   "source_ids": [
+    "s1",
+    "s2"
+   ],
+   "location": "[1] Sections 1, 2.1 to 2.8, 5.1 to 5.11, 6.1 (LIBRETTO-001, LIBRETTO-121, LIBRETTO-431 tables), 7, 8, 12.3, 14.1, 17. Full SPL XML read 2026-12-14. | [2] Boxed warning, sections 1, 2.1 to 2.5, 5.1 to 5.8, 6.1 (ARROW and AcceleRET-Lung), 7, 8, 12.3, 14.1, 17. Full SPL XML read 2026-12-14.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-122",
+   "file": "evidence.md",
+   "section": "Landmark evidence",
+   "source_line": 122,
+   "text": "| LIBRETTO-431 (phase 3, open label) | Unresectable IIIB to IV nonsquamous NSCLC, no prior systemic therapy for advanced disease, ECOG 0 to 2, stable brain metastases allowed, other drivers excluded; enrolled March 2020 to August 2022 | 261 randomized (159 vs 102); primary ITT-pembrolizumab population 212 (129 vs 83); safety 256 | Selpercatinib 160 mg twice daily until progression | Pemetrexed plus carboplatin or cisplatin for 4 cycles then pemetrexed maintenance, with or without pembrolizumab (max 35 cycles); optional crossover to selpercatinib after progression confirmed by blinded central review | BICR PFS 24.8 (16.9 to NE) vs 11.2 (8.8 to 16.8) months, HR 0.46 (0.31 to 0.70). ITT: HR 0.48 (0.33 to 0.70). ORR 84% vs 65%. Interim OS (28.6% information fraction) HR 0.96 (0.50 to 1.83) ITT-pembrolizumab and 1.04 (0.58 to 1.87) ITT; updated descriptive OS in ITT (43% of prespecified events) HR 1.26 (0.78 to 2.04) [^1][^7] | DOR 24.2 (17.9 to NE) vs 11.5 (9.7 to 23.3) months; median PFS follow-up 19.4 and 18.9 months; cutoff 1 May 2023 [^7] | Grade ≥3 70% vs 57%; ALT grade ≥3 22%, hypertension 20%, QTc 9% [^7] | Practice-defining first-line PFS benefit. OS not improved at descriptive analysis amid heavy crossover; 54% enrolled in East Asia [^7][^17] |",
+   "source_ids": [
+    "s1",
+    "s7",
+    "s17"
+   ],
+   "location": "[1] Sections 1, 2.1 to 2.8, 5.1 to 5.11, 6.1 (LIBRETTO-001, LIBRETTO-121, LIBRETTO-431 tables), 7, 8, 12.3, 14.1, 17. Full SPL XML read 2026-12-14. | [7] Full text: Methods, Results, Tables 1 to 3. Supplement and protocol not retrieved. Retrieved 2026-12-14. | [17] Abstract only. Retrieved 2026-12-14.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-123",
+   "file": "evidence.md",
+   "section": "Landmark evidence",
+   "source_line": 123,
+   "text": "| LIBRETTO-001 (selpercatinib phase 1/2) | Advanced RET fusion NSCLC, age ≥12 where permitted, ECOG 0 to 2, QTcF ≤470 ms, stable brain metastases allowed; separate treatment-naive and platinum-pretreated cohorts | 69 treatment-naive and 247 platinum-pretreated (cutoff 15 June 2021). The 2020 NEJM sets (39 and 105) are subsets; do not add | 160 mg twice daily in phase 2 (phase 1 doses 20 mg daily to 240 mg twice daily) until progression; continuation beyond progression allowed with sponsor approval | None (single-arm) | IRC ORR 84% (73 to 92) and 61% (55 to 67). Median PFS 22.0 (13.8 to NE) and 24.9 (19.3 to NE) months; OS not estimable. Intracranial ORR 85% (65 to 96), n=26 [^1][^8][^9] | IRC DOR 20.2 (13.0 to NE) months in 58 treatment-naive responders and 28.6 (20.4 to NE) months in platinum-pretreated responders (count not stated in the text reviewed); DOR follow-up 20.3 and 21.2 months [^9] | Full safety set n=796: grade ≥3 treatment-emergent hypertension 19.7%, ALT 11.4%, AST 8.8%, QT 4.8% [^9] | Registrational single-arm basis; supports use after platinum with or without immunotherapy [^1][^9] |",
+   "source_ids": [
+    "s1",
+    "s8",
+    "s9"
+   ],
+   "location": "[1] Sections 1, 2.1 to 2.8, 5.1 to 5.11, 6.1 (LIBRETTO-001, LIBRETTO-121, LIBRETTO-431 tables), 7, 8, 12.3, 14.1, 17. Full SPL XML read 2026-12-14. | [8] Author manuscript full text: Methods, Results. Retrieved 2026-12-14. | [9] Open-access full text: Methods, Results, safety. Retrieved 2026-12-14.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-124",
+   "file": "evidence.md",
+   "section": "Landmark evidence",
+   "source_line": 124,
+   "text": "| ARROW (pralsetinib phase 1/2), final analysis | Locally advanced or metastatic RET fusion NSCLC; ECOG 0 to 2, then 0 to 1 after a July 2018 amendment; treatment-naive patients before the 11 July 2019 amendment had to be ineligible for platinum; CNS metastases allowed without progressive neurologic symptoms or a corticosteroid increase | Efficacy 281 (116 naive, 141 prior platinum); measurable 259 (106 and 130); data lock 20 May 2024. Label sets 107 and 130 | 400 mg daily until progression | None (single-arm) | BICR ORR 78% (69 to 86) naive and 63% (54 to 71) prior platinum. PFS 12.1 (9.2 to 16.6) and 16.4 (11.4 to 23.5) months. OS 50.1 (28.3 to NR) and 39.7 (27.8 to 53.2) months. CNS ORR 53% (8/15) [^12] | DOR 13.4 (9.4 to 21.7) and 31.8 (15.1 to 40.4) months in 83 and 82 responders (measurable disease by BICR; DOR assessor not restated in the final paper); DOR follow-up 42.3 and 50.3 months [^12] | Grade ≥3 treatment-related anemia 21%, hypertension 15%, neutrophils 13%; grade ≥3 treatment-related severe infection 7%; 3 treatment-related deaths [^12] | Labeled alternative; shorter first-line PFS than selpercatinib cross-trial, and 47 naive patients were platinum-ineligible [^12] |",
+   "source_ids": [
+    "s12"
+   ],
+   "location": "[12] Open-access full text: Methods, Results, Table 2, appendix tables A1 to A4. Retrieved 2026-12-14.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-125",
+   "file": "evidence.md",
+   "section": "Landmark evidence",
+   "source_line": 125,
+   "text": "| AcceleRET-Lung (pralsetinib phase 3, terminated) | Locally advanced or metastatic RET fusion NSCLC, no systemic therapy for metastatic disease, ECOG 0 to 1 | 223 randomized (110 vs 113); safety 108 vs 104 | 400 mg daily until progression | Investigator-choice platinum doublet with or without pembrolizumab; crossover | Investigator PFS 18.7 (11.1 to 25.2) vs 9.0 (7.1 to 11.5) months, HR 0.59 (0.42 to 0.84). ORR 65.5% vs 41.6%. OS HR 1.09 (0.65 to 1.85) [^13] | Investigator DOR 20.6 (17.2 to 31.8) vs 9.7 (7.6 to 15.9) months in 72 and 47 responders; posted HR 0.48 (0.28 to 0.80); follow-up duration not posted [^13] | Infections 72% vs 52%; opportunistic infections 20% vs 6% (label) [^2] | Registry results only, no peer-reviewed publication found in PubMed on 2026-12-14; early termination for commercial reasons; investigator-assessed endpoint [^13] |",
+   "source_ids": [
+    "s2",
+    "s13"
+   ],
+   "location": "[2] Boxed warning, sections 1, 2.1 to 2.5, 5.1 to 5.8, 6.1 (ARROW and AcceleRET-Lung), 7, 8, 12.3, 14.1, 17. Full SPL XML read 2026-12-14. | [13] Status, why stopped, eligibility, outcome measures (PFS, ORR, OS). Retrieved 2026-12-14.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-126",
+   "file": "evidence.md",
+   "section": "Landmark evidence",
+   "source_line": 126,
+   "text": "| LIBRETTO-432 (adjuvant selpercatinib) | Stage IB to IIIA RET fusion NSCLC after curative surgery or radiotherapy (with adjuvant therapy if applicable) | 151 randomized (75 vs 76); primary population stage II to IIIA n=109 | Selpercatinib up to 3 years | Placebo | Investigator EFS at 2 years 92% vs 61%, HR 0.17 (0.06 to 0.51) in stage II to IIIA; 94% vs 70%, HR 0.16 (0.06 to 0.48) in IB to IIIA [^14] | Not applicable; median follow-up 24 and 27 months [^14] | Grade ≥3 ALT 17%, AST 19% [^14] | Pointer for early stage: OS is a secondary end point not reported in the abstract (3 deaths, all placebo); not FDA-labeled as of the November 2026 label [^1][^14] |",
+   "source_ids": [
+    "s1",
+    "s14"
+   ],
+   "location": "[1] Sections 1, 2.1 to 2.8, 5.1 to 5.11, 6.1 (LIBRETTO-001, LIBRETTO-121, LIBRETTO-431 tables), 7, 8, 12.3, 14.1, 17. Full SPL XML read 2026-12-14. | [14] Abstract only. Retrieved 2026-12-14.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-127",
+   "file": "evidence.md",
+   "section": "Landmark evidence",
+   "source_line": 127,
+   "text": "| IMMUNOTARGET (contrary evidence) | Driver-positive NSCLC on ICI monotherapy, retrospective | 16 RET of 551 | PD-1/PD-L1 monotherapy | None (retrospective registry) | RET ORR 6%; median PFS 2.1 months [^18] | Not reported for RET [^18] | Not reported by driver [^18] | Supports not using ICI monotherapy in place of a RET inhibitor [^18] |",
+   "source_ids": [
+    "s18"
+   ],
+   "location": "[18] Abstract. Retrieved 2026-12-14.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-129",
+   "file": "evidence.md",
+   "section": "Landmark evidence",
+   "source_line": 129,
+   "text": "- The main negative boundaries: OS benefit for first-line selpercatinib is not shown; no RET inhibitor has been compared head-to-head; and no therapy is approved or prospectively validated after progression on a selective RET inhibitor. [^1][^7][^17]",
+   "source_ids": [
+    "s1",
+    "s7",
+    "s17"
+   ],
+   "location": "[1] Sections 1, 2.1 to 2.8, 5.1 to 5.11, 6.1 (LIBRETTO-001, LIBRETTO-121, LIBRETTO-431 tables), 7, 8, 12.3, 14.1, 17. Full SPL XML read 2026-12-14. | [7] Full text: Methods, Results, Tables 1 to 3. Supplement and protocol not retrieved. Retrieved 2026-12-14. | [17] Abstract only. Retrieved 2026-12-14.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-133",
+   "file": "evidence.md",
+   "section": "Landmark evidence > Eligibility and analyzed subsets",
+   "source_line": 133,
+   "text": "- LIBRETTO-431: adults with nonsquamous unresectable IIIB to IV disease and no prior systemic therapy for advanced disease; fusion by local or sponsor NGS or PCR, validated by the sponsor; active cardiovascular disease, uncontrolled infection and uncontrolled effusions excluded. Randomization changed from 1:1 to 2:1 by amendment (final 1.6:1), and serial intracranial imaging for all patients was added by amendment. The ITT-pembrolizumab population (investigator intended pembrolizumab before randomization) was tested first, then ITT. [^7]",
+   "source_ids": [
+    "s7"
+   ],
+   "location": "[7] Full text: Methods, Results, Tables 1 to 3. Supplement and protocol not retrieved. Retrieved 2026-12-14.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-134",
+   "file": "evidence.md",
+   "section": "Landmark evidence > Eligibility and analyzed subsets",
+   "source_line": 134,
+   "text": "- LIBRETTO-001: the label efficacy sets (69 naive, 247 platinum-pretreated) match the 2023 JCO sets; the 2020 NEJM sets are earlier subsets of the same patients. Phase 1 patients started at doses from 20 mg daily to 240 mg twice daily. [^1][^8][^9]",
+   "source_ids": [
+    "s1",
+    "s8",
+    "s9"
+   ],
+   "location": "[1] Sections 1, 2.1 to 2.8, 5.1 to 5.11, 6.1 (LIBRETTO-001, LIBRETTO-121, LIBRETTO-431 tables), 7, 8, 12.3, 14.1, 17. Full SPL XML read 2026-12-14. | [8] Author manuscript full text: Methods, Results. Retrieved 2026-12-14. | [9] Open-access full text: Methods, Results, safety. Retrieved 2026-12-14.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-135",
+   "file": "evidence.md",
+   "section": "Landmark evidence > Eligibility and analyzed subsets",
+   "source_line": 135,
+   "text": "- ARROW: efficacy and safety populations are identical (281); response used the measurable-disease subset (259). Before the July 2019 amendment, treatment-naive patients (n=47) had to be ineligible for platinum chemotherapy; afterwards (n=69) they were eligible regardless of platinum eligibility. [^12]",
+   "source_ids": [
+    "s12"
+   ],
+   "location": "[12] Open-access full text: Methods, Results, Table 2, appendix tables A1 to A4. Retrieved 2026-12-14.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-136",
+   "file": "evidence.md",
+   "section": "Landmark evidence > Eligibility and analyzed subsets",
+   "source_line": 136,
+   "text": "- AcceleRET-Lung: adjuvant or neoadjuvant therapy allowed if recurrence was at least 6 months after completion; pneumonitis within 12 months excluded. [^13]",
+   "source_ids": [
+    "s13"
+   ],
+   "location": "[13] Status, why stopped, eligibility, outcome measures (PFS, ORR, OS). Retrieved 2026-12-14.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-137",
+   "file": "evidence.md",
+   "section": "Landmark evidence > Eligibility and analyzed subsets",
+   "source_line": 137,
+   "text": "- LIBRETTO-432 registry: stage IB, II or IIIA after definitive surgery or radiotherapy; prior selective RET inhibitor and QTcF >470 ms excluded. The staging edition and full protocol were not reviewed. [^15]",
+   "source_ids": [
+    "s15"
+   ],
+   "location": "[15] Status, eligibility. Current registry only. Retrieved 2026-12-14.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-138",
+   "file": "evidence.md",
+   "section": "Landmark evidence > Eligibility and analyzed subsets",
+   "source_line": 138,
+   "text": "- Gaps: LIBRETTO-431 and LIBRETTO-001 protocols and supplements were not read; amendment-to-enrollment mapping is not certified; ARROW supplement read only as embedded appendix tables. Current registry eligibility is not historical eligibility. [^7][^9][^15][^32][^33][^34]",
+   "source_ids": [
+    "s7",
+    "s9",
+    "s15",
+    "s32",
+    "s33",
+    "s34"
+   ],
+   "location": "[7] Full text: Methods, Results, Tables 1 to 3. Supplement and protocol not retrieved. Retrieved 2026-12-14. | [9] Open-access full text: Methods, Results, safety. Retrieved 2026-12-14. | [15] Status, eligibility. Current registry only. Retrieved 2026-12-14. | [32] Status, primary outcomes. Retrieved 2026-12-14. | [33] Status. Retrieved 2026-12-14. | [34] Status. Retrieved 2026-12-14.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-144",
+   "file": "evidence.md",
+   "section": "Upcoming research",
+   "source_line": 144,
+   "text": "| LIBRETTO-432, NCT04819100 | Phase 3 adjuvant selpercatinib vs placebo | Peer-reviewed primary EFS result (NEJM 2026); active, not recruiting; OS is a secondary end point not reported in the abstract; no US adjuvant label [^1][^14][^15] |",
+   "source_ids": [
+    "s1",
+    "s14",
+    "s15"
+   ],
+   "location": "[1] Sections 1, 2.1 to 2.8, 5.1 to 5.11, 6.1 (LIBRETTO-001, LIBRETTO-121, LIBRETTO-431 tables), 7, 8, 12.3, 14.1, 17. Full SPL XML read 2026-12-14. | [14] Abstract only. Retrieved 2026-12-14. | [15] Status, eligibility. Current registry only. Retrieved 2026-12-14.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-145",
+   "file": "evidence.md",
+   "section": "Upcoming research",
+   "source_line": 145,
+   "text": "| LIBRETTO-431 OS, NCT04194944 | Final OS analysis | Active, not recruiting; only interim and descriptive OS reported [^1][^32] |",
+   "source_ids": [
+    "s1",
+    "s32"
+   ],
+   "location": "[1] Sections 1, 2.1 to 2.8, 5.1 to 5.11, 6.1 (LIBRETTO-001, LIBRETTO-121, LIBRETTO-431 tables), 7, 8, 12.3, 14.1, 17. Full SPL XML read 2026-12-14. | [32] Status, primary outcomes. Retrieved 2026-12-14.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-146",
+   "file": "evidence.md",
+   "section": "Upcoming research",
+   "source_line": 146,
+   "text": "| MARGARET, NCT04683250 (vepafestinib, TAS0953/HM06) | Phase 1/2; expansion cohorts in RET inhibitor-naive and selective RET inhibitor-pretreated NSCLC | Recruiting; estimated primary completion March 2030; investigational [^35] |",
+   "source_ids": [
+    "s35"
+   ],
+   "location": "[35] Status, cohorts. Retrieved 2026-12-14.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-147",
+   "file": "evidence.md",
+   "section": "Upcoming research",
+   "source_line": 147,
+   "text": "| NCT05443126 (EP0031, lunbotinib) | Phase 1/2 including combination with platinum-doublet chemotherapy; first-line and post-selective RET inhibitor cohorts (post-inhibitor combination cohort closed to recruitment) | Recruiting; investigational [^36] |",
+   "source_ids": [
+    "s36"
+   ],
+   "location": "[36] Status, arms. Retrieved 2026-12-14.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-148",
+   "file": "evidence.md",
+   "section": "Upcoming research",
+   "source_line": 148,
+   "text": "| NCT05241834 (LOXO-260) | Phase 1 after a prior selective RET inhibitor | Completed; results not reviewed [^37] |",
+   "source_ids": [
+    "s37"
+   ],
+   "location": "[37] Status, eligibility. Retrieved 2026-12-14.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-149",
+   "file": "evidence.md",
+   "section": "Upcoming research",
+   "source_line": 149,
+   "text": "| NCT05845671 | Amivantamab plus a RET inhibitor after TKI progression | Active, not recruiting; investigational [^38] |",
+   "source_ids": [
+    "s38"
+   ],
+   "location": "[38] Status, arms. Retrieved 2026-12-14.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "evidence-line-158",
+   "file": "evidence.md",
+   "section": "Guideline references",
+   "source_line": 158,
+   "text": "- CAP/IASLC/AMP 2018 molecular testing guideline (abstract) informs testing scope. NCI PDQ (latest updates 27 October 2026) was used only for staging edition. ESMO and ASCO RET recommendations were not reviewed. [^30][^31]",
+   "source_ids": [
+    "s30",
+    "s31"
+   ],
+   "location": "[30] Abstract only. Retrieved 2026-12-14. | [31] Stage Information (AJCC version 9); treatment option table. First 100,000 characters read 2026-12-14.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "dotphrase-line-2",
+   "file": "dotphrase.md",
+   "section": "Epic trigger",
+   "source_line": 2,
+   "text": "- Counseling. Advanced RET fusion-positive NSCLC; goal is prolonged disease control, not cure. In the randomized LIBRETTO-431 trial, first-line selpercatinib kept the cancer controlled for a median of about 25 months vs 11 months with platinum-pemetrexed plus pembrolizumab, and tumors shrank in about 84 in 100 vs 65 in 100; living longer has not been shown so far (about 3 in 4 patients whose cancer grew on chemotherapy then received selpercatinib). Pralsetinib shrank tumors in about 78 in 100 untreated patients in a single-arm study with no peer-reviewed randomized comparator. After prior platinum chemotherapy, responses were about 61 in 100 (selpercatinib) and 63 in 100 (pralsetinib), both single-arm. Immunotherapy alone works poorly in RET-driven cancer. Discussed brain-metastasis activity and side effects. [^1][^2][^7][^12][^18]",
+   "source_ids": [
+    "s1",
+    "s2",
+    "s7",
+    "s12",
+    "s18"
+   ],
+   "location": "[1] Sections 1, 2.1 to 2.8, 5.1 to 5.11, 6.1 (LIBRETTO-001, LIBRETTO-121, LIBRETTO-431 tables), 7, 8, 12.3, 14.1, 17. Full SPL XML read 2026-12-14. | [2] Boxed warning, sections 1, 2.1 to 2.5, 5.1 to 5.8, 6.1 (ARROW and AcceleRET-Lung), 7, 8, 12.3, 14.1, 17. Full SPL XML read 2026-12-14. | [7] Full text: Methods, Results, Tables 1 to 3. Supplement and protocol not retrieved. Retrieved 2026-12-14. | [12] Open-access full text: Methods, Results, Table 2, appendix tables A1 to A4. Retrieved 2026-12-14. | [18] Abstract. Retrieved 2026-12-14.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "dotphrase-line-3",
+   "file": "dotphrase.md",
+   "section": "Epic trigger",
+   "source_line": 3,
+   "text": "- Decision. RET assay, specimen and fusion partner ***. Brain MRI result ***. Prior platinum, immunotherapy and any RET inhibitor with dates and reason stopped (progression vs intolerance) ***. Resistance testing at progression (RET G810, MET amplification, other) ***. Chosen drug ***. Selpercatinib label: locally advanced or metastatic; pralsetinib label: metastatic. Post-RET-inhibitor options are clinical trials or chemotherapy; next-generation RET inhibitors are investigational. [^1][^2][^22][^35]",
+   "source_ids": [
+    "s1",
+    "s2",
+    "s22",
+    "s35"
+   ],
+   "location": "[1] Sections 1, 2.1 to 2.8, 5.1 to 5.11, 6.1 (LIBRETTO-001, LIBRETTO-121, LIBRETTO-431 tables), 7, 8, 12.3, 14.1, 17. Full SPL XML read 2026-12-14. | [2] Boxed warning, sections 1, 2.1 to 2.5, 5.1 to 5.8, 6.1 (ARROW and AcceleRET-Lung), 7, 8, 12.3, 14.1, 17. Full SPL XML read 2026-12-14. | [22] Abstract. Retrieved 2026-12-14. | [35] Status, cohorts. Retrieved 2026-12-14.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "dotphrase-line-4",
+   "file": "dotphrase.md",
+   "section": "Epic trigger",
+   "source_line": 4,
+   "text": "- Labs/NGS. Tissue NGS with RNA fusion testing if DNA panel negative ***. Plasma used to rule in only; tissue if plasma negative ***. Baseline: ALT/AST, blood pressure, ECG with QTc, electrolytes, TSH (selpercatinib); ALT/AST, blood pressure, tuberculosis screening if high risk (pralsetinib); pregnancy test. [^1][^2][^27][^28][^30]",
+   "source_ids": [
+    "s1",
+    "s2",
+    "s27",
+    "s28",
+    "s30"
+   ],
+   "location": "[1] Sections 1, 2.1 to 2.8, 5.1 to 5.11, 6.1 (LIBRETTO-001, LIBRETTO-121, LIBRETTO-431 tables), 7, 8, 12.3, 14.1, 17. Full SPL XML read 2026-12-14. | [2] Boxed warning, sections 1, 2.1 to 2.5, 5.1 to 5.8, 6.1 (ARROW and AcceleRET-Lung), 7, 8, 12.3, 14.1, 17. Full SPL XML read 2026-12-14. | [27] Open-access full text: Results, Figures 1 to 3. Retrieved 2026-12-14. | [28] Abstract. Retrieved 2026-12-14. | [30] Abstract only. Retrieved 2026-12-14.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "dotphrase-line-5",
+   "file": "dotphrase.md",
+   "section": "Epic trigger",
+   "source_line": 5,
+   "text": "- Meds. Selpercatinib 160 mg twice daily if 50 kg or more, 120 mg twice daily if under 50 kg; avoid PPIs, H2 blockers and antacids (if needed: with food for PPI, 2 hours before or 10 hours after H2 blocker, 2 hours apart from antacid); missed dose only if more than 6 hours before the next. Pralsetinib 400 mg once daily on an empty stomach (nothing 2 hours before, 1 hour after); missed dose same day. Interaction review (CYP3A inhibitors/inducers, P-gp inhibitors for pralsetinib, QT drugs for selpercatinib) ***. Hold before elective surgery (selpercatinib 7 days, pralsetinib 5 days). Contraception: selpercatinib 1 week after last dose; pralsetinib nonhormonal for 2 weeks (female) and 1 week (male). No breastfeeding for 1 week. [^1][^2]",
+   "source_ids": [
+    "s1",
+    "s2"
+   ],
+   "location": "[1] Sections 1, 2.1 to 2.8, 5.1 to 5.11, 6.1 (LIBRETTO-001, LIBRETTO-121, LIBRETTO-431 tables), 7, 8, 12.3, 14.1, 17. Full SPL XML read 2026-12-14. | [2] Boxed warning, sections 1, 2.1 to 2.5, 5.1 to 5.8, 6.1 (ARROW and AcceleRET-Lung), 7, 8, 12.3, 14.1, 17. Full SPL XML read 2026-12-14.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "dotphrase-line-6",
+   "file": "dotphrase.md",
+   "section": "Epic trigger",
+   "source_line": 6,
+   "text": "- Safety. Call for fever or infection signs (pralsetinib: serious and opportunistic infections, boxed warning), new cough or breathlessness, fainting or palpitations, yellow skin or dark urine, bleeding, rash with fever or joint pain in the first weeks (selpercatinib allergy reaction), headache or very high home blood pressure readings, new swelling of the belly or worsening breathlessness from fluid. Adolescents: hip or knee pain or a limp. [^1][^2][^21]",
+   "source_ids": [
+    "s1",
+    "s2",
+    "s21"
+   ],
+   "location": "[1] Sections 1, 2.1 to 2.8, 5.1 to 5.11, 6.1 (LIBRETTO-001, LIBRETTO-121, LIBRETTO-431 tables), 7, 8, 12.3, 14.1, 17. Full SPL XML read 2026-12-14. | [2] Boxed warning, sections 1, 2.1 to 2.5, 5.1 to 5.8, 6.1 (ARROW and AcceleRET-Lung), 7, 8, 12.3, 14.1, 17. Full SPL XML read 2026-12-14. | [21] Abstract and Results (cohort 2). Retrieved 2026-12-14.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "dotphrase-line-7",
+   "file": "dotphrase.md",
+   "section": "Epic trigger",
+   "source_line": 7,
+   "text": "- Follow-up. ALT/AST every 2 weeks for 3 months then monthly; blood pressure at 1 week then at least monthly; selpercatinib ECG, electrolytes and TSH periodically. Imaging *** (not a validated cadence; trial schedules were LIBRETTO-431 weeks 6 and 12, then every 9 weeks in year 1, then every 12 weeks; LIBRETTO-001 every 8 weeks for 1 year, then every 12 weeks); brain MRI for all is an author suggestion. Continue while effective and tolerated; no planned stop. Early-stage resected disease: adjuvant selpercatinib (LIBRETTO-432) improved event-free survival vs placebo; overall survival not reported in the abstract; not FDA-labeled ***. [^1][^2][^7][^9][^14]",
+   "source_ids": [
+    "s1",
+    "s2",
+    "s7",
+    "s9",
+    "s14"
+   ],
+   "location": "[1] Sections 1, 2.1 to 2.8, 5.1 to 5.11, 6.1 (LIBRETTO-001, LIBRETTO-121, LIBRETTO-431 tables), 7, 8, 12.3, 14.1, 17. Full SPL XML read 2026-12-14. | [2] Boxed warning, sections 1, 2.1 to 2.5, 5.1 to 5.8, 6.1 (ARROW and AcceleRET-Lung), 7, 8, 12.3, 14.1, 17. Full SPL XML read 2026-12-14. | [7] Full text: Methods, Results, Tables 1 to 3. Supplement and protocol not retrieved. Retrieved 2026-12-14. | [9] Open-access full text: Methods, Results, safety. Retrieved 2026-12-14. | [14] Abstract only. Retrieved 2026-12-14.",
+   "verification": "author-source-checked-review-pending"
+  }
+ ],
+ "readouts": [
+  {
+   "id": "libretto-431",
+   "trial": "LIBRETTO-431 (NCT04194944)",
+   "n": "261 randomized (159 vs 102); ITT-pembrolizumab 212 (129 vs 83); safety 256 (158 vs 98)",
+   "population": "Unresectable IIIB-IV nonsquamous RET fusion NSCLC, no prior systemic therapy for advanced disease, ECOG 0-2",
+   "design": "Phase 3 open-label randomized (1:1 then 2:1; final 1.6:1); crossover permitted",
+   "intervention": "Selpercatinib 160 mg BID until progression",
+   "comparator": "Pemetrexed + carboplatin/cisplatin x4 then pemetrexed maintenance, +/- pembrolizumab (max 35 cycles)",
+   "endpoint": "BICR PFS (ITT-pembrolizumab then ITT)",
+   "result": "PFS 24.8 (16.9-NE) vs 11.2 (8.8-16.8) mo, HR 0.46 (0.31-0.70); ITT HR 0.48 (0.33-0.70); ORR 84% vs 65%; DOR 24.2 vs 11.5 mo; interim OS (28.6% information fraction) HR 0.96 (0.50-1.83) ITT-pembro, 1.04 (0.58-1.87) ITT; label updated descriptive OS in overall ITT at 43% of prespecified events HR 1.26 (0.78-2.04); crossover only after BICR-confirmed progression; NSCLC-SAQ baseline completion 71% vs 69%; IC ORR 82% (14/17) vs 58% (7/12); csHR CNS progression 0.28 (0.12-0.68); cutoff 2023-05-01",
+   "source_ids": [
+    "s1",
+    "s7",
+    "s11"
+   ],
+   "location": "NEJM Results, Tables 1-2; USPI 14.1 Table 17 and OS paragraph; JCO 2024 abstract",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "libretto-001",
+   "trial": "LIBRETTO-001 (NCT03157128)",
+   "n": "69 treatment-naive, 247 platinum-pretreated (2021-06-15 cutoff); NEJM 2020 39/105 are subsets; label safety 857",
+   "population": "Advanced RET fusion NSCLC, ECOG 0-2, QTcF<=470",
+   "design": "Phase 1/2 single-arm",
+   "intervention": "Selpercatinib 160 mg BID",
+   "comparator": "None",
+   "endpoint": "IRC ORR",
+   "result": "ORR 84% (73-92) and 61% (55-67); DOR 20.2 and 28.6 mo; PFS 22.0 (13.8-NE) and 24.9 (19.3-NE) mo; IC ORR 85% (65-96) n=26",
+   "source_ids": [
+    "s1",
+    "s8",
+    "s9",
+    "s10"
+   ],
+   "location": "USPI 14.1 Tables 15-16; JCO 2023 abstract and Results; NEJM 2020 abstract",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "arrow-final",
+   "trial": "ARROW (NCT03037385) final",
+   "n": "281 efficacy/safety (116 naive, 141 prior platinum); measurable 259 (106, 130); label 107 and 130",
+   "population": "Locally advanced/metastatic RET fusion NSCLC; ECOG 0-2 then 0-1 (July 2018 amendment); pre-July-2019 naive cohort platinum-ineligible (n=47)",
+   "design": "Phase 1/2 single-arm",
+   "intervention": "Pralsetinib 400 mg daily",
+   "comparator": "None",
+   "endpoint": "BICR ORR, safety",
+   "result": "ORR 78% (69-86) and 63% (54-71); DOR 13.4 (9.4-21.7) and 31.8 (15.1-40.4); PFS 12.1 (9.2-16.6) and 16.4 (11.4-23.5); OS 50.1 (28.3-NR) and 39.7 (27.8-53.2); CNS ORR 53% (8/15); data lock 2024-05-20",
+   "source_ids": [
+    "s2",
+    "s12"
+   ],
+   "location": "JCO 2026 Table 2, appendix A1-A4; USPI 14.1 Tables 10-11",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "acceleret-lung",
+   "trial": "AcceleRET-Lung (NCT04222972)",
+   "n": "223 randomized (110 pralsetinib, 113 SOC); label safety 108 vs 104",
+   "population": "RET fusion NSCLC without systemic therapy for metastatic disease, ECOG 0-1",
+   "design": "Phase 3 randomized, terminated (commercial)",
+   "intervention": "Pralsetinib 400 mg daily",
+   "comparator": "Platinum doublet +/- pembrolizumab",
+   "endpoint": "Investigator PFS",
+   "result": "PFS 18.7 (11.1-25.2) vs 9.0 (7.1-11.5) mo, HR 0.59 (0.42-0.84); ORR 65.5% vs 41.6%; OS HR 1.09 (0.65-1.85); investigator DOR 20.6 (17.2-31.8) vs 9.7 (7.6-15.9) mo in 72 vs 47 responders, posted HR 0.48 (0.28-0.80), follow-up not posted; infections 72% vs 52% (fatal 7% pralsetinib)",
+   "source_ids": [
+    "s13",
+    "s2"
+   ],
+   "location": "ClinicalTrials.gov posted results outcome measures; USPI 5.1 and 6.1",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "libretto-432",
+   "trial": "LIBRETTO-432 (NCT04819100)",
+   "n": "151 (75 vs 76); stage II-IIIA 109",
+   "population": "Stage IB-IIIA after definitive therapy",
+   "design": "Phase 3 double-blind placebo-controlled",
+   "intervention": "Selpercatinib up to 3 years",
+   "comparator": "Placebo",
+   "endpoint": "Investigator EFS stage II-IIIA",
+   "result": "2-y EFS 92% vs 61%, HR 0.17 (0.06-0.51); IB-IIIA 94% vs 70%, HR 0.16 (0.06-0.48); grade>=3 ALT 17%, AST 19%",
+   "source_ids": [
+    "s14",
+    "s15"
+   ],
+   "location": "NEJM 2026 abstract; registry eligibility",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "immunotarget",
+   "trial": "IMMUNOTARGET",
+   "n": "16 RET of 551",
+   "population": "Driver-positive NSCLC on ICI monotherapy",
+   "design": "Retrospective registry",
+   "intervention": "PD-1/PD-L1 monotherapy",
+   "comparator": "None",
+   "endpoint": "PFS",
+   "result": "RET ORR 6%; median PFS 2.1 mo",
+   "source_ids": [
+    "s18"
+   ],
+   "location": "Ann Oncol 2019 abstract",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "libretto-431-control",
+   "trial": "LIBRETTO-431 control-arm secondary analysis",
+   "n": "83 chemoimmunotherapy, 19 chemotherapy",
+   "population": "LIBRETTO-431 control arm",
+   "design": "Nonrandomized secondary analysis",
+   "intervention": "Chemo + pembrolizumab",
+   "comparator": "Chemotherapy alone",
+   "endpoint": "PFS, OS",
+   "result": "BICR PFS 11.2 mo vs NR; no significant PFS (p=0.8) or OS (p>0.9) difference",
+   "source_ids": [
+    "s16"
+   ],
+   "location": "JTO 2026 abstract",
+   "verification": "author-source-checked-review-pending"
+  }
+ ],
+ "regimens": [
+  {
+   "id": "selpercatinib",
+   "name": "selpercatinib",
+   "population": "Adults, locally advanced or metastatic RET fusion+ NSCLC, FDA-approved test; no line restriction",
+   "dose": ">=50 kg 160 mg BID; <50 kg 120 mg BID (age >=12)",
+   "schedule": "Oral, with or without food; with food if on PPI",
+   "missed_dose": "Take only if >6 h until next dose; no repeat after vomiting",
+   "duration": "Until progression or unacceptable toxicity",
+   "reductions": "160->120->80->40 mg BID; stop if 3 reductions not tolerated",
+   "monitoring": "ALT/AST q2w x3 mo then monthly; BP at 1 wk then monthly; ECG, electrolytes, TSH baseline and periodic",
+   "interactions": "Avoid PPI/H2/antacids (timing rules); strong/moderate CYP3A inhibitors (reduce to 80/120 mg BID) and inducers; CYP2C8/CYP3A/P-gp/BCRP substrates; QT drugs",
+   "organ": "Severe hepatic: 80 mg BID; renal eGFR>=15 no change; ESRD not established",
+   "safety": "LIBRETTO-431 n=158: grade>=3 70% (NEJM), discontinuation 10%, fatal 4.4%",
+   "source_ids": [
+    "s1",
+    "s7"
+   ],
+   "location": "USPI 1, 2, 5, 6.1, 7, 8, 12.3",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "pralsetinib",
+   "name": "pralsetinib",
+   "population": "Adults, metastatic RET fusion+ NSCLC, FDA-approved test; regular approval 2023-08-09; US rights Rigel",
+   "dose": "400 mg daily",
+   "schedule": "Empty stomach: no food 2 h before, 1 h after",
+   "missed_dose": "Take same day; no repeat after vomiting",
+   "duration": "Until progression or unacceptable toxicity",
+   "reductions": "300->200->100 mg; stop if 100 not tolerated",
+   "monitoring": "ALT/AST q2w x3 mo then monthly; BP at 1 wk then monthly; TB screening if high risk; infection surveillance",
+   "interactions": "Strong/moderate CYP3A or P-gp inhibitors: 300 mg (200 mg if combined P-gp + strong CYP3A); inducers 600-800 mg from day 7; no acid-reducer interaction; hormonal contraceptives may fail",
+   "organ": "No hepatic adjustment; CLcr <15 not studied",
+   "safety": "ARROW NSCLC n=281: serious 65%, fatal 7%, discontinuation 20%; boxed warning 11/2026: serious bacterial, fungal, viral and opportunistic infections including TB, can lead to hospitalization or death; hold >=5 d before elective and >=2 wk after major surgery",
+   "source_ids": [
+    "s2",
+    "s3",
+    "s6"
+   ],
+   "location": "USPI boxed warning, 1, 2, 5, 6.1, 7, 8, 12.3",
+   "verification": "author-source-checked-review-pending"
+  }
+ ],
+ "eligibility_review": [
+  {
+   "trials": [
+    "LIBRETTO-431",
+    "LIBRETTO-001",
+    "ARROW",
+    "AcceleRET-Lung",
+    "LIBRETTO-432"
+   ],
+   "source_ids": [
+    "s1",
+    "s2",
+    "s7",
+    "s8",
+    "s9",
+    "s12",
+    "s13",
+    "s14",
+    "s15"
+   ],
+   "parent_eligibility": "LIBRETTO-431: adults, unresectable IIIB-IV nonsquamous, no prior systemic therapy for advanced disease, ECOG 0-2, stable brain mets, other drivers excluded (NEJM Methods). LIBRETTO-001: age >=12 where allowed, ECOG 0-2, QTcF<=470, any prior therapy (NEJM 2020 Methods; JCO 2023). ARROW: ECOG 0-2 then 0-1; naive pre-July-2019 platinum-ineligible (JCO 2026 Methods/appendix). AcceleRET-Lung: ECOG 0-1; prior (neo)adjuvant allowed if recurrence >=6 mo; pneumonitis within 12 mo excluded (current registry). LIBRETTO-432: stage IB-IIIA after definitive therapy; QTcF>470 excluded (current registry).",
+   "enrolled_vs_analyzed": "LIBRETTO-431 ITT 261 vs ITT-pembrolizumab 212 (primary) vs safety 256; CNS-pembrolizumab population 192. LIBRETTO-001 label/JCO 69+247; NEJM 2020 39+105 are subsets, not summed. ARROW efficacy 281 vs measurable 259 vs label 107+130. AcceleRET-Lung ITT 223 vs label safety 108+104.",
+   "protocol_version_vs_enrollment": "Not certified. LIBRETTO-431 amendments (randomization ratio, serial CNS imaging) and ARROW July 2019 amendment noted from publications; protocols/SAPs not read. Current registry eligibility not imposed on historical enrollees.",
+   "historical_protocol_gap": "LIBRETTO-431 protocol and supplement, LIBRETTO-001 protocol, LIBRETTO-432 full text and protocol, AcceleRET-Lung protocol not read."
+  }
+ ],
+ "limitations": [
+  "NCCN NSCLC text excluded on license grounds; reconciliation pending human/licensed review.",
+  "FDA 2022 selpercatinib NSCLC regular-approval notice returned HTTP 404 at both URL forms; selpercatinib approval status taken from current USPI section 1.1 (no accelerated-approval statement).",
+  "LIBRETTO-432, Cui 2026, Duke 2026, Liu 2026, Supplee 2019, CAP/IASLC/AMP 2018: abstracts only.",
+  "AcceleRET-Lung efficacy is registry-posted, investigator-assessed, not peer reviewed; no PubMed publication found 2026-12-14.",
+  "Gavreto label internal discrepancy: highlights discontinue for grade 3-4 ILD; Table 2 lists only grade 4. Chapter follows highlights and states the discrepancy.",
+  "Independent disease-specialist review (hash addc9efc) requested changes RET-SPEC-01 to 11; applied after source verification. RET-SPEC-09: ARROW ECOG amendment dated July 2018 per Besse 2026 Table 1 footnote d and Appendix Table A1 (author initially missed it by searching a mangled text rendering; corrected). RET-SPEC-04 wording follows Retevmo Table 3; RET-SPEC-12: Retevmo label internally inconsistent (5.6 discontinue for any recurrent hypersensitivity vs Table 3 discontinue for recurrent grade 3 or grade 4); both stated. Journal-editor minors RET-ED-01 to 09 applied after source verification; RET-ED-08 adapted: ARROW final paper does not restate the DOR assessor (measurable population BICR-defined) and LIBRETTO-001 JCO text gives no platinum-pretreated responder count. RET-SPEC-13 and RET-ED-10 applied (abstract-only OS qualifier; crossover confounding cited to LIBRETTO-431 NEJM Discussion). Approved 2026-12-14 at hash 4de2b161 by separate AI disease-specialist and journal-editor review agents (not human specialist sign-off); no findings remain open."
+ ],
+ "guideline_coverage": {
+  "nccn": "license-restricted-not-used-by-ai",
+  "version": null,
+  "bibliography_reconciled": false,
+  "note": "No NCCN text opened or used. Reconciliation pending licensed human review.",
+  "other": {
+   "cap_iaslc_amp_2018": "abstract read; testing scope",
+   "nci_pdq": "partial read (latest updates 10/27/2026); AJCC version 9 only",
+   "esmo": "not reviewed",
+   "asco": "not reviewed"
+  }
+ },
+ "coordinator_notices": {
+  "CURRENT_001_to_004": "Not applicable to RET agents; FDA withdrawn accelerated-approval list (current 2026-10-05) checked: only Gavreto RET-mutant MTC withdrawn 2023-07-20."
+ },
+ "integrity_ledger_precheck": "Most likely root causes for this artefact named before delivery: RC1 (unsourced specificity) and RC3 (qualifier loss in transit, e.g. LIBRETTO-431 analysis population, single-arm versus randomized).",
+ "publication_status": "approved-ai-review",
+ "publication_status_note": "Approved by separate AI disease-specialist and journal-editor review agents; see review.json for the approved content hash."
+}

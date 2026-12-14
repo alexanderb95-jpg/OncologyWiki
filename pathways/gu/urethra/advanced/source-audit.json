@@ -1,0 +1,1118 @@
+{
+  "schema_version": 1,
+  "setting_id": "gu/urethra/advanced",
+  "searched_at": "2026-10-21",
+  "review_scope": "2026-10-21 diagnostic/staging/workup, testing and practical-prescribing additions; prior audited trial readouts retained. Independent specialist/editor review pending.",
+  "queries": [
+    {
+      "query": "urethral squamous chemotherapy radiation 5 fluorouracil mitomycin Cohen",
+      "source": "PubMed Entrez plugin",
+      "date": "2026-10-19",
+      "status": "initial search no records; targeted primary reports retrieved subsequently"
+    },
+    {
+      "query": "EAU primary urethral management and follow-up",
+      "source": "EAU guideline text",
+      "date": "2026-10-19",
+      "status": "completed"
+    },
+    {
+      "query": "EAU 2026 diagnostic/staging/genetics; current official prescribing information and eviQ setting-specific protocols",
+      "source": "Official full-text guidance and prescribing documents",
+      "date": "2026-10-21",
+      "status": "passages retrieved and read; no new trial efficacy estimates inferred"
+    }
+  ],
+  "sources": [
+    {
+      "title": "EAU Guidelines 2026: primary-urethral-carcinoma — disease-management",
+      "url": "https://uroweb.org/guidelines/primary-urethral-carcinoma/chapter/disease-management",
+      "location": "Sections 7.3 (locally advanced), 7.4 (prostatic UC), 7.5 (metastatic disease)",
+      "access": "guideline-full-text",
+      "pmid": null,
+      "doi": null,
+      "retrieved_at": "2026-10-19",
+      "id": "local-1",
+      "citation_number": 1
+    },
+    {
+      "title": "Kent et al. Chemoradiation for invasive male urethral cancer, J Urol 2015",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/25088950/",
+      "location": "Abstract: Methods and Results",
+      "access": "abstract-only",
+      "pmid": "25088950",
+      "doi": "10.1016/j.juro.2014.07.105",
+      "retrieved_at": "2026-10-19",
+      "id": "local-2",
+      "citation_number": 2,
+      "retrieval_history": [
+        {
+          "date": "2026-10-21",
+          "location": "PubMed Methods/Results: 2 chemo cycles;8/19 recurrences median12.5months",
+          "access": "abstract-only"
+        }
+      ]
+    },
+    {
+      "title": "Cohen et al. Genital-preserving chemoradiation, J Urol 2008",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/18076921/",
+      "location": "Abstract: Methods and Results",
+      "access": "abstract-only",
+      "pmid": "18076921",
+      "doi": "10.1016/j.juro.2007.09.068",
+      "retrieved_at": "2026-10-19",
+      "id": "local-3",
+      "citation_number": 3,
+      "retrieval_history": [
+        {
+          "date": "2026-10-21",
+          "location": "PubMed Methods/Results: chemo days1–4/29–32, RT25fractions5weeks",
+          "access": "abstract-only"
+        }
+      ]
+    },
+    {
+      "title": "EAU Guidelines 2026: primary-urethral-carcinoma — followup",
+      "url": "https://uroweb.org/guidelines/primary-urethral-carcinoma/chapter/followup",
+      "location": "Section 8 and research priorities: no validated surveillance schedule, eUROGEN quality registries",
+      "access": "guideline-full-text",
+      "pmid": null,
+      "doi": null,
+      "retrieved_at": "2026-10-19",
+      "id": "local-4",
+      "citation_number": 4
+    },
+    {
+      "id": "handbook-urethra-5",
+      "citation_number": 5,
+      "title": "EAU Primary Urethral Carcinoma Guidelines 2026",
+      "url": "https://d56bochluxqnz.cloudfront.net/documents/full-guideline/EAU-Guidelines-on-Primary-Urethral-Carcinoma-2026.pdf",
+      "access": "full-text",
+      "retrieved_at": "2026-10-21",
+      "reviewed_at": "2026-10-21",
+      "location": "Chapters4–5: UICC ninth edition, urethrocystoscopy/biopsy, cytology and imaging; §§7.3–7.5 management"
+    },
+    {
+      "id": "handbook-pembro-6",
+      "citation_number": 6,
+      "title": "KEYTRUDA US prescribing information, current October 2026",
+      "url": "https://www.merck.com/product/usa/pi_circulars/k/keytruda/keytruda_pi.pdf",
+      "access": "full-text",
+      "retrieved_at": "2026-10-21",
+      "reviewed_at": "2026-10-21",
+      "location": "§§1.8,1.18,2.1–2.3,5.1: tissue-agnostic eligibility, authorized testing, dose/duration and immune toxicity"
+    },
+    {
+      "id": "handbook-fummc-7",
+      "citation_number": 7,
+      "title": "eviQ 1440: fluorouracil/mitomycin chemoradiation component safety",
+      "url": "https://www.eviq.org.au/medical-oncology/urogenital/bladder-and-urothelial/1440-bladder-urothelial-fluorouracil-and-mitomycin",
+      "access": "full-text",
+      "retrieved_at": "2026-10-21",
+      "reviewed_at": "2026-10-21",
+      "location": "Clinical information: DPD, marrow/renal monitoring and prolonged mitomycin myelosuppression; component safety extrapolation, not the urethral SCC dosing protocol"
+    },
+    {
+      "id": "handbook-regulatory-8",
+      "citation_number": 8,
+      "title": "PADCEV US prescribing information, July 2026",
+      "url": "https://astellas.us/docs/padcev_label.pdf",
+      "access": "full-text",
+      "retrieved_at": "2026-10-21",
+      "location": "§§1,2.1–2.2/Tables1–4,5.1–5.5,7.1,8.6: advanced UC indication, dose and component safety"
+    },
+    {
+      "id": "handbook-regulatory-9",
+      "citation_number": 9,
+      "title": "BALVERSA US prescribing information, October 2025",
+      "url": "https://www.jnjlabels.com/package-insert/product-monograph/prescribing-information/BALVERSA-pi.pdf",
+      "access": "full-text",
+      "retrieved_at": "2026-10-21",
+      "location": "§§1,2.1–2.3,5.1–5.2: FGFR3 testing, line eligibility, dose titration and eye/phosphate monitoring"
+    }
+  ],
+  "claims": [
+    {
+      "id": "claim-1",
+      "text": "- Primary urethral carcinoma with locally advanced or node-positive disease, or distant metastases. Establish histology (urothelial, squamous, adenocarcinoma), exact urethral location and whether this is primary disease versus secondary extension/recurrence before choosing treatment.",
+      "source_ids": [
+        "local-1"
+      ],
+      "location": "evidence.md:11 — Who this applies to",
+      "source_locations": [
+        "Sections 7.3 (locally advanced), 7.4 (prostatic UC), 7.5 (metastatic disease)"
+      ],
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "claim-2",
+      "text": "- Refer to an expert multidisciplinary team; evidence from bladder cancer may inform predominant urothelial histology but is not a direct urethral-specific randomized estimate.",
+      "source_ids": [
+        "local-1"
+      ],
+      "location": "evidence.md:12 — Who this applies to",
+      "source_locations": [
+        "Sections 7.3 (locally advanced), 7.4 (prostatic UC), 7.5 (metastatic disease)"
+      ],
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "claim-3",
+      "text": "| Locally advanced urothelial carcinoma | Histology-directed cisplatin-based neoadjuvant/systemic therapy and definitive surgery, using contemporary urothelial principles. | Urethral-specific evidence is retrospective; full bladder perioperative trial effects should not be claimed for urethral tumors. |",
+      "source_ids": [
+        "local-1"
+      ],
+      "location": "evidence.md:18 — Standard options",
+      "source_locations": [
+        "Sections 7.3 (locally advanced), 7.4 (prostatic UC), 7.5 (metastatic disease)"
+      ],
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "claim-4",
+      "text": "| Locally advanced squamous carcinoma | Definitive radiation with radiosensitizing chemotherapy can offer genital preservation; plan response assessment and salvage options. | Largest reports are small, single-center, mostly male cohorts. |",
+      "source_ids": [
+        "local-1",
+        "local-2",
+        "local-3"
+      ],
+      "location": "evidence.md:19 — Standard options",
+      "source_locations": [
+        "Sections 7.3 (locally advanced), 7.4 (prostatic UC), 7.5 (metastatic disease)",
+        "Abstract: Methods and Results",
+        "Abstract: Methods and Results"
+      ],
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "claim-5",
+      "text": "| Historical SCC chemoradiation protocol | Fluorouracil 1,000 mg/m² on days 1–4 and 29–32; mitomycin 10 mg/m² on days 1 and 29; concurrent 45–55 Gy in 25 fractions over 5 weeks. | A published protocol example, not a complete treatment order; requires radiation/medical-oncology planning and supportive care. |",
+      "source_ids": [
+        "local-3"
+      ],
+      "location": "evidence.md:20 — Standard options",
+      "source_locations": [
+        "Abstract: Methods and Results"
+      ],
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "claim-6",
+      "text": "| Distant metastatic urothelial histology | Follow advanced urothelial systemic-treatment principles and consider trials. | No urethral-specific immunotherapy response subgroup was available in the reviewed guidance. |",
+      "source_ids": [
+        "local-1"
+      ],
+      "location": "evidence.md:21 — Standard options",
+      "source_locations": [
+        "Sections 7.3 (locally advanced), 7.4 (prostatic UC), 7.5 (metastatic disease)"
+      ],
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "claim-7",
+      "text": "| Adenocarcinoma or other rare histology | Expert pathology review and individualized histology-directed multidisciplinary planning. | A universal evidence-based urethral chemotherapy regimen is not established. |",
+      "source_ids": [
+        "local-1"
+      ],
+      "location": "evidence.md:22 — Standard options",
+      "source_locations": [
+        "Sections 7.3 (locally advanced), 7.4 (prostatic UC), 7.5 (metastatic disease)"
+      ],
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "claim-8",
+      "text": "| Locally advanced disease with surgery planned | Consider systemic treatment before surgery; retrospective series support multimodality planning but cannot remove selection bias. |",
+      "source_ids": [
+        "local-1"
+      ],
+      "location": "evidence.md:28 — Therapy sequencing",
+      "source_locations": [
+        "Sections 7.3 (locally advanced), 7.4 (prostatic UC), 7.5 (metastatic disease)"
+      ],
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "claim-9",
+      "text": "| Definitive chemoradiation | Assess local response; persistent/recurrent disease requires a specialist salvage review. |",
+      "source_ids": [
+        "local-1",
+        "local-2"
+      ],
+      "location": "evidence.md:29 — Therapy sequencing",
+      "source_locations": [
+        "Sections 7.3 (locally advanced), 7.4 (prostatic UC), 7.5 (metastatic disease)",
+        "Abstract: Methods and Results"
+      ],
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "claim-10",
+      "text": "| Prostatic urethral Ta/Tis without stromal invasion | A distinct local pathway may use TURP and BCG; stromal/ductal involvement or BCG failure changes the surgery discussion. |",
+      "source_ids": [
+        "local-1"
+      ],
+      "location": "evidence.md:30 — Therapy sequencing",
+      "source_locations": [
+        "Sections 7.3 (locally advanced), 7.4 (prostatic UC), 7.5 (metastatic disease)"
+      ],
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "claim-11",
+      "text": "| Metastatic relapse | Reassess histology, prior therapy and current fitness; systemic therapy selected by histology rather than anatomic site alone. |",
+      "source_ids": [
+        "local-1"
+      ],
+      "location": "evidence.md:31 — Therapy sequencing",
+      "source_locations": [
+        "Sections 7.3 (locally advanced), 7.4 (prostatic UC), 7.5 (metastatic disease)"
+      ],
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "claim-12",
+      "text": "| Urethra-preserving treatment | Urinary cytology, urethrocystoscopy and cross-sectional imaging, individualized to risk and local-treatment response. |",
+      "source_ids": [
+        "local-4"
+      ],
+      "location": "evidence.md:37 — Surveillance and treatment de-escalation",
+      "source_locations": [
+        "Section 8 and research priorities: no validated surveillance schedule, eUROGEN quality registries"
+      ],
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "claim-13",
+      "text": "| Curative multimodality treatment | Record the actual exam/endoscopy/imaging intervals in the plan. EAU states that follow-up has not been systematically investigated; no numerical universal schedule is invented here. |",
+      "source_ids": [
+        "local-4"
+      ],
+      "location": "evidence.md:38 — Surveillance and treatment de-escalation",
+      "source_locations": [
+        "Section 8 and research priorities: no validated surveillance schedule, eUROGEN quality registries"
+      ],
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "claim-14",
+      "text": "| New bleeding, obstruction, pelvic/perineal pain or groin swelling | Earlier clinical assessment for recurrence or treatment morbidity. |",
+      "source_ids": [
+        "local-1",
+        "local-4"
+      ],
+      "location": "evidence.md:39 — Surveillance and treatment de-escalation",
+      "source_locations": [
+        "Sections 7.3 (locally advanced), 7.4 (prostatic UC), 7.5 (metastatic disease)",
+        "Section 8 and research priorities: no validated surveillance schedule, eUROGEN quality registries"
+      ],
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "claim-15",
+      "text": "| Kent series | 26 included men, 25 SCC/1 adenocarcinoma; retrospective chemoradiation cohort. | 19 complete responses (79% among response-assessed patients); 5-year OS 52%, disease-specific survival 68.4%, DFS 43.2%. | Abstract numerator/percentage imply 24 response-assessed; do not report 19/26 as 79%. No randomized comparator and small cohort. |",
+      "source_ids": [
+        "local-2"
+      ],
+      "location": "evidence.md:45 — Landmark evidence",
+      "source_locations": [
+        "Abstract: Methods and Results"
+      ],
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "claim-16",
+      "text": "| Cohen earlier series | 18 men, 17 SCC; fluorouracil/mitomycin plus radiation. | CR 15/18 (83%); 5-year OS 60%, disease-specific survival 83%. | Earlier overlapping institutional experience; do not pool it with Kent as independent evidence. |",
+      "source_ids": [
+        "local-3",
+        "local-2"
+      ],
+      "location": "evidence.md:46 — Landmark evidence",
+      "source_locations": [
+        "Abstract: Methods and Results",
+        "Abstract: Methods and Results"
+      ],
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "claim-17",
+      "text": "| Histology and location | Main determinants of multimodality/systemic treatment. | Urothelial and SCC pathways are different; confirm expert pathology. |",
+      "source_ids": [
+        "local-1"
+      ],
+      "location": "evidence.md:52 — Biomarkers",
+      "source_locations": [
+        "Sections 7.3 (locally advanced), 7.4 (prostatic UC), 7.5 (metastatic disease)"
+      ],
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "claim-18",
+      "text": "| Urothelial genomic profiling | May inform the advanced urothelial pathway or trial eligibility when UC predominates. | Any treatment benefit remains extrapolated unless urethral-specific data are available. |",
+      "source_ids": [
+        "local-1"
+      ],
+      "location": "evidence.md:53 — Biomarkers",
+      "source_locations": [
+        "Sections 7.3 (locally advanced), 7.4 (prostatic UC), 7.5 (metastatic disease)"
+      ],
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "claim-19",
+      "text": "| PD-L1 / molecular research | Not a verified urethral-specific selector of curative treatment in these sources. | No assay performance or clinical effect size is inferred. |",
+      "source_ids": [
+        "local-1",
+        "local-4"
+      ],
+      "location": "evidence.md:54 — Biomarkers",
+      "source_locations": [
+        "Sections 7.3 (locally advanced), 7.4 (prostatic UC), 7.5 (metastatic disease)",
+        "Section 8 and research priorities: no validated surveillance schedule, eUROGEN quality registries"
+      ],
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "claim-20",
+      "text": "- The EAU names eUROGEN quality registries/datasets as the route to improve evidence for this rare disease, including organ preservation, perioperative treatment and immunotherapy. This is a named evidence-development program, not a completed randomized trial or a treatment recommendation.",
+      "source_ids": [
+        "local-4"
+      ],
+      "location": "evidence.md:58 — Upcoming research",
+      "source_locations": [
+        "Section 8 and research priorities: no validated surveillance schedule, eUROGEN quality registries"
+      ],
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "claim-21",
+      "text": "| Fluorouracil/mitomycin plus radiation | Primary abstracts do not supply a reliable grade ≥3/discontinuation table; late urinary reconstruction is clinically relevant (3/10 prolonged disease-free survivors in the older series required complex reconstruction). Single-arm survivor subset, not a whole-cohort rate. |",
+      "source_ids": [
+        "local-3"
+      ],
+      "location": "evidence.md:64 — Toxicity",
+      "source_locations": [
+        "Abstract: Methods and Results"
+      ],
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "claim-22",
+      "text": "| Cisplatin-based urothelial treatment | Apply the specific regimen's safety protocol; do not import bladder-study toxicity percentages as urethral-specific rates. |",
+      "source_ids": [
+        "local-1"
+      ],
+      "location": "evidence.md:65 — Toxicity",
+      "source_locations": [
+        "Sections 7.3 (locally advanced), 7.4 (prostatic UC), 7.5 (metastatic disease)"
+      ],
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "claim-23",
+      "text": "| Surgery/radiation | Discuss urinary/sexual function, genital preservation, stricture and rehabilitation as part of treatment selection. |",
+      "source_ids": [
+        "local-1",
+        "local-3",
+        "local-4"
+      ],
+      "location": "evidence.md:66 — Toxicity",
+      "source_locations": [
+        "Sections 7.3 (locally advanced), 7.4 (prostatic UC), 7.5 (metastatic disease)",
+        "Abstract: Methods and Results",
+        "Section 8 and research priorities: no validated surveillance schedule, eUROGEN quality registries"
+      ],
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "claim-24",
+      "text": "| Chemoradiation | Monitor blood counts, renal status, mucosal/skin effects, bowel symptoms and urinary patency according to protocol. Fever, inability to void or severe mucosal pain requires prompt review; exact urethral-specific event rates are unavailable in the retained abstracts. |",
+      "source_ids": [
+        "local-2",
+        "local-3"
+      ],
+      "location": "evidence.md:72 — Toxicity",
+      "source_locations": [
+        "Abstract: Methods and Results",
+        "Abstract: Methods and Results"
+      ],
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "claim-25",
+      "text": "| Cisplatin-based treatment | Assess renal function, hearing, neuropathy and marrow reserve under the chosen urothelial protocol; new symptoms may require treatment hold/adjustment. |",
+      "source_ids": [
+        "local-1"
+      ],
+      "location": "evidence.md:73 — Toxicity",
+      "source_locations": [
+        "Sections 7.3 (locally advanced), 7.4 (prostatic UC), 7.5 (metastatic disease)"
+      ],
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "claim-26",
+      "text": "| After local therapy | Evaluate obstruction/stricture and persistent urinary symptoms; coordinate urology, sexual-health and reconstructive follow-up. |",
+      "source_ids": [
+        "local-3",
+        "local-4"
+      ],
+      "location": "evidence.md:74 — Toxicity",
+      "source_locations": [
+        "Abstract: Methods and Results",
+        "Section 8 and research priorities: no validated surveillance schedule, eUROGEN quality registries"
+      ],
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "claim-27",
+      "text": "EAU 2026 primary urethral carcinoma disease-management and follow-up chapters were read. This remains a focused rare-disease overview with substantial primary-evidence and operational-protocol limitations.",
+      "source_ids": [
+        "local-1",
+        "local-4"
+      ],
+      "location": "evidence.md:78 — Guideline references",
+      "source_locations": [
+        "Sections 7.3 (locally advanced), 7.4 (prostatic UC), 7.5 (metastatic disease)",
+        "Section 8 and research priorities: no validated surveillance schedule, eUROGEN quality registries"
+      ],
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "claim-28",
+      "text": "- Counseling: Primary urethral histology ***, location ***, local/nodal/M stage ***, treatment intent ***. Expert pathology and multidisciplinary review ***.",
+      "source_ids": [
+        "local-1"
+      ],
+      "location": "dotphrase.md:2 — Header",
+      "source_locations": [
+        "Sections 7.3 (locally advanced), 7.4 (prostatic UC), 7.5 (metastatic disease)"
+      ],
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "claim-29",
+      "text": "- Counseling: For selected male urethral SCC, a small retrospective chemoradiation series reported 5-year OS 52% and disease-specific survival 68.4%; single-arm with no randomized comparator. Outcomes are not directly transferable to every histology or to women.",
+      "source_ids": [
+        "local-2"
+      ],
+      "location": "dotphrase.md:3 — Header",
+      "source_locations": [
+        "Abstract: Methods and Results"
+      ],
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "claim-30",
+      "text": "- Decision: Histology-directed systemic/local therapy ***; response and salvage plan ***.",
+      "source_ids": [
+        "local-1"
+      ],
+      "location": "dotphrase.md:4 — Header",
+      "source_locations": [
+        "Sections 7.3 (locally advanced), 7.4 (prostatic UC), 7.5 (metastatic disease)"
+      ],
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "claim-31",
+      "text": "- Monitoring: Discussed blood-count/renal and local tissue risks, urinary obstruction and sexual function. Report fever, inability to void, severe mucosal pain or new bleeding promptly.",
+      "source_ids": [
+        "local-1",
+        "local-2",
+        "local-3"
+      ],
+      "location": "dotphrase.md:5 — Header",
+      "source_locations": [
+        "Sections 7.3 (locally advanced), 7.4 (prostatic UC), 7.5 (metastatic disease)",
+        "Abstract: Methods and Results",
+        "Abstract: Methods and Results"
+      ],
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "claim-32",
+      "text": "- Follow-up: Cytology/urethrocystoscopy/imaging plan ***. No validated universal schedule exists; intervals selected for stage, procedure and response ***.",
+      "source_ids": [
+        "local-4"
+      ],
+      "location": "dotphrase.md:6 — Header",
+      "source_locations": [
+        "Section 8 and research priorities: no validated surveillance schedule, eUROGEN quality registries"
+      ],
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "duration-20261021-001",
+      "text": "| Kent series | 26 included men, 25 SCC/1 adenocarcinoma; retrospective chemoradiation cohort.[^2] | Two 5-FU/mitomycin cycles with concurrent external-beam radiation; exact elapsed duration not specified in the retrieved Kent abstract.[^2] | 19 complete responses (79% among response-assessed patients); 5-year OS 52%, disease-specific survival 68.4%, DFS 43.2%. Eight of 19 complete responders recurred, at a median 12.5 months among those recurrences; this is not an all-responder median DOR.[^2] | Abstract numerator/percentage imply 24 response-assessed; do not report 19/26 as 79%. No randomized comparator and small cohort.[^2] |",
+      "source_ids": [
+        "local-2",
+        "local-2",
+        "local-2",
+        "local-2"
+      ],
+      "chapter_section": "Landmark evidence",
+      "verification": "verified",
+      "location": "[2] PubMed Methods/Results: 2 chemo cycles;8/19 recurrences median12.5months",
+      "limitations": [
+        "Scoped verification: new duration/DOR wording only; unchanged row outcomes retain prior review."
+      ]
+    },
+    {
+      "id": "duration-20261021-002",
+      "text": "| Cohen earlier series | 18 men, 17 SCC; fluorouracil/mitomycin plus radiation.[^3] | 5-FU days 1–4 and 29–32 + mitomycin days 1 and 29; radiation 45–55 Gy in 25 fractions over 5 weeks.[^3] | CR 15/18 (83%); 5-year OS 60%, disease-specific survival 83%. Five of 15 complete responders recurred; median DOR not supplied in the retrieved abstract.[^3] | Earlier overlapping institutional experience; do not pool it with Kent as independent evidence.[^2][^3] |",
+      "source_ids": [
+        "local-3",
+        "local-3",
+        "local-3",
+        "local-2",
+        "local-3"
+      ],
+      "chapter_section": "Landmark evidence",
+      "verification": "verified",
+      "location": "[2] PubMed Methods/Results: 2 chemo cycles;8/19 recurrences median12.5months; [3] PubMed Methods/Results: chemo days1–4/29–32, RT25fractions5weeks",
+      "limitations": [
+        "Scoped verification: new duration/DOR wording only; unchanged row outcomes retain prior review."
+      ]
+    },
+    {
+      "id": "handbook-20261021-4",
+      "text": "| UICC ninth edition (2025) | Document primary urethral location, histology, T/N/M and whether disease is primary or secondary from another organ. Prostatic urethral UC has a separate local T classification. [^5] |",
+      "source_ids": [
+        "handbook-urethra-5"
+      ],
+      "citation_numbers": [
+        5
+      ],
+      "location": "Clinical section; exact supporting source sections in source records",
+      "verification": "source-verified",
+      "limitations": []
+    },
+    {
+      "id": "handbook-20261021-5",
+      "text": "| Local T extent | T2: corpus spongiosum/prostate/periurethral muscle; T3: corpus cavernosum, beyond prostatic capsule, anterior vagina or bladder neck; T4: other adjacent organs. Urethral diverticular cancers lack periurethral muscle, so T2 is not applicable. [^5] |",
+      "source_ids": [
+        "handbook-urethra-5"
+      ],
+      "citation_numbers": [
+        5
+      ],
+      "location": "Clinical section; exact supporting source sections in source records",
+      "verification": "source-verified",
+      "limitations": []
+    },
+    {
+      "id": "handbook-20261021-6",
+      "text": "| Nodes and distant disease | N1 single regional node, N2 multiple regional nodes; M1 distant metastasis. Keep potentially curative locally advanced/node-positive M0 planning separate from metastatic palliation. [^5] |",
+      "source_ids": [
+        "handbook-urethra-5"
+      ],
+      "citation_numbers": [
+        5
+      ],
+      "location": "Clinical section; exact supporting source sections in source records",
+      "verification": "source-verified",
+      "limitations": []
+    },
+    {
+      "id": "handbook-20261021-13",
+      "text": "| Urethrocystoscopy, biopsy and urinary cytology | Establish histology, location and extent; exclude a concurrent bladder tumor. Cytology cannot replace tissue diagnosis. [^5] |",
+      "source_ids": [
+        "handbook-urethra-5"
+      ],
+      "citation_numbers": [
+        5
+      ],
+      "location": "Clinical section; exact supporting source sections in source records",
+      "verification": "source-verified",
+      "limitations": []
+    },
+    {
+      "id": "handbook-20261021-14",
+      "text": "| Clinical examination | Genital/pelvic and bilateral inguinal examination; document nodes, obstruction, bleeding, fistula and functional consequences. [^5] |",
+      "source_ids": [
+        "handbook-urethra-5"
+      ],
+      "citation_numbers": [
+        5
+      ],
+      "location": "Clinical section; exact supporting source sections in source records",
+      "verification": "source-verified",
+      "limitations": []
+    },
+    {
+      "id": "handbook-20261021-15",
+      "text": "| Imaging | CT chest/abdomen/pelvis, including CT urography for urothelial evaluation; pelvic MRI for local extent, regional nodes and response/resectability planning. [^5] |",
+      "source_ids": [
+        "handbook-urethra-5"
+      ],
+      "citation_numbers": [
+        5
+      ],
+      "location": "Clinical section; exact supporting source sections in source records",
+      "verification": "source-verified",
+      "limitations": []
+    },
+    {
+      "id": "handbook-20261021-16",
+      "text": "| Treatment readiness | GU pathology and multidisciplinary review; renal/marrow/hepatic reserve and regimen-specific assessment. If fluoropyrimidine planned, assess DPD-deficiency risk/testing and ability to manage an infusion pump. [^5][^7] |",
+      "source_ids": [
+        "handbook-urethra-5",
+        "handbook-fummc-7"
+      ],
+      "citation_numbers": [
+        5,
+        7
+      ],
+      "location": "Clinical section; exact supporting source sections in source records",
+      "verification": "source-verified",
+      "limitations": []
+    },
+    {
+      "id": "handbook-20261021-23",
+      "text": "| Histology-directed tumor profiling | Advanced urothelial tumors follow the [metastatic urothelial testing pathway](../../bladder/mUC/evidence.md#commercial-tests); do not apply that pathway unchanged to SCC or adenocarcinoma. [^5] | Urethral-specific predictive evidence is sparse; disease-wide urothelial eligibility is distinct from a urethral subgroup estimate. [^5] |",
+      "source_ids": [
+        "handbook-urethra-5"
+      ],
+      "citation_numbers": [
+        5
+      ],
+      "location": "Clinical section; exact supporting source sections in source records",
+      "verification": "source-verified",
+      "limitations": []
+    },
+    {
+      "id": "handbook-20261021-24",
+      "text": "| MSI/dMMR or TMB testing | FDA-authorized testing can identify tissue-agnostic pembrolizumab eligibility after progression and no satisfactory alternative: MSI-H/dMMR or TMB ≥10 mutations/Mb in unresectable/metastatic disease. [^6] | Not proof of urethral-specific efficacy; record assay, specimen and line/alternative-treatment requirements. [^6] |",
+      "source_ids": [
+        "handbook-pembro-6"
+      ],
+      "citation_numbers": [
+        6
+      ],
+      "location": "Clinical section; exact supporting source sections in source records",
+      "verification": "source-verified",
+      "limitations": []
+    },
+    {
+      "id": "handbook-20261021-25",
+      "text": "| DPYD / DPD assessment before fluorouracil | Pharmacogenetic/toxicity-risk assessment rather than a tumor-response test; follow current jurisdictional guidance and the selected fluoropyrimidine protocol. [^7] | Severe early mucositis, diarrhea, neutropenia or neurotoxicity requires investigation before continuation even if pretreatment testing was reassuring. [^7] |",
+      "source_ids": [
+        "handbook-fummc-7"
+      ],
+      "citation_numbers": [
+        7
+      ],
+      "location": "Clinical section; exact supporting source sections in source records",
+      "verification": "source-verified",
+      "limitations": []
+    },
+    {
+      "id": "handbook-20261021-34",
+      "text": "| Definitive SCC chemoradiation, historical Cohen protocol | Fluorouracil 1,000 mg/m²/day by continuous IV infusion days 1–4 and 29–32; mitomycin 10 mg/m² IV days 1 and 29; concurrent 45–55 Gy in 25 fractions over 5 weeks.[^3] | Off-label multimodality protocol from a small urethral series. Do not substitute the different bladder fluorouracil/mitomycin dose schedule into this row. [^5][^3] |",
+      "source_ids": [
+        "local-3",
+        "handbook-urethra-5"
+      ],
+      "citation_numbers": [
+        3,
+        5
+      ],
+      "location": "Clinical section; exact supporting source sections in source records",
+      "verification": "source-verified",
+      "limitations": []
+    },
+    {
+      "id": "handbook-20261021-35",
+      "text": "| Locally advanced predominant urothelial histology | Cisplatin-based systemic therapy and definitive local treatment through the multidisciplinary urothelial pathway. [^5] | Urethral evidence is retrospective; the [urothelial regimen chapter](../../bladder/mUC/evidence.md#approved-drugs-and-regimens) provides component schedules and current systemic options. [^5] |",
+      "source_ids": [
+        "handbook-urethra-5"
+      ],
+      "citation_numbers": [
+        5
+      ],
+      "location": "Clinical section; exact supporting source sections in source records",
+      "verification": "source-verified",
+      "limitations": []
+    },
+    {
+      "id": "handbook-20261021-36",
+      "text": "| Distant metastatic urothelial histology | Apply current advanced-urothelial options and exact label eligibility, accounting for prior treatment, fitness and biomarkers. [^5] | No urethral-specific response subgroup is established by the cited guideline; SCC/adenocarcinoma requires a different specialist discussion. [^5] |",
+      "source_ids": [
+        "handbook-urethra-5"
+      ],
+      "citation_numbers": [
+        5
+      ],
+      "location": "Clinical section; exact supporting source sections in source records",
+      "verification": "source-verified",
+      "limitations": []
+    },
+    {
+      "id": "handbook-20261021-40",
+      "text": "For qualifying previously treated MSI-H/dMMR or TMB-H unresectable/metastatic disease without satisfactory alternatives, pembrolizumab 200 mg IV every 3 weeks or 400 mg every 6 weeks until progression/unacceptable toxicity or up to 24 months. Testing and line requirements above apply; this is not a urethral-specific approval. [^6]",
+      "source_ids": [
+        "handbook-pembro-6"
+      ],
+      "citation_numbers": [
+        6
+      ],
+      "location": "Clinical section; exact supporting source sections in source records",
+      "verification": "source-verified",
+      "limitations": []
+    },
+    {
+      "id": "handbook-20261021-47",
+      "text": "| Fluorouracil/mitomycin chemoradiation | CBC, renal/electrolytes and liver tests at baseline and before treatment; continue CBC monitoring for 6–8 weeks after last mitomycin because marrow suppression can be prolonged. These component-safety recommendations are extrapolated from the urothelial protocol, not a urethral-specific toxicity rate. [^7] | Report fever, bleeding, severe mucositis/diarrhea, dehydration or chest pain promptly; inspect pump/line function. Unexpected severe early toxicity requires stopping/evaluation for fluoropyrimidine overexposure/DPD deficiency. [^7] |",
+      "source_ids": [
+        "handbook-fummc-7"
+      ],
+      "citation_numbers": [
+        7
+      ],
+      "location": "Clinical section; exact supporting source sections in source records",
+      "verification": "source-verified",
+      "limitations": []
+    },
+    {
+      "id": "handbook-20261021-48",
+      "text": "| Radiation/local management | Review urinary obstruction, infection, skin/perineal toxicity, sexual function and response assessment with radiation/urology teams. [^5] | Explain preservation intent, possible late dysfunction and the possibility of salvage surgery for persistent/recurrent disease. [^5] |",
+      "source_ids": [
+        "handbook-urethra-5"
+      ],
+      "citation_numbers": [
+        5
+      ],
+      "location": "Clinical section; exact supporting source sections in source records",
+      "verification": "source-verified",
+      "limitations": []
+    },
+    {
+      "id": "handbook-20261021-49",
+      "text": "| Pembrolizumab when eligible | Baseline/periodic liver enzymes, creatinine and thyroid tests; organ-specific toxicity rules, no dose reductions. Hold grade 2 pneumonitis or grade 2–3 colitis; permanently stop grade 3–4 pneumonitis or grade 4 colitis. [^6] | Promptly report new dyspnea, persistent diarrhea, jaundice, severe rash or major fatigue; immune effects may persist after cessation. [^6] |",
+      "source_ids": [
+        "handbook-pembro-6"
+      ],
+      "citation_numbers": [
+        6
+      ],
+      "location": "Clinical section; exact supporting source sections in source records",
+      "verification": "source-verified",
+      "limitations": []
+    },
+    {
+      "id": "handbook-20261021-54",
+      "text": "| Fluorouracil/mitomycin plus radiation | Primary abstracts do not supply a reliable grade ≥3/discontinuation table; late urinary reconstruction is clinically relevant (3/10 prolonged disease-free survivors in the older series required complex reconstruction). Single-arm survivor subset, not a whole-cohort rate.[^3] |",
+      "source_ids": [
+        "local-3"
+      ],
+      "citation_numbers": [
+        3
+      ],
+      "location": "Clinical section; exact supporting source sections in source records",
+      "verification": "source-verified",
+      "limitations": []
+    },
+    {
+      "id": "handbook-20261021-55",
+      "text": "| Cisplatin-based urothelial treatment | Apply the specific regimen's safety protocol; do not import bladder-study toxicity percentages as urethral-specific rates.[^1] |",
+      "source_ids": [
+        "local-1"
+      ],
+      "citation_numbers": [
+        1
+      ],
+      "location": "Clinical section; exact supporting source sections in source records",
+      "verification": "source-verified",
+      "limitations": []
+    },
+    {
+      "id": "handbook-20261021-56",
+      "text": "| Surgery/radiation | Discuss urinary/sexual function, genital preservation, stricture and rehabilitation as part of treatment selection.[^1][^3][^4] |",
+      "source_ids": [
+        "local-1",
+        "local-3",
+        "local-4"
+      ],
+      "citation_numbers": [
+        1,
+        3,
+        4
+      ],
+      "location": "Clinical section; exact supporting source sections in source records",
+      "verification": "source-verified",
+      "limitations": []
+    },
+    {
+      "id": "handbook-20261021-62",
+      "text": "| Chemoradiation | Monitor blood counts, renal status, mucosal/skin effects, bowel symptoms and urinary patency according to protocol. Fever, inability to void or severe mucosal pain requires prompt review; exact urethral-specific event rates are unavailable in the retained abstracts.[^2][^3] |",
+      "source_ids": [
+        "local-2",
+        "local-3"
+      ],
+      "citation_numbers": [
+        2,
+        3
+      ],
+      "location": "Clinical section; exact supporting source sections in source records",
+      "verification": "source-verified",
+      "limitations": []
+    },
+    {
+      "id": "handbook-20261021-63",
+      "text": "| Cisplatin-based treatment | Assess renal function, hearing, neuropathy and marrow reserve under the chosen urothelial protocol; new symptoms may require treatment hold/adjustment.[^1] |",
+      "source_ids": [
+        "local-1"
+      ],
+      "citation_numbers": [
+        1
+      ],
+      "location": "Clinical section; exact supporting source sections in source records",
+      "verification": "source-verified",
+      "limitations": []
+    },
+    {
+      "id": "handbook-20261021-64",
+      "text": "| After local therapy | Evaluate obstruction/stricture and persistent urinary symptoms; coordinate urology, sexual-health and reconstructive follow-up.[^3][^4] |",
+      "source_ids": [
+        "local-3",
+        "local-4"
+      ],
+      "citation_numbers": [
+        3,
+        4
+      ],
+      "location": "Clinical section; exact supporting source sections in source records",
+      "verification": "source-verified",
+      "limitations": []
+    },
+    {
+      "id": "handbook-urethral-uc-0",
+      "text": "| FGFR3 companion diagnostic in advanced urothelial histology | An FDA-approved assay for susceptible FGFR3 alterations can establish erdafitinib eligibility after ≥1 prior systemic line; it is not recommended before PD-(L)1 in patients eligible for that therapy. [^9] | Not a urethral-specific predictor study; no requirement for FGFR3 or Nectin-4 testing to start EV/pembrolizumab under its advanced-UC label. [^9][^8] |",
+      "source_ids": [
+        "handbook-regulatory-8",
+        "handbook-regulatory-9"
+      ],
+      "location": "Commercial testing / advanced UC prescribing / monitoring",
+      "verification": "source-verified",
+      "limitations": [
+        "Urethral-specific efficacy not established; histology-based application of UC label/guidance."
+      ]
+    },
+    {
+      "id": "handbook-urethral-uc-5",
+      "text": "| Enfortumab vedotin/pembrolizumab | EV 1.25 mg/kg (maximum 125 mg) IV over 30 minutes days 1 and 8 every 21 days until progression/toxicity; pembrolizumab 200 mg IV every 3 weeks or 400 mg every 6 weeks for up to 24 months. Give EV first on shared dosing days. [^8][^6] | Broad locally advanced/metastatic UC indication; urethral-specific comparative efficacy is not established. Do not apply this regimen to nonurothelial SCC by anatomic site alone. [^8][^1] |",
+      "source_ids": [
+        "local-1",
+        "handbook-pembro-6",
+        "handbook-regulatory-8"
+      ],
+      "location": "Commercial testing / advanced UC prescribing / monitoring",
+      "verification": "source-verified",
+      "limitations": [
+        "Urethral-specific efficacy not established; histology-based application of UC label/guidance."
+      ]
+    },
+    {
+      "id": "handbook-urethral-uc-6",
+      "text": "| Erdafitinib | 8 mg orally daily; at days 14–21 increase to 9 mg only if phosphate <9 mg/dL and no ocular disorder or grade ≥2 toxicity; continue until progression/unacceptable toxicity. [^9] | Susceptible FGFR3 alteration by FDA-approved companion test, progression after ≥1 systemic line; prior PD-(L)1 limitation above applies. [^9] |",
+      "source_ids": [
+        "handbook-regulatory-9"
+      ],
+      "location": "Commercial testing / advanced UC prescribing / monitoring",
+      "verification": "source-verified",
+      "limitations": [
+        "Urethral-specific efficacy not established; histology-based application of UC label/guidance."
+      ]
+    },
+    {
+      "id": "handbook-urethral-uc-8",
+      "text": "| EV component | Monitor skin, glucose and peripheral neuropathy throughout treatment. Hold if glucose >250 mg/dL until ≤250. Grade 2 neuropathy: hold until ≤1; reduce for recurrence; grade ≥3: stop. Grade 3 rash: hold; recurrent grade 3/grade 4 or confirmed SJS/TEN: stop. [^8] | New blistering/mucosal rash, weakness/numbness, thirst/polyuria or dyspnea needs prompt assessment. Grade 2 pneumonitis: hold; grade ≥3: stop. Avoid EV with moderate/severe hepatic impairment; review dual P-gp/strong CYP3A4 inhibitors. [^8] |",
+      "source_ids": [
+        "handbook-regulatory-8"
+      ],
+      "location": "Commercial testing / advanced UC prescribing / monitoring",
+      "verification": "source-verified",
+      "limitations": [
+        "Urethral-specific efficacy not established; histology-based application of UC label/guidance."
+      ]
+    },
+    {
+      "id": "handbook-urethral-uc-9",
+      "text": "| Erdafitinib | Phosphate at days 14–21 then monthly; eye examination monthly for first 4 months, then every 3 months, and urgently for new visual symptoms. Restrict dietary phosphate to 600–800 mg/day and use exact label phosphate/ocular interruption tables. [^9] | Report blurred vision immediately; review dry-eye prophylaxis, stomatitis, nail/skin effects and interactions. Do not escalate based on phosphate alone when ocular or grade ≥2 toxicity is present. [^9] |",
+      "source_ids": [
+        "handbook-regulatory-9"
+      ],
+      "location": "Commercial testing / advanced UC prescribing / monitoring",
+      "verification": "source-verified",
+      "limitations": [
+        "Urethral-specific efficacy not established; histology-based application of UC label/guidance."
+      ]
+    }
+  ],
+  "readouts": [
+    {
+      "id": "kent-2015",
+      "trial": "Kent urethral CRT",
+      "n": 26,
+      "population": "Men with invasive primary urethral cancer; 25 SCC/1 adenocarcinoma",
+      "design": "Retrospective single-center",
+      "intervention": "5-FU/mitomycin + RT",
+      "comparator": "None",
+      "endpoint": "Response and survival",
+      "result": "19 CR reported as 79% in response-assessed group; 5-year OS 52%, DSS 68.4%, DFS 43.2%",
+      "source_ids": [
+        "local-2"
+      ],
+      "analysis": "Primary published analysis",
+      "location": "See cited source location"
+    },
+    {
+      "id": "cohen-2008",
+      "trial": "Cohen urethral CRT",
+      "n": 18,
+      "population": "Men with invasive primary urethral cancer; 17 SCC",
+      "design": "Single-center series",
+      "intervention": "5-FU/mitomycin + RT",
+      "comparator": "None",
+      "endpoint": "Response and survival",
+      "result": "15/18 CR (83%); 5-year OS 60%, DSS 83%",
+      "source_ids": [
+        "local-3"
+      ],
+      "analysis": "Primary published analysis",
+      "location": "See cited source location"
+    }
+  ],
+  "limitations": [
+    "Primary reports accessed as abstracts; full safety and dose-modification data not retrieved.",
+    "Response-evaluable denominator in Kent abstract is not explicitly given; numerator and percentage retained without claiming 19/26=79%.",
+    "Institutional cohorts overlap; no pooling.",
+    "No numeric surveillance schedule is claimed where evidence is absent."
+  ],
+  "regimens": [
+    {
+      "id": "urethral-crt",
+      "name": "Fluorouracil/mitomycin with RT",
+      "population": "Historical male invasive urethral cohort, predominantly SCC",
+      "dose": "5-FU 1,000 mg/m² on days 1–4, 29–32; mitomycin 10 mg/m² days 1, 29",
+      "schedule": "Concurrent 45–55 Gy in 25 fractions over 5 weeks",
+      "duration": "Defined five-week chemoradiation protocol",
+      "monitoring": "Counts, renal and local-mucosal/urinary function under specialist protocol",
+      "holds": "Detailed dose-hold/supportive-care orders not extracted; not a standalone treatment order",
+      "source_ids": [
+        "local-3"
+      ],
+      "location": "Cohen2008 Abstract Methods"
+    },
+    {
+      "id": "handbook-prescribing-5",
+      "name": "Definitive SCC chemoradiation, historical Cohen protocol",
+      "population": "advanced",
+      "dose": "Fluorouracil 1,000 mg/m²/day by continuous IV infusion days 1–4 and 29–32; mitomycin 10 mg/m² IV days 1 and 29; concurrent 45–55 Gy in 25 fractions over 5 weeks.[^3]",
+      "schedule": "Fluorouracil 1,000 mg/m²/day by continuous IV infusion days 1–4 and 29–32; mitomycin 10 mg/m² IV days 1 and 29; concurrent 45–55 Gy in 25 fractions over 5 weeks.[^3]",
+      "duration": "Fluorouracil 1,000 mg/m²/day by continuous IV infusion days 1–4 and 29–32; mitomycin 10 mg/m² IV days 1 and 29; concurrent 45–55 Gy in 25 fractions over 5 weeks.[^3]",
+      "monitoring": "Off-label multimodality protocol from a small urethral series. Do not substitute the different bladder fluorouracil/mitomycin dose schedule into this row. [^5][^3]",
+      "holds": "Component-specific actions in Counseling, toxicity, and monitoring; follow cited full protocol/label.",
+      "source_ids": [
+        "local-3",
+        "handbook-urethra-5"
+      ],
+      "location": "Approved drugs and regimens",
+      "verified_at": "2026-10-21"
+    }
+  ],
+  "scoped_updates": [
+    {
+      "date": "2026-10-21",
+      "scope": "Landmark planned intervention/comparator duration, DOR applicability/results, and disease-state definition",
+      "note": "Added component-specific chemoradiation duration and recurrence durability without mislabeling time-to-recurrence in recurrent responders as median DOR.",
+      "retrieval_log": "duration-ledger.json (chapter-local); supporting retrieval artifacts in Clinical/work/gu-durations-other-20261021",
+      "claims": [
+        {
+          "id": "duration-20261021-001",
+          "text": "| Kent series | 26 included men, 25 SCC/1 adenocarcinoma; retrospective chemoradiation cohort.[^2] | Two 5-FU/mitomycin cycles with concurrent external-beam radiation; exact elapsed duration not specified in the retrieved Kent abstract.[^2] | 19 complete responses (79% among response-assessed patients); 5-year OS 52%, disease-specific survival 68.4%, DFS 43.2%. Eight of 19 complete responders recurred, at a median 12.5 months among those recurrences; this is not an all-responder median DOR.[^2] | Abstract numerator/percentage imply 24 response-assessed; do not report 19/26 as 79%. No randomized comparator and small cohort.[^2] |",
+          "source_ids": [
+            "local-2",
+            "local-2",
+            "local-2",
+            "local-2"
+          ],
+          "chapter_section": "Landmark evidence",
+          "verification": "verified",
+          "location": "[2] PubMed Methods/Results: 2 chemo cycles;8/19 recurrences median12.5months",
+          "limitations": [
+            "Scoped verification: new duration/DOR wording only; unchanged row outcomes retain prior review."
+          ]
+        },
+        {
+          "id": "duration-20261021-002",
+          "text": "| Cohen earlier series | 18 men, 17 SCC; fluorouracil/mitomycin plus radiation.[^3] | 5-FU days 1–4 and 29–32 + mitomycin days 1 and 29; radiation 45–55 Gy in 25 fractions over 5 weeks.[^3] | CR 15/18 (83%); 5-year OS 60%, disease-specific survival 83%. Five of 15 complete responders recurred; median DOR not supplied in the retrieved abstract.[^3] | Earlier overlapping institutional experience; do not pool it with Kent as independent evidence.[^2][^3] |",
+          "source_ids": [
+            "local-3",
+            "local-3",
+            "local-3",
+            "local-2",
+            "local-3"
+          ],
+          "chapter_section": "Landmark evidence",
+          "verification": "verified",
+          "location": "[2] PubMed Methods/Results: 2 chemo cycles;8/19 recurrences median12.5months; [3] PubMed Methods/Results: chemo days1–4/29–32, RT25fractions5weeks",
+          "limitations": [
+            "Scoped verification: new duration/DOR wording only; unchanged row outcomes retain prior review."
+          ]
+        }
+      ],
+      "limitations": [
+        "Durations are planned protocol courses; approximate weeks include cycle recovery and are not observed time on treatment.",
+        "Absent DOR values are labeled by the actual retrieved source boundary; unreached estimates are distinguished from unavailable results.",
+        "Unchanged sections were not recertified."
+      ],
+      "source_locations": {
+        "2": {
+          "location": "PubMed Methods/Results: 2 chemo cycles;8/19 recurrences median12.5months",
+          "access": "abstract-only"
+        },
+        "3": {
+          "location": "PubMed Methods/Results: chemo days1–4/29–32, RT25fractions5weeks",
+          "access": "abstract-only"
+        }
+      }
+    }
+  ],
+  "prior_review_scopes": [
+    "Review scope: Landmark treatment/response duration and explicit disease-state definition; unchanged sections retain their prior review."
+  ]
+}

@@ -1,0 +1,233 @@
+{
+  "author_ids": [
+    "01a27215-3839-7182-86de-c2007efe2766",
+    "a3d2e4efb12faa7c9",
+    "aa14bdd780ba36bf7",
+    "claude-author-lssclc-20261213",
+    "claude-author-lung-status-pass-20261214"
+  ],
+  "reviews": [
+    {
+      "role": "disease-specialist",
+      "reviewer_id": "a1a096fea752122dc",
+      "status": "approved",
+      "content_hash": "978175e771f7129eeaf43a360a2e32361ab0347b5b0fdc508bfe42c5436cc531",
+      "reviewed_at": "2026-12-14T23:20:00-05:00",
+      "preferences_revision": "2026-12-13.1",
+      "preferences_sha256": "d35e3f021225b9e4c92eb49e3b6bb616de53e3855047b3f8a5d08efe983f2022",
+      "scope": "Status-only delta review (3 rounds) of the status-line and residual-status-wording passes against the pre-pass snapshot of the clinically approved content; unchanged clinical content not re-reviewed; NCCN not used. Delta re-review of status pass 3 across 20 lung chapters. I recomputed all 20 hashes, ran diff -r against after-pass2 and against the original pre-pass snapshot, and ran a structured JSON diff of every source-audit.json against after-pass2. I did word-level diffs of the two changed SCLC evidence files, a claim-text vs source-line check for all chapters, and a site/ link check for the two SCLC pages. I spot-checked the author's grep3_after.txt (286 lines; all non-changelog hits classified) and ran my own grep for chapter or review status wording outside changelogs in evidence, dotphrase and aud",
+      "checks": [
+        "review.json unchanged; snapshot hash == both review.json content_hash: 20/20",
+        "22 files changed vs pass 2: 20 source-audit.json + limited-stage and extensive-stage evidence.md",
+        "source-audit changes vs pass 2 limited to: publication_status held-pending-independent-review -> approved-ai-review (20), new publication_status_note (20), review_scope append with prior text kept (20), limited-stage limitations[6] and claims[2]/[25]/[49], extensive-stage claims[4]/[61]",
+        "evidence changes limited to the relapse-handoff links (limited 14, 56, 103; extensive 16, 114) and the matching changelog bullets; word diff shows only '(pending)' removed and link markup added; clinical meaning unchanged",
+        "claim texts match their lines verbatim in both SCLC chapters; the only claim/line mismatches anywhere are the met (17) and subsequent-therapy (5) offsets, which predate the pass",
+        "links resolve: pathways/lung/sclc/relapsed-refractory/evidence.md exists; site/lung/sclc/relapsed-refractory.html exists; built limited-stage page has 3 and extensive-stage page 2 relative links to it; the only remaining '(pending)' in the limited-stage site page is inside the changelog quote",
+        "limited-stage limitations[6] and changelog now match the chapter text",
+        "grep3_after spot-check: no live text describes a lung chapter's or review's status as draft or pending. The remaining hits are clinical (trial results pending, drug not approved, NGS pending, planned dose), NCCN reconciliation pending licensed review (accurate), historical changelog entries, or historical review_scope appends",
+        "cns: review.json still lists jlgk-margin-provenance as open (must be recorded as resolved)"
+      ],
+      "findings": [
+        {
+          "id": "SP2-LS-RELAPSE-HANDOFF-FALSE",
+          "severity": "major",
+          "status": "resolved",
+          "location": "evidence.md lines 14, 56, 103; source-audit limitations[6]; claims[2], [25], [49]; changelog line 192",
+          "issue": "Resolved. All three lines now link ../relapsed-refractory/evidence.md. limitations[6] names lines 14, 103 and 56, which matches the text. The changelog describes the change accurately. Claim texts match their lines verbatim. The built site page links relapsed-refractory.html three times, and the target exists.",
+          "source": "word diff vs after-pass2; claim-vs-line check; site/lung/sclc/limited-stage.html",
+          "proposed_fix": "None."
+        }
+      ]
+    },
+    {
+      "role": "journal-editor",
+      "reviewer_id": "a8ea477067f33c943",
+      "status": "approved",
+      "content_hash": "978175e771f7129eeaf43a360a2e32361ab0347b5b0fdc508bfe42c5436cc531",
+      "reviewed_at": "2026-12-14T23:25:00-05:00",
+      "preferences_revision": "2026-12-13.1",
+      "preferences_sha256": "d35e3f021225b9e4c92eb49e3b6bb616de53e3855047b3f8a5d08efe983f2022",
+      "scope": "Status-only editorial delta review (3 rounds) of the status-line passes; rendered pages checked; unchanged clinical content not re-reviewed; NCCN not used. Read-only delta re-review of the third status pass across 20 lung chapters. I compared the current pathways/lung against the state I approved in round 2 (after-pass2) using my own diff -r and a field-level classifier. I checked the publication_status edits, the limited-stage and extensive-stage relapse-handoff links, the claims sync, the limitations[6] wording, the changelog bullets and review_scope appends, and the links on the rebuilt site pages (read only). I did not re-review unchanged clinical content. I did not open NCCN or docs/lung-reviews/rounds/. Outputs are under /Volumes/EXTERNAL_U",
+      "checks": [
+        "Hashes: I recomputed all 20 new hashes. The after-pass2 copy equals the hash I approved in round 2 in 20/20. review.json content_hash still equals the pre-pass snapshot in 20/20, so the new records must be written at the new hashes.",
+        "Changes: 22 files, matching the coordinator's count. In 20 source-audit.json files, publication_status changed from held-pending-independent-review to approved-ai-review, a publication_status_note was added (accurate, and it names AI agents) and review_scope was appended. Two evidence.md files changed (limited-stage lines 14, 56, 103 and 192; extensive-stage lines 16, 114 and 242). Their audit claims[].text values match the evidence lines word for word (limited-stage claims 2, 25 and 49; extensive-stage claims 4 and 61). limited-stage limitations[6] now names the linked lines accurately. No other field and no dotphrase changed.",
+        "Clinical meaning: the edits remove '(pending)' and add links to the same chapter the text already named. No number, regimen, criterion or recommendation changed. 'No clinical content changed' is accurate.",
+        "Links: 3 in limited-stage and 2 in extensive-stage. All resolve on the rebuilt pages to site/lung/sclc/relapsed-refractory.html and read naturally ('hands off to the relapsed SCLC chapter'). '(pending)' now appears only inside the limited-stage changelog bullet that describes this fix.",
+        "Broader sweep: a regex for any parenthesised or prefixed pending, planned, draft, forthcoming or not-yet chapter pointer, run over all 40 lung evidence and dotphrase files above their Changelog sections, found no hits. 'Author draft held' appears nowhere in pathways/lung or site/lung.",
+        "Line 7 status was unchanged in this pass and remains verified from round 2.",
+        "Recorded follow-up, not blocking: the per-claim verification value 'author-source-checked-review-pending' is a fixed schema value from the author brief. It records the author's own check, not the publication status.",
+        "Coordinator: when recording reviews at the new hashes, carry forward the still-open minor findings from the prior records (14 chapters). Record jlgk-margin-provenance as resolved, as you stated. Add the status-pass author IDs to author_ids.",
+        "Integrity ledger: in round 2 I approved limited-stage limitations[6] and reported no stale status wording while the '(pending)' relapse handoffs remained in limited-stage and extensive-stage. The specialist caught it; my review did not. I logged it as INC-833 (RC7, serious). Round 3 used a broader regex to confirm the fix."
+      ],
+      "findings": [
+        {
+          "id": "lssclc-spec-10-omissions",
+          "severity": "minor",
+          "status": "open",
+          "resolution": "Dosimetry added as protocol-encouraged. Non-blocking: growth-factor retrieval gap to be added to ledger limitations at next update.",
+          "carried_from": "ab5a4b7369130b789"
+        }
+      ]
+    }
+  ],
+  "prior_reviews": [
+    {
+      "superseded_at": "2026-12-14T23:30:00-05:00",
+      "reviews": [
+        {
+          "role": "disease-specialist",
+          "reviewer_id": "ab5a4b7369130b789",
+          "status": "approved",
+          "content_hash": "47efe060e80c0615b0eb5fcea36d4c7e93a7383637b3d523c812a37b736c6ead",
+          "reviewed_at": "2026-12-13T22:10:00-05:00",
+          "preferences_revision": "2026-12-13.1",
+          "preferences_sha256": "d35e3f021225b9e4c92eb49e3b6bb616de53e3855047b3f8a5d08efe983f2022",
+          "scope": "Round 1 (af6671d7): every line of evidence.md and dotphrase.md, source-first against the IMFINZI SPL (Nov 2026: 1.2, 2, 2.3, 2.4, 5.1, 6.1 Table 11, 8.1-8.3, 14.2 Table 33), ADRIATIC CSP v5.0 (amendment list, 2.1.3, 5.1-5.2), PubMed abstracts (ADRIATIC NEJM 2024, Senan JTO 2026, Intergroup 0096, CALGB 30610, CONVERT 2024, Gronberg 2021/2025, Yu 2024, Auperin 1999, Takahashi 2017, PREMER), full texts (CONVERT 2017, LU005, NRG-CC003, CALGB 61.2-Gy report, ESMO 2021, ASTRO 2020), registry records, FDA withdrawn accelerated approvals list and current Zepzelca SPL, etoposide/cisplatin/carboplatin SPLs, MAVERICK press coverage. Round 2 (47efe060): full re-read plus each changed passage against the same sources and ADRIATIC SoA footnote g. Not accessed: ADRIATIC NEJM full text/supplement, pre-v5.0 protocols, CALGB 30610 JCO full text, Scandinavian/Chinese RT trial full texts, MAVERICK primary abstract. NCCN not used (license prohibits AI use).",
+          "checks": [
+            "Durvalumab LS-SCLC indication, dose, 24-month cap, holds",
+            "ADRIATIC OS/PFS label 95% and NEJM alpha-adjusted CIs, medians, denominators",
+            "Pneumonitis definitions Table 11 vs 5.1",
+            "ADRIATIC protocol eligibility and Version 4 amendment",
+            "CALGB 30610, Intergroup 0096, CONVERT, Scandinavian, Chinese RT trials",
+            "LU005, PCI meta-analysis, NRG-CC003, PREMER, MAVERICK endpoint framing",
+            "Registry statuses",
+            "Lurbinectedin withdrawal",
+            "ESMO and ASTRO recommendations with qualifiers",
+            "Decision-changing omissions",
+            "EP-001",
+            "EP-003",
+            "EP-004",
+            "EP-005",
+            "EP-006",
+            "EP-007",
+            "EP-009",
+            "EP-010",
+            "EP-011",
+            "EP-012",
+            "EP-015"
+          ],
+          "findings": [
+            {
+              "id": "lssclc-spec-01-pneumonitis-defs",
+              "severity": "minor",
+              "status": "resolved",
+              "resolution": "Each pneumonitis figure labeled with its label definition (Table 11 grouped term vs 5.1 recent-radiation subset)."
+            },
+            {
+              "id": "lssclc-spec-02-pfs-ci-attribution",
+              "severity": "minor",
+              "status": "resolved",
+              "resolution": "Label 95% CIs and NEJM alpha-adjusted CIs both given and attributed."
+            },
+            {
+              "id": "lssclc-spec-03-protocol-amendment",
+              "severity": "minor",
+              "status": "resolved",
+              "resolution": "OS dual primary and 600 to ~724 attributed to the Version 4 amendment (CSP v5.0 2.1.3)."
+            },
+            {
+              "id": "lssclc-spec-04-brain-imaging-eligibility",
+              "severity": "minor",
+              "status": "resolved",
+              "resolution": "Author modification supported by CSP v5.0 SoA footnote g (scan after CRT and before PCI); ASTRO restaging attributed separately. Reviewer noted original finding partly in error."
+            },
+            {
+              "id": "lssclc-spec-05-astro-pci-qualifier",
+              "severity": "minor",
+              "status": "resolved",
+              "resolution": "ASTRO population qualifiers (<70, ECOG 0-2, responders) and shared decision-making added."
+            },
+            {
+              "id": "lssclc-spec-06-maverick-endpoint",
+              "severity": "minor",
+              "status": "resolved",
+              "resolution": "Registry OS vs press CFFS framing, non-inferiority not yet shown, softened takeaway, grade 3-5 AE wording."
+            },
+            {
+              "id": "lssclc-spec-07-calgb-eligibility",
+              "severity": "minor",
+              "status": "resolved",
+              "resolution": "Node-positive, no contralateral hilar/supraclavicular nodes, ECOG 0-2 from the 2026 report; 2023 outcomes kept separate."
+            },
+            {
+              "id": "lssclc-spec-08-dellphi306-inference",
+              "severity": "minor",
+              "status": "resolved",
+              "resolution": "Unsupported inference removed."
+            },
+            {
+              "id": "lssclc-spec-09-fatal-ar-comparator",
+              "severity": "minor",
+              "status": "resolved",
+              "resolution": "Placebo comparators added from NEJM."
+            },
+            {
+              "id": "lssclc-spec-10-omissions",
+              "severity": "minor",
+              "status": "open",
+              "resolution": "Dosimetry added as protocol-encouraged. Non-blocking: growth-factor retrieval gap to be added to ledger limitations at next update."
+            }
+          ]
+        },
+        {
+          "role": "journal-editor",
+          "reviewer_id": "a100a8667d4cde856",
+          "status": "approved",
+          "content_hash": "47efe060e80c0615b0eb5fcea36d4c7e93a7383637b3d523c812a37b736c6ead",
+          "reviewed_at": "2026-12-13T22:20:00-05:00",
+          "preferences_revision": "2026-12-13.1",
+          "preferences_sha256": "d35e3f021225b9e4c92eb49e3b6bb616de53e3855047b3f8a5d08efe983f2022",
+          "scope": "Round 1 (0eee6600): full evidence.md and dotphrase.md; ledger readouts and selected claims; about 35 numbers spot-checked against the IMFINZI SPL, NEJM ADRIATIC abstract, Intergroup 0096, CALGB 30610, Chinese 54-Gy and CONVERT 2024 abstracts, ADRIATIC subgroup abstract and CONVERT 2017 full text. Round 2 (47efe060): diff against the 0eee6600 text (five lines plus changelog), dotphrase line 10, ledger text consistency. Did not read other reviewer records or NCCN.",
+          "checks": [
+            "Concision and table readability",
+            "Comparator naming and no ARR/NNT",
+            "Landmark takeaway and applicability columns",
+            "Citation adjacency and no scattered bold",
+            "Evidence, phrase and ledger consistency",
+            "Key-number spot checks",
+            "EP-001",
+            "EP-002",
+            "EP-004",
+            "EP-005",
+            "EP-006",
+            "EP-009",
+            "EP-012",
+            "EP-015"
+          ],
+          "findings": [
+            {
+              "id": "je-lssclc-01-durva-tox-cell",
+              "severity": "minor",
+              "status": "resolved",
+              "resolution": "Cell regrouped; full label term list and 5.1 qualifier kept."
+            },
+            {
+              "id": "je-lssclc-02-cns-mri-duplication",
+              "severity": "minor",
+              "status": "resolved",
+              "resolution": "Monitoring row points to Surveillance."
+            },
+            {
+              "id": "je-lssclc-03-adriatic-pfs-ci-label",
+              "severity": "minor",
+              "status": "resolved",
+              "resolution": "PFS CIs labeled; median PFS added."
+            },
+            {
+              "id": "je-lssclc-04-dotphrase-tfi-caveat",
+              "severity": "minor",
+              "status": "resolved",
+              "resolution": "ESMO TFI caveat added without unsourced clock-start wording."
+            },
+            {
+              "id": "je-lssclc-05-workup-durva-bullet",
+              "severity": "minor",
+              "status": "resolved",
+              "resolution": "Numbered eligibility checklist."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

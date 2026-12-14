@@ -1,0 +1,460 @@
+[
+  {
+    "author_ids": [
+      "/root",
+      "/root/urothelial_author"
+    ],
+    "reviews": [
+      {
+        "role": "disease-specialist",
+        "reviewer_id": "/root/urothelial_specialist_review",
+        "status": "approved",
+        "content_hash": "46a754094bc00431ccb6664ec396de09667260f18798dbe2bee254fb0c0318bb",
+        "reviewed_at": "2026-10-21T18:55:44.867013+00:00",
+        "scope": "Independent AI disease-and-indication review of the 2026-10-21 diagnosis/staging, workup, commercial testing, operational prescribing and monitoring additions, paired phrase and claim ledger; final corrective passages re-read. Primary label/guideline/protocol text checked against doses, durations, eligibility, assay applicability and safety actions. Existing landmark efficacy/readouts were checked for internal consistency and retained limitations, not exhaustively recertified against every original publication. This is an AI review, not human specialist certification.",
+        "checks": [
+          "Read clinical chapter, paired phrase and source-audit records; verified linked source identifiers and additions against retrieved primary passages.",
+          "Checked current US indication boundaries separately from guideline-supported off-label protocols and investigational use.",
+          "Checked component doses, routes, schedules, caps, renal restrictions and key hold/restart/permanent-stop thresholds.",
+          "Checked disease definitions, TNM/risk classification and commercial-test setting applicability, prognosis/prediction/utility boundaries.",
+          "Preserved planned treatment duration versus observed exposure and DOR versus nonresponse endpoints; retained access-limited legacy readouts.",
+          "Re-read coordinator corrections and confirmed essential counseling and source-specific limitations."
+        ],
+        "findings": [
+          {
+            "id": "residual-versus-recurrence",
+            "severity": "major",
+            "status": "resolved",
+            "resolution": "Paired phrase now separates residual high-risk pathology without radiographic recurrence from recurrent/metastatic disease."
+          },
+          {
+            "id": "agent-specific-pneumonitis",
+            "severity": "major",
+            "status": "resolved",
+            "resolution": "Removed blanket recurrent-grade-2 permanent-stop instruction. Pembrolizumab-specific recurrence rule is named and separately cited where applicable; other agents use their own restart/discontinuation tables."
+          },
+          {
+            "id": "staging-source-location",
+            "severity": "minor",
+            "status": "resolved",
+            "resolution": "Source record identifies actual EAU 2026 sections 4.3-4.4/Table 4.1, printed pages 11-12, supporting TNM9 definitions."
+          }
+        ],
+        "source_context": {
+          "retrieved_source_cache": "/Users/Alex/Documents/ChatGPT/Clinical/work/urothelial-handbook-20261021",
+          "primary_sources": [
+            "PADCEV US prescribing information, July2026",
+            "KEYTRUDA US prescribing information, July2026",
+            "IMFINZI US prescribing information, May2026 bladder indications",
+            "eviQ4036 perioperative gemcitabine/cisplatin protocol",
+            "eviQ1616 neoadjuvant ddMVAC protocol",
+            "EAU 2026 MIBC full guideline",
+            "Signatera CDx FDA technical document, P260004",
+            "TECENTRIQ US prescribing information, current2026 label",
+            "OPDIVO US prescribing information, current retrieved label"
+          ],
+          "access_boundaries": "EA8141 original dosing supplement unavailable; eviQ schedule explicitly identified as an operational example. ANKTIVA older DailyMed indication is separated from the independently opened October 14 FDA expansion. No hidden full-text access is assumed."
+        }
+      },
+      {
+        "role": "journal-editor",
+        "reviewer_id": "/root/urothelial_editor_review",
+        "status": "approved",
+        "content_hash": "02146a6a827a885d7b734b7a7f7aa742bea5e2d14dee3aa05e2e5d0033b1c7d6",
+        "reviewed_at": "2026-10-21T19:07:46.887006+00:00",
+        "scope": "Independent AI journal-editor review of complete evidence chapter and paired clinic phrase, source-adjacent citations, source-list and audit scope/access metadata. Reviewed diagnosis, staging, workup, testing, prescribing, monitoring, sequencing, duration/DOR and research boundaries for concise specialist utility and internal consistency; re-read coordinator corrections. This editorial review does not independently recertify unchanged legacy quantitative outcomes or replace the disease-specialist primary-source review.",
+        "checks": [
+          "Read complete evidence and paired phrase; checked setting relevance and repetition.",
+          "Preserved named comparator, dose, duration, serious toxicity, monitoring cadence and uncertainty in proposed shortening.",
+          "Checked numbered citation targets and separation of FDA, guideline, protocol and investigational statements.",
+          "Re-read final corrected passages and audit revision history; author/coordinator made edits, reviewer did not author clinical content."
+        ],
+        "findings": [
+          {
+            "id": "perioperative-comparators",
+            "severity": "minor",
+            "status": "resolved",
+            "resolution": "Named EV303 surgery, EV304 neoadjuvant GC, and NIAGARA GC comparator beside safety percentages without changing rates."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "author_ids": [
+      "/root",
+      "/root/urothelial_author"
+    ],
+    "reviews": [
+      {
+        "role": "disease-specialist",
+        "reviewer_id": "/root/urothelial_specialist_review",
+        "status": "approved",
+        "content_hash": "46a754094bc00431ccb6664ec396de09667260f18798dbe2bee254fb0c0318bb",
+        "reviewed_at": "2026-10-21T18:55:44.867013+00:00",
+        "scope": "Independent AI disease-and-indication review of the 2026-10-21 diagnosis/staging, workup, commercial testing, operational prescribing and monitoring additions, paired phrase and claim ledger; final corrective passages re-read. Primary label/guideline/protocol text checked against doses, durations, eligibility, assay applicability and safety actions. Existing landmark efficacy/readouts were checked for internal consistency and retained limitations, not exhaustively recertified against every original publication. This is an AI review, not human specialist certification.",
+        "checks": [
+          "Read clinical chapter, paired phrase and source-audit records; verified linked source identifiers and additions against retrieved primary passages.",
+          "Checked current US indication boundaries separately from guideline-supported off-label protocols and investigational use.",
+          "Checked component doses, routes, schedules, caps, renal restrictions and key hold/restart/permanent-stop thresholds.",
+          "Checked disease definitions, TNM/risk classification and commercial-test setting applicability, prognosis/prediction/utility boundaries.",
+          "Preserved planned treatment duration versus observed exposure and DOR versus nonresponse endpoints; retained access-limited legacy readouts.",
+          "Re-read coordinator corrections and confirmed essential counseling and source-specific limitations."
+        ],
+        "findings": [
+          {
+            "id": "residual-versus-recurrence",
+            "severity": "major",
+            "status": "resolved",
+            "resolution": "Paired phrase now separates residual high-risk pathology without radiographic recurrence from recurrent/metastatic disease."
+          },
+          {
+            "id": "agent-specific-pneumonitis",
+            "severity": "major",
+            "status": "resolved",
+            "resolution": "Removed blanket recurrent-grade-2 permanent-stop instruction. Pembrolizumab-specific recurrence rule is named and separately cited where applicable; other agents use their own restart/discontinuation tables."
+          },
+          {
+            "id": "staging-source-location",
+            "severity": "minor",
+            "status": "resolved",
+            "resolution": "Source record identifies actual EAU 2026 sections 4.3-4.4/Table 4.1, printed pages 11-12, supporting TNM9 definitions."
+          }
+        ],
+        "source_context": {
+          "retrieved_source_cache": "/Users/Alex/Documents/ChatGPT/Clinical/work/urothelial-handbook-20261021",
+          "primary_sources": [
+            "PADCEV US prescribing information, July2026",
+            "KEYTRUDA US prescribing information, July2026",
+            "IMFINZI US prescribing information, May2026 bladder indications",
+            "eviQ4036 perioperative gemcitabine/cisplatin protocol",
+            "eviQ1616 neoadjuvant ddMVAC protocol",
+            "EAU 2026 MIBC full guideline",
+            "Signatera CDx FDA technical document, P260004",
+            "TECENTRIQ US prescribing information, current2026 label",
+            "OPDIVO US prescribing information, current retrieved label"
+          ],
+          "access_boundaries": "EA8141 original dosing supplement unavailable; eviQ schedule explicitly identified as an operational example. ANKTIVA older DailyMed indication is separated from the independently opened October 14 FDA expansion. No hidden full-text access is assumed."
+        }
+      },
+      {
+        "role": "journal-editor",
+        "reviewer_id": "/root/urothelial_editor_review",
+        "status": "approved",
+        "content_hash": "02146a6a827a885d7b734b7a7f7aa742bea5e2d14dee3aa05e2e5d0033b1c7d6",
+        "reviewed_at": "2026-10-21T19:07:46.887006+00:00",
+        "scope": "Independent AI journal-editor review of complete evidence chapter and paired clinic phrase, source-adjacent citations, source-list and audit scope/access metadata. Reviewed diagnosis, staging, workup, testing, prescribing, monitoring, sequencing, duration/DOR and research boundaries for concise specialist utility and internal consistency; re-read coordinator corrections. This editorial review does not independently recertify unchanged legacy quantitative outcomes or replace the disease-specialist primary-source review.",
+        "checks": [
+          "Read complete evidence and paired phrase; checked setting relevance and repetition.",
+          "Preserved named comparator, dose, duration, serious toxicity, monitoring cadence and uncertainty in proposed shortening.",
+          "Checked numbered citation targets and separation of FDA, guideline, protocol and investigational statements.",
+          "Re-read final corrected passages and audit revision history; author/coordinator made edits, reviewer did not author clinical content."
+        ],
+        "findings": [
+          {
+            "id": "perioperative-comparators",
+            "severity": "minor",
+            "status": "resolved",
+            "resolution": "Named EV303 surgery, EV304 neoadjuvant GC, and NIAGARA GC comparator beside safety percentages without changing rates."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "author_ids": [
+      "/root",
+      "/root/urothelial_author"
+    ],
+    "reviews": [
+      {
+        "role": "disease-specialist",
+        "reviewer_id": "/root/urothelial_specialist_review",
+        "status": "approved",
+        "content_hash": "02146a6a827a885d7b734b7a7f7aa742bea5e2d14dee3aa05e2e5d0033b1c7d6",
+        "reviewed_at": "2026-10-21T19:12:11.370703+00:00",
+        "scope": "Independent AI disease-and-indication review of the 2026-10-21 diagnosis/staging, workup, commercial testing, operational prescribing and monitoring additions, paired phrase and claim ledger; final corrective passages re-read. Primary label/guideline/protocol text checked against doses, durations, eligibility, assay applicability and safety actions. Existing landmark efficacy/readouts were checked for internal consistency and retained limitations, not exhaustively recertified against every original publication. This is an AI review, not human specialist certification. Final post-editor review: independently reread audit revision history and the affected final clinical/paired-phrase passages; accepted editorial shortening only where clinical meaning and limitations remain. This is not a hash-only renewal.",
+        "checks": [
+          "Read clinical chapter, paired phrase and source-audit records; verified linked source identifiers and additions against retrieved primary passages.",
+          "Checked current US indication boundaries separately from guideline-supported off-label protocols and investigational use.",
+          "Checked component doses, routes, schedules, caps, renal restrictions and key hold/restart/permanent-stop thresholds.",
+          "Checked disease definitions, TNM/risk classification and commercial-test setting applicability, prognosis/prediction/utility boundaries.",
+          "Preserved planned treatment duration versus observed exposure and DOR versus nonresponse endpoints; retained access-limited legacy readouts.",
+          "Re-read coordinator corrections and confirmed essential counseling and source-specific limitations.",
+          "Reread named perioperative safety comparators and residual-pathology versus radiographic-recurrence phrase. EV-304 and NIAGARA primary abstracts reread to check comparator mapping and perioperative packages."
+        ],
+        "findings": [
+          {
+            "id": "residual-versus-recurrence",
+            "severity": "major",
+            "status": "resolved",
+            "resolution": "Paired phrase now separates residual high-risk pathology without radiographic recurrence from recurrent/metastatic disease."
+          },
+          {
+            "id": "agent-specific-pneumonitis",
+            "severity": "major",
+            "status": "resolved",
+            "resolution": "Removed blanket recurrent-grade-2 permanent-stop instruction. Pembrolizumab-specific recurrence rule is named and separately cited where applicable; other agents use their own restart/discontinuation tables."
+          },
+          {
+            "id": "staging-source-location",
+            "severity": "minor",
+            "status": "resolved",
+            "resolution": "Source record identifies actual EAU 2026 sections 4.3-4.4/Table 4.1, printed pages 11-12, supporting TNM9 definitions."
+          }
+        ],
+        "source_context": {
+          "retrieved_source_cache": "/Users/Alex/Documents/ChatGPT/Clinical/work/urothelial-handbook-20261021",
+          "primary_sources": [
+            "PADCEV US prescribing information, July2026",
+            "KEYTRUDA US prescribing information, July2026",
+            "IMFINZI US prescribing information, May2026 bladder indications",
+            "eviQ4036 perioperative gemcitabine/cisplatin protocol",
+            "eviQ1616 neoadjuvant ddMVAC protocol",
+            "EAU 2026 MIBC full guideline",
+            "Signatera CDx FDA technical document, P260004",
+            "TECENTRIQ US prescribing information, current2026 label",
+            "OPDIVO US prescribing information, current retrieved label"
+          ],
+          "access_boundaries": "EA8141 original dosing supplement unavailable; eviQ schedule explicitly identified as an operational example. ANKTIVA older DailyMed indication is separated from the independently opened October 14 FDA expansion. No hidden full-text access is assumed.",
+          "final_editorial_rereview": "Reread named perioperative safety comparators and residual-pathology versus radiographic-recurrence phrase. EV-304 and NIAGARA primary abstracts reread to check comparator mapping and perioperative packages."
+        }
+      },
+      {
+        "role": "journal-editor",
+        "reviewer_id": "/root/urothelial_editor_review",
+        "status": "approved",
+        "content_hash": "02146a6a827a885d7b734b7a7f7aa742bea5e2d14dee3aa05e2e5d0033b1c7d6",
+        "reviewed_at": "2026-10-21T19:07:46.887006+00:00",
+        "scope": "Independent AI journal-editor review of complete evidence chapter and paired clinic phrase, source-adjacent citations, source-list and audit scope/access metadata. Reviewed diagnosis, staging, workup, testing, prescribing, monitoring, sequencing, duration/DOR and research boundaries for concise specialist utility and internal consistency; re-read coordinator corrections. This editorial review does not independently recertify unchanged legacy quantitative outcomes or replace the disease-specialist primary-source review.",
+        "checks": [
+          "Read complete evidence and paired phrase; checked setting relevance and repetition.",
+          "Preserved named comparator, dose, duration, serious toxicity, monitoring cadence and uncertainty in proposed shortening.",
+          "Checked numbered citation targets and separation of FDA, guideline, protocol and investigational statements.",
+          "Re-read final corrected passages and audit revision history; author/coordinator made edits, reviewer did not author clinical content."
+        ],
+        "findings": [
+          {
+            "id": "perioperative-comparators",
+            "severity": "minor",
+            "status": "resolved",
+            "resolution": "Named EV303 surgery, EV304 neoadjuvant GC, and NIAGARA GC comparator beside safety percentages without changing rates."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "reviews": [
+      {
+        "role": "disease-specialist",
+        "reviewer_id": "/root/specialist_oct26",
+        "status": "approved",
+        "content_hash": "cadfb5f895aecd24fae202a08620c30295d788a704294bb43cb3fb816453e698",
+        "reviewed_at": "2026-10-26T12:22:15.570000+00:00",
+        "preferences_revision": "2026-10-26.1",
+        "preferences_sha256": "cfb18da18532ca57537216bfdcd6054b4f745f8c45ebd3669f5981660c57addb",
+        "scope": "2026-10-26 generated-figure removal only. Reviewed evidence, paired phrase and audit diffs against baseline. Unchanged clinical claims not recertified.",
+        "checks": [
+          "EP-011 removal preserves numerical outcomes and clinical source citations in text/tables",
+          "Compared all three hashed files against baseline; only figure/caption removals, figure-only ledger removal and changelog changes",
+          "Clinical review dates and paired counseling unchanged"
+        ],
+        "findings": []
+      },
+      {
+        "role": "journal-editor",
+        "reviewer_id": "/root/editor_oct26",
+        "status": "approved",
+        "content_hash": "cadfb5f895aecd24fae202a08620c30295d788a704294bb43cb3fb816453e698",
+        "reviewed_at": "2026-10-26T12:23:10.574553+00:00",
+        "preferences_revision": "2026-10-26.1",
+        "preferences_sha256": "cfb18da18532ca57537216bfdcd6054b4f745f8c45ebd3669f5981660c57addb",
+        "scope": "Independent editorial review of 2026-10-26 figure removal against /tmp/handbook-oct26-baseline. Evidence, phrase and audit diffs read. Unchanged legacy clinical claims are not recertified.",
+        "checks": [
+          "EP-001 and EP-002 concise specialist presentation and restrained emphasis",
+          "EP-004, EP-005 and EP-011 numerical outcomes, comparator qualifications and citations retained after removal of generated figures",
+          "Clinical review dates unchanged for presentation-only edit",
+          "Paired phrase unchanged; figure-only audit removals limited to presentation descriptions",
+          "KEYNOTE subsection heading may remain as legacy anchor without a figure"
+        ],
+        "findings": []
+      }
+    ],
+    "author_ids": [
+      "/root",
+      "/root/duration_author_oct26",
+      "/root/mcrpc_author_oct26",
+      "/root/pet_author_oct26",
+      "/root/urothelial_author"
+    ]
+  },
+  {
+    "reviews": [
+      {
+        "role": "disease-specialist",
+        "reviewer_id": "/root/takeaway_specialist",
+        "status": "approved",
+        "content_hash": "3db10bc782e057a399b48260e53bf0a64473a6f244db22154417e09870472512",
+        "reviewed_at": "2026-10-26T15:15:52.968832+00:00",
+        "preferences_revision": "2026-10-26.3",
+        "preferences_sha256": "a19bf8d926bb6f141246c312095afce5af48350d4053b54e5f5005fcddb214e9",
+        "scope": "Scoped landmark takeaway reorganization. Independently compared new summaries with baseline numerical rows, treatment selection and prescribing passages and source-audit mappings. No new source retrieval or blanket legacy claim recertification. NCCN bibliography completeness remains outside this approval.",
+        "checks": [
+          "EP-001, EP-004, EP-005, EP-006, EP-009, EP-012, EP-013 applied within scope",
+          "Summaries preserve comparator, population, endpoint, uncertainty, approved-versus-trial boundaries",
+          "Existing numerical outcomes, duration, DOR and paired counseling retained",
+          "Re-read final editorial refinements and audited provenance; no complete NCCN audit claimed"
+        ],
+        "findings": []
+      },
+      {
+        "role": "journal-editor",
+        "reviewer_id": "/root/takeaway_editor",
+        "status": "approved",
+        "content_hash": "3db10bc782e057a399b48260e53bf0a64473a6f244db22154417e09870472512",
+        "reviewed_at": "2026-10-26T15:15:38.660548+00:00",
+        "scope": "Scoped editorial review of landmark/key evidence table headings and cited takeaway reorganization against /tmp/handbook-takeaway-baseline. Checked current table text, retained outcome/duration/comparator cells, paired phrase preservation and presentation provenance mappings where added. Does not recertify legacy claims or NCCN bibliography completeness.",
+        "checks": [
+          "EP-001 concise specialist utility",
+          "EP-002 restrained emphasis",
+          "EP-004 source-adjacent citation preservation",
+          "EP-005 comparator and applicability limits retained",
+          "EP-006 planned duration and DOR unchanged",
+          "EP-009 interpretation does not imply equivalence or causality",
+          "EP-012 explicit takeaway/interpretation table content",
+          "EP-013 no claim of completed NCCN audit",
+          "Inspected changed row structure and interpretation in context; no new malformed landmark row found"
+        ],
+        "findings": [],
+        "preferences_revision": "2026-10-26.3",
+        "preferences_sha256": "a19bf8d926bb6f141246c312095afce5af48350d4053b54e5f5005fcddb214e9"
+      }
+    ],
+    "author_ids": [
+      "/root",
+      "/root/duration_author_oct26",
+      "/root/mcrpc_author_oct26",
+      "/root/pet_author_oct26",
+      "/root/takeaways_nonprostate",
+      "/root/urothelial_author"
+    ]
+  },
+  {
+    "author_ids": [
+      "/root/gu_conference_author"
+    ],
+    "reviews": [
+      {
+        "role": "disease-specialist",
+        "reviewer_id": "/root/esmo_specialist_review",
+        "status": "approved",
+        "content_hash": "72a3fa65244ee0ced5cf303d1d32ab0c8b18c851b268b0900d4732447e8e52df",
+        "reviewed_at": "2026-10-27T20:32:41.613458+00:00",
+        "scope": "VOLGA (ESMO 2026) research table, sources 22–23, new dotphrase and matching source-audit claims only. Independently retrieved PMID 42929692 NCBI efetch abstract and ESMO LBA2 PDF page 1. Full journal text unavailable and no PMCID listed, accepted abstract-limited scope. Unchanged legacy clinical material excluded.",
+        "checks": [
+          "EP-004 primary text retrieved and read independently, source locations and access boundaries checked",
+          "EP-005 named arms, endpoint, population and effect estimate directions verified",
+          "EP-006 planned duration distinguished from exposure; DOR correctly inapplicable",
+          "EP-009 no OS benefit inferred from MFS/RFS and no untested head-to-head equivalence",
+          "EP-010 separate reviewer execution independent of all clinical authors",
+          "EP-012 trial takeaways and applicability limits retained",
+          "EP-014 ESMO meeting/year and conference versus journal maturity explicit",
+          "No new FDA approval claimed; existing prescribing sections not recertified"
+        ],
+        "findings": [
+          {
+            "id": "VOLGA-SAFETY-ATTRIBUTION",
+            "severity": "minor",
+            "status": "resolved",
+            "resolution": "Final table, paired phrase and ledger explicitly describe 71.1% versus 50.2% as grade ≥3 adverse events of any cause, matching PMID 42929692 Results."
+          }
+        ],
+        "preferences_revision": "2026-10-27.1",
+        "preferences_sha256": "b8b60fdee2f81ceae0b9c96e84c19d08922d0fb1154538ced376a806321f7658"
+      },
+      {
+        "role": "journal-editor",
+        "reviewer_id": "/root/conference_ui",
+        "status": "approved",
+        "content_hash": "72a3fa65244ee0ced5cf303d1d32ab0c8b18c851b268b0900d4732447e8e52df",
+        "reviewed_at": "2026-10-27T20:32:40.340636+00:00",
+        "preferences_revision": "2026-10-27.1",
+        "preferences_sha256": "b8b60fdee2f81ceae0b9c96e84c19d08922d0fb1154538ced376a806321f7658",
+        "scope": "VOLGA ESMO 2026 new evidence table, sources 22–23, paired emerging-evidence counseling and corresponding audit additions only. Preserved doublet versus cystectomy-based control, no adjuvant EV, no EV/pembrolizumab head-to-head and separate tremelimumab comparison. Journal abstract-only access retained. All unchanged legacy clinical content excluded from recertification.",
+        "checks": [
+          "Read EP-001/002/004/005/006/009/010/012/014 in preference revision 2026-10-27.1.",
+          "Checked concise specialist framing, named comparator, planned treatment duration, endpoint names, toxicity and uncertainty preservation.",
+          "Checked conference-only versus concurrent journal publication labeling and no unsupported approval or guideline promotion.",
+          "Checked source adjacency, claim-to-source ledger locations/access limitations and mirrored new clinic counseling.",
+          "Reread relevant ESMO primary abstract text for editorial applicability boundaries (DASL LBA4, VOLGA LBA2 and PE-PE LBA88); quantitative clinical verification remains the independent specialist scope.",
+          "Reread final VOLGA any-cause AE clarification in chapter/phrase/ledger or newsletter and expanded overall-survival wording; qualifiers preserve meaning without adding unsupported attribution."
+        ],
+        "findings": [
+          {
+            "id": "editor-esmo-cell-citations",
+            "severity": "minor",
+            "status": "resolved",
+            "resolution": "Author added adjacent citations to population/intervention/comparator/endpoint cells and mirrored final table text in source-audit claims; reread corrected files."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "author_ids": [
+      "/root",
+      "/root/esmo_bladder_expansion",
+      "/root/esmo_kidney_expansion",
+      "/root/esmo_prostate_expansion",
+      "/root/gu_conference_author"
+    ],
+    "reviews": [
+      {
+        "role": "disease-specialist",
+        "reviewer_id": "/root/esmo_specialist_review",
+        "status": "approved",
+        "content_hash": "f0b945ef645b05a529ef0a01e4c3c369ee02f26206ef1955d267d4ff8b296775",
+        "reviewed_at": "2026-10-27T20:49:13.682338+00:00",
+        "scope": "VOLGA, KEYNOTE-866 and ENERGIZE new evidence tables, paired counseling and claim ledger. Independently verified ESMO LBA2, 4735O and 4736O Methods/Results/tables, PMID42929692 and42918422 abstracts. Full journal texts unavailable. ENERGIZE unusual confidence levels and abstract-versus-news AE discrepancy preserved. Unchanged legacy clinical content excluded.",
+        "checks": [
+          "EP-004 independent retrieval and reading of primary abstract Methods, Results and tables; journal abstract access limits retained",
+          "EP-005 named comparators, population, evaluability denominators and endpoint definitions verified",
+          "EP-006 planned cycles, duration and caps distinguished from observed exposure and response duration; absent data not invented",
+          "EP-009 negative superiority results not treated as equivalence; exploratory signals not treated as established benefit",
+          "EP-010 separate specialist execution independent of authors; paired counseling checked",
+          "EP-012 treatment takeaway and consequential uncertainty preserved",
+          "EP-014 meeting/year, conference versus journal status and selected coverage boundaries verified"
+        ],
+        "findings": [
+          {
+            "id": "KEYNOTE866-COUNSELING-COMPARATOR",
+            "severity": "minor",
+            "status": "resolved",
+            "resolution": "Final paired counseling explicitly names placebo plus GC/surgery followed by placebo. VOLGA grade3+ events remain explicitly any-cause."
+          }
+        ],
+        "preferences_revision": "2026-10-27.2",
+        "preferences_sha256": "bf6b06fe4f00cfc502135a6266062a4b23cdf0f2229506beb9c3231a85125970"
+      },
+      {
+        "role": "journal-editor",
+        "reviewer_id": "/root/conference_ui",
+        "status": "approved",
+        "content_hash": "f0b945ef645b05a529ef0a01e4c3c369ee02f26206ef1955d267d4ff8b296775",
+        "reviewed_at": "2026-10-27T20:48:58.420206+00:00",
+        "preferences_revision": "2026-10-27.2",
+        "preferences_sha256": "bf6b06fe4f00cfc502135a6266062a4b23cdf0f2229506beb9c3231a85125970",
+        "scope": "KEYNOTE-866 and ENERGIZE negative perioperative trial additions, corresponding paired counseling and source-ledger entries; interaction with existing VOLGA content. All unchanged legacy claims excluded from recertification.",
+        "checks": [
+          "Read editorial preference revision 2026-10-27.2 and review workflow.",
+          "Reviewed concise specialist wording, explicit population and comparator, treatment-duration/DOR reporting and consequential uncertainty without unnecessary emphasis.",
+          "Read new clinical rows and paired counseling against their ledger entries and cached original congress abstract Methods/Results/Conclusions for editorial applicability. Independent specialist review remains responsible for full clinical verification.",
+          "Checked new citation numbers resolve, source-adjacent citations and source-access limitations are retained, and no conference result is promoted to a new regulatory indication.",
+          "Checked negative results, subgroup analyses, phase I/II signals and journal companions are clearly distinguished from confirmatory practice evidence."
+        ],
+        "findings": []
+      }
+    ]
+  }
+]

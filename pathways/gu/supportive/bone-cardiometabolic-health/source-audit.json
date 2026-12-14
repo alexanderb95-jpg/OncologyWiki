@@ -1,0 +1,370 @@
+{
+  "schema_version": 1,
+  "setting_id": "gu/supportive/bone-cardiometabolic-health",
+  "searched_at": "2026-10-21",
+  "review_scope": "scoped source review — ADT monitoring, denosumab fracture prevention and current Prolia precautions; metastatic skeletal-event prevention is a separate indication Scoped 2026-10-21 update: landmark planned duration/DOR and explicit disease-state or reference scope; other content retains its prior review.",
+  "queries": [
+    {
+      "query": "ASCO/EAU current GU supportive guidance; targeted primary paper/label retrieval",
+      "source": "PubMed/PMC; official EAU; US prescribing information",
+      "date": "2026-10-19",
+      "status": "completed with access limits recorded"
+    }
+  ],
+  "sources": [
+    {
+      "id": "ref-1",
+      "citation_number": 1,
+      "title": "EAU 2026 Prostate Cancer — Follow-up",
+      "url": "https://uroweb.org/guidelines/prostate-cancer/chapter/followup",
+      "pmid": "",
+      "access": "full-text",
+      "retrieved_at": "2026-10-19",
+      "location": "Full text checked 2026-10-19, sections 7.4.2 and 7.4.3.a/d/e/f."
+    },
+    {
+      "id": "ref-2",
+      "citation_number": 2,
+      "title": "Smith et al. Denosumab in men receiving androgen-deprivation therapy for prostate cancer. NEJM 2009. PMID 19671656; DOI 10.1056/NEJMoa0809003",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/19671656/",
+      "pmid": "19671656",
+      "access": "abstract-only",
+      "retrieved_at": "2026-10-19",
+      "location": "Abstract Methods/Results checked 2026-10-19; PMC3090686 BioC full-text attempt did not return usable article text.",
+      "retrieval_history": [
+        {
+          "date": "2026-10-21",
+          "location": "PMC3038121 Methods Study design; Results",
+          "access": "full-text efetch"
+        }
+      ]
+    },
+    {
+      "id": "ref-3",
+      "citation_number": 3,
+      "title": "Prolia US prescribing information",
+      "url": "https://www.pi.amgen.com/united_states/prolia/prolia_pi.pdf",
+      "pmid": "",
+      "access": "full-text",
+      "retrieved_at": "2026-10-19",
+      "location": "Full label checked 2026-10-19; sections 1.4, 2.1–2.2, 5.1, 5.4–5.6 and 6.1 (ADT cohort). This page does not import safety rates from the breast-cancer or postmenopausal-osteoporosis cohorts."
+    },
+    {
+      "id": "local-1",
+      "citation_number": 1,
+      "title": "EAU 2026 Prostate Cancer — Follow-up",
+      "url": "https://uroweb.org/guidelines/prostate-cancer/chapter/followup",
+      "location": "Existing chapter source; unchanged content not recertified",
+      "access": "prior source retained",
+      "retrieved_at": null
+    },
+    {
+      "id": "local-2",
+      "citation_number": 2,
+      "title": "Smith et al. Denosumab in men receiving androgen-deprivation therapy for prostate cancer. NEJM 2009. PMID 19671656; DOI 10.1056/NEJMoa0809003",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/19671656/",
+      "location": "PMC3038121 Methods Study design; Results",
+      "access": "full-text efetch",
+      "retrieved_at": "2026-10-21",
+      "retrieval_history": [
+        {
+          "date": "2026-10-21",
+          "location": "PMC3038121 Methods Study design; Results",
+          "access": "full-text efetch"
+        }
+      ]
+    },
+    {
+      "id": "local-3",
+      "citation_number": 3,
+      "title": "Prolia US prescribing information",
+      "url": "https://www.pi.amgen.com/united_states/prolia/prolia_pi.pdf",
+      "location": "Existing chapter source; unchanged content not recertified",
+      "access": "prior source retained",
+      "retrieved_at": null
+    }
+  ],
+  "claims": [
+    {
+      "id": "line-10",
+      "section": "Who this applies to",
+      "text": "- Men receiving ADT, with or without intensification; assess fracture, metabolic, cardiovascular and functional risk before treatment.[^1]",
+      "source_ids": [
+        "ref-1"
+      ],
+      "location": "Full text checked 2026-10-19, sections 7.4.2 and 7.4.3.a/d/e/f.",
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "line-11",
+      "section": "Who this applies to",
+      "text": "- The denosumab fracture-prevention trial enrolled nonmetastatic prostate cancer on ADT. Its 60-mg schedule is not the metastatic skeletal-event-prevention regimen.[^2][^3]",
+      "source_ids": [
+        "ref-2",
+        "ref-3"
+      ],
+      "location": "Abstract Methods/Results checked 2026-10-19; PMC3090686 BioC full-text attempt did not return usable article text. ; Full label checked 2026-10-19; sections 1.4, 2.1–2.2, 5.1, 5.4–5.6 and 6.1 (ADT cohort). This page does not import safety rates from the breast-cancer or postmenopausal-osteoporosis cohorts.",
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "line-16",
+      "section": "Standard options",
+      "text": "| ADT risk assessment | Baseline bone density, glucose/HbA1c, lipids and ECG; cardiovascular history prompts cardiology input.[^1] | Add the chosen anticancer drug's monitoring.[^1] |",
+      "source_ids": [
+        "ref-1"
+      ],
+      "location": "Full text checked 2026-10-19, sections 7.4.2 and 7.4.3.a/d/e/f.",
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "line-17",
+      "section": "Standard options",
+      "text": "| High fracture risk during ADT | Denosumab 60 mg subcutaneously every 6 months is a labeled option; correct hypocalcemia first.[^3] | Assess CKD-mineral bone disease when eGFR <30 or dialysis; specialist supervision is required.[^3] |",
+      "source_ids": [
+        "ref-3"
+      ],
+      "location": "Full label checked 2026-10-19; sections 1.4, 2.1–2.2, 5.1, 5.4–5.6 and 6.1 (ADT cohort). This page does not import safety rates from the breast-cancer or postmenopausal-osteoporosis cohorts.",
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "line-18",
+      "section": "Standard options",
+      "text": "| Lifestyle and function | Review exercise, falls, fatigue, mental health and sexual function.[^1] | Document individual priorities and referrals.[^1] |",
+      "source_ids": [
+        "ref-1"
+      ],
+      "location": "Full text checked 2026-10-19, sections 7.4.2 and 7.4.3.a/d/e/f.",
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "line-21",
+      "section": "Therapy sequencing",
+      "text": "- Before denosumab: calcium/renal assessment and oral examination; plan ongoing dosing and an alternative antiresorptive if it is stopped. Discontinuation can cause rebound vertebral fractures.[^3]",
+      "source_ids": [
+        "ref-3"
+      ],
+      "location": "Full label checked 2026-10-19; sections 1.4, 2.1–2.2, 5.1, 5.4–5.6 and 6.1 (ADT cohort). This page does not import safety rates from the breast-cancer or postmenopausal-osteoporosis cohorts.",
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "line-26",
+      "section": "Surveillance and treatment de-escalation",
+      "text": "| ADT alone | Clinical review, testosterone, creatinine, liver and metabolic tests every 3–6 months; intensification can require closer review.[^1] |",
+      "source_ids": [
+        "ref-1"
+      ],
+      "location": "Full text checked 2026-10-19, sections 7.4.2 and 7.4.3.a/d/e/f.",
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "line-27",
+      "section": "Surveillance and treatment de-escalation",
+      "text": "| Starting ADT + ARPI | Monthly follow-up during the first 3 months.[^1] |",
+      "source_ids": [
+        "ref-1"
+      ],
+      "location": "Full text checked 2026-10-19, sections 7.4.2 and 7.4.3.a/d/e/f.",
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "line-28",
+      "section": "Surveillance and treatment de-escalation",
+      "text": "| Bone density without bone protection | Repeat DEXA at least every 2 years.[^1] |",
+      "source_ids": [
+        "ref-1"
+      ],
+      "location": "Full text checked 2026-10-19, sections 7.4.2 and 7.4.3.a/d/e/f.",
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "line-29",
+      "section": "Surveillance and treatment de-escalation",
+      "text": "| Prolia, predisposition to hypocalcemia without advanced CKD | Calcium, phosphorus and magnesium 10–14 days after injection.[^3] |",
+      "source_ids": [
+        "ref-3"
+      ],
+      "location": "Full label checked 2026-10-19; sections 1.4, 2.1–2.2, 5.1, 5.4–5.6 and 6.1 (ADT cohort). This page does not import safety rates from the breast-cancer or postmenopausal-osteoporosis cohorts.",
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "line-30",
+      "section": "Surveillance and treatment de-escalation",
+      "text": "| Prolia, advanced CKD | Calcium weekly for the first month, then monthly; evaluate CKD-MBD and vitamin-D status before treatment.[^3] |",
+      "source_ids": [
+        "ref-3"
+      ],
+      "location": "Full label checked 2026-10-19; sections 1.4, 2.1–2.2, 5.1, 5.4–5.6 and 6.1 (ADT cohort). This page does not import safety rates from the breast-cancer or postmenopausal-osteoporosis cohorts.",
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "line-35",
+      "section": "Landmark evidence",
+      "text": "| Smith 2009; N=1,468 | Randomized double-blind trial; nonmetastatic prostate cancer receiving ADT.[^2] | Denosumab 60 mg SC every 6 months.[^2] | Placebo.[^2] | Lumbar-spine BMD at 24 months +5.6% vs −1.0% with placebo; new vertebral fractures at 36 months 1.5% vs 3.9% with placebo, relative risk 0.38 (95% CI 0.19–0.78). BMD was primary; fracture incidence was a secondary endpoint. Not an OS trial.[^2] |",
+      "source_ids": [
+        "ref-2"
+      ],
+      "location": "Abstract Methods/Results checked 2026-10-19; PMC3090686 BioC full-text attempt did not return usable article text.",
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "line-40",
+      "section": "Biomarkers",
+      "text": "| Calcium, vitamin D, renal function | Identify and correct risk before antiresorptive therapy; advanced CKD needs CKD-MBD assessment.[^3] | Serum calcium alone does not define bone-turnover status.[^3] |",
+      "source_ids": [
+        "ref-3"
+      ],
+      "location": "Full label checked 2026-10-19; sections 1.4, 2.1–2.2, 5.1, 5.4–5.6 and 6.1 (ADT cohort). This page does not import safety rates from the breast-cancer or postmenopausal-osteoporosis cohorts.",
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "line-41",
+      "section": "Biomarkers",
+      "text": "| Testosterone | Confirm adequate castration during ADT and at suspected progression.[^1] | Follow the disease-state progression definition.[^1] |",
+      "source_ids": [
+        "ref-1"
+      ],
+      "location": "Full text checked 2026-10-19, sections 7.4.2 and 7.4.3.a/d/e/f.",
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "line-49",
+      "section": "Toxicity",
+      "text": "| Denosumab 60 mg vs placebo during nonmetastatic ADT | Serious adverse events 34.6% vs 30.6% with placebo; withdrawal for adverse events 7.0% vs 6.1% with placebo.[^3] | Review calcium symptoms, dental problems and the plan before stopping.[^3] |",
+      "source_ids": [
+        "ref-3"
+      ],
+      "location": "Full label checked 2026-10-19; sections 1.4, 2.1–2.2, 5.1, 5.4–5.6 and 6.1 (ADT cohort). This page does not import safety rates from the breast-cancer or postmenopausal-osteoporosis cohorts.",
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "line-54",
+      "section": "Toxicity",
+      "text": "| ADT | Address metabolic abnormalities, cardiovascular symptoms, falls and declining function at follow-up.[^1] |",
+      "source_ids": [
+        "ref-1"
+      ],
+      "location": "Full text checked 2026-10-19, sections 7.4.2 and 7.4.3.a/d/e/f.",
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "line-55",
+      "section": "Toxicity",
+      "text": "| Denosumab | Calcium 1,000 mg/day and at least 400 IU vitamin D/day per label; individualize supplementation for renal/mineral disease. Report muscle spasms, paresthesias, jaw problems or new thigh pain; assess before the next dose.[^3] |",
+      "source_ids": [
+        "ref-3"
+      ],
+      "location": "Full label checked 2026-10-19; sections 1.4, 2.1–2.2, 5.1, 5.4–5.6 and 6.1 (ADT cohort). This page does not import safety rates from the breast-cancer or postmenopausal-osteoporosis cohorts.",
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "duration-20261021-001",
+      "text": "| Smith 2009; N=1,468 | Randomized double-blind trial; nonmetastatic prostate cancer receiving ADT.[^2] | Denosumab 60 mg SC every 6 months during the 3-year study (extended from 2 years); trial duration is not an automatic clinical stopping rule.[^2][^3] | Matching placebo every 6 months during the same 3-year study.[^2] | Lumbar-spine BMD at 24 months +5.6% vs −1.0% with placebo; new vertebral fractures at 36 months 1.5% vs 3.9% with placebo, relative risk 0.38 (95% CI 0.19–0.78). BMD was primary; fracture incidence was a secondary endpoint. Not an OS trial; DOR is inapplicable to bone protection.[^2] |",
+      "source_ids": [
+        "local-2",
+        "local-2",
+        "local-3",
+        "local-2",
+        "local-2"
+      ],
+      "chapter_section": "Landmark evidence",
+      "verification": "verified",
+      "location": "[2] PMC3038121 Methods Study design; Results; [3] Existing source location; unchanged statement retained",
+      "limitations": [
+        "Scoped verification: new duration/DOR wording only; unchanged row outcomes retain prior review."
+      ]
+    }
+  ],
+  "readouts": [
+    {
+      "id": "denosumab-adt-2009",
+      "trial": "Denosumab ADT fracture prevention",
+      "population": "Men with nonmetastatic prostate cancer receiving ADT",
+      "design": "Randomized placebo-controlled",
+      "n": 1468,
+      "intervention": "Denosumab 60 mg SC every 6 months",
+      "comparator": "Placebo",
+      "analysis": "2009 primary report",
+      "endpoint": "Primary lumbar-spine BMD at 24 months; secondary vertebral fractures at 36 months",
+      "result": "BMD +5.6% vs −1.0%; new vertebral fractures 1.5% vs 3.9% with placebo; RR 0.38 (95% CI 0.19–0.78).",
+      "source_ids": [
+        "ref-2"
+      ],
+      "location": "Abstract Methods and Results"
+    }
+  ],
+  "regimens": [
+    {
+      "id": "prolia-adt",
+      "name": "Denosumab for ADT-associated bone loss",
+      "population": "High-risk fracture prevention during nonmetastatic prostate-cancer ADT",
+      "dose": "60 mg subcutaneously",
+      "schedule": "Every 6 months",
+      "duration": "Ongoing fracture-risk assessment; arrange alternative antiresorptive if stopped",
+      "monitoring": "Correct hypocalcemia; oral/dental assessment; calcium/vitamin D. Advanced CKD: weekly calcium first month, then monthly.",
+      "holds": "Do not initiate with hypocalcemia; advanced CKD requires CKD-MBD evaluation and specialist supervision.",
+      "source_ids": [
+        "ref-3"
+      ],
+      "location": "US PI sections 1.4,2.1–2.2,5.1,5.4–5.6"
+    }
+  ],
+  "limitations": [
+    "Focused cross-setting chapter; full chemotherapy dose-modification, all antiresorptive options and all organ-specific emergency algorithms are not covered.",
+    "PMC3090686 BioC did not return usable XML; primary numeric results verified in PubMed abstract and current label."
+  ],
+  "scoped_updates": [
+    {
+      "date": "2026-10-21",
+      "scope": "Landmark planned intervention/comparator duration, DOR applicability/results, and disease-state definition",
+      "note": "Added bone-protection study duration and distinguished it from a patient-specific discontinuation decision; DOR inapplicable.",
+      "retrieval_log": "duration-ledger.json (chapter-local); supporting retrieval artifacts in Clinical/work/gu-durations-other-20261021",
+      "claims": [
+        {
+          "id": "duration-20261021-001",
+          "text": "| Smith 2009; N=1,468 | Randomized double-blind trial; nonmetastatic prostate cancer receiving ADT.[^2] | Denosumab 60 mg SC every 6 months during the 3-year study (extended from 2 years); trial duration is not an automatic clinical stopping rule.[^2][^3] | Matching placebo every 6 months during the same 3-year study.[^2] | Lumbar-spine BMD at 24 months +5.6% vs −1.0% with placebo; new vertebral fractures at 36 months 1.5% vs 3.9% with placebo, relative risk 0.38 (95% CI 0.19–0.78). BMD was primary; fracture incidence was a secondary endpoint. Not an OS trial; DOR is inapplicable to bone protection.[^2] |",
+          "source_ids": [
+            "local-2",
+            "local-2",
+            "local-3",
+            "local-2",
+            "local-2"
+          ],
+          "chapter_section": "Landmark evidence",
+          "verification": "verified",
+          "location": "[2] PMC3038121 Methods Study design; Results; [3] Existing source location; unchanged statement retained",
+          "limitations": [
+            "Scoped verification: new duration/DOR wording only; unchanged row outcomes retain prior review."
+          ]
+        }
+      ],
+      "limitations": [
+        "Durations are planned protocol courses; approximate weeks include cycle recovery and are not observed time on treatment.",
+        "Absent DOR values are labeled by the actual retrieved source boundary; unreached estimates are distinguished from unavailable results.",
+        "Unchanged sections were not recertified."
+      ],
+      "source_locations": {
+        "2": {
+          "location": "PMC3038121 Methods Study design; Results",
+          "access": "full-text efetch"
+        }
+      }
+    }
+  ]
+}

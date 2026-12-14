@@ -1,0 +1,98 @@
+{
+  "review_date": "2026-10-21",
+  "scope": "Added landmark duration/DOR fields and explicit disease-state/scope headings; not full chapter recertification",
+  "sources": {
+    "1": {
+      "location": "IGCCCG cohort design already on page; definition only, no new outcome",
+      "access": "prior-reviewed scope preserved"
+    },
+    "3": {
+      "location": "PubMed Methods: bleomycin cycles1–3 in both arms",
+      "access": "abstract-only"
+    },
+    "4": {
+      "location": "PubMed abstract PFS/OS update",
+      "access": "abstract-only"
+    },
+    "10": {
+      "location": "PMC4400870 Methods Treatment and recycling criteria",
+      "access": "full-text efetch"
+    }
+  },
+  "claims": [
+    {
+      "id": "duration-20261021-001",
+      "text": "These curative-treatment reports emphasize PFS/OS or prognostic outcomes. Median RECIST DOR was not supplied in the retrieved trial abstracts; a PFS estimate is not relabeled as DOR. The IGCCCG row is a prognostic model, so regimen-specific DOR is not applicable.[^1][^3][^4]",
+      "source_ids": [
+        "local-1",
+        "local-3",
+        "local-4"
+      ],
+      "chapter_section": "Landmark evidence",
+      "verification": "verified",
+      "location": "[1] IGCCCG cohort design already on page; definition only, no new outcome; [3] PubMed Methods: bleomycin cycles1–3 in both arms; [4] PubMed abstract PFS/OS update",
+      "limitations": [
+        "Scoped verification: new duration/DOR wording only; unchanged row outcomes retain prior review."
+      ]
+    },
+    {
+      "id": "duration-20261021-002",
+      "text": "| [EORTC/MRC BEP trial](https://pubmed.ncbi.nlm.nih.gov/11250991/) | Good-prognosis GCT[^3] | BEP ×3, a fixed three-cycle course (standard 21-day cycles; approximately 9 weeks including recovery)[^3][^5] | Four cisplatin/etoposide cycles, with bleomycin in cycles 1–3 only (BEP ×3 → EP ×1; approximately 12 weeks on a 21-day schedule)[^3][^5] | Progression-free survival[^3] | Projected 2-year PFS 90.4% vs 89.4%[^3]. | Good-prognosis population only[^3]. |",
+      "source_ids": [
+        "local-3",
+        "local-3",
+        "local-5",
+        "local-3",
+        "local-5",
+        "local-3",
+        "local-3",
+        "local-3"
+      ],
+      "chapter_section": "Landmark evidence",
+      "verification": "verified",
+      "location": "[3] PubMed Methods: bleomycin cycles1–3 in both arms; [5] Existing source location; unchanged statement retained",
+      "limitations": [
+        "Scoped verification: new duration/DOR wording only; unchanged row outcomes retain prior review."
+      ]
+    },
+    {
+      "id": "duration-20261021-003",
+      "text": "| [GETUG-13](https://pubmed.ncbi.nlm.nih.gov/39167741/) | Poor-prognosis GCT with unfavorable marker decline after cycle 1[^4] | One initial BEP cycle → two 21-day T-BEP/oxaliplatin cycles → two cisplatin/ifosfamide/bleomycin cycles: five cycles total; delays/omissions follow organ function and toxicity rules[^4][^10] | One initial BEP cycle → three additional BEP cycles: four cycles total (approximately 12 weeks on a 21-day schedule)[^4][^10] | Five-year PFS[^4] | 58.9% vs 46.7%; HR 0.65 (0.44–0.97). Five-year OS 70.9% vs 61.3%; HR 0.74 (0.46–1.20)[^4]. | Selected marker-unfavorable poor-risk patients; OS was not statistically significant[^4]. |",
+      "source_ids": [
+        "local-4",
+        "local-4",
+        "local-10",
+        "local-4",
+        "local-10",
+        "local-4",
+        "local-4",
+        "local-4"
+      ],
+      "chapter_section": "Landmark evidence",
+      "verification": "verified",
+      "location": "[4] PubMed abstract PFS/OS update; [10] PMC4400870 Methods Treatment and recycling criteria",
+      "limitations": [
+        "Scoped verification: new duration/DOR wording only; unchanged row outcomes retain prior review."
+      ]
+    },
+    {
+      "id": "duration-20261021-004",
+      "text": "| [IGCCCG Update Consortium](https://pmc.ncbi.nlm.nih.gov/articles/PMC8099402/) | Contemporary metastatic NSGCT receiving first-line cisplatin/etoposide-based therapy[^1] | Prognostic cohort receiving first-line cisplatin/etoposide-based treatment; no single assigned regimen or fixed protocol duration[^1] | No randomized comparator[^1] | Five-year PFS/OS prognosis[^1] | Good/intermediate/poor-risk NSGCT 5-year OS: 96%/89%/67%[^1]. | Prognostic cohort, not regimen-comparison evidence[^1]. |",
+      "source_ids": [
+        "local-1",
+        "local-1",
+        "local-1",
+        "local-1",
+        "local-1",
+        "local-1"
+      ],
+      "chapter_section": "Landmark evidence",
+      "verification": "verified",
+      "location": "[1] IGCCCG cohort design already on page; definition only, no new outcome",
+      "limitations": [
+        "Scoped verification: new duration/DOR wording only; unchanged row outcomes retain prior review."
+      ]
+    }
+  ],
+  "access_notes": "PubMed XML retrieved as one batch; PMCID full-page attempted, then BioC/efetch; some JCO articles remained abstract-only. Registry v2 and current WELIREG PDF read. Unverified durations/median DOR remain explicitly unverified in tables."
+}

@@ -1,0 +1,67 @@
+{
+  "review_date": "2026-10-21",
+  "scope": "Added landmark duration/DOR fields and explicit disease-state/scope headings; not full chapter recertification",
+  "sources": {
+    "2": {
+      "location": "PMC7614664 Methods Study design; scan timings",
+      "access": "full-text BioC"
+    },
+    "3": {
+      "location": "PMC10306438 Methods: historic cohort/exposures",
+      "access": "full-text BioC"
+    }
+  },
+  "claims": [
+    {
+      "id": "duration-20261021-001",
+      "text": "DOR is not applicable to surveillance imaging or cardiovascular-risk association; scan duration and historical treatment exposure are specified instead.[^2][^3]",
+      "source_ids": [
+        "local-2",
+        "local-3"
+      ],
+      "chapter_section": "Landmark evidence",
+      "verification": "verified",
+      "location": "[2] PMC7614664 Methods Study design; scan timings; [3] PMC10306438 Methods: historic cohort/exposures",
+      "limitations": [
+        "Scoped verification: new duration/DOR wording only; unchanged row outcomes retain prior review."
+      ]
+    },
+    {
+      "id": "duration-20261021-002",
+      "text": "| TRISST; N=669 | Randomized factorial noninferiority trial after orchiectomy for stage I seminoma; no adjuvant treatment.[^2] | MRI versus CT; three scans at months 6, 18 and 36 (3 years).[^2] | CT for modality comparison; seven scans at months 6, 12, 18, 24, 36, 48 and 60 (5 years) for frequency comparison.[^2] | 6-year incidence of stage≥IIC relapse.[^2] | Advanced relapse0.6% with MRI vs2.6% with CT;2.8% with3scans vs0.3% with7scans; both prespecified noninferiority criteria met. Five-year survival99%; no tumor-related deaths.[^2] | Three-scan arm had more advanced relapses despite meeting the trial margin. Do not transfer the schedule to NSGCT or post-metastatic treatment.[^2] |",
+      "source_ids": [
+        "local-2",
+        "local-2",
+        "local-2",
+        "local-2",
+        "local-2",
+        "local-2"
+      ],
+      "chapter_section": "Landmark evidence",
+      "verification": "verified",
+      "location": "[2] PMC7614664 Methods Study design; scan timings",
+      "limitations": [
+        "Scoped verification: new duration/DOR wording only; unchanged row outcomes retain prior review."
+      ]
+    },
+    {
+      "id": "duration-20261021-003",
+      "text": "| Dutch survivorship cohort; N=4748 | Observational cohort treated1976–2007; median followup16 years.[^3] | Historical cisplatin-combination exposure; duration/cumulative dose varied, with no assigned fixed course.[^3] | Orchiectomy alone: one operation, no systemic treatment course.[^3] | Cardiovascular disease.[^3] | CVD HR 1.9(95%CI 1.1–3.1) associated with cisplatin combination treatment.[^3] | Association, not randomized causation; historic exposures and survivor selection limit individual risk prediction.[^3] |",
+      "source_ids": [
+        "local-3",
+        "local-3",
+        "local-3",
+        "local-3",
+        "local-3",
+        "local-3"
+      ],
+      "chapter_section": "Landmark evidence",
+      "verification": "verified",
+      "location": "[3] PMC10306438 Methods: historic cohort/exposures",
+      "limitations": [
+        "Scoped verification: new duration/DOR wording only; unchanged row outcomes retain prior review."
+      ]
+    }
+  ],
+  "access_notes": "PubMed XML retrieved as one batch; PMCID full-page attempted, then BioC/efetch; some JCO articles remained abstract-only. Registry v2 and current WELIREG PDF read. Unverified durations/median DOR remain explicitly unverified in tables."
+}

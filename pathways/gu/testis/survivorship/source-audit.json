@@ -1,0 +1,1125 @@
+{
+  "schema_version": 1,
+  "setting_id": "gu/testis/survivorship",
+  "searched_at": "2026-10-28",
+  "review_scope": "Histology-specific biology, stage/risk prognosis and the decision impact of RPLND; prior surveillance and late-effect content retained. Independent specialist/editor review completed.",
+  "queries": [
+    {
+      "query": "PAPMET",
+      "source": "PubMed Entrez; Life Sciences Databases ncbi-entrez script",
+      "date": "2026-10-19",
+      "status": "retrieved"
+    },
+    {
+      "query": "KEYNOTE B61 pembrolizumab lenvatinib",
+      "source": "PubMed Entrez; Life Sciences Databases ncbi-entrez script",
+      "date": "2026-10-19",
+      "status": "retrieved"
+    },
+    {
+      "query": "SUNNIFORECAST",
+      "source": "PubMed Entrez; Life Sciences Databases ncbi-entrez script",
+      "date": "2026-10-19",
+      "status": "retrieved"
+    },
+    {
+      "query": "CONTACT-03[Title]",
+      "source": "PubMed Entrez; Life Sciences Databases ncbi-entrez script",
+      "date": "2026-10-19",
+      "status": "retrieved"
+    },
+    {
+      "query": "TiNivo-2[Title]",
+      "source": "PubMed Entrez; Life Sciences Databases ncbi-entrez script",
+      "date": "2026-10-19",
+      "status": "retrieved"
+    },
+    {
+      "query": "\"germ cell\" AND paclitaxel AND ifosfamide AND salvage AND (long-term OR second-line)",
+      "source": "PubMed Entrez; Life Sciences Databases ncbi-entrez script",
+      "date": "2026-10-19",
+      "status": "retrieved"
+    },
+    {
+      "query": "\"TIGER\" AND \"germ cell\"",
+      "source": "PubMed Entrez; Life Sciences Databases ncbi-entrez script",
+      "date": "2026-10-19",
+      "status": "retrieved"
+    },
+    {
+      "query": "\"Surgery in Early Metastatic Seminoma\"",
+      "source": "PubMed Entrez; Life Sciences Databases ncbi-entrez script",
+      "date": "2026-10-19",
+      "status": "retrieved"
+    },
+    {
+      "query": "\"TRISST\" AND randomized",
+      "source": "PubMed Entrez; Life Sciences Databases ncbi-entrez script",
+      "date": "2026-10-19",
+      "status": "retrieved"
+    },
+    {
+      "query": "testicular cancer survivorship cardiovascular ototoxicity follow-up guideline",
+      "source": "PubMed Entrez; Life Sciences Databases ncbi-entrez script",
+      "date": "2026-10-19",
+      "status": "empty"
+    },
+    {
+      "query": "paclitaxel ifosfamide cisplatin salvage germ cell long term",
+      "source": "PubMed Entrez; Life Sciences Databases ncbi-entrez script",
+      "date": "2026-10-19",
+      "status": "failed HTTP429, narrower query succeeded"
+    },
+    {
+      "query": "EAU 2026 RCC/testicular disease-management and follow-up chapters",
+      "source": "EAU official full-text guideline",
+      "date": "2026-10-19",
+      "status": "retrieved"
+    },
+    {
+      "query": "FDA renal cell carcinoma approvals2026; eviQ BEP/TIP",
+      "source": "Web search, source text and current manufacturer label",
+      "date": "2026-10-19",
+      "status": "retrieved"
+    },
+    {
+      "query": "EAU 2026 diagnostic/staging/genetics; current official prescribing information and eviQ setting-specific protocols",
+      "source": "Official full-text guidance and prescribing documents",
+      "date": "2026-10-21",
+      "status": "passages retrieved and read; no new trial efficacy estimates inferred"
+    },
+    {
+      "query": "seminoma versus NSGCT biology; stage I relapse; contemporary metastatic IGCCCG outcomes; AH 01/94 and SEMS RPLND outcomes",
+      "source": "EAU 2026 full text; NCI PDQ; PubMed/PMC primary reports",
+      "date": "2026-10-28",
+      "status": "primary/official supporting passages retrieved and read; abstract-only boundaries retained for AH 01/94 and SEMS"
+    }
+  ],
+  "sources": [
+    {
+      "id": "local-1",
+      "citation_number": 1,
+      "title": "EAU 2026 testicular follow-up",
+      "url": "https://uroweb.org/guidelines/testicular-cancer/chapter/followup-after-curative-therapy",
+      "location": "§ 7.1/Tables 8–10 and § 7.2 long-term toxicities",
+      "access": "guideline-full-text",
+      "retrieved_at": "2026-10-19"
+    },
+    {
+      "id": "local-2",
+      "citation_number": 2,
+      "title": "Joffe et al. TRISST, JCO 2022",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/35298280/",
+      "location": "Methods; Results and factorial comparisons",
+      "access": "full-text",
+      "retrieved_at": "2026-10-19",
+      "pmid": "35298280",
+      "doi": "10.1200/JCO.21.01199",
+      "retrieval_history": [
+        {
+          "date": "2026-10-21",
+          "location": "PMC7614664 Methods Study design; scan timings",
+          "access": "full-text BioC"
+        }
+      ]
+    },
+    {
+      "id": "local-3",
+      "citation_number": 3,
+      "title": "Lubberts et al. Cardiovascular disease in testicular cancer survivors, JCO 2023",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37071834/",
+      "location": "Methods; Results: Cardiovascular morbidity; Discussion, PMC10306438",
+      "access": "full-text",
+      "retrieved_at": "2026-10-19",
+      "pmid": "37071834",
+      "doi": "10.1200/JCO.22.01016",
+      "retrieval_history": [
+        {
+          "date": "2026-10-21",
+          "location": "PMC10306438 Methods: historic cohort/exposures",
+          "access": "full-text BioC"
+        }
+      ]
+    },
+    {
+      "id": "local-4",
+      "citation_number": 4,
+      "title": "eviQ 320 metastatic testicular BEP",
+      "url": "https://www.eviq.org.au/medical-oncology/urogenital/testicular/320-testicular-germ-cell-metastatic-bep-bleomycin",
+      "location": "Clinical information: fertility, pulmonary, renal, ototoxicity and neuropathy",
+      "access": "full-text",
+      "retrieved_at": "2026-10-19"
+    },
+    {
+      "id": "handbook-gctstage-5",
+      "citation_number": 5,
+      "title": "EAU Testicular Cancer Guidelines 2026: staging and prognosis",
+      "url": "https://uroweb.org/guidelines/testicular-cancer/chapter/staging-amp-classification-systems",
+      "access": "full-text",
+      "retrieved_at": "2026-10-19",
+      "reviewed_at": "2026-10-21",
+      "location": "§§4.1–4.4/Tables1–3: UICC ninth edition, stage grouping, stage I risk and IGCCCG"
+    },
+    {
+      "id": "handbook-gctdiag-6",
+      "citation_number": 6,
+      "title": "EAU Testicular Cancer Guidelines 2026: diagnostic evaluation",
+      "url": "https://uroweb.org/guidelines/testicular-cancer/chapter/diagnostic-evaluation",
+      "access": "full-text",
+      "retrieved_at": "2026-10-19",
+      "reviewed_at": "2026-10-21",
+      "location": "§§5.2–5.3,5.7: CT/MRI, tumor markers, miRNA limits, fertility and diagnostic recommendations"
+    },
+    {
+      "id": "handbook-bep-7",
+      "citation_number": 7,
+      "title": "eviQ 320 version 9: metastatic testicular BEP",
+      "url": "https://www.eviq.org.au/medical-oncology/urogenital/testicular/320-testicular-germ-cell-metastatic-bep-bleomycin",
+      "access": "full-text",
+      "retrieved_at": "2026-10-19",
+      "reviewed_at": "2026-10-21",
+      "location": "Treatment schedule; Clinical information: pulmonary, renal, hearing, neuropathy, blood tests, fertility; Dose modifications"
+    },
+    {
+      "id": "testis-eau-management-8",
+      "citation_number": 8,
+      "title": "EAU Testicular Cancer Guidelines 2026: disease management",
+      "url": "https://uroweb.org/guidelines/testicular-cancer/chapter/disease-management",
+      "access": "official full-text guideline",
+      "retrieved_at": "2026-10-28",
+      "reviewed_at": "2026-10-28",
+      "location": "§§6.1.2–6.1.3 stage I relapse/cure estimates and primary RPLND; §6.2.2 stage IIA/B seminoma de-escalation boundary"
+    },
+    {
+      "id": "nci-pdq-histology-9",
+      "citation_number": 9,
+      "title": "NCI Testicular Cancer Treatment PDQ: histopathology and treatment overview",
+      "url": "https://www.cancer.gov/types/testicular/hp/testicular-treatment-pdq",
+      "access": "official full text",
+      "retrieved_at": "2026-10-28",
+      "reviewed_at": "2026-10-28",
+      "location": "Histopathology; Prognosis and Staging; Treatment Option Overview"
+    },
+    {
+      "id": "igcccg-nsgct-10",
+      "citation_number": 10,
+      "title": "Gillessen et al. IGCCCG update for metastatic NSGCT, JCO 2021",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8099402/",
+      "access": "full text",
+      "retrieved_at": "2026-10-28",
+      "reviewed_at": "2026-10-28",
+      "location": "Methods; Results; Table 2",
+      "pmid": "33822655",
+      "doi": "10.1200/JCO.20.03296"
+    },
+    {
+      "id": "igcccg-seminoma-11",
+      "citation_number": 11,
+      "title": "Beyer et al. IGCCCG update for metastatic seminoma, JCO 2021",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8099394/",
+      "access": "full text",
+      "retrieved_at": "2026-10-28",
+      "reviewed_at": "2026-10-28",
+      "location": "Methods; Results; five-year PFS/OS by IGCCCG group",
+      "pmid": "33729863",
+      "doi": "10.1200/JCO.20.03292"
+    },
+    {
+      "id": "ah0194-rplnd-12",
+      "citation_number": 12,
+      "title": "Albers et al. AH 01/94 randomized BEP versus RPLND trial, JCO 2008",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/18458040/",
+      "access": "abstract-level primary report",
+      "retrieved_at": "2026-10-28",
+      "reviewed_at": "2026-10-28",
+      "location": "Abstract Methods and Results",
+      "pmid": "18458040",
+      "doi": "10.1200/JCO.2007.12.0899"
+    },
+    {
+      "id": "sems-rplnd-13",
+      "citation_number": 13,
+      "title": "Daneshmand et al. SEMS phase II RPLND trial, JCO 2023",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/36913642/",
+      "access": "abstract-level primary report",
+      "retrieved_at": "2026-10-28",
+      "reviewed_at": "2026-10-28",
+      "location": "Abstract Patients and Methods; Results",
+      "pmid": "36913642",
+      "doi": "10.1200/JCO.22.00624"
+    }
+  ],
+  "claims": [
+    {
+      "id": "claim-001",
+      "text": "- Testicular GCT survivors after orchiectomy with surveillance/adjuvant therapy, or complete remission after metastatic treatment. Record seminoma versus NSGCT, initial stage/risk, chemotherapy agents/cumulative exposure, radiation field and residual-teratoma history.[^1][^4]",
+      "source_ids": [
+        "local-1",
+        "local-4"
+      ],
+      "location": "§ 7.1/Tables 8–10 and § 7.2 long-term toxicities; Clinical information: fertility, pulmonary, renal, ototoxicity and neuropathy",
+      "chapter_section": "Who this applies to",
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "claim-002",
+      "text": "- Poor-prognosis disease, incomplete remission and complex post-salvage care require individualized specialist follow-up; a minimal standard schedule is not automatically sufficient.[^1]",
+      "source_ids": [
+        "local-1"
+      ],
+      "location": "§ 7.1/Tables 8–10 and § 7.2 long-term toxicities",
+      "chapter_section": "Who this applies to",
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "claim-003",
+      "text": "| Oncologic surveillance | Select a schedule by histology and treatment; retain both markers and appropriate imaging.[^1] | Do not use stage I seminoma trial results to reduce post-metastatic NSGCT imaging.[^1][^2] |",
+      "source_ids": [
+        "local-1",
+        "local-2"
+      ],
+      "location": "§ 7.1/Tables 8–10 and § 7.2 long-term toxicities; Methods; Results and factorial comparisons",
+      "chapter_section": "Standard options",
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "claim-004",
+      "text": "| Imaging modality | MRI can replace abdominal/pelvic CT in experienced centers to reduce radiation exposure.[^1][^2] | Reader experience and consistent protocol matter; routine PET surveillance is not recommended.[^1] |",
+      "source_ids": [
+        "local-1",
+        "local-2"
+      ],
+      "location": "§ 7.1/Tables 8–10 and § 7.2 long-term toxicities; Methods; Results and factorial comparisons",
+      "chapter_section": "Standard options",
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "claim-005",
+      "text": "| Long-term prevention | Screen/treat hypertension, dyslipidemia and testosterone deficiency; promote exercise, smoking cessation and healthy weight.[^1][^3] | These needs continue after routine recurrence imaging ends.[^1] |",
+      "source_ids": [
+        "local-1",
+        "local-3"
+      ],
+      "location": "§ 7.1/Tables 8–10 and § 7.2 long-term toxicities; Methods; Results: Cardiovascular morbidity; Discussion, PMC10306438",
+      "chapter_section": "Standard options",
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "claim-006",
+      "text": "| Fertility and sexual health | Review fertility goals, prior preservation, ejaculation and symptoms of androgen deficiency; arrange appropriate reproductive/endocrine/urologic assessment.[^1][^4] | Testosterone therapy decisions require individual evaluation, particularly when fertility is desired.[^1][^4] |",
+      "source_ids": [
+        "local-1",
+        "local-4"
+      ],
+      "location": "§ 7.1/Tables 8–10 and § 7.2 long-term toxicities; Clinical information: fertility, pulmonary, renal, ototoxicity and neuropathy",
+      "chapter_section": "Standard options",
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "claim-007",
+      "text": "| Handoff | Provide a written treatment summary, recurrence plan, toxicity risks and named responsibility between oncology and primary care.[^1] | Ending scheduled scans is not discharge from survivorship care.[^1] |",
+      "source_ids": [
+        "local-1"
+      ],
+      "location": "§ 7.1/Tables 8–10 and § 7.2 long-term toxicities",
+      "chapter_section": "Standard options",
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "claim-008",
+      "text": "| Stage I seminoma, surveillance or after carboplatin/radiation: markers/visit | 2 times.[^1] | 2 times.[^1] | 2 times.[^1] | Once yearly.[^1] | Survivorship plan.[^1] |",
+      "source_ids": [
+        "local-1"
+      ],
+      "location": "§ 7.1/Tables 8–10 and § 7.2 long-term toxicities",
+      "chapter_section": "EAU minimum schedules: years measured from treatment",
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "claim-009",
+      "text": "| Same population: abdomen/pelvis MRI or CT | 2 times.[^1] | 2 times.[^1] | At 36 months.[^1] | At 60 months.[^1] | No routine imaging in the standard schedule.[^1] |",
+      "source_ids": [
+        "local-1"
+      ],
+      "location": "§ 7.1/Tables 8–10 and § 7.2 long-term toxicities",
+      "chapter_section": "EAU minimum schedules: years measured from treatment",
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "claim-010",
+      "text": "| Stage I NSGCT on surveillance: markers/visit | 4 times; some experts favor 6 if LVI+.[^1] | 4 times.[^1] | 2 times.[^1] | 1–2 times yearly.[^1] | Survivorship plan.[^1] |",
+      "source_ids": [
+        "local-1"
+      ],
+      "location": "§ 7.1/Tables 8–10 and § 7.2 long-term toxicities",
+      "chapter_section": "EAU minimum schedules: years measured from treatment",
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "claim-011",
+      "text": "| Same NSGCT population: abdomen/pelvis MRI or CT | 2 times.[^1] | At 24 months; additional 18-month scan favored for LVI+.[^1] | At 36 months, supported by half the consensus group.[^1] | At 60 months, supported by half the consensus group.[^1] | Individualize if prior risk or symptoms warrant.[^1] |",
+      "source_ids": [
+        "local-1"
+      ],
+      "location": "§ 7.1/Tables 8–10 and § 7.2 long-term toxicities",
+      "chapter_section": "EAU minimum schedules: years measured from treatment",
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "claim-012",
+      "text": "| After adjuvant treatment or complete remission of good/intermediate-prognosis advanced disease: markers/visit | 4 times.[^1] | 4 times.[^1] | 2 times.[^1] | 2 times yearly.[^1] | Survivorship plan.[^1] |",
+      "source_ids": [
+        "local-1"
+      ],
+      "location": "§ 7.1/Tables 8–10 and § 7.2 long-term toxicities",
+      "chapter_section": "EAU minimum schedules: years measured from treatment",
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "claim-013",
+      "text": "| Same remission population: abdomen/pelvis MRI or CT | 1–2 times.[^1] | At 24 months.[^1] | At 36 months.[^1] | At 60 months.[^1] | Routine imaging generally ends; symptom-directed assessment continues.[^1] |",
+      "source_ids": [
+        "local-1"
+      ],
+      "location": "§ 7.1/Tables 8–10 and § 7.2 long-term toxicities",
+      "chapter_section": "EAU minimum schedules: years measured from treatment",
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "claim-014",
+      "text": "- Chest imaging is population-specific: no routine chest X-ray for stage I seminoma; stage I NSGCT surveillance includes chest X-ray twice in years 1–2, with later imaging conditional on LVI/risk. Following treatment for advanced disease, EAU includes chest X-ray and thoracic CT if pulmonary metastases were present initially; write the individualized thoracic schedule explicitly.[^1]",
+      "source_ids": [
+        "local-1"
+      ],
+      "location": "§ 7.1/Tables 8–10 and § 7.2 long-term toxicities",
+      "chapter_section": "EAU minimum schedules: years measured from treatment",
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "claim-015",
+      "text": "- Retain uro-oncology follow-up when teratoma was found in resected residual disease. Poor-risk or incomplete-remission patients fall outside these minimum tables.[^1]",
+      "source_ids": [
+        "local-1"
+      ],
+      "location": "§ 7.1/Tables 8–10 and § 7.2 long-term toxicities",
+      "chapter_section": "EAU minimum schedules: years measured from treatment",
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "claim-016",
+      "text": "- After 5 years, routine imaging usually stops and attention shifts to late effects. New symptoms suggesting recurrence still warrant prompt markers and imaging; a normal scheduled marker test does not exclude nonsecretory relapse.[^1]",
+      "source_ids": [
+        "local-1"
+      ],
+      "location": "§ 7.1/Tables 8–10 and § 7.2 long-term toxicities",
+      "chapter_section": "EAU minimum schedules: years measured from treatment",
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "claim-017",
+      "text": "| TRISST; N = 669 | Randomized factorial noninferiority trial after orchiectomy for stage I seminoma; no adjuvant treatment.[^2] | MRI versus CT; 3 scans versus 7 scans.[^2] | CT for modality comparison; 7 scans for frequency comparison.[^2] | 6-year incidence of stage ≥ IIC relapse.[^2] | Advanced relapse 0.6% with MRI vs 2.6% with CT; 2.8% with 3 scans vs 0.3% with 7 scans; both prespecified noninferiority criteria met. Five-year survival 99%; no tumor-related deaths.[^2] | Three-scan arm had more advanced relapses despite meeting the trial margin. Do not transfer the schedule to NSGCT or post-metastatic treatment.[^2] |",
+      "source_ids": [
+        "local-2"
+      ],
+      "location": "Methods; Results and factorial comparisons",
+      "chapter_section": "Landmark evidence",
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "claim-018",
+      "text": "| Dutch survivorship cohort; N = 4748 | Observational cohort treated 1976–2007; median follow-up 16 years.[^3] | Prior cisplatin-combination chemotherapy.[^3] | Orchiectomy alone.[^3] | Cardiovascular disease.[^3] | CVD HR 1.9 (95% CI 1.1–3.1) associated with cisplatin combination treatment.[^3] | Association, not randomized causation; historic exposures and survivor selection limit individual risk prediction.[^3] |",
+      "source_ids": [
+        "local-3"
+      ],
+      "location": "Methods; Results: Cardiovascular morbidity; Discussion, PMC10306438",
+      "chapter_section": "Landmark evidence",
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "claim-019",
+      "text": "| AFP/hCG/LDH | Recommended serial follow-up according to setting.[^1] | False-positive values occur; confirm trend and correlate with imaging. Normal markers do not replace imaging.[^1] |",
+      "source_ids": [
+        "local-1"
+      ],
+      "location": "§ 7.1/Tables 8–10 and § 7.2 long-term toxicities",
+      "chapter_section": "Biomarkers",
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "claim-020",
+      "text": "| Testosterone | Assess symptoms and deficiency risk in survivorship.[^1] | Treatment decisions require clinical/endocrine assessment; not a recurrence biomarker.[^1] |",
+      "source_ids": [
+        "local-1"
+      ],
+      "location": "§ 7.1/Tables 8–10 and § 7.2 long-term toxicities",
+      "chapter_section": "Biomarkers",
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "claim-021",
+      "text": "| BP/lipids and metabolic risk | Detect modifiable late cardiovascular risk.[^1][^3] | A low short-term risk score in a young survivor does not remove lifelong follow-up needs.[^3] |",
+      "source_ids": [
+        "local-1",
+        "local-3"
+      ],
+      "location": "§ 7.1/Tables 8–10 and § 7.2 long-term toxicities; Methods; Results: Cardiovascular morbidity; Discussion, PMC10306438",
+      "chapter_section": "Biomarkers",
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "claim-022",
+      "text": "| TRISST-based MRI/de-intensification implementation | Reducing radiation without losing effective relapse detection.[^2] | Randomized stage I seminoma evidence; implementation must preserve the studied population and acknowledge higher advanced-relapse frequency in 3-scan arms.[^2] |",
+      "source_ids": [
+        "local-2"
+      ],
+      "location": "Methods; Results and factorial comparisons",
+      "chapter_section": "Upcoming research",
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "claim-023",
+      "text": "| Modern survivor cardiovascular risk models | Better identification of patients needing preventive intervention.[^3] | Existing cohort evidence supports risk-factor control; no cancer-specific drug-prevention threshold is established here.[^3] |",
+      "source_ids": [
+        "local-3"
+      ],
+      "location": "Methods; Results: Cardiovascular morbidity; Discussion, PMC10306438",
+      "chapter_section": "Upcoming research",
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "claim-024",
+      "text": "| Cisplatin-based therapy | Hearing/tinnitus, neuropathy, renal function, cardiovascular/metabolic risk and fertility.[^1][^3][^4] | CVD cohort HR 1.9 versus orchiectomy alone is an association; no single late-toxicity percentage applies to every dose/regimen.[^3] |",
+      "source_ids": [
+        "local-1",
+        "local-3",
+        "local-4"
+      ],
+      "location": "§ 7.1/Tables 8–10 and § 7.2 long-term toxicities; Methods; Results: Cardiovascular morbidity; Discussion, PMC10306438; Clinical information: fertility, pulmonary, renal, ototoxicity and neuropathy",
+      "chapter_section": "Toxicity",
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "claim-025",
+      "text": "| Bleomycin | Pulmonary symptoms and history of lung injury; retain treatment exposure in future medical records.[^4] | Do not import pulmonary-event rates from another disease or a different cumulative exposure.[^4] |",
+      "source_ids": [
+        "local-4"
+      ],
+      "location": "Clinical information: fertility, pulmonary, renal, ototoxicity and neuropathy",
+      "chapter_section": "Toxicity",
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "claim-026",
+      "text": "| Radiation | Field/exposure history and age-appropriate long-term preventive care.[^1] | Historical late-risk estimates are not interchangeable with current smaller-field techniques.[^1] |",
+      "source_ids": [
+        "local-1"
+      ],
+      "location": "§ 7.1/Tables 8–10 and § 7.2 long-term toxicities",
+      "chapter_section": "Toxicity",
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "claim-027",
+      "text": "| RPLND | Ejaculatory/sexual function, fertility concerns and prior teratoma.[^1] | Surgical approach and disease extent affect risk.[^1] |",
+      "source_ids": [
+        "local-1"
+      ],
+      "location": "§ 7.1/Tables 8–10 and § 7.2 long-term toxicities",
+      "chapter_section": "Toxicity",
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "claim-028",
+      "text": "| Cardiometabolic review | BP/lipids, smoking, weight/activity and family history; address abnormalities with primary care/cardiology as indicated.[^1][^3] |",
+      "source_ids": [
+        "local-1",
+        "local-3"
+      ],
+      "location": "§ 7.1/Tables 8–10 and § 7.2 long-term toxicities; Methods; Results: Cardiovascular morbidity; Discussion, PMC10306438",
+      "chapter_section": "On-treatment monitoring",
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "claim-029",
+      "text": "| Functional toxicity | Ask about tinnitus/hearing, neuropathy, dyspnea, fatigue and androgen-deficiency symptoms; investigate or refer when persistent/function-limiting.[^1][^4] |",
+      "source_ids": [
+        "local-1",
+        "local-4"
+      ],
+      "location": "§ 7.1/Tables 8–10 and § 7.2 long-term toxicities; Clinical information: fertility, pulmonary, renal, ototoxicity and neuropathy",
+      "chapter_section": "On-treatment monitoring",
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "claim-030",
+      "text": "| Recurrence symptoms | New persistent mass/back or abdominal symptoms, respiratory symptoms or unexplained clinical deterioration → prompt oncology review and targeted investigation.[^1] |",
+      "source_ids": [
+        "local-1"
+      ],
+      "location": "§ 7.1/Tables 8–10 and § 7.2 long-term toxicities",
+      "chapter_section": "On-treatment monitoring",
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "claim-031",
+      "text": "| Care-plan review | Document next scans/markers, responsible clinician and late-effect follow-up even after oncology imaging finishes.[^1] |",
+      "source_ids": [
+        "local-1"
+      ],
+      "location": "§ 7.1/Tables 8–10 and § 7.2 long-term toxicities",
+      "chapter_section": "On-treatment monitoring",
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "claim-032",
+      "text": "EAU 2026 follow-up § 7.1/Tables 8–10 and § 7.2 were read in full. The table above is a minimal framework, with explicit exclusions and areas requiring individualization.[^1]",
+      "source_ids": [
+        "local-1"
+      ],
+      "location": "§ 7.1/Tables 8–10 and § 7.2 long-term toxicities",
+      "chapter_section": "Guideline references",
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "duration-20261021-001",
+      "text": "DOR is not applicable to surveillance imaging or cardiovascular-risk association; scan duration and historical treatment exposure are specified instead.[^2][^3]",
+      "source_ids": [
+        "local-2",
+        "local-3"
+      ],
+      "chapter_section": "Landmark evidence",
+      "verification": "verified",
+      "location": "[2] PMC7614664 Methods Study design; scan timings; [3] PMC10306438 Methods: historic cohort/exposures",
+      "limitations": [
+        "Scoped verification: new duration/DOR wording only; unchanged row outcomes retain prior review."
+      ]
+    },
+    {
+      "id": "duration-20261021-002",
+      "text": "| TRISST; N=669 | Randomized factorial noninferiority trial after orchiectomy for stage I seminoma; no adjuvant treatment.[^2] | MRI versus CT; three scans at months 6, 18 and 36 (3 years).[^2] | CT for modality comparison; seven scans at months 6, 12, 18, 24, 36, 48 and 60 (5 years) for frequency comparison.[^2] | 6-year incidence of stage≥IIC relapse.[^2] | Advanced relapse0.6% with MRI vs2.6% with CT;2.8% with3scans vs0.3% with7scans; both prespecified noninferiority criteria met. Five-year survival99%; no tumor-related deaths.[^2] | Three-scan arm had more advanced relapses despite meeting the trial margin. Do not transfer the schedule to NSGCT or post-metastatic treatment.[^2] |",
+      "source_ids": [
+        "local-2",
+        "local-2",
+        "local-2",
+        "local-2",
+        "local-2",
+        "local-2"
+      ],
+      "chapter_section": "Landmark evidence",
+      "verification": "verified",
+      "location": "[2] PMC7614664 Methods Study design; scan timings",
+      "limitations": [
+        "Scoped verification: new duration/DOR wording only; unchanged row outcomes retain prior review."
+      ]
+    },
+    {
+      "id": "duration-20261021-003",
+      "text": "| Dutch survivorship cohort; N=4748 | Observational cohort treated1976–2007; median followup16 years.[^3] | Historical cisplatin-combination exposure; duration/cumulative dose varied, with no assigned fixed course.[^3] | Orchiectomy alone: one operation, no systemic treatment course.[^3] | Cardiovascular disease.[^3] | CVD HR 1.9(95%CI 1.1–3.1) associated with cisplatin combination treatment.[^3] | Association, not randomized causation; historic exposures and survivor selection limit individual risk prediction.[^3] |",
+      "source_ids": [
+        "local-3",
+        "local-3",
+        "local-3",
+        "local-3",
+        "local-3",
+        "local-3"
+      ],
+      "chapter_section": "Landmark evidence",
+      "verification": "verified",
+      "location": "[3] PMC10306438 Methods: historic cohort/exposures",
+      "limitations": [
+        "Scoped verification: new duration/DOR wording only; unchanged row outcomes retain prior review."
+      ]
+    },
+    {
+      "id": "handbook-20261021-2",
+      "text": "Preserve the original histology, stage and IGCCCG group in the survivorship record. Select follow-up by stage I seminoma, stage I NSGCT on surveillance, or complete remission after adjuvant/metastatic therapy; poor-risk disease, incomplete remission and complex salvage need individualized specialist follow-up.[^1]",
+      "source_ids": [
+        "local-1"
+      ],
+      "citation_numbers": [
+        1
+      ],
+      "location": "Clinical section; exact supporting source sections in source records",
+      "verification": "source-verified",
+      "limitations": []
+    },
+    {
+      "id": "handbook-20261021-9",
+      "text": "| Treatment summary | Record cumulative platinum/bleomycin exposure, prior RT field, operations and residual-teratoma pathology to guide late-effect assessment.[^1][^4] |",
+      "source_ids": [
+        "local-1",
+        "local-4"
+      ],
+      "citation_numbers": [
+        1,
+        4
+      ],
+      "location": "Clinical section; exact supporting source sections in source records",
+      "verification": "source-verified",
+      "limitations": []
+    },
+    {
+      "id": "handbook-20261021-10",
+      "text": "| Relapse surveillance | Markers and cross-sectional imaging follow the histology/treatment-specific schedule below; new symptoms prompt evaluation outside scheduled visits.[^1] |",
+      "source_ids": [
+        "local-1"
+      ],
+      "citation_numbers": [
+        1
+      ],
+      "location": "Clinical section; exact supporting source sections in source records",
+      "verification": "source-verified",
+      "limitations": []
+    },
+    {
+      "id": "handbook-20261021-11",
+      "text": "| Long-term health | Assess BP, lipids, smoking/activity, symptoms of testosterone deficiency, hearing/neuropathy and fertility/sexual function. Arrange targeted endocrine, reproductive or other specialist assessment when indicated.[^1][^4] |",
+      "source_ids": [
+        "local-1",
+        "local-4"
+      ],
+      "citation_numbers": [
+        1,
+        4
+      ],
+      "location": "Clinical section; exact supporting source sections in source records",
+      "verification": "source-verified",
+      "limitations": []
+    },
+    {
+      "id": "handbook-20261021-18",
+      "text": "| Standard serum AFP, hCG and LDH assays | Diagnosis, stage/risk assessment and response/relapse evaluation; document laboratory units, ULN and marker trajectory. [^6][^5] | No branded commercial panel is required by the cited EAU pathway. Marker-negative disease and teratoma remain possible; investigate a discordant or stable borderline result before escalation. [^6][^5] |",
+      "source_ids": [
+        "handbook-gctdiag-6",
+        "handbook-gctstage-5"
+      ],
+      "citation_numbers": [
+        6,
+        5
+      ],
+      "location": "Clinical section; exact supporting source sections in source records",
+      "verification": "source-verified",
+      "limitations": []
+    },
+    {
+      "id": "handbook-20261021-19",
+      "text": "| miR-371a-3p / commercial miRNA testing | Promising detection of viable seminoma and nonseminomatous GCT; use within validation/research pathways rather than to independently omit established imaging, chemotherapy or residual-mass surgery. [^6] | EAU identifies unresolved laboratory standardization, availability and prognostic validation; teratoma does not express this marker. A negative result cannot exclude teratoma. [^6] |",
+      "source_ids": [
+        "handbook-gctdiag-6"
+      ],
+      "citation_numbers": [
+        6
+      ],
+      "location": "Clinical section; exact supporting source sections in source records",
+      "verification": "source-verified",
+      "limitations": []
+    },
+    {
+      "id": "handbook-20261021-24",
+      "text": "No maintenance anticancer drug is part of routine follow-up after cure in the cited EAU pathways. Relapse triggers restaging and the appropriate disease-state chapter; hypertension, dyslipidemia and confirmed endocrine deficiency are managed individually, with fertility considered before testosterone treatment.[^1]",
+      "source_ids": [
+        "local-1"
+      ],
+      "citation_numbers": [
+        1
+      ],
+      "location": "Clinical section; exact supporting source sections in source records",
+      "verification": "source-verified",
+      "limitations": []
+    },
+    {
+      "id": "handbook-20261021-29",
+      "text": "Survivorship monitoring is driven by prior exposure and symptoms, not an active chemotherapy schedule. Explain when recurrence imaging ends, which late effects still need care, and who owns follow-up. Persistent hearing loss/neuropathy, cardiometabolic risk, fertility and testosterone-deficiency symptoms belong in the written plan.[^1][^4]",
+      "source_ids": [
+        "local-1",
+        "local-4"
+      ],
+      "citation_numbers": [
+        1,
+        4
+      ],
+      "location": "Clinical section; exact supporting source sections in source records",
+      "verification": "source-verified",
+      "limitations": []
+    },
+    {
+      "id": "handbook-20261021-34",
+      "text": "| Cisplatin-based therapy | Hearing/tinnitus, neuropathy, renal function, cardiovascular/metabolic risk and fertility.[^1][^3][^4] | CVD cohort HR 1.9 versus orchiectomy alone is an association; no single late-toxicity percentage applies to every dose/regimen.[^3] |",
+      "source_ids": [
+        "local-1",
+        "local-3",
+        "local-4"
+      ],
+      "citation_numbers": [
+        1,
+        3,
+        4
+      ],
+      "location": "Clinical section; exact supporting source sections in source records",
+      "verification": "source-verified",
+      "limitations": []
+    },
+    {
+      "id": "handbook-20261021-35",
+      "text": "| Bleomycin | Pulmonary symptoms and history of lung injury; retain treatment exposure in future medical records.[^4] | Do not import pulmonary-event rates from another disease or a different cumulative exposure.[^4] |",
+      "source_ids": [
+        "local-4"
+      ],
+      "citation_numbers": [
+        4
+      ],
+      "location": "Clinical section; exact supporting source sections in source records",
+      "verification": "source-verified",
+      "limitations": []
+    },
+    {
+      "id": "handbook-20261021-36",
+      "text": "| Radiation | Field/exposure history and age-appropriate long-term preventive care.[^1] | Historical late-risk estimates are not interchangeable with current smaller-field techniques.[^1] |",
+      "source_ids": [
+        "local-1"
+      ],
+      "citation_numbers": [
+        1
+      ],
+      "location": "Clinical section; exact supporting source sections in source records",
+      "verification": "source-verified",
+      "limitations": []
+    },
+    {
+      "id": "handbook-20261021-37",
+      "text": "| RPLND | Ejaculatory/sexual function, fertility concerns and prior teratoma.[^1] | Surgical approach and disease extent affect risk.[^1] |",
+      "source_ids": [
+        "local-1"
+      ],
+      "citation_numbers": [
+        1
+      ],
+      "location": "Clinical section; exact supporting source sections in source records",
+      "verification": "source-verified",
+      "limitations": []
+    },
+    {
+      "id": "handbook-20261021-43",
+      "text": "| Cardiometabolic review | BP/lipids, smoking, weight/activity and family history; address abnormalities with primary care/cardiology as indicated.[^1][^3] |",
+      "source_ids": [
+        "local-1",
+        "local-3"
+      ],
+      "citation_numbers": [
+        1,
+        3
+      ],
+      "location": "Clinical section; exact supporting source sections in source records",
+      "verification": "source-verified",
+      "limitations": []
+    },
+    {
+      "id": "handbook-20261021-44",
+      "text": "| Functional toxicity | Ask about tinnitus/hearing, neuropathy, dyspnea, fatigue and androgen-deficiency symptoms; investigate or refer when persistent/function-limiting.[^1][^4] |",
+      "source_ids": [
+        "local-1",
+        "local-4"
+      ],
+      "citation_numbers": [
+        1,
+        4
+      ],
+      "location": "Clinical section; exact supporting source sections in source records",
+      "verification": "source-verified",
+      "limitations": []
+    },
+    {
+      "id": "handbook-20261021-45",
+      "text": "| Recurrence symptoms | New persistent mass/back or abdominal symptoms, respiratory symptoms or unexplained clinical deterioration → prompt oncology review and targeted investigation.[^1] |",
+      "source_ids": [
+        "local-1"
+      ],
+      "citation_numbers": [
+        1
+      ],
+      "location": "Clinical section; exact supporting source sections in source records",
+      "verification": "source-verified",
+      "limitations": []
+    },
+    {
+      "id": "handbook-20261021-46",
+      "text": "| Care-plan review | Document next scans/markers, responsible clinician and late-effect follow-up even after oncology imaging finishes.[^1] |",
+      "source_ids": [
+        "local-1"
+      ],
+      "citation_numbers": [
+        1
+      ],
+      "location": "Clinical section; exact supporting source sections in source records",
+      "verification": "source-verified",
+      "limitations": []
+    },
+    {
+      "id": "survivorship-20261028-01",
+      "text": "Pure seminoma can produce hCG but not AFP; mixed histology or convincing AFP-producing disease is managed as NSGCT. NSGCT commonly contains mixed components, including chemotherapy-resistant teratoma.",
+      "source_ids": ["handbook-gctdiag-6", "nci-pdq-histology-9"],
+      "citation_numbers": [6, 9],
+      "location": "EAU Diagnostic Evaluation §5.3; NCI PDQ Histopathology and Treatment Option Overview",
+      "chapter_section": "Histology and prognosis carried into survivorship",
+      "verification": "source-verified",
+      "limitations": ["Clinically relevant histology distinctions only; no unsupported molecular-biology inference."]
+    },
+    {
+      "id": "survivorship-20261028-02",
+      "text": "Stage I seminoma surveillance has five-year relapse risk 12–20% and cancer-specific survival over 99%; stage I NSGCT relapse is about 15% without LVI and up to 50% with LVI.",
+      "source_ids": ["testis-eau-management-8"],
+      "citation_numbers": [8],
+      "location": "EAU Disease Management §§6.1.2–6.1.3",
+      "chapter_section": "Histology and prognosis carried into survivorship",
+      "verification": "source-verified",
+      "limitations": ["Relapse risk is not mortality risk; stage I NSGCT estimates are risk-factor strata rather than randomized intervention effects."]
+    },
+    {
+      "id": "survivorship-20261028-03",
+      "text": "Contemporary five-year PFS/OS were 89%/95% and 79%/88% for good- and intermediate-prognosis metastatic seminoma, with no poor-prognosis group.",
+      "source_ids": ["handbook-gctstage-5", "igcccg-seminoma-11"],
+      "citation_numbers": [5, 11],
+      "location": "EAU Staging Table 3; PMC8099394 Results",
+      "chapter_section": "Histology and prognosis carried into survivorship",
+      "verification": "source-verified",
+      "limitations": ["Group-level prognostic cohort outcomes, not individual predictions or treatment comparisons."]
+    },
+    {
+      "id": "survivorship-20261028-04",
+      "text": "Contemporary five-year PFS/OS were 90%/96%, 78%/89% and 54%/67% for good-, intermediate- and poor-prognosis metastatic NSGCT.",
+      "source_ids": ["handbook-gctstage-5", "igcccg-nsgct-10"],
+      "citation_numbers": [5, 10],
+      "location": "EAU Staging Table 3; PMC8099402 Results/Table 2",
+      "chapter_section": "Histology and prognosis carried into survivorship",
+      "verification": "source-verified",
+      "limitations": ["Group-level prognostic cohort outcomes, not individual predictions or treatment comparisons."]
+    },
+    {
+      "id": "survivorship-20261028-05",
+      "text": "AH 01/94 reported two-year RFS 99.46% after one BEP cycle versus 91.87% after community-standard RPLND, with 2 versus 15 recurrences over median 4.7-year follow-up.",
+      "source_ids": ["ah0194-rplnd-12", "testis-eau-management-8"],
+      "citation_numbers": [12, 8],
+      "location": "PubMed PMID 18458040 Abstract Methods/Results; EAU Disease Management §6.1.3.2",
+      "chapter_section": "What RPLND changes",
+      "verification": "source-verified",
+      "limitations": ["Abstract-level primary report; trial compared BEP with RPLND, not either strategy with surveillance; surgical standards and expertise affect transferability."]
+    },
+    {
+      "id": "survivorship-20261028-06",
+      "text": "SEMS reported two-year RFS 81%, recurrence 22% and two-year OS 100% after RPLND for isolated 1–3 cm retroperitoneal seminoma; all recurrent patients were disease-free after salvage at last follow-up.",
+      "source_ids": ["sems-rplnd-13", "testis-eau-management-8"],
+      "citation_numbers": [13, 8],
+      "location": "PubMed PMID 36913642 Abstract Patients and Methods/Results; EAU Disease Management §6.2.2",
+      "chapter_section": "What RPLND changes",
+      "verification": "source-verified",
+      "limitations": ["Single-arm phase II; OS includes salvage; no equivalence claim against chemotherapy or radiotherapy."]
+    }
+  ],
+  "readouts": [
+    {
+      "id": "trisst-primary",
+      "trial": "TRISST",
+      "population": "Stage I seminoma after orchiectomy; no adjuvant therapy",
+      "design": "Randomized factorial noninferiority",
+      "n": 669,
+      "intervention": "MRI; 3 scans",
+      "comparator": "CT; 7 scans",
+      "analysis": "Median follow-up 72 months",
+      "endpoint": "6-year advanced stage ≥ IIC relapse",
+      "result": "MRI 0.6% vs CT 2.6%; 3 scans 2.8% vs 7 scans 0.3%; both noninferiority criteria met; 5-year survival 99%",
+      "source_ids": [
+        "local-2"
+      ],
+      "location": "Abstract Results; full-text Results"
+    },
+    {
+      "id": "cv-survivor-cohort",
+      "trial": "Dutch testicular cancer survivor cohort",
+      "population": "Treated 1976–2007; age 12–50 at diagnosis",
+      "design": "Observational cohort",
+      "n": 4748,
+      "intervention": "Cisplatin combination chemotherapy",
+      "comparator": "Orchiectomy only",
+      "analysis": "Median follow-up 16 years",
+      "endpoint": "CVD incidence",
+      "result": "HR 1.9 (95% CI 1.1–3.1), association",
+      "source_ids": [
+        "local-3"
+      ],
+      "location": "Abstract Results"
+    },
+    {
+      "id": "igcccg-seminoma-update",
+      "trial": "IGCCCG Update Consortium — seminoma",
+      "population": "Metastatic seminoma treated with first-line cisplatin/etoposide-based chemotherapy",
+      "design": "International prognostic cohort",
+      "n": 2451,
+      "intervention": "First-line cisplatin/etoposide-based therapy; regimen duration varied",
+      "comparator": "No randomized comparator; good versus intermediate prognostic groups",
+      "analysis": "Five-year PFS and OS",
+      "endpoint": "PFS and OS",
+      "result": "Good prognosis: 89% PFS and 95% OS; intermediate prognosis: 79% PFS and 88% OS",
+      "source_ids": ["igcccg-seminoma-11"],
+      "location": "PMC8099394 Methods and Results"
+    },
+    {
+      "id": "igcccg-nsgct-update",
+      "trial": "IGCCCG Update Consortium — NSGCT",
+      "population": "Metastatic NSGCT treated with first-line cisplatin/etoposide-based chemotherapy",
+      "design": "International prognostic cohort",
+      "n": 9728,
+      "intervention": "First-line cisplatin/etoposide-based therapy; regimen duration varied",
+      "comparator": "No randomized comparator; good, intermediate and poor prognostic groups",
+      "analysis": "Five-year PFS and OS",
+      "endpoint": "PFS and OS",
+      "result": "Good: 90%/96%; intermediate: 78%/89%; poor: 54%/67% PFS/OS",
+      "source_ids": ["igcccg-nsgct-10"],
+      "location": "PMC8099402 Methods, Results and Table 2"
+    },
+    {
+      "id": "ah0194-rplnd-versus-bep",
+      "trial": "AH 01/94",
+      "population": "Clinical stage I NSGCT after orchiectomy",
+      "design": "Randomized phase III",
+      "n": 382,
+      "intervention": "One 21-day BEP cycle; no maintenance course",
+      "comparator": "One community-standard RPLND operation",
+      "analysis": "Median follow-up 4.7 years",
+      "endpoint": "Two-year recurrence-free survival",
+      "result": "99.46% versus 91.87%; 2 versus 15 recurrences",
+      "source_ids": ["ah0194-rplnd-12"],
+      "location": "PubMed PMID 18458040 Abstract Methods and Results"
+    },
+    {
+      "id": "sems-primary-rplnd",
+      "trial": "SEMS",
+      "population": "Pure seminoma with isolated 1–3 cm retroperitoneal lymphadenopathy",
+      "design": "Prospective single-arm phase II",
+      "n": 55,
+      "intervention": "One open RPLND; one patient received adjuvant chemotherapy; salvage used for relapse",
+      "comparator": "No randomized comparator",
+      "analysis": "Median follow-up 33 months",
+      "endpoint": "Two-year recurrence-free survival",
+      "result": "RFS 81%; recurrence 22%; two-year OS 100% with salvage for recurrence",
+      "source_ids": ["sems-rplnd-13"],
+      "location": "PubMed PMID 36913642 Abstract Patients and Methods; Results"
+    }
+  ],
+  "limitations": [
+    "EAU thoracic follow-up table contains an inconsistent repeated 60-month entry; a precise chest CT calendar is left to individualized source reconciliation rather than copying a suspected typo.",
+    "Long-term cardiovascular association does not establish a patient-specific causal risk estimate.",
+    "AH 01/94 and SEMS were available at abstract level for this scoped review; the chapter confines their use to explicitly reported design and outcome data.",
+    "IGCCCG outcomes are cohort-level prognostic estimates and are not interchangeable with anatomic stage-specific survival or randomized treatment effects."
+  ],
+  "scoped_updates": [
+    {
+      "date": "2026-10-21",
+      "scope": "Landmark planned intervention/comparator duration, DOR applicability/results, and disease-state definition",
+      "note": "Specified surveillance totals and observational-exposure limits; defined the survivorship scope without assigning an artificial disease stage.",
+      "retrieval_log": "duration-ledger.json (chapter-local); supporting retrieval artifacts in Clinical/work/gu-durations-other-20261021",
+      "claims": [
+        {
+          "id": "duration-20261021-001",
+          "text": "DOR is not applicable to surveillance imaging or cardiovascular-risk association; scan duration and historical treatment exposure are specified instead.[^2][^3]",
+          "source_ids": [
+            "local-2",
+            "local-3"
+          ],
+          "chapter_section": "Landmark evidence",
+          "verification": "verified",
+          "location": "[2] PMC7614664 Methods Study design; scan timings; [3] PMC10306438 Methods: historic cohort/exposures",
+          "limitations": [
+            "Scoped verification: new duration/DOR wording only; unchanged row outcomes retain prior review."
+          ]
+        },
+        {
+          "id": "duration-20261021-002",
+          "text": "| TRISST; N=669 | Randomized factorial noninferiority trial after orchiectomy for stage I seminoma; no adjuvant treatment.[^2] | MRI versus CT; three scans at months 6, 18 and 36 (3 years).[^2] | CT for modality comparison; seven scans at months 6, 12, 18, 24, 36, 48 and 60 (5 years) for frequency comparison.[^2] | 6-year incidence of stage≥IIC relapse.[^2] | Advanced relapse0.6% with MRI vs2.6% with CT;2.8% with3scans vs0.3% with7scans; both prespecified noninferiority criteria met. Five-year survival99%; no tumor-related deaths.[^2] | Three-scan arm had more advanced relapses despite meeting the trial margin. Do not transfer the schedule to NSGCT or post-metastatic treatment.[^2] |",
+          "source_ids": [
+            "local-2",
+            "local-2",
+            "local-2",
+            "local-2",
+            "local-2",
+            "local-2"
+          ],
+          "chapter_section": "Landmark evidence",
+          "verification": "verified",
+          "location": "[2] PMC7614664 Methods Study design; scan timings",
+          "limitations": [
+            "Scoped verification: new duration/DOR wording only; unchanged row outcomes retain prior review."
+          ]
+        },
+        {
+          "id": "duration-20261021-003",
+          "text": "| Dutch survivorship cohort; N=4748 | Observational cohort treated1976–2007; median followup16 years.[^3] | Historical cisplatin-combination exposure; duration/cumulative dose varied, with no assigned fixed course.[^3] | Orchiectomy alone: one operation, no systemic treatment course.[^3] | Cardiovascular disease.[^3] | CVD HR 1.9(95%CI 1.1–3.1) associated with cisplatin combination treatment.[^3] | Association, not randomized causation; historic exposures and survivor selection limit individual risk prediction.[^3] |",
+          "source_ids": [
+            "local-3",
+            "local-3",
+            "local-3",
+            "local-3",
+            "local-3",
+            "local-3"
+          ],
+          "chapter_section": "Landmark evidence",
+          "verification": "verified",
+          "location": "[3] PMC10306438 Methods: historic cohort/exposures",
+          "limitations": [
+            "Scoped verification: new duration/DOR wording only; unchanged row outcomes retain prior review."
+          ]
+        }
+      ],
+      "limitations": [
+        "Durations are planned protocol courses; approximate weeks include cycle recovery and are not observed time on treatment.",
+        "Absent DOR values are labeled by the actual retrieved source boundary; unreached estimates are distinguished from unavailable results.",
+        "Unchanged sections were not recertified."
+      ],
+      "source_locations": {
+        "2": {
+          "location": "PMC7614664 Methods Study design; scan timings",
+          "access": "full-text BioC"
+        },
+        "3": {
+          "location": "PMC10306438 Methods: historic cohort/exposures",
+          "access": "full-text BioC"
+        }
+      }
+    }
+  ],
+  "prior_review_scopes": [
+    "Review scope: Landmark treatment/response duration and explicit disease-state definition; unchanged sections retain their prior review."
+  ],
+  "regimens": []
+}

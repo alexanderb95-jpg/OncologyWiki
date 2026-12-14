@@ -1,0 +1,22 @@
+# nsclc_stage3_unresectable
+- Counseling. Unresectable stage III NSCLC, curative-intent chemoradiation followed by consolidation.
+  - Durvalumab after concurrent CRT (PACIFIC): about 43 in 100 alive at 5 years with durvalumab vs 33 in 100 with placebo (HR 0.72). [^5]
+  - Osimertinib for EGFR exon 19 deletion/L858R (LAURA): median PFS 39.1 vs 5.6 months with placebo. Survival benefit not yet shown: interim OS HR 0.81 (95% CI 0.42–1.56), 20% mature. [^7]
+- Decision. Histology ***. cT***N***M*** and AJCC edition ***. Who decided unresectable or inoperable, and why ***. PS ***. Concurrent vs sequential CRT and the reason ***. Consolidation choice ***. Off-label status, if any ***. [^1][^2][^5][^7]
+- Labs/NGS. Tissue EGFR exon 19 deletion/L858R by FDA-approved test ***. ALK/ROS1/RET/other drivers ***. PD-L1 SP263 TC% ***. PET/CT ***. Brain MRI (contrast CT if MRI not possible) ***. Mediastinal tissue confirmation ***. [^2][^6][^20]
+- Procedures/CRT. Regimen ***, cycles ***, RT dose/fractions (standard 60 Gy; 74 Gy not used) ***, last RT date ***, restaging with no progression ***, pneumonitis grade after CRT ***, unresolved toxicity ***. [^1][^5][^8]
+- Meds. Durvalumab: weight ≥30 kg 1,500 mg IV every 4 weeks or 10 mg/kg every 2 weeks; under 30 kg 10 mg/kg every 2 weeks; maximum 12 months. PACIFIC started 1–42 days after CRT. [^1][^5]
+- Meds. Osimertinib: 80 mg orally daily until progression or unacceptable toxicity, after concurrent or sequential CRT; avoid strong CYP3A4 inducers. [^2]
+- Safety. Grade 3–4 AEs: durvalumab 30.5% vs 26.1% with placebo; osimertinib grade ≥3 35% vs 12% with placebo. [^4][^7] Pneumonitis including radiation pneumonitis (label groupings): durvalumab 34% vs 25% with placebo [^1]; osimertinib 56% vs 38% with placebo, mostly grade 1–2. [^2]
+  - Call same day for new or worse cough, breathlessness, fever, or low oxygen.
+  - Also call for severe diarrhea, jaundice, profound fatigue, palpitations or fainting, eye pain or redness, or unexplained muscle pain.
+  - Immune endocrine effects can need lifelong hormone replacement.
+- Pulmonary hold rules. [^1][^2]
+  - Durvalumab: withhold for grade 2 pneumonitis; permanently stop for grade 3–4.
+  - Osimertinib after recent CRT: grade 1 ILD/pneumonitis may continue or interrupt and restart; permanently stop for grade ≥2.
+- Monitoring. [^1][^2]
+  - Durvalumab: LFTs, creatinine, TSH at baseline and periodically.
+  - Osimertinib: CBC with differential at baseline and periodically; LVEF if cardiac risk factors; ECG/electrolytes if QT risk; periodic CPK.
+- Follow-up. On-treatment imaging plan ***. [^2][^6][^7][^21]
+  - Trial schedules: PACIFIC every 8 weeks for 12 months then every 12 weeks (EU SmPC; US label states every 8 weeks); LAURA every 8 weeks to week 48 then every 12 weeks, with brain MRI.
+  - After therapy (ASCO): chest CT every 6 months for 2 years, then annually. No routine PET/CT, ctDNA, or brain MRI surveillance.

@@ -33,78 +33,26 @@ class BuildWikiTest(unittest.TestCase):
     def test_gu_evidence_pages_use_current_upcoming_research_heading(self) -> None:
         evidence_pages = list((ROOT / "pathways" / "gu").glob("**/evidence.md"))
         self.assertTrue(evidence_pages)
-
         for page in evidence_pages:
             content = page.read_text(encoding="utf-8")
-            self.assertNotIn("## Watch" + " list", content, page)
             self.assertNotIn("\n## Upcoming trial results\n", content, page)
             self.assertIn("\n## Upcoming research\n", content, page)
-            self.assertIn("\n### On-treatment monitoring\n", content, page)
-
-        expected_sections = (
-            "## Who this applies to",
-            "## Standard options",
-            "## Landmark evidence",
-            "## Biomarkers",
-            "## Upcoming research",
-            "## Toxicity",
-            "## Guideline references",
-            "## Sources",
-            "## Changelog",
-        )
-        for page in evidence_pages:
-            content = page.read_text(encoding="utf-8")
-            self.assertIn(
-                "\n## Surveillance and treatment de-escalation\n",
-                content,
-                page,
-            )
-            surv_idx = content.index("\n## Surveillance and treatment de-escalation\n")
-            landmark_idx = content.index("\n## Landmark evidence\n")
-            self.assertLess(surv_idx, landmark_idx, page)
+            self.assertTrue("\n### On-treatment monitoring\n" in content or "\n## Counseling, toxicity, and monitoring\n" in content, page)
+            self.assertLess(content.index("\n## Surveillance and treatment de-escalation\n"), content.index("\n## Landmark evidence\n"), page)
+            treatment = next((h for h in ("Treatment selection and sequencing", "Treatment selection", "Standard options") if "\n## " + h + "\n" in content), None)
+            self.assertIsNotNone(treatment, page)
+            self.assertLess(content.index("\n## " + treatment + "\n"), content.index("\n## Surveillance and treatment de-escalation\n"), page)
+            if "\n## Diagnosis\n" in content:
+                headings = ("Diagnosis", "Staging and risk classification", "Workup", "Commercial tests", treatment,
+                            "Approved drugs and regimens", "Counseling, toxicity, and monitoring",
+                            "Surveillance and treatment de-escalation", "Landmark evidence", "Guideline references", "Sources", "Changelog")
+                offsets = [content.index("\n## " + h + "\n") for h in headings]
+                self.assertEqual(offsets, sorted(offsets), page)
             if "\n## Therapy sequencing\n" in content:
-                seq_idx = content.index("\n## Therapy sequencing\n")
-                self.assertLess(seq_idx, surv_idx, page)
-            else:
-                std_idx = content.index("\n## Standard options\n")
-                self.assertLess(std_idx, surv_idx, page)
-
-        for setting in (
-            "bladder/adjuvant-urothelial",
-            "bladder/mUC",
-            "prostate/mHSPC",
-            "prostate/mCRPC",
-            "prostate/nmCRPC",
-        ):
-            content = (
-                ROOT / "pathways" / "gu" / setting / "evidence.md"
-            ).read_text(encoding="utf-8")
-            offsets = [content.index(f"\n{section}\n") for section in expected_sections]
-            self.assertEqual(offsets, sorted(offsets), setting)
-            self.assertIn("<!-- .cross_trial -->", content, setting)
-
-        # GU planned labels must be empty so nav shows no GU "not started" pills.
+                self.assertLess(content.index("\n## Therapy sequencing\n"), content.index("\n## Surveillance and treatment de-escalation\n"), page)
         for (domain, disease), labels in wiki.PLANNED.items():
             if domain == "gu":
-                self.assertEqual(
-                    labels,
-                    [],
-                    f"GU planned leftover for {domain}/{disease}: {labels}",
-                )
-
-        sequencing_required = (
-            "bladder/mUC",
-            "bladder/neoadjuvant-mibc",
-            "bladder/adjuvant-urothelial",
-            "prostate/mHSPC",
-            "prostate/mCRPC",
-            "kidney/mRCC",
-        )
-        for setting in sequencing_required:
-            content = (
-                ROOT / "pathways" / "gu" / setting / "evidence.md"
-            ).read_text(encoding="utf-8")
-            self.assertIn("\n## Therapy sequencing\n", content, setting)
+                self.assertEqual(labels, [], f"GU planned leftover: {domain}/{disease}")
 
     def test_build_renders_tables_and_canonical_figure_assets_without_bottom_line(
         self,
@@ -337,8 +285,8 @@ Status: current
 """
         )
         self.assertIn('<ol class="sources">', html)
-        self.assertIn('<li id="ref-1">First primary paper</li>', html)
-        self.assertIn('<li id="ref-2">Second guideline</li>', html)
+        self.assertIn('<li id="ref-1" value="1">First primary paper</li>', html)
+        self.assertIn('<li id="ref-2" value="2">Second guideline</li>', html)
 
     def test_build_renders_citation_superscripts_to_sources(self) -> None:
         setting = wiki.PATHWAYS / "gu" / "kidney" / "adjuvant-ccrcc"

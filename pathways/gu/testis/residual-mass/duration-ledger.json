@@ -1,0 +1,59 @@
+{
+  "review_date": "2026-10-21",
+  "scope": "Added landmark duration/DOR fields and explicit disease-state/scope headings; not full chapter recertification",
+  "sources": {
+    "2": {
+      "location": "PubMed Methods/Results: PET registry management distribution",
+      "access": "abstract-only"
+    }
+  },
+  "claims": [
+    {
+      "id": "duration-20261021-001",
+      "text": "DOR is not the endpoint of these diagnostic/management data; PET predictive value and residual pathology must not be relabeled as treatment response durability.[^1][^2]",
+      "source_ids": [
+        "local-1",
+        "local-2"
+      ],
+      "chapter_section": "Landmark evidence",
+      "verification": "verified",
+      "location": "[1] Existing source location; unchanged statement retained; [2] PubMed Methods/Results: PET registry management distribution",
+      "limitations": [
+        "Scoped verification: new duration/DOR wording only; unchanged row outcomes retain prior review."
+      ]
+    },
+    {
+      "id": "duration-20261021-002",
+      "text": "| Global Germ Cell Cancer Group PET registry; N=90 | Retrospective selected PET-positive postchemotherapy seminoma; excluded AFP elevation and nonseminoma.[^2] | Postchemotherapy PET-directed assessment; management varied among observation, biopsy, resection and additional treatment; no assigned drug course.[^2] | Positive predictive value23%;26 underwent resection, of whom21had necrosis and5viable seminoma.[^2] | Positive PET alone has poor specificity for a management decision; not a diagnostic accuracy trial of all postchemotherapy patients.[^2] |",
+      "source_ids": [
+        "local-2",
+        "local-2",
+        "local-2",
+        "local-2"
+      ],
+      "chapter_section": "Landmark evidence",
+      "verification": "verified",
+      "location": "[2] PubMed Methods/Results: PET registry management distribution",
+      "limitations": [
+        "Scoped verification: new duration/DOR wording only; unchanged row outcomes retain prior review."
+      ]
+    },
+    {
+      "id": "duration-20261021-003",
+      "text": "| Residual NSGCT surgical/surveillance series in EAU | Predominantly retrospective, heterogeneous cohorts.[^1] | Residual-mass resection or surveillance selected by histology/markers; no universal systemic treatment duration.[^1] | Histology cannot reliably be predicted from size/markers alone; >1 cm marker-normal residual remains a surgical indication.[^1] | No randomized evidence establishes PET-directed omission of resection.[^1] |",
+      "source_ids": [
+        "local-1",
+        "local-1",
+        "local-1",
+        "local-1"
+      ],
+      "chapter_section": "Landmark evidence",
+      "verification": "verified",
+      "location": "[1] Existing source location; unchanged statement retained",
+      "limitations": [
+        "Scoped verification: new duration/DOR wording only; unchanged row outcomes retain prior review."
+      ]
+    }
+  ],
+  "access_notes": "PubMed XML retrieved as one batch; PMCID full-page attempted, then BioC/efetch; some JCO articles remained abstract-only. Registry v2 and current WELIREG PDF read. Unverified durations/median DOR remain explicitly unverified in tables."
+}

@@ -1,0 +1,1065 @@
+{
+  "schema_version": 1,
+  "setting_id": "gu/penile/advanced",
+  "searched_at": "2026-10-28",
+  "review_scope": "2026-10-28 FDA TMB-H threshold/approval-status correction and paired counseling; prior audited scopes and trial readouts retained. Unchanged clinical content is not recertified.",
+  "queries": [
+    {
+      "query": "paclitaxel ifosfamide cisplatin penile phase II Pagliaro",
+      "source": "PubMed Entrez plugin",
+      "date": "2026-10-19",
+      "status": "first search HTTP429; primary record subsequently fetched successfully"
+    },
+    {
+      "query": "NCT02305654",
+      "source": "ClinicalTrials.gov plugin",
+      "date": "2026-10-19",
+      "status": "completed"
+    },
+    {
+      "query": "EAU 2026 diagnostic/staging/genetics; current official prescribing information and eviQ setting-specific protocols",
+      "source": "Official full-text guidance and prescribing documents",
+      "date": "2026-10-21",
+      "status": "passages retrieved and read; no new trial efficacy estimates inferred"
+    },
+    {
+      "query": "FDA October 16 2026 pembrolizumab TMB-H traditional approval threshold",
+      "source": "Official FDA approval notice",
+      "date": "2026-10-28",
+      "status": "full approval notice retrieved and read; threshold, regulatory status, eligibility and dose verified"
+    }
+  ],
+  "sources": [
+    {
+      "title": "EAU Guidelines 2026: penile-cancer — disease-management",
+      "url": "https://uroweb.org/guidelines/penile-cancer/chapter/disease-management",
+      "location": "Sections 6.3–6.5: bulky regional nodes, neoadjuvant chemotherapy, advanced systemic therapy and palliation",
+      "access": "guideline-full-text",
+      "pmid": null,
+      "doi": null,
+      "retrieved_at": "2026-10-19",
+      "id": "local-1",
+      "citation_number": 1
+    },
+    {
+      "title": "Pagliaro et al. Neoadjuvant TIP phase 2, JCO 2010",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/20625118/",
+      "location": "Abstract: Methods and Results",
+      "access": "abstract-only",
+      "pmid": "20625118",
+      "doi": "10.1200/JCO.2010.29.5477",
+      "retrieved_at": "2026-10-19",
+      "id": "local-2",
+      "citation_number": 2,
+      "retrieval_history": [
+        {
+          "date": "2026-10-21",
+          "location": "PubMed Methods/Results: four courses every3–4weeks",
+          "access": "abstract-only; PMC BioC/efetch/EuropePMC attempts unsuccessful for full text"
+        }
+      ]
+    },
+    {
+      "title": "EAU Guidelines 2026: penile-cancer — followup",
+      "url": "https://uroweb.org/guidelines/penile-cancer/chapter/followup",
+      "location": "Section 7.1 and follow-up table: node-positive surveillance; quality of life",
+      "access": "guideline-full-text",
+      "pmid": null,
+      "doi": null,
+      "retrieved_at": "2026-10-19",
+      "id": "local-3",
+      "citation_number": 3
+    },
+    {
+      "title": "InPACT: International Penile Advanced Cancer Trial",
+      "url": "https://clinicaltrials.gov/study/NCT02305654",
+      "location": "Protocol identification, study status, interventions and results availability; ClinicalTrials.gov API v2 retrieved 2026-10-19",
+      "access": "registry",
+      "pmid": null,
+      "doi": null,
+      "retrieved_at": "2026-10-19",
+      "id": "local-4",
+      "citation_number": 4
+    },
+    {
+      "id": "handbook-penile-5",
+      "citation_number": 5,
+      "title": "EAU–ASCO Penile Cancer Guidelines 2026",
+      "url": "https://d56bochluxqnz.cloudfront.net/documents/full-guideline/EAU-ASCO-Guidelines-on-Penile-Cancer-2026.pdf",
+      "access": "full-text",
+      "retrieved_at": "2026-10-21",
+      "reviewed_at": "2026-10-21",
+      "location": "Chapters4–5: staging, biopsy, imaging and genomic testing; §§6.3,6.5: systemic treatment and molecular selection"
+    },
+    {
+      "id": "handbook-pembro-6",
+      "citation_number": 6,
+      "title": "KEYTRUDA US prescribing information, current October 2026",
+      "url": "https://www.merck.com/product/usa/pi_circulars/k/keytruda/keytruda_pi.pdf",
+      "access": "full-text",
+      "retrieved_at": "2026-10-21",
+      "reviewed_at": "2026-10-21",
+      "location": "§§1.8,1.18,2.1–2.3,5.1: tissue-agnostic eligibility, authorized testing, dose/duration and immune toxicity"
+    },
+    {
+      "id": "handbook-ptip-7",
+      "citation_number": 7,
+      "title": "eviQ 4430: penile paclitaxel/ifosfamide/cisplatin",
+      "url": "https://www.eviq.org.au/medical-oncology/urogenital/penile/4430-penile-cancer-paclitaxel-ifosfamide-cisplatin",
+      "access": "full-text",
+      "retrieved_at": "2026-10-21",
+      "reviewed_at": "2026-10-21",
+      "location": "Treatment schedule; Clinical information; Dose modifications and Administration"
+    },
+    {
+      "id": "toripalimab-tip-esmo2026",
+      "citation_number": 8,
+      "title": "Neoadjuvant toripalimab plus TIP ESMO 2026 1209RO",
+      "url": "https://s3.eu-central-1.amazonaws.com/m-anage.com.storage.esmo/static/esmo2026_abstracts/1209RO.html.pdf",
+      "access": "conference-abstract",
+      "retrieved_at": "2026-10-27",
+      "location": "PDF page 1, Methods, Results and Conclusions"
+    },
+    {
+      "id": "fda-pembro-tmbh-20261016",
+      "citation_number": 9,
+      "title": "FDA grants traditional approval for pembrolizumab or pembrolizumab and berahyaluronidase alfa-pmph for unresectable or metastatic TMB-H solid tumors with updated indication",
+      "url": "https://www.fda.gov/drugs/resources-information-approved-drugs/fda-grants-traditional-approval-pembrolizumab-or-pembrolizumab-and-berahyaluronidase-alfa-pmph",
+      "access": "official-full-text",
+      "retrieved_at": "2026-10-28",
+      "reviewed_at": "2026-10-28",
+      "location": "Approval statement, Efficacy and Safety, and Recommended Dosage; TMB-H ≥13 mut/Mb, prior-treatment/no-alternative boundary, traditional-approval status, dose and 24-month cap"
+    }
+  ],
+  "claims": [
+    {
+      "id": "claim-1",
+      "text": "- Histologically confirmed penile squamous cell carcinoma with bulky/bilateral regional adenopathy, fixed inguinal nodes/pelvic nodes, unresectable local disease or distant metastases; involve a specialist penile-cancer multidisciplinary team.",
+      "source_ids": [
+        "local-1"
+      ],
+      "location": "evidence.md:11 — Who this applies to",
+      "source_locations": [
+        "Sections 6.3–6.5: bulky regional nodes, neoadjuvant chemotherapy, advanced systemic therapy and palliation"
+      ],
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "claim-2",
+      "text": "- Keep potentially curable regional N2/N3 M0 disease separate from distant M1 disease. The prospective TIP trial enrolled N2–N3 without distant metastases.",
+      "source_ids": [
+        "local-2"
+      ],
+      "location": "evidence.md:12 — Who this applies to",
+      "source_locations": [
+        "Abstract: Methods and Results"
+      ],
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "claim-3",
+      "text": "| Chemotherapy-fit cN3 or selected bulky/bilateral cN2 M0 | Neoadjuvant cisplatin/taxane-based chemotherapy followed by consolidative nodal surgery in responding or nonprogressing resectable disease. | TIP has prospective phase 2 evidence; no randomized proof that it is superior to another sequence. |",
+      "source_ids": [
+        "local-1",
+        "local-2"
+      ],
+      "location": "evidence.md:18 — Standard options",
+      "source_locations": [
+        "Sections 6.3–6.5: bulky regional nodes, neoadjuvant chemotherapy, advanced systemic therapy and palliation",
+        "Abstract: Methods and Results"
+      ],
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "claim-4",
+      "text": "| TIP protocol example | Paclitaxel 175 mg/m² day 1; ifosfamide 1,200 mg/m² days 1–3; cisplatin 25 mg/m² days 1–3; four courses every 3–4 weeks. | This is the published trial schedule, not a complete administration order; supportive care and renal/neurologic fitness must be established in the treatment protocol. |",
+      "source_ids": [
+        "local-2",
+        "local-1"
+      ],
+      "location": "evidence.md:19 — Standard options",
+      "source_locations": [
+        "Abstract: Methods and Results",
+        "Sections 6.3–6.5: bulky regional nodes, neoadjuvant chemotherapy, advanced systemic therapy and palliation"
+      ],
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "claim-5",
+      "text": "| cN3 unfit for multiagent chemotherapy | Consider preoperative chemoradiation/radiation or palliation after MDT review. | Evidence is limited; avoid routine debulking-first surgery for fixed groin/pelvic disease. |",
+      "source_ids": [
+        "local-1"
+      ],
+      "location": "evidence.md:20 — Standard options",
+      "source_locations": [
+        "Sections 6.3–6.5: bulky regional nodes, neoadjuvant chemotherapy, advanced systemic therapy and palliation"
+      ],
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "claim-6",
+      "text": "| Distant metastatic disease | Platinum-based palliative systemic therapy; select triplet or less intensive doublet according to fitness. | TIP response estimates from N2–N3 M0 cannot be presented as M1 efficacy; doublets may be better tolerated. |",
+      "source_ids": [
+        "local-1",
+        "local-2"
+      ],
+      "location": "evidence.md:21 — Standard options",
+      "source_locations": [
+        "Sections 6.3–6.5: bulky regional nodes, neoadjuvant chemotherapy, advanced systemic therapy and palliation",
+        "Abstract: Methods and Results"
+      ],
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "claim-7",
+      "text": "| Progression after platinum | Clinical trial or basket trial; symptom-directed radiation/supportive care. | Effective standard second-line chemotherapy is not established; do not use bleomycin because of pulmonary toxicity. |",
+      "source_ids": [
+        "local-1"
+      ],
+      "location": "evidence.md:22 — Standard options",
+      "source_locations": [
+        "Sections 6.3–6.5: bulky regional nodes, neoadjuvant chemotherapy, advanced systemic therapy and palliation"
+      ],
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "claim-8",
+      "text": "| Induction for regional disease | Restage and discuss complete residual nodal resection; responders are selected for surgery and their survival cannot be interpreted as a randomized treatment effect. |",
+      "source_ids": [
+        "local-1",
+        "local-2"
+      ],
+      "location": "evidence.md:28 — Therapy sequencing",
+      "source_locations": [
+        "Sections 6.3–6.5: bulky regional nodes, neoadjuvant chemotherapy, advanced systemic therapy and palliation",
+        "Abstract: Methods and Results"
+      ],
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "claim-9",
+      "text": "| Nonresponse/progression during induction | Reconsider the benefit and morbidity of surgery; trial or palliative strategy may be more appropriate. |",
+      "source_ids": [
+        "local-1"
+      ],
+      "location": "evidence.md:29 — Therapy sequencing",
+      "source_locations": [
+        "Sections 6.3–6.5: bulky regional nodes, neoadjuvant chemotherapy, advanced systemic therapy and palliation"
+      ],
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "claim-10",
+      "text": "| Recurrent disease after perioperative platinum | Trial assessment and goals-of-care review; treatment-free interval, organ function and neuropathy influence options. |",
+      "source_ids": [
+        "local-1"
+      ],
+      "location": "evidence.md:30 — Therapy sequencing",
+      "source_locations": [
+        "Sections 6.3–6.5: bulky regional nodes, neoadjuvant chemotherapy, advanced systemic therapy and palliation"
+      ],
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "claim-11",
+      "text": "| After curative-intent treatment of nodal metastases | CT chest/abdomen/pelvis every 3 months for 2 years, then every 6 months to year 5. |",
+      "source_ids": [
+        "local-3"
+      ],
+      "location": "evidence.md:36 — Surveillance and treatment de-escalation",
+      "source_locations": [
+        "Section 7.1 and follow-up table: node-positive surveillance; quality of life"
+      ],
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "claim-12",
+      "text": "| Local/nodal assessment | Examine primary site and groins, teach self-examination and ensure prompt access for a new lesion or swelling. |",
+      "source_ids": [
+        "local-3"
+      ],
+      "location": "evidence.md:37 — Surveillance and treatment de-escalation",
+      "source_locations": [
+        "Section 7.1 and follow-up table: node-positive surveillance; quality of life"
+      ],
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "claim-13",
+      "text": "| During palliative therapy | Define response assessment and treatment duration for the selected regimen; no validated universal fixed imaging cadence is supplied by this focused source set. |",
+      "source_ids": [
+        "local-1"
+      ],
+      "location": "evidence.md:38 — Surveillance and treatment de-escalation",
+      "source_locations": [
+        "Sections 6.3–6.5: bulky regional nodes, neoadjuvant chemotherapy, advanced systemic therapy and palliation"
+      ],
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "claim-14",
+      "text": "| Pagliaro TIP, N=30 | Prospective single-arm phase 2; N2/N3 M0 penile SCC. | Four courses TIP; ORR 15/30 (50%); 22/30 proceeded to surgery; 3 had no residual tumor histologically; 9/30 were alive without recurrence at median follow-up 34 months. | No randomized comparator; response-selected surgery and no M1 enrollment. Do not use these data to promise a survival gain. |",
+      "source_ids": [
+        "local-2"
+      ],
+      "location": "evidence.md:44 — Landmark evidence",
+      "source_locations": [
+        "Abstract: Methods and Results"
+      ],
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "claim-15",
+      "text": "| Histology and clinical nodal stage | Establish SCC pathway, resectability and intent. | Metastatic urothelial or prostate protocols are not interchangeable with penile SCC. |",
+      "source_ids": [
+        "local-1"
+      ],
+      "location": "evidence.md:50 — Biomarkers",
+      "source_locations": [
+        "Sections 6.3–6.5: bulky regional nodes, neoadjuvant chemotherapy, advanced systemic therapy and palliation"
+      ],
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "claim-16",
+      "text": "| HPV / PD-L1 | Biologic characterization and research. | Neither is a validated penile-specific selector establishing routine ICI benefit. |",
+      "source_ids": [
+        "local-1"
+      ],
+      "location": "evidence.md:51 — Biomarkers",
+      "source_locations": [
+        "Sections 6.3–6.5: bulky regional nodes, neoadjuvant chemotherapy, advanced systemic therapy and palliation"
+      ],
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "claim-17",
+      "text": "| Molecular profiling | Consider for trials or a verified tumor-agnostic indication in later lines. | Confirm the exact biomarker, assay and jurisdictional label; a common genomic alteration does not itself establish an effective drug. |",
+      "source_ids": [
+        "local-1"
+      ],
+      "location": "evidence.md:52 — Biomarkers",
+      "source_locations": [
+        "Sections 6.3–6.5: bulky regional nodes, neoadjuvant chemotherapy, advanced systemic therapy and palliation"
+      ],
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "claim-18",
+      "text": "- InPACT (NCT02305654) tests treatment sequencing for advanced regional nodal disease, including surgery, chemotherapy and chemoradiation strategies. Registry active, not recruiting, last updated August 31, 2026; no results posted at this check.",
+      "source_ids": [
+        "local-4"
+      ],
+      "location": "evidence.md:56 — Upcoming research",
+      "source_locations": [
+        "Protocol identification, study status, interventions and results availability; ClinicalTrials.gov API v2 retrieved 2026-10-19"
+      ],
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "claim-19",
+      "text": "- EAU summarizes early prospective immunotherapy programs including HERCULES and PERICLES. Their primary reports and complete safety tables have not been extracted here, so they are not promoted to a new routine standard.",
+      "source_ids": [
+        "local-1"
+      ],
+      "location": "evidence.md:57 — Upcoming research",
+      "source_locations": [
+        "Sections 6.3–6.5: bulky regional nodes, neoadjuvant chemotherapy, advanced systemic therapy and palliation"
+      ],
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "claim-20",
+      "text": "| TIP / TPF | Cisplatin/taxane combinations may be unsuitable with substantial neuropathy or low GFR. Full grade ≥3 and discontinuation rates from the original TIP safety table were not accessible in the retained primary abstract. |",
+      "source_ids": [
+        "local-1",
+        "local-2"
+      ],
+      "location": "evidence.md:63 — Toxicity",
+      "source_locations": [
+        "Sections 6.3–6.5: bulky regional nodes, neoadjuvant chemotherapy, advanced systemic therapy and palliation",
+        "Abstract: Methods and Results"
+      ],
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "claim-21",
+      "text": "| Platinum doublets / later-line chemotherapy | Select intensity to renal reserve, function and goals; setting-specific evidence is small and noncomparative. |",
+      "source_ids": [
+        "local-1"
+      ],
+      "location": "evidence.md:64 — Toxicity",
+      "source_locations": [
+        "Sections 6.3–6.5: bulky regional nodes, neoadjuvant chemotherapy, advanced systemic therapy and palliation"
+      ],
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "claim-22",
+      "text": "| Nodal surgery / radiation | Lymphedema, wound morbidity and sexual/urinary function are major survivorship issues requiring planned support. |",
+      "source_ids": [
+        "local-1",
+        "local-3"
+      ],
+      "location": "evidence.md:65 — Toxicity",
+      "source_locations": [
+        "Sections 6.3–6.5: bulky regional nodes, neoadjuvant chemotherapy, advanced systemic therapy and palliation",
+        "Section 7.1 and follow-up table: node-positive surveillance; quality of life"
+      ],
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "claim-23",
+      "text": "| Cisplatin/taxane-based treatment | Review CBC, renal function/electrolytes, hydration, hearing and neuropathy per protocol. Fever, confusion, reduced urine output or new disabling numbness warrants urgent review before additional dosing; an organ-specific TIP percentage is not inferred from another cancer. |",
+      "source_ids": [
+        "local-1",
+        "local-2"
+      ],
+      "location": "evidence.md:71 — Toxicity",
+      "source_locations": [
+        "Sections 6.3–6.5: bulky regional nodes, neoadjuvant chemotherapy, advanced systemic therapy and palliation",
+        "Abstract: Methods and Results"
+      ],
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "claim-24",
+      "text": "| Groin surgery/radiation | Monitor skin/wound healing and limb/genital edema; early rehabilitation and lymphedema care when indicated. |",
+      "source_ids": [
+        "local-1",
+        "local-3"
+      ],
+      "location": "evidence.md:72 — Toxicity",
+      "source_locations": [
+        "Sections 6.3–6.5: bulky regional nodes, neoadjuvant chemotherapy, advanced systemic therapy and palliation",
+        "Section 7.1 and follow-up table: node-positive surveillance; quality of life"
+      ],
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "claim-25",
+      "text": "| Palliative care | Address bleeding, malodor, pain, wound care, mobility and psychosocial/sexual concerns alongside anticancer therapy. |",
+      "source_ids": [
+        "local-1",
+        "local-3"
+      ],
+      "location": "evidence.md:73 — Toxicity",
+      "source_locations": [
+        "Sections 6.3–6.5: bulky regional nodes, neoadjuvant chemotherapy, advanced systemic therapy and palliation",
+        "Section 7.1 and follow-up table: node-positive surveillance; quality of life"
+      ],
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "claim-26",
+      "text": "EAU 2026 penile-cancer systemic treatment and follow-up were reviewed. Rare-disease evidence is largely phase 2 or retrospective; specialist review is central to choosing multimodality treatment.",
+      "source_ids": [
+        "local-1",
+        "local-3"
+      ],
+      "location": "evidence.md:77 — Guideline references",
+      "source_locations": [
+        "Sections 6.3–6.5: bulky regional nodes, neoadjuvant chemotherapy, advanced systemic therapy and palliation",
+        "Section 7.1 and follow-up table: node-positive surveillance; quality of life"
+      ],
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "claim-27",
+      "text": "- Counseling: Histology ***, regional N stage ***, M stage ***, intent ***. We distinguished potentially curable bulky regional disease from distant metastatic disease.",
+      "source_ids": [
+        "local-1",
+        "local-2"
+      ],
+      "location": "dotphrase.md:2 — Header",
+      "source_locations": [
+        "Sections 6.3–6.5: bulky regional nodes, neoadjuvant chemotherapy, advanced systemic therapy and palliation",
+        "Abstract: Methods and Results"
+      ],
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "claim-28",
+      "text": "- Counseling: In the single-arm TIP trial of 30 men with regional N2/N3 M0 disease, 50% responded and 3 had no residual tumor at surgery. There was no randomized comparator and these are not metastatic M1 response estimates.",
+      "source_ids": [
+        "local-2"
+      ],
+      "location": "dotphrase.md:3 — Header",
+      "source_locations": [
+        "Abstract: Methods and Results"
+      ],
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "claim-29",
+      "text": "- Decision: ***. Specialist penile MDT ***, induction/restaging plan ***, surgery candidacy ***.",
+      "source_ids": [
+        "local-1"
+      ],
+      "location": "dotphrase.md:4 — Header",
+      "source_locations": [
+        "Sections 6.3–6.5: bulky regional nodes, neoadjuvant chemotherapy, advanced systemic therapy and palliation"
+      ],
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "claim-30",
+      "text": "- Monitoring: Discussed marrow, renal and neurologic risks, hydration/supportive care protocol ***, and urgent reporting of fever, confusion, reduced urine or worsening numbness. Address wound care, pain, lymphedema and sexual function.",
+      "source_ids": [
+        "local-1",
+        "local-3"
+      ],
+      "location": "dotphrase.md:5 — Header",
+      "source_locations": [
+        "Sections 6.3–6.5: bulky regional nodes, neoadjuvant chemotherapy, advanced systemic therapy and palliation",
+        "Section 7.1 and follow-up table: node-positive surveillance; quality of life"
+      ],
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "claim-31",
+      "text": "- Follow-up: After curative nodal treatment, CT chest/abdomen/pelvis every 3 months for 2 years, then every 6 months to year 5; local/groin assessment ***.",
+      "source_ids": [
+        "local-3"
+      ],
+      "location": "dotphrase.md:6 — Header",
+      "source_locations": [
+        "Section 7.1 and follow-up table: node-positive surveillance; quality of life"
+      ],
+      "verification": "verified",
+      "limitations": []
+    },
+    {
+      "id": "duration-20261021-001",
+      "text": "| Pagliaro TIP, N=30 | Prospective single-arm phase 2; N2/N3 M0 penile SCC.[^2] | Four TIP courses every 3–4 weeks (approximately 12–16 weeks including cycle recovery), followed by surgery when feasible; ORR 15/30 (50%); 22/30 proceeded to surgery; 3 had no residual tumor histologically; 9/30 were alive without recurrence at median follow-up 34 months. Median DOR was not supplied in the retrieved primary abstract; follow-up is not DOR.[^2] | No randomized comparator; response-selected surgery and no M1 enrollment. Do not use these data to promise a survival gain.[^2] |",
+      "source_ids": [
+        "local-2",
+        "local-2",
+        "local-2"
+      ],
+      "chapter_section": "Landmark evidence",
+      "verification": "verified",
+      "location": "[2] PubMed Methods/Results: four courses every3–4weeks",
+      "limitations": [
+        "Scoped verification: new duration/DOR wording only; unchanged row outcomes retain prior review."
+      ]
+    },
+    {
+      "id": "handbook-20261021-4",
+      "text": "| TNM framework | EAU 2026 presents UICC/AJCC eighth/ninth-edition classification. Record primary invasion, clinical nodes and M status separately from postoperative pN. [^5] |",
+      "source_ids": [
+        "handbook-penile-5"
+      ],
+      "citation_numbers": [
+        5
+      ],
+      "location": "Clinical section; exact supporting source sections in source records",
+      "verification": "source-verified",
+      "limitations": []
+    },
+    {
+      "id": "handbook-20261021-5",
+      "text": "| cN1 / cN2 | Mobile unilateral inguinal node / mobile multiple or bilateral inguinal nodes. Bulky selected cN2 is a systemic-treatment discussion, not all cN1 disease. [^5] |",
+      "source_ids": [
+        "handbook-penile-5"
+      ],
+      "citation_numbers": [
+        5
+      ],
+      "location": "Clinical section; exact supporting source sections in source records",
+      "verification": "source-verified",
+      "limitations": []
+    },
+    {
+      "id": "handbook-20261021-6",
+      "text": "| cN3 | Fixed inguinal nodal mass or pelvic lymphadenopathy. Potentially curable regional M0 disease is distinct from distant M1; stage IV can include N3 M0. [^5] |",
+      "source_ids": [
+        "handbook-penile-5"
+      ],
+      "citation_numbers": [
+        5
+      ],
+      "location": "Clinical section; exact supporting source sections in source records",
+      "verification": "source-verified",
+      "limitations": []
+    },
+    {
+      "id": "handbook-20261021-7",
+      "text": "| pN3 / M1 | pN3 includes pelvic nodes or extranodal extension; more cranial retroperitoneal/extraregional spread is distant metastatic disease. [^5] |",
+      "source_ids": [
+        "handbook-penile-5"
+      ],
+      "citation_numbers": [
+        5
+      ],
+      "location": "Clinical section; exact supporting source sections in source records",
+      "verification": "source-verified",
+      "limitations": []
+    },
+    {
+      "id": "handbook-20261021-14",
+      "text": "| Primary and nodal tissue | Confirm SCC and review subtype/grade; document entire penile lesion, local invasion and bilateral groins. Image-guided biopsy preferably confirms palpable nodal disease. [^5] |",
+      "source_ids": [
+        "handbook-penile-5"
+      ],
+      "citation_numbers": [
+        5
+      ],
+      "location": "Clinical section; exact supporting source sections in source records",
+      "verification": "source-verified",
+      "limitations": []
+    },
+    {
+      "id": "handbook-20261021-15",
+      "text": "| Extent/resectability | Chest/abdominal staging for cN+ disease; assess pelvic nodes and distant metastases. Penile MRI when corporal invasion or organ-preserving feasibility is uncertain, not routinely to distinguish T1 from T2. [^5] |",
+      "source_ids": [
+        "handbook-penile-5"
+      ],
+      "citation_numbers": [
+        5
+      ],
+      "location": "Clinical section; exact supporting source sections in source records",
+      "verification": "source-verified",
+      "limitations": []
+    },
+    {
+      "id": "handbook-20261021-16",
+      "text": "| Systemic-treatment fitness | Performance status, CBC, renal/hepatic function, calcium/magnesium/phosphate, baseline neuropathy/hearing and fertility goals before TIP; select less intensive treatment when organ reserve makes the triplet unsuitable. [^7][^5] |",
+      "source_ids": [
+        "handbook-ptip-7",
+        "handbook-penile-5"
+      ],
+      "citation_numbers": [
+        7,
+        5
+      ],
+      "location": "Clinical section; exact supporting source sections in source records",
+      "verification": "source-verified",
+      "limitations": []
+    },
+    {
+      "id": "handbook-20261021-23",
+      "text": "| Commercial tissue profiling, MSI/dMMR and TMB assays | In advanced disease with limited options, assess a molecularly selected treatment/trial. Keep the separate tissue-agnostic indications distinct: MSI-H/dMMR follows its current label criteria; TMB-H requires TMB ≥13 mutations/Mb by an FDA-authorized test, unresectable/metastatic disease, progression after prior treatment and no satisfactory alternative. [^5][^6][^9] | This is tissue-agnostic eligibility, not a penile-specific randomized efficacy estimate. Record assay/version and biomarker method; values from an arbitrary NGS threshold are not interchangeable with an FDA-authorized test. [^6][^9] |",
+      "source_ids": [
+        "handbook-penile-5",
+        "handbook-pembro-6",
+        "fda-pembro-tmbh-20261016"
+      ],
+      "citation_numbers": [
+        5,
+        6,
+        9
+      ],
+      "location": "Clinical section; exact supporting source sections in source records",
+      "verification": "source-verified",
+      "limitations": []
+    },
+    {
+      "id": "handbook-20261021-24",
+      "text": "| PD-L1 / HPV status | Relevant tumor characterization and research stratification. [^5] | Current penile evidence does not validate these alone to select checkpoint therapy; do not import head-and-neck/cervical eligibility cutoffs. [^5] |",
+      "source_ids": [
+        "handbook-penile-5"
+      ],
+      "citation_numbers": [
+        5
+      ],
+      "location": "Clinical section; exact supporting source sections in source records",
+      "verification": "source-verified",
+      "limitations": []
+    },
+    {
+      "id": "handbook-20261021-25",
+      "text": "| Radiosensitivity Index / GARD | EAU discusses exploratory genomic radiation modeling. [^5] | Not a validated routine commercial test for choosing penile radiation dose or replacing clinical planning. No prospective test-guided outcome claim is made here. [^5] |",
+      "source_ids": [
+        "handbook-penile-5"
+      ],
+      "citation_numbers": [
+        5
+      ],
+      "location": "Clinical section; exact supporting source sections in source records",
+      "verification": "source-verified",
+      "limitations": []
+    },
+    {
+      "id": "handbook-20261021-34",
+      "text": "| TIP: fit bulky N2/N3 M0 patient before nodal surgery; selected advanced disease | Paclitaxel 175 mg/m² IV day 1, ifosfamide 1,200 mg/m² IV and cisplatin 25 mg/m² IV days 1–3; eviQ repeats every 21 days ×4. Original trial permitted 3–4-week intervals. [^7][^2] | Mesna 400 mg/m² IV before ifosfamide and at 4/8 hours after; cisplatin hydration, taxane premedication, multi-day antiemetics; pegfilgrastim 6 mg SC day 4. Do not use the five-day germ-cell TIP schedule by mistake. [^7] |",
+      "source_ids": [
+        "handbook-ptip-7",
+        "local-2"
+      ],
+      "citation_numbers": [
+        7,
+        2
+      ],
+      "location": "Clinical section; exact supporting source sections in source records",
+      "verification": "source-verified",
+      "limitations": []
+    },
+    {
+      "id": "handbook-20261021-35",
+      "text": "| Palliative doublet instead of triplet | Platinum/fluoropyrimidine or paclitaxel/carboplatin may be chosen for fitness; use a complete named institutional protocol. [^5] | Penile data are limited; no single doublet dose/course is established as superior. Do not transfer the N2/N3 M0 TIP response rate to M1. [^5] |",
+      "source_ids": [
+        "handbook-penile-5"
+      ],
+      "citation_numbers": [
+        5
+      ],
+      "location": "Clinical section; exact supporting source sections in source records",
+      "verification": "source-verified",
+      "limitations": []
+    },
+    {
+      "id": "handbook-20261021-37",
+      "text": "TIP and the palliative doublets are guideline-supported/off-label disease regimens, not FDA-approved penile-specific combinations. [^5]",
+      "source_ids": [
+        "handbook-penile-5"
+      ],
+      "citation_numbers": [
+        5
+      ],
+      "location": "Clinical section; exact supporting source sections in source records",
+      "verification": "source-verified",
+      "limitations": []
+    },
+    {
+      "id": "handbook-20261021-41",
+      "text": "Pembrolizumab for qualifying MSI-H/dMMR or TMB-H disease: 200 mg IV every 3 weeks or 400 mg every 6 weeks until progression/unacceptable toxicity or up to 24 months. Apply the indication-specific prior-treatment and testing requirements above. FDA converted the TMB-H indication to traditional approval on October 16, 2026 and changed its threshold from ≥10 to ≥13 mutations/Mb; this does not create penile-specific efficacy evidence. [^6][^9]",
+      "source_ids": [
+        "handbook-pembro-6",
+        "fda-pembro-tmbh-20261016"
+      ],
+      "citation_numbers": [
+        6,
+        9
+      ],
+      "location": "Clinical section; exact supporting source sections in source records",
+      "verification": "source-verified",
+      "limitations": []
+    },
+    {
+      "id": "handbook-20261021-48",
+      "text": "| TIP | CBC, renal/electrolytes, liver tests, calcium/magnesium/phosphate before treatment; neuropathy/hearing review and mental-status check before each ifosfamide dose. Mesna/hydration and G-CSF are integral. [^7] | Fever, confusion, hematuria, reduced urine, persistent vomiting, numbness or hearing change require prompt assessment. Neuropathy/hearing loss may persist. [^7] |",
+      "source_ids": [
+        "handbook-ptip-7"
+      ],
+      "citation_numbers": [
+        7
+      ],
+      "location": "Clinical section; exact supporting source sections in source records",
+      "verification": "source-verified",
+      "limitations": []
+    },
+    {
+      "id": "handbook-20261021-49",
+      "text": "| TIP modification | Review measured GFR where estimated function is unreliable; follow the complete protocol's renal/hepatic and count thresholds. New encephalopathy or severe infusion reaction requires stopping the causative infusion and urgent evaluation. [^7] | Discuss fertility, sexual/body-image effects and likely surgery morbidity alongside chemotherapy benefit. [^7][^5] |",
+      "source_ids": [
+        "handbook-ptip-7",
+        "handbook-penile-5"
+      ],
+      "citation_numbers": [
+        7,
+        5
+      ],
+      "location": "Clinical section; exact supporting source sections in source records",
+      "verification": "source-verified",
+      "limitations": []
+    },
+    {
+      "id": "handbook-20261021-50",
+      "text": "| Pembrolizumab if molecularly eligible | Liver enzymes, creatinine and thyroid at baseline/periodically; symptom review throughout and after therapy. No dose reduction. Hold grade 2 pneumonitis or grade 2–3 colitis; stop grade 3–4 pneumonitis or grade 4 colitis, with organ-specific management. [^6] | New dyspnea, persistent diarrhea, jaundice, severe rash or profound fatigue needs immediate contact; endocrine toxicity can be permanent. [^6] |",
+      "source_ids": [
+        "handbook-pembro-6"
+      ],
+      "citation_numbers": [
+        6
+      ],
+      "location": "Clinical section; exact supporting source sections in source records",
+      "verification": "source-verified",
+      "limitations": []
+    },
+    {
+      "id": "handbook-20261021-55",
+      "text": "| TIP / TPF | Cisplatin/taxane combinations may be unsuitable with substantial neuropathy or low GFR. Full grade ≥3 and discontinuation rates from the original TIP safety table were not accessible in the retained primary abstract.[^1][^2] |",
+      "source_ids": [
+        "local-1",
+        "local-2"
+      ],
+      "citation_numbers": [
+        1,
+        2
+      ],
+      "location": "Clinical section; exact supporting source sections in source records",
+      "verification": "source-verified",
+      "limitations": []
+    },
+    {
+      "id": "handbook-20261021-56",
+      "text": "| Platinum doublets / later-line chemotherapy | Select intensity to renal reserve, function and goals; setting-specific evidence is small and noncomparative.[^1] |",
+      "source_ids": [
+        "local-1"
+      ],
+      "citation_numbers": [
+        1
+      ],
+      "location": "Clinical section; exact supporting source sections in source records",
+      "verification": "source-verified",
+      "limitations": []
+    },
+    {
+      "id": "handbook-20261021-57",
+      "text": "| Nodal surgery / radiation | Lymphedema, wound morbidity and sexual/urinary function are major survivorship issues requiring planned support.[^1][^3] |",
+      "source_ids": [
+        "local-1",
+        "local-3"
+      ],
+      "citation_numbers": [
+        1,
+        3
+      ],
+      "location": "Clinical section; exact supporting source sections in source records",
+      "verification": "source-verified",
+      "limitations": []
+    },
+    {
+      "id": "handbook-20261021-63",
+      "text": "| Cisplatin/taxane-based treatment | Review CBC, renal function/electrolytes, hydration, hearing and neuropathy per protocol. Fever, confusion, reduced urine output or new disabling numbness warrants urgent review before additional dosing; an organ-specific TIP percentage is not inferred from another cancer.[^1][^2] |",
+      "source_ids": [
+        "local-1",
+        "local-2"
+      ],
+      "citation_numbers": [
+        1,
+        2
+      ],
+      "location": "Clinical section; exact supporting source sections in source records",
+      "verification": "source-verified",
+      "limitations": []
+    },
+    {
+      "id": "handbook-20261021-64",
+      "text": "| Groin surgery/radiation | Monitor skin/wound healing and limb/genital edema; early rehabilitation and lymphedema care when indicated.[^1][^3] |",
+      "source_ids": [
+        "local-1",
+        "local-3"
+      ],
+      "citation_numbers": [
+        1,
+        3
+      ],
+      "location": "Clinical section; exact supporting source sections in source records",
+      "verification": "source-verified",
+      "limitations": []
+    },
+    {
+      "id": "handbook-20261021-65",
+      "text": "| Palliative care | Address bleeding, malodor, pain, wound care, mobility and psychosocial/sexual concerns alongside anticancer therapy.[^1][^3] |",
+      "source_ids": [
+        "local-1",
+        "local-3"
+      ],
+      "citation_numbers": [
+        1,
+        3
+      ],
+      "location": "Clinical section; exact supporting source sections in source records",
+      "verification": "source-verified",
+      "limitations": []
+    },
+    {
+      "id": "toripalimab-tip-esmo2026-0",
+      "text": "| Neoadjuvant toripalimab plus TIP (ESMO 2026), Single-arm phase II, N=25 receiving ≥2 cycles[^8] | Chemotherapy-naïve locally advanced penile SCC, T4/N2–3 M0 as specified in abstract.[^8] | Up to four preoperative toripalimab + TIP cycles → consolidative surgery → toripalimab q3wk up to 17 cycles. Component doses and neoadjuvant interval not reported in abstract.[^8] | None.[^8] | RECIST 1.1 ORR.[^8] | ORR 84% (2 CR, 19 PR). Twenty-one underwent surgery. At median follow-up 16.1 months, 12-month EFS 72% (95% CI 56.4–91.9) and OS 88% (76.1–100). Grade 3–4 TRAEs 84%, no treatment-related deaths. DOR not reported.[^8] | Investigational activity with substantial toxicity. No randomized TIP control establishes the contribution of toripalimab or survival benefit. Abstract pCR denominator is unclear, so its percentage is not used for counseling.[^8] |",
+      "source_ids": [
+        "toripalimab-tip-esmo2026"
+      ],
+      "citation_numbers": [
+        8
+      ],
+      "location": "PDF page 1 Methods, Results, Conclusions",
+      "chapter_location": "evidence.md#Neoadjuvant toripalimab plus TIP ESMO 2026",
+      "verification": "source-verified",
+      "limitations": [
+        "Conference abstract supports only reported analysis. No new prescribing approval inferred. Unchanged legacy claims not recertified."
+      ]
+    },
+    {
+      "id": "toripalimab-tip-esmo2026-1",
+      "text": "- ESMO 2026 discussion, if relevant. In a small uncontrolled study, toripalimab plus TIP produced responses in 21 of 25 patients, but severe treatment-related toxicity affected 84%. The contribution of immunotherapy and survival benefit remain uncertain. Planned treatment included up to four combination cycles before surgery and up to 17 postoperative toripalimab cycles. [^8]",
+      "source_ids": [
+        "toripalimab-tip-esmo2026"
+      ],
+      "citation_numbers": [
+        8
+      ],
+      "location": "PDF page 1 Methods, Results, Conclusions",
+      "chapter_location": "dotphrase.md",
+      "verification": "source-verified",
+      "limitations": [
+        "Conference abstract supports only reported analysis. No new prescribing approval inferred. Unchanged legacy claims not recertified."
+      ]
+    }
+  ],
+  "readouts": [
+    {
+      "id": "tip-2010",
+      "trial": "Pagliaro TIP phase 2",
+      "n": 30,
+      "population": "Penile SCC N2/N3 M0",
+      "design": "Single-arm phase 2",
+      "intervention": "TIP x4 then surgery when feasible",
+      "comparator": "None",
+      "endpoint": "Objective response",
+      "result": "ORR 15/30 (50%); 22 surgery; 3 no residual tumor; 9/30 recurrence-free alive, median follow-up 34 months",
+      "source_ids": [
+        "local-2"
+      ],
+      "analysis": "Primary published analysis",
+      "location": "See cited source location"
+    },
+    {
+      "id": "toripalimab-tip-esmo2026",
+      "trial": "Neoadjuvant toripalimab plus TIP",
+      "date": "2026-10-27",
+      "source_ids": [
+        "toripalimab-tip-esmo2026"
+      ],
+      "population": "Chemotherapy-naïve locally advanced penile SCC, T4/N2–3 M0 as specified in abstract.",
+      "intervention_duration": "Up to four preoperative toripalimab + TIP cycles → consolidative surgery → toripalimab q3wk up to 17 cycles. Component doses and neoadjuvant interval not reported in abstract.",
+      "comparator": "None.",
+      "endpoint": "RECIST 1.1 ORR.",
+      "results": "ORR 84% (2 CR, 19 PR). Twenty-one underwent surgery. At median follow-up 16.1 months, 12-month EFS 72% (95% CI 56.4–91.9) and OS 88% (76.1–100). Grade 3–4 TRAEs 84%, no treatment-related deaths. DOR not reported.",
+      "interpretation": "Investigational activity with substantial toxicity. No randomized TIP control establishes the contribution of toripalimab or survival benefit. Abstract pCR denominator is unclear, so its percentage is not used for counseling.",
+      "status": "conference update, independently reviewed before publication"
+    }
+  ],
+  "limitations": [
+    "TIP primary abstract read; PMC OA/BioC returned no-result, PMC HTML challenge, Entrez PMC returned front matter without body. Full safety/dose-hold details not retrieved.",
+    "HERCULES/PERICLES are flagged research programs via guideline; their new primary readouts still require extraction.",
+    "No general M1 efficacy estimates derived from the regional-node TIP population."
+  ],
+  "regimens": [
+    {
+      "id": "tip",
+      "name": "Paclitaxel/ifosfamide/cisplatin (TIP)",
+      "population": "Penile SCC N2/N3 M0 in original phase 2",
+      "dose": "Paclitaxel 175 mg/m² day 1; ifosfamide 1,200 mg/m² days 1–3; cisplatin 25 mg/m² days 1–3",
+      "schedule": "Every 3–4 weeks x 4",
+      "duration": "Four courses then surgical evaluation",
+      "monitoring": "Full administration/supportive-care protocol required; CBC, renal, neurologic review",
+      "holds": "Full dose-hold/mesna/hydration orders not extracted from retained abstract; not a standalone prescription",
+      "source_ids": [
+        "local-1",
+        "local-2"
+      ],
+      "location": "Pagliaro Abstract Methods"
+    },
+    {
+      "id": "handbook-prescribing-6",
+      "name": "Palliative doublet instead of triplet",
+      "population": "advanced",
+      "dose": "Platinum/fluoropyrimidine or paclitaxel/carboplatin may be chosen for fitness; use a complete named institutional protocol. [^5]",
+      "schedule": "Platinum/fluoropyrimidine or paclitaxel/carboplatin may be chosen for fitness; use a complete named institutional protocol. [^5]",
+      "duration": "Platinum/fluoropyrimidine or paclitaxel/carboplatin may be chosen for fitness; use a complete named institutional protocol. [^5]",
+      "monitoring": "Penile data are limited; no single doublet dose/course is established as superior. Do not transfer the N2/N3 M0 TIP response rate to M1. [^5]",
+      "holds": "Component-specific actions in Counseling, toxicity, and monitoring; follow cited full protocol/label.",
+      "source_ids": [
+        "handbook-penile-5"
+      ],
+      "location": "Approved drugs and regimens",
+      "verified_at": "2026-10-21"
+    }
+  ],
+  "scoped_updates": [
+    {
+      "date": "2026-10-21",
+      "scope": "Landmark planned intervention/comparator duration, DOR applicability/results, and disease-state definition",
+      "note": "Added total neoadjuvant TIP duration and preserved the abstract-only response-duration boundary.",
+      "retrieval_log": "duration-ledger.json (chapter-local); supporting retrieval artifacts in Clinical/work/gu-durations-other-20261021",
+      "claims": [
+        {
+          "id": "duration-20261021-001",
+          "text": "| Pagliaro TIP, N=30 | Prospective single-arm phase 2; N2/N3 M0 penile SCC.[^2] | Four TIP courses every 3–4 weeks (approximately 12–16 weeks including cycle recovery), followed by surgery when feasible; ORR 15/30 (50%); 22/30 proceeded to surgery; 3 had no residual tumor histologically; 9/30 were alive without recurrence at median follow-up 34 months. Median DOR was not supplied in the retrieved primary abstract; follow-up is not DOR.[^2] | No randomized comparator; response-selected surgery and no M1 enrollment. Do not use these data to promise a survival gain.[^2] |",
+          "source_ids": [
+            "local-2",
+            "local-2",
+            "local-2"
+          ],
+          "chapter_section": "Landmark evidence",
+          "verification": "verified",
+          "location": "[2] PubMed Methods/Results: four courses every3–4weeks",
+          "limitations": [
+            "Scoped verification: new duration/DOR wording only; unchanged row outcomes retain prior review."
+          ]
+        }
+      ],
+      "limitations": [
+        "Durations are planned protocol courses; approximate weeks include cycle recovery and are not observed time on treatment.",
+        "Absent DOR values are labeled by the actual retrieved source boundary; unreached estimates are distinguished from unavailable results.",
+        "Unchanged sections were not recertified."
+      ],
+      "source_locations": {
+        "2": {
+          "location": "PubMed Methods/Results: four courses every3–4weeks",
+          "access": "abstract-only; PMC BioC/efetch/EuropePMC attempts unsuccessful for full text"
+        }
+      }
+    },
+    {
+      "date": "2026-10-28",
+      "author_id": "/root",
+      "scope": "FDA TMB-H threshold and regulatory-status correction with paired counseling",
+      "sources": [
+        "handbook-pembro-6",
+        "fda-pembro-tmbh-20261016"
+      ],
+      "access_limitations": [
+        "Official FDA approval notice verifies the updated tissue-agnostic TMB-H indication; it does not establish penile-specific efficacy.",
+        "Unchanged MSI-H/dMMR eligibility and immune-toxicity content retain the previously reviewed label source."
+      ]
+    },
+    {
+      "date": "2026-10-27",
+      "author_id": "/root/esmo_bladder_expansion",
+      "scope": "Neoadjuvant toripalimab plus TIP congress evidence and counseling",
+      "sources": [
+        "toripalimab-tip-esmo2026"
+      ],
+      "access_limitations": [
+        "Conference abstract supports only reported analysis. No new prescribing approval inferred. Unchanged legacy claims not recertified.",
+        "Original abstract data only. Updated presentation may differ. Ixotatug counts differ from sponsor presentation and penile pCR denominator is unclear, as explicitly stated in chapter."
+      ]
+    }
+  ],
+  "prior_review_scopes": [
+    "Review scope: Landmark treatment/response duration and explicit disease-state definition; unchanged sections retain their prior review."
+  ]
+}

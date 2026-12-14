@@ -1,0 +1,15 @@
+#nccrcc
+- Counseling: Histology *** was reviewed by ***. Discussed that papillary, chromophobe and molecularly defined RCC have different evidence; treatment choice *** reflects subtype and prior therapy.
+- Counseling: For papillary RCC, PAPMET cabozantinib median PFS was 9.0 months versus 5.6 months with sunitinib (HR 0.60); the final OS comparison was not significant. Pembrolizumab/lenvatinib had a 51% response rate in KEYNOTE-B61 (single-arm; no randomized comparator). SUNNIFORECAST 12-month OS was 78% with nivolumab/ipilimumab versus 68% with investigator-selected standard care; this does not rank all modern combinations.
+- Counseling: FH-deficient/HLRCC-associated disease ***; bevacizumab/erlotinib produced responses in 72% in the dedicated cohort (single-arm; no randomized comparator), not an estimate for all papillary RCC.
+- Counseling: DOR is measured only among responders. In single-arm KEYNOTE-B61 median DOR was 19.5 months; pembrolizumab was capped at approximately 2 years and lenvatinib could continue beyond that. Bevacizumab/erlotinib median DOR was 19.3 months in HLRCC and 18.4 months in sporadic papillary RCC (different single-arm cohorts, no randomized comparator). A median DOR is not a recommended treatment-stop date.
+- Decision: *** regimen / trial selected; immune contraindications ***, BP/proteinuria ***, need for response ***.
+- Monitoring: CBC, renal/liver tests, BP, urine protein and thyroid testing as appropriate. Contact oncology for persistent diarrhea, severe headache, hand-foot symptoms, rash, jaundice or dyspnea. Immune toxicities may persist after stopping therapy. *** urgent contact instructions.
+- Labs/NGS: Expert pathology ***; FH/SMARCB1 or molecular review ***; germline referral ***.
+- Follow-up: Response imaging ***; cabozantinib PAPMET imaging was every 12 weeks. Pembrolizumab in B61 was capped at approximately 2 years; lenvatinib could continue while beneficial. No established elective treatment-free interval for nccRCC doublets.
+
+- Practical prescribing/counseling: Regimen ***, intended component durations ***, FDA indication versus off-label rationale ***, baseline renal/hepatic/thyroid status ***, BP/urine protein ***, and planned monitoring ***. Report dyspnea, persistent diarrhea, jaundice, severe headache or new edema promptly; immune effects can persist. [^19][^20][^22]
+
+- ESMO 2026 research counseling: REPRINT reported 2 responses among 9 evaluable patients, both in SMARCB1-deficient RCCU-MP, with no responses among 7 collecting-duct cancers. EV/pembrolizumab in this rare-histology setting remains investigational. Small numbers and 3.9-month median follow-up do not establish durable benefit or safety. Expert pathology and trial review ***. [^25]
+
+- ESMO 2026 counseling: SWOG S2200 suggested improved PFS for cabozantinib/atezolizumab versus cabozantinib, but only 33 patients were eligible compared with 180 planned. No OS improvement was established. This small randomized phase II study does not rank the combination against other IO/TKI options or establish routine use. [^26]

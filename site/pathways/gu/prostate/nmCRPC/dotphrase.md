@@ -1,0 +1,22 @@
+#nmcrpc
+
+- Counseling: Reviewed high-risk nmCRPC as defined in the pivotal trials: castrate testosterone, no metastases on conventional imaging, and PSA doubling time ≤10 months. PSMA-PET-only disease and PSA doubling time >10 months did not have direct pivotal-trial efficacy estimates.
+- Counseling: In PROSPER, metastasis-free survival was about 37 vs 15 months with placebo (HR 0.29 vs placebo); final median overall survival 67.0 vs 56.3 months with placebo (HR 0.73 vs placebo). SPARTAN apalutamide MFS 40.5 vs 16.2 months with placebo (HR 0.28 vs placebo); final median OS 73.9 vs 59.9 months with placebo (HR 0.78 vs placebo). ARAMIS darolutamide MFS 40.4 vs 18.4 months with placebo (HR 0.41 vs placebo); 3-year OS about 83% vs 77% with placebo (HR 0.69 vs placebo). Trials do not rank agents head-to-head.
+- Counseling: Reviewed surveillance and de-escalation: PSA every 3 months with EAU-cited RADAR imaging framework: CT/bone scan at PSA 2 ng/mL, then 5 ng/mL and each PSA doubling if negative; investigate symptoms earlier[^20]; continue ADT plus ARPI until conventional-imaging metastasis or toxicity; PSMA-PET-only disease lacks pivotal efficacy estimates; conventional metastasis → mCRPC pathway.
+- Counseling: Reviewed sequence: continue ADT → add one ARPI for high-risk conventional-imaging nmCRPC; at conventional-imaging metastatic progression, continue ADT and move to mCRPC sequencing with prior ARPI exposure documented. ***
+- Counseling: Reviewed treatment-specific safety. Enzalutamide counseling includes fatigue, hypertension, dizziness, falls, and fracture risk; apalutamide counseling includes fatigue, hypertension, rash, falls, fractures, and hypothyroidism; darolutamide counseling includes fatigue and hypertension. Treatment interruption or discontinuation may be needed.
+- Counseling: Promptly contact oncology for an extensive rash, marked fatigue, marked dizziness, a fall or suspected fracture, new confusion or memory change, palpitations, chest symptoms, or another concerning treatment effect. *** after-hours/urgent-assessment instructions reviewed.
+- Decision: Continue ADT. *** selects / defers apalutamide / enzalutamide / darolutamide / surveillance / clinical-trial evaluation after shared decision-making.
+- Labs/NGS: Confirmed castrate testosterone ***; PSA doubling time ***; conventional imaging ***. Monitor blood pressure; obtain thyroid testing when clinically indicated. Molecular testing does not select among these agents.
+- Procedures: *** PSMA PET / conventional imaging surveillance / fall and bone-health assessment planned.
+- Medications: *** continue ADT and start / defer androgen-receptor pathway inhibitor.
+- Referrals: *** endocrinology / cardiology / geriatric or physical-therapy fall assessment / clinical-trial consultation, as indicated.
+- Follow-up: *** PSA, testosterone, toxicity, blood-pressure, fall-risk, and imaging follow-up interval.
+- Commercial testing: Localized-RT classifier data were not used to select among nmCRPC ARPIs or to justify an ADT holiday. Any molecular test was tied to a separate actionable question.[^14][^15]
+- Specific test question / result / impact on plan: ***
+- Treatment duration: The AR inhibitor is not a fixed 6- or 12-month course; treatment continues under the study/label progression and toxicity stopping rules while background ADT continues. MFS measures time to metastasis/death, not the duration of a tumor response.[^1][^3][^5]
+
+- Prescribing/monitoring: selected regimen ***, regulatory status ***, component dose/schedule ***, planned stop date/rule ***, baseline safety checks ***, next monitoring ***.[^20]
+- ADT/ARPI counseling: reviewed fatigue, falls, bone and cardiovascular/metabolic health, sexual effects, adherence and interactions; new neurologic symptoms or chest pain require prompt assessment. Planned PSA/testosterone and toxicity reassessment ***.[^20]
+
+- Selected safety calendar: Continue ADT; assess BP, falls/fractures, cardiovascular symptoms and interactions. Enzalutamide/apalutamide require seizure counseling; seizure warrants permanent discontinuation and assessment. Apalutamide severe rash or new respiratory symptoms need prompt evaluation. Darolutamide dose depends on renal/hepatic function and is taken with food. Grade ≥3/intolerable toxicity prompts agent-specific interruption/reduction.[^22][^23][^24] ADT metabolic, PSA/testosterone and safety review every 3–6 months; next visit/labs ***.[^20]

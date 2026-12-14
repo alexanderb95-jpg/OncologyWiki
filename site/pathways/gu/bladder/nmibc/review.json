@@ -1,0 +1,51 @@
+{
+  "author_ids": [
+    "/root",
+    "/root/esmo_bladder_expansion",
+    "/root/esmo_kidney_expansion",
+    "/root/esmo_prostate_expansion",
+    "/root/takeaways_nonprostate",
+    "/root/urothelial_author"
+  ],
+  "reviews": [
+    {
+      "role": "disease-specialist",
+      "reviewer_id": "/root/run176_specialist_review",
+      "status": "approved",
+      "content_hash": "bad943c4be931f381561177bff8abd7d3a4c455923511713639dc61458ff774c",
+      "reviewed_at": "2026-10-28T16:05:05Z",
+      "scope": "Conference stable identifiers and source-ledger provenance; final evidence and paired phrase read for consistency.",
+      "checks": [
+        "EP-001 through EP-014 applied",
+        "Named comparators and setting boundaries",
+        "Planned duration/caps/stopping and DOR/nonreporting",
+        "Paired counseling and numbered citation traceability",
+        "Claim-ledger source locations and portable provenance",
+        "Regulatory, congress, and publication boundaries"
+      ],
+      "findings": [],
+      "preferences_revision": "2026-10-27.2",
+      "preferences_sha256": "bf6b06fe4f00cfc502135a6266062a4b23cdf0f2229506beb9c3231a85125970"
+    },
+    {
+      "role": "journal-editor",
+      "reviewer_id": "/root/run176_editor_review",
+      "status": "approved",
+      "content_hash": "bad943c4be931f381561177bff8abd7d3a4c455923511713639dc61458ff774c",
+      "reviewed_at": "2026-10-28T16:05:37Z",
+      "scope": "Independent editorial review of Conference stable identifiers and source-ledger provenance; final evidence and paired phrase read for consistency.",
+      "checks": [
+        "EP-001 through EP-014 applied",
+        "Specialist concision with decision-changing qualifications retained",
+        "Restrained emphasis",
+        "Comparator, design, duration and DOR boundaries retained",
+        "Counseling-ledger consistency",
+        "Numbered citations and portable provenance",
+        "Regulatory/congress/publication distinctions"
+      ],
+      "findings": [],
+      "preferences_revision": "2026-10-27.2",
+      "preferences_sha256": "bf6b06fe4f00cfc502135a6266062a4b23cdf0f2229506beb9c3231a85125970"
+    }
+  ]
+}

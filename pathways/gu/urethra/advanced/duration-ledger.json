@@ -1,0 +1,50 @@
+{
+  "review_date": "2026-10-21",
+  "scope": "Added landmark duration/DOR fields and explicit disease-state/scope headings; not full chapter recertification",
+  "sources": {
+    "2": {
+      "location": "PubMed Methods/Results: 2 chemo cycles;8/19 recurrences median12.5months",
+      "access": "abstract-only"
+    },
+    "3": {
+      "location": "PubMed Methods/Results: chemo days1–4/29–32, RT25fractions5weeks",
+      "access": "abstract-only"
+    }
+  },
+  "claims": [
+    {
+      "id": "duration-20261021-001",
+      "text": "| Kent series | 26 included men, 25 SCC/1 adenocarcinoma; retrospective chemoradiation cohort.[^2] | Two 5-FU/mitomycin cycles with concurrent external-beam radiation; exact elapsed duration not specified in the retrieved Kent abstract.[^2] | 19 complete responses (79% among response-assessed patients); 5-year OS 52%, disease-specific survival 68.4%, DFS 43.2%. Eight of 19 complete responders recurred, at a median 12.5 months among those recurrences; this is not an all-responder median DOR.[^2] | Abstract numerator/percentage imply 24 response-assessed; do not report 19/26 as 79%. No randomized comparator and small cohort.[^2] |",
+      "source_ids": [
+        "local-2",
+        "local-2",
+        "local-2",
+        "local-2"
+      ],
+      "chapter_section": "Landmark evidence",
+      "verification": "verified",
+      "location": "[2] PubMed Methods/Results: 2 chemo cycles;8/19 recurrences median12.5months",
+      "limitations": [
+        "Scoped verification: new duration/DOR wording only; unchanged row outcomes retain prior review."
+      ]
+    },
+    {
+      "id": "duration-20261021-002",
+      "text": "| Cohen earlier series | 18 men, 17 SCC; fluorouracil/mitomycin plus radiation.[^3] | 5-FU days 1–4 and 29–32 + mitomycin days 1 and 29; radiation 45–55 Gy in 25 fractions over 5 weeks.[^3] | CR 15/18 (83%); 5-year OS 60%, disease-specific survival 83%. Five of 15 complete responders recurred; median DOR not supplied in the retrieved abstract.[^3] | Earlier overlapping institutional experience; do not pool it with Kent as independent evidence.[^2][^3] |",
+      "source_ids": [
+        "local-3",
+        "local-3",
+        "local-3",
+        "local-2",
+        "local-3"
+      ],
+      "chapter_section": "Landmark evidence",
+      "verification": "verified",
+      "location": "[2] PubMed Methods/Results: 2 chemo cycles;8/19 recurrences median12.5months; [3] PubMed Methods/Results: chemo days1–4/29–32, RT25fractions5weeks",
+      "limitations": [
+        "Scoped verification: new duration/DOR wording only; unchanged row outcomes retain prior review."
+      ]
+    }
+  ],
+  "access_notes": "PubMed XML retrieved as one batch; PMCID full-page attempted, then BioC/efetch; some JCO articles remained abstract-only. Registry v2 and current WELIREG PDF read. Unverified durations/median DOR remain explicitly unverified in tables."
+}

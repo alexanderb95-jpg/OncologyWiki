@@ -1,0 +1,13 @@
+#rccpostadjuvantrelapse
+- Counseling: Relapse *** occurred *** months after adjuvant pembrolizumab; prior belzutifan ***. Reviewed local treatment feasibility *** and systemic options ***.
+- Counseling: Early recurrence on/within 6 months after adjuvant PD1 generally argues against routine ICI rechallenge. CONTACT-03 and TiNivo-2 did not improve PFS by adding another ICI to a TKI.
+- Counseling: Belzutifan/lenvatinib is a US-approved post-PD1 option for RCC with a clear-cell component. LITESPARK-011 median PFS was 14.6 versus 10.6 months with cabozantinib (HR 0.74); final OS was not statistically significantly improved. The trial included early post-adjuvantPD1 relapse, but the overall result is not a separately proven subgroup estimate. Benefit after prior adjuvant belzutifan is not established.
+- Counseling: Treatment duration and duration of response are different. Belzutifan/lenvatinib is continued until progression or unacceptable toxicity, not stopped at a median PFS/DOR. The LITESPARK-011 ASCO GU 2026 IA2 median DOR was 23.0 months versus 12.3 months with cabozantinib among responders; this congress readout is separate from the later final regulatory analysis.
+- Decision: *** cabozantinib / belzutifan-lenvatinib / clinical trial / local therapy following multidisciplinary review.
+- Monitoring: CBC, oxygen saturation, BP, urine protein, renal/liver/thyroid tests; cardiac assessment as indicated. On metastatic belzutifan, Hb<8 g/dL or transfusion need requires a hold; significant hypoxia requires urgent assessment and a hold per label. Contact oncology for dyspnea, marked fatigue, lightheadedness, severe headache, edema or persistent diarrhea.
+- Follow-up: Imaging ***, laboratory and symptom review ***, urgent contact instructions ***.
+
+- Practical prescribing/counseling: Regimen ***, intended component durations ***, FDA indication versus off-label rationale ***, baseline renal/hepatic/thyroid status ***, BP/urine protein ***, and planned monitoring ***. Report dyspnea, persistent diarrhea, jaundice, severe headache or new edema promptly; immune effects can persist. [^12][^13][^15]
+- If belzutifan: baseline CBC/oxygen saturation ***, repeat plan ***, anemia/hypoxia hold thresholds reviewed for adjuvant versus advanced disease; contraception and interacting medicines reviewed. [^16]
+
+- Belzutifan/lenvatinib: new dyspnea, edema or other heart-failure symptoms requires prompt assessment. Grade 3 cardiac dysfunction requires holding both components; grade 4 requires permanent discontinuation of both. Restart/reduction follows recovery of LVEF and the label.[^16]

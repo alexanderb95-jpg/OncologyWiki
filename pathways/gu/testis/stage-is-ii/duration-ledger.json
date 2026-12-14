@@ -1,0 +1,59 @@
+{
+  "review_date": "2026-10-21",
+  "scope": "Added landmark duration/DOR fields and explicit disease-state/scope headings; not full chapter recertification",
+  "sources": {
+    "3": {
+      "location": "PubMed Methods/Results: one adjuvant chemotherapy; RPLND and salvage",
+      "access": "abstract-only"
+    }
+  },
+  "claims": [
+    {
+      "id": "duration-20261021-001",
+      "text": "SEMS is a surgery-first recurrence-control study, so RFS and salvage need are more informative than RECIST DOR; guidance is not a randomized response-duration estimate.[^2][^3]",
+      "source_ids": [
+        "local-2",
+        "local-3"
+      ],
+      "chapter_section": "Landmark evidence",
+      "verification": "verified",
+      "location": "[2] Existing source location; unchanged statement retained; [3] PubMed Methods/Results: one adjuvant chemotherapy; RPLND and salvage",
+      "limitations": [
+        "Scoped verification: new duration/DOR wording only; unchanged row outcomes retain prior review."
+      ]
+    },
+    {
+      "id": "duration-20261021-002",
+      "text": "| SEMS; N=55 | Prospective single-arm phase II, pure seminoma and isolated retroperitoneal nodes1–3 cm; expert open RPLND.[^3] | One open RPLND; one patient received adjuvant chemotherapy, and salvage was used for relapse; no systemic maintenance course.[^3] | 2-year RFS81%;12recurrences(22%); all recurrent patients disease-free after subsequent treatment at last followup;2-year OS100%.[^3] | No randomized comparator; OS does not mean surgery alone cured everyone.[^3] |",
+      "source_ids": [
+        "local-3",
+        "local-3",
+        "local-3",
+        "local-3"
+      ],
+      "chapter_section": "Landmark evidence",
+      "verification": "verified",
+      "location": "[3] PubMed Methods/Results: one adjuvant chemotherapy; RPLND and salvage",
+      "limitations": [
+        "Scoped verification: new duration/DOR wording only; unchanged row outcomes retain prior review."
+      ]
+    },
+    {
+      "id": "duration-20261021-003",
+      "text": "| Standard stage II guidance | EAU synthesizes chemotherapy/radiotherapy and marker-negative NSGCT surgery evidence.[^2] | Standard chemotherapy uses BEP ×3 or EP ×4 for good-risk stage II disease; surgery/RT are finite local courses, selected by histology and stage.[^2] | BEP/EP and radiation are established stage IIA/B seminoma options; RPLND is a selected strategy with separate evidence.[^2] | No head-to-head randomized comparison of all choices; comparative percentages should not be assembled across dissimilar cohorts.[^2] |",
+      "source_ids": [
+        "local-2",
+        "local-2",
+        "local-2",
+        "local-2"
+      ],
+      "chapter_section": "Landmark evidence",
+      "verification": "verified",
+      "location": "[2] Existing source location; unchanged statement retained",
+      "limitations": [
+        "Scoped verification: new duration/DOR wording only; unchanged row outcomes retain prior review."
+      ]
+    }
+  ],
+  "access_notes": "PubMed XML retrieved as one batch; PMCID full-page attempted, then BioC/efetch; some JCO articles remained abstract-only. Registry v2 and current WELIREG PDF read. Unverified durations/median DOR remain explicitly unverified in tables."
+}

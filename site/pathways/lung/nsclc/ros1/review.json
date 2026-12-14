@@ -1,0 +1,263 @@
+{
+  "author_ids": [
+    "01a27215-37c1-78e1-9539-19035202dcaa",
+    "a10c809014d294cbf",
+    "a3d2e4efb12faa7c9",
+    "claude-author-lung-status-pass-20261214",
+    "claude-author-ros1-20261213"
+  ],
+  "reviews": [
+    {
+      "role": "disease-specialist",
+      "reviewer_id": "a1a096fea752122dc",
+      "status": "approved",
+      "content_hash": "a826f83da82bebb105db8c7f78b21e9c4bac0c56360b4a2a21012670e98eb8c9",
+      "reviewed_at": "2026-12-14T23:20:00-05:00",
+      "preferences_revision": "2026-12-13.1",
+      "preferences_sha256": "d35e3f021225b9e4c92eb49e3b6bb616de53e3855047b3f8a5d08efe983f2022",
+      "scope": "Status-only delta review (3 rounds) of the status-line and residual-status-wording passes against the pre-pass snapshot of the clinically approved content; unchanged clinical content not re-reviewed; NCCN not used. Delta re-review of status pass 3 across 20 lung chapters. I recomputed all 20 hashes, ran diff -r against after-pass2 and against the original pre-pass snapshot, and ran a structured JSON diff of every source-audit.json against after-pass2. I did word-level diffs of the two changed SCLC evidence files, a claim-text vs source-line check for all chapters, and a site/ link check for the two SCLC pages. I spot-checked the author's grep3_after.txt (286 lines; all non-changelog hits classified) and ran my own grep for chapter or review status wording outside changelogs in evidence, dotphrase and aud",
+      "checks": [
+        "review.json unchanged; snapshot hash == both review.json content_hash: 20/20",
+        "22 files changed vs pass 2: 20 source-audit.json + limited-stage and extensive-stage evidence.md",
+        "source-audit changes vs pass 2 limited to: publication_status held-pending-independent-review -> approved-ai-review (20), new publication_status_note (20), review_scope append with prior text kept (20), limited-stage limitations[6] and claims[2]/[25]/[49], extensive-stage claims[4]/[61]",
+        "evidence changes limited to the relapse-handoff links (limited 14, 56, 103; extensive 16, 114) and the matching changelog bullets; word diff shows only '(pending)' removed and link markup added; clinical meaning unchanged",
+        "claim texts match their lines verbatim in both SCLC chapters; the only claim/line mismatches anywhere are the met (17) and subsequent-therapy (5) offsets, which predate the pass",
+        "links resolve: pathways/lung/sclc/relapsed-refractory/evidence.md exists; site/lung/sclc/relapsed-refractory.html exists; built limited-stage page has 3 and extensive-stage page 2 relative links to it; the only remaining '(pending)' in the limited-stage site page is inside the changelog quote",
+        "limited-stage limitations[6] and changelog now match the chapter text",
+        "grep3_after spot-check: no live text describes a lung chapter's or review's status as draft or pending. The remaining hits are clinical (trial results pending, drug not approved, NGS pending, planned dose), NCCN reconciliation pending licensed review (accurate), historical changelog entries, or historical review_scope appends",
+        "cns: review.json still lists jlgk-margin-provenance as open (must be recorded as resolved)"
+      ],
+      "findings": []
+    },
+    {
+      "role": "journal-editor",
+      "reviewer_id": "a8ea477067f33c943",
+      "status": "approved",
+      "content_hash": "a826f83da82bebb105db8c7f78b21e9c4bac0c56360b4a2a21012670e98eb8c9",
+      "reviewed_at": "2026-12-14T23:25:00-05:00",
+      "preferences_revision": "2026-12-13.1",
+      "preferences_sha256": "d35e3f021225b9e4c92eb49e3b6bb616de53e3855047b3f8a5d08efe983f2022",
+      "scope": "Status-only editorial delta review (3 rounds) of the status-line passes; rendered pages checked; unchanged clinical content not re-reviewed; NCCN not used. Read-only delta re-review of the third status pass across 20 lung chapters. I compared the current pathways/lung against the state I approved in round 2 (after-pass2) using my own diff -r and a field-level classifier. I checked the publication_status edits, the limited-stage and extensive-stage relapse-handoff links, the claims sync, the limitations[6] wording, the changelog bullets and review_scope appends, and the links on the rebuilt site pages (read only). I did not re-review unchanged clinical content. I did not open NCCN or docs/lung-reviews/rounds/. Outputs are under /Volumes/EXTERNAL_U",
+      "checks": [
+        "Hashes: I recomputed all 20 new hashes. The after-pass2 copy equals the hash I approved in round 2 in 20/20. review.json content_hash still equals the pre-pass snapshot in 20/20, so the new records must be written at the new hashes.",
+        "Changes: 22 files, matching the coordinator's count. In 20 source-audit.json files, publication_status changed from held-pending-independent-review to approved-ai-review, a publication_status_note was added (accurate, and it names AI agents) and review_scope was appended. Two evidence.md files changed (limited-stage lines 14, 56, 103 and 192; extensive-stage lines 16, 114 and 242). Their audit claims[].text values match the evidence lines word for word (limited-stage claims 2, 25 and 49; extensive-stage claims 4 and 61). limited-stage limitations[6] now names the linked lines accurately. No other field and no dotphrase changed.",
+        "Clinical meaning: the edits remove '(pending)' and add links to the same chapter the text already named. No number, regimen, criterion or recommendation changed. 'No clinical content changed' is accurate.",
+        "Links: 3 in limited-stage and 2 in extensive-stage. All resolve on the rebuilt pages to site/lung/sclc/relapsed-refractory.html and read naturally ('hands off to the relapsed SCLC chapter'). '(pending)' now appears only inside the limited-stage changelog bullet that describes this fix.",
+        "Broader sweep: a regex for any parenthesised or prefixed pending, planned, draft, forthcoming or not-yet chapter pointer, run over all 40 lung evidence and dotphrase files above their Changelog sections, found no hits. 'Author draft held' appears nowhere in pathways/lung or site/lung.",
+        "Line 7 status was unchanged in this pass and remains verified from round 2.",
+        "Recorded follow-up, not blocking: the per-claim verification value 'author-source-checked-review-pending' is a fixed schema value from the author brief. It records the author's own check, not the publication status.",
+        "Coordinator: when recording reviews at the new hashes, carry forward the still-open minor findings from the prior records (14 chapters). Record jlgk-margin-provenance as resolved, as you stated. Add the status-pass author IDs to author_ids.",
+        "Integrity ledger: in round 2 I approved limited-stage limitations[6] and reported no stale status wording while the '(pending)' relapse handoffs remained in limited-stage and extensive-stage. The specialist caught it; my review did not. I logged it as INC-833 (RC7, serious). Round 3 used a broader regex to confirm the fix."
+      ],
+      "findings": [
+        {
+          "id": "ros1-spec-14-dotphrase-entrectinib-denominator-mix",
+          "severity": "minor",
+          "status": "open",
+          "resolution": "Optional wording refinement; 'most' is true under both entrectinib datasets; non-blocking per specialist.",
+          "carried_from": "a73fca6c4f05b8dba"
+        }
+      ]
+    }
+  ],
+  "prior_reviews": [
+    {
+      "superseded_at": "2026-12-14T23:30:00-05:00",
+      "reviews": [
+        {
+          "role": "disease-specialist",
+          "reviewer_id": "a73fca6c4f05b8dba",
+          "status": "approved",
+          "content_hash": "8d302b45b5ce0b097d4bd93bbfdb1adea98df29e0b5c7a15a2f49a3a3db71b17",
+          "reviewed_at": "2026-12-13T23:15:00-05:00",
+          "preferences_revision": "2026-12-13.1",
+          "preferences_sha256": "d35e3f021225b9e4c92eb49e3b6bb616de53e3855047b3f8a5d08efe983f2022",
+          "scope": "Rounds 1-3. Round 3 (8d302b45): hash recomputed; full re-read of evidence.md and dotphrase.md; every changed statement checked against own retrieved sources: PMC11702311 (TRIDENT-1 NEJM, safety, Results, Table 1), PMC12118623 (TRUST JCO Tables 1 and 3), PMC9160474 (entrectinib update), IBTROZI USPI 6.1 (n=337), ROZLYTREK USPI 2.7 Table 4 and 14.1, XALKORI USPI 14.1, AUGTYRO USPI 14.1, JIDEYTRO USPI, NCI PDQ NSCLC HP. Not retrieved: TRIDENT-1 supplement, trial protocols; zidesamtinib efficacy label-only. NCCN not used (license prohibits AI use).",
+          "checks": [
+            "hash recomputed",
+            "full re-read",
+            "S12/S13 against labels",
+            "grade>=3 definitions and denominators",
+            "prior-chemotherapy shares",
+            "MRI applicability vs PDQ",
+            "no new unsupported claims",
+            "EP-001",
+            "EP-003",
+            "EP-004",
+            "EP-005",
+            "EP-006",
+            "EP-007",
+            "EP-009",
+            "EP-010",
+            "EP-012",
+            "EP-015"
+          ],
+          "findings": [
+            {
+              "id": "ros1-spec-01-first-line-mislabel",
+              "severity": "major",
+              "status": "resolved",
+              "resolution": "Prior-chemotherapy shares stated per cohort (TRUST 20%, TRIDENT-1 28%, entrectinib label 65%, crizotinib label 80%)."
+            },
+            {
+              "id": "ros1-spec-02-post-nextgen-labeled-option",
+              "severity": "major",
+              "status": "resolved",
+              "resolution": "Post-next-generation row corrected (round 2)."
+            },
+            {
+              "id": "ros1-spec-03-post-entrectinib-repotrectinib-unsourced",
+              "severity": "major",
+              "status": "dismissed-with-evidence",
+              "resolution": "Reviewer error: PMC11702311 Results '2 of 9 (22%) who received prior entrectinib'; integrity ledger INC-535."
+            },
+            {
+              "id": "ros1-spec-04-pdq-version-and-qualifiers",
+              "severity": "minor",
+              "status": "resolved",
+              "resolution": "MRI line keeps 332 operable asymptomatic patients, P=.069."
+            },
+            {
+              "id": "ros1-spec-05-L2086F-model-overstatement",
+              "severity": "minor",
+              "status": "resolved",
+              "resolution": "Reworded (PMID 33685866)."
+            },
+            {
+              "id": "ros1-spec-06-chen-single-center",
+              "severity": "minor",
+              "status": "resolved",
+              "resolution": "Single-center qualifier added."
+            },
+            {
+              "id": "ros1-spec-07-prescribing-omissions",
+              "severity": "minor",
+              "status": "resolved",
+              "resolution": "Label dosing details added."
+            },
+            {
+              "id": "ros1-spec-08-safety-denominators",
+              "severity": "minor",
+              "status": "resolved",
+              "resolution": "Safety rates attributed to label n=337 or JCO n=352."
+            },
+            {
+              "id": "ros1-spec-09-trident-brain-imaging",
+              "severity": "minor",
+              "status": "resolved",
+              "resolution": "Unverified imaging claim removed; label wording only."
+            },
+            {
+              "id": "ros1-spec-10-zidesamtinib-approval-wording",
+              "severity": "minor",
+              "status": "resolved",
+              "resolution": "Matches JIDEYTRO USPI 1."
+            },
+            {
+              "id": "ros1-spec-11-lorlatinib-g2032r-wording",
+              "severity": "minor",
+              "status": "resolved",
+              "resolution": "Matches PMC11702311 Discussion."
+            },
+            {
+              "id": "ros1-spec-12-taletrectinib-fatal-denominator",
+              "severity": "minor",
+              "status": "resolved",
+              "resolution": "Fatal 5% (18) in label NSCLC set n=337."
+            },
+            {
+              "id": "ros1-spec-13-dotphrase-entrectinib-qrs",
+              "severity": "minor",
+              "status": "resolved",
+              "resolution": "QRS >120 ms or QTc >500 ms."
+            },
+            {
+              "id": "ros1-spec-14-dotphrase-entrectinib-denominator-mix",
+              "severity": "minor",
+              "status": "open",
+              "resolution": "Optional wording refinement; 'most' is true under both entrectinib datasets; non-blocking per specialist."
+            }
+          ]
+        },
+        {
+          "role": "journal-editor",
+          "reviewer_id": "aa3e413778ab3b0f2",
+          "status": "approved",
+          "content_hash": "8d302b45b5ce0b097d4bd93bbfdb1adea98df29e0b5c7a15a2f49a3a3db71b17",
+          "reviewed_at": "2026-12-13T23:15:00-05:00",
+          "preferences_revision": "2026-12-13.1",
+          "preferences_sha256": "d35e3f021225b9e4c92eb49e3b6bb616de53e3855047b3f8a5d08efe983f2022",
+          "scope": "Round 1 (2951dabc): full read with 30+ number spot-checks against own sources. Round 2 (8d302b45): hash recomputed; full-file diff against 2951dabc showed only expected edits; each change verified against PMC12118623 Table 3, PMC11702311 Results/Safety/Methods, IBTROZI 6.1, ROZLYTREK dose-modification table and 14.1, XALKORI 14.1, PMC9160474; matching source-audit.json entries read. NCCN not used.",
+          "checks": [
+            "EP-001",
+            "EP-002",
+            "EP-005",
+            "EP-006",
+            "EP-010",
+            "EP-012",
+            "EP-015",
+            "hash recomputed",
+            "full-file diff",
+            "evidence/dotphrase/ledger agreement"
+          ],
+          "findings": [
+            {
+              "id": "ros1-je-01-grade3-definitions-mixed",
+              "severity": "major",
+              "status": "resolved",
+              "resolution": "Repotrectinib TEAE 29%; taletrectinib TEAE 51.4%, TRAE 33.0% (n=352); like-with-like note added."
+            },
+            {
+              "id": "ros1-je-02-first-line-numbers-repeated",
+              "severity": "minor",
+              "status": "resolved",
+              "resolution": "Counseling pointer replaces duplicated figures."
+            },
+            {
+              "id": "ros1-je-03-immunotarget-repeated",
+              "severity": "minor",
+              "status": "resolved",
+              "resolution": "Testing row points to PD-L1 row; cites labels."
+            },
+            {
+              "id": "ros1-je-04-comparator-wording",
+              "severity": "minor",
+              "status": "resolved",
+              "resolution": "'None (single-arm)'; registry row labeled."
+            },
+            {
+              "id": "ros1-je-05-taletrectinib-fatal-denominator",
+              "severity": "minor",
+              "status": "resolved",
+              "resolution": "Row label and fatal-rate denominator corrected."
+            },
+            {
+              "id": "ros1-je-06-dotphrase-prior-chemo-understated",
+              "severity": "minor",
+              "status": "resolved",
+              "resolution": "Modified wording accepted by editor."
+            },
+            {
+              "id": "ros1-je-07-mri-trial-applicability",
+              "severity": "minor",
+              "status": "resolved",
+              "resolution": "Shortened with applicability limit; no TRIDENT-1 imaging clause."
+            },
+            {
+              "id": "ros1-je-08-inline-provenance-and-filler",
+              "severity": "minor",
+              "status": "resolved",
+              "resolution": "'2/9 (22%)'; redundant G2032R sentence removed."
+            },
+            {
+              "id": "ros1-je-09-specialist-minors-delta",
+              "severity": "minor",
+              "status": "resolved",
+              "resolution": "Checked, no issue."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

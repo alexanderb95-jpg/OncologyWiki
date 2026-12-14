@@ -1,0 +1,49 @@
+{
+  "review_date": "2026-10-21",
+  "scope": "Added landmark duration/DOR fields and explicit disease-state/scope headings; not full chapter recertification",
+  "sources": {},
+  "claims": [
+    {
+      "id": "duration-20261021-001",
+      "text": "DOR and a fixed anticancer intervention duration do not apply to this cross-setting reference module; use the linked disease-setting trial and regimen for those outcomes.[^1]",
+      "source_ids": [
+        "local-1"
+      ],
+      "chapter_section": "Landmark evidence",
+      "verification": "verified",
+      "location": "[1] Existing source location; unchanged statement retained",
+      "limitations": [
+        "Scoped verification: new duration/DOR wording only; unchanged row outcomes retain prior review."
+      ]
+    },
+    {
+      "id": "duration-20261021-002",
+      "text": "| ASCO 2025 genomic-testing guideline | Systematic review and expert-panel recommendations; not a randomized testing-strategy trial.[^1] | Both germline and somatic sequencing in metastatic prostate cancer; reassessment after an uninformative result may be appropriate.[^1] |",
+      "source_ids": [
+        "local-1",
+        "local-1"
+      ],
+      "chapter_section": "Landmark evidence",
+      "verification": "verified",
+      "location": "[1] Existing source location; unchanged statement retained",
+      "limitations": [
+        "Scoped verification: new duration/DOR wording only; unchanged row outcomes retain prior review."
+      ]
+    },
+    {
+      "id": "duration-20261021-003",
+      "text": "| FDA Balversa label | Regulatory indication and companion-diagnostic requirement.[^4] | Susceptible FGFR3 selection and prior-treatment boundary; the assay alone does not determine the entire sequence.[^4] |",
+      "source_ids": [
+        "local-4",
+        "local-4"
+      ],
+      "chapter_section": "Landmark evidence",
+      "verification": "verified",
+      "location": "[4] Existing source location; unchanged statement retained",
+      "limitations": [
+        "Scoped verification: new duration/DOR wording only; unchanged row outcomes retain prior review."
+      ]
+    }
+  ],
+  "access_notes": "PubMed XML retrieved as one batch; PMCID full-page attempted, then BioC/efetch; some JCO articles remained abstract-only. Registry v2 and current WELIREG PDF read. Unverified durations/median DOR remain explicitly unverified in tables."
+}

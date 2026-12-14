@@ -1,0 +1,952 @@
+{
+  "schema_version": 1,
+  "setting_id": "gu/bladder/neoadjuvant-mibc",
+  "sources": [
+    {
+      "id": "duration-20261021-9",
+      "citation_number": 9,
+      "title": "NCI PDQ: Bladder Cancer Treatment, health-professional version",
+      "url": "https://www.cancer.gov/types/bladder/hp/bladder-treatment-pdq",
+      "location": "Stage information, TNM tables and treatment-by-stage sections",
+      "access": "full text",
+      "pmid": null,
+      "doi": null,
+      "retrieved_at": "2026-10-21"
+    },
+    {
+      "id": "duration-20261021-10",
+      "citation_number": 10,
+      "title": "Perioperative Enfortumab Vedotin and Pembrolizumab in Bladder Cancer.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41707170/",
+      "location": "Abstract Methods: 9 EV and 17 pembrolizumab cycles; surgery after 3",
+      "access": "abstract-only",
+      "pmid": "41707170",
+      "doi": "10.1056/NEJMoa2511674",
+      "retrieved_at": "2026-10-21"
+    },
+    {
+      "id": "duration-20261021-11",
+      "citation_number": 11,
+      "title": "Enfortumab Vedotin and Pembrolizumab in Cisplatin-Eligible Bladder Cancer.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42485627/",
+      "location": "Abstract Methods: 4 preoperative cycles; 5 EV and 13 pembrolizumab postoperative cycles",
+      "access": "abstract-only",
+      "pmid": "42485627",
+      "doi": "10.1056/NEJMoa2601486",
+      "retrieved_at": "2026-10-21"
+    },
+    {
+      "id": "duration-20261021-12",
+      "citation_number": 12,
+      "title": "Perioperative Durvalumab with Neoadjuvant Chemotherapy in Operable Bladder Cancer.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/39282910/",
+      "location": "Abstract Methods: 4 q3-week neoadjuvant and 8 q4-week adjuvant cycles",
+      "access": "abstract-only",
+      "pmid": "39282910",
+      "doi": "10.1056/NEJMoa2408154",
+      "retrieved_at": "2026-10-21"
+    },
+    {
+      "id": "handbook-20261021-ev",
+      "citation_number": 13,
+      "title": "PADCEV US prescribing information, July2026",
+      "url": "https://astellas.us/docs/padcev_label.pdf",
+      "access": "full-text",
+      "retrieved_at": "2026-10-21",
+      "location": "§§1,2.1–2.2 Tables1–4,5.1–5.5,7.1,8.6,14; setting-specific schedules and toxicity actions",
+      "local_cache": "non-portable retrieval path omitted"
+    },
+    {
+      "id": "handbook-20261021-pembro",
+      "citation_number": 14,
+      "title": "KEYTRUDA US prescribing information, July2026",
+      "url": "https://www.merck.com/product/usa/pi_circulars/k/keytruda/keytruda_pi.pdf",
+      "access": "full-text",
+      "retrieved_at": "2026-10-21",
+      "location": "§§1.7,2.2–2.3,5.1,14.7; UC/NMIBC and perioperative MIBC dosing, immune-toxicity table; §2.3 Table3 pneumonitis recurrence and permanent discontinuation.",
+      "local_cache": "non-portable retrieval path omitted"
+    },
+    {
+      "id": "handbook-20261021-durva",
+      "citation_number": 15,
+      "title": "IMFINZI US prescribing information, May2026 bladder indications",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=8baba4ea-2855-42fa-9bd9-5a7548d4cec3&type=display",
+      "access": "full-text",
+      "retrieved_at": "2026-10-21",
+      "location": "§§1,2,5.1,14 POTOMAC/NIAGARA: regimen, selection, response assessments",
+      "local_cache": "non-portable retrieval path omitted"
+    },
+    {
+      "id": "handbook-20261021-gc",
+      "citation_number": 16,
+      "title": "eviQ4036 perioperative gemcitabine/cisplatin protocol",
+      "url": "https://www.eviq.org.au/medical-oncology/urogenital/bladder-and-urothelial/4036-bladder-urothelial-neoadjuvant-adjuvant-cispl",
+      "access": "full-text",
+      "retrieved_at": "2026-10-21",
+      "location": "Treatment schedule, clinical information, dose modifications and POUT evidence; operational protocol, not US regulatory source",
+      "local_cache": "non-portable retrieval path omitted"
+    },
+    {
+      "id": "handbook-20261021-ddmvac",
+      "citation_number": 17,
+      "title": "eviQ1616 neoadjuvant ddMVAC protocol",
+      "url": "https://www.eviq.org.au/medical-oncology/urogenital/bladder-and-urothelial/1616-bladder-urothelial-neoad-ddmvac-dd-methotrex",
+      "access": "full-text",
+      "retrieved_at": "2026-10-21",
+      "location": "Treatment schedule, growth-factor support, clinical information and dose modifications; operational protocol, not US regulatory source",
+      "local_cache": "non-portable retrieval path omitted"
+    },
+    {
+      "id": "handbook-20261021-mibc",
+      "citation_number": 18,
+      "title": "EAU 2026 MIBC full guideline",
+      "url": "https://d56bochluxqnz.cloudfront.net/documents/full-guideline/EAU-Guidelines-on-Muscle-invasive-and-Metastatic-Bladder-Cancer-2026_2026-03-30-080305_dfon.pdf",
+      "access": "full-text",
+      "retrieved_at": "2026-10-21",
+      "location": "§§4.2,4.9,5.1–5.6,6.2,6.5,6.8,9; printed pp11–20,22–29,42–44,49–57; staging: §§4.3–4.4/Table4.1, printed pp11–12",
+      "local_cache": "non-portable retrieval path omitted"
+    },
+    {
+      "id": "handbook-20261021-signatera",
+      "citation_number": 19,
+      "title": "Signatera CDx FDA technical document, P260004",
+      "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf26/P260004D.pdf",
+      "access": "full-text",
+      "retrieved_at": "2026-10-21",
+      "location": "§§1–5.2, pp1–4: intended use, contraindication, limitations, specimens, serial schedule and result interpretation",
+      "local_cache": "non-portable retrieval path omitted"
+    },
+    {
+      "id": "handbook-20261021-atezo",
+      "citation_number": 20,
+      "title": "TECENTRIQ US prescribing information, current2026 label",
+      "url": "https://www.gene.com/download/pdf/tecentriq_prescribing.pdf",
+      "access": "full-text",
+      "retrieved_at": "2026-10-21",
+      "location": "§§1.6,2.1–2.3,5.1,14.6 IMvigor011; serial MRD selection and one-year adjuvant course",
+      "local_cache": "non-portable retrieval path omitted"
+    },
+    {
+      "id": "handbook-20261021-nivo",
+      "citation_number": 21,
+      "title": "OPDIVO US prescribing information, current retrieved label",
+      "url": "https://packageinserts.bms.com/pi/pi_opdivo.pdf",
+      "access": "full-text",
+      "retrieved_at": "2026-10-21",
+      "location": "§§1.10,2.1–2.3,5.1,14 urothelial studies; adjuvant and cisplatin/gemcitabine schedules",
+      "local_cache": "non-portable retrieval path omitted"
+    },
+    {
+      "title": "Powles et al. (2026). Durvalumab, Tremelimumab, and Enfortumab Vedotin in Muscle-Invasive Bladder Cancer. New England Journal of Medicine.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42929692/",
+      "access": "abstract-only",
+      "location": "Abstract Methods and Results, retrieved through NCBI E-utilities efetch. ESMO LBA2 page 1 Methods for control postoperative options.",
+      "id": "volga-2026-primary",
+      "citation_number": 22,
+      "retrieved_at": "2026-10-27",
+      "read_at": "2026-10-27",
+      "limitations": [
+        "NEJM full text/PDF access blocked (403); no PMCID in the retrieved PubMed record. Primary journal abstract and complete ESMO LBA2 abstract read.",
+        "Control observation or locally approved adjuvant treatment verified in LBA2; journal abstract abbreviates control to cystectomy alone.",
+        "No new FDA status verification performed for this evidence addition. Existing prescribing/approval sections unchanged."
+      ],
+      "pmid": "42929692",
+      "doi": "10.1056/NEJMoa2608323"
+    },
+    {
+      "id": "volga-esmo2026-lba2",
+      "citation_number": 23,
+      "title": "Powles et al. VOLGA, ESMO 2026 LBA2",
+      "url": "https://s3.eu-central-1.amazonaws.com/m-anage.com.storage.esmo/static/esmo2026_abstracts/LBA2.html.pdf",
+      "access": "conference-abstract",
+      "retrieved_at": "2026-10-27",
+      "location": "PDF page 1 Methods, Results and Conclusions",
+      "limitations": [
+        "Rounded congress outcomes differ in precision from the published primary abstract."
+      ]
+    },
+    {
+      "id": "keynote-866-esmo2026",
+      "citation_number": 24,
+      "title": "KEYNOTE-866 ESMO 2026 4735O",
+      "url": "https://s3.eu-central-1.amazonaws.com/m-anage.com.storage.esmo/static/esmo2026_abstracts/4735O.html.pdf",
+      "access": "conference-abstract",
+      "retrieved_at": "2026-10-27",
+      "location": "PDF page 1, Methods, Results and Conclusions",
+      "local_cache": "non-portable retrieval path omitted"
+    },
+    {
+      "id": "keynote-866-journal",
+      "citation_number": 25,
+      "title": "KEYNOTE-866 primary publication",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42918422/",
+      "access": "abstract-only",
+      "retrieved_at": "2026-10-27",
+      "location": "NCBI PubMed XML Abstract Methods and Results/Findings",
+      "limitations": [
+        "Publisher full text HTTP 403. No PMCID in retrieved PubMed XML."
+      ]
+    },
+    {
+      "id": "energize-esmo2026",
+      "citation_number": 26,
+      "title": "ENERGIZE / CA017-078 ESMO 2026 4736O",
+      "url": "https://s3.eu-central-1.amazonaws.com/m-anage.com.storage.esmo/static/esmo2026_abstracts/4736O.html.pdf",
+      "access": "conference-abstract",
+      "retrieved_at": "2026-10-27",
+      "location": "PDF page 1, Methods, Results and Conclusions",
+      "local_cache": "non-portable retrieval path omitted"
+    }
+  ],
+  "claims": [
+    {
+      "id": "duration-20261021-0",
+      "text": "MIBC begins at invasion of muscularis propria (T2). This chapter concerns resectable, nonmetastatic disease before cystectomy; trial-specific stage, nodal and cisplatin criteria below are narrower eligibility rules.[^9]",
+      "citation_numbers": [
+        9
+      ],
+      "source_ids": [
+        "duration-20261021-9"
+      ],
+      "location": "Disease-state definition",
+      "verified_at": "2026-10-21",
+      "scope": "New definition/duration wording only; unchanged quantitative claims retain original provenance"
+    },
+    {
+      "id": "duration-20261021-1",
+      "text": "| [EV-303 / KEYNOTE-905](https://pubmed.ncbi.nlm.nih.gov/41707170/), N=344 | Cisplatin-ineligible or declining MIBC planned for RC+PLND[^1] | EV + pembrolizumab q3wk ×3 → RC+PLND → EV ×6 plus pembrolizumab ×14; total EV 9 cycles, pembrolizumab 17 cycles (~1 year of dosing, excluding surgical interval).[^10] | RC+PLND alone[^1] | Event-free survival[^1] | Two-year EFS 74.7% vs 39.4%; two-year OS 79.7% vs 63.1%; EFS HR 0.40; OS HR 0.50[^1]. DOR not applicable to this perioperative EFS/pCR comparison.[^10] | Specific cisplatin-ineligible/declining population; perioperative, not adjuvant-only, strategy[^1]. |",
+      "citation_numbers": [
+        1,
+        10
+      ],
+      "source_ids": [
+        "duration-20261021-10"
+      ],
+      "location": "Landmark evidence: intervention/comparator and outcomes cells",
+      "verified_at": "2026-10-21",
+      "scope": "New definition/duration wording only; unchanged quantitative claims retain original provenance"
+    },
+    {
+      "id": "duration-20261021-2",
+      "text": "| [EV-304 / KEYNOTE-B15](https://pubmed.ncbi.nlm.nih.gov/42485627/), N=808 | Cisplatin-eligible MIBC[^2] | EV + pembrolizumab q3wk ×4 → RC+PLND → EV ×5 plus pembrolizumab ×13; total EV 9 cycles, pembrolizumab 17 cycles (~1 year of dosing, excluding surgical interval).[^11] | GC q3wk ×4 (12-week planned chemotherapy course) → RC+PLND; no protocol adjuvant systemic component.[^11] | Event-free survival[^2] | Two-year EFS 79.4% vs 66.2%; two-year OS 86.9% vs 81.3%; EFS HR 0.53; OS HR 0.65[^2]. DOR not applicable to this perioperative EFS/pCR comparison.[^11] | Perioperative EV/pembrolizumab improved EFS/OS versus neoadjuvant GC followed by surgery. Comparator is not surgery alone.[^2] |",
+      "citation_numbers": [
+        2,
+        11
+      ],
+      "source_ids": [
+        "duration-20261021-11"
+      ],
+      "location": "Landmark evidence: intervention/comparator and outcomes cells",
+      "verified_at": "2026-10-21",
+      "scope": "New definition/duration wording only; unchanged quantitative claims retain original provenance"
+    },
+    {
+      "id": "duration-20261021-3",
+      "text": "| [NIAGARA](https://pubmed.ncbi.nlm.nih.gov/39282910/), N=1,063 | Cisplatin-eligible MIBC[^3] | Durvalumab + GC q3wk ×4 → RC → durvalumab q4wk ×8; total 12 durvalumab doses, 12 weeks neoadjuvant plus 32 weeks adjuvant dosing, separated by surgery.[^12] | GC q3wk ×4 (12 weeks) → RC; no adjuvant systemic therapy.[^12] | Event-free survival[^3] | 24-month EFS 67.8% vs 59.8%; 24-month OS 82.2% vs 75.2%; EFS HR 0.68; OS HR 0.75[^3]. DOR not applicable; EFS/OS measure durability of the curative-intent strategy.[^12] | Perioperative anti-PD-L1 strategy; does not isolate the contribution of neoadjuvant versus adjuvant durvalumab[^3]. |",
+      "citation_numbers": [
+        3,
+        12
+      ],
+      "source_ids": [
+        "duration-20261021-12"
+      ],
+      "location": "Landmark evidence: intervention/comparator and outcomes cells",
+      "verified_at": "2026-10-21",
+      "scope": "New definition/duration wording only; unchanged quantitative claims retain original provenance"
+    },
+    {
+      "id": "handbook-20261021-staging-0",
+      "text": "Use the 2025 UICC TNM, 9th edition, as presented in EAU 2026; distinguish clinical cTNM from postoperative pTNM and post-neoadjuvant ypTNM.[^18]",
+      "source_ids": [
+        "handbook-20261021-mibc"
+      ],
+      "location": "staging: §§4.2,4.9,5.1–5.6,6.2,6.5,6.8,9; printed pp11–20,22–29,42–44,49–57",
+      "verification": "verified-source-text",
+      "limitations": [
+        "Independent disease-specialist/editorial review pending; not an approval attestation."
+      ]
+    },
+    {
+      "id": "handbook-20261021-staging-2",
+      "text": "Anatomic group | Definition / decision boundary[^18]",
+      "source_ids": [
+        "handbook-20261021-mibc"
+      ],
+      "location": "staging: §§4.2,4.9,5.1–5.6,6.2,6.5,6.8,9; printed pp11–20,22–29,42–44,49–57",
+      "verification": "verified-source-text",
+      "limitations": [
+        "Independent disease-specialist/editorial review pending; not an approval attestation."
+      ]
+    },
+    {
+      "id": "handbook-20261021-staging-4",
+      "text": "T2 | Muscularis-propria invasion; T2a inner half, T2b outer half.[^18]",
+      "source_ids": [
+        "handbook-20261021-mibc"
+      ],
+      "location": "staging: §§4.2,4.9,5.1–5.6,6.2,6.5,6.8,9; printed pp11–20,22–29,42–44,49–57",
+      "verification": "verified-source-text",
+      "limitations": [
+        "Independent disease-specialist/editorial review pending; not an approval attestation."
+      ]
+    },
+    {
+      "id": "handbook-20261021-staging-5",
+      "text": "T3 | Perivesical tissue invasion; T3a microscopic, T3b macroscopic.[^18]",
+      "source_ids": [
+        "handbook-20261021-mibc"
+      ],
+      "location": "staging: §§4.2,4.9,5.1–5.6,6.2,6.5,6.8,9; printed pp11–20,22–29,42–44,49–57",
+      "verification": "verified-source-text",
+      "limitations": [
+        "Independent disease-specialist/editorial review pending; not an approval attestation."
+      ]
+    },
+    {
+      "id": "handbook-20261021-staging-6",
+      "text": "T4 | T4a adjacent prostate stroma/seminal vesicles/uterus/vagina; T4b pelvic or abdominal wall.[^18]",
+      "source_ids": [
+        "handbook-20261021-mibc"
+      ],
+      "location": "staging: §§4.2,4.9,5.1–5.6,6.2,6.5,6.8,9; printed pp11–20,22–29,42–44,49–57",
+      "verification": "verified-source-text",
+      "limitations": [
+        "Independent disease-specialist/editorial review pending; not an approval attestation."
+      ]
+    },
+    {
+      "id": "handbook-20261021-staging-7",
+      "text": "Regional nodes / metastases | N1 single true-pelvic node; N2 multiple true-pelvic nodes; N3 common iliac nodes. M1a nonregional nodes; M1b other distant sites.[^18]",
+      "source_ids": [
+        "handbook-20261021-mibc"
+      ],
+      "location": "staging: §§4.2,4.9,5.1–5.6,6.2,6.5,6.8,9; printed pp11–20,22–29,42–44,49–57",
+      "verification": "verified-source-text",
+      "limitations": [
+        "Independent disease-specialist/editorial review pending; not an approval attestation."
+      ]
+    },
+    {
+      "id": "handbook-20261021-staging-9",
+      "text": "Resectability, renal function and ECOG status determine treatment eligibility; they are not TNM categories.[^18]",
+      "source_ids": [
+        "handbook-20261021-mibc"
+      ],
+      "location": "staging: §§4.2,4.9,5.1–5.6,6.2,6.5,6.8,9; printed pp11–20,22–29,42–44,49–57",
+      "verification": "verified-source-text",
+      "limitations": [
+        "Independent disease-specialist/editorial review pending; not an approval attestation."
+      ]
+    },
+    {
+      "id": "handbook-20261021-workup-2",
+      "text": "Pathology / local assessment | Review TURBT with detrusor muscle, grade, CIS, lymphovascular invasion and subtype; expert GU review for variant histology. | Establish muscle invasion and whether conventional-UC evidence applies.[^18]",
+      "source_ids": [
+        "handbook-20261021-mibc"
+      ],
+      "location": "workup: §§4.2,4.9,5.1–5.6,6.2,6.5,6.8,9; printed pp11–20,22–29,42–44,49–57",
+      "verification": "verified-source-text",
+      "limitations": [
+        "Independent disease-specialist/editorial review pending; not an approval attestation."
+      ]
+    },
+    {
+      "id": "handbook-20261021-workup-3",
+      "text": "Anatomic staging | CT chest/abdomen/pelvis including urographic evaluation; MRI when needed for local extent or contrast limitations. | Separate local/regional M0 disease from distant spread; document sites before therapy.[^18]",
+      "source_ids": [
+        "handbook-20261021-mibc"
+      ],
+      "location": "workup: §§4.2,4.9,5.1–5.6,6.2,6.5,6.8,9; printed pp11–20,22–29,42–44,49–57",
+      "verification": "verified-source-text",
+      "limitations": [
+        "Independent disease-specialist/editorial review pending; not an approval attestation."
+      ]
+    },
+    {
+      "id": "handbook-20261021-workup-4",
+      "text": "Conditional imaging | Bone imaging for suspicious symptoms/findings; brain imaging for neurologic symptoms. | Routine bone/brain screening is not required for otherwise asymptomatic conventional MIBC; small-cell disease has a separate staging approach.[^18]",
+      "source_ids": [
+        "handbook-20261021-mibc"
+      ],
+      "location": "workup: §§4.2,4.9,5.1–5.6,6.2,6.5,6.8,9; printed pp11–20,22–29,42–44,49–57",
+      "verification": "verified-source-text",
+      "limitations": [
+        "Independent disease-specialist/editorial review pending; not an approval attestation."
+      ]
+    },
+    {
+      "id": "handbook-20261021-workup-5",
+      "text": "Treatment fitness | ECOG, frailty/comorbidity, renal function, hearing, neuropathy, cardiac status; CBC, chemistry/electrolytes and hepatic tests before systemic therapy. | Select cisplatin, ADC/ICI or local therapy; address obstruction and reassess renal function when relevant.[^18][^16]",
+      "source_ids": [
+        "handbook-20261021-gc",
+        "handbook-20261021-mibc"
+      ],
+      "location": "workup: Treatment schedule, clinical information, dose modifications and POUT evidence; operational protocol, not US regulatory source; §§4.2,4.9,5.1–5.6,6.2,6.5,6.8,9; printed pp11–20,22–29,42–44,49–57",
+      "verification": "verified-source-text",
+      "limitations": [
+        "Independent disease-specialist/editorial review pending; not an approval attestation."
+      ]
+    },
+    {
+      "id": "handbook-20261021-commercial-tests-2",
+      "text": "Signatera CDx, tumor-informed plasma MRD | FFPE tumor plus matched blood to construct the assay; serial plasma beginning ≥6 weeks after cystectomy, every 6 weeks for 9 months and final test at 1 year. | FDA-authorized selector for adjuvant atezolizumab after cystectomy when ctDNA MRD-positive; a positive result prompts imaging confirmation of no radiographic recurrence.[^19][^20] | Negative does not exclude MRD; continue serial testing. Not a germline assay, standalone diagnosis, or validated reason to omit cystectomy/chemoradiation. Contraindicated after allogeneic marrow transplant.[^19]",
+      "source_ids": [
+        "handbook-20261021-signatera",
+        "handbook-20261021-atezo"
+      ],
+      "location": "commercial-tests: §§1–5.2, pp1–4: intended use, contraindication, limitations, specimens, serial schedule and result interpretation; §§1.6,2.1–2.3,5.1,14.6 IMvigor011; serial MRD selection and one-year adjuvant course",
+      "verification": "verified-source-text",
+      "limitations": [
+        "Independent disease-specialist/editorial review pending; not an approval attestation."
+      ]
+    },
+    {
+      "id": "handbook-20261021-commercial-tests-3",
+      "text": "Commercial molecular subtyping / DDR panels | Tumor tissue; generally research or trial enrollment in localized disease. | Basal/luminal subtype and DNA-repair alterations have response associations; routine omission of definitive local therapy or selection of one perioperative regimen is not established.[^18] | Association with response is not proof of benefit from assay-directed treatment; do not substitute a branded classifier for stage/fitness-based planning.[^18]",
+      "source_ids": [
+        "handbook-20261021-mibc"
+      ],
+      "location": "commercial-tests: §§4.2,4.9,5.1–5.6,6.2,6.5,6.8,9; printed pp11–20,22–29,42–44,49–57",
+      "verification": "verified-source-text",
+      "limitations": [
+        "Independent disease-specialist/editorial review pending; not an approval attestation."
+      ]
+    },
+    {
+      "id": "handbook-20261021-commercial-tests-4",
+      "text": "PD-L1 IHC | Use only when the exact drug/jurisdiction requires it. | US nivolumab adjuvant and EV/pembrolizumab perioperative indications do not require PD-L1 positivity.[^21][^13] | European PD-L1 restrictions differ; no universal predictive cutoff across assays/settings.[^18]",
+      "source_ids": [
+        "handbook-20261021-ev",
+        "handbook-20261021-mibc",
+        "handbook-20261021-nivo"
+      ],
+      "location": "commercial-tests: §§1,2.1–2.2 Tables1–4,5.1–5.5,7.1,8.6,14; setting-specific schedules and toxicity actions; §§4.2,4.9,5.1–5.6,6.2,6.5,6.8,9; printed pp11–20,22–29,42–44,49–57; §§1.10,2.1–2.3,5.1,14 urothelial studies; adjuvant and cisplatin/gemcitabine schedules",
+      "verification": "verified-source-text",
+      "limitations": [
+        "Independent disease-specialist/editorial review pending; not an approval attestation."
+      ]
+    },
+    {
+      "id": "handbook-20261021-regimens-2",
+      "text": "EV + pembrolizumab | US FDA: adult MIBC, neoadjuvant then adjuvant after cystectomy; distinguish cisplatin fitness | EV 1.25 mg/kg IV over 30 min (max 125 mg), days 1, 8 q21d; pembrolizumab 200 mg IV q3wk; Cisplatin-fit:4 neoadjuvant cycles→cystectomy→5 adjuvant EV cycles and 13 adjuvant pembrolizumab doses. Cisplatin-unfit:3 neoadjuvant cycles→cystectomy→6 adjuvant EV cycles and 14 adjuvant pembrolizumab doses; stop earlier for progression/recurrence or unacceptable toxicity | EV before pembrolizumab; pembrolizumab 400 mg q6wk is permitted in label-defined phases; cisplatin-unfit neoadjuvant phase uses200 mg q3wk. No PD-L1/Nectin-4 selector[^13][^14]",
+      "source_ids": [
+        "handbook-20261021-ev",
+        "handbook-20261021-pembro"
+      ],
+      "location": "regimens: §§1,2.1–2.2 Tables1–4,5.1–5.5,7.1,8.6,14; setting-specific schedules and toxicity actions; §§1.7,2.2–2.3,5.1,14.7; UC/NMIBC and perioperative MIBC dosing, immune-toxicity table",
+      "verification": "verified-source-text",
+      "limitations": [
+        "Independent disease-specialist/editorial review pending; not an approval attestation."
+      ]
+    },
+    {
+      "id": "handbook-20261021-regimens-3",
+      "text": "Durvalumab + gemcitabine/cisplatin → durvalumab | US FDA: neoadjuvant MIBC then adjuvant after radical cystectomy; no PD-L1 requirement | Durvalumab 1500 mg IV (≥30 kg) + GC q21d×4; gemcitabine 1000 mg/m² IV days 1, 8, cisplatin 70 mg/m² day 1; Cystectomy then durvalumab1500 mg IV q4wk up to 8 cycles; earlier stop for progression/recurrence/toxicity | NIAGARA allowed CrCl40–<60 with cisplatin 35 mg/m² days 1, 8. Patients<30 kg: durvalumab20 mg/kg. Give durvalumab before chemotherapy; pure non-UC/small-cell and primary UTUC excluded[^15][^16]",
+      "source_ids": [
+        "handbook-20261021-durva",
+        "handbook-20261021-gc"
+      ],
+      "location": "regimens: §§1,2,5.1,14 POTOMAC/NIAGARA: regimen, selection, response assessments; Treatment schedule, clinical information, dose modifications and POUT evidence; operational protocol, not US regulatory source",
+      "verification": "verified-source-text",
+      "limitations": [
+        "Independent disease-specialist/editorial review pending; not an approval attestation."
+      ]
+    },
+    {
+      "id": "handbook-20261021-regimens-9",
+      "text": "Gemcitabine–cisplatin | Guideline-supported perioperative regimen, not a distinct combination FDA indication | Gemcitabine 1000 mg/m² IV days 1, 8 + cisplatin 70 mg/m² IV day 1 q21d; Four 21-day cycles before/after surgery as specified by the selected protocol | Cisplatin hydration/antiemetics; assess GFR, hearing, neuropathy and cardiac fitness; use protocol-specific renal modifications[^16]",
+      "source_ids": [
+        "handbook-20261021-gc"
+      ],
+      "location": "regimens: Treatment schedule, clinical information, dose modifications and POUT evidence; operational protocol, not US regulatory source",
+      "verification": "verified-source-text",
+      "limitations": [
+        "Independent disease-specialist/editorial review pending; not an approval attestation."
+      ]
+    },
+    {
+      "id": "handbook-20261021-regimens-10",
+      "text": "ddMVAC | Cisplatin-fit, curative-intent neoadjuvant UC protocol | Methotrexate 30 mg/m² IV day 1; vinblastine 3 mg/m², doxorubicin 30 mg/m² and cisplatin 70 mg/m² IV day 2; pegfilgrastim 6 mg SC day 3; q14d; Use the selected finite protocol; VESPER tested6 neoadjuvant cycles, while other protocols use3–4 | Mandatory growth-factor support; baseline cardiac/renal/hearing/neuropathy assessment; antiemetics/hydration; do not substitute carboplatin for cisplatin as equivalent NAC[^17][^18]",
+      "source_ids": [
+        "handbook-20261021-ddmvac",
+        "handbook-20261021-mibc"
+      ],
+      "location": "regimens: Treatment schedule, growth-factor support, clinical information and dose modifications; operational protocol, not US regulatory source; §§4.2,4.9,5.1–5.6,6.2,6.5,6.8,9; printed pp11–20,22–29,42–44,49–57",
+      "verification": "verified-source-text",
+      "limitations": [
+        "Independent disease-specialist/editorial review pending; not an approval attestation."
+      ]
+    },
+    {
+      "id": "handbook-20261021-monitoring-2",
+      "text": "EV: skin, neuropathy and glucose | Check skin and sensory/motor symptoms before dosing; closely monitor glucose in diabetes/risk states. Review concurrent dual P-gp/strong CYP3A4 inhibitors. Avoid moderate/severe hepatic impairment. | Hold EV if glucose >250 mg/dL until ≤250. Grade 2 neuropathy: hold to ≤1; resume same dose first occurrence, reduce on recurrence. Grade ≥3: permanently stop. Suspected SJS/TEN: immediately hold and obtain specialist assessment; confirmed SJS/TEN, grade 4 or recurrent grade 3 skin toxicity: permanently stop. Dose levels 1.25→1→0.75→0.5 mg/kg (caps 125→100→75→50 mg). Counsel that neuropathy may persist.[^13]",
+      "source_ids": [
+        "handbook-20261021-ev"
+      ],
+      "location": "monitoring: §§1,2.1–2.2 Tables1–4,5.1–5.5,7.1,8.6,14; setting-specific schedules and toxicity actions",
+      "verification": "verified-source-text",
+      "limitations": [
+        "Independent disease-specialist/editorial review pending; not an approval attestation."
+      ]
+    },
+    {
+      "id": "handbook-20261021-monitoring-3",
+      "text": "EV: pulmonary/ocular symptoms | Ask about cough/dyspnea and visual change; consider lubricating drops for dry eye. | Hold grade 2 pneumonitis to ≤1; permanently stop grade ≥3. New respiratory symptoms require urgent assessment because EV and pembrolizumab can both cause pneumonitis; component attribution must be assessed.[^13]",
+      "source_ids": [
+        "handbook-20261021-ev"
+      ],
+      "location": "monitoring: §§1,2.1–2.2 Tables1–4,5.1–5.5,7.1,8.6,14; setting-specific schedules and toxicity actions",
+      "verification": "verified-source-text",
+      "limitations": [
+        "Independent disease-specialist/editorial review pending; not an approval attestation."
+      ]
+    },
+    {
+      "id": "handbook-20261021-monitoring-4",
+      "text": "PD-1/PD-L1 component | Liver enzymes, creatinine and thyroid function at baseline and periodically; review bowel, respiratory, endocrine, skin and neurologic symptoms at each treatment encounter. | No dose reduction. Hold grade 2 pneumonitis; permanently stop grade 3–4 or recurrent grade 2 pneumonitis. Other organ events use the agent-specific table; endocrine replacement can be lasting. New dyspnea, persistent diarrhea, jaundice, severe weakness, chest pain or confusion requires urgent evaluation, including after treatment ends.[^14][^15]",
+      "source_ids": [
+        "handbook-20261021-pembro",
+        "handbook-20261021-durva"
+      ],
+      "location": "monitoring: §§1.7,2.2–2.3,5.1,14.7; UC/NMIBC and perioperative MIBC dosing, immune-toxicity table; §§1,2,5.1,14 POTOMAC/NIAGARA: regimen, selection, response assessments",
+      "verification": "verified-source-text",
+      "limitations": [
+        "Independent disease-specialist/editorial review pending; not an approval attestation."
+      ]
+    },
+    {
+      "id": "handbook-20261021-monitoring-5",
+      "text": "Gemcitabine–cisplatin | CBC, creatinine/eGFR, electrolytes including Mg/Ca/phosphate and hepatic tests at baseline and before each treatment; assess hearing and neuropathy. Give hydration and multi-agent antiemetics; review nephrotoxic/ototoxic co-medications. | Protocol example: delay for ANC 0.5–<1.0×10⁹/L or platelets 50–<75×10⁹/L; more severe cytopenia/febrile neutropenia prompts recovery, dose review and possible G-CSF. If day 8 cannot be delivered, omit rather than shift it. Renal decline, grade ≥2 neuropathy or hearing change requires cisplatin reassessment. Fever, oliguria, uncontrolled vomiting or bleeding needs urgent contact; discuss fertility before treatment. These are eviQ protocol rules, not universal FDA thresholds.[^16]",
+      "source_ids": [
+        "handbook-20261021-gc"
+      ],
+      "location": "monitoring: Treatment schedule, clinical information, dose modifications and POUT evidence; operational protocol, not US regulatory source",
+      "verification": "verified-source-text",
+      "limitations": [
+        "Independent disease-specialist/editorial review pending; not an approval attestation."
+      ]
+    },
+    {
+      "id": "handbook-20261021-monitoring-6",
+      "text": "ddMVAC | Baseline cardiac evaluation and cumulative anthracycline exposure; CBC, renal/electrolytes and liver tests before each cycle; neuropathy/hearing review. | Ensure G-CSF ≥24 h after chemotherapy. Renal impairment affects methotrexate/cisplatin; hepatic dysfunction affects vinblastine/doxorubicin. Hold significant cytopenia/mucositis; severe neuropathy requires omitting cisplatin/vinblastine per protocol. Fever, chest pain or mucositis preventing intake needs urgent contact.[^17]",
+      "source_ids": [
+        "handbook-20261021-ddmvac"
+      ],
+      "location": "monitoring: Treatment schedule, growth-factor support, clinical information and dose modifications; operational protocol, not US regulatory source",
+      "verification": "verified-source-text",
+      "limitations": [
+        "Independent disease-specialist/editorial review pending; not an approval attestation."
+      ]
+    },
+    {
+      "id": "reviewer-fix-3-0-0",
+      "text": "| PD-1/PD-L1 component | Liver enzymes, creatinine and thyroid function at baseline and periodically; review bowel, respiratory, endocrine, skin and neurologic symptoms at each treatment encounter. | No dose reduction. Hold grade 2 pneumonitis; permanently stop grade 3–4. Pembrolizumab also requires permanent discontinuation for recurrent grade 2 pneumonitis.[^14] For other agents, use their own recurrence/restart table. Other organ events use the agent-specific table; endocrine replacement can be lasting. New dyspnea, persistent diarrhea, jaundice, severe weakness, chest pain or confusion requires urgent evaluation, including after treatment ends.[^14][^15] |",
+      "source_ids": [
+        "handbook-20261021-pembro",
+        "handbook-20261021-pembro",
+        "handbook-20261021-durva"
+      ],
+      "location": "§§1.7,2.2–2.3,5.1,14.7; UC/NMIBC and perioperative MIBC dosing, immune-toxicity table; §2.3 Table3 pneumonitis recurrence and permanent discontinuation.; §§1.7,2.2–2.3,5.1,14.7; UC/NMIBC and perioperative MIBC dosing, immune-toxicity table; §2.3 Table3 pneumonitis recurrence and permanent discontinuation.; §§1,2,5.1,14 POTOMAC/NIAGARA: regimen, selection, response assessments",
+      "chapter_location": "evidence.md",
+      "verification": "reviewed-source-supported",
+      "limitations": [
+        "Independent review revision; source-specific access boundaries retained."
+      ]
+    },
+    {
+      "id": "volga-2026-primary-0",
+      "text": "| VOLGA (ESMO 2026), phase 3, N=695[^22][^23] | Cisplatin-ineligible/declining MIBC planned for cystectomy.[^22][^23] | Durvalumab + EV q3wk ×3 → cystectomy → durvalumab q4wk ×9. No adjuvant EV.[^22][^23] | Cystectomy → observation or locally approved adjuvant therapy.[^22][^23] | EFS.[^22][^23] | Doublet versus control (233 versus 229 patients), 24-month EFS 63.5% versus 45.1%, HR 0.51 (95% CI 0.38–0.67). OS 78.4% versus 69.4%, HR 0.58 (0.40–0.83). Grade ≥3 adverse events of any cause 71.1% versus 50.2%. DOR inapplicable.[^22][^23] | Published phase 3 evidence, not conference-only. No head-to-head comparison with perioperative EV/pembrolizumab. The tremelimumab arm was a separate comparison with control, not with the doublet. This entry does not establish a new FDA indication.[^22][^23] |",
+      "source_ids": [
+        "volga-2026-primary",
+        "volga-esmo2026-lba2"
+      ],
+      "citation_numbers": [
+        22,
+        23
+      ],
+      "location": "Abstract Methods and Results, retrieved through NCBI E-utilities efetch. ESMO LBA2 page 1 Methods for control postoperative options.",
+      "chapter_location": "evidence.md#volga-esmo-2026",
+      "verification": "source-verified",
+      "limitations": [
+        "NEJM full text/PDF access blocked (403); no PMCID in the retrieved PubMed record. Primary journal abstract and complete ESMO LBA2 abstract read.",
+        "Control observation or locally approved adjuvant treatment verified in LBA2; journal abstract abbreviates control to cystectomy alone.",
+        "No new FDA status verification performed for this evidence addition. Existing prescribing/approval sections unchanged."
+      ]
+    },
+    {
+      "id": "volga-2026-primary-1",
+      "text": "- Emerging evidence discussion, if relevant. VOLGA (ESMO 2026, published) used 3 preoperative durvalumab/EV cycles and 9 postoperative durvalumab cycles. Two-year survival was about 78 in 100 versus 69 with the cystectomy-based control. Grade ≥3 adverse events of any cause were 71% versus 50%. It did not compare with EV/pembrolizumab. [^22][^23]",
+      "source_ids": [
+        "volga-2026-primary",
+        "volga-esmo2026-lba2"
+      ],
+      "citation_numbers": [
+        22,
+        23
+      ],
+      "location": "Abstract Methods and Results, retrieved through NCBI E-utilities efetch. ESMO LBA2 page 1 Methods for control postoperative options.",
+      "chapter_location": "dotphrase.md",
+      "verification": "source-verified",
+      "limitations": [
+        "NEJM full text/PDF access blocked (403); no PMCID in the retrieved PubMed record. Primary journal abstract and complete ESMO LBA2 abstract read.",
+        "Control observation or locally approved adjuvant treatment verified in LBA2; journal abstract abbreviates control to cystectomy alone.",
+        "No new FDA status verification performed for this evidence addition. Existing prescribing/approval sections unchanged."
+      ]
+    },
+    {
+      "id": "keynote-866-esmo2026-0",
+      "text": "| KEYNOTE-866 (ESMO 2026), Phase III, N=907[^24][^25] | Cisplatin-eligible cT2–T4aN0M0 or cT1–T4aN1M0 MIBC, planned cystectomy.[^24][^25] | Pembrolizumab 200 mg q3wk + gemcitabine 1,000 mg/m² days 1/8 and cisplatin 70 mg/m² day 1 ×4 cycles → cystectomy → pembrolizumab q3wk ×13 cycles.[^24][^25] | Identical GC and surgery with perioperative placebo.[^24][^25] | Investigator-assessed EFS.[^24][^25] | At 60.9 months median follow-up, 60-month EFS 63.5% versus 61.9%, HR 0.88 (95% CI 0.71–1.10), one-sided P=0.1366. pCR 44.4% versus 35.8%. OS HR 1.00 (0.79–1.27). Grade ≥3 treatment-emergent AEs 80.2% versus 75.1%. DOR inapplicable.[^24][^25] | No significant EFS benefit. pCR and OS were not formally tested under the testing hierarchy. Do not extrapolate positive results with other perioperative regimens to this combination.[^24][^25] |",
+      "source_ids": [
+        "keynote-866-esmo2026",
+        "keynote-866-journal"
+      ],
+      "citation_numbers": [
+        24,
+        25
+      ],
+      "location": "PDF page 1 Methods, Results, Conclusions; journal Abstract Methods/Results",
+      "chapter_location": "evidence.md#KEYNOTE-866 ESMO 2026",
+      "verification": "source-verified",
+      "limitations": [
+        "Conference abstract supports only reported analysis. No new prescribing approval inferred. Unchanged legacy claims not recertified."
+      ]
+    },
+    {
+      "id": "keynote-866-esmo2026-1",
+      "text": "- ESMO 2026 discussion, if relevant. Perioperative pembrolizumab with GC/surgery was compared with placebo plus GC/surgery followed by placebo. Adding pembrolizumab did not improve EFS significantly. At five years, about 64 in 100 with pembrolizumab versus 62 with the placebo-based control were event-free. Severe treatment-emergent adverse events affected about 80 versus 75 in 100, respectively. This trial does not support substituting this schedule for other perioperative regimens. [^24][^25]",
+      "source_ids": [
+        "keynote-866-esmo2026",
+        "keynote-866-journal"
+      ],
+      "citation_numbers": [
+        24,
+        25
+      ],
+      "location": "PDF page 1 Methods, Results, Conclusions; journal Abstract Methods/Results",
+      "chapter_location": "dotphrase.md",
+      "verification": "source-verified",
+      "limitations": [
+        "Conference abstract supports only reported analysis. No new prescribing approval inferred. Unchanged legacy claims not recertified."
+      ]
+    },
+    {
+      "id": "energize-esmo2026-0",
+      "text": "| ENERGIZE / CA017-078 (ESMO 2026), Phase III, N=653[^26] | Previously untreated cT2–T4aN0M0 MIBC.[^26] | Nivolumab 360 mg + GC q3wk ×4 → surgery → nivolumab 480 mg q4wk ×9. GC component doses not specified in this abstract.[^26] | GC q3wk ×4 → surgery.[^26] | Co-primary EFS and pCR by blinded independent review.[^26] | Median follow-up 54.5 months. EFS HR 0.94 (95.74% CI 0.71–1.25), P=0.67. pCR 39.1% versus 29.6%, OR 1.54 (99.91% CI 0.88–2.69). Immature OS HR 0.88 (95% CI 0.64–1.21). Abstract-reported grade ≥3 TRAEs 45.9% versus 49.5%. DOR inapplicable.[^26] | Neither primary endpoint was significant. Numerical pCR improvement does not establish EFS benefit or equivalence. This perioperative trial is distinct from adjuvant nivolumab after surgery.[^26] |",
+      "source_ids": [
+        "energize-esmo2026"
+      ],
+      "citation_numbers": [
+        26
+      ],
+      "location": "PDF page 1 Methods, Results, Conclusions",
+      "chapter_location": "evidence.md#ENERGIZE / CA017-078 ESMO 2026",
+      "verification": "source-verified",
+      "limitations": [
+        "Conference abstract supports only reported analysis. No new prescribing approval inferred. Unchanged legacy claims not recertified.",
+        "Abstract grade ≥3 TRAEs 45.9% versus 49.5% differs from ESMO news summary 50.0% versus 49.5%. Retained explicitly abstract-reported values pending full report/slide reconciliation."
+      ]
+    },
+    {
+      "id": "energize-esmo2026-1",
+      "text": "- ESMO 2026 discussion, if relevant. The nivolumab/GC perioperative trial did not significantly improve event-free survival or pathological complete response versus GC/surgery. Its planned course was four preoperative cycles and nine postoperative nivolumab cycles. This finding is separate from evidence for adjuvant nivolumab in selected postoperative patients. [^26]",
+      "source_ids": [
+        "energize-esmo2026"
+      ],
+      "citation_numbers": [
+        26
+      ],
+      "location": "PDF page 1 Methods, Results, Conclusions",
+      "chapter_location": "dotphrase.md",
+      "verification": "source-verified",
+      "limitations": [
+        "Conference abstract supports only reported analysis. No new prescribing approval inferred. Unchanged legacy claims not recertified.",
+        "Abstract grade ≥3 TRAEs 45.9% versus 49.5% differs from ESMO news summary 50.0% versus 49.5%. Retained explicitly abstract-reported values pending full report/slide reconciliation."
+      ]
+    }
+  ],
+  "readouts": [
+    {
+      "id": "keynote-866-esmo2026",
+      "trial": "KEYNOTE-866",
+      "date": "2026-10-27",
+      "source_ids": [
+        "keynote-866-esmo2026",
+        "keynote-866-journal"
+      ],
+      "population": "Cisplatin-eligible cT2–T4aN0M0 or cT1–T4aN1M0 MIBC, planned cystectomy.",
+      "intervention_duration": "Pembrolizumab 200 mg q3wk + gemcitabine 1,000 mg/m² days 1/8 and cisplatin 70 mg/m² day 1 ×4 cycles → cystectomy → pembrolizumab q3wk ×13 cycles.",
+      "comparator": "Identical GC and surgery with perioperative placebo.",
+      "endpoint": "Investigator-assessed EFS.",
+      "results": "At 60.9 months median follow-up, 60-month EFS 63.5% versus 61.9%, HR 0.88 (95% CI 0.71–1.10), one-sided P=0.1366. pCR 44.4% versus 35.8%. OS HR 1.00 (0.79–1.27). Grade ≥3 treatment-emergent AEs 80.2% versus 75.1%. DOR inapplicable.",
+      "interpretation": "No significant EFS benefit. pCR and OS were not formally tested under the testing hierarchy. Do not extrapolate positive results with other perioperative regimens to this combination.",
+      "status": "conference update, independently reviewed before publication"
+    },
+    {
+      "id": "energize-esmo2026",
+      "trial": "ENERGIZE / CA017-078",
+      "date": "2026-10-27",
+      "source_ids": [
+        "energize-esmo2026"
+      ],
+      "population": "Previously untreated cT2–T4aN0M0 MIBC.",
+      "intervention_duration": "Nivolumab 360 mg + GC q3wk ×4 → surgery → nivolumab 480 mg q4wk ×9. GC component doses not specified in this abstract.",
+      "comparator": "GC q3wk ×4 → surgery.",
+      "endpoint": "Co-primary EFS and pCR by blinded independent review.",
+      "results": "Median follow-up 54.5 months. EFS HR 0.94 (95.74% CI 0.71–1.25), P=0.67. pCR 39.1% versus 29.6%, OR 1.54 (99.91% CI 0.88–2.69). Immature OS HR 0.88 (95% CI 0.64–1.21). Abstract-reported grade ≥3 TRAEs 45.9% versus 49.5%. DOR inapplicable.",
+      "interpretation": "Neither primary endpoint was significant. Numerical pCR improvement does not establish EFS benefit or equivalence. This perioperative trial is distinct from adjuvant nivolumab after surgery.",
+      "status": "conference update, independently reviewed before publication"
+    }
+  ],
+  "review_updates": [
+    {
+      "date": "2026-10-21",
+      "scope": "Disease-state definition and all landmark intervention duration/DOR fields",
+      "source_ids": [
+        "duration-20261021-9",
+        "duration-20261021-10",
+        "duration-20261021-11",
+        "duration-20261021-12"
+      ],
+      "limitations": [
+        "Planned course, observed exposure, and response duration are separate quantities. DOR omissions reflect the specified retrieved text only; they are not a claim that the study never reported DOR."
+      ]
+    },
+    {
+      "date": "2026-10-21",
+      "scope": "Review scope: 2026-10-21 diagnosis/staging/workup, commercial tests, practical prescribing and monitoring additions; unchanged legacy efficacy claims retain their prior audit scope.",
+      "author": "/root/urothelial_author",
+      "sources_read": [
+        "PADCEV US prescribing information, July2026",
+        "KEYTRUDA US prescribing information, July2026",
+        "IMFINZI US prescribing information, May2026 bladder indications",
+        "eviQ4036 perioperative gemcitabine/cisplatin protocol",
+        "eviQ1616 neoadjuvant ddMVAC protocol",
+        "EAU 2026 MIBC full guideline",
+        "Signatera CDx FDA technical document, P260004",
+        "TECENTRIQ US prescribing information, current2026 label",
+        "OPDIVO US prescribing information, current retrieved label"
+      ]
+    }
+  ],
+  "searched_at": "2026-10-21",
+  "review_scope": "; 2026-10-21 scoped update: disease-state definition and all landmark planned treatment/response durations; other claims retain prior review scope; 2026-10-21 handbook clinical-front-matter and operational prescribing expansion; independent review pending",
+  "queries": [
+    {
+      "query": "Named landmark-trial PubMed/PMC primary reports and updates; treatment duration / stopping criteria / duration of response; NCI bladder TNM or EAU UTUC staging",
+      "source": "Web search, PubMed E-utilities XML, PMC HTML/XML/BioC, official labels and ClinicalTrials.gov where cited",
+      "date": "2026-10-21",
+      "status": "Retrieved and read sources listed in duration-20261021 records; access limitations and exact source locations retained per source. Restricted full-text failures are not treated as evidence that an endpoint was never reported."
+    },
+    {
+      "date": "2026-10-27",
+      "query": "VOLGA ESMO 2026 PubMed primary abstract",
+      "scope": "Conference readout and publication status, not a complete guideline re-review"
+    }
+  ],
+  "regimens": [
+    {
+      "id": "handbook-20261021-ev-pembrolizumab",
+      "name": "EV + pembrolizumab",
+      "setting": "US FDA: adult MIBC, neoadjuvant then adjuvant after cystectomy; distinguish cisplatin fitness",
+      "dose": "EV 1.25 mg/kg IV over 30 min (max 125 mg), days 1, 8 q21d; pembrolizumab 200 mg IV q3wk",
+      "schedule": "EV 1.25 mg/kg IV over 30 min (max 125 mg), days 1, 8 q21d; pembrolizumab 200 mg IV q3wk",
+      "duration": "Cisplatin-fit:4 neoadjuvant cycles→cystectomy→5 adjuvant EV cycles and 13 adjuvant pembrolizumab doses. Cisplatin-unfit:3 neoadjuvant cycles→cystectomy→6 adjuvant EV cycles and 14 adjuvant pembrolizumab doses; stop earlier for progression/recurrence or unacceptable toxicity",
+      "administration": "EV before pembrolizumab; pembrolizumab 400 mg q6wk is permitted in label-defined phases; cisplatin-unfit neoadjuvant phase uses200 mg q3wk. No PD-L1/Nectin-4 selector",
+      "regulatory_status": "US FDA indication or separately labeled guideline use; see chapter",
+      "source_ids": [
+        "handbook-20261021-ev",
+        "handbook-20261021-pembro"
+      ],
+      "location": "§§1, 2.1–2.2 Tables1–4, 5.1–5.5, 7.1, 8.6, 14; setting-specific schedules and toxicity actions; §§1.7, 2.2–2.3, 5.1, 14.7; UC/NMIBC and perioperative MIBC dosing, immune-toxicity table",
+      "limitations": []
+    },
+    {
+      "id": "handbook-20261021-durvalumab-gemcitabine-cisplatin-durvalumab",
+      "name": "Durvalumab + gemcitabine/cisplatin → durvalumab",
+      "setting": "US FDA: neoadjuvant MIBC then adjuvant after radical cystectomy; no PD-L1 requirement",
+      "dose": "Durvalumab 1500 mg IV (≥30 kg) + GC q21d×4; gemcitabine 1000 mg/m² IV days 1, 8, cisplatin 70 mg/m² day 1",
+      "schedule": "Durvalumab 1500 mg IV (≥30 kg) + GC q21d×4; gemcitabine 1000 mg/m² IV days 1, 8, cisplatin 70 mg/m² day 1",
+      "duration": "Cystectomy then durvalumab1500 mg IV q4wk up to 8 cycles; earlier stop for progression/recurrence/toxicity",
+      "administration": "NIAGARA allowed CrCl40–<60 with cisplatin 35 mg/m² days 1, 8. Patients<30 kg: durvalumab20 mg/kg. Give durvalumab before chemotherapy; pure non-UC/small-cell and primary UTUC excluded",
+      "regulatory_status": "US FDA indication or separately labeled guideline use; see chapter",
+      "source_ids": [
+        "handbook-20261021-durva",
+        "handbook-20261021-gc"
+      ],
+      "location": "§§1, 2, 5.1, 14 POTOMAC/NIAGARA: regimen, selection, response assessments; Treatment schedule, clinical information, dose modifications and POUT evidence; operational protocol, not US regulatory source",
+      "limitations": []
+    },
+    {
+      "id": "handbook-20261021-gemcitabine-cisplatin",
+      "name": "Gemcitabine–cisplatin",
+      "setting": "Guideline-supported perioperative regimen, not a distinct combination FDA indication",
+      "dose": "Gemcitabine 1000 mg/m² IV days 1, 8 + cisplatin 70 mg/m² IV day 1 q21d",
+      "schedule": "Gemcitabine 1000 mg/m² IV days 1, 8 + cisplatin 70 mg/m² IV day 1 q21d",
+      "duration": "Four 21-day cycles before/after surgery as specified by the selected protocol",
+      "administration": "Cisplatin hydration/antiemetics; assess GFR, hearing, neuropathy and cardiac fitness; use protocol-specific renal modifications",
+      "regulatory_status": "US FDA indication or separately labeled guideline use; see chapter",
+      "source_ids": [
+        "handbook-20261021-gc"
+      ],
+      "location": "Treatment schedule, clinical information, dose modifications and POUT evidence; operational protocol, not US regulatory source",
+      "limitations": []
+    },
+    {
+      "id": "handbook-20261021-ddmvac",
+      "name": "ddMVAC",
+      "setting": "Cisplatin-fit, curative-intent neoadjuvant UC protocol",
+      "dose": "Methotrexate 30 mg/m² IV day 1; vinblastine 3 mg/m², doxorubicin 30 mg/m² and cisplatin 70 mg/m² IV day 2; pegfilgrastim 6 mg SC day 3; q14d",
+      "schedule": "Methotrexate 30 mg/m² IV day 1; vinblastine 3 mg/m², doxorubicin 30 mg/m² and cisplatin 70 mg/m² IV day 2; pegfilgrastim 6 mg SC day 3; q14d",
+      "duration": "Use the selected finite protocol; VESPER tested6 neoadjuvant cycles, while other protocols use3–4",
+      "administration": "Mandatory growth-factor support; baseline cardiac/renal/hearing/neuropathy assessment; antiemetics/hydration; do not substitute carboplatin for cisplatin as equivalent NAC",
+      "regulatory_status": "US FDA indication or separately labeled guideline use; see chapter",
+      "source_ids": [
+        "handbook-20261021-ddmvac",
+        "handbook-20261021-mibc"
+      ],
+      "location": "Treatment schedule, growth-factor support, clinical information and dose modifications; operational protocol, not US regulatory source; §§4.2, 4.9, 5.1–5.6, 6.2, 6.5, 6.8, 9; printed pp11–20, 22–29, 42–44, 49–57",
+      "limitations": []
+    }
+  ],
+  "access_limitations": [
+    "2026-10-21: EAU public chapter HTML returned application-error content; official full PDF guidelines were read instead. EA8141 main article read; supplementary DOCX endpoint returned HTML, so component-day dosing is explicitly an eviQ protocol example. Manufacturer IMFINZI PDF was inaccessible; full DailyMed label read. ANKTIVA DailyMed displayed older CIS indication; October 2026 FDA expansion notice retained separately."
+  ],
+  "revision_history": [
+    {
+      "date": "2026-10-21",
+      "reason": "Independent specialist review clarified agent-specific pneumonitis recurrence and, where applicable, erdafitinib ocular restart/discontinuation rules.",
+      "changes": [
+        {
+          "file": "evidence.md",
+          "previous_lines": [
+            "| PD-1/PD-L1 component | Liver enzymes, creatinine and thyroid function at baseline and periodically; review bowel, respiratory, endocrine, skin and neurologic symptoms at each treatment encounter. | No dose reduction. Hold grade 2 pneumonitis; permanently stop grade 3–4 or recurrent grade 2 pneumonitis. Other organ events use the agent-specific table; endocrine replacement can be lasting. New dyspnea, persistent diarrhea, jaundice, severe weakness, chest pain or confusion requires urgent evaluation, including after treatment ends.[^14][^15] |"
+          ],
+          "replacement_lines": [
+            "| PD-1/PD-L1 component | Liver enzymes, creatinine and thyroid function at baseline and periodically; review bowel, respiratory, endocrine, skin and neurologic symptoms at each treatment encounter. | No dose reduction. Hold grade 2 pneumonitis; permanently stop grade 3–4. For recurrence/restart use the specific agent’s label table. Other organ events use the agent-specific table; endocrine replacement can be lasting. New dyspnea, persistent diarrhea, jaundice, severe weakness, chest pain or confusion requires urgent evaluation, including after treatment ends.[^14][^15] |"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-10-21",
+      "reason": "Independent specialist review distinguished residual pathology from recurrent metastatic disease.",
+      "changes": [
+        {
+          "file": "dotphrase.md",
+          "previous_lines": [
+            "- Counseling: Reviewed surveillance and de-escalation: complete neoadjuvant then cystectomy then protocol adjuvant doses; post-cystectomy chest/abdomen/pelvis CT every 6 months through 36 months then annually through ~60 months (EAU framework); stop systemic therapy at planned perioperative completion; recurrence → adjuvant page if residual high-risk without prior ICI completion, or metastatic pathway."
+          ],
+          "replacement_lines": [
+            "- Counseling: Reviewed surveillance and de-escalation: complete neoadjuvant then cystectomy then protocol adjuvant doses; post-cystectomy chest/abdomen/pelvis CT every 6 months through 36 months then annually through ~60 months (EAU framework); stop systemic therapy at planned perioperative completion; residual high-risk pathology without radiographic recurrence → postoperative/adjuvant assessment; radiographic recurrence → recurrent/metastatic pathway."
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-10-21",
+      "reason": "Retained pembrolizumab’s recurrent-grade-2 pneumonitis rule with its own label citation.",
+      "changes": [
+        {
+          "file": "evidence.md",
+          "previous_lines": [
+            "| PD-1/PD-L1 component | Liver enzymes, creatinine and thyroid function at baseline and periodically; review bowel, respiratory, endocrine, skin and neurologic symptoms at each treatment encounter. | No dose reduction. Hold grade 2 pneumonitis; permanently stop grade 3–4. For recurrence/restart use the specific agent’s label table. Other organ events use the agent-specific table; endocrine replacement can be lasting. New dyspnea, persistent diarrhea, jaundice, severe weakness, chest pain or confusion requires urgent evaluation, including after treatment ends.[^14][^15] |"
+          ],
+          "replacement_lines": [
+            "| PD-1/PD-L1 component | Liver enzymes, creatinine and thyroid function at baseline and periodically; review bowel, respiratory, endocrine, skin and neurologic symptoms at each treatment encounter. | No dose reduction. Hold grade 2 pneumonitis; permanently stop grade 3–4. Pembrolizumab also requires permanent discontinuation for recurrent grade 2 pneumonitis.[^14] For other agents, use their own recurrence/restart table. Other organ events use the agent-specific table; endocrine replacement can be lasting. New dyspnea, persistent diarrhea, jaundice, severe weakness, chest pain or confusion requires urgent evaluation, including after treatment ends.[^14][^15] |"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-10-21",
+      "reason": "Named each treatment and comparator beside the perioperative safety percentages.",
+      "changes": [
+        {
+          "file": "evidence.md",
+          "previous_lines": [
+            "| Perioperative EV plus pembrolizumab, EV-303 | Grade ≥3 AEs 71.3% vs 45.9%[^1]. | Named-event percentages were not extracted from the retrieved primary source set[^1]. | Promptly report rash, neuropathy, vision changes, thirst/polyuria, or immune-toxicity symptoms; assess postoperative recovery before adjuvant dosing[^1][^4]. |",
+            "| Perioperative EV plus pembrolizumab, EV-304 | Grade ≥3 AEs 75.7% vs 67.2%[^2]. | Named-event percentages were not extracted from the retrieved primary source set[^2]. | Use the same EV and immune-toxicity counseling; monitor cumulative neuropathy and glycemic symptoms[^2][^4]. |",
+            "| Perioperative durvalumab plus GC, NIAGARA | Grade 3–4 treatment-related AEs 40.6% vs 40.9%[^3]. | Named-event percentages were not extracted from the retrieved primary source set[^3]. | Review cytopenic infection, renal function, neuropathy, and immune toxicity; severe symptoms require urgent assessment[^3]. |",
+            "| Perioperative durvalumab plus GC, NIAGARA | Grade 3–4 treatment-related AEs 40.6% vs 40.9%; a comparable named monitoring rate was not extracted from the retrieved primary source set[^3]. | Check CBC, renal function, electrolyte replacement needs, neuropathy/hearing symptoms, and immune-mediated bowel, lung, liver, and endocrine symptoms. Fever, infection symptoms, dyspnea, severe diarrhea, or reduced urine output needs urgent assessment[^3]. |"
+          ],
+          "replacement_lines": [
+            "| Perioperative EV plus pembrolizumab, EV-303 | Grade ≥3 AEs 71.3% with EV/pembrolizumab plus surgery vs 45.9% with RC+PLND alone[^1]. | Named-event percentages were not extracted from the retrieved primary source set[^1]. | Promptly report rash, neuropathy, vision changes, thirst/polyuria, or immune-toxicity symptoms; assess postoperative recovery before adjuvant dosing[^1][^4]. |",
+            "| Perioperative EV plus pembrolizumab, EV-304 | Grade ≥3 AEs 75.7% with perioperative EV/pembrolizumab vs 67.2% with neoadjuvant GC[^2]. | Named-event percentages were not extracted from the retrieved primary source set[^2]. | Use the same EV and immune-toxicity counseling; monitor cumulative neuropathy and glycemic symptoms[^2][^4]. |",
+            "| Perioperative durvalumab plus GC, NIAGARA | Grade 3–4 treatment-related AEs 40.6% with perioperative durvalumab plus neoadjuvant GC vs 40.9% with neoadjuvant GC alone[^3]. | Named-event percentages were not extracted from the retrieved primary source set[^3]. | Review cytopenic infection, renal function, neuropathy, and immune toxicity; severe symptoms require urgent assessment[^3]. |",
+            "| Perioperative durvalumab plus GC, NIAGARA | Grade 3–4 treatment-related AEs 40.6% with perioperative durvalumab plus neoadjuvant GC vs 40.9% with neoadjuvant GC alone; a comparable named monitoring rate was not extracted from the retrieved primary source set[^3]. | Check CBC, renal function, electrolyte replacement needs, neuropathy/hearing symptoms, and immune-mediated bowel, lung, liver, and endocrine symptoms. Fever, infection symptoms, dyspnea, severe diarrhea, or reduced urine output needs urgent assessment[^3]. |"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-10-26",
+      "scope": "Presentation update. Added concise outcome interpretation to existing landmark row, retaining existing citation and applicability limit.",
+      "presentation_mappings": [
+        {
+          "previous_text": "Comparator is neoadjuvant GC, not surgery alone[^2].",
+          "takeaway": "Perioperative EV/pembrolizumab improved EFS/OS versus neoadjuvant GC followed by surgery. Comparator is not surgery alone.[^2]",
+          "provenance": "Existing cited landmark row outcomes; source access and clinical review scope unchanged."
+        }
+      ]
+    }
+  ],
+  "historical_claims": [
+    {
+      "id": "reviewer-fix-1-0-0",
+      "text": "| PD-1/PD-L1 component | Liver enzymes, creatinine and thyroid function at baseline and periodically; review bowel, respiratory, endocrine, skin and neurologic symptoms at each treatment encounter. | No dose reduction. Hold grade 2 pneumonitis; permanently stop grade 3–4. For recurrence/restart use the specific agent’s label table. Other organ events use the agent-specific table; endocrine replacement can be lasting. New dyspnea, persistent diarrhea, jaundice, severe weakness, chest pain or confusion requires urgent evaluation, including after treatment ends.[^14][^15] |",
+      "source_ids": [
+        "handbook-20261021-pembro",
+        "handbook-20261021-durva"
+      ],
+      "location": "§§1.7,2.2–2.3,5.1,14.7; UC/NMIBC and perioperative MIBC dosing, immune-toxicity table; §§1,2,5.1,14 POTOMAC/NIAGARA: regimen, selection, response assessments",
+      "chapter_location": "evidence.md",
+      "verification": "reviewed-source-supported",
+      "limitations": [
+        "Independent review revision; source-specific access boundaries retained."
+      ],
+      "current_status": "superseded-by-independent-review",
+      "archived_at": "2026-10-21"
+    }
+  ],
+  "limitations": [],
+  "scoped_updates": [
+    {
+      "date": "2026-10-27",
+      "author_id": "/root/gu_conference_author",
+      "scope": "VOLGA ESMO 2026 evidence table and counseling only",
+      "sources": [
+        "volga-2026-primary",
+        "volga-esmo2026-lba2"
+      ],
+      "access_limitations": [
+        "NEJM full text/PDF access blocked (403); no PMCID in the retrieved PubMed record. Primary journal abstract and complete ESMO LBA2 abstract read.",
+        "Control observation or locally approved adjuvant treatment verified in LBA2; journal abstract abbreviates control to cystectomy alone.",
+        "No new FDA status verification performed for this evidence addition. Existing prescribing/approval sections unchanged."
+      ]
+    },
+    {
+      "date": "2026-10-27",
+      "author_id": "/root/esmo_bladder_expansion",
+      "scope": "KEYNOTE-866 congress evidence and counseling",
+      "sources": [
+        "keynote-866-esmo2026",
+        "keynote-866-journal"
+      ],
+      "access_limitations": [
+        "Conference abstract supports only reported analysis. No new prescribing approval inferred. Unchanged legacy claims not recertified."
+      ]
+    },
+    {
+      "date": "2026-10-27",
+      "author_id": "/root/esmo_bladder_expansion",
+      "scope": "ENERGIZE / CA017-078 congress evidence and counseling",
+      "sources": [
+        "energize-esmo2026"
+      ],
+      "access_limitations": [
+        "Conference abstract supports only reported analysis. No new prescribing approval inferred. Unchanged legacy claims not recertified.",
+        "Abstract grade ≥3 TRAEs 45.9% versus 49.5% differs from ESMO news summary 50.0% versus 49.5%. Retained explicitly abstract-reported values pending full report/slide reconciliation."
+      ]
+    }
+  ]
+}

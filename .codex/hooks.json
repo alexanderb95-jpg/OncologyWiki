@@ -1,0 +1,24 @@
+{
+  "hooks": {
+    "UserPromptSubmit": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "'/Users/Alex/Projects/GU-clinic/.codex/hooks/med_onc_before_prompt.sh'"
+          }
+        ]
+      }
+    ],
+    "Stop": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "'/Users/Alex/Projects/GU-clinic/.codex/hooks/med_onc_session_stop.sh'"
+          }
+        ]
+      }
+    ]
+  }
+}

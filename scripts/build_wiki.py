@@ -14,10 +14,12 @@ import html
 import json
 import re
 import shutil
+from build_evidence_database import build as build_database
 from collections import defaultdict
 from dataclasses import dataclass, field
 from datetime import date, datetime
 from pathlib import Path
+from handbook_structure import load_structure, chapter_context
 
 ROOT = Path(__file__).resolve().parent.parent
 PATHWAYS = ROOT / "pathways"
@@ -25,10 +27,11 @@ INBOX = ROOT / "inbox"
 SITE = ROOT / "site"
 ASSETS = SITE / "assets"
 
-WIKI_NAME = "MedOnc wiki"
+WIKI_NAME = "Alex’s Med-Onc Handbook"
 
 DOMAIN_LABEL = {
     "gu": "GU oncology",
+    "sarcoma": "Sarcoma",
     "cellular": "Gene / cellular therapy",
     "lung": "Lung",
     "heme": "Hematologic",
@@ -36,11 +39,14 @@ DOMAIN_LABEL = {
     "breast": "Breast",
 }
 
-DOMAIN_ORDER = ["gu", "cellular", "lung", "heme", "melanoma", "breast"]
+DOMAIN_ORDER = ["gu", "sarcoma", "cellular", "lung", "heme", "melanoma", "breast"]
 
 # Planned settings keyed by (domain, disease). Empty when all settings have pages.
 # Non-GU domains may keep placeholder labels until first evidence pages land.
 PLANNED: dict[tuple[str, str], list[str]] = {
+    ("sarcoma", "soft-tissue"): ["Clinical chapters planned"],
+    ("sarcoma", "gist"): ["Clinical chapters planned"],
+    ("sarcoma", "bone"): ["Clinical chapters planned"],
     ("gu", "prostate"): [],
     ("gu", "bladder"): [],
     ("gu", "variant-bladder"): [],
@@ -48,11 +54,14 @@ PLANNED: dict[tuple[str, str], list[str]] = {
     ("gu", "kidney"): [],
     ("gu", "testis"): [],
     ("cellular", "gene-cellular"): [],
-    ("lung", "nsclc"): ["Not started — add first setting page when ready"],
+    ("lung", "nsclc"): [],
     ("heme", "aml"): ["Not started — add first setting page when ready"],
 }
 
 DISEASE_LABEL = {
+    "penile": "Penile",
+    "urethra": "Primary urethral",
+    "supportive": "Supportive care & biomarkers",
     "prostate": "Prostate",
     "bladder": "Bladder / urothelial",
     "variant-bladder": "Variant bladder",
@@ -61,20 +70,26 @@ DISEASE_LABEL = {
     "testis": "Testis",
     "gene-cellular": "Gene and cellular therapy",
     "nsclc": "NSCLC",
+    "sclc": "SCLC",
+    "reference": "Lung testing and staging",
     "aml": "AML",
 }
 
 DISEASE_ORDER = {
+    "sarcoma": ["soft-tissue", "gist", "bone"],
     "gu": ["prostate", "bladder", "variant-bladder", "utuc", "kidney", "testis"],
     "cellular": ["gene-cellular"],
-    "lung": ["nsclc"],
+    "lung": ["reference", "nsclc", "sclc"],
     "heme": ["aml"],
 }
 
 SETTING_LABEL = {
-    ("gu", "prostate", "mHSPC"): "mHSPC",
-    ("gu", "prostate", "mCRPC"): "mCRPC",
-    ("gu", "prostate", "nmCRPC"): "nmCRPC",
+    ("gu", "prostate", "commercial-tests"): "Commercial tests — Decipher, Artera & NGS",
+    ("gu", "bladder", "nmibc"): "NMIBC — non-muscle-invasive bladder cancer",
+    ("gu", "bladder", "bladder-preservation"): "MIBC — bladder-preserving trimodality therapy",
+    ("gu", "prostate", "mHSPC"): "Hormone-sensitive metastatic disease (mHSPC)",
+    ("gu", "prostate", "mCRPC"): "Castration-resistant metastatic disease (mCRPC)",
+    ("gu", "prostate", "nmCRPC"): "Nonmetastatic castration-resistant disease (nmCRPC)",
     ("gu", "prostate", "localized-high-risk"): "Localized high-risk",
     ("gu", "prostate", "adjuvant-radiotherapy-post-prostatectomy"): "Adjuvant RT post-prostatectomy",
     ("gu", "prostate", "salvage-radiotherapy-post-prostatectomy"): "Early salvage RT post-prostatectomy",
@@ -92,6 +107,21 @@ SETTING_LABEL = {
 
 # Related: (domain, disease, setting) → list of (domain, disease, setting, label)
 RELATED = {
+    ("gu", "prostate", "commercial-tests"): [
+        ("gu", "prostate", "localized-low-intermediate-risk", "Localized low/intermediate risk"),
+        ("gu", "prostate", "localized-high-risk", "Localized high risk"),
+        ("gu", "prostate", "salvage-radiotherapy-post-prostatectomy", "Salvage RT and ADT"),
+        ("gu", "prostate", "mHSPC", "mHSPC"),
+        ("gu", "prostate", "mCRPC", "mCRPC"),
+    ],
+    ("gu", "bladder", "bladder-preservation"): [
+        ("gu", "bladder", "nmibc", "NMIBC — non-muscle-invasive disease"),
+        ("gu", "bladder", "neoadjuvant-mibc", "Neoadjuvant MIBC"),
+    ],
+    ("gu", "bladder", "nmibc"): [
+        ("gu", "bladder", "bladder-preservation", "MIBC — trimodality bladder preservation"),
+        ("gu", "bladder", "neoadjuvant-mibc", "Neoadjuvant MIBC"),
+    ],
     ("gu", "prostate", "mHSPC"): [
         ("gu", "prostate", "mCRPC", "mCRPC"),
         ("gu", "prostate", "nmCRPC", "nmCRPC"),
@@ -111,6 +141,7 @@ RELATED = {
         ("gu", "prostate", "mHSPC", "mHSPC"),
     ],
     ("gu", "bladder", "mUC"): [
+        ("gu", "bladder", "nmibc", "NMIBC"),
         ("gu", "bladder", "adjuvant-urothelial", "Adjuvant urothelial"),
         ("gu", "bladder", "neoadjuvant-mibc", "Neoadjuvant MIBC"),
     ],
@@ -244,6 +275,15 @@ def md_inline(text: str) -> str:
         r'<a href="\2" rel="noreferrer">\1</a>',
         text,
     )
+    # Canonical chapters live one directory deeper than their generated pages.
+    def chapter_link(match: re.Match[str]) -> str:
+        label, target, anchor = match.group(1), match.group(2), match.group(3) or ""
+        parts = target.split("/")
+        if parts[0] == "..":
+            parts.pop(0)
+        href = "/".join(parts).lower() + ".html" + anchor
+        return f'<a href="{href}">{label}</a>'
+    text = re.sub(r"\[([^\]]+)\]\(((?:\.\./)+[A-Za-z0-9_./-]+)/evidence\.md(#[A-Za-z0-9_-]+)?\)", chapter_link, text)
     for i, cite_html in enumerate(cites):
         text = text.replace(f"\x00CITE{i}\x00", cite_html)
     return text
@@ -441,7 +481,7 @@ def render_ordered_list(
                 children = render_level(items[index][0])
             id_attr = ""
             if sources and number is not None:
-                id_attr = f' id="ref-{number}"'
+                id_attr = f' id="ref-{number}" value="{number}"'
             parts.append(f"<li{id_attr}>{md_inline(text)}{children}</li>")
         parts.append("</ol>")
         return "".join(parts)
@@ -454,6 +494,13 @@ def md_block_to_html(block: str) -> str:
     lines = block.splitlines()
     out: list[str] = []
     current_h2 = ""
+    existing_ids = {slugify(line.lstrip('#').strip()) for line in lines if line.startswith('#')}
+    used_ids = set()
+    aliases = {'Diagnosis': ('who-this-applies-to', 'disease-state-definition'),
+               'Treatment selection': ('standard-options',),
+               'Treatment selection and sequencing': ('standard-options',),
+               'Counseling, toxicity, and monitoring': ('toxicity', 'on-treatment-monitoring'),
+               'Surveillance and de-escalation': ('surveillance-and-treatment-de-escalation',)}
 
     i = 0
     while i < len(lines):
@@ -484,11 +531,23 @@ def md_block_to_html(block: str) -> str:
             out.append(render_table(header, rows, css_class=css_class))
             continue
         if line.startswith("### "):
-            out.append(f"<h3>{md_inline(line[4:].strip())}</h3>")
+            title = line[4:].strip()
+            anchor = slugify(title)
+            original = anchor
+            suffix = 2
+            while anchor in used_ids:
+                anchor = original + '-' + str(suffix)
+                suffix += 1
+            used_ids.add(anchor)
+            out.append(f'<h3 id="{anchor}">{md_inline(title)}</h3>')
             i += 1
             continue
         if line.startswith("## "):
             current_h2 = line[3:].strip()
+            used_ids.add(slugify(current_h2))
+            for anchor in aliases.get(current_h2, ()):
+                if anchor not in existing_ids:
+                    out.append(f'<span id="{anchor}" class="anchor-alias" aria-hidden="true"></span>')
             out.append(
                 f'<h2 id="{slugify(current_h2)}">{md_inline(current_h2)}</h2>'
             )
@@ -655,9 +714,17 @@ def load_articles() -> list[Article]:
     return articles
 
 
+def article_setting_order(article: Article):
+    bladder = ['nmibc', 'neoadjuvant-mibc', 'bladder-preservation', 'adjuvant-urothelial', 'muc', 'post-ev-pembrolizumab', 'relapse-after-perioperative-therapy']
+    if article.domain == 'gu' and article.disease == 'bladder':
+        setting = article.setting.lower()
+        return (bladder.index(setting) if setting in bladder else len(bladder), setting)
+    return (0, article.setting.lower())
+
+
 def article_setting_label(article: Article) -> str:
     return SETTING_LABEL.get(
-        (article.domain, article.disease, article.setting), article.setting
+        (article.domain, article.disease, article.setting), article.title.split("→")[-1].strip()
     )
 
 
@@ -704,26 +771,58 @@ def wiki_shell(
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{html.escape(title)} — {WIKI_NAME}</title>
+<meta name="description" content="Personal medical oncology handbook with source-linked evidence, clinical pathways, and Epic phrases.">
 <link rel="stylesheet" href="{prefix}assets/wiki.css">
+<link rel="stylesheet" href="{prefix}assets/handbook.css">
+<script defer src="{prefix}assets/search-index.js"></script>
 <script defer src="{prefix}assets/wiki.js"></script>
+<script defer src="{prefix}assets/handbook.js"></script>
+<script defer src="{prefix}assets/database.js"></script>
 </head>
 <body>
+<a class="skip-link" href="#handbook-main">Skip to chapter</a>
 <div class="wiki">
 <aside class="sidebar">
   <div class="brand"><a href="{prefix}index.html">{WIKI_NAME}</a></div>
+  <p class="brand-caption">Personal reference · Living evidence</p>
   <label class="search-label" for="wiki-search">Search</label>
   <input id="wiki-search" type="search" placeholder="Disease, trial, drug…" autocomplete="off">
-  <div id="search-results" class="search-results" hidden></div>
+  <div id="search-results" class="search-results" aria-live="polite" hidden></div>
+  <details class="chapter-navigation" open>
+  <summary>Browse chapters</summary>
   <nav class="nav" aria-label="Topics">
 {nav_html}
   </nav>
-  <p class="sidebar-foot"><a href="{prefix}inbox.html">Inbox</a> · <a href="{prefix}index.html">Home</a></p>
+  </details>
+  <p class="sidebar-foot"><a href="{prefix}index.html">Handbook home</a><br>
+  <a href="{prefix}conference-highlights.html">Conference highlights</a><br>
+  <a href="{prefix}evidence.html">Evidence database</a><br>
+  <a href="{prefix}coverage.html">Coverage &amp; review status</a><br>
+  <a href="{prefix}workspace.html">My workspace</a><br>
+  <a href="{prefix}updates.html">Evidence updates &amp; change log</a><br>
+  <a href="{prefix}standards.html">Citation &amp; review standards</a><br>
+  <a href="{prefix}inbox.html">Unreviewed inbox</a></p>
 </aside>
-<main class="main">
+<main class="main" id="handbook-main" tabindex="-1">
+<div class="handbook-toolbar"><span>Personal Med-Onc Handbook</span>
+<a class="handbook-button" href="{prefix}workspace.html">My workspace</a></div>
 {body}
 </main>
 </div>
-<script type="application/json" id="wiki-index">{search_json}</script>
+<dialog id="review-dialog" aria-labelledby="review-title">
+<form method="dialog" class="review-dialog-head"><h2 id="review-title">Review notebook</h2>
+<button type="submit" class="handbook-button">Close</button></form>
+<p id="review-context" class="meta"></p>
+<p class="review-help">Save a proposed change, then copy it into your handbook chat for verification and revision. Notes stay in this browser; they do not change the chapter or sync across devices.</p>
+<label for="review-note">Proposed edit or question</label>
+<textarea id="review-note" rows="7" placeholder="Which passage should change, and what would make it more useful?"></textarea>
+<div class="review-actions"><button type="button" class="handbook-button primary" id="review-save">Save note</button>
+<button type="button" class="handbook-button" id="review-copy">Copy edit request</button>
+<button type="button" class="handbook-button" id="review-export">Export all notes</button></div>
+<p id="review-status" role="status" aria-live="polite"></p>
+<h3>Saved notes</h3><ul id="review-notes-list"></ul>
+</dialog>
+<script type="application/json" id="wiki-index" data-root="{prefix}">[]</script>
 </body>
 </html>
 """
@@ -740,18 +839,38 @@ def build_nav(articles: list[Article], active: str | None, depth: int) -> str:
         domains_present.add(domain)
 
     parts: list[str] = []
+    structure = {d['id']: d for d in load_structure(ROOT)['diseases']}
     for domain in DOMAIN_ORDER:
         if domain not in domains_present:
             continue
         dlabel = DOMAIN_LABEL.get(domain, domain.title())
-        parts.append(f'    <div class="nav-domain">{html.escape(dlabel)}</div>')
+        parts.append(f'    <div class="nav-domain">' + (f'<a href="{prefix}lung/index.html">Lung cancer</a>' if domain == 'lung' else html.escape(dlabel)) + '</div>')
         diseases = DISEASE_ORDER.get(domain, [])
         # Include any unexpected diseases that have articles
         extra = sorted({d for (dom, d) in by_key if dom == domain} - set(diseases))
         for disease in diseases + extra:
-            arts = by_key.get((domain, disease), [])
+            arts = sorted(by_key.get((domain, disease), []), key=article_setting_order)
             planned = PLANNED.get((domain, disease), [])
             if not arts and not planned:
+                continue
+            node = structure.get(domain + '/' + disease)
+            if node:
+                expanded = ' open' if active and active.startswith(node['id'] + '/') else ''
+                parts.append(f'<details class="nav-disease-tree"{expanded}><summary>{html.escape(node["title"])}</summary>')
+                parts.append(f'<a class="overview-link" href="{prefix}{node["id"]}/index.html">Disease overview</a>')
+                lookup = {a.active_key: a for a in arts}
+                for group in node['groups']:
+                    opened = ' open' if active in group['chapters'] else ''
+                    parts.append(f'<details class="nav-state-tree"{opened}><summary>{html.escape(group["title"])}</summary><ul>')
+                    parts.append(f'<li><a href="{prefix}{node["id"]}/overview-{group["id"]}.html">Overview</a></li>')
+                    for key in group['chapters']:
+                        if key in lookup:
+                            a = lookup[key]
+                            cls = ' class="active"' if key == active else ''
+                            aria = ' aria-current="page"' if key == active else ''
+                            parts.append(f'<li{cls}><a{aria} href="{prefix}{a.href}">{html.escape(article_setting_label(a))}</a></li>')
+                    parts.append('</ul></details>')
+                parts.append('</details>')
                 continue
             label = DISEASE_LABEL.get(disease, disease)
             parts.append(
@@ -782,11 +901,117 @@ def search_index_json(articles: list[Article], depth: int) -> str:
             "domain": a.domain,
             "disease": a.disease,
             "setting": a.setting,
-            "blob": a.search_blob[:4000],
+            "blob": a.search_blob,
         }
         for a in articles
     ]
-    return json.dumps(rows, ensure_ascii=False)
+    if any(d['id'].startswith('lung/') for d in load_structure(ROOT)['diseases']):
+        rows.append({'title': 'Lung cancer reference', 'href': prefix + 'lung/index.html', 'domain': 'lung', 'disease': 'lung', 'setting': 'overview', 'blob': 'lung cancer NSCLC SCLC biomarkers sequencing landmark trials'})
+    for disease in load_structure(ROOT)['diseases']:
+        rows.append({'title': disease['title'] + ' — overview', 'href': prefix + disease['id'] + '/index.html',
+                     'domain': disease['id'].split('/')[0], 'disease': disease['id'].split('/')[1], 'setting': 'overview', 'blob': disease['title']})
+        for group in disease['groups']:
+            title = disease['title'] + ' → ' + group['title']
+            rows.append({'title': title, 'href': prefix + disease['id'] + '/overview-' + group['id'] + '.html',
+                         'domain': disease['id'].split('/')[0], 'disease': disease['id'].split('/')[1], 'setting': group['id'], 'blob': title})
+    rows.append({'title': 'Conference highlights', 'href': prefix + 'conference-highlights.html',
+                 'domain': 'gu', 'disease': 'conference', 'setting': 'highlights',
+                 'blob': 'conference highlights meeting congress newsletter ESMO ASCO GU lung NSCLC SCLC WCLC ELCC'})
+    for issue in load_conference_issues():
+        for item in issue.get('items', []):
+            title = item['title'] + ' (' + item.get('meeting_label', issue['title']) + ')'
+            rows.append({'title': title, 'href': prefix + 'conference-highlights.html#' + item['id'],
+                         'domain': item.get('domain', issue.get('domain', 'gu')), 'disease': item.get('disease', ''), 'setting': 'conference',
+                         'blob': ' '.join([title, item.get('summary', ''), item.get('interpretation', ''),
+                                           item.get('limitations', ''), item.get('disease', '')]).lower()})
+    return json.dumps(rows, ensure_ascii=False).replace("</", "<\\/")
+
+
+def load_conference_issues() -> list[dict]:
+    """Read editorial issue data. Independent approval is enforced by the publishing gate."""
+    path = ROOT / 'data/conference-highlights.json'
+    if not path.exists():
+        return []
+    issues = json.loads(path.read_text(encoding='utf-8')).get('issues', [])
+    used_ids = set()
+    for issue in issues:
+        for entry in [issue] + issue.get('items', []):
+            identifier = entry.get('id', '')
+            if not re.fullmatch(r'[a-z0-9]+(?:-[a-z0-9]+)*', identifier) or identifier in used_ids:
+                raise ValueError('Conference highlights require unique stable lowercase IDs: ' + identifier)
+            used_ids.add(identifier)
+        for item in issue.get('items', []):
+            if not item.get('sources'):
+                raise ValueError('Conference highlight requires source links: ' + item['id'])
+    return sorted(issues, key=lambda issue: (issue.get('year', 0), issue.get('date', '')), reverse=True)
+
+
+def conference_link(url: str, label: str) -> str:
+    """Escape content and reject executable/protocol-relative link targets."""
+    from urllib.parse import urlsplit
+    parts = urlsplit(url)
+    if parts.scheme not in ('', 'http', 'https') or (not parts.scheme and parts.netloc) or '\\' in url or any(ord(c) < 32 for c in url):
+        raise ValueError('Invalid conference link target')
+    return f'<a href="{html.escape(url, quote=True)}">{html.escape(label)}</a>'
+
+
+def render_conference_highlights(articles: list[Article]) -> str:
+    issues = load_conference_issues()
+    parts = ['<header class="page-head conference-masthead"><p class="handbook-eyebrow">Oncology meeting briefing</p>',
+             '<h1>Conference highlights</h1><p class="lede">Concise meeting reports with the result, clinical interpretation, and limitations. Follow the chapter links for the full treatment context.</p></header>']
+    if not issues:
+        parts.append('<p>Conference briefs will appear here after source verification and independent review.</p>')
+    else:
+        parts.append('<nav class="conference-issues" aria-label="Conference issues">' + ' · '.join(
+            conference_link('#' + issue['id'], issue['title']) for issue in issues) + '</nav>')
+    parts.append('<nav aria-label="Conference specialties">' + conference_link('#gu-highlights', 'GU oncology') + ' · ' + conference_link('#lung-highlights', 'Lung cancer') + '</nav>')
+    for domain, label in [('gu', 'GU oncology'), ('lung', 'Lung cancer')]:
+        domain_issues = [issue for issue in issues if issue.get('domain', 'gu') == domain]
+        parts.append(f'<section id="{domain}-highlights"><h2>{label} conference highlights</h2>')
+        if not domain_issues:
+            parts.append('<p>Meeting reports will appear here after source verification and independent review.</p>')
+        for issue in domain_issues:
+            parts.append(f'<section class="conference-issue" id="{issue["id"]}" aria-labelledby="{issue["id"]}-title">')
+            parts.append(f'<header class="conference-issue-head"><h2 id="{issue["id"]}-title">{html.escape(issue["title"])}</h2>')
+            if issue.get('date'):
+                parts.append('<p class="meta">Brief updated ' + html.escape(issue['date']) + '</p>')
+            if issue.get('intro'):
+                parts.append('<p>' + html.escape(issue['intro']) + '</p>')
+            parts.append('</header>')
+            parts.append('<nav class="conference-index" aria-label="Reports in this issue"><ul>' + ''.join(
+                '<li>' + conference_link('#' + item['id'], item['title']) + '</li>' for item in issue.get('items', [])) + '</ul></nav>')
+            parts.append('<div class="conference-stories">')
+            for item in issue.get('items', []):
+                key = item['id']
+                sources = item.get('sources', [])
+                parts.append(f'<article class="conference-story" id="{key}" aria-labelledby="{key}-title">')
+                meeting_label = item.get('meeting_label', issue['meeting'] + ' ' + str(issue['year']))
+                status_label = item.get('status', '').removeprefix(meeting_label + ' · ')
+                meta = [item.get('disease', ''), '(' + meeting_label + ')', status_label]
+                parts.append('<p class="conference-kicker">' + html.escape(' · '.join(x for x in meta if x)) + '</p>')
+                parts.append(f'<h3 id="{key}-title">{html.escape(item["title"])}</h3>')
+                for field, label in [('summary', ''), ('interpretation', 'Clinical interpretation'), ('limitations', 'What remains uncertain')]:
+                    value = item.get(field, '')
+                    if not value:
+                        continue
+                    references = item.get(field + '_refs', list(range(1, len(sources) + 1)))
+                    if not references or any(not isinstance(n, int) or n < 1 or n > len(sources) for n in references):
+                        raise ValueError('Invalid conference source reference: ' + key + '/' + field)
+                    marks = ''.join(f'<sup><a href="#{key}-ref-{n}" aria-label="Source {n}">[{n}]</a></sup>' for n in references)
+                    if label:
+                        parts.append('<h4>' + label + '</h4>')
+                    parts.append('<p>' + html.escape(value) + ' ' + marks + '</p>')
+                if item.get('chapter_links'):
+                    parts.append('<p class="conference-chapters">In the handbook · ' + ' · '.join(
+                        conference_link(link['href'], link['label']) for link in item['chapter_links']) + '</p>')
+                parts.append('<ol class="conference-sources" aria-label="Sources">')
+                for n, source in enumerate(sources, 1):
+                    parts.append(f'<li id="{key}-ref-{n}">' + conference_link(source['url'], source['label']) + '</li>')
+                parts.append('</ol></article>')
+            parts.append('</div></section>')
+        parts.append('</section>')
+    return wiki_shell('Conference highlights', ''.join(parts), depth=0, active=None,
+                      nav_html=build_nav(articles, None, 0), search_json=search_index_json(articles, 0))
 
 
 def render_home(articles: list[Article], inbox: list[dict[str, str]]) -> str:
@@ -812,6 +1037,7 @@ def render_home(articles: list[Article], inbox: list[dict[str, str]]) -> str:
         start_bits.append("<li>No articles past next-review date</li>")
 
     cards: list[str] = []
+    structure = {d['id']: d for d in load_structure(ROOT)['diseases']}
     by_domain: dict[str, list[Article]] = defaultdict(list)
     for a in articles:
         by_domain[a.domain].append(a)
@@ -822,13 +1048,22 @@ def render_home(articles: list[Article], inbox: list[dict[str, str]]) -> str:
         if not arts and not planned_diseases:
             continue
         dlabel = DOMAIN_LABEL.get(domain, domain.title())
-        cards.append(f'<section class="home-section"><h2>{html.escape(dlabel)}</h2>')
+        domain_heading = '<a href="lung/index.html">Lung cancer</a>' if domain == 'lung' else html.escape(dlabel)
+        cards.append(f'<section class="home-section"><h2>{domain_heading}</h2>')
         diseases = DISEASE_ORDER.get(domain, [])
         extra = sorted({a.disease for a in arts} - set(diseases))
         for disease in diseases + extra:
-            disease_arts = [a for a in arts if a.disease == disease]
+            disease_arts = sorted([a for a in arts if a.disease == disease], key=article_setting_order)
             planned = PLANNED.get((domain, disease), [])
             if not disease_arts and not planned:
+                continue
+            node = structure.get(domain + '/' + disease)
+            if node:
+                cards.append(f'<h3 class="disease-h"><a href="{node["id"]}/index.html">{html.escape(node["title"])}</a></h3><ul class="overview-grid">')
+                for group in node['groups']:
+                    count = 'Clinical content planned' if node.get('scaffold') and not group['chapters'] else f'{len(group["chapters"])} subchapter(s)' + (f', {len(group["planned"])} in preparation' if group.get('planned') else '')
+                    cards.append(f'<li><a href="{node["id"]}/overview-{group["id"]}.html">{html.escape(group["title"])}</a><span class="meta">{count}</span></li>')
+                cards.append('</ul>')
                 continue
             label = DISEASE_LABEL.get(disease, disease)
             cards.append(f'<h3 class="disease-h">{html.escape(label)}</h3><ul class="article-list">')
@@ -863,23 +1098,83 @@ def render_home(articles: list[Article], inbox: list[dict[str, str]]) -> str:
 
     body = f"""
 <header class="page-head">
+  <p class="handbook-eyebrow">Alex’s personal oncology reference</p>
   <h1>{WIKI_NAME}</h1>
-  <p class="lede">Personal oncology notes for clinic — evidence pages and Epic phrases.
-  Domains under <code>pathways/</code> (GU first; lung/heme ready when you add them).
-  Markdown is canonical; this site is generated.</p>
+  <p class="lede">A working handbook for clinic and study, organized by disease and setting.
+  Find diagnosis, staging, workup, commercial tests, prescribing, monitoring, and counseling in each clinical chapter.</p>
+  <div class="handbook-summary"><span>{len(articles)} chapters</span><span>Source-linked evidence</span><span>Epic phrases</span></div>
   {stubs_note}
 </header>
+<section class="conference-home"><p class="handbook-eyebrow">From the meetings</p><h2><a href="conference-highlights.html">Conference highlights</a></h2><p>Read concise GU and lung meeting briefs, key results, and what they mean for practice, with links to the relevant clinical chapters.</p></section>
+<section class="saved-chapters"><h2>Your saved chapters</h2><ul id="saved-chapters-list"><li>Use “Save chapter” on a chapter to keep it here.</li></ul></section>
 <section class="start-here">
-  <h2>Start here</h2>
+  <h2>Review queue</h2>
   <ul>
     {"".join(start_bits)}
   </ul>
 </section>
 {"".join(cards)}
-<p class="gen-note">Generated {html.escape(datetime.now().strftime("%Y-%m-%d %H:%M"))}. Run
-<code>python3 scripts/build_wiki.py</code> after edits.</p>
+<section class="handbook-workflow"><h2>Make this handbook yours</h2>
+<p>Save the chapters you return to. Select a passage and choose Refine this chapter to draft a change.
+Use <a href="workspace.html">My workspace</a> for synced notes and draft revisions. Review the <a href="coverage.html">coverage map</a> and <a href="updates.html">evidence update log</a>; clinical revisions must pass the <a href="standards.html">citation and review standards</a>.</p>
+<p>Coverage includes GU oncology, lung cancer, and gene / cellular therapy. Other specialties can be added as reviewed chapters; planned entries are not clinical guidance.</p></section>
+<p class="gen-note">Each chapter shows its own evidence-review scope. Saved chapter shortcuts stay in this browser; signed-in workspace notes and drafts sync across devices.</p>
 """
     return wiki_shell("Home", body, depth=0, active=None, nav_html=nav, search_json=sjson)
+
+
+def render_lung_home(articles: list[Article]) -> str:
+    """A single entry point into the lung reference without duplicating clinical guidance."""
+    lookup = {a.active_key: a for a in articles if a.domain == 'lung'}
+    cards = []
+    for disease in load_structure(ROOT)['diseases']:
+        if not disease['id'].startswith('lung/'):
+            continue
+        cards.append('<section class="home-section"><h2><a href="' + disease['id'].split('/')[1] + '/index.html">' + html.escape(disease['title']) + '</a></h2>')
+        for group in disease['groups']:
+            cards.append('<h3>' + html.escape(group['title']) + '</h3><ul class="overview-grid">')
+            for key in group['chapters'] + group.get('planned', []):
+                article = lookup.get(key)
+                if article:
+                    cards.append('<li><a href="../' + article.href + '">' + html.escape(article_setting_label(article)) + '</a><p>' + html.escape(article.purpose) + '</p></li>')
+                else:
+                    cards.append('<li>' + html.escape(key.split('/')[-1].replace('-', ' ').title()) + '<p class="meta">Chapter in preparation.</p></li>')
+            cards.append('</ul>')
+        cards.append('</section>')
+    body = '<header class="page-head"><p class="crumb"><a href="../index.html">Home</a> / Lung cancer</p><p class="handbook-eyebrow">Clinical reference</p><h1>Lung cancer</h1><p class="lede">NSCLC and SCLC by disease setting, with dedicated molecular pathways, therapy sequencing, landmark evidence and clinic counseling.</p></header>'
+    body += '<p><a href="../conference-highlights.html#lung-highlights">Lung conference highlights</a> · <a href="../evidence.html">Search trial evidence</a> · <a href="../coverage.html">Coverage and review status</a></p>'
+    body += ''.join(cards)
+    body += '<p class="meta">Each chapter records its source-review scope and remaining evidence limits. Guideline-reference reconciliation is tracked in the coverage map.</p>'
+    return wiki_shell('Lung cancer', body, depth=1, active=None, nav_html=build_nav(articles, None, 1), search_json=search_index_json(articles, 1))
+
+
+def render_overview(disease, articles, group=None):
+    """Navigation pages link to canonical clinical chapters without duplicating claims."""
+    title = disease['title'] + (' → ' + group['title'] if group else '')
+    lookup = {a.active_key: a for a in articles}
+    groups = [group] if group else disease['groups']
+    cards = []
+    for item in groups:
+        if not group:
+            cards.append(f'<h2><a href="overview-{item["id"]}.html">{html.escape(item["title"])}</a></h2>')
+        cards.append('<ul class="overview-grid">')
+        if disease.get('scaffold') and not item['chapters']:
+            cards.append('<li><p>Clinical content planned.</p></li>')
+        for key in item['chapters']:
+            a = lookup.get(key)
+            if a:
+                cards.append(f'<li><a href="../../{a.href}">{html.escape(article_setting_label(a))}</a><p>{html.escape(a.purpose)}</p></li>')
+        cards.append('</ul>')
+    parent = f'<a href="index.html">{html.escape(disease["title"])}</a> / ' if group else ''
+    domain_label = DOMAIN_LABEL.get(disease['id'].split('/')[0], 'Oncology')
+    description = 'Section structure is ready. Clinical chapters will be added here after source verification and review.' if disease.get('scaffold') else 'Choose the clinical setting. Each chapter contains the diagnostic criteria, workup, testing, treatment evidence, and practical prescribing guidance for that setting.'
+    footer = 'Section outline created 2026-11-16.' if disease.get('scaffold') else 'Clinical criteria, citations, and review scope are recorded in the linked chapters.'
+    body = f'''<header class="page-head"><p class="crumb"><a href="../../index.html">Home</a> / {html.escape(domain_label)} / {parent}{html.escape(group['title'] if group else disease['title'])}</p>
+<p class="handbook-eyebrow">Disease-state guide</p><h1>{html.escape(title)}</h1>
+<p class="lede">{description}</p></header>
+{''.join(cards)}
+<p class="meta">{footer}</p>'''
+    return wiki_shell(title, body, depth=2, active=None, nav_html=build_nav(articles, None, 2), search_json=search_index_json(articles, 2))
 
 
 def render_article(art: Article, articles: list[Article]) -> str:
@@ -924,7 +1219,7 @@ def render_article(art: Article, articles: list[Article]) -> str:
   </div>
   <p class="trigger"><code>{html.escape(art.trigger)}</code></p>
 {phrase_tools_block}  <ul class="phrase-body">{lis}</ul>
-  <p class="src"><a href="{prefix}../{art.md_rel}/dotphrase.md">Edit markdown</a></p>
+  <p class="src"><a href="{prefix}{art.md_rel}/dotphrase.md">Phrase source</a></p>
 </section>
 """
 
@@ -938,30 +1233,38 @@ def render_article(art: Article, articles: list[Article]) -> str:
         phrase_block = ""
     dlabel = DOMAIN_LABEL.get(art.domain, art.domain)
     dislabel = DISEASE_LABEL.get(art.disease, art.disease)
+    context = chapter_context(ROOT, art.active_key)
+    breadcrumb = html.escape(dislabel)
+    if context:
+        breadcrumb = f'<a href="{prefix}{context["disease_href"]}">{html.escape(context["disease_title"])}</a> / <a href="{prefix}{context["group_href"]}">{html.escape(context["group_title"])}</a>'
     section_toc = render_section_toc(
         collect_section_headings(art.evidence_body),
         has_phrase=bool(art.phrase_text),
     )
 
     body = f"""
-<article>
+<article data-chapter-path="{html.escape(art.href, quote=True)}" data-chapter-title="{html.escape(art.title, quote=True)}" data-chapter-source="{html.escape(art.md_rel, quote=True)}/evidence.md">
 <header class="page-head">
   <p class="crumb"><a href="{prefix}index.html">Home</a> /
-  {html.escape(dlabel)} / {html.escape(dislabel)} / {html.escape(article_setting_label(art))}</p>
+  {html.escape(dlabel)} / {breadcrumb} / {html.escape(article_setting_label(art))}</p>
   <h1>{html.escape(art.title)} {badge_html}</h1>
   <p class="meta-line">
     Last reviewed: <strong>{html.escape(art.last_reviewed or "—")}</strong>
     · Next review: <strong>{html.escape(art.next_review or "—")}</strong>
   </p>
   <p class="status-line">{html.escape(art.status)}</p>
+  <div class="chapter-actions"><button type="button" class="handbook-button" id="chapter-save" aria-pressed="false">Save chapter</button>
+  <a class="handbook-button" data-cloud-edit href="{prefix}workspace.html?chapter={art.domain}/{art.disease}/{art.setting}">Refine this chapter</a>
+  <button type="button" class="handbook-button" id="chapter-print">Print chapter</button></div>
   {related_html}
+  <div class="verification-banner" data-verification="{art.domain}/{art.disease}/{art.setting}"></div>
 </header>
 {section_toc}
 
 <section class="evidence" id="evidence">
   <h2 class="sr-only">Evidence page</h2>
   {evidence_rest}
-  <p class="src"><a href="{prefix}../{art.md_rel}/evidence.md">Edit evidence markdown</a></p>
+  <p class="src"><a href="{prefix}{art.md_rel}/evidence.md">Chapter source</a> · <a href="{prefix}standards.html">Citation standards</a></p>
 </section>
 
 {phrase_block}
@@ -998,6 +1301,35 @@ def render_inbox(articles: list[Article], inbox: list[dict[str, str]]) -> str:
 {items_html}
 """
     return wiki_shell("Inbox", body, depth=0, active="inbox", nav_html=nav, search_json=sjson)
+
+
+def render_standards(articles: list[Article]) -> str:
+    body = '''<header class="page-head"><p class="handbook-eyebrow">How this handbook is maintained</p>
+<h1>Citation &amp; review standards</h1>
+<p class="lede">The existing wiki rules remain the editorial standard for this personal handbook.</p></header>
+<section class="evidence">
+<h2>Source before claim</h2>
+<ul><li>Read the primary source and supporting passage before retaining a clinical claim. Match the population, intervention, comparator, endpoint, direction, and magnitude.</li>
+<li>Use primary trials, regulatory labels, and setting-specific society guidance. Record PMID/DOI or trial identifier, direct link, supporting section/table/figure, and retrieval date.</li>
+<li>Attempt full text when available. Label abstract-only, conference, registry, inaccessible, observational, and preclinical evidence explicitly. Never imply that a citation marker alone proves verification.</li>
+<li>Keep a claim-to-source ledger for substantive updates. Preserve source discrepancies and unresolved questions; soften or remove unsupported claims.</li></ul>
+<h2>Numbers and interpretation</h2>
+<ul><li>Verify each number against the actual source, including denominator, time point, comparator, confidence level, units, and data cutoff. Never invent results or missing methods.</li>
+<li>Name both arms when quoting comparative benefit or toxicity. Label single-arm findings. Distinguish association from causality and exploratory from prespecified analyses.</li>
+<li>Do not turn an indirect comparison, feasibility result, or failed noninferiority test into evidence of equivalence. State immature or unreported survival outcomes.</li>
+<li>Retain source-adjacent numbered citations linked to the chapter’s Sources. Keep guideline version/access limits visible. Follow the existing rule against ARR/NNT.</li></ul>
+<h2>Independent review before publication</h2><p>Separate AI disease-specialist and journal-editor reviewers must approve the final clinical content revision. Authors cannot approve their own work. Missing or stale approvals and unresolved consequential findings hold publication. Reviews show their actual scope and are not human specialist certification.</p><h2>Clinical chapter structure</h2>
+<p>Show recent relevant primary studies, updated readouts and current trials prominently while retaining foundational evidence. Newer does not imply stronger: keep randomized, single-arm, observational and registry-only evidence distinct. The database defaults to newest known source/readout year; source-check dates do not substitute for publication years, and unknown years remain undated.</p>
+<p>Disease overview pages lead to separate clinical settings. Each clinical chapter includes diagnosis, staging/risk, workup, commercial tests, treatment selection, approved regimens and labeled off-label options, counseling/monitoring, surveillance, evidence, Epic phrase, sources, and changelog.</p>
+<p>Keep trial-specific eligibility, monitoring schedules, and restart rules distinct from general recommendations. Preserve the existing counseling and comparator conventions.</p>
+<h2>Review and revision</h2>
+<ol><li>Select a passage and choose Refine this chapter. My workspace saves private notes and versioned Markdown drafts across devices.</li><li>Compare a draft with the published chapter and record your rationale. Drafts and personal practice notes remain separate from published evidence.</li>
+<li>Verify sources, update the canonical chapter and paired counseling, record scope and date, and rebuild the website.</li><li>Review the revised page and its citations. Website build dates are separate from evidence-review dates.</li></ol>
+<p>Scheduled retrieval and accuracy reviews write source-linked findings and dated run logs to Updates &amp; changelog. A verified correction is a source-checked proposal until incorporated through the canonical chapter workflow. Access failures and partial reviews remain visible.</p>
+<p>The coverage map and chapter banners identify the scope actually checked. Legacy material is indexed for searching without being recertified. Build dates are not clinical review dates.</p>
+</section>'''
+    return wiki_shell("Citation & review standards", body, depth=0, active=None,
+                      nav_html=build_nav(articles, None, 0), search_json=search_index_json(articles, 0))
 
 
 CSS = """\
@@ -1312,7 +1644,8 @@ JS = r"""
     const indexEl = document.getElementById("wiki-index");
     if (!input || !results || !indexEl) return;
     let index = [];
-    try { index = JSON.parse(indexEl.textContent || "[]"); } catch (e) { index = []; }
+    try { index = window.handbookSearchIndex || JSON.parse(indexEl.textContent || "[]"); } catch (e) { index = []; }
+    const root = window.handbookSearchIndex ? (indexEl.dataset.root || "") : "";
 
     function run() {
       const q = (input.value || "").trim().toLowerCase();
@@ -1331,7 +1664,7 @@ JS = r"""
       }
       results.hidden = false;
       results.innerHTML = hits.map(function (h) {
-        return '<a href="' + h.href + '">' + escapeHtml(h.title) + "</a>";
+        return '<a href="' + root + h.href + '">' + escapeHtml(h.title) + "</a>";
       }).join("");
     }
 
@@ -1568,6 +1901,7 @@ JS = r"""
 
 
 def main() -> int:
+    build_database(ROOT)
     articles = load_articles()
     inbox = list_inbox()
 
@@ -1591,9 +1925,33 @@ def main() -> int:
     ASSETS.mkdir(parents=True, exist_ok=True)
     (ASSETS / "wiki.css").write_text(CSS, encoding="utf-8")
     (ASSETS / "wiki.js").write_text(JS, encoding="utf-8")
+    (ASSETS / "search-index.js").write_text("window.handbookSearchIndex = " + search_index_json(articles, 0) + ";\n", encoding="utf-8")
+    source_assets = Path(__file__).parent / "assets"
+    for name in ("handbook.css", "handbook.js", "database.js"):
+        shutil.copyfile(source_assets / name, ASSETS / name)
+    shutil.copyfile(ROOT / 'data/handbook.json', ASSETS / 'evidence-db.json')
+    shutil.copyfile(ROOT / 'data/handbook.sqlite', ASSETS / 'handbook.sqlite')
 
     (SITE / "index.html").write_text(render_home(articles, inbox), encoding="utf-8")
     (SITE / "inbox.html").write_text(render_inbox(articles, inbox), encoding="utf-8")
+    (SITE / "standards.html").write_text(render_standards(articles), encoding="utf-8")
+    (SITE / "conference-highlights.html").write_text(render_conference_highlights(articles), encoding="utf-8")
+    if any(d['id'].startswith('lung/') for d in load_structure(ROOT)['diseases']):
+        (SITE / 'lung').mkdir(parents=True, exist_ok=True)
+        (SITE / 'lung/index.html').write_text(render_lung_home(articles), encoding='utf-8')
+    for disease in load_structure(ROOT)['diseases']:
+        folder = SITE / disease['id']
+        folder.mkdir(parents=True, exist_ok=True)
+        (folder / 'index.html').write_text(render_overview(disease, articles), encoding='utf-8')
+        for group in disease['groups']:
+            (folder / ('overview-' + group['id'] + '.html')).write_text(render_overview(disease, articles, group), encoding='utf-8')
+    for mode, title, description in [
+        ('evidence','Evidence database','Search source-verified readouts and inspect the population, comparator, analysis and supporting passage. Legacy indexed claims remain explicitly unverified.'),
+        ('coverage','Coverage & review status','A visible inventory of disease settings and the scope of source review. A chapter being present does not mean every claim has been reverified.'),
+        ('workspace','My workspace','Keep personal practice notes, propose edits and save draft versions. Published evidence and personal preferences stay separately identified.'),
+        ('updates','Evidence updates & change log','New evidence, accuracy findings, scheduled-run receipts and published chapter changes.')]:
+        body = f'<header class="page-head"><p class="handbook-eyebrow">Clinical oncology reference</p><h1>{title}</h1><p class="lede">{description}</p></header><section id="database-app" data-mode="{mode}"><p role="status">Loading handbook…</p></section>'
+        (SITE / f'{mode}.html').write_text(wiki_shell(title,body,depth=0,active=None,nav_html=build_nav(articles,None,0),search_json=search_index_json(articles,0)),encoding='utf-8')
 
     for art in articles:
         out_dir = SITE / art.domain / art.disease
@@ -1604,6 +1962,12 @@ def main() -> int:
         source_figures = PATHWAYS / art.domain / art.disease / art.setting / "figures"
         if source_figures.is_dir():
             shutil.copytree(source_figures, out_dir / "figures", dirs_exist_ok=True)
+        exported_sources = SITE / art.md_rel
+        exported_sources.mkdir(parents=True, exist_ok=True)
+        for name in ("evidence.md", "dotphrase.md", "source-audit.json", "review.json"):
+            source = ROOT / art.md_rel / name
+            if source.exists():
+                shutil.copyfile(source, exported_sources / name)
 
     print(f"Built {len(articles)} articles + home + inbox → {SITE}")
     return 0
