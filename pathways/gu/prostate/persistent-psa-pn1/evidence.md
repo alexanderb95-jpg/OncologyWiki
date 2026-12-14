@@ -6,7 +6,7 @@ Owner: Alex / GU clinic
 Purpose: Separate PSA persistence from undetectable-PSA pN1 disease and choose postoperative treatment
 Status: source-reviewed core pathway — limited direct randomized evidence for modern PSA-persistent or low-volume pN1 populations
 
-Review scope: 2026-10-21 new diagnosis/staging/workup organization, commercial-test decision context, prescribing and monitoring additions; prior clinical text retained with its existing source-specific limitations. Independent review status is recorded separately; no blanket recertification of legacy outcomes.
+Review scope: 2026-12-14: treatment-selection algorithm and merged sequencing section independently reviewed by a disease specialist and a journal editor. Earlier scope: 2026-10-21 new diagnosis/staging/workup organization, commercial-test decision context, prescribing and monitoring additions; prior clinical text retained with its existing source-specific limitations. Independent review status is recorded separately; no blanket recertification of legacy outcomes.
 
 ## Diagnosis
 
@@ -54,6 +54,32 @@ See [Commercial tests — assay comparison and primary studies](../commercial-te
 
 ## Treatment selection and sequencing
 
+```algorithm
+title: Persistent PSA or pN1 after radical prostatectomy
+? Postoperative state
+  - PSA never undetectable, no distant metastases
+    Confirm timed PSA -> Stage if it changes management[^1]
+      Salvage prostate-bed RT + hormonal therapy; pelvic fields individualized (EAU weak)[^1]
+        ? ADT duration
+          - N0/Nx, SPPORT population
+            4–6 months ADT {SPPORT}[^1][^3]
+          - pN1
+            Optimal duration unknown; document the plan[^1][^9]
+  - pN1 after extended dissection, ≤2 nodes, PSA undetectable
+    ? Observe or treat (EAU weak)
+      - Selected low burden, by adverse features and priorities
+        Observation; early salvage when PSA rises[^1]
+      - Treat, by adverse features and priorities
+        ADT, or ADT + postoperative RT[^1]
+  - pN1 with higher nodal burden or adverse pT, grade or margin
+    ADT + prostate-bed/pelvic RT or ADT alone (multidisciplinary); duration unknown[^1]
+  - Distant metastases
+    mHSPC pathway[^1]
+? ARPI added to postoperative RT
+  - Node-positive postoperative disease
+    Trial preferred (NRG-GU008); routine benefit not established[^5]
+```
+
 | Group | Options | Duration and evidence boundary |
 |---|---|---|
 | Persistent PSA without distant metastases | Salvage prostate-bed RT plus hormonal therapy; discuss pelvic fields using pathology, imaging and prior treatment. EAU recommendation is weak because persistence-specific randomized data are limited.[^1] | No persistence-specific randomized trial establishes the optimal ADT duration. SPPORT's 4–6 months informs eligible N0/Nx patients, not pN1 patients.[^1][^3] |
@@ -61,7 +87,7 @@ See [Commercial tests — assay comparison and primary studies](../commercial-te
 | Higher nodal burden or adverse pT/grade/margin features | Discuss ADT plus prostate-bed/pelvic RT versus ADT alone in a multidisciplinary setting.[^1] | Modern RT evidence in pN1 is largely retrospective. EAU states that the optimal ADT duration is unknown; do not present one fixed course as randomized pN1 evidence.[^1] |
 | Distant metastatic disease identified | Follow the [mHSPC pathway](../mHSPC/evidence.md) using metastatic burden, symptoms and prior therapy.[^1] | A postoperative M0 salvage strategy is not adequate systemic evidence for conventional-imaging M1 disease.[^1] |
 
-## Therapy sequencing
+### Sequencing across lines
 
 | Branch point | Sequence and practical consequence |
 |---|---|
@@ -158,6 +184,7 @@ EAU 2026 treatment §§6.3.5.f–g and 6.3.6 and follow-up §§7.3–7.4 were ch
 
 ## Changelog
 
+- 2026-12-14: Added the treatment-algorithm figure (EP-016), restating the sequencing table, and merged the duplicate sequencing section without changing clinical text. After round-1 independent review, reworded the pN1 observe-or-treat decision. Independent review pending.
 - 2026-10-26: Removed generated outcome figures at the owner’s request. Numerical evidence and source citations remain in tables. Presentation-only change, clinical review dates unchanged.
 - 2026-10-21: Reorganized into diagnostic, staging, workup and commercial-test sections; added setting-specific prescribing, regulatory boundaries, monitoring/holds and paired counseling. Newly added practical material source-checked; independent specialist/editor review required before publication. Unchanged legacy claims retain their previous audit scope.
 - 2026-10-21: Added disease-state definition/reference scope and reviewed Landmark evidence planned treatment duration, stopping rules and DOR applicability; added verified responder-subset outcomes where available, with explicit source-access limits. Existing efficacy and toxicity estimates were not otherwise re-audited.

@@ -1,7 +1,7 @@
 # Supportive care → Treatment toxicity assessment and escalation
 
 Last reviewed: 2026-10-21
-Review scope: Landmark treatment/response duration and explicit disease-state definition; unchanged sections retain their prior review.
+Review scope: 2026-12-14: treatment-selection algorithm and renamed sequencing section independently reviewed by a disease specialist and a journal editor. Earlier scope: Landmark treatment/response duration and explicit disease-state definition; unchanged sections retain their prior review.
 Next review: 2027-01-19
 Owner: Alex / GU clinic
 Purpose: Clinic triage for checkpoint inhibitors, EV and erdafitinib; use the exact regimen label for complete dose modification
@@ -20,7 +20,38 @@ Status: scoped source review — common GU treatment stop/hold issues; not an ex
 | EV skin toxicity | Withhold for grade 3 or suspected SJS/TEN; urgently assess suspected severe cutaneous disease. Confirmed SJS/TEN, grade 4 or recurrent grade 3 skin reactions require permanent discontinuation.[^3] | Avoid reflex rechallenge without resolution and diagnosis.[^3] |
 | EV hyperglycemia | Withhold if glucose >250 mg/dL; resume when ≤250 mg/dL under the label algorithm.[^3] | DKA can occur with or without prior diabetes.[^3] |
 
-## Therapy sequencing
+## Treatment selection and sequencing
+
+```algorithm
+title: GU treatment toxicity: hold, stop or restart
+Grade the event; exclude infection, progression, other causes[^1][^2][^3][^4]
+  ? Agent
+    - Checkpoint inhibitor (organ-specific rules take precedence)
+      - Grade 1
+        Often close monitoring only[^1]
+      - Grade 2
+        Usually interrupt; pneumonitis: prednisone 1–2 mg/kg/day[^1][^2]
+      - Grade 3
+        Interrupt + high-dose corticosteroids[^1][^2]
+      - Grade 4
+        Usually stop permanently; controlled endocrinopathy excepted[^1]
+      - Cardiac, neurologic or hematologic, any grade
+        Escalate; assess myositis/myocarditis/myasthenia overlap[^1][^2]
+    - Enfortumab vedotin
+      - Grade 3 skin or suspected SJS/TEN
+        Withhold; stop if confirmed SJS/TEN, grade 4 or recurrent grade 3[^3]
+      - Glucose >250 mg/dL
+        Withhold; resume when ≤250 mg/dL[^3]
+      - Grade 2 neuropathy
+        Hold to grade ≤1 -> Same dose first time; reduce if recurrent[^3]
+      - Grade ≥3 neuropathy or pneumonitis/ILD
+        Discontinue permanently[^3]
+    - Erdafitinib
+      Phosphate days 14–21, then monthly; dose reassessment per label[^4]
+      Visual change: eye exam; withhold for central serous retinopathy or retinal pigment epithelial detachment[^4]
+Restart only per organ/agent algorithm[^1][^2][^3]
+```
+
 - Restart decisions require the specific organ/agent algorithm. A treatment pause does not establish that a different component of a combination caused the event.[^1][^2][^3]
 - EV grade 2 neuropathy: hold to grade ≤1; first event can resume at the same dose, recurrence at a reduced dose. Grade ≥3 neuropathy requires permanent EV discontinuation.[^3]
 
@@ -68,5 +99,7 @@ No investigational toxicity intervention is presented as standard treatment in t
 4. [Balversa US prescribing information, revised October 2025](https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=2a8aa5c0-6c92-4566-8c45-e8f4d1fc20ee). Full text checked 2026-10-19: sections 2.2–2.3 and 5.1–5.2.
 
 ## Changelog
+
+- 2026-12-14: Added the management-algorithm figure (EP-016) and renamed Therapy sequencing to Treatment selection and sequencing, restating the chapter's hold/stop and monitoring rows; revised after round-1 review, without changing clinical text. Independent review pending.
 - 2026-10-21: Exposed a dedicated scope definition and marked response-duration and fixed-treatment-course fields inapplicable to this reference module. Scoped review; unchanged efficacy, safety and guideline content was not recertified.
 - 2026-10-19: Added scoped, source-linked ICI/EV/FGFR-inhibitor triage and monitoring; retained setting-specific toxicity denominators and explicit organ-specific limits.

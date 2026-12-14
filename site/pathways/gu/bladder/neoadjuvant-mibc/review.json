@@ -1,50 +1,157 @@
 {
-  "author_ids": [
-    "/root",
-    "/root/esmo_bladder_expansion",
-    "/root/esmo_kidney_expansion",
-    "/root/esmo_prostate_expansion",
-    "/root/gu_conference_author"
-  ],
-  "reviews": [
+ "author_ids": [
+  "/root",
+  "/root/esmo_bladder_expansion",
+  "/root/esmo_kidney_expansion",
+  "/root/esmo_prostate_expansion",
+  "/root/gu_conference_author",
+  "abbc1488a6affef2a",
+  "a5c722c05e62815e7",
+  "a7180b7187f65de7d",
+  "claude-coordinator-gu-algo-20261214"
+ ],
+ "reviews": [
+  {
+   "role": "disease-specialist",
+   "reviewer_id": "a2907f4bf490ebd41",
+   "status": "approved",
+   "content_hash": "b9b1d479106364f64bac40357654c48fa09e511864829f0153e2ad8eea2fdfac",
+   "reviewed_at": "2026-12-14T18:50:14-05:00",
+   "reviewed_at_basis": "modification time of docs/gu-reviews/rounds/urothelial-specialist-r3.json",
+   "rounds": [
+    "docs/gu-reviews/rounds/urothelial-specialist-r1.json",
+    "docs/gu-reviews/rounds/urothelial-specialist-r2.json",
+    "docs/gu-reviews/rounds/urothelial-specialist-r3.json"
+   ],
+   "scope": "Round 3 final confirmation (urothelial disease specialist). Recomputed content hash with validate_reviews.content_hash; it matches algo-r3-hashes.json. Read the 'Round 2' section of fixes-urothelial-r1.md. Verified the variant [^14] citation and pages against the EAU 2026 MIBC PDF (pdftotext, page footers), read 2026-12-14. Verified the urethra [^10] citation and its ledger claim. Checked the coordinator's rewritten header 'Review scope:' line against git diff origin/main. Round-2 statuses carried forward unchanged except where noted. Rest of chapter not re-reviewed.",
+   "checks": [
+    "EP-016",
+    "EP-001",
+    "EP-004",
+    "EP-005",
+    "EP-006",
+    "fidelity-to-sequencing-table",
+    "qualifiers-retained",
+    "label-status",
+    "trial-label-match",
+    "citation-support",
+    "decision-changing-omissions",
+    "moved-text-unchanged",
+    "changelog-accuracy"
+   ],
+   "preferences_revision": "2026-12-14.1",
+   "preferences_sha256": "ad427e7142994479a7b71690aeb295df1e053671c417507821075b7a1708ca63",
+   "findings": [
     {
-      "role": "disease-specialist",
-      "reviewer_id": "/root/run176_specialist_review",
-      "status": "approved",
-      "content_hash": "4972a7d131f59632e4e19a4ae588ece41606994b6f7572bd8733de13c4961a29",
-      "reviewed_at": "2026-10-28T16:05:05Z",
-      "scope": "Conference stable identifiers and source-ledger provenance; final evidence and paired phrase read for consistency.",
-      "checks": [
-        "EP-001 through EP-014 applied",
-        "Named comparators and setting boundaries",
-        "Planned duration/caps/stopping and DOR/nonreporting",
-        "Paired counseling and numbered citation traceability",
-        "Claim-ledger source locations and portable provenance",
-        "Regulatory, congress, and publication boundaries"
-      ],
-      "findings": [],
-      "preferences_revision": "2026-10-27.2",
-      "preferences_sha256": "bf6b06fe4f00cfc502135a6266062a4b23cdf0f2229506beb9c3231a85125970"
+     "id": "URO-SP-neo-1",
+     "severity": "minor",
+     "location": "Algorithm, '? Cisplatin eligibility, cystectomy planned'",
+     "issue": "Not drawn: cisplatin-based NAC alone (GC x4 or ddMVAC) for a cisplatin-fit patient who cannot receive ICI or EV. Both are in the chapter's guideline-supported regimen table [^16][^17][^18], but not in the sequencing table.",
+     "fix": "Optional: add '- Cisplatin-fit, ICI/EV contraindicated -> GC x4 or ddMVAC -> Cystectomy[^16][^17]'.",
+     "status": "resolved",
+     "round2": "Author declined; reason accepted. NAC alone is not in the sequencing table, and it is logged in currency-gaps-urothelial.md as a gap."
     },
     {
-      "role": "journal-editor",
-      "reviewer_id": "/root/run176_editor_review",
-      "status": "approved",
-      "content_hash": "4972a7d131f59632e4e19a4ae588ece41606994b6f7572bd8733de13c4961a29",
-      "reviewed_at": "2026-10-28T16:05:37Z",
-      "scope": "Independent editorial review of Conference stable identifiers and source-ledger provenance; final evidence and paired phrase read for consistency.",
-      "checks": [
-        "EP-001 through EP-014 applied",
-        "Specialist concision with decision-changing qualifications retained",
-        "Restrained emphasis",
-        "Comparator, design, duration and DOR boundaries retained",
-        "Counseling-ledger consistency",
-        "Numbered citations and portable provenance",
-        "Regulatory/congress/publication distinctions"
-      ],
-      "findings": [],
-      "preferences_revision": "2026-10-27.2",
-      "preferences_sha256": "bf6b06fe4f00cfc502135a6266062a4b23cdf0f2229506beb9c3231a85125970"
+     "id": "URO-SP-neo-2",
+     "severity": "minor",
+     "location": "source-audit.json algo-src-5 (NCCN)",
+     "issue": "Author flag (algo-src stubs): resolved as non-blocking. The stubs expose pre-existing ledger gaps for sources already cited at the approved prior hash; I checked that each stubbed source supports the node it is cited on. [^5] is the NCCN link, which cannot be read for AI review. On both nodes where it is cited it is co-cited with EAU [^6] or AUA [^7], so node support does not depend on it.",
+     "fix": "Record access as 'license-restricted, not read' rather than leaving location blank; do not let NCCN be a node's only citation.",
+     "status": "resolved",
+     "round2": "NCCN algo-src-5 is recorded as license-restricted, not read, and algo-src-1 to 3 reuse full entries. algo-src-6 (EAU) and 7 (AUA) still lack locations; both are co-cited, so not blocking."
+    },
+    {
+     "id": "URO-SP-hdr-1",
+     "severity": "minor",
+     "location": "Header 'Review scope:' line",
+     "issue": "Header 'Review scope:' line checked against the diff. It is accurate in content: it names the actual 2026-12-14 scope, keeps the earlier scope after 'Earlier scope:', and drops the stale 'review pending' clause where one existed. Two cautions. (a) The phrase 'independently reviewed by a disease specialist and a journal editor' is true only once both final-hash approvals are recorded; the coordinator should not publish if the editor's round-3 approval is missing. (b) For the merged section, the review checked that the moved text is unchanged; it did not re-certify that text clinically. This is a minor wording point (URO-SP-hdr-1).",
+     "fix": "Optional: write 'merged sequencing section (text unchanged)'. Confirm the editor's final-hash approval is recorded before publication.",
+     "status": "open"
     }
-  ]
+   ]
+  },
+  {
+   "role": "journal-editor",
+   "reviewer_id": "a6a3e105c1f5eda63",
+   "status": "approved",
+   "content_hash": "b9b1d479106364f64bac40357654c48fa09e511864829f0153e2ad8eea2fdfac",
+   "reviewed_at": "2026-12-14T18:49:34-05:00",
+   "reviewed_at_basis": "modification time of docs/gu-reviews/rounds/uro-kidney-supportive-editor-r3.json",
+   "rounds": [
+    "docs/gu-reviews/rounds/uro-kidney-supportive-editor-r1.json",
+    "docs/gu-reviews/rounds/uro-kidney-supportive-editor-r2.json",
+    "docs/gu-reviews/rounds/uro-kidney-supportive-editor-r3.json"
+   ],
+   "scope": "Round 3 final confirmation. Diffed every file in the chapter directory against a byte copy taken at my round-2 approval. Read 'Round 2' in fixes-urothelial-r1.md. Rebuilt in a scratch copy: build_wiki.py passed; check_chapter_draft.py shows only pre-existing messages. Content hash recomputed; matches algo-r3-hashes.json. Header 'Review scope:' line read: begins with the 2026-12-14 independent-review statement, keeps the old scope after 'Earlier scope:', and no longer says review is pending. Only change since round 2 is the header line; nothing else in the chapter directory changed.",
+   "checks": [
+    "EP-016",
+    "EP-001",
+    "EP-002",
+    "EP-005",
+    "EP-006",
+    "concision (labels about 8 words)",
+    "terminology consistency with chapter",
+    "trial-label and citation adjacency",
+    "merged Sequencing across lines coherence",
+    "changelog accuracy",
+    "rendered HTML figure (scratch build)",
+    "header review-scope line accuracy",
+    "no other changes since round 2",
+    "content hash matched coordinator"
+   ],
+   "preferences_revision": "2026-12-14.1",
+   "preferences_sha256": "ad427e7142994479a7b71690aeb295df1e053671c417507821075b7a1708ca63",
+   "findings": [
+    {
+     "id": "ALG-ED-bladder-neoadjuvant-mibc-1",
+     "severity": "minor",
+     "location": "Algorithm, node 'Distinct strategies, not a sequence of one after the other'",
+     "issue": "10 words; wordy.",
+     "fix": "'Alternatives, not sequential strategies'.",
+     "status": "open"
+    }
+   ]
+  }
+ ],
+ "prior_reviews": [
+  {
+   "role": "disease-specialist",
+   "reviewer_id": "/root/run176_specialist_review",
+   "status": "approved",
+   "content_hash": "4972a7d131f59632e4e19a4ae588ece41606994b6f7572bd8733de13c4961a29",
+   "reviewed_at": "2026-10-28T16:05:05Z",
+   "scope": "Conference stable identifiers and source-ledger provenance; final evidence and paired phrase read for consistency.",
+   "checks": [
+    "EP-001 through EP-014 applied",
+    "Named comparators and setting boundaries",
+    "Planned duration/caps/stopping and DOR/nonreporting",
+    "Paired counseling and numbered citation traceability",
+    "Claim-ledger source locations and portable provenance",
+    "Regulatory, congress, and publication boundaries"
+   ],
+   "findings": [],
+   "preferences_revision": "2026-10-27.2",
+   "preferences_sha256": "bf6b06fe4f00cfc502135a6266062a4b23cdf0f2229506beb9c3231a85125970"
+  },
+  {
+   "role": "journal-editor",
+   "reviewer_id": "/root/run176_editor_review",
+   "status": "approved",
+   "content_hash": "4972a7d131f59632e4e19a4ae588ece41606994b6f7572bd8733de13c4961a29",
+   "reviewed_at": "2026-10-28T16:05:37Z",
+   "scope": "Independent editorial review of Conference stable identifiers and source-ledger provenance; final evidence and paired phrase read for consistency.",
+   "checks": [
+    "EP-001 through EP-014 applied",
+    "Specialist concision with decision-changing qualifications retained",
+    "Restrained emphasis",
+    "Comparator, design, duration and DOR boundaries retained",
+    "Counseling-ledger consistency",
+    "Numbered citations and portable provenance",
+    "Regulatory/congress/publication distinctions"
+   ],
+   "findings": [],
+   "preferences_revision": "2026-10-27.2",
+   "preferences_sha256": "bf6b06fe4f00cfc502135a6266062a4b23cdf0f2229506beb9c3231a85125970"
+  }
+ ]
 }

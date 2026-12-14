@@ -1,7 +1,7 @@
 # Urethral cancer → Locally advanced and metastatic disease
 
 Last reviewed: 2026-10-21
-Review scope: 2026-10-21 diagnostic/staging/workup, testing and practical-prescribing additions; prior audited trial readouts retained. Independent specialist/editor review pending.
+Review scope: 2026-12-14: treatment-selection algorithm and merged sequencing section independently reviewed by a disease specialist and a journal editor; pembrolizumab TMB-high threshold corrected to ≥13 mut/Mb per the current label. Earlier scope: 2026-10-21 diagnostic/staging/workup, testing and practical-prescribing additions; prior audited trial readouts retained.
 Next review: 2027-01-19
 Owner: Alex / GU clinic
 Purpose: Histology-specific multimodality and systemic-treatment decisions in primary urethral carcinoma
@@ -36,11 +36,39 @@ Status: focused source review — access and remaining evidence limits recorded 
 | Test / question | Role | Limitations |
 |---|---|---|
 | Histology-directed tumor profiling | Advanced urothelial tumors follow the [metastatic urothelial testing pathway](../../bladder/mUC/evidence.md#commercial-tests); do not apply that pathway unchanged to SCC or adenocarcinoma. [^5] | Urethral-specific predictive evidence is sparse; disease-wide urothelial eligibility is distinct from a urethral subgroup estimate. [^5] |
-| MSI/dMMR or TMB testing | FDA-authorized testing can identify tissue-agnostic pembrolizumab eligibility after progression and no satisfactory alternative: MSI-H/dMMR or TMB ≥10 mutations/Mb in unresectable/metastatic disease. [^6] | Not proof of urethral-specific efficacy; record assay, specimen and line/alternative-treatment requirements. [^6] |
+| MSI/dMMR or TMB testing | FDA-authorized testing can identify tissue-agnostic pembrolizumab eligibility after progression and no satisfactory alternative: MSI-H/dMMR or TMB ≥13 mutations/Mb in unresectable/metastatic disease. [^10] | Not proof of urethral-specific efficacy; record assay, specimen and line/alternative-treatment requirements. [^6] |
 | FGFR3 companion diagnostic in advanced urothelial histology | An FDA-approved assay for susceptible FGFR3 alterations can establish erdafitinib eligibility after ≥1 prior systemic line; it is not recommended before PD-(L)1 in patients eligible for that therapy. [^9] | Not a urethral-specific predictor study; no requirement for FGFR3 or Nectin-4 testing to start EV/pembrolizumab under its advanced-UC label. [^9][^8] |
 | DPYD / DPD assessment before fluorouracil | Pharmacogenetic/toxicity-risk assessment rather than a tumor-response test; follow current jurisdictional guidance and the selected fluoropyrimidine protocol. [^7] | Severe early mucositis, diarrhea, neutropenia or neurotoxicity requires investigation before continuation even if pretreatment testing was reassuring. [^7] |
 
 ## Treatment selection and sequencing
+
+```algorithm
+title: Advanced primary urethral carcinoma
+Expert pathology review: histology and location[^1]
+  ? Histology and extent
+    - Locally advanced urothelial
+      Cisplatin-based systemic therapy -> Definitive surgery; retrospective evidence[^1]
+    - Locally advanced squamous
+      5-FU + mitomycin with RT 45–55 Gy (off label) {Cohen earlier series}[^1][^3]
+        ? Response after chemoradiation
+          - Persistent or recurrent disease
+            Specialist salvage review[^1][^2]
+    - Prostatic urethral urothelial
+      ? Invasion and BCG response
+        - Ta/Tis, no stromal invasion
+          TURP + BCG[^1]
+        - Stromal/ductal involvement, or BCG failure
+          Surgery discussion[^1]
+    - Distant metastatic urothelial
+      Advanced urothelial options by label, or trial[^1][^5]
+    - Adenocarcinoma or other rare histology
+      Individualized histology-directed multidisciplinary plan[^1]
+? Relapse after prior multimodality therapy
+  - Any histology
+    Reassess histology, prior therapy, fitness; histology-directed therapy[^1]
+  - MSI-H/dMMR or TMB ≥13 mut/Mb, FDA-authorized test
+    Pembrolizumab ≤24 months after prior treatment, no satisfactory alternative (tissue-agnostic label)[^6][^10]
+```
 
 | Histology / setting | Treatment discussion | Boundary |
 |---|---|---|
@@ -50,7 +78,7 @@ Status: focused source review — access and remaining evidence limits recorded 
 | Distant metastatic urothelial histology | Follow advanced urothelial systemic-treatment principles and consider trials.[^1] | No urethral-specific immunotherapy response subgroup was available in the reviewed guidance.[^1] |
 | Adenocarcinoma or other rare histology | Expert pathology review and individualized histology-directed multidisciplinary planning.[^1] | A universal evidence-based urethral chemotherapy regimen is not established.[^1] |
 
-## Therapy sequencing
+### Sequencing across lines
 
 | Branch | Action |
 |---|---|
@@ -153,6 +181,8 @@ EAU 2026 primary urethral carcinoma disease-management and follow-up chapters we
 
 9. [BALVERSA US prescribing information, October 2025](https://www.jnjlabels.com/package-insert/product-monograph/prescribing-information/BALVERSA-pi.pdf). Full text retrieved and passages read 2026-10-21. §§1,2.1–2.3,5.1–5.2: FGFR3 testing, line eligibility, dose titration and eye/phosphate monitoring.
 
+10. [KEYTRUDA US prescribing information, DailyMed setid 9333c79b-d487-4538-a9f0-71b91a02b287, revised 10/2026](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=9333c79b-d487-4538-a9f0-71b91a02b287). Full label on DailyMed; Sections 1.8 and 1.18 read 2026-12-14. Supporting location: §1.8 MSI-H/dMMR and §1.18 TMB-H ≥13 mutations/Mb, each as determined by an FDA-authorized test, unresectable or metastatic solid tumors that progressed after prior treatment with no satisfactory alternative treatment options.
+
 ## Changelog
 
 - 2026-10-26: Presentation update. Made takeaway/interpretation explicit in landmark evidence tables, retaining cited outcomes, applicability limits and clinical review dates.
@@ -160,3 +190,5 @@ EAU 2026 primary urethral carcinoma disease-management and follow-up chapters we
 - 2026-10-21: Added component-specific chemoradiation duration and recurrence durability without mislabeling time-to-recurrence in recurrent responders as median DOR. Scoped review; unchanged efficacy, safety and guideline content was not recertified.
 
 - 2026-10-19: Added this setting with source-linked decisions, paired counseling, explicit readout populations, and a claim-to-source ledger. Scope is the retrieved sources, not a certification that every regimen detail or new abstract has been reviewed.
+
+- 2026-12-14: Added the treatment-algorithm figure (EP-016), restating the sequencing table, and revised it after round-1 independent review; merged the duplicate sequencing section without changing clinical text. Corrected the Commercial tests TMB-H threshold from ≥10 to ≥13 mutations/Mb by an FDA-authorized test, citing the current KEYTRUDA label (DailyMed, Sections 1.8 and 1.18, read 2026-12-14) as new source 10. The ≥13 statement cites [^10] alone, because the older label read [^6] was not re-read. Independent review pending.

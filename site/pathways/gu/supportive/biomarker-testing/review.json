@@ -1,47 +1,129 @@
 {
-  "reviews": [
+ "author_ids": [
+  "/root",
+  "/root/takeaways_nonprostate",
+  "abbc1488a6affef2a",
+  "a5c722c05e62815e7",
+  "a7180b7187f65de7d",
+  "claude-coordinator-gu-algo-20261214"
+ ],
+ "reviews": [
+  {
+   "role": "disease-specialist",
+   "reviewer_id": "aefa3db1dd07c7d74",
+   "status": "approved",
+   "content_hash": "bb2726c00d66d34842afff62f7ac0ec31afaaa07383be9295c5290a17460e32c",
+   "reviewed_at": "2026-12-14T18:50:59-05:00",
+   "reviewed_at_basis": "modification time of docs/gu-reviews/rounds/rare-supportive-specialist-r3.json",
+   "rounds": [
+    "docs/gu-reviews/rounds/rare-supportive-specialist-r1.json",
+    "docs/gu-reviews/rounds/rare-supportive-specialist-r2.json",
+    "docs/gu-reviews/rounds/rare-supportive-specialist-r3.json"
+   ],
+   "scope": "Round 3 final confirmation. I recomputed the content hash with validate_reviews.content_hash; it matches algo-r4-hashes.json. I diffed evidence.md and source-audit.json against origin/main. Compared with my round-2 approval: the algorithm block is identical, line for line, to the block I approved in round 2; the source-audit.json diff has the same size and the same algo-1 claim; and the only new change in evidence.md is the header 'Review scope:' line. The header now begins '2026-12-14: treatment-selection algorithm and renamed sequencing section independently reviewed by a disease specialist and a journal editor', and keeps the prior scope after 'Earlier scope:'. 'Renamed' is accurate: Therapy sequencing was renamed in place to Treatment selection and sequencing. The line describes the algorithm-pass scope only and does not overstate a review of other clinical content (the earlier 'Unchanged ... not recertified' wording is retained). Clinical review dates are unchanged. dotphrase.md, review.json and review-history.json are not changed against origin/main. Note for the coordinator: the journal-editor round-3 record (uro-kidney-supportive-editor-r3.json) approved this chapter at its algo-r3 hash, not at the current algo-r4 hash. The header claim of editor review rests on that approval, so the editor's approval needs to be confirmed at the r4 hash before the publication gate.",
+   "checks": [
+    "EP-016",
+    "EP-010",
+    "header-scope-accuracy",
+    "no-other-change",
+    "changelog-truthful"
+   ],
+   "preferences_revision": "2026-12-14.1",
+   "preferences_sha256": "ad427e7142994479a7b71690aeb295df1e053671c417507821075b7a1708ca63",
+   "findings": [
     {
-      "role": "disease-specialist",
-      "reviewer_id": "/root/takeaway_specialist",
-      "status": "approved",
-      "content_hash": "28c920e6cf5993a558989d43450f0bb20616afa0cc820bb826285af4315cc5ee",
-      "reviewed_at": "2026-10-26T15:11:59.464843+00:00",
-      "preferences_revision": "2026-10-26.3",
-      "preferences_sha256": "a19bf8d926bb6f141246c312095afce5af48350d4053b54e5f5005fcddb214e9",
-      "scope": "Presentation-only landmark evidence header relabeling and changelog. Compared final evidence, paired phrase and ledger against pre-edit baseline. Retained clinical content is not newly recertified; NCCN bibliography completeness is not certified.",
-      "checks": [
-        "EP-001, EP-004, EP-005, EP-006, EP-009, EP-012 and EP-013 read and applied within scope",
-        "No numerical outcome, comparator, duration, applicability qualification or source citation changed",
-        "Paired phrase and clinical ledger unchanged",
-        "Clinical review dates retained; source-access limits retained"
-      ],
-      "findings": []
+     "id": "ALG-SP-biomarker-1",
+     "severity": "minor",
+     "location": "algorithm, UTUC",
+     "issue": "Round-1 finding.",
+     "fix": "Resolved. Now two branches: suspected Lynch goes to germline testing; with no clinical suspicion, an MMR/MSI screen (EAU weak) and a dMMR/MSI-H result go to the germline pathway.",
+     "status": "resolved"
     },
     {
-      "role": "journal-editor",
-      "reviewer_id": "/root/takeaway_editor",
-      "status": "approved",
-      "content_hash": "28c920e6cf5993a558989d43450f0bb20616afa0cc820bb826285af4315cc5ee",
-      "reviewed_at": "2026-10-26T15:15:38.656216+00:00",
-      "scope": "Scoped editorial review of landmark/key evidence table headings and cited takeaway reorganization against /tmp/handbook-takeaway-baseline. Checked current table text, retained outcome/duration/comparator cells, paired phrase preservation and presentation provenance mappings where added. Does not recertify legacy claims or NCCN bibliography completeness.",
-      "checks": [
-        "EP-001 concise specialist utility",
-        "EP-002 restrained emphasis",
-        "EP-004 source-adjacent citation preservation",
-        "EP-005 comparator and applicability limits retained",
-        "EP-006 planned duration and DOR unchanged",
-        "EP-009 interpretation does not imply equivalence or causality",
-        "EP-012 explicit takeaway/interpretation table content",
-        "EP-013 no claim of completed NCCN audit",
-        "Inspected changed row structure and interpretation in context; no new malformed landmark row found"
-      ],
-      "findings": [],
-      "preferences_revision": "2026-10-26.3",
-      "preferences_sha256": "a19bf8d926bb6f141246c312095afce5af48350d4053b54e5f5005fcddb214e9"
+     "id": "ALG-SP-r3-biomarker-testing-1",
+     "severity": "minor",
+     "location": "## Changelog, 2026-12-14 line",
+     "issue": "The coordinator's note says stale 'review pending' wording was dropped, but the 2026-12-14 changelog line still ends 'Independent review pending.' It now contradicts the header, which says the section was independently reviewed. The source-audit algo-1 claim also still reads verification 'author-source-checked-review-pending'.",
+     "fix": "Optional, and does not affect clinical content: change the changelog line's ending to 'Independently reviewed (disease specialist and journal editor).' and update the algo-1 verification status according to the review workflow. If you do, rerun the hash and get a brief reconfirmation.",
+     "status": "open"
     }
-  ],
-  "author_ids": [
-    "/root",
-    "/root/takeaways_nonprostate"
-  ]
+   ]
+  },
+  {
+   "role": "journal-editor",
+   "reviewer_id": "a6a3e105c1f5eda63",
+   "status": "approved",
+   "content_hash": "bb2726c00d66d34842afff62f7ac0ec31afaaa07383be9295c5290a17460e32c",
+   "reviewed_at": "2026-12-14T18:50:57-05:00",
+   "reviewed_at_basis": "modification time of docs/gu-reviews/rounds/uro-kidney-supportive-editor-r4.json",
+   "rounds": [
+    "docs/gu-reviews/rounds/uro-kidney-supportive-editor-r1.json",
+    "docs/gu-reviews/rounds/uro-kidney-supportive-editor-r2.json",
+    "docs/gu-reviews/rounds/uro-kidney-supportive-editor-r3.json",
+    "docs/gu-reviews/rounds/uro-kidney-supportive-editor-r4.json"
+   ],
+   "scope": "Round 4 final confirmation. Diffed every file in the chapter directory against a byte copy taken at my round-3 approval: the only change is the header 'Review scope:' line. Header now reads 'treatment-selection algorithm and renamed sequencing section independently reviewed by a disease specialist and a journal editor', which is accurate. ALG-ED-supportive-biomarker-testing-r3-1 resolved. Earlier scope retained after 'Earlier scope:'. Content hash recomputed; matches algo-r4-hashes.json.",
+   "checks": [
+    "EP-016",
+    "EP-001",
+    "header review-scope line accuracy",
+    "round-3 finding resolution",
+    "no other changes since round 3",
+    "content hash matched coordinator"
+   ],
+   "preferences_revision": "2026-12-14.1",
+   "preferences_sha256": "ad427e7142994479a7b71690aeb295df1e053671c417507821075b7a1708ca63",
+   "findings": [
+    {
+     "id": "ALG-ED-supportive-biomarker-testing-r3-1",
+     "severity": "minor",
+     "location": "Header 'Review scope:' line",
+     "issue": "This module had no duplicate section to merge; 'Therapy sequencing' was renamed to 'Treatment selection and sequencing'. The header line's 'merged sequencing section' is slightly inaccurate.",
+     "fix": "Header: '...algorithm and renamed sequencing section independently reviewed...'.",
+     "status": "open"
+    }
+   ]
+  }
+ ],
+ "prior_reviews": [
+  {
+   "role": "disease-specialist",
+   "reviewer_id": "/root/takeaway_specialist",
+   "status": "approved",
+   "content_hash": "28c920e6cf5993a558989d43450f0bb20616afa0cc820bb826285af4315cc5ee",
+   "reviewed_at": "2026-10-26T15:11:59.464843+00:00",
+   "preferences_revision": "2026-10-26.3",
+   "preferences_sha256": "a19bf8d926bb6f141246c312095afce5af48350d4053b54e5f5005fcddb214e9",
+   "scope": "Presentation-only landmark evidence header relabeling and changelog. Compared final evidence, paired phrase and ledger against pre-edit baseline. Retained clinical content is not newly recertified; NCCN bibliography completeness is not certified.",
+   "checks": [
+    "EP-001, EP-004, EP-005, EP-006, EP-009, EP-012 and EP-013 read and applied within scope",
+    "No numerical outcome, comparator, duration, applicability qualification or source citation changed",
+    "Paired phrase and clinical ledger unchanged",
+    "Clinical review dates retained; source-access limits retained"
+   ],
+   "findings": []
+  },
+  {
+   "role": "journal-editor",
+   "reviewer_id": "/root/takeaway_editor",
+   "status": "approved",
+   "content_hash": "28c920e6cf5993a558989d43450f0bb20616afa0cc820bb826285af4315cc5ee",
+   "reviewed_at": "2026-10-26T15:15:38.656216+00:00",
+   "scope": "Scoped editorial review of landmark/key evidence table headings and cited takeaway reorganization against /tmp/handbook-takeaway-baseline. Checked current table text, retained outcome/duration/comparator cells, paired phrase preservation and presentation provenance mappings where added. Does not recertify legacy claims or NCCN bibliography completeness.",
+   "checks": [
+    "EP-001 concise specialist utility",
+    "EP-002 restrained emphasis",
+    "EP-004 source-adjacent citation preservation",
+    "EP-005 comparator and applicability limits retained",
+    "EP-006 planned duration and DOR unchanged",
+    "EP-009 interpretation does not imply equivalence or causality",
+    "EP-012 explicit takeaway/interpretation table content",
+    "EP-013 no claim of completed NCCN audit",
+    "Inspected changed row structure and interpretation in context; no new malformed landmark row found"
+   ],
+   "findings": [],
+   "preferences_revision": "2026-10-26.3",
+   "preferences_sha256": "a19bf8d926bb6f141246c312095afce5af48350d4053b54e5f5005fcddb214e9"
+  }
+ ]
 }

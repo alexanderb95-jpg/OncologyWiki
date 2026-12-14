@@ -1,0 +1,96 @@
+[
+  {
+    "role": "disease-specialist",
+    "chapter": "gu/kidney/adjuvant-ccrcc",
+    "content_hash": "26232912509e26e27a6f16ccc9ccdff7d86b0e5dd2ee2672d3c1a0a53dabaca2",
+    "status": "approved",
+    "scope": "Round 3 final confirmation. Content hash recomputed with validate_reviews.content_hash; it matches algo-r4-hashes.json. Proof that nothing else changed: dotphrase.md and source-audit.json have not been modified since my round-2 approval. In evidence.md I replaced the current 'Review scope:' line with the previous line (identical to origin/main) and recomputed the hash. It reproduces the round-2 approved hash (b5a87a378fb3...) byte for byte, so the header line is the only change. New line reads 'treatment-selection algorithm independently reviewed'. This is accurate: the chapter had no duplicate sequencing section, and the wording addresses the editor's round-3 note. The earlier scope is kept after 'Earlier scope:'. Dropping 'Independent specialist/editor review pending' is accurate: review-history.json shows the 2026-10-21 diagnostic/workup/prescribing additions were independently approved on 2026-10-21, and the 2026-12-14 algorithm pass is now approved by both roles. 'Last reviewed' and 'Next review' dates are unchanged, which is appropriate for a pass that restates existing content. No clinical text re-reviewed.",
+    "checks": [
+      "EP-010",
+      "EP-016",
+      "header-scope-accuracy",
+      "nothing-else-changed",
+      "hash-recomputed"
+    ],
+    "preferences_revision": "2026-12-14.1",
+    "preferences_sha256": "ad427e7142994479a7b71690aeb295df1e053671c417507821075b7a1708ca63",
+    "findings": []
+  },
+  {
+    "role": "disease-specialist",
+    "chapter": "gu/kidney/mRCC",
+    "content_hash": "0e8b23d0e926ff278f86ae726a6f9bb45e1eb340777bda0110286f7fc8045f1d",
+    "status": "approved",
+    "scope": "Round 3 final confirmation. Content hash recomputed with validate_reviews.content_hash; it matches algo-r4-hashes.json. Proof that nothing else changed: dotphrase.md and source-audit.json have not been modified since my round-2 approval. In evidence.md I replaced the current 'Review scope:' line with the previous line (identical to origin/main) and recomputed the hash. It reproduces the round-2 approved hash (8cc3062cebaa...) byte for byte, so the header line is the only change. New line reads 'treatment-selection algorithm and merged sequencing section independently reviewed'. Accurate: both were reviewed and approved in round 2 by this specialist and by the journal editor (uro-kidney-supportive-editor-r2/r3). The line does not mention the moved 'After PD-1 therapy' paragraph, the retitled headings or the unverified ledger entries 1-9. Those were reviewed, so the omission does not overstate anything; the changelog and source-audit review_scope record them. The earlier scope is kept after 'Earlier scope:'. Dropping 'Independent specialist/editor review pending' is accurate: review-history.json shows the 2026-10-21 diagnostic/workup/prescribing additions were independently approved on 2026-10-21, and the 2026-12-14 algorithm pass is now approved by both roles. 'Last reviewed' and 'Next review' dates are unchanged, which is appropriate for a pass that restates existing content. No clinical text re-reviewed.",
+    "checks": [
+      "EP-010",
+      "EP-016",
+      "header-scope-accuracy",
+      "nothing-else-changed",
+      "hash-recomputed"
+    ],
+    "preferences_revision": "2026-12-14.1",
+    "preferences_sha256": "ad427e7142994479a7b71690aeb295df1e053671c417507821075b7a1708ca63",
+    "findings": []
+  },
+  {
+    "role": "disease-specialist",
+    "chapter": "gu/kidney/non-clear-cell",
+    "content_hash": "33ab4e46994a7d20a9626e32fcdf7aa65cc72123b160f559a1a9c0a5a3d38865",
+    "status": "approved",
+    "scope": "Round 3 final confirmation. Content hash recomputed with validate_reviews.content_hash; it matches algo-r4-hashes.json. Proof that nothing else changed: dotphrase.md and source-audit.json have not been modified since my round-2 approval. In evidence.md I replaced the current 'Review scope:' line with the previous line (identical to origin/main) and recomputed the hash. It reproduces the round-2 approved hash (3b6f4fa45784...) byte for byte, so the header line is the only change. New line reads 'treatment-selection algorithm and merged sequencing section independently reviewed'. Accurate: the chapter's Therapy sequencing section was merged, and both reviews approved it. The earlier scope is kept after 'Earlier scope:'. Dropping 'Independent specialist/editor review pending' is accurate: review-history.json shows the 2026-10-21 diagnostic/workup/prescribing additions were independently approved on 2026-10-21, and the 2026-12-14 algorithm pass is now approved by both roles. 'Last reviewed' and 'Next review' dates are unchanged, which is appropriate for a pass that restates existing content. No clinical text re-reviewed.",
+    "checks": [
+      "EP-010",
+      "EP-016",
+      "header-scope-accuracy",
+      "nothing-else-changed",
+      "hash-recomputed"
+    ],
+    "preferences_revision": "2026-12-14.1",
+    "preferences_sha256": "ad427e7142994479a7b71690aeb295df1e053671c417507821075b7a1708ca63",
+    "findings": [
+      {
+        "id": "KID-SP-ncc-1",
+        "severity": "minor",
+        "location": "SUNNIFORECAST subtype analyses bullets (pre-existing text)",
+        "issue": "Missing word/number spacing in approved text that predates this pass. Unchanged; deferred.",
+        "fix": "Presentation-only spacing fix in a later pass. Non-blocking.",
+        "status": "open"
+      }
+    ]
+  },
+  {
+    "role": "disease-specialist",
+    "chapter": "gu/kidney/oligometastatic-locally-advanced",
+    "content_hash": "c48db2b1794ccb892dbefd841e2ca7704a97179a627826e862fe175a671c45e7",
+    "status": "approved",
+    "scope": "Round 3 final confirmation. Content hash recomputed with validate_reviews.content_hash; it matches algo-r4-hashes.json. Proof that nothing else changed: dotphrase.md and source-audit.json have not been modified since my round-2 approval. In evidence.md I replaced the current 'Review scope:' line with the previous line (identical to origin/main) and recomputed the hash. It reproduces the round-2 approved hash (911109d67fb2...) byte for byte, so the header line is the only change. New line reads 'treatment-selection algorithm and merged sequencing section independently reviewed'. Accurate. The earlier scope is preserved verbatim, including 'unchanged clinical content is not recertified'. The earlier scope is kept after 'Earlier scope:'. Dropping 'Independent specialist/editor review pending' is accurate: review-history.json shows the 2026-10-21 diagnostic/workup/prescribing additions were independently approved on 2026-10-21, and the 2026-12-14 algorithm pass is now approved by both roles. 'Last reviewed' and 'Next review' dates are unchanged, which is appropriate for a pass that restates existing content. No clinical text re-reviewed.",
+    "checks": [
+      "EP-010",
+      "EP-016",
+      "header-scope-accuracy",
+      "nothing-else-changed",
+      "hash-recomputed"
+    ],
+    "preferences_revision": "2026-12-14.1",
+    "preferences_sha256": "ad427e7142994479a7b71690aeb295df1e053671c417507821075b7a1708ca63",
+    "findings": []
+  },
+  {
+    "role": "disease-specialist",
+    "chapter": "gu/kidney/post-adjuvant-io-relapse",
+    "content_hash": "1a97ed2aa9f4a6a285bfddd1d3f3a0944a3df3740d9697e71691ecdc22d7316c",
+    "status": "approved",
+    "scope": "Round 3 final confirmation. Content hash recomputed with validate_reviews.content_hash; it matches algo-r4-hashes.json. Proof that nothing else changed: dotphrase.md and source-audit.json have not been modified since my round-2 approval. In evidence.md I replaced the current 'Review scope:' line with the previous line (identical to origin/main) and recomputed the hash. It reproduces the round-2 approved hash (5598f523b16c...) byte for byte, so the header line is the only change. New line reads 'treatment-selection algorithm and merged sequencing section independently reviewed'. Accurate. The earlier scope is kept after 'Earlier scope:'. Dropping 'Independent specialist/editor review pending' is accurate: review-history.json shows the 2026-10-21 diagnostic/workup/prescribing additions were independently approved on 2026-10-21, and the 2026-12-14 algorithm pass is now approved by both roles. 'Last reviewed' and 'Next review' dates are unchanged, which is appropriate for a pass that restates existing content. No clinical text re-reviewed.",
+    "checks": [
+      "EP-010",
+      "EP-016",
+      "header-scope-accuracy",
+      "nothing-else-changed",
+      "hash-recomputed"
+    ],
+    "preferences_revision": "2026-12-14.1",
+    "preferences_sha256": "ad427e7142994479a7b71690aeb295df1e053671c417507821075b7a1708ca63",
+    "findings": []
+  }
+]

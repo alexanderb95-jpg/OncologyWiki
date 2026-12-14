@@ -1,0 +1,299 @@
+[
+ {
+  "role": "disease-specialist",
+  "chapter": "gu/testis/metastatic-gct",
+  "content_hash": "c36a642970493bee13a79486f4341a2ef974bbff848174d43b70f5e4b9e28ac1",
+  "status": "approved",
+  "scope": "Round 2 disease-specialist re-review (testicular GCT) of the author's fixes in docs/gu-reviews/fixes-testis-r1.md. Re-read the revised algorithm block against the chapter's sequencing table, Sequencing across lines and supporting text; re-checked trial labels against Landmark evidence/Sources; confirmed every [^n] in the block maps to algo-1 source_ids (citation numbers identical) and the algo-1 text reflects the revised tree; confirmed source-audit.json is otherwise semantically identical to origin/main; confirmed git diff vs origin/main removes only the '## Therapy sequencing' heading lines (plus one blank line in stage-is-ii); confirmed the revised changelog line is truthful. content_hash recomputed with validate_reviews.content_hash and matches algo-r2-hashes-kidney-testis-supportive.json. No DailyMed label read (no label-status claims); NCCN not used. Rest of chapter not re-reviewed. Bleomycin branches now labelled; cycle counts and caps unchanged and correct. No new errors.",
+  "checks": [
+   "EP-016",
+   "EP-001",
+   "EP-004",
+   "EP-005",
+   "EP-006",
+   "fidelity-to-sequencing-table",
+   "qualifiers-retained",
+   "trial-label-match",
+   "citation-support",
+   "decision-changing-omissions",
+   "moved-text-unchanged",
+   "changelog-truthful",
+   "source-audit-algo-claim",
+   "round-1-findings-verified"
+  ],
+  "preferences_revision": "2026-12-14.1",
+  "preferences_sha256": "ad427e7142994479a7b71690aeb295df1e053671c417507821075b7a1708ca63",
+  "findings": [
+   {
+    "id": "ALG-SP-mgct-1",
+    "severity": "minor",
+    "location": "Algorithm, decision \"Poor-risk NSGCT, marker decline after cycle 1\"",
+    "issue": "Only the unfavorable-decline branch is drawn; the favorable-decline branch (continue BEP to 4 cycles) is implicit. The decision is nested after both the BEP x4 and VIP x4 actions, although GETUG-13 assessed decline after one BEP cycle, and the table's 'consideration of' wording is shortened to an imperative. Qualifiers that decide eligibility (poor-risk NSGCT, unfavorable decline, germ-cell center, OS not significant) are kept, so not decision-changing.",
+    "fix": "Optional: place the decision directly under 'BEP x 4' as 'Poor-risk NSGCT: marker decline after BEP cycle 1', add '- Favorable decline / Complete BEP x 4[^4]', and write 'Consider marker-directed intensification'.",
+    "status": "resolved",
+    "resolution": "Resolved: decision now sits under 'BEP x 4' as 'Poor-risk NSGCT: marker decline after BEP cycle 1' with favorable (complete BEP x 4[^4]) and unfavorable (consider intensification, OS not significant {GETUG-13}[^4]) branches; VIP is a separate bleomycin-contraindicated branch, so it no longer appears to feed the GETUG-13 decision."
+   },
+   {
+    "id": "ALG-SP-mgct-2",
+    "severity": "minor",
+    "location": "Algorithm, good-risk branch, 'Bleomycin contraindicated: EP x 4'",
+    "issue": "Faithful to the chapter. Gap note only (not a finding against the algorithm): US practice also offers EP x4 as an equal alternative to BEP x3 in good-risk disease regardless of bleomycin contraindication; the chapter restricts EP to contraindication. If wanted, this belongs in a chapter update with a source, not in the algorithm.",
+    "fix": "No algorithm change. Route to docs/RESEARCH_TASKS.md / currency gaps if the owner wants the EP x4 good-risk alternative sourced.",
+    "status": "resolved",
+    "resolution": "Resolved (author reason accepted): this was a gap note; the algorithm matches the chapter and the EP x4 good-risk alternative is logged as a currency gap for a sourced chapter update."
+   }
+  ]
+ },
+ {
+  "role": "disease-specialist",
+  "chapter": "gu/testis/relapsed-refractory",
+  "content_hash": "60699a77615cadccba705c9f22f36a9b79d3152e86999add5983fbf550ffd4fd",
+  "status": "approved",
+  "scope": "Round 2 disease-specialist re-review (testicular GCT) of the author's fixes in docs/gu-reviews/fixes-testis-r1.md. Re-read the revised algorithm block against the chapter's sequencing table, Sequencing across lines and supporting text; re-checked trial labels against Landmark evidence/Sources; confirmed every [^n] in the block maps to algo-1 source_ids (citation numbers identical) and the algo-1 text reflects the revised tree; confirmed source-audit.json is otherwise semantically identical to origin/main; confirmed git diff vs origin/main removes only the '## Therapy sequencing' heading lines (plus one blank line in stage-is-ii); confirmed the revised changelog line is truthful. content_hash recomputed with validate_reviews.content_hash and matches algo-r2-hashes-kidney-testis-supportive.json. No DailyMed label read (no label-status claims); NCCN not used. Rest of chapter not re-reviewed. Residual resection now chained after each salvage regimen (subcentimeter qualifier kept for conventional-dose; chapter row supports it for residuals after salvage). No new errors.",
+  "checks": [
+   "EP-016",
+   "EP-001",
+   "EP-004",
+   "EP-005",
+   "EP-006",
+   "fidelity-to-sequencing-table",
+   "qualifiers-retained",
+   "trial-label-match",
+   "citation-support",
+   "decision-changing-omissions",
+   "moved-text-unchanged",
+   "changelog-truthful",
+   "source-audit-algo-claim",
+   "round-1-findings-verified"
+  ],
+  "preferences_revision": "2026-12-14.1",
+  "preferences_sha256": "ad427e7142994479a7b71690aeb295df1e053671c417507821075b7a1708ca63",
+  "findings": [
+   {
+    "id": "ALG-SP-rr-1",
+    "severity": "major",
+    "location": "Algorithm, branch 'Late relapse NSGCT (>2 years)' -> 'Complete surgery if feasible; biopsy unresectable disease[^1]'",
+    "issue": "Dropped decision-changing qualifier. The chapter's sequencing row states 'rapidly rising hCG may require induction salvage before surgery'[^1] (EAU 2026 6.3.6). As drawn, a fellow would send a resectable late relapse with rapidly rising hCG straight to surgery, whereas the chapter (and standard practice) gives salvage chemotherapy first. This changes who receives chemotherapy before surgery.",
+    "fix": "Add under the late-relapse branch: '- Rapidly rising hCG' / 'Induction salvage chemotherapy, then surgery[^1]' (or append '; rapidly rising hCG: salvage chemotherapy first' to the existing node).",
+    "status": "resolved",
+    "resolution": "Resolved: late-relapse branch now splits into rapidly rising hCG -> induction salvage chemotherapy -> surgery, resectable -> complete surgery, unresectable -> biopsy and treat by current histology, all [^1], matching the chapter row."
+   },
+   {
+    "id": "ALG-SP-rr-2",
+    "severity": "minor",
+    "location": "Algorithm, node 'TIP or VIP (selected GIP) x 4, q21d, with G-CSF {TIP}'",
+    "issue": "The {TIP} label (Gleeson 2024 TIP long-term cohort, [^3]) supports TIP only, not VIP or GIP, and as a red label reading 'TIP' beside 'TIP or VIP' it looks like a regimen name rather than a trial. The cohort was favorable-risk enriched (87/104 MSKCC favorable), a limit the Landmark table keeps.",
+    "fix": "Rename the label to the Landmark row name, e.g. {TIP long-term cohort}, and attach it to TIP only (e.g. 'TIP {TIP long-term cohort}[^3][^6] or VIP / selected GIP[^1]').",
+    "status": "resolved",
+    "resolution": "Resolved: label is {TIP long-term cohort} (Landmark row name) on a TIP-only node [^3][^6]; VIP/selected GIP is a separate node cited [^1]."
+   },
+   {
+    "id": "ALG-SP-rr-3",
+    "severity": "minor",
+    "location": "Algorithm, branch 'Platinum-refractory or after high-dose failure'",
+    "issue": "Merges two sequencing rows faithfully; the chapter's 'complete resection if feasible' and 'avoid repeating an ineffective regimen' qualifiers are condensed to 'selected surgery'. Not decision-changing.",
+    "fix": "Optional: 'Trial; gemcitabine/oxaliplatin-based; resect if completely feasible[^1]'.",
+    "status": "resolved",
+    "resolution": "Resolved: now 'Trial; gemcitabine/oxaliplatin-based; resect if completely feasible[^1]'."
+   }
+  ]
+ },
+ {
+  "role": "disease-specialist",
+  "chapter": "gu/testis/residual-mass",
+  "content_hash": "f302704ede77a98dbe1c1b4a1b874b44b3b17e6884776295769026406e76ea13",
+  "status": "approved",
+  "scope": "Round 2 disease-specialist re-review (testicular GCT) of the author's fixes in docs/gu-reviews/fixes-testis-r1.md. Re-read the revised algorithm block against the chapter's sequencing table, Sequencing across lines and supporting text; re-checked trial labels against Landmark evidence/Sources; confirmed every [^n] in the block maps to algo-1 source_ids (citation numbers identical) and the algo-1 text reflects the revised tree; confirmed source-audit.json is otherwise semantically identical to origin/main; confirmed git diff vs origin/main removes only the '## Therapy sequencing' heading lines (plus one blank line in stage-is-ii); confirmed the revised changelog line is truthful. content_hash recomputed with validate_reviews.content_hash and matches algo-r2-hashes-kidney-testis-supportive.json. No DailyMed label read (no label-status claims); NCCN not used. Rest of chapter not re-reviewed. No new errors.",
+  "checks": [
+   "EP-016",
+   "EP-001",
+   "EP-004",
+   "EP-005",
+   "EP-006",
+   "fidelity-to-sequencing-table",
+   "qualifiers-retained",
+   "trial-label-match",
+   "citation-support",
+   "decision-changing-omissions",
+   "moved-text-unchanged",
+   "changelog-truthful",
+   "source-audit-algo-claim",
+   "round-1-findings-verified"
+  ],
+  "preferences_revision": "2026-12-14.1",
+  "preferences_sha256": "ad427e7142994479a7b71690aeb295df1e053671c417507821075b7a1708ca63",
+  "findings": [
+   {
+    "id": "ALG-SP-rm-1",
+    "severity": "minor",
+    "location": "Algorithm, branches 'Rising markers' and 'Seminoma, rising hCG or convincing progression'",
+    "issue": "Overlapping branches: seminoma with rising hCG is already covered by 'Rising markers'. The distinct decision in the chapter is seminoma progressing without hCG rise -> biopsy before salvage. The 'Rising markers' node also drops the chapter's 'expert consideration of resectable exceptional cases'. Not decision-changing.",
+    "fix": "Reword the seminoma branch as '- Seminoma, progression without hCG rise' / 'Biopsy if feasible, then salvage assessment[^1]'; optionally append 'resectable exceptions by expert team' to the rising-markers node.",
+    "status": "resolved",
+    "resolution": "Resolved: 'Rising markers after first line -> Salvage systemic pathway; resectable exceptions by expert team'; seminoma branch is 'progression without hCG rise -> Biopsy if feasible -> Salvage assessment'. No overlap remains."
+   },
+   {
+    "id": "ALG-SP-rm-2",
+    "severity": "minor",
+    "location": "Algorithm, seminoma >3 cm branch",
+    "issue": "PET-negative outcome (surveillance) is implicit; the table says 'Consider FDG-PET'. Thresholds (>3 cm, >=2 months, repeat ~6 weeks if positive without growth) are kept correctly.",
+    "fix": "Optional: add 'PET negative: surveillance[^1]'.",
+    "status": "resolved",
+    "resolution": "Resolved: PET-negative (reassuring; surveillance) and PET-positive without growth (repeat PET ~6 weeks; specialist review [^1][^2]) branches drawn. 27 nodes, slightly above the aim; acceptable because each branch is decision-changing."
+   }
+  ]
+ },
+ {
+  "role": "disease-specialist",
+  "chapter": "gu/testis/stage-I-gct",
+  "content_hash": "454aa38d1c27b5163b1904058410c466d891ddd0c83fe466d93ddf9c93a23fac",
+  "status": "approved",
+  "scope": "Round 2 disease-specialist re-review (testicular GCT) of the author's fixes in docs/gu-reviews/fixes-testis-r1.md. Re-read the revised algorithm block against the chapter's sequencing table, Sequencing across lines and supporting text; re-checked trial labels against Landmark evidence/Sources; confirmed every [^n] in the block maps to algo-1 source_ids (citation numbers identical) and the algo-1 text reflects the revised tree; confirmed source-audit.json is otherwise semantically identical to origin/main; confirmed git diff vs origin/main removes only the '## Therapy sequencing' heading lines (plus one blank line in stage-is-ii); confirmed the revised changelog line is truthful. content_hash recomputed with validate_reviews.content_hash and matches algo-r2-hashes-kidney-testis-supportive.json. No DailyMed label read (no label-status claims); NCCN not used. Rest of chapter not re-reviewed. New marker gate checked: correct (persistent/rising markers after expected decline = stage IS, not stage I). No new errors.",
+  "checks": [
+   "EP-016",
+   "EP-001",
+   "EP-004",
+   "EP-005",
+   "EP-006",
+   "fidelity-to-sequencing-table",
+   "qualifiers-retained",
+   "trial-label-match",
+   "citation-support",
+   "decision-changing-omissions",
+   "moved-text-unchanged",
+   "changelog-truthful",
+   "source-audit-algo-claim",
+   "round-1-findings-verified"
+  ],
+  "preferences_revision": "2026-12-14.1",
+  "preferences_sha256": "ad427e7142994479a7b71690aeb295df1e053671c417507821075b7a1708ca63",
+  "findings": [
+   {
+    "id": "ALG-SP-s1-1",
+    "severity": "major",
+    "location": "Algorithm, node 'NSGCT, highly selected, specialist center' -> 'Primary nerve-sparing RPLND -> Surveillance or pathology-directed care {AH 01/94}[^3][^4]'",
+    "issue": "Two problems on one node. (a) Trial label misattributes support: in AH 01/94 RPLND was the comparator arm and had inferior 2-year RFS (91.87% vs 99.46% with one BEP cycle; 15 vs 2 recurrences)[^3]. Under EP-016 the red label names the supporting trial, so a fellow would read AH 01/94 as evidence for RPLND. (b) Dropped selection qualifier: the chapter's table defines 'highly selected' as chemotherapy contraindication or teratoma with somatic-type malignancy[^4][^5]; 'highly selected' alone does not tell the reader who gets RPLND instead of BEP or surveillance.",
+    "fix": "Remove {AH 01/94} from the RPLND node (keep [^3][^4], or annotate 'comparator arm in AH 01/94'), and change the branch to '- NSGCT, chemo contraindicated or teratoma with somatic-type malignancy' with 'Specialist-center nerve-sparing RPLND -> Surveillance or pathology-directed care[^4][^5]'.",
+    "status": "resolved",
+    "resolution": "Resolved: {AH 01/94} removed from the RPLND node; branch now 'NSGCT, chemotherapy contraindicated or teratoma with somatic-type malignancy' -> specialist-center nerve-sparing RPLND [^4][^5], matching the chapter table's selection criteria. {AH 01/94} remains only on the one-cycle BEP node, which it supports."
+   },
+   {
+    "id": "ALG-SP-s1-2",
+    "severity": "minor",
+    "location": "Algorithm, branch 'Persistently elevated or rising AFP/hCG' under '? Histology'",
+    "issue": "The root node already requires normalized markers, so this branch contradicts its parent and is not a histology branch. Clinically correct (stage IS, not stage I).",
+    "fix": "Move it above the decision as a gate: '? Post-orchiectomy markers' - 'Persistently elevated or rising' -> 'Not stage I; see stage IS chapter[^4][^10]'; - 'Normalized' -> histology decision.",
+    "status": "resolved",
+    "resolution": "Resolved: root is now 'Orchiectomy; conventional staging negative' with a '? Markers after orchiectomy' gate (persistent/rising -> stage IS [^4][^10]; normalized after expected decline -> histology decision). No longer contradicts its parent."
+   },
+   {
+    "id": "ALG-SP-s1-3",
+    "severity": "minor",
+    "location": "Algorithm, seminoma carboplatin node {TE19}",
+    "issue": "Correct dose and cap (AUC 7 x 1). The chapter's boundary that TE19 compared carboplatin with radiotherapy, not surveillance, and that no survival advantage over surveillance is established, is not visible; acceptable in a figure since the table adjacent states it.",
+    "fix": "Optional: append '(vs RT; no OS gain vs surveillance)'.",
+    "status": "resolved",
+    "resolution": "Resolved: carboplatin node reads '(vs RT; no OS gain vs surveillance)', dose and one-cycle cap retained."
+   }
+  ]
+ },
+ {
+  "role": "disease-specialist",
+  "chapter": "gu/testis/stage-is-ii",
+  "content_hash": "18a5d272bc8b57771bacb7ee1790cce8471923244ac74cdc21b92a4fed304954",
+  "status": "approved",
+  "scope": "Round 2 disease-specialist re-review (testicular GCT) of the author's fixes in docs/gu-reviews/fixes-testis-r1.md. Re-read the revised algorithm block against the chapter's sequencing table, Sequencing across lines and supporting text; re-checked trial labels against Landmark evidence/Sources; confirmed every [^n] in the block maps to algo-1 source_ids (citation numbers identical) and the algo-1 text reflects the revised tree; confirmed source-audit.json is otherwise semantically identical to origin/main; confirmed git diff vs origin/main removes only the '## Therapy sequencing' heading lines (plus one blank line in stage-is-ii); confirmed the revised changelog line is truthful. content_hash recomputed with validate_reviews.content_hash and matches algo-r2-hashes-kidney-testis-supportive.json. No DailyMed label read (no label-status claims); NCCN not used. Rest of chapter not re-reviewed. Restructured single tree checked node by node: borderline-marker/equivocal-node branch (restage seminoma 6-8 wk, NSGCT ~6 wk; treat only confirmed disease) matches the chapter rows and surveillance table; RT doses (IIA 30 Gy, IIB 36 Gy) and SEMS qualifiers retained; the shared chemotherapy entry (stage IS with contralateral tumor excluded, marker-positive NSGCT not for primary RPLND, seminoma IIA/B) leads to the IGCCCG gate with correct cycle counts and bleomycin alternatives (good: BEP x3 / EP x4; intermediate/poor: BEP x4 / VIP x4, poor risk at expert center). 'Unequivocal' persistence is carried by the separate borderline branch, so no qualifier is lost. No new errors.",
+  "checks": [
+   "EP-016",
+   "EP-001",
+   "EP-004",
+   "EP-005",
+   "EP-006",
+   "fidelity-to-sequencing-table",
+   "qualifiers-retained",
+   "trial-label-match",
+   "citation-support",
+   "decision-changing-omissions",
+   "moved-text-unchanged",
+   "changelog-truthful",
+   "source-audit-algo-claim",
+   "round-1-findings-verified"
+  ],
+  "preferences_revision": "2026-12-14.1",
+  "preferences_sha256": "ad427e7142994479a7b71690aeb295df1e053671c417507821075b7a1708ca63",
+  "findings": [
+   {
+    "id": "ALG-SP-s2-1",
+    "severity": "minor",
+    "location": "Algorithm, node 'Selected, nodes 1-3 cm, high-volume center: RPLND, preferably in a study {SEMS}'",
+    "issue": "Keeps the decision qualifiers (1-3 cm nodes, high-volume center, study). Drops the chapter's counseling qualifier 'higher chance of needing subsequent salvage treatment' (SEMS 2-year recurrence 22%). Not decision-changing for eligibility.",
+    "fix": "Optional: append '; higher relapse risk' to the node.",
+    "status": "resolved",
+    "resolution": "Resolved: SEMS node adds 'higher salvage need'; 1-3 cm, high-volume center and study qualifiers retained."
+   },
+   {
+    "id": "ALG-SP-s2-2",
+    "severity": "minor",
+    "location": "Algorithm, node 'Confirmed marker-negative stage IIA NSGCT' -> 'Nerve-sparing RPLND ...'",
+    "issue": "'Expert' (center) qualifier from the table row is dropped; 'up to 2 cycles BEP/EP by pathology' correctly kept.",
+    "fix": "Write 'Expert nerve-sparing RPLND -> ...'.",
+    "status": "resolved",
+    "resolution": "Resolved: now 'Expert nerve-sparing RPLND'."
+   },
+   {
+    "id": "ALG-SP-s2-3",
+    "severity": "minor",
+    "location": "Algorithm, IGCCCG chemotherapy gate",
+    "issue": "Doses/caps correct (BEP x3 or EP x4 good risk; BEP x4 or VIP x4 if bleomycin contraindicated). The seminoma IIA/B chemotherapy node repeats the good-risk gate content; duplication only.",
+    "fix": "Optional: replace the seminoma chemotherapy node with 'Cisplatin chemotherapy (good-risk gate below)[^2]'.",
+    "status": "resolved",
+    "resolution": "Resolved: duplicate seminoma chemotherapy node removed; seminoma IIA/B enters the shared IGCCCG branch."
+   }
+  ]
+ },
+ {
+  "role": "disease-specialist",
+  "chapter": "gu/testis/survivorship",
+  "content_hash": "ff634eacaafc09f410195b7e00cafbc2f60a206605e57d84d5fe1c240a85b14b",
+  "status": "approved",
+  "scope": "Round 2 disease-specialist re-review (testicular GCT) of the author's fixes in docs/gu-reviews/fixes-testis-r1.md. Re-read the revised algorithm block against the chapter's sequencing table, Sequencing across lines and supporting text; re-checked trial labels against Landmark evidence/Sources; confirmed every [^n] in the block maps to algo-1 source_ids (citation numbers identical) and the algo-1 text reflects the revised tree; confirmed source-audit.json is otherwise semantically identical to origin/main; confirmed git diff vs origin/main removes only the '## Therapy sequencing' heading lines (plus one blank line in stage-is-ii); confirmed the revised changelog line is truthful. content_hash recomputed with validate_reviews.content_hash and matches algo-r2-hashes-kidney-testis-supportive.json. No DailyMed label read (no label-status claims); NCCN not used. Rest of chapter not re-reviewed. Prevention, fertility and handoff are now top-level lines; content unchanged. No new errors.",
+  "checks": [
+   "EP-016",
+   "EP-001",
+   "EP-004",
+   "EP-005",
+   "EP-006",
+   "fidelity-to-sequencing-table",
+   "qualifiers-retained",
+   "trial-label-match",
+   "citation-support",
+   "decision-changing-omissions",
+   "moved-text-unchanged",
+   "changelog-truthful",
+   "source-audit-algo-claim",
+   "round-1-findings-verified"
+  ],
+  "preferences_revision": "2026-12-14.1",
+  "preferences_sha256": "ad427e7142994479a7b71690aeb295df1e053671c417507821075b7a1708ca63",
+  "findings": [
+   {
+    "id": "ALG-SP-surv-1",
+    "severity": "minor",
+    "location": "Algorithm, node 'Stage I seminoma, surveillance or after carboplatin/RT' -> 'Markers + MRI or CT, EAU minimum schedule {TRISST}'",
+    "issue": "TRISST enrolled stage I seminoma on surveillance with no adjuvant treatment; the label sits on a node that also covers post-carboplatin/RT patients, whose schedule comes from EAU[^1] only. The chapter's qualifier that MRI replaces CT 'in experienced centers' is also dropped.",
+    "fix": "Split or annotate: 'MRI (experienced center) or CT; EAU schedule[^1]; MRI and 3-scan data in surveillance patients {TRISST}[^2]'.",
+    "status": "resolved",
+    "resolution": "Resolved: stage I seminoma split; {TRISST} only on the surveillance node with 'MRI (experienced center) or CT'; post-carboplatin/RT node has EAU schedule [^1] and no trial label."
+   },
+   {
+    "id": "ALG-SP-surv-2",
+    "severity": "minor",
+    "location": "Changelog line 2026-12-14; source-audit.json",
+    "issue": "Changelog is truthful (no sequencing section existed to merge; none claimed). The algorithm also restates the EAU follow-up table, which the source-audit review_scope states but the changelog does not. source-audit.json existing claims/readouts were reflowed (whitespace only; verified semantically identical to origin/main).",
+    "fix": "Optional: 'restating the sequencing table and EAU follow-up schedule'.",
+    "status": "resolved",
+    "resolution": "Resolved: changelog now says the figure restates the care-component table and the EAU follow-up schedules; source-audit whitespace reflow reverted (diff now only algo-1 and the review_scope sentence)."
+   }
+  ]
+ }
+]

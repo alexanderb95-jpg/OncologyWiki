@@ -1,48 +1,164 @@
 {
-  "reviews": [
+ "author_ids": [
+  "/root",
+  "/root/renal_other_author",
+  "/root/takeaways_nonprostate",
+  "abbc1488a6affef2a",
+  "a5c722c05e62815e7",
+  "a7180b7187f65de7d",
+  "claude-coordinator-gu-algo-20261214"
+ ],
+ "reviews": [
+  {
+   "role": "disease-specialist",
+   "reviewer_id": "a3cc23c7f3d4680d4",
+   "status": "approved",
+   "content_hash": "4fd99d77c2ab9d688143675a6350c45a1de3a5c43c4600bb4b8ac880a1c2fcd9",
+   "reviewed_at": "2026-12-14T18:50:29-05:00",
+   "reviewed_at_basis": "modification time of docs/gu-reviews/rounds/testis-specialist-r3.json",
+   "rounds": [
+    "docs/gu-reviews/rounds/testis-specialist-r1.json",
+    "docs/gu-reviews/rounds/testis-specialist-r2.json",
+    "docs/gu-reviews/rounds/testis-specialist-r3.json"
+   ],
+   "scope": "Round 3 final confirmation (disease specialist, testicular GCT). Only change since my round-2 approval (hash 18a5d272...) is the 'Review scope:' header line. Verified by copying the chapter, restoring the origin/main 'Review scope:' line, and recomputing validate_reviews.content_hash: it reproduces the round-2 hash exactly, so nothing else in the hashed content changed. Current content_hash recomputed and matches algo-r3-hashes.json. New line checked: it begins '2026-12-14: treatment-selection algorithm and merged sequencing section independently reviewed by a disease specialist and a journal editor', keeps the prior scope verbatim after 'Earlier scope:', and drops the stale 'Independent specialist/editor review pending.' The review claim is accurate: specialist round 2 (testis-specialist-r2.json) and editor round 2 (testis-editor-r2.json) both approved the round-2 hash.",
+   "checks": [
+    "EP-010",
+    "EP-016",
+    "header-review-scope-accuracy",
+    "no-other-change-since-r2"
+   ],
+   "preferences_revision": "2026-12-14.1",
+   "preferences_sha256": "ad427e7142994479a7b71690aeb295df1e053671c417507821075b7a1708ca63",
+   "findings": [
     {
-      "role": "disease-specialist",
-      "reviewer_id": "/root/takeaway_specialist",
-      "status": "approved",
-      "content_hash": "876ca54213427fce479e76ae7369127b43453cc030fc39ad83dd1123512ceb60",
-      "reviewed_at": "2026-10-26T15:11:59.457789+00:00",
-      "preferences_revision": "2026-10-26.3",
-      "preferences_sha256": "a19bf8d926bb6f141246c312095afce5af48350d4053b54e5f5005fcddb214e9",
-      "scope": "Presentation-only landmark evidence header relabeling and changelog. Compared final evidence, paired phrase and ledger against pre-edit baseline. Retained clinical content is not newly recertified; NCCN bibliography completeness is not certified.",
-      "checks": [
-        "EP-001, EP-004, EP-005, EP-006, EP-009, EP-012 and EP-013 read and applied within scope",
-        "No numerical outcome, comparator, duration, applicability qualification or source citation changed",
-        "Paired phrase and clinical ledger unchanged",
-        "Clinical review dates retained; source-access limits retained"
-      ],
-      "findings": []
+     "id": "ALG-SP-s2-1",
+     "severity": "minor",
+     "location": "Algorithm, node 'Selected, nodes 1-3 cm, high-volume center: RPLND, preferably in a study {SEMS}'",
+     "issue": "Keeps the decision qualifiers (1-3 cm nodes, high-volume center, study). Drops the chapter's counseling qualifier 'higher chance of needing subsequent salvage treatment' (SEMS 2-year recurrence 22%). Not decision-changing for eligibility.",
+     "fix": "Optional: append '; higher relapse risk' to the node.",
+     "status": "resolved",
+     "resolution": "Resolved: SEMS node adds 'higher salvage need'; 1-3 cm, high-volume center and study qualifiers retained."
     },
     {
-      "role": "journal-editor",
-      "reviewer_id": "/root/takeaway_editor",
-      "status": "approved",
-      "content_hash": "876ca54213427fce479e76ae7369127b43453cc030fc39ad83dd1123512ceb60",
-      "reviewed_at": "2026-10-26T15:15:38.650296+00:00",
-      "scope": "Scoped editorial review of landmark/key evidence table headings and cited takeaway reorganization against /tmp/handbook-takeaway-baseline. Checked current table text, retained outcome/duration/comparator cells, paired phrase preservation and presentation provenance mappings where added. Does not recertify legacy claims or NCCN bibliography completeness.",
-      "checks": [
-        "EP-001 concise specialist utility",
-        "EP-002 restrained emphasis",
-        "EP-004 source-adjacent citation preservation",
-        "EP-005 comparator and applicability limits retained",
-        "EP-006 planned duration and DOR unchanged",
-        "EP-009 interpretation does not imply equivalence or causality",
-        "EP-012 explicit takeaway/interpretation table content",
-        "EP-013 no claim of completed NCCN audit",
-        "Inspected changed row structure and interpretation in context; no new malformed landmark row found"
-      ],
-      "findings": [],
-      "preferences_revision": "2026-10-26.3",
-      "preferences_sha256": "a19bf8d926bb6f141246c312095afce5af48350d4053b54e5f5005fcddb214e9"
+     "id": "ALG-SP-s2-2",
+     "severity": "minor",
+     "location": "Algorithm, node 'Confirmed marker-negative stage IIA NSGCT' -> 'Nerve-sparing RPLND ...'",
+     "issue": "'Expert' (center) qualifier from the table row is dropped; 'up to 2 cycles BEP/EP by pathology' correctly kept.",
+     "fix": "Write 'Expert nerve-sparing RPLND -> ...'.",
+     "status": "resolved",
+     "resolution": "Resolved: now 'Expert nerve-sparing RPLND'."
+    },
+    {
+     "id": "ALG-SP-s2-3",
+     "severity": "minor",
+     "location": "Algorithm, IGCCCG chemotherapy gate",
+     "issue": "Doses/caps correct (BEP x3 or EP x4 good risk; BEP x4 or VIP x4 if bleomycin contraindicated). The seminoma IIA/B chemotherapy node repeats the good-risk gate content; duplication only.",
+     "fix": "Optional: replace the seminoma chemotherapy node with 'Cisplatin chemotherapy (good-risk gate below)[^2]'.",
+     "status": "resolved",
+     "resolution": "Resolved: duplicate seminoma chemotherapy node removed; seminoma IIA/B enters the shared IGCCCG branch."
     }
-  ],
-  "author_ids": [
-    "/root",
-    "/root/renal_other_author",
-    "/root/takeaways_nonprostate"
-  ]
+   ]
+  },
+  {
+   "role": "journal-editor",
+   "reviewer_id": "acb8ec5115d097249",
+   "status": "approved",
+   "content_hash": "4fd99d77c2ab9d688143675a6350c45a1de3a5c43c4600bb4b8ac880a1c2fcd9",
+   "reviewed_at": "2026-12-14T18:49:44-05:00",
+   "reviewed_at_basis": "modification time of docs/gu-reviews/rounds/prostate-testis-editor-r3.json",
+   "rounds": [
+    "docs/gu-reviews/rounds/prostate-testis-editor-r1.json",
+    "docs/gu-reviews/rounds/testis-editor-r2.json",
+    "docs/gu-reviews/rounds/prostate-testis-editor-r3.json"
+   ],
+   "scope": "Journal-editor final confirmation, round 3. The only change since round 2 is the header \"Review scope:\" line. Verified: (1) the current content_hash matches algo-r3-hashes.json. (2) Putting the origin/main Review scope line back into the current evidence.md reproduces the round-2 content hash exactly, so the header line is the only byte change since round-2 approval. (3) The text after \"Earlier scope:\" is the original scope text, unchanged, except that the stale sentence \"Independent specialist/editor review pending.\" was dropped where it existed. (4) The new opening sentence matches what was reviewed (mCRPC also correctly records the pembrolizumab TMB-high ≥13 mut/Mb correction). Open minor findings from round 2 are carried forward unchanged. None blocks approval.",
+   "checks": [
+    "EP-016",
+    "EP-001",
+    "EP-002",
+    "EP-005",
+    "EP-006",
+    "concision",
+    "fellow-readability",
+    "terminology-consistency",
+    "citation-adjacency",
+    "merged-section-coherence",
+    "changelog-accuracy",
+    "header-review-scope-accuracy",
+    "no-other-change-since-r2"
+   ],
+   "preferences_revision": "2026-12-14.1",
+   "preferences_sha256": "ad427e7142994479a7b71690aeb295df1e053671c417507821075b7a1708ca63",
+   "findings": [
+    {
+     "id": "ED-s2-1",
+     "severity": "minor",
+     "location": "Algorithm, three separate top-level roots",
+     "issue": "\"Systemic chemotherapy by IGCCCG risk\" in the first tree does not visibly connect to the separate \"IGCCCG chemotherapy gate\" tree. The seminoma alternatives also start with \"Or ...\".",
+     "fix": "Label the gate \"? IGCCCG chemotherapy gate (from chemotherapy branches)\". Drop the leading \"Or\": \"RT after radiation-oncology review: IIA 30 Gy, IIB 36 Gy\".",
+     "status": "resolved",
+     "resolution": "Resolved: now one tree. All chemotherapy entry points lead into the IGCCCG decision, each regimen chains to restaging and the residual-mass pathway, and the leading \"Or\" is gone."
+    },
+    {
+     "id": "ED-s2-2",
+     "severity": "minor",
+     "location": "Selection table (pre-existing, outside this pass)",
+     "issue": "Missing spaces: \"IIA30 Gy, IIB36 Gy\", \"nodes1–3 cm\", \"approximately6 weeks\", \"up to2 cycles\". This does not block approval.",
+     "fix": "Fix in a presentation-only pass.",
+     "status": "resolved",
+     "resolution": "Resolved (deferred, accepted): leave for a presentation-only pass."
+    },
+    {
+     "id": "ED-s2-3",
+     "severity": "minor",
+     "location": "Algorithm, branch \"Chemotherapy: stage IS (contralateral tumor excluded), marker-positive NSGCT (not primary RPLND) or seminoma IIA/B\"",
+     "issue": "The merged entry branch is about 18 words, more than twice the label target. All its qualifiers matter, so this does not block approval.",
+     "fix": "Optional: \"Chemotherapy: stage IS, marker-positive NSGCT, or seminoma IIA/B\", keeping \"contralateral tumor excluded\" in the IGCCCG decision or the repeat-markers branch.",
+     "status": "open"
+    }
+   ]
+  }
+ ],
+ "prior_reviews": [
+  {
+   "role": "disease-specialist",
+   "reviewer_id": "/root/takeaway_specialist",
+   "status": "approved",
+   "content_hash": "876ca54213427fce479e76ae7369127b43453cc030fc39ad83dd1123512ceb60",
+   "reviewed_at": "2026-10-26T15:11:59.457789+00:00",
+   "preferences_revision": "2026-10-26.3",
+   "preferences_sha256": "a19bf8d926bb6f141246c312095afce5af48350d4053b54e5f5005fcddb214e9",
+   "scope": "Presentation-only landmark evidence header relabeling and changelog. Compared final evidence, paired phrase and ledger against pre-edit baseline. Retained clinical content is not newly recertified; NCCN bibliography completeness is not certified.",
+   "checks": [
+    "EP-001, EP-004, EP-005, EP-006, EP-009, EP-012 and EP-013 read and applied within scope",
+    "No numerical outcome, comparator, duration, applicability qualification or source citation changed",
+    "Paired phrase and clinical ledger unchanged",
+    "Clinical review dates retained; source-access limits retained"
+   ],
+   "findings": []
+  },
+  {
+   "role": "journal-editor",
+   "reviewer_id": "/root/takeaway_editor",
+   "status": "approved",
+   "content_hash": "876ca54213427fce479e76ae7369127b43453cc030fc39ad83dd1123512ceb60",
+   "reviewed_at": "2026-10-26T15:15:38.650296+00:00",
+   "scope": "Scoped editorial review of landmark/key evidence table headings and cited takeaway reorganization against /tmp/handbook-takeaway-baseline. Checked current table text, retained outcome/duration/comparator cells, paired phrase preservation and presentation provenance mappings where added. Does not recertify legacy claims or NCCN bibliography completeness.",
+   "checks": [
+    "EP-001 concise specialist utility",
+    "EP-002 restrained emphasis",
+    "EP-004 source-adjacent citation preservation",
+    "EP-005 comparator and applicability limits retained",
+    "EP-006 planned duration and DOR unchanged",
+    "EP-009 interpretation does not imply equivalence or causality",
+    "EP-012 explicit takeaway/interpretation table content",
+    "EP-013 no claim of completed NCCN audit",
+    "Inspected changed row structure and interpretation in context; no new malformed landmark row found"
+   ],
+   "findings": [],
+   "preferences_revision": "2026-10-26.3",
+   "preferences_sha256": "a19bf8d926bb6f141246c312095afce5af48350d4053b54e5f5005fcddb214e9"
+  }
+ ]
 }

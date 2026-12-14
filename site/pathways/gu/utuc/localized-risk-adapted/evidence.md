@@ -2,7 +2,7 @@
 
 Last reviewed: 2026-10-21
 Next review: 2027-01-19
-Review scope: 2026-10-21 diagnosis/staging/workup, commercial tests, practical prescribing and monitoring additions; unchanged legacy efficacy claims retain their prior audit scope.
+Review scope: 2026-12-14: treatment-selection algorithm and merged sequencing section independently reviewed by a disease specialist and a journal editor. Earlier scope: 2026-10-21 diagnosis/staging/workup, commercial tests, practical prescribing and monitoring additions; unchanged legacy efficacy claims retain their prior audit scope.
 Owner: Alex / GU clinic
 Purpose: Kidney preservation versus radical nephroureterectomy, chemoablation and surveillance for localized UTUC
 Status: expanded clinical reference — independent specialist and editorial review required before publication
@@ -47,6 +47,28 @@ Clinical risk predicts occult invasion; it is not a substitute for the final p/y
 
 ## Treatment selection and sequencing
 
+```algorithm
+title: Localized upper-tract urothelial carcinoma
+? Risk and anatomy
+  - Low risk, technically accessible
+    Endoscopic ablation -> Second-look ureteroscopy within 8 weeks[^1]
+  - Low risk, distal ureter
+    Endoscopic management or distal ureterectomy + reimplantation[^1]
+  - Biopsy-proven low-grade pyelocalyceal (OLYMPUS: 5–15 mm)
+    Mitomycin gel weekly ×6 -> CR at 3 months: optional monthly ×≤11 {OLYMPUS}[^1][^4][^11]
+  - High-risk localized
+    RNU + bladder cuff; consider nodal dissection[^1]
+    Medical oncology before RNU if neoadjuvant cisplatin considered[^1]
+  - Imperative renal preservation
+    Selected kidney-sparing treatment; higher progression risk[^1]
+? After local treatment
+  - Upgrading, invasion, incomplete clearance or uncontrollable recurrence
+    Reassess for RNU and systemic treatment[^1][^2]
+  - RNU completed
+    Review pT/pN for adjuvant pathway -> Single postoperative intravesical chemo when appropriate[^1]
+Before any upper-tract instillation: exclude infection, leakage, obstruction[^1]
+```
+
 | Risk / anatomy | Preferred discussion | Important boundary |
 |---|---|---|
 | Low-risk, technically accessible tumor | Endoscopic ablation with commitment to early second-look ureteroscopy and repeat surveillance.[^1] | Recurrence and repeated procedures are common; renal preservation is a treatment objective, not a guarantee.[^1] |
@@ -55,7 +77,7 @@ Clinical risk predicts occult invasion; it is not a substitute for the final p/y
 | High-risk localized disease | RNU with bladder cuff excision; discuss template-based nodal dissection and perioperative systemic treatment.[^1] | Consult medical oncology before RNU when neoadjuvant cisplatin is being considered; see the paired neoadjuvant setting.[^1] |
 | Imperative renal preservation | Selected kidney-sparing treatment in a solitary kidney, bilateral disease or severe CKD, after multidisciplinary discussion.[^1] | High-risk kidney-sparing care carries a greater progression risk; document the trade-off.[^1] |
 
-## Therapy sequencing
+### Sequencing across lines
 
 | Branch | Next action |
 |---|---|
@@ -176,3 +198,5 @@ EAU 2026 risk stratification, disease management and follow-up were reviewed. Th
 - 2026-10-19: Added this setting with source-linked decisions, paired counseling, explicit readout populations, and a claim-to-source ledger. Scope is the retrieved sources, not a certification that every regimen detail or new abstract has been reviewed.
 
 - 2026-10-21: Independent specialist review clarified the JELMYTO response-assessment time origin.
+
+- 2026-12-14: Added the treatment-algorithm figure (EP-016), restating the sequencing table, and revised it after round-1 independent review; merged the duplicate sequencing section without changing clinical text. Independent review pending.

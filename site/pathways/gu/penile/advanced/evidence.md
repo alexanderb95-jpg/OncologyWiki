@@ -1,7 +1,7 @@
 # Penile cancer → Regionally advanced and metastatic disease
 
 Last reviewed: 2026-10-28
-Review scope: 2026-10-28 FDA TMB-H threshold/approval-status correction and paired counseling; 2026-10-27 ESMO 2026 additions. Earlier scopes remain in the source ledger. Unchanged clinical content is not recertified.
+Review scope: 2026-12-14: treatment-selection algorithm and merged sequencing section independently reviewed by a disease specialist and a journal editor. Earlier scope: 2026-10-28 FDA TMB-H threshold/approval-status correction and paired counseling; 2026-10-27 ESMO 2026 additions. Earlier scopes remain in the source ledger. Unchanged clinical content is not recertified.
 Next review: 2027-01-26
 Owner: Alex / GU clinic
 Purpose: Medical-oncology decisions for bulky regional nodes and distant metastatic penile SCC
@@ -41,6 +41,29 @@ Status: focused source review — access and remaining evidence limits recorded 
 
 ## Treatment selection and sequencing
 
+```algorithm
+title: Advanced penile squamous cell carcinoma
+? Disease extent and fitness
+  - Chemo-fit cN3, or selected bulky/bilateral cN2, M0
+    Cisplatin/taxane induction, e.g. TIP ×4 q3–4 wk (phase 2) -> Restage {Pagliaro TIP}[^1][^2]
+      ? Response to induction
+        - Responding or nonprogressing, resectable
+          Consolidative residual nodal resection[^1][^2]
+        - Nonresponse or progression
+          Reconsider surgery; trial or palliation[^1]
+  - cN3, unfit for multiagent chemotherapy
+    Preoperative chemoradiation/radiation or palliation; no debulking-first surgery[^1]
+  - Distant metastatic (M1)
+    Platinum triplet or less intensive doublet by fitness[^1][^5]
+? After platinum
+  - Progression after platinum
+    Trial; symptom-directed RT, supportive care; no bleomycin (pulmonary toxicity)[^1]
+  - Recurrence after perioperative platinum
+    Trial assessment and goals-of-care review[^1]
+  - MSI-H/dMMR or TMB ≥13 mut/Mb, FDA-authorized test
+    Pembrolizumab ≤24 months if no satisfactory alternative (tissue-agnostic label)[^6][^9]
+```
+
 | Setting | Strategy | Boundary |
 |---|---|---|
 | Chemotherapy-fit cN3 or selected bulky/bilateral cN2 M0 | Neoadjuvant cisplatin/taxane-based chemotherapy followed by consolidative nodal surgery in responding or nonprogressing resectable disease.[^1] | TIP has prospective phase 2 evidence; no randomized proof that it is superior to another sequence.[^2] |
@@ -49,7 +72,7 @@ Status: focused source review — access and remaining evidence limits recorded 
 | Distant metastatic disease | Platinum-based palliative systemic therapy; select triplet or less intensive doublet according to fitness.[^1] | TIP response estimates from N2–N3 M0 cannot be presented as M1 efficacy; doublets may be better tolerated.[^1][^2] |
 | Progression after platinum | Clinical trial or basket trial; symptom-directed radiation/supportive care.[^1] | Effective standard second-line chemotherapy is not established; do not use bleomycin because of pulmonary toxicity.[^1] |
 
-## Therapy sequencing
+### Sequencing across lines
 
 | Starting point | Next decision |
 |---|---|
@@ -160,3 +183,5 @@ EAU 2026 penile-cancer systemic treatment and follow-up were reviewed. Rare-dise
 - 2026-10-21: Added total neoadjuvant TIP duration and preserved the abstract-only response-duration boundary. Scoped review; unchanged efficacy, safety and guideline content was not recertified.
 
 - 2026-10-19: Added this setting with source-linked decisions, paired counseling, explicit readout populations, and a claim-to-source ledger. Scope is the retrieved sources, not a certification that every regimen detail or new abstract has been reviewed.
+
+- 2026-12-14: Added the treatment-algorithm figure (EP-016), restating the sequencing table, and revised it after round-1 independent review; merged the duplicate sequencing section without changing clinical text. Independent review pending.

@@ -196,6 +196,72 @@
       "retrieved_at": "2026-10-27",
       "location": "PDF page 1, Methods, Results and Conclusions",
       "local_cache": "non-portable retrieval path omitted"
+    },
+    {
+      "title": "Vulsteke et al. (2026). EV-303 / KEYNOTE-905. *New England Journal of Medicine*. PMID: 41707170",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41707170/",
+      "location": "Abstract Methods: 9 EV and 17 pembrolizumab cycles; surgery after 3 (location reused from ledger entry duration-20261021-10, same publication)",
+      "access": "abstract-only",
+      "pmid": "41707170",
+      "doi": "10.1056/NEJMoa2511674",
+      "retrieved_at": "2026-10-21",
+      "id": "algo-src-1",
+      "citation_number": 1
+    },
+    {
+      "title": "EV-304 / KEYNOTE-B15 (2026). *New England Journal of Medicine*. PMID: 42485627",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42485627/",
+      "location": "Abstract Methods: 4 preoperative cycles; 5 EV and 13 pembrolizumab postoperative cycles (location reused from ledger entry duration-20261021-11, same publication)",
+      "access": "abstract-only",
+      "pmid": "42485627",
+      "doi": "10.1056/NEJMoa2601486",
+      "retrieved_at": "2026-10-21",
+      "id": "algo-src-2",
+      "citation_number": 2
+    },
+    {
+      "title": "Powles et al. (2024). NIAGARA. *New England Journal of Medicine*. PMID: 39282910",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/39282910/",
+      "location": "Abstract Methods: 4 q3-week neoadjuvant and 8 q4-week adjuvant cycles (location reused from ledger entry duration-20261021-12, same publication)",
+      "access": "abstract-only",
+      "pmid": "39282910",
+      "doi": "10.1056/NEJMoa2408154",
+      "retrieved_at": "2026-10-21",
+      "id": "algo-src-3",
+      "citation_number": 3
+    },
+    {
+      "title": "NCCN Bladder Cancer",
+      "url": "https://www.nccn.org/guidelines/guidelines-detail?category=1&id=1417",
+      "location": "NCCN guideline link carried from the chapter; license-restricted, not read for AI review.",
+      "access": "license-restricted, not read",
+      "pmid": null,
+      "doi": null,
+      "retrieved_at": null,
+      "id": "algo-src-5",
+      "citation_number": 5
+    },
+    {
+      "title": "EAU Muscle-invasive and metastatic bladder cancer guideline",
+      "url": "https://uroweb.org/guidelines/muscle-invasive-and-metastatic-bladder-cancer",
+      "location": "Ledger entry added 2026-12-14 to link the algorithm claim to an evidence.md source that had no source-audit.json entry; supporting location not recorded in this pass and needs reviewer verification",
+      "access": "not recorded",
+      "pmid": null,
+      "doi": null,
+      "retrieved_at": null,
+      "id": "algo-src-6",
+      "citation_number": 6
+    },
+    {
+      "title": "AUA/ASCO/ASTRO/SUO MIBC guideline",
+      "url": "https://www.auanet.org/guidelines-and-quality/guidelines/bladder-cancer-non-metastatic-muscle-invasive-guideline",
+      "location": "Ledger entry added 2026-12-14 to link the algorithm claim to an evidence.md source that had no source-audit.json entry; supporting location not recorded in this pass and needs reviewer verification",
+      "access": "not recorded",
+      "pmid": null,
+      "doi": null,
+      "retrieved_at": null,
+      "id": "algo-src-7",
+      "citation_number": 7
     }
   ],
   "claims": [
@@ -662,6 +728,25 @@
         "Conference abstract supports only reported analysis. No new prescribing approval inferred. Unchanged legacy claims not recertified.",
         "Abstract grade ≥3 TRAEs 45.9% versus 49.5% differs from ESMO news summary 50.0% versus 49.5%. Retained explicitly abstract-reported values pending full report/slide reconciliation."
       ]
+    },
+    {
+      "id": "algo-1",
+      "file": "evidence.md",
+      "section": "Treatment selection and sequencing",
+      "text": "Resectable muscle-invasive bladder cancer: New obstruction or borderline renal function; Yes; Relieve obstruction → Restage renal function and cisplatin eligibility; Cisplatin eligibility, cystectomy planned; Cisplatin-eligible, resectable; Durvalumab + GC ×4 → Cystectomy → Durvalumab ×8 (NIAGARA); Or EV + pembrolizumab ×4 → Cystectomy → EV ×5 + pembrolizumab ×13 (EV-304); Alternatives, not sequential strategies; Cisplatin-ineligible or declining cisplatin, resectable; EV + pembrolizumab ×3 → Cystectomy → EV ×6 + pembrolizumab ×14 (EV-303); Not a cystectomy candidate, or declining cystectomy; Bladder-preservation pathway; trial estimates do not apply",
+      "source_ids": [
+        "algo-src-1",
+        "algo-src-2",
+        "algo-src-3",
+        "algo-src-5",
+        "algo-src-6",
+        "algo-src-7",
+        "duration-20261021-10",
+        "duration-20261021-11",
+        "duration-20261021-12"
+      ],
+      "location": "Algorithm restates sequencing table rows; see cited source locations",
+      "verification": "author-source-checked-review-pending"
     }
   ],
   "readouts": [
@@ -729,7 +814,7 @@
     }
   ],
   "searched_at": "2026-10-21",
-  "review_scope": "; 2026-10-21 scoped update: disease-state definition and all landmark planned treatment/response durations; other claims retain prior review scope; 2026-10-21 handbook clinical-front-matter and operational prescribing expansion; independent review pending",
+  "review_scope": "; 2026-10-21 scoped update: disease-state definition and all landmark planned treatment/response durations; other claims retain prior review scope; 2026-10-21 handbook clinical-front-matter and operational prescribing expansion; independent review pending | 2026-12-14 algorithm pass (claude-author-gu-urothelial-algorithm-20261214): added the EP-016 treatment-algorithm figure at the top of Treatment selection and sequencing, restating the chapter's sequencing rows with their existing citations and merged Therapy sequencing into it as \"Sequencing across lines\" unchanged; no clinical content changed; review dates unchanged; independent review pending. | 2026-12-14 round-1 revision (claude-author-gu-urothelial-algorithm-20261214): algorithm revised to address round-1 specialist and editor findings, restating existing chapter content; algo-src ledger stubs completed where a duplicate full entry exists.",
   "queries": [
     {
       "query": "Named landmark-trial PubMed/PMC primary reports and updates; treatment duration / stopping criteria / duration of response; NCI bladder TNM or EAU UTUC staging",

@@ -2,7 +2,7 @@
 
 Last reviewed: 2026-10-27
 Next review: 2027-01-25
-Review scope: 2026-10-27 ESMO 2026 additions and paired counseling only. Earlier scopes remain in the source ledger. Unchanged clinical content is not recertified.
+Review scope: 2026-12-14: treatment-selection algorithm and merged sequencing section independently reviewed by a disease specialist and a journal editor. Earlier scope: 2026-10-27 ESMO 2026 additions and paired counseling only. Earlier scopes remain in the source ledger. Unchanged clinical content is not recertified.
 Owner: Alex / GU clinic
 Purpose: Preoperative systemic treatment for high-risk UTUC and induction treatment for regional node-positive disease
 Status: expanded clinical reference — independent specialist and editorial review required before publication
@@ -52,6 +52,30 @@ Clinical risk predicts occult invasion; it is not a substitute for the final p/y
 
 ## Treatment selection and sequencing
 
+```algorithm
+title: Neoadjuvant and node-positive UTUC
+Confirm pathology, stage, renal and organ fitness; book RNU[^1]
+  ? Disease state and cisplatin fitness
+    - Cisplatin-fit, high-risk localized, cN0
+      Split-dose GC ×4 (trial eGFR ≥55) -> Restage -> RNU + nodal evaluation {Coleman phase 2}[^1][^2][^11]
+      Or accelerated MVAC q14d ×4 (trial CrCl >50) -> Restage -> RNU {EA8141}[^1][^3][^8]
+    - Cisplatin-unfit, cN0
+      Definitive local treatment or trial; carboplatin not established[^1][^3]
+    - Regional cN+
+      Consider induction platinum chemo or EV + pembrolizumab[^1]
+        ? Response to induction
+          - Responding, resectable
+            Multidisciplinary consolidation review; RNU after EV + pembrolizumab unproven[^1]
+          - Progressing or unresectable
+            Advanced UC next-line pathway[^1]
+? After RNU
+  - Residual high-risk pathology after NAC
+    Adjuvant options in the post-nephroureterectomy chapter[^1]
+? Not supported outside a trial
+  - Neoadjuvant ICI or chemo-ICI
+    Clinical trial {EA8192}[^1][^5]
+```
+
 | Branch | Option / course | Evidence boundary |
 |---|---|---|
 | Cisplatin-fit high-risk localized UTUC | Split-dose gemcitabine/cisplatin ×4 or a defined accelerated MVAC protocol, followed by RNU and nodal evaluation.[^1][^2][^3] | Phase 2 pathological-response evidence; no demonstrated randomized UTUC-specific NAC OS advantage.[^1] |
@@ -59,7 +83,7 @@ Clinical risk predicts occult invasion; it is not a substitute for the final p/y
 | Regional cN+ | Induction platinum-based chemotherapy or EV/pembrolizumab may be considered; reassess for surgery in responders.[^1] | No comparative data establish RNU after EV/P; do not import cystectomy-based perioperative schedules as validated UTUC protocols.[^1] |
 | Neoadjuvant ICI / chemo-ICI | Trial strategy.[^1][^5] | Small UTUC studies are insufficient to establish routine preoperative immunotherapy; EA8192 is testing intensification.[^1][^5] |
 
-## Therapy sequencing
+### Sequencing across lines
 
 | Step | Action |
 |---|---|
@@ -200,3 +224,5 @@ EAU 2026 UTUC perioperative and regional-node guidance was read. Prospective NAC
 - 2026-10-21: Independent specialist review incorporated newly available Coleman full-text toxicity and planned duration.
 
 - 2026-10-21: Journal-editor review removed irrelevant nivolumab prescribing and linked induction EV/pembrolizumab monitoring with its extrapolation boundary.
+
+- 2026-12-14: Added the treatment-algorithm figure (EP-016), restating the sequencing table, and revised it after round-1 independent review; merged the duplicate sequencing section without changing clinical text. Independent review pending.

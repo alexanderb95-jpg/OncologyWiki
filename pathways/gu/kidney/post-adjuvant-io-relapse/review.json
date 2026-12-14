@@ -1,48 +1,137 @@
 {
-  "reviews": [
+ "author_ids": [
+  "/root",
+  "/root/renal_other_author",
+  "/root/takeaways_nonprostate",
+  "abbc1488a6affef2a",
+  "a5c722c05e62815e7",
+  "a7180b7187f65de7d",
+  "claude-coordinator-gu-algo-20261214"
+ ],
+ "reviews": [
+  {
+   "role": "disease-specialist",
+   "reviewer_id": "afc8089fcd20cd17a",
+   "status": "approved",
+   "content_hash": "1a97ed2aa9f4a6a285bfddd1d3f3a0944a3df3740d9697e71691ecdc22d7316c",
+   "reviewed_at": "2026-12-14T18:51:21-05:00",
+   "reviewed_at_basis": "modification time of docs/gu-reviews/rounds/kidney-specialist-r3.json",
+   "rounds": [
+    "docs/gu-reviews/rounds/kidney-specialist-r1.json",
+    "docs/gu-reviews/rounds/kidney-specialist-r2.json",
+    "docs/gu-reviews/rounds/kidney-specialist-r3.json"
+   ],
+   "scope": "Round 3 final confirmation. Content hash recomputed with validate_reviews.content_hash; it matches algo-r4-hashes.json. Proof that nothing else changed: dotphrase.md and source-audit.json have not been modified since my round-2 approval. In evidence.md I replaced the current 'Review scope:' line with the previous line (identical to origin/main) and recomputed the hash. It reproduces the round-2 approved hash (5598f523b16c...) byte for byte, so the header line is the only change. New line reads 'treatment-selection algorithm and merged sequencing section independently reviewed'. Accurate. The earlier scope is kept after 'Earlier scope:'. Dropping 'Independent specialist/editor review pending' is accurate: review-history.json shows the 2026-10-21 diagnostic/workup/prescribing additions were independently approved on 2026-10-21, and the 2026-12-14 algorithm pass is now approved by both roles. 'Last reviewed' and 'Next review' dates are unchanged, which is appropriate for a pass that restates existing content. No clinical text re-reviewed.",
+   "checks": [
+    "EP-010",
+    "EP-016",
+    "header-scope-accuracy",
+    "nothing-else-changed",
+    "hash-recomputed"
+   ],
+   "preferences_revision": "2026-12-14.1",
+   "preferences_sha256": "ad427e7142994479a7b71690aeb295df1e053671c417507821075b7a1708ca63",
+   "findings": [
     {
-      "role": "disease-specialist",
-      "reviewer_id": "/root/takeaway_specialist",
-      "status": "approved",
-      "content_hash": "48ba5e8b4945b8783e4b85ef7aba7901297dc027501f5dd343469249c9e8ddeb",
-      "reviewed_at": "2026-10-26T15:11:59.460837+00:00",
-      "preferences_revision": "2026-10-26.3",
-      "preferences_sha256": "a19bf8d926bb6f141246c312095afce5af48350d4053b54e5f5005fcddb214e9",
-      "scope": "Presentation-only landmark evidence header relabeling and changelog. Compared final evidence, paired phrase and ledger against pre-edit baseline. Retained clinical content is not newly recertified; NCCN bibliography completeness is not certified.",
-      "checks": [
-        "EP-001, EP-004, EP-005, EP-006, EP-009, EP-012 and EP-013 read and applied within scope",
-        "No numerical outcome, comparator, duration, applicability qualification or source citation changed",
-        "Paired phrase and clinical ledger unchanged",
-        "Clinical review dates retained; source-access limits retained"
-      ],
-      "findings": []
+     "id": "KID-SP-pair-1",
+     "severity": "major",
+     "location": "Algorithm, 'Prior adjuvant regimen and timing' branches",
+     "issue": "Round 1: the 'PD1 alone' qualifier was dropped, so patients relapsing after adjuvant pembrolizumab + belzutifan could be routed back to belzutifan. Now fixed: the belzutifan-exposed branch comes first and the pembrolizumab branches say 'alone'.",
+     "fix": "Applied as proposed.",
+     "status": "resolved"
     },
     {
-      "role": "journal-editor",
-      "reviewer_id": "/root/takeaway_editor",
-      "status": "approved",
-      "content_hash": "48ba5e8b4945b8783e4b85ef7aba7901297dc027501f5dd343469249c9e8ddeb",
-      "reviewed_at": "2026-10-26T15:15:38.652371+00:00",
-      "scope": "Scoped editorial review of landmark/key evidence table headings and cited takeaway reorganization against /tmp/handbook-takeaway-baseline. Checked current table text, retained outcome/duration/comparator cells, paired phrase preservation and presentation provenance mappings where added. Does not recertify legacy claims or NCCN bibliography completeness.",
-      "checks": [
-        "EP-001 concise specialist utility",
-        "EP-002 restrained emphasis",
-        "EP-004 source-adjacent citation preservation",
-        "EP-005 comparator and applicability limits retained",
-        "EP-006 planned duration and DOR unchanged",
-        "EP-009 interpretation does not imply equivalence or causality",
-        "EP-012 explicit takeaway/interpretation table content",
-        "EP-013 no claim of completed NCCN audit",
-        "Inspected changed row structure and interpretation in context; no new malformed landmark row found"
-      ],
-      "findings": [],
-      "preferences_revision": "2026-10-26.3",
-      "preferences_sha256": "a19bf8d926bb6f141246c312095afce5af48350d4053b54e5f5005fcddb214e9"
+     "id": "KID-SP-pair-2",
+     "severity": "minor",
+     "location": "Algorithm, belzutifan + lenvatinib node",
+     "issue": "Round 1: the adjuvant-relapse subgroup caveat and EAU [^1] were missing. Both are now added.",
+     "fix": "Applied.",
+     "status": "resolved"
     }
-  ],
-  "author_ids": [
-    "/root",
-    "/root/renal_other_author",
-    "/root/takeaways_nonprostate"
-  ]
+   ]
+  },
+  {
+   "role": "journal-editor",
+   "reviewer_id": "a6a3e105c1f5eda63",
+   "status": "approved",
+   "content_hash": "1a97ed2aa9f4a6a285bfddd1d3f3a0944a3df3740d9697e71691ecdc22d7316c",
+   "reviewed_at": "2026-12-14T18:49:34-05:00",
+   "reviewed_at_basis": "modification time of docs/gu-reviews/rounds/uro-kidney-supportive-editor-r3.json",
+   "rounds": [
+    "docs/gu-reviews/rounds/uro-kidney-supportive-editor-r1.json",
+    "docs/gu-reviews/rounds/uro-kidney-supportive-editor-r2.json",
+    "docs/gu-reviews/rounds/uro-kidney-supportive-editor-r3.json"
+   ],
+   "scope": "Round 3 final confirmation. Diffed every file in the chapter directory against a byte copy taken at my round-2 approval. Read 'Round 2' in fixes-urothelial-r1.md. Rebuilt in a scratch copy: build_wiki.py passed; check_chapter_draft.py shows only pre-existing messages. Content hash recomputed; matches algo-r3-hashes.json. Header 'Review scope:' line read: begins with the 2026-12-14 independent-review statement, keeps the old scope after 'Earlier scope:', and no longer says review is pending. Only change since round 2 is the header line; nothing else in the chapter directory changed.",
+   "checks": [
+    "EP-016",
+    "EP-001",
+    "EP-002",
+    "EP-005",
+    "EP-006",
+    "concision (labels about 8 words)",
+    "terminology consistency with chapter",
+    "trial-label and citation adjacency",
+    "merged Sequencing across lines coherence",
+    "changelog accuracy",
+    "rendered HTML figure (scratch build)",
+    "header review-scope line accuracy",
+    "no other changes since round 2",
+    "content hash matched coordinator"
+   ],
+   "preferences_revision": "2026-12-14.1",
+   "preferences_sha256": "ad427e7142994479a7b71690aeb295df1e053671c417507821075b7a1708ca63",
+   "findings": [
+    {
+     "id": "ALG-ED-kidney-post-adjuvant-io-relapse-1",
+     "severity": "minor",
+     "location": "Algorithm, '? Not supported as routine' / 'Atezolizumab + cabozantinib, nivolumab + tivozanib {CONTACT-03}{TiNivo-2}'",
+     "issue": "The action is a bare regimen list with red trial labels, the same visual form as a recommended regimen; the negative result is not stated (the mRCC chapter does state it).",
+     "fix": "'Adding ICI to TKI: no benefit (atezolizumab + cabozantinib; nivolumab + tivozanib)' keeping the labels and citations.",
+     "status": "open"
+    }
+   ]
+  }
+ ],
+ "prior_reviews": [
+  {
+   "role": "disease-specialist",
+   "reviewer_id": "/root/takeaway_specialist",
+   "status": "approved",
+   "content_hash": "48ba5e8b4945b8783e4b85ef7aba7901297dc027501f5dd343469249c9e8ddeb",
+   "reviewed_at": "2026-10-26T15:11:59.460837+00:00",
+   "preferences_revision": "2026-10-26.3",
+   "preferences_sha256": "a19bf8d926bb6f141246c312095afce5af48350d4053b54e5f5005fcddb214e9",
+   "scope": "Presentation-only landmark evidence header relabeling and changelog. Compared final evidence, paired phrase and ledger against pre-edit baseline. Retained clinical content is not newly recertified; NCCN bibliography completeness is not certified.",
+   "checks": [
+    "EP-001, EP-004, EP-005, EP-006, EP-009, EP-012 and EP-013 read and applied within scope",
+    "No numerical outcome, comparator, duration, applicability qualification or source citation changed",
+    "Paired phrase and clinical ledger unchanged",
+    "Clinical review dates retained; source-access limits retained"
+   ],
+   "findings": []
+  },
+  {
+   "role": "journal-editor",
+   "reviewer_id": "/root/takeaway_editor",
+   "status": "approved",
+   "content_hash": "48ba5e8b4945b8783e4b85ef7aba7901297dc027501f5dd343469249c9e8ddeb",
+   "reviewed_at": "2026-10-26T15:15:38.652371+00:00",
+   "scope": "Scoped editorial review of landmark/key evidence table headings and cited takeaway reorganization against /tmp/handbook-takeaway-baseline. Checked current table text, retained outcome/duration/comparator cells, paired phrase preservation and presentation provenance mappings where added. Does not recertify legacy claims or NCCN bibliography completeness.",
+   "checks": [
+    "EP-001 concise specialist utility",
+    "EP-002 restrained emphasis",
+    "EP-004 source-adjacent citation preservation",
+    "EP-005 comparator and applicability limits retained",
+    "EP-006 planned duration and DOR unchanged",
+    "EP-009 interpretation does not imply equivalence or causality",
+    "EP-012 explicit takeaway/interpretation table content",
+    "EP-013 no claim of completed NCCN audit",
+    "Inspected changed row structure and interpretation in context; no new malformed landmark row found"
+   ],
+   "findings": [],
+   "preferences_revision": "2026-10-26.3",
+   "preferences_sha256": "a19bf8d926bb6f141246c312095afce5af48350d4053b54e5f5005fcddb214e9"
+  }
+ ]
 }

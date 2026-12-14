@@ -123,5 +123,62 @@
       "/root/renal_other_author",
       "/root/takeaways_nonprostate"
     ]
+  },
+  {
+    "author_ids": [
+      "/root",
+      "/root/esmo_bladder_expansion",
+      "/root/esmo_kidney_expansion",
+      "/root/esmo_prostate_expansion",
+      "/root/renal_other_author",
+      "/root/takeaways_nonprostate"
+    ],
+    "reviews": [
+      {
+        "role": "disease-specialist",
+        "reviewer_id": "/root/esmo_specialist_review",
+        "status": "approved",
+        "content_hash": "e80aa74ad7297ae4bdc71331d2c48695f0eb850904db97af3b47864e526511d8",
+        "reviewed_at": "2026-10-27T20:49:13.683118+00:00",
+        "scope": "Ixotatug vedotin new table, counseling and ledger against independently retrieved1210RO original abstract. Mixed tumor sites,10 efficacy-evaluable of12 treated, DOR and adverse events verified. Later presentation discrepancies explicitly unresolved and not pooled. Unchanged legacy clinical content excluded.",
+        "checks": [
+          "EP-004 independent retrieval and reading of primary abstract Methods, Results and tables; journal abstract access limits retained",
+          "EP-005 named comparators, population, evaluability denominators and endpoint definitions verified",
+          "EP-006 planned cycles, duration and caps distinguished from observed exposure and response duration; absent data not invented",
+          "EP-009 negative superiority results not treated as equivalence; exploratory signals not treated as established benefit",
+          "EP-010 separate specialist execution independent of authors; paired counseling checked",
+          "EP-012 treatment takeaway and consequential uncertainty preserved",
+          "EP-014 meeting/year, conference versus journal status and selected coverage boundaries verified"
+        ],
+        "findings": [
+          {
+            "id": "IXOTATUG-MIXED-SITES",
+            "severity": "major",
+            "status": "resolved",
+            "resolution": "Table and phrase now identify9 testicular,2 ovarian and1 extragonadal tumor."
+          }
+        ],
+        "preferences_revision": "2026-10-27.2",
+        "preferences_sha256": "bf6b06fe4f00cfc502135a6266062a4b23cdf0f2229506beb9c3231a85125970"
+      },
+      {
+        "role": "journal-editor",
+        "reviewer_id": "/root/conference_ui",
+        "status": "approved",
+        "content_hash": "e80aa74ad7297ae4bdc71331d2c48695f0eb850904db97af3b47864e526511d8",
+        "reviewed_at": "2026-10-27T20:48:58.421111+00:00",
+        "preferences_revision": "2026-10-27.2",
+        "preferences_sha256": "bf6b06fe4f00cfc502135a6266062a4b23cdf0f2229506beb9c3231a85125970",
+        "scope": "Ixotatug vedotin GCT early-phase original-abstract addition, paired counseling and source ledger, including explicit later-readout mismatch limitation. All unchanged legacy claims excluded from recertification.",
+        "checks": [
+          "Read editorial preference revision 2026-10-27.2 and review workflow.",
+          "Reviewed concise specialist wording, explicit population and comparator, treatment-duration/DOR reporting and consequential uncertainty without unnecessary emphasis.",
+          "Read new clinical rows and paired counseling against their ledger entries and cached original congress abstract Methods/Results/Conclusions for editorial applicability. Independent specialist review remains responsible for full clinical verification.",
+          "Checked new citation numbers resolve, source-adjacent citations and source-access limitations are retained, and no conference result is promoted to a new regulatory indication.",
+          "Checked negative results, subgroup analyses, phase I/II signals and journal companions are clearly distinguished from confirmatory practice evidence."
+        ],
+        "findings": []
+      }
+    ]
   }
 ]

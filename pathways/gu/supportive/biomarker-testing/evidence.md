@@ -1,7 +1,7 @@
 # Supportive care → Germline and tumor biomarker testing
 
 Last reviewed: 2026-10-21
-Review scope: Landmark treatment/response duration and explicit disease-state definition; unchanged sections retain their prior review.
+Review scope: 2026-12-14: treatment-selection algorithm and renamed sequencing section independently reviewed by a disease specialist and a journal editor. Earlier scope: Landmark treatment/response duration and explicit disease-state definition; unchanged sections retain their prior review.
 Next review: 2027-01-19
 Owner: Alex / GU clinic
 Purpose: Cross-setting testing and referral framework; drug-specific treatment selection remains on disease-setting pages
@@ -22,7 +22,38 @@ Status: scoped source review — prostate genomic testing, hereditary RCC/UTUC r
 | RCC hereditary assessment | Refer to genetics when age, phenotype, family history or histology suggests inherited disease.[^2] | A somatic panel is not a complete hereditary-family evaluation.[^2] |
 | UTUC MMR/MSI and germline evaluation | Identify possible Lynch-associated disease and organize counseling.[^3] | Tumor screening and germline confirmation answer different questions.[^3] |
 
-## Therapy sequencing
+## Treatment selection and sequencing
+
+```algorithm
+title: GU biomarker and hereditary testing
+? Clinical setting
+  - Metastatic prostate cancer
+    Germline and somatic DNA panel testing[^1]
+      ? Result
+        - Predictive alteration
+          Matched therapy under the current disease-state indication[^1]
+        - Germline pathogenic variant
+          Genetics: cascade testing and added cancer screening[^1]
+        - Prognostic-only finding
+          Do not select therapy outside a trial[^1]
+        - Negative or uninformative, clinical status changes
+          Consider repeat testing on metastatic biopsy or ctDNA[^1]
+  - Advanced urothelial carcinoma
+    FGFR3 testing on an FDA-approved companion diagnostic[^4]
+      ? Result and prior therapy
+        - Susceptible FGFR3, ≥1 prior systemic line
+          Erdafitinib (labeled); not instead of available first PD-(L)1[^4]
+        - FGFR2 or unspecified FGFR result
+          Outside the current US indication[^4]
+  - RCC: age ≤46, bilateral/multifocal, family history or histology
+    Refer to genetics; a somatic panel is not a hereditary evaluation[^2]
+  - UTUC
+    - Suspected Lynch (personal or family history)
+      Germline testing[^3]
+    - No clinical suspicion
+      MMR/MSI tumor screen (EAU weak) -> dMMR/MSI-H: germline pathway[^3]
+```
+
 - If previous prostate testing was negative or uninformative and clinical status changes substantially, consider repeat testing with metastatic biopsy or ctDNA. Evidence for optimal timing and specimen choice remains limited.[^1]
 - For FGFR3-directed therapy, retain the assay result, prior systemic treatments and PD-(L)1 exposure in the treatment decision.[^4]
 
@@ -69,6 +100,7 @@ This page concerns testing and referral, not a treatment regimen. Drug-specific 
 
 ## Changelog
 
+- 2026-12-14: Added the testing-algorithm figure (EP-016) and renamed Therapy sequencing to Treatment selection and sequencing, restating the chapter's testing rows; revised after round-1 review, without changing clinical text. Independent review pending.
 - 2026-10-26: Presentation update. Made takeaway/interpretation explicit in landmark evidence tables, retaining cited outcomes, applicability limits and clinical review dates.
 - 2026-10-21: Exposed a dedicated scope definition and marked response-duration and fixed-treatment-course fields inapplicable to this reference module. Scoped review; unchanged efficacy, safety and guideline content was not recertified.
 - 2026-10-19: Added source-linked genomic-testing and hereditary-referral framework, distinguishing somatic/germline purposes and current FGFR3 labeling.

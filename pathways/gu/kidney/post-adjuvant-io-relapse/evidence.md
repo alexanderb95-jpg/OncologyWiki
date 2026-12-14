@@ -1,7 +1,7 @@
 # RCC → Relapse after adjuvant immunotherapy
 
 Last reviewed: 2026-10-21
-Review scope: 2026-10-21 diagnostic/staging/workup, testing and practical-prescribing additions; prior audited trial readouts retained. Independent specialist/editor review pending.
+Review scope: 2026-12-14: treatment-selection algorithm and merged sequencing section independently reviewed by a disease specialist and a journal editor. Earlier scope: 2026-10-21 diagnostic/staging/workup, testing and practical-prescribing additions; prior audited trial readouts retained.
 Next review: 2027-01-19
 Owner: GU clinic
 Purpose: Separate recurrence timing, prior HIF-2 exposure and current post-PD1 evidence
@@ -41,6 +41,28 @@ Status: focused source-verified review; evidence and access limits documented be
 
 ## Treatment selection and sequencing
 
+```algorithm
+title: RCC relapse after adjuvant immunotherapy
+Confirm recurrence; record histology, last dose, prior HIF-2, extent[^1]
+  ? Extent of recurrence
+    - Completely treatable oligorecurrence
+      Metastasectomy or SBRT discussion after repeat staging[^1]
+    - Systemic therapy needed
+      ? Prior adjuvant regimen and timing
+        - After adjuvant pembrolizumab + belzutifan
+          Trial or unused appropriate regimen; belzutifan recycling unproven[^1][^5][^6]
+        - Adjuvant pembrolizumab alone: on it or ≤6 months after
+          VEGFR-directed therapy, e.g. cabozantinib[^1][^6]
+          Clear-cell: belzutifan + lenvatinib; adjuvant-relapse subgroup not separately proven {LITESPARK-011}[^1][^4][^6]
+        - >6 months after completing pembrolizumab alone
+          Specialist review of interval, tempo, prior toxicity; no proven rechallenge strategy[^1]
+        - PD-1 stopped for severe immune toxicity
+          Multidisciplinary review before any immune rechallenge[^1]
+? Not supported as routine
+  - Adding another ICI to a TKI after ICI
+    No PFS benefit: atezolizumab + cabozantinib; nivolumab + tivozanib {CONTACT-03}{TiNivo-2}[^2][^3]
+```
+
 | Clinical branch | Treatment discussion | Evidence boundary |
 |---|---|---|
 | Recurrence on pembrolizumab or ≤6 months after stopping | VEGFR-directed treatment such as cabozantinib; for a clear-cell component, belzutifan plus lenvatinib is now a US-approved post-PD-(L)1 option.[^1][^4][^6] | EAU's earlier TKI-alone recommendation predates the September 2026 approval. LITESPARK-011 permitted relapse within 6 months after adjuvant PD1, but its overall effect estimate is not a separately proven adjuvant-relapse subgroup result.[^1][^4][^6] |
@@ -48,8 +70,7 @@ Status: focused source-verified review; evidence and access limits documented be
 | Recurrence after adjuvant pembrolizumab/belzutifan | Account for prior PD1 and HIF-2 exposure; trial or an unused appropriate regimen, with local therapy review for limited disease.[^1][^5][^6] | The new approval does not establish benefit from immediately recycling belzutifan after progression on adjuvant belzutifan. No separately validated sequence was found.[^5][^6] |
 | Completely treatable oligorecurrence | Multidisciplinary metastasectomy/SBRT discussion and repeat staging before committing to a local-only approach.[^1] | Observation or local treatment is selected care; it is not proof that systemic treatment can safely be omitted for aggressive recurrence.[^1] |
 
-
-## Therapy sequencing
+### Sequencing across lines
 
 | Prior course | Next decision | Avoid overinterpretation |
 |---|---|---|
@@ -161,6 +182,7 @@ EAU 2026 §§7.3.5.e and 7.5.4 describe post-adjuvant uncertainty; the September
 
 ## Changelog
 
+- 2026-12-14: Added the treatment-algorithm figure (EP-016), restating the sequencing table, and revised it after round-1 review; merged the duplicate Therapy sequencing section under Sequencing across lines without changing clinical text. Independent review pending.
 - 2026-10-26: Presentation update. Made takeaway/interpretation explicit in landmark evidence tables, retaining cited outcomes, applicability limits and clinical review dates.
 - 2026-10-21: Added source-verified staging, workup, commercial-testing boundaries and practical regimen/monitoring sections; reorganized diagnosis/treatment headings and updated paired counseling. Scope is these additions; unchanged legacy outcomes are not re-certified.
 - 2026-10-21: Added verified CONTACT-03 and TiNivo-2 DOR, component-specific stopping rules, and LITESPARK-011 label response durability/exposure with denominator and access limits. Scoped review; unchanged efficacy, safety and guideline content was not recertified.

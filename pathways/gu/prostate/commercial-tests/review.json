@@ -1,60 +1,188 @@
 {
-  "reviews": [
+ "author_ids": [
+  "/root",
+  "/root/duration_author_oct26",
+  "/root/mcrpc_author_oct26",
+  "/root/pet_author_oct26",
+  "/root/prostate_author",
+  "/root/takeaways_nonprostate",
+  "abbc1488a6affef2a",
+  "a5c722c05e62815e7",
+  "a7180b7187f65de7d",
+  "claude-coordinator-gu-algo-20261214"
+ ],
+ "reviews": [
+  {
+   "role": "disease-specialist",
+   "reviewer_id": "a41bfc2550b3c4348",
+   "status": "approved",
+   "content_hash": "8ec9adbab4d7c66b6aba7d812848b1ca2477b13cb6cb1590275b3d3ad4f7e165",
+   "reviewed_at": "2026-12-14T18:51:21-05:00",
+   "reviewed_at_basis": "modification time of docs/gu-reviews/rounds/prostate-specialist-r4.json",
+   "rounds": [
+    "docs/gu-reviews/rounds/prostate-specialist-r1.json",
+    "docs/gu-reviews/rounds/prostate-specialist-r2.json",
+    "docs/gu-reviews/rounds/prostate-specialist-r3.json",
+    "docs/gu-reviews/rounds/prostate-specialist-r4.json"
+   ],
+   "scope": "Round 4 final confirmation (prostate disease specialist), commercial-tests only. Recomputed the content hash with validate_reviews.content_hash; it matches algo-r4-hashes.json. To verify that nothing else changed, I copied the chapter to the scratchpad, changed 'renamed' back to 'merged' in the header 'Review scope:' line and recomputed the hash. It reproduced the round-3 approved hash exactly, so that one word is the only change. The new wording is accurate: this chapter's '## Therapy sequencing' was renamed to '## Treatment selection and sequencing' (line 74), with no merged 'Sequencing across lines' subsection, matching its 2026-12-14 changelog line. Algorithm content and round-1/2 review outcome unchanged (approved, no findings).",
+   "checks": [
+    "EP-016",
+    "EP-001",
+    "EP-005",
+    "EP-006",
+    "EP-009",
+    "fidelity-to-sequencing-table",
+    "qualifiers-kept",
+    "label-status",
+    "trial-label-match",
+    "citation-adjacency",
+    "decision-changing-omissions",
+    "moved-text-unchanged",
+    "changelog-truthful",
+    "review-scope-line-accuracy",
+    "unchanged-since-prior-approval"
+   ],
+   "preferences_revision": "2026-12-14.1",
+   "preferences_sha256": "ad427e7142994479a7b71690aeb295df1e053671c417507821075b7a1708ca63",
+   "findings": []
+  },
+  {
+   "role": "journal-editor",
+   "reviewer_id": "acb8ec5115d097249",
+   "status": "approved",
+   "content_hash": "8ec9adbab4d7c66b6aba7d812848b1ca2477b13cb6cb1590275b3d3ad4f7e165",
+   "reviewed_at": "2026-12-14T18:51:04-05:00",
+   "reviewed_at_basis": "modification time of docs/gu-reviews/rounds/prostate-testis-editor-r4.json",
+   "rounds": [
+    "docs/gu-reviews/rounds/prostate-testis-editor-r1.json",
+    "docs/gu-reviews/rounds/prostate-editor-r2.json",
+    "docs/gu-reviews/rounds/prostate-testis-editor-r3.json",
+    "docs/gu-reviews/rounds/prostate-testis-editor-r4.json"
+   ],
+   "scope": "Journal-editor final confirmation, round 4. The current content_hash matches algo-r4-hashes.json. Reversing only the header wording change (back to round-3 \"merged sequencing section\") reproduces the round-3 content hash exactly, so the Review scope wording is the only byte change since round-3 approval. The revised wording is accurate.",
+   "checks": [
+    "EP-016",
+    "EP-001",
+    "EP-002",
+    "EP-005",
+    "EP-006",
+    "concision",
+    "fellow-readability",
+    "terminology-consistency",
+    "citation-adjacency",
+    "merged-section-coherence",
+    "changelog-accuracy",
+    "header-review-scope-accuracy",
+    "no-other-change-since-r2"
+   ],
+   "preferences_revision": "2026-12-14.1",
+   "preferences_sha256": "ad427e7142994479a7b71690aeb295df1e053671c417507821075b7a1708ca63",
+   "findings": [
     {
-      "role": "disease-specialist",
-      "reviewer_id": "/root/takeaway_specialist",
-      "status": "approved",
-      "content_hash": "c758abbf7cdd9cf1b48d59a0acf536f5a1e33df156b31254c7c7513b98a00993",
-      "reviewed_at": "2026-10-26T15:20:10.297180+00:00",
-      "preferences_revision": "2026-10-26.3",
-      "preferences_sha256": "a19bf8d926bb6f141246c312095afce5af48350d4053b54e5f5005fcddb214e9",
-      "scope": "Scoped landmark takeaway reorganization. Reviewed final evidence against pre-edit baseline and verified preservation of paired phrase and noninterpretation table cells. Existing cited outcomes and clinical selection text support the condensed interpretations. No new source extraction or blanket legacy claim recertification. NCCN completeness not certified.",
-      "checks": [
-        "EP-001, EP-004, EP-005, EP-006, EP-009, EP-012 and EP-013 applied within scope",
-        "Population, comparator, numerical endpoints, duration, DOR and source-access boundaries retained",
-        "Final presentation mappings match actual changed table rows",
-        "Clinical dates unchanged and paired counseling retained",
-        "Final Decision limitation header renamed Takeaway / interpretation; reread exact diff, all table cells unchanged."
-      ],
-      "findings": []
+     "id": "ED-ct-1",
+     "severity": "minor",
+     "location": "Algorithm, node \"Applicable biopsy-assay output with risk, morbidity, ADT burden\"",
+     "issue": "Opaque to a fellow. The chapter's term is \"competing morbidity\".",
+     "fix": "\"Weigh biopsy assay with risk, competing morbidity, ADT burden\".",
+     "status": "resolved",
+     "resolution": "Resolved: chapter term \"competing morbidity\" used."
     },
     {
-      "role": "journal-editor",
-      "reviewer_id": "/root/takeaway_editor",
-      "status": "approved",
-      "content_hash": "c758abbf7cdd9cf1b48d59a0acf536f5a1e33df156b31254c7c7513b98a00993",
-      "reviewed_at": "2026-10-26T15:20:15.296876+00:00",
-      "scope": "Scoped editorial review of landmark/key evidence table headings and cited takeaway reorganization against /tmp/handbook-takeaway-baseline. Read changed row interpretations with surrounding clinical context, preserved paired phrases, and corrected exact original-to-final presentation mappings. Does not recertify legacy clinical claims or NCCN reference completeness.",
-      "checks": [
-        "EP-001 concise specialist utility",
-        "EP-002 restrained emphasis",
-        "EP-004 adjacent citations and mapped provenance",
-        "EP-005 named comparator and applicability boundaries preserved",
-        "EP-006 duration and DOR retained",
-        "EP-009 noninferiority, phase-II and subgroup limitations retained",
-        "EP-012 actionable cited interpretation columns",
-        "EP-013 no implied guideline completeness",
-        "Final changed rows map exactly to baseline and final text",
-        "Re-read final commercial-tests landmark header change from Decision limitation to Takeaway / interpretation with unchanged source-cited substantive cells"
-      ],
-      "findings": [
-        {
-          "id": "editor-prostate-audit-mappings",
-          "severity": "major",
-          "status": "resolved",
-          "resolution": "Replaced duplicate-first-cell false mappings with actual changed unique landmark rows, verified exact baseline and current text."
-        }
-      ],
-      "preferences_revision": "2026-10-26.3",
-      "preferences_sha256": "a19bf8d926bb6f141246c312095afce5af48350d4053b54e5f5005fcddb214e9"
+     "id": "ED-ct-2",
+     "severity": "minor",
+     "location": "Algorithm, nodes \"Low Decipher or negative AI does not establish safe ADT omission\", \"Artera Post-RP estimates withheld pending corrigendum\", \"Negative PET: do not withhold salvage RT\"",
+     "issue": "These caveats are children of actions, so they render as following steps in the sequence rather than as limits.",
+     "fix": "Fold each caveat into its parent label where length allows, or start each with \"Limit:\" so it does not read as the next step.",
+     "status": "resolved",
+     "resolution": "Resolved: caveats folded into parent actions; none render as next steps. Resulting length noted separately (ED-ct-5)."
+    },
+    {
+     "id": "ED-ct-3",
+     "severity": "minor",
+     "location": "Algorithm, node \"Prolaris or GPS for counseling; GPS added no gain beyond PSA density/grade in PASS\"",
+     "issue": "At 14 words this is long. The trial name appears both in the text and in the red label.",
+     "fix": "\"Prolaris or GPS for counseling; GPS no gain over PSA density/grade {PASS}\".",
+     "status": "resolved",
+     "resolution": "Resolved."
+    },
+    {
+     "id": "ED-ct-4",
+     "severity": "minor",
+     "location": "## Changelog, 2026-12-14 line",
+     "issue": "The new entry is appended at the bottom, below older entries, while the log's top entries run newest-first; a reader scanning the top will not see it. The text itself truthfully describes the edits (algorithm added; Therapy sequencing demoted in place to ### Sequencing across lines, text unchanged).",
+     "fix": "Move the 2026-12-14 line to the top of the Changelog, as the testis chapters do.",
+     "status": "resolved",
+     "resolution": "Resolved: 2026-12-14 line is at the top of the Changelog, appears once, and truthfully describes the original pass plus every round-1 change."
+    },
+    {
+     "id": "ED-ct-5",
+     "severity": "minor",
+     "location": "Algorithm, actions for \"Before definitive RT\", \"Before salvage RT\" and \"Staging or suspected recurrence\"",
+     "issue": "Folding the caveats in (ED-ct-2) made these boxes 15–17 words, about twice the target. They still read correctly, so this does not block approval.",
+     "fix": "Optional trim, e.g. \"Biopsy assay + risk, morbidity, ADT burden; low score ≠ omit ADT\" and \"PSMA PET if it changes staging/field; negative ≠ cancel salvage RT\".",
+     "status": "open"
+    },
+    {
+     "id": "ED-ct-6",
+     "severity": "minor",
+     "location": "Header Review scope line",
+     "issue": "The line says \"merged sequencing section\". In this chapter, Therapy sequencing was renamed to Treatment selection and sequencing, not merged (as the changelog correctly says). Not blocking.",
+     "fix": "Optional: \"treatment-selection algorithm and renamed sequencing section independently reviewed ...\".",
+     "status": "resolved",
+     "resolution": "Resolved: header now says \"renamed sequencing section\", matching the edit and the changelog."
     }
-  ],
-  "author_ids": [
-    "/root",
-    "/root/duration_author_oct26",
-    "/root/mcrpc_author_oct26",
-    "/root/pet_author_oct26",
-    "/root/prostate_author",
-    "/root/takeaways_nonprostate"
-  ]
+   ]
+  }
+ ],
+ "prior_reviews": [
+  {
+   "role": "disease-specialist",
+   "reviewer_id": "/root/takeaway_specialist",
+   "status": "approved",
+   "content_hash": "c758abbf7cdd9cf1b48d59a0acf536f5a1e33df156b31254c7c7513b98a00993",
+   "reviewed_at": "2026-10-26T15:20:10.297180+00:00",
+   "preferences_revision": "2026-10-26.3",
+   "preferences_sha256": "a19bf8d926bb6f141246c312095afce5af48350d4053b54e5f5005fcddb214e9",
+   "scope": "Scoped landmark takeaway reorganization. Reviewed final evidence against pre-edit baseline and verified preservation of paired phrase and noninterpretation table cells. Existing cited outcomes and clinical selection text support the condensed interpretations. No new source extraction or blanket legacy claim recertification. NCCN completeness not certified.",
+   "checks": [
+    "EP-001, EP-004, EP-005, EP-006, EP-009, EP-012 and EP-013 applied within scope",
+    "Population, comparator, numerical endpoints, duration, DOR and source-access boundaries retained",
+    "Final presentation mappings match actual changed table rows",
+    "Clinical dates unchanged and paired counseling retained",
+    "Final Decision limitation header renamed Takeaway / interpretation; reread exact diff, all table cells unchanged."
+   ],
+   "findings": []
+  },
+  {
+   "role": "journal-editor",
+   "reviewer_id": "/root/takeaway_editor",
+   "status": "approved",
+   "content_hash": "c758abbf7cdd9cf1b48d59a0acf536f5a1e33df156b31254c7c7513b98a00993",
+   "reviewed_at": "2026-10-26T15:20:15.296876+00:00",
+   "scope": "Scoped editorial review of landmark/key evidence table headings and cited takeaway reorganization against /tmp/handbook-takeaway-baseline. Read changed row interpretations with surrounding clinical context, preserved paired phrases, and corrected exact original-to-final presentation mappings. Does not recertify legacy clinical claims or NCCN reference completeness.",
+   "checks": [
+    "EP-001 concise specialist utility",
+    "EP-002 restrained emphasis",
+    "EP-004 adjacent citations and mapped provenance",
+    "EP-005 named comparator and applicability boundaries preserved",
+    "EP-006 duration and DOR retained",
+    "EP-009 noninferiority, phase-II and subgroup limitations retained",
+    "EP-012 actionable cited interpretation columns",
+    "EP-013 no implied guideline completeness",
+    "Final changed rows map exactly to baseline and final text",
+    "Re-read final commercial-tests landmark header change from Decision limitation to Takeaway / interpretation with unchanged source-cited substantive cells"
+   ],
+   "findings": [
+    {
+     "id": "editor-prostate-audit-mappings",
+     "severity": "major",
+     "status": "resolved",
+     "resolution": "Replaced duplicate-first-cell false mappings with actual changed unique landmark rows, verified exact baseline and current text."
+    }
+   ],
+   "preferences_revision": "2026-10-26.3",
+   "preferences_sha256": "a19bf8d926bb6f141246c312095afce5af48350d4053b54e5f5005fcddb214e9"
+  }
+ ]
 }

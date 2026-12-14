@@ -6,7 +6,7 @@ Owner: Alex / GU clinic
 Purpose: Choose local salvage, observation or systemic treatment for hormone-sensitive PSA recurrence
 Status: source-reviewed core pathway — EMBARK final OS, label, PR.7 and EAU 2026 checked; see source-audit.json for access limits
 
-Review scope: 2026-10-26 PSMA PET registration studies, low-PSA interpretation and diagnostic-label counseling. Generated figure displays removed, cited numerical outcomes retained. Unchanged legacy claims retain prior review status.
+Review scope: 2026-12-14: treatment-selection algorithm and merged sequencing section independently reviewed by a disease specialist and a journal editor. Earlier scope: 2026-10-26 PSMA PET registration studies, low-PSA interpretation and diagnostic-label counseling. Generated figure displays removed, cited numerical outcomes retained. Unchanged legacy claims retain prior review status.
 
 ## Diagnosis
 
@@ -81,6 +81,32 @@ See [Commercial tests — assay comparison and primary studies](../commercial-te
 
 ## Treatment selection and sequencing
 
+```algorithm
+title: Biochemical recurrence after local therapy (M0)
+? Prior local treatment and local-salvage option
+  - After RP, suitable for local salvage
+    Early salvage RT; ADT/pelvic RT by adverse features; no PSA wait[^1][^4]
+  - After RT, biopsy-proven local recurrence, highly selected
+    Expert-center salvage RP, brachytherapy or SBRT[^1]
+  - After RT, considering HIFU or cryotherapy
+    Trial or prospective cohort only[^1]
+  - No curative local-salvage option
+    ? EAU BCR risk and EMBARK eligibility
+      - Lower-risk M0 recurrence
+        PSA monitoring; no ADT if PSADT >12 months[^1][^13]
+      - PSADT ≤9 mo; PSA ≥1 ng/mL after RP or ≥2 above RT nadir; conventional M0
+        Enzalutamide + ADT; suspend if week-36 PSA <0.2 ng/mL; restart ≥2 post-RP / ≥5 post-RT {EMBARK}[^2][^3][^4][^5]
+        Enzalutamide alone (on label): MFS gain, OS advantage not shown {EMBARK}[^2][^3][^5]
+      - Systemic ADT chosen, PSA relapse after RT
+        Intermittent ADT in PR.7 population {PR.7}[^6]
+Progression or new metastases: restage; measure testosterone[^1][^7]
+  ? Testosterone status
+    - Noncastrate, metastatic
+      mHSPC pathway[^1][^7]
+    - Castrate
+      CRPC pathway[^1][^7]
+```
+
 | Clinical group | Option and course | Decision boundary |
 |---|---|---|
 | RP recurrence suitable for local salvage | Early prostate-bed salvage RT, with hormonal therapy and pelvic coverage selected using adverse features; see the existing [salvage RT chapter](../salvage-radiotherapy-post-prostatectomy/evidence.md).[^1] | Once salvage RT is selected, do not wait for an arbitrary PSA threshold; systemic EMBARK therapy is not evidence for replacing potentially curative RT.[^1][^4] |
@@ -89,7 +115,7 @@ See [Commercial tests — assay comparison and primary studies](../commercial-te
 | High-risk M0 recurrence matching EMBARK, after local-salvage assessment | Enzalutamide 160 mg orally daily plus ADT; EMBARK used leuprolide 22.5 mg every 12 weeks. The combination has both MFS and final OS evidence versus leuprolide alone.[^2][^3][^4][^5] | Enzalutamide monotherapy is US-label permitted and improves MFS versus leuprolide, but did not show superior OS in the final analysis. Discuss breast symptoms and the different toxicity profile when considering monotherapy.[^2][^3][^5] |
 | Systemic ADT chosen for M0 PSA relapse after RT | Intermittent ADT is supported by PR.7 in its specific post-RT population; the protocol and stop/restart thresholds differ from EMBARK.[^6] | PR.7 predates modern ARPI treatment and does not establish survival equivalence for intermittent therapy in mCSPC.[^6] |
 
-## Therapy sequencing
+### Sequencing across lines
 
 | Branch | Next decision |
 |---|---|
@@ -213,6 +239,7 @@ EAU 2026 prostate treatment §§6.4.3–6.4.7 and follow-up §7.4 were read in f
 
 ## Changelog
 
+- 2026-12-14: Added the treatment-algorithm figure (EP-016), restating the sequencing table, and merged the duplicate sequencing section without changing clinical text. After round-1 independent review, added EMBARK restart thresholds and PSA units, made HIFU/cryotherapy a separate branch, split progression by testosterone status, and reworded the enzalutamide-monotherapy OS caveat. Independent review pending.
 - 2026-10-26: Added source-verified PSMA PET evidence and low-PSA limitations. Removed generated figure displays while retaining cited outcome tables. Review scoped to these changes.
 - 2026-10-21: Reorganized into diagnostic, staging, workup and commercial-test sections; added setting-specific prescribing, regulatory boundaries, monitoring/holds and paired counseling. Newly added practical material source-checked; independent specialist/editor review required before publication. Unchanged legacy claims retain their previous audit scope.
 - 2026-10-21: Corrected the incomplete RP BCR entry by adding the AUA threshold and confirmatory value; clarified Phoenix failure, PSA persistence and early-salvage thresholds; added explicit EAU low/high-risk groups after RP and RT, separated from EMBARK eligibility. Updated paired counseling and claim-to-source audit; no unrelated trial outcomes re-audited.

@@ -1,48 +1,155 @@
 {
-  "reviews": [
+ "author_ids": [
+  "/root",
+  "/root/takeaways_nonprostate",
+  "/root/urothelial_author",
+  "abbc1488a6affef2a",
+  "a5c722c05e62815e7",
+  "a7180b7187f65de7d",
+  "claude-coordinator-gu-algo-20261214"
+ ],
+ "reviews": [
+  {
+   "role": "disease-specialist",
+   "reviewer_id": "a2907f4bf490ebd41",
+   "status": "approved",
+   "content_hash": "ab1a0c3342b00b43eb765e64b2256ee529bbd130ec23a019f4422568339cea3c",
+   "reviewed_at": "2026-12-14T18:50:14-05:00",
+   "reviewed_at_basis": "modification time of docs/gu-reviews/rounds/urothelial-specialist-r3.json",
+   "rounds": [
+    "docs/gu-reviews/rounds/urothelial-specialist-r1.json",
+    "docs/gu-reviews/rounds/urothelial-specialist-r2.json",
+    "docs/gu-reviews/rounds/urothelial-specialist-r3.json"
+   ],
+   "scope": "Round 3 final confirmation (urothelial disease specialist). Recomputed content hash with validate_reviews.content_hash; it matches algo-r3-hashes.json. Read the 'Round 2' section of fixes-urothelial-r1.md. Verified the variant [^14] citation and pages against the EAU 2026 MIBC PDF (pdftotext, page footers), read 2026-12-14. Verified the urethra [^10] citation and its ledger claim. Checked the coordinator's rewritten header 'Review scope:' line against git diff origin/main. Round-2 statuses carried forward unchanged except where noted. Rest of chapter not re-reviewed.",
+   "checks": [
+    "EP-016",
+    "EP-001",
+    "EP-004",
+    "EP-005",
+    "EP-006",
+    "fidelity-to-sequencing-table",
+    "qualifiers-retained",
+    "label-status",
+    "trial-label-match",
+    "citation-support",
+    "decision-changing-omissions",
+    "moved-text-unchanged",
+    "changelog-accuracy"
+   ],
+   "preferences_revision": "2026-12-14.1",
+   "preferences_sha256": "ad427e7142994479a7b71690aeb295df1e053671c417507821075b7a1708ca63",
+   "findings": [
     {
-      "role": "disease-specialist",
-      "reviewer_id": "/root/takeaway_specialist",
-      "status": "approved",
-      "content_hash": "526ed85fd26acf1a4683d247d5946dcfe91245b8f2fb50ebb012c28a9c4be530",
-      "reviewed_at": "2026-10-26T15:11:59.459495+00:00",
-      "preferences_revision": "2026-10-26.3",
-      "preferences_sha256": "a19bf8d926bb6f141246c312095afce5af48350d4053b54e5f5005fcddb214e9",
-      "scope": "Presentation-only landmark evidence header relabeling and changelog. Compared final evidence, paired phrase and ledger against pre-edit baseline. Retained clinical content is not newly recertified; NCCN bibliography completeness is not certified.",
-      "checks": [
-        "EP-001, EP-004, EP-005, EP-006, EP-009, EP-012 and EP-013 read and applied within scope",
-        "No numerical outcome, comparator, duration, applicability qualification or source citation changed",
-        "Paired phrase and clinical ledger unchanged",
-        "Clinical review dates retained; source-access limits retained"
-      ],
-      "findings": []
+     "id": "URO-SP-var-1",
+     "severity": "major",
+     "location": "Algorithm, '? High risk after cystectomy, no neoadjuvant therapy'",
+     "issue": "Missing branch that changes who gets nivolumab: eligible residual high-risk UC after neoadjuvant cisplatin (ypT2-ypT4a or ypN+). The chapter states it explicitly in Surveillance ([^19]); it was the 2026-10-21 specialist correction, and it is in the CheckMate 274/OPDIVO population. The algorithm limits nivolumab to the no-NAC, platinum-unsuitable branch.",
+     "fix": "Retitle the decision '? High risk after cystectomy' and add '- ypT2-T4a or ypN+ after neoadjuvant cisplatin -> Adjuvant nivolumab; all-MIUC evidence {CheckMate 274}[^5][^19]'. Keep the existing no-NAC branches under '- No neoadjuvant therapy'.",
+     "status": "resolved",
+     "round2": "Decision is now '? High risk after cystectomy', with the ypT2-T4a/ypN+-after-neoadjuvant-cisplatin -> nivolumab branch {CheckMate 274}[^5][^19]. 'If predominant UC histology' added to both nivolumab nodes."
     },
     {
-      "role": "journal-editor",
-      "reviewer_id": "/root/takeaway_editor",
-      "status": "approved",
-      "content_hash": "526ed85fd26acf1a4683d247d5946dcfe91245b8f2fb50ebb012c28a9c4be530",
-      "reviewed_at": "2026-10-26T15:15:38.651509+00:00",
-      "scope": "Scoped editorial review of landmark/key evidence table headings and cited takeaway reorganization against /tmp/handbook-takeaway-baseline. Checked current table text, retained outcome/duration/comparator cells, paired phrase preservation and presentation provenance mappings where added. Does not recertify legacy claims or NCCN bibliography completeness.",
-      "checks": [
-        "EP-001 concise specialist utility",
-        "EP-002 restrained emphasis",
-        "EP-004 source-adjacent citation preservation",
-        "EP-005 comparator and applicability limits retained",
-        "EP-006 planned duration and DOR unchanged",
-        "EP-009 interpretation does not imply equivalence or causality",
-        "EP-012 explicit takeaway/interpretation table content",
-        "EP-013 no claim of completed NCCN audit",
-        "Inspected changed row structure and interpretation in context; no new malformed landmark row found"
-      ],
-      "findings": [],
-      "preferences_revision": "2026-10-26.3",
-      "preferences_sha256": "a19bf8d926bb6f141246c312095afce5af48350d4053b54e5f5005fcddb214e9"
+     "id": "URO-SP-var-2",
+     "severity": "major",
+     "location": "Algorithm, 'Adjuvant cisplatin combination; conventional-UC evidence[^5][^6]'",
+     "issue": "Decision requested by the coordinator: the citation is wrong, so it is a finding to fix, not a gap. The node 'Adjuvant cisplatin combination; conventional-UC evidence[^5][^6]' rests on [^5] (CheckMate 274, an adjuvant nivolumab trial that does not test or support cisplatin chemotherapy) and [^6] (an NCCN link recorded as license-restricted, not read). No readable source supports this regimen node, which breaks EP-004 and the brief's rule that every regimen node needs a supporting citation. I raised it from minor to major because the author kept the citation. A readable supporting source is already in the chapter. Source [^14], EAU 2026 MIBC full guideline (ledger location '§6.5', the perioperative systemic therapy section), contains section 6.5.2.a/c on printed pp28-29. That section gives a strong recommendation to offer adjuvant cisplatin-based combination chemotherapy for pT3/4 and/or pN+ disease without prior neoadjuvant therapy (LE 2a). I read it on 2026-12-14 from the same PDF URL. It is relevant to this chapter: section 6.5.2.a notes that a large NCDB analysis found the OS benefit in UC histology but no benefit in patients with concomitant histological subtypes. The nivolumab nodes are correctly supported by [^5][^19].",
+     "fix": "In the algorithm, change the adjuvant-cisplatin node's citations from [^5][^6] to [^14], optionally keeping [^6]. Label the branch 'No neoadjuvant therapy, pT3/4 and/or pN+, cisplatin-eligible'. Record the location in the ledger as '§6.5.2.a/c, printed pp28-29' and re-read it before marking it verified. Make the same citation correction in the chapter's Treatment selection and Sequencing-across-lines rows, which also cite [^5][^6] for cisplatin. That is a citation-only correction; log it in the changelog. Route the EAU statement on no benefit with concomitant subtypes to research tasks as a candidate clinical addition. Do not add it in this pass.",
+     "status": "resolved",
+     "round3": "Verified. The algorithm node and both sequencing-table clauses on adjuvant cisplatin now cite [^14], with nivolumab on [^5]. The branch reads 'No neoadjuvant therapy, pT3/4 and/or pN+, cisplatin-eligible'. I re-checked the pages against the PDF footers. §6.5.2.a is on p28 and the summary of evidence (LE 2a) on p29. The Strong recommendation, 'Offer adjuvant cisplatin-based combination chemotherapy to patients with pT3/4 and/or pN+ disease if no neoadjuvant systemic therapy has been given', is printed at the top of p30, as the author says. My round-2 'pp28-29' for the recommendation was wrong; this is logged in Alex's integrity ledger as INC-889. The ledger entry handbook-20261021-mibc records these locations correctly. The algo-1 claim now includes handbook-20261021-mibc and no longer includes the NCCN stub. Residual, not blocking: the boundary cell 'Recommendations are primarily conventional-UC evidence[^5][^6]' is unchanged prior text. A later citation tidy could point it to [^14]."
+    },
+    {
+     "id": "URO-SP-var-3",
+     "severity": "minor",
+     "location": "source-audit.json algo-src-1,2,3,5,6,9",
+     "issue": "Author flag (algo-src stubs): resolved as non-blocking. The stubs expose pre-existing ledger gaps for sources already cited at the approved prior hash; I checked that each stubbed source supports the node it is cited on. algo-src-6 is NCCN.",
+     "fix": "Fill locations; record NCCN as license-restricted, not read.",
+     "status": "open",
+     "round2": "algo-src-1, 2, 3 and 5 reuse full entries, and NCCN algo-src-6 is recorded as license-restricted. algo-src-9 (EAU-ESMO consensus) still has no location. Not blocking on its own, but see URO-SP-var-2: once the ledger fix for that node lands, the adjuvant-cisplatin node has no readable source until [^14] is cited."
+    },
+    {
+     "id": "URO-SP-hdr-1",
+     "severity": "minor",
+     "location": "Header 'Review scope:' line",
+     "issue": "Header 'Review scope:' line checked against the diff. It is accurate in content: it names the actual 2026-12-14 scope, keeps the earlier scope after 'Earlier scope:', and drops the stale 'review pending' clause where one existed. Two cautions. (a) The phrase 'independently reviewed by a disease specialist and a journal editor' is true only once both final-hash approvals are recorded; the coordinator should not publish if the editor's round-3 approval is missing. (b) For the merged section, the review checked that the moved text is unchanged; it did not re-certify that text clinically. This is a minor wording point (URO-SP-hdr-1).",
+     "fix": "Optional: write 'merged sequencing section (text unchanged)'. Confirm the editor's final-hash approval is recorded before publication.",
+     "status": "open"
     }
-  ],
-  "author_ids": [
-    "/root",
-    "/root/takeaways_nonprostate",
-    "/root/urothelial_author"
-  ]
+   ]
+  },
+  {
+   "role": "journal-editor",
+   "reviewer_id": "a6a3e105c1f5eda63",
+   "status": "approved",
+   "content_hash": "ab1a0c3342b00b43eb765e64b2256ee529bbd130ec23a019f4422568339cea3c",
+   "reviewed_at": "2026-12-14T18:49:34-05:00",
+   "reviewed_at_basis": "modification time of docs/gu-reviews/rounds/uro-kidney-supportive-editor-r3.json",
+   "rounds": [
+    "docs/gu-reviews/rounds/uro-kidney-supportive-editor-r1.json",
+    "docs/gu-reviews/rounds/uro-kidney-supportive-editor-r2.json",
+    "docs/gu-reviews/rounds/uro-kidney-supportive-editor-r3.json"
+   ],
+   "scope": "Round 3 final confirmation. Diffed every file in the chapter directory against a byte copy taken at my round-2 approval. Read 'Round 2' in fixes-urothelial-r1.md. Rebuilt in a scratch copy: build_wiki.py passed; check_chapter_draft.py shows only pre-existing messages. Content hash recomputed; matches algo-r3-hashes.json. Header 'Review scope:' line read: begins with the 2026-12-14 independent-review statement, keeps the old scope after 'Earlier scope:', and no longer says review is pending. Citation-only fix confirmed: the adjuvant-cisplatin node and both sequencing-table rows now cite EAU 2026 [^14] (§6.5.2), nivolumab clauses cite [^5], boundary column unchanged; the algorithm branch adds 'pT3/4 and/or pN+', which is the cited EAU recommendation's population and reads clearly. Changelog line, algo-1 claim, ledger location and review_scope record the change accurately. Header adds 'adjuvant-cisplatin citation corrected to the EAU guideline', which is accurate. No other changes.",
+   "checks": [
+    "EP-016",
+    "EP-001",
+    "EP-002",
+    "EP-005",
+    "EP-006",
+    "concision (labels about 8 words)",
+    "terminology consistency with chapter",
+    "trial-label and citation adjacency",
+    "merged Sequencing across lines coherence",
+    "changelog accuracy",
+    "rendered HTML figure (scratch build)",
+    "header review-scope line accuracy",
+    "no other changes since round 2",
+    "content hash matched coordinator"
+   ],
+   "preferences_revision": "2026-12-14.1",
+   "preferences_sha256": "ad427e7142994479a7b71690aeb295df1e053671c417507821075b7a1708ca63",
+   "findings": []
+  }
+ ],
+ "prior_reviews": [
+  {
+   "role": "disease-specialist",
+   "reviewer_id": "/root/takeaway_specialist",
+   "status": "approved",
+   "content_hash": "526ed85fd26acf1a4683d247d5946dcfe91245b8f2fb50ebb012c28a9c4be530",
+   "reviewed_at": "2026-10-26T15:11:59.459495+00:00",
+   "preferences_revision": "2026-10-26.3",
+   "preferences_sha256": "a19bf8d926bb6f141246c312095afce5af48350d4053b54e5f5005fcddb214e9",
+   "scope": "Presentation-only landmark evidence header relabeling and changelog. Compared final evidence, paired phrase and ledger against pre-edit baseline. Retained clinical content is not newly recertified; NCCN bibliography completeness is not certified.",
+   "checks": [
+    "EP-001, EP-004, EP-005, EP-006, EP-009, EP-012 and EP-013 read and applied within scope",
+    "No numerical outcome, comparator, duration, applicability qualification or source citation changed",
+    "Paired phrase and clinical ledger unchanged",
+    "Clinical review dates retained; source-access limits retained"
+   ],
+   "findings": []
+  },
+  {
+   "role": "journal-editor",
+   "reviewer_id": "/root/takeaway_editor",
+   "status": "approved",
+   "content_hash": "526ed85fd26acf1a4683d247d5946dcfe91245b8f2fb50ebb012c28a9c4be530",
+   "reviewed_at": "2026-10-26T15:15:38.651509+00:00",
+   "scope": "Scoped editorial review of landmark/key evidence table headings and cited takeaway reorganization against /tmp/handbook-takeaway-baseline. Checked current table text, retained outcome/duration/comparator cells, paired phrase preservation and presentation provenance mappings where added. Does not recertify legacy claims or NCCN bibliography completeness.",
+   "checks": [
+    "EP-001 concise specialist utility",
+    "EP-002 restrained emphasis",
+    "EP-004 source-adjacent citation preservation",
+    "EP-005 comparator and applicability limits retained",
+    "EP-006 planned duration and DOR unchanged",
+    "EP-009 interpretation does not imply equivalence or causality",
+    "EP-012 explicit takeaway/interpretation table content",
+    "EP-013 no claim of completed NCCN audit",
+    "Inspected changed row structure and interpretation in context; no new malformed landmark row found"
+   ],
+   "findings": [],
+   "preferences_revision": "2026-10-26.3",
+   "preferences_sha256": "a19bf8d926bb6f141246c312095afce5af48350d4053b54e5f5005fcddb214e9"
+  }
+ ]
 }

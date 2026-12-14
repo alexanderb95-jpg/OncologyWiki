@@ -301,5 +301,59 @@
         "findings": []
       }
     ]
+  },
+  {
+    "author_ids": [
+      "/root",
+      "/root/duration_author_oct26",
+      "/root/esmo_bladder_expansion",
+      "/root/esmo_kidney_expansion",
+      "/root/esmo_prostate_expansion",
+      "/root/mcrpc_author_oct26",
+      "/root/pet_author_oct26",
+      "/root/prostate_author",
+      "/root/takeaways_nonprostate"
+    ],
+    "reviews": [
+      {
+        "role": "disease-specialist",
+        "reviewer_id": "/root/run176_specialist_review",
+        "status": "approved",
+        "content_hash": "69f88e4de6f33021d0051aeafffa550c8b5b2b49cace1f7e5d26c8dca924679e",
+        "reviewed_at": "2026-10-28T16:05:05Z",
+        "scope": "TALAPRO-3 efficacy, FDA/Pfizer 10/2026 indication and prescribing details, paired counseling, source ledger, and unchanged surrounding chapter boundaries.",
+        "checks": [
+          "EP-001 through EP-014 applied",
+          "Named comparators and setting boundaries",
+          "Planned duration/caps/stopping and DOR/nonreporting",
+          "Paired counseling and numbered citation traceability",
+          "Claim-ledger source locations and portable provenance",
+          "Regulatory, congress, and publication boundaries"
+        ],
+        "findings": [],
+        "preferences_revision": "2026-10-27.2",
+        "preferences_sha256": "bf6b06fe4f00cfc502135a6266062a4b23cdf0f2229506beb9c3231a85125970"
+      },
+      {
+        "role": "journal-editor",
+        "reviewer_id": "/root/run176_editor_review",
+        "status": "approved",
+        "content_hash": "69f88e4de6f33021d0051aeafffa550c8b5b2b49cace1f7e5d26c8dca924679e",
+        "reviewed_at": "2026-10-28T16:05:37Z",
+        "scope": "Independent editorial review of TALAPRO-3 efficacy, FDA/Pfizer 10/2026 indication and prescribing details, paired counseling, source ledger, and unchanged surrounding chapter boundaries.",
+        "checks": [
+          "EP-001 through EP-014 applied",
+          "Specialist concision with decision-changing qualifications retained",
+          "Restrained emphasis",
+          "Comparator, design, duration and DOR boundaries retained",
+          "Counseling-ledger consistency",
+          "Numbered citations and portable provenance",
+          "Regulatory/congress/publication distinctions"
+        ],
+        "findings": [],
+        "preferences_revision": "2026-10-27.2",
+        "preferences_sha256": "bf6b06fe4f00cfc502135a6266062a4b23cdf0f2229506beb9c3231a85125970"
+      }
+    ]
   }
 ]

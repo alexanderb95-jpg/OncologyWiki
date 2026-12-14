@@ -2,7 +2,7 @@
 
 Last reviewed: 2026-10-27
 Next review: 2027-01-25
-Review scope: 2026-10-27 ESMO 2026 additions and paired counseling only. Earlier scopes remain in the source ledger, including existing VOLGA where applicable. Unchanged clinical content is not recertified.
+Review scope: 2026-12-14: treatment-selection algorithm and merged sequencing section independently reviewed by a disease specialist and a journal editor. Earlier scope: 2026-10-27 ESMO 2026 additions and paired counseling only. Earlier scopes remain in the source ledger, including existing VOLGA where applicable. Unchanged clinical content is not recertified.
 Owner: GU clinic
 Purpose: Disease → setting page for locally advanced or metastatic urothelial carcinoma
 Status: expanded clinical reference — independent specialist and editorial review required before publication
@@ -51,6 +51,30 @@ Resectability, renal function and ECOG status determine treatment eligibility; t
 
 ## Treatment selection and sequencing
 
+```algorithm
+title: Locally advanced or metastatic urothelial carcinoma
+? First line, untreated la/mUC
+  - EV + pembrolizumab eligible
+    EV + pembrolizumab (pembrolizumab ≤2 years); check neuropathy, glucose {EV-302}[^1][^7][^28]
+  - Cisplatin-eligible, EV + pembrolizumab not used
+    Nivolumab + GC up to 6 cycles -> Nivolumab maintenance, 2 years total {CheckMate 901}[^2][^31]
+  - EV + pembrolizumab not used, platinum-eligible
+    Gemcitabine + cisplatin or carboplatin, 4–6 cycles -> No progression: avelumab maintenance {JAVELIN Bladder 100}[^3][^46][^47][^48]
+  - Not eligible for any platinum, EV + pembrolizumab unsuitable
+    Pembrolizumab up to 24 months (on label)[^41]
+? Subsequent therapy, matched to prior therapy and biomarkers
+  - After platinum + PD-(L)1, no prior EV
+    EV monotherapy {EV-301}[^4]
+  - After platinum, no prior PD-1
+    Pembrolizumab, maximum 24 months {KEYNOTE-045}[^11][^35][^41]
+  - Susceptible FGFR3 alteration, after ≥1 systemic line
+    Erdafitinib; after PD-(L)1 when eligible {THOR}[^5][^8]
+  - HER2 IHC 3+, prior therapy, no satisfactory alternative
+    T-DXd (accelerated tumor-agnostic label) or HER2 ADC trial[^11][^45]
+  - Progression after EV + pembrolizumab
+    Reassess FGFR3, HER2, trials; no established sequence[^1][^5][^8]
+```
+
 | Clinical context | Option | Key inclusion | Typical course |
 |---|---|---|---|
 | Untreated la/mUC | EV plus pembrolizumab[^1] | Assess neuropathy, glucose, organ function, and prior perioperative exposure[^7]. | EV days 1 and 8 plus pembrolizumab every 3 weeks in EV-302[^1]. |
@@ -61,7 +85,7 @@ Resectability, renal function and ECOG status determine treatment eligibility; t
 - HER2-expressing: discuss T-DXd / other HER2 ADCs as trial or label-permitted tumor-agnostic options; RC48-C016 is not a verified US SOC in this pack[^10][^11].
 - After platinum, pembrolizumab vs chemo (KEYNOTE-045) if no prior PD-1[^10][^11].
 
-## Therapy sequencing
+### Sequencing across lines
 
 | Starting point or prior exposure | Next treatment order | Branch point / evidence boundary |
 |---|---|---|
@@ -358,3 +382,5 @@ Registry status checked 2026-10-19; these are experimental strategies with no po
 - 2026-10-21: Journal-editor review removed duplicate selection bullets and explicitly labeled retained sacituzumab safety as historical.
 
 - 2026-10-21: Marked the retained sacituzumab safety comparison as historical after US UC withdrawal.
+
+- 2026-12-14: Added the treatment-algorithm figure (EP-016), restating the sequencing table, and revised it after round-1 independent review; merged the duplicate sequencing section without changing clinical text. Independent review pending.

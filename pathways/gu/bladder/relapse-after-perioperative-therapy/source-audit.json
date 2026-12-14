@@ -2,7 +2,7 @@
   "schema_version": 1,
   "setting_id": "gu/bladder/relapse-after-perioperative-therapy",
   "searched_at": "2026-10-21",
-  "review_scope": "Perioperative-relapse eligibility and sequencing boundaries; original and five-year KEYNOTE-045. Does not establish a prospective post-perioperative EV/ICI sequence.; 2026-10-21 scoped update: disease-state definition and all landmark planned treatment/response durations; other claims retain prior review scope; 2026-10-21 handbook clinical-front-matter and operational prescribing expansion; independent review pending",
+  "review_scope": "Perioperative-relapse eligibility and sequencing boundaries; original and five-year KEYNOTE-045. Does not establish a prospective post-perioperative EV/ICI sequence.; 2026-10-21 scoped update: disease-state definition and all landmark planned treatment/response durations; other claims retain prior review scope; 2026-10-21 handbook clinical-front-matter and operational prescribing expansion; independent review pending | 2026-12-14 algorithm pass (claude-author-gu-urothelial-algorithm-20261214): added the EP-016 treatment-algorithm figure at the top of Treatment selection and sequencing, restating the chapter's sequencing rows with their existing citations and merged Therapy sequencing into it as \"Sequencing across lines\" unchanged; no clinical content changed; review dates unchanged; independent review pending. | 2026-12-14 round-1 revision (claude-author-gu-urothelial-algorithm-20261214): algorithm revised to address round-1 specialist and editor findings, restating existing chapter content; algo-src ledger stubs completed where a duplicate full entry exists.",
   "queries": [
     {
       "query": "KEYNOTE-045 perioperative platinum recurrence; EV-302 prior therapy criteria; 10.1016/j.annonc.2022.11.012",
@@ -889,6 +889,25 @@
       "limitations": [
         "Independent review revision; source-specific access boundaries retained."
       ]
+    },
+    {
+      "id": "algo-1",
+      "file": "evidence.md",
+      "section": "Treatment selection and sequencing",
+      "text": "Relapse after perioperative therapy for urothelial carcinoma: Prior perioperative exposure (do not reset history); Platinum only, relapse >12 months, no prior EV/ICI; First-line advanced options, incl. EV + pembrolizumab if eligible (EV-302); Platinum only, relapse within 12 months, ICI-naïve; Pembrolizumab, maximum 24 months (KEYNOTE-045); Prior perioperative ICI ± platinum; Select by platinum exposure, fitness, targets, trials; EV-302 data do not support EV/pembrolizumab rechallenge; Prior perioperative EV + pembrolizumab; Post-EV/pembrolizumab pathway; platinum if eligible, mind neuropathy; Any branch: label-defined options when eligible; Prior PD-(L)1 + platinum, or cisplatin-ineligible after ≥1 line; EV monotherapy (on label); unproven after prior EV; Susceptible FGFR3 alteration, after ≥1 systemic line; Erdafitinib (on label); PD-(L)1 first if eligible; HER2 IHC 3+, no satisfactory alternative; T-DXd 5.4 mg/kg (accelerated tumor-agnostic label)",
+      "source_ids": [
+        "s1",
+        "s2",
+        "s3",
+        "s5",
+        "s6",
+        "handbook-20261021-ev",
+        "handbook-20261021-pembro",
+        "handbook-20261021-erda",
+        "handbook-20261021-dxd"
+      ],
+      "location": "Algorithm restates sequencing table rows; see cited source locations",
+      "verification": "author-source-checked-review-pending"
     }
   ],
   "readouts": [

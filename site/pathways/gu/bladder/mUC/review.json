@@ -1,51 +1,192 @@
 {
-  "author_ids": [
-    "/root",
-    "/root/esmo_bladder_expansion",
-    "/root/esmo_kidney_expansion",
-    "/root/esmo_prostate_expansion",
-    "/root/takeaways_nonprostate",
-    "/root/urothelial_author"
-  ],
-  "reviews": [
+ "author_ids": [
+  "/root",
+  "/root/esmo_bladder_expansion",
+  "/root/esmo_kidney_expansion",
+  "/root/esmo_prostate_expansion",
+  "/root/takeaways_nonprostate",
+  "/root/urothelial_author",
+  "abbc1488a6affef2a",
+  "a5c722c05e62815e7",
+  "a7180b7187f65de7d",
+  "claude-coordinator-gu-algo-20261214"
+ ],
+ "reviews": [
+  {
+   "role": "disease-specialist",
+   "reviewer_id": "a2907f4bf490ebd41",
+   "status": "approved",
+   "content_hash": "09d72f7f9277b4023f72990f7861964163f0de9bfca02ef2ed9b2b54b9f34bdb",
+   "reviewed_at": "2026-12-14T18:50:14-05:00",
+   "reviewed_at_basis": "modification time of docs/gu-reviews/rounds/urothelial-specialist-r3.json",
+   "rounds": [
+    "docs/gu-reviews/rounds/urothelial-specialist-r1.json",
+    "docs/gu-reviews/rounds/urothelial-specialist-r2.json",
+    "docs/gu-reviews/rounds/urothelial-specialist-r3.json"
+   ],
+   "scope": "Round 3 final confirmation (urothelial disease specialist). Recomputed content hash with validate_reviews.content_hash; it matches algo-r3-hashes.json. Read the 'Round 2' section of fixes-urothelial-r1.md. Verified the variant [^14] citation and pages against the EAU 2026 MIBC PDF (pdftotext, page footers), read 2026-12-14. Verified the urethra [^10] citation and its ledger claim. Checked the coordinator's rewritten header 'Review scope:' line against git diff origin/main. Round-2 statuses carried forward unchanged except where noted. Rest of chapter not re-reviewed.",
+   "checks": [
+    "EP-016",
+    "EP-001",
+    "EP-004",
+    "EP-005",
+    "EP-006",
+    "fidelity-to-sequencing-table",
+    "qualifiers-retained",
+    "label-status",
+    "trial-label-match",
+    "citation-support",
+    "decision-changing-omissions",
+    "moved-text-unchanged",
+    "changelog-accuracy"
+   ],
+   "preferences_revision": "2026-12-14.1",
+   "preferences_sha256": "ad427e7142994479a7b71690aeb295df1e053671c417507821075b7a1708ca63",
+   "findings": [
     {
-      "role": "disease-specialist",
-      "reviewer_id": "/root/run176_specialist_review",
-      "status": "approved",
-      "content_hash": "aadf95519bc6e2d5b0fccce37942d12072637312c6ab51b0a7a4a7da7e938dd3",
-      "reviewed_at": "2026-10-28T16:05:05Z",
-      "scope": "Conference stable identifiers and source-ledger provenance; final evidence and paired phrase read for consistency.",
-      "checks": [
-        "EP-001 through EP-014 applied",
-        "Named comparators and setting boundaries",
-        "Planned duration/caps/stopping and DOR/nonreporting",
-        "Paired counseling and numbered citation traceability",
-        "Claim-ledger source locations and portable provenance",
-        "Regulatory, congress, and publication boundaries"
-      ],
-      "findings": [],
-      "preferences_revision": "2026-10-27.2",
-      "preferences_sha256": "bf6b06fe4f00cfc502135a6266062a4b23cdf0f2229506beb9c3231a85125970"
+     "id": "URO-SP-muc-1",
+     "severity": "major",
+     "location": "Algorithm, first decision '? First line, untreated la/mUC'",
+     "issue": "Platinum induction chemotherapy is missing. The avelumab node assumes prior platinum, but no node offers gemcitabine plus cisplatin or carboplatin. So a patient for whom EV+pembrolizumab is unsuitable and who is not cisplatin-eligible (or not using nivolumab+GC) has no first-line branch. The chapter supports this chain: the sequencing row 'Platinum induction without progression -> avelumab' [^3], GC [^46], and gemcitabine-carboplatin for cisplatin-unfit patients [^47][^48].",
+     "fix": "Replace the avelumab branch with: '- EV + pembrolizumab not used, platinum-eligible' -> 'Gemcitabine + cisplatin or carboplatin 4-6 cycles[^46][^47] -> No progression: avelumab maintenance until progression or toxicity {JAVELIN Bladder 100}[^3]'.",
+     "status": "resolved",
+     "round2": "Platinum induction (gemcitabine + cisplatin or carboplatin, 4-6 cycles) -> avelumab if no progression {JAVELIN Bladder 100} now replaces the stand-alone avelumab branch."
     },
     {
-      "role": "journal-editor",
-      "reviewer_id": "/root/run176_editor_review",
-      "status": "approved",
-      "content_hash": "aadf95519bc6e2d5b0fccce37942d12072637312c6ab51b0a7a4a7da7e938dd3",
-      "reviewed_at": "2026-10-28T16:05:37Z",
-      "scope": "Independent editorial review of Conference stable identifiers and source-ledger provenance; final evidence and paired phrase read for consistency.",
-      "checks": [
-        "EP-001 through EP-014 applied",
-        "Specialist concision with decision-changing qualifications retained",
-        "Restrained emphasis",
-        "Comparator, design, duration and DOR boundaries retained",
-        "Counseling-ledger consistency",
-        "Numbered citations and portable provenance",
-        "Regulatory/congress/publication distinctions"
-      ],
-      "findings": [],
-      "preferences_revision": "2026-10-27.2",
-      "preferences_sha256": "bf6b06fe4f00cfc502135a6266062a4b23cdf0f2229506beb9c3231a85125970"
+     "id": "URO-SP-muc-2",
+     "severity": "minor",
+     "location": "Algorithm, HER2 branch",
+     "issue": "The branch label 'HER2-expressing' is broader than the indication. The node says IHC 3+ but drops 'prior systemic treatment, no satisfactory alternative', which the chapter states [^45] and ENHERTU Section 1.6 confirms (accelerated approval).",
+     "fix": "Relabel the branch 'HER2 IHC 3+, prior therapy, no satisfactory alternative'; keep 'accelerated tumor-agnostic label'.",
+     "status": "resolved",
+     "round2": "HER2 branch now reads 'IHC 3+, prior therapy, no satisfactory alternative', with the accelerated label status, matching ENHERTU Section 1.6."
+    },
+    {
+     "id": "URO-SP-muc-3",
+     "severity": "minor",
+     "location": "Algorithm, subsequent-therapy decision",
+     "issue": "Not drawn: first-line pembrolizumab monotherapy for patients ineligible for any platinum, a current KEYTRUDA indication listed in the chapter's regimen table [^41]. It is not in the sequencing table, so this is a gap note.",
+     "fix": "Optional: add '- Not eligible for any platinum, EV+P unsuitable -> Pembrolizumab up to 24 months[^41]' under first line.",
+     "status": "resolved",
+     "round2": "Platinum-ineligible pembrolizumab branch added; it matches KEYTRUDA Section 1.7 ('not eligible for any platinum-containing chemotherapy')."
+    },
+    {
+     "id": "URO-SP-muc-4",
+     "severity": "minor",
+     "location": "source-audit.json algo-src-1,2,4,5,11",
+     "issue": "Author flag (algo-src stubs): resolved as non-blocking. The stubs expose pre-existing ledger gaps for sources already cited at the approved prior hash; I checked that each stubbed source supports the node it is cited on. [^11] is a bare EAU link. On the pembrolizumab and HER2 nodes it is co-cited with full sources ([^35][^41], [^45]), so node support does not rest on it.",
+     "fix": "Fill locations: EV-302 NEJM, Results; CheckMate 901 (see [^31]); EV-301 Ann Oncol abstract; THOR NEJM abstract; EAU 2026 MIBC section 9 (see [^48] if it is the same document).",
+     "status": "open",
+     "round2": "algo-src-2 and 5 are fixed. algo-src-1, 4 and 11 carry locations I suggested in round 1, which nobody has read, and they are labelled as unread. All three are co-cited with fully ledgered sources, so this does not block."
+    },
+    {
+     "id": "URO-SP-hdr-1",
+     "severity": "minor",
+     "location": "Header 'Review scope:' line",
+     "issue": "Header 'Review scope:' line checked against the diff. It is accurate in content: it names the actual 2026-12-14 scope, keeps the earlier scope after 'Earlier scope:', and drops the stale 'review pending' clause where one existed. Two cautions. (a) The phrase 'independently reviewed by a disease specialist and a journal editor' is true only once both final-hash approvals are recorded; the coordinator should not publish if the editor's round-3 approval is missing. (b) For the merged section, the review checked that the moved text is unchanged; it did not re-certify that text clinically. This is a minor wording point (URO-SP-hdr-1).",
+     "fix": "Optional: write 'merged sequencing section (text unchanged)'. Confirm the editor's final-hash approval is recorded before publication.",
+     "status": "open"
     }
-  ]
+   ]
+  },
+  {
+   "role": "journal-editor",
+   "reviewer_id": "a6a3e105c1f5eda63",
+   "status": "approved",
+   "content_hash": "09d72f7f9277b4023f72990f7861964163f0de9bfca02ef2ed9b2b54b9f34bdb",
+   "reviewed_at": "2026-12-14T18:49:34-05:00",
+   "reviewed_at_basis": "modification time of docs/gu-reviews/rounds/uro-kidney-supportive-editor-r3.json",
+   "rounds": [
+    "docs/gu-reviews/rounds/uro-kidney-supportive-editor-r1.json",
+    "docs/gu-reviews/rounds/uro-kidney-supportive-editor-r2.json",
+    "docs/gu-reviews/rounds/uro-kidney-supportive-editor-r3.json"
+   ],
+   "scope": "Round 3 final confirmation. Diffed every file in the chapter directory against a byte copy taken at my round-2 approval. Read 'Round 2' in fixes-urothelial-r1.md. Rebuilt in a scratch copy: build_wiki.py passed; check_chapter_draft.py shows only pre-existing messages. Content hash recomputed; matches algo-r3-hashes.json. Header 'Review scope:' line read: begins with the 2026-12-14 independent-review statement, keeps the old scope after 'Earlier scope:', and no longer says review is pending. Only change since round 2 is the header line; nothing else in the chapter directory changed.",
+   "checks": [
+    "EP-016",
+    "EP-001",
+    "EP-002",
+    "EP-005",
+    "EP-006",
+    "concision (labels about 8 words)",
+    "terminology consistency with chapter",
+    "trial-label and citation adjacency",
+    "merged Sequencing across lines coherence",
+    "changelog accuracy",
+    "rendered HTML figure (scratch build)",
+    "header review-scope line accuracy",
+    "no other changes since round 2",
+    "content hash matched coordinator"
+   ],
+   "preferences_revision": "2026-12-14.1",
+   "preferences_sha256": "ad427e7142994479a7b71690aeb295df1e053671c417507821075b7a1708ca63",
+   "findings": [
+    {
+     "id": "ALG-ED-bladder-mUC-1",
+     "severity": "minor",
+     "location": "Algorithm, first-line branch 'Default for many; record neuropathy, glucose, prior exposure'",
+     "issue": "Branch label is a workup instruction rather than a condition, and is 7 words of non-decision text.",
+     "fix": "Use '- Untreated, EV + pembrolizumab eligible' and, if wanted, append 'check neuropathy, glucose' to the action.",
+     "status": "open"
+    },
+    {
+     "id": "ALG-ED-bladder-mUC-2",
+     "severity": "minor",
+     "location": "Algorithm, branch 'HER2-expressing'",
+     "issue": "Branch is broader than the action's IHC 3+ qualifier and differs from the 'HER2 IHC 3+' wording in the relapse and post-EV chapters; a fellow skimming branches could read any HER2 expression as qualifying.",
+     "fix": "Change the branch to '- HER2 IHC 3+, previously treated' and keep the action as is.",
+     "status": "open"
+    },
+    {
+     "id": "ALG-ED-bladder-mUC-3",
+     "severity": "minor",
+     "location": "Algorithm, FGFR3 node 'not before an eligible PD-1 pathway'",
+     "issue": "Awkward phrasing.",
+     "fix": "'Erdafitinib; after PD-(L)1 when eligible {THOR}'.",
+     "status": "open"
+    }
+   ]
+  }
+ ],
+ "prior_reviews": [
+  {
+   "role": "disease-specialist",
+   "reviewer_id": "/root/run176_specialist_review",
+   "status": "approved",
+   "content_hash": "aadf95519bc6e2d5b0fccce37942d12072637312c6ab51b0a7a4a7da7e938dd3",
+   "reviewed_at": "2026-10-28T16:05:05Z",
+   "scope": "Conference stable identifiers and source-ledger provenance; final evidence and paired phrase read for consistency.",
+   "checks": [
+    "EP-001 through EP-014 applied",
+    "Named comparators and setting boundaries",
+    "Planned duration/caps/stopping and DOR/nonreporting",
+    "Paired counseling and numbered citation traceability",
+    "Claim-ledger source locations and portable provenance",
+    "Regulatory, congress, and publication boundaries"
+   ],
+   "findings": [],
+   "preferences_revision": "2026-10-27.2",
+   "preferences_sha256": "bf6b06fe4f00cfc502135a6266062a4b23cdf0f2229506beb9c3231a85125970"
+  },
+  {
+   "role": "journal-editor",
+   "reviewer_id": "/root/run176_editor_review",
+   "status": "approved",
+   "content_hash": "aadf95519bc6e2d5b0fccce37942d12072637312c6ab51b0a7a4a7da7e938dd3",
+   "reviewed_at": "2026-10-28T16:05:37Z",
+   "scope": "Independent editorial review of Conference stable identifiers and source-ledger provenance; final evidence and paired phrase read for consistency.",
+   "checks": [
+    "EP-001 through EP-014 applied",
+    "Specialist concision with decision-changing qualifications retained",
+    "Restrained emphasis",
+    "Comparator, design, duration and DOR boundaries retained",
+    "Counseling-ledger consistency",
+    "Numbered citations and portable provenance",
+    "Regulatory/congress/publication distinctions"
+   ],
+   "findings": [],
+   "preferences_revision": "2026-10-27.2",
+   "preferences_sha256": "bf6b06fe4f00cfc502135a6266062a4b23cdf0f2229506beb9c3231a85125970"
+  }
+ ]
 }

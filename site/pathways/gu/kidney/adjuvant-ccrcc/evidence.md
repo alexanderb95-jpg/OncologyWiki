@@ -1,7 +1,7 @@
 # RCC → Adjuvant clear-cell RCC
 
 Last reviewed: 2026-10-21
-Review scope: 2026-10-21 diagnostic/staging/workup, testing and practical-prescribing additions; prior audited trial readouts retained. Independent specialist/editor review pending.
+Review scope: 2026-12-14: treatment-selection algorithm independently reviewed by a disease specialist and a journal editor. Earlier scope: 2026-10-21 diagnostic/staging/workup, testing and practical-prescribing additions; prior audited trial readouts retained.
 Next review: 2027-01-19
 Owner: GU clinic
 Purpose: Post-nephrectomy shared decision support for adjuvant clear-cell RCC
@@ -55,6 +55,25 @@ Use the Leibovich score for clear-cell recurrence surveillance: 0–2 low, 3–5
 | PD-L1 assay | The RCC regimens below do not require a positive PD-L1 companion test. [^23][^24] | Do not apply positivity cutoffs from another cancer to RCC treatment selection. [^23][^24] |
 
 ## Treatment selection and sequencing
+
+```algorithm
+title: Adjuvant therapy after nephrectomy for clear-cell RCC
+Nephrectomy ± complete metastasectomy, NED; restage[^14]
+  ? Histology and trial-defined recurrence risk
+    - Clear-cell, KEYNOTE-564 intermediate-high/high risk or M1 NED
+      ? Adjuvant therapy (EAU: preferably 12–16 wk post-op)[^14]
+        - Chooses adjuvant therapy
+          Pembrolizumab up to 12 months (trial: ≤17 cycles q3w) {KEYNOTE-564}[^1][^23]
+        - US adult, LITESPARK-022 label risk, accepts more toxicity
+          Pembrolizumab ≤12 mo + belzutifan ≤54 wk (FDA-labeled; OS immature) {LITESPARK-022}[^5][^19][^20]
+        - Declines, frail, competing risk or immune-risk concern
+          Risk-adapted surveillance[^14][^15]
+    - Non-clear-cell, lower-risk or outside the pivotal population
+      Clinical trial or risk-adapted surveillance[^1][^14]
+  ? Not supported
+    - Intensifying either adjuvant regimen
+      Do not add a metastatic VEGFR-TKI[^22]
+```
 
 | Circumstance | Option | Shared-decision discussion | Typical course |
 |---|---|---|---|
@@ -128,11 +147,11 @@ The table preserves regimen-level safety outcomes and limits named-toxicity rows
 
 ## Landmark evidence
 
-### ESMO 2026 final KEYNOTE-564 follow-up
+### Final KEYNOTE-564 follow-up
 
 | Trial / analysis | Population and planned course | Comparator | Key outcomes | Takeaway / interpretation |
 |---|---|---|---|---|
-| KEYNOTE-564, final protocol-prespecified analysis, 3589RO.[^29] | Resected increased-risk ccRCC, N=994. Pembrolizumab 200 mg IV every 3 weeks for ≤17 cycles, approximately 1 year, with earlier stopping for recurrence/toxicity.[^29][^1] | Matching placebo on the same schedule.[^29] | Median follow-up 85.9 months. Seven-year DFS 57.2% vs 44.6%, HR 0.68 (95% CI 0.56–0.82). Seven-year OS 82.3% vs 76.6%, HR 0.70 (0.53–0.92). Median OS not reached in either arm. No new serious treatment-related AEs reported. DOR is not applicable to this adjuvant recurrence-prevention comparison.[^29] | Sustained DFS and OS benefit after a finite course. This is an update of the same randomized trial, not independent replication, and does not compare pembrolizumab with pembrolizumab/belzutifan. Detailed final report beyond the congress abstract was not retrieved.[^29][^5] |
+| KEYNOTE-564, final protocol-prespecified analysis, ESMO 2026 abstract 3589RO.[^29] | Resected increased-risk ccRCC, N=994. Pembrolizumab 200 mg IV every 3 weeks for ≤17 cycles, approximately 1 year, with earlier stopping for recurrence/toxicity.[^29][^1] | Matching placebo on the same schedule.[^29] | Median follow-up 85.9 months. Seven-year DFS 57.2% vs 44.6%, HR 0.68 (95% CI 0.56–0.82). Seven-year OS 82.3% vs 76.6%, HR 0.70 (0.53–0.92). Median OS not reached in either arm. No new serious treatment-related AEs reported. DOR is not applicable to this adjuvant recurrence-prevention comparison.[^29] | Sustained DFS and OS benefit after a finite course. This is an update of the same randomized trial, not independent replication, and does not compare pembrolizumab with pembrolizumab/belzutifan. Detailed final report beyond the congress abstract was not retrieved.[^29][^5] |
 
 
 ### KEYNOTE-564: practice-changing DFS and OS
@@ -230,6 +249,7 @@ Field direction: LITESPARK-022 intensification is now US-approved, with mature O
 
 ## Changelog
 
+- 2026-12-14: Added the treatment-algorithm figure (EP-016), restating the sequencing table, and revised it after round-1 review; retitled the dated KEYNOTE-564 follow-up heading and added the ESMO 2026 meeting label inline to its table row, without changing clinical text. Independent review pending.
 - 2026-10-27: Added source-verified ESMO 2026 kidney readouts, analysis-specific treatment duration and response-duration reporting, interpretation and paired counseling. Scope limited to these additions. Independent specialist/editor review pending.
 
 - 2026-10-26: Presentation update. Made takeaway/interpretation explicit in landmark evidence tables, retaining cited outcomes, applicability limits and clinical review dates.

@@ -2,7 +2,7 @@
   "schema_version": 1,
   "setting_id": "gu/prostate/localized-low-intermediate-risk",
   "searched_at": "2026-10-26",
-  "review_scope": "2026-10-21 practical clinical chapter additions; independent review pending. Preserve earlier scoped claims and access limitations. Added 2026-10-26 definitive-RT MARCAP interpretation only.",
+  "review_scope": "2026-10-21 practical clinical chapter additions; independent review pending. Preserve earlier scoped claims and access limitations. Added 2026-10-26 definitive-RT MARCAP interpretation only. 2026-12-14 GU algorithm pass (EP-016): added the treatment-algorithm figure at the top of Treatment selection and sequencing, restating the chapter's sequencing rows with their existing citations, and merged the duplicate sequencing section; no clinical content changed; review dates unchanged; independent review pending. 2026-12-14 round-1 algorithm revision after independent specialist and editor review: shortened the ADT stop-date step.",
   "queries": [
     {
       "query": "Fifteen-Year Outcomes after Monitoring Surgery Radiotherapy Prostate Cancer",
@@ -1611,6 +1611,19 @@
         "primary PubMed abstract only. No PMCID in PubMed metadata. Publisher DOI full-text attempt inaccessible.",
         "Risk-specific application preserves existing EAU and RTOG 0815 guidance."
       ]
+    },
+    {
+      "id": "algo-1",
+      "file": "evidence.md",
+      "section": "Treatment selection and sequencing",
+      "text": "Localized low- and intermediate-risk prostate cancer (EAU risk groups): Risk group and life expectancy; Asymptomatic, life expectancy <10 years; Watchful waiting, symptom-directed; Low risk, life expectancy >10 years; Active surveillance with defined biopsy, MRI, PSA plan; New PSA or MRI concern on AS; Before changing treatment; Repeat MRI or biopsy; PSA/MRI change alone not a trigger; Selected favorable intermediate, low-volume GG2, no cribriform/intraductal; AS or definitive treatment after counseling; Intermediate risk, fit for definitive therapy; RP or RT by urinary, sexual, bowel tradeoffs; Radical prostatectomy; RP -> Persistent PSA, pN1 or BCR: postoperative pathway; Favorable intermediate, RT selected; RT alone, no automatic ADT; LDR brachytherapy if good urinary function; Unfavorable intermediate, RT selected; RT + 4–6 months ADT; no OS gain in primary report (RTOG 0815) -> Set ADT stop date; bone/metabolic baseline; Not established equivalent care; Focal or whole-gland ablation; Trial or registry; equivalence to RP/RT not established; ADT monotherapy; Not standard curative treatment Revised 2026-12-14 after round-1 independent review: shortened the ADT stop-date step.",
+      "source_ids": [
+        "local-2",
+        "local-6",
+        "durations-pmid-37104748"
+      ],
+      "location": "Algorithm restates sequencing table rows; see cited source locations",
+      "verification": "author-source-checked-review-pending"
     }
   ],
   "revision_history": [

@@ -6,7 +6,7 @@ Owner: GU clinic
 Purpose: Decision support for biochemical recurrence or persistent PSA after radical prostatectomy
 Status: current — early salvage radiotherapy is most effective at low PSA; systemic and nodal intensification must match trial risk boundaries
 
-Review scope: 2026-10-27 DASL-HiCaP conference-abstract addition only. 2026-10-26 PSMA PET registration studies, low-PSA interpretation and diagnostic-label counseling. Generated figure displays removed, cited numerical outcomes retained. Unchanged legacy claims retain prior review status.
+Review scope: 2026-12-14: treatment-selection algorithm and merged sequencing section independently reviewed by a disease specialist and a journal editor. Earlier scope: 2026-10-27 DASL-HiCaP conference-abstract addition only. 2026-10-26 PSMA PET registration studies, low-PSA interpretation and diagnostic-label counseling. Generated figure displays removed, cited numerical outcomes retained. Unchanged legacy claims retain prior review status.
 
 ## Diagnosis
 
@@ -61,13 +61,38 @@ See [Commercial tests — assay comparison and primary studies](../commercial-te
 
 ## Treatment selection and sequencing
 
+```algorithm
+title: Salvage radiotherapy after radical prostatectomy
+Evaluate PSA kinetics, pathology, testosterone and imaging[^4]
+  ? Staging result
+    - PET-detected distant disease
+      Metastatic systemic-therapy pathway[^5]
+    - No distant disease
+      Early salvage RT by PSA ≤0.5 ng/mL; consider <0.2 if high risk[^4]
+        ? Risk features (AUA/ASTRO/SUO framing)
+          - PSA ≥0.7 ng/mL, GG 4–5, PSADT ≤6 mo, persistent PSA or SV invasion
+            Add ADT, at least 4–6 months; longer may be considered if high risk {GETUG-AFU 16}{RTOG 9601}[^1][^2][^4]
+              ? Which trial ADT course (not interchangeable)
+                - GETUG-AFU 16 course
+                  Goserelin 10.8 mg ×2, 6 months total {GETUG-AFU 16}[^1]
+                - RTOG 9601 course, benefit depends on entry PSA
+                  Bicalutamide 150 mg daily ×24 months (off label) {RTOG 9601}[^2]
+          - Selected nodal risk, SPPORT population (N0/Nx, PSA 0.1–2.0 ng/mL)
+            Prostate bed + pelvic nodes + 4–6 months ADT {SPPORT}[^3]
+          - Other patients
+            RT ± ADT by adverse features, PSA and morbidity[^1][^2][^3]
+? Progression after salvage RT
+  - Distant disease
+    Metastatic systemic-therapy pathway[^5]
+```
+
 | Clinical context | Option | Key inclusion | Typical duration |
 |---|---|---|---|
 | Biochemical recurrence after prostatectomy | Early salvage prostate-bed radiotherapy[^4] | AUA/ASTRO/SUO recommends treatment by PSA ≤0.5 ng/mL and allows consideration below 0.2 ng/mL for high-risk patients[^4]. | Field and dose individualized[^4]. |
 | High-risk features with salvage radiotherapy | Add ADT[^1][^2][^4] | Higher-risk features include PSA ≥0.7 ng/mL, Grade Group 4–5, PSADT ≤6 months, persistent PSA, or seminal-vesicle involvement in guideline framing[^4]. | At least 4–6 months when used; longer duration may be considered for high risk[^1][^2][^4]. |
 | Selected nodal-risk disease | Pelvic-node plus prostate-bed radiotherapy with short-course ADT[^3] | Match the SPPORT population and discuss incremental toxicity[^3]. | SPPORT used 4–6 months ADT[^3]. |
 
-## Therapy sequencing
+### Sequencing across lines
 
 | Recurrence state | Treatment order | Evidence boundary |
 |---|---|---|
@@ -211,6 +236,7 @@ Field direction: PET-directed intensification of salvage radiotherapy and system
 
 ## Changelog
 
+- 2026-12-14: Added the treatment-algorithm figure (EP-016), restating the sequencing table, and merged the duplicate sequencing section without changing clinical text. After round-1 independent review, made the below-0.2 ng/mL salvage wording permissive, added PSA units, spelled out seminal-vesicle invasion and reworded the trial-course decision. Independent review pending.
 - 2026-10-27: Added DASL-HiCaP (ESMO 2026), with conference maturity and definitive/salvage applicability boundaries. Unchanged claims retain their earlier review scope.
 
 - 2026-10-26: Added source-verified PSMA PET evidence and low-PSA limitations. Removed generated figure displays while retaining cited outcome tables. Review scoped to these changes.

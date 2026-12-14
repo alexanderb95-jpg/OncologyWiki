@@ -950,13 +950,31 @@
       "limitations": [
         "Independent review revision; source-specific access boundaries retained."
       ]
+    },
+    {
+      "id": "algo-1",
+      "file": "evidence.md",
+      "section": "Treatment selection and sequencing",
+      "text": "Nonmetastatic castration-resistant prostate cancer: Confirm castrate testosterone; conventional-imaging M0; PSMA-only lesions do not bar ARPI; PSA doubling time; PSADT ≤10 months; pelvic N1 <2 cm allowed (SPARTAN, ARAMIS); Continue ADT + one ARPI until progression or toxicity; no head-to-head ranking; Enzalutamide 160 mg daily; PROSPER excluded seizure history/predisposition (PROSPER); Apalutamide 240 mg daily (SPARTAN); Darolutamide 600 mg twice daily with food; ARAMIS permitted seizure history (ARAMIS); PSADT >10 months; Individualize surveillance, staging or trial; Outside pivotal populations or ARPI unsuitable; Surveillance, supportive care or trial; Conventional-imaging metastasis or progression while castrate; Continue ADT -> mCRPC pathway; document prior ARPI Revised 2026-12-14 after round-1 independent review: moved shared trial criteria and the PSMA-only qualifier to parent nodes, keeping seizure history as the agent-distinguishing qualifier, with PSA units.",
+      "source_ids": [
+        "handbook-eau-clinical",
+        "durations-pmid-29949494",
+        "legacy-3",
+        "legacy-5",
+        "handbook-xtandi",
+        "handbook-erleada",
+        "handbook-nubeqa",
+        "legacy-10"
+      ],
+      "location": "Algorithm restates sequencing table rows; see cited source locations",
+      "verification": "author-source-checked-review-pending"
     }
   ],
   "readouts": [],
   "limitations": [
     "Unchanged legacy content has not been recertified in this scoped update."
   ],
-  "review_scope": "2026-10-21 practical clinical chapter additions; independent review pending. Preserve earlier scoped claims and access limitations.",
+  "review_scope": "2026-10-21 practical clinical chapter additions; independent review pending. Preserve earlier scoped claims and access limitations. 2026-12-14 GU algorithm pass (EP-016): added the treatment-algorithm figure at the top of Treatment selection and sequencing, restating the chapter's sequencing rows with their existing citations, and merged the duplicate sequencing section; no clinical content changed; review dates unchanged; independent review pending. 2026-12-14 round-1 algorithm revision after independent specialist and editor review: moved shared trial criteria and the PSMA-only qualifier to parent nodes, keeping seizure history as the agent-distinguishing qualifier, with PSA units.",
   "searched_at": "2026-10-21",
   "regimens": [
     {

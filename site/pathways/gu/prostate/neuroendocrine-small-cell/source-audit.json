@@ -448,7 +448,7 @@
   "schema_version": 1,
   "setting_id": "gu/prostate/neuroendocrine-small-cell",
   "searched_at": "2026-10-21",
-  "review_scope": "2026-10-21 practical clinical chapter additions; independent review pending. Preserve earlier scoped claims and access limitations.",
+  "review_scope": "2026-10-21 practical clinical chapter additions; independent review pending. Preserve earlier scoped claims and access limitations. 2026-12-14 GU algorithm pass (EP-016): added the treatment-algorithm figure at the top of Treatment selection and sequencing, restating the chapter's sequencing rows with their existing citations, and merged the duplicate sequencing section; no clinical content changed; review dates unchanged; independent review pending. 2026-12-14 round-1 algorithm revision after independent specialist and editor review: removed the Aparicio label from frontline platinum–etoposide, unified trial-label style, clarified taxane choice and simplified the root and post-platinum nodes.",
   "claims": [
     {
       "id": "evidence-line-13",
@@ -1577,6 +1577,22 @@
       "limitations": [
         "Independent specialist and editor review pending."
       ]
+    },
+    {
+      "id": "algo-1",
+      "file": "evidence.md",
+      "section": "Treatment selection and sequencing",
+      "text": "Neuroendocrine / small-cell and aggressive-variant prostate cancer: Discordant progression on ADT/ARPI -> Biopsy; AR/NE phenotype -> Molecular testing; Tissue phenotype and clinical setting; Predominant pure NEPC / small-cell; Platinum + etoposide (off label; SCLC-extrapolated) or trial; no prostate phase III; Mixed adenocarcinoma/NEPC or AR-positive aggressive disease; plan for adenocarcinoma component; Taxane–platinum, taxane chosen by prior exposure (off label; Aparicio); mCRPC with AVPC features, taxane candidate; Cabazitaxel 25 mg/m² + carboplatin AUC4 q21d, up to 10 cycles (Corn); Focal symptomatic disease or suspected cord compression; Palliative RT or local intervention; urgent imaging; After platinum progression: reassess tissue, fitness, taxane exposure, alterations; Next option; No DLL3 trial available; Consider trial; no preferred second-line regimen; DLL3-directed trial eligible; Tarlatamab investigational; trial referral (DeLLpro-300); Not a prostate phase III standard; Checkpoint inhibitor added to platinum–etoposide; Small randomized signal only (KEYNOTE-365) Revised 2026-12-14 after round-1 independent review: removed the Aparicio label from frontline platinum–etoposide, unified trial-label style, clarified taxane choice and simplified the root and post-platinum nodes.",
+      "source_ids": [
+        "local-1",
+        "durations-pmid-31515154",
+        "durations-pmid-23649003",
+        "durations-pmid-40689871",
+        "local-5",
+        "esmo2026-keynote-365-nepc"
+      ],
+      "location": "Algorithm restates sequencing table rows; see cited source locations",
+      "verification": "author-source-checked-review-pending"
     }
   ],
   "revision_history": [

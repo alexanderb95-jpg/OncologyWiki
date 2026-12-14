@@ -1,0 +1,530 @@
+[
+ {
+  "role": "disease-specialist",
+  "chapter": "gu/bladder/adjuvant-urothelial",
+  "content_hash": "e3ead1a01af290e42099cfe24a13a38fca3d7d5801f6606b6b24a9b99df8748e",
+  "status": "changes-requested",
+  "scope": "Round 1 disease-specialist review (urothelial). Read the fenced algorithm block node by node against the chapter's Treatment selection table, the moved 'Sequencing across lines' table, and the regimen, boundary and landmark sections where they decide a node; checked every {TRIAL} label against Landmark evidence/Sources and every [^n] against the Sources list; read the git diff against origin/main to confirm the moved section text is unchanged apart from the heading, and that the 2026-12-14 changelog line and source-audit claim algo-1 match the edit. Rest of chapter not re-reviewed (approved at prior hash). Content hash recomputed with validate_reviews.content_hash and matches algo-r1-hashes.json. DailyMed Section 1 read 2026-12-14: TECENTRIQ setid 6fa682c9-a312-4932-9831-f286908660ee (ctDNA MRD adjuvant MIBC); KEYTRUDA 9333c79b-d487-4538-a9f0-71b91a02b287 (perioperative EV+P MIBC, la/mUC, BCG-unresponsive CIS NMIBC, MSI-H/dMMR, TMB-H >=13 mut/Mb; indications revised 10/2026); PADCEV b5631d3e-4604-4363-8f20-11dfc5a4a8ed (perioperative MIBC, la/mUC); IMFINZI 8baba4ea-2855-42fa-9bd9-5a7548d4cec3 (NIAGARA MIBC, BCG-naive high-risk NMIBC); OPDIVO f570b9c4-6846-4de2-abfa-4d0a4ae4e394 (adjuvant high-risk UC, 1L with GC); BALVERSA 2a8aa5c0-6c92-4566-8c45-e8f4d1fc20ee (susceptible FGFR3 after >=1 line); ENHERTU 7e67e73e-ddf4-4e4d-8b50-09d7514910b6 (HER2 IHC3+ solid tumors, prior treatment, no satisfactory alternative, accelerated); ANKTIVA eae31db8-3e7a-d9e0-708d-74419d1b50ff (BCG-unresponsive NMIBC, no CIS restriction); INLEXZO 3aef8dbc-34d0-4150-89f0-3b16cf0fbfdb and ADSTILADRIN 5ca20ed4-da4f-463c-ac2a-ccd6ab3774fa (BCG-unresponsive CIS +/- papillary); ZUSDURI 8dc68793-bca8-4e3d-b672-622961b58255 (recurrent LG-IR NMIBC). Label checks: Tecentriq ctDNA-MRD indication, Keytruda (no single-agent adjuvant UC indication; perioperative EV+P), Opdivo adjuvant, and Imfinzi NIAGARA all match the nodes.",
+  "checks": [
+   "EP-016",
+   "EP-001",
+   "EP-004",
+   "EP-005",
+   "EP-006",
+   "fidelity-to-sequencing-table",
+   "qualifiers-retained",
+   "label-status",
+   "trial-label-match",
+   "citation-support",
+   "decision-changing-omissions",
+   "moved-text-unchanged",
+   "changelog-accuracy"
+  ],
+  "preferences_revision": "2026-12-14.1",
+  "preferences_sha256": "ad427e7142994479a7b71690aeb295df1e053671c417507821075b7a1708ca63",
+  "findings": [
+   {
+    "id": "URO-SP-adj-1",
+    "severity": "major",
+    "location": "Algorithm, branch 'No perioperative ICI, high-risk disease'",
+    "issue": "Adjuvant cisplatin-based chemotherapy is missing. The chapter lists gemcitabine-cisplatin x4 as guideline-supported for high-risk postoperative UC without prior neoadjuvant platinum (Approved drugs, alternatives table, [^20][^22]). The algorithm offers only nivolumab, pembrolizumab, observation or MRD-directed atezolizumab, so a cisplatin-fit pT3-4/pN+ patient who had no neoadjuvant chemotherapy is never shown a standard option.",
+    "fix": "Under '? Choose after recovery and immune-risk review' add: '- No neoadjuvant platinum, cisplatin-eligible' -> 'Gemcitabine-cisplatin x4, guideline-supported[^20][^22]'. Restates existing chapter content; adds nothing new.",
+    "status": "open"
+   },
+   {
+    "id": "URO-SP-adj-2",
+    "severity": "minor",
+    "location": "Algorithm, node 'Unselected high risk'",
+    "issue": "The CheckMate 274 risk definition (ypT2-T4a or ypN+ after neoadjuvant cisplatin; pT3-T4a or pN+ without it), stated under Clinical boundaries [^1], is not carried into the branch. 'Unselected' could be read as including pT2N0 disease without neoadjuvant chemotherapy.",
+    "fix": "Relabel as 'CheckMate 274 risk: ypT2+/ypN+ after NAC, or pT3+/pN+'.",
+    "status": "open"
+   },
+   {
+    "id": "URO-SP-adj-3",
+    "severity": "minor",
+    "location": "Algorithm, branch 'High-risk residual after either package'",
+    "issue": "This is drawn as a sibling of the two perioperative packages, although it is a later state within each one.",
+    "fix": "Nest it under the two package branches, or relabel it 'After either package: high-risk residual'.",
+    "status": "open"
+   },
+   {
+    "id": "URO-SP-adj-4",
+    "severity": "minor",
+    "location": "source-audit.json algo-src-1..4",
+    "issue": "Author flag (algo-src stubs): resolved as non-blocking. The stubs expose pre-existing ledger gaps for sources already cited at the approved prior hash; I checked that each stubbed source supports the node it is cited on. [^1]-[^4] are CheckMate 274, AMBASSADOR, NIAGARA and the Padcev label; all support their nodes. The same PMIDs already have full ledger entries as [^13], [^14], [^12] and [^23].",
+    "fix": "Fill location/access by reusing the existing entries: CheckMate 274 PMC full text, Methods; AMBASSADOR PMC, Methods; NIAGARA abstract, Methods; PADCEV sections 1, 2.1 and 14.",
+    "status": "open"
+   }
+  ]
+ },
+ {
+  "role": "disease-specialist",
+  "chapter": "gu/bladder/bladder-preservation",
+  "content_hash": "fed757c131f639f7a642216bbf0bd2f2a34cf01a678069015d426502c9171700",
+  "status": "changes-requested",
+  "scope": "Round 1 disease-specialist review (urothelial). Read the fenced algorithm block node by node against the chapter's Treatment selection table, the moved 'Sequencing across lines' table, and the regimen, boundary and landmark sections where they decide a node; checked every {TRIAL} label against Landmark evidence/Sources and every [^n] against the Sources list; read the git diff against origin/main to confirm the moved section text is unchanged apart from the heading, and that the 2026-12-14 changelog line and source-audit claim algo-1 match the edit. Rest of chapter not re-reviewed (approved at prior hash). Content hash recomputed with validate_reviews.content_hash and matches algo-r1-hashes.json. DailyMed Section 1 read 2026-12-14: TECENTRIQ setid 6fa682c9-a312-4932-9831-f286908660ee (ctDNA MRD adjuvant MIBC); KEYTRUDA 9333c79b-d487-4538-a9f0-71b91a02b287 (perioperative EV+P MIBC, la/mUC, BCG-unresponsive CIS NMIBC, MSI-H/dMMR, TMB-H >=13 mut/Mb; indications revised 10/2026); PADCEV b5631d3e-4604-4363-8f20-11dfc5a4a8ed (perioperative MIBC, la/mUC); IMFINZI 8baba4ea-2855-42fa-9bd9-5a7548d4cec3 (NIAGARA MIBC, BCG-naive high-risk NMIBC); OPDIVO f570b9c4-6846-4de2-abfa-4d0a4ae4e394 (adjuvant high-risk UC, 1L with GC); BALVERSA 2a8aa5c0-6c92-4566-8c45-e8f4d1fc20ee (susceptible FGFR3 after >=1 line); ENHERTU 7e67e73e-ddf4-4e4d-8b50-09d7514910b6 (HER2 IHC3+ solid tumors, prior treatment, no satisfactory alternative, accelerated); ANKTIVA eae31db8-3e7a-d9e0-708d-74419d1b50ff (BCG-unresponsive NMIBC, no CIS restriction); INLEXZO 3aef8dbc-34d0-4150-89f0-3b16cf0fbfdb and ADSTILADRIN 5ca20ed4-da4f-463c-ac2a-ccd6ab3774fa (BCG-unresponsive CIS +/- papillary); ZUSDURI 8dc68793-bca8-4e3d-b672-622961b58255 (recurrent LG-IR NMIBC). No DailyMed label applies (radiosensitizing regimens are off label). S1806 and KEYNOTE-992 labels match Sources 5-6.",
+  "checks": [
+   "EP-016",
+   "EP-001",
+   "EP-004",
+   "EP-005",
+   "EP-006",
+   "fidelity-to-sequencing-table",
+   "qualifiers-retained",
+   "label-status",
+   "trial-label-match",
+   "citation-support",
+   "decision-changing-omissions",
+   "moved-text-unchanged",
+   "changelog-accuracy"
+  ],
+  "preferences_revision": "2026-12-14.1",
+  "preferences_sha256": "ad427e7142994479a7b71690aeb295df1e053671c417507821075b7a1708ca63",
+  "findings": [
+   {
+    "id": "URO-SP-tmt-1",
+    "severity": "major",
+    "location": "Algorithm, branch 'Yes, after multidisciplinary selection'",
+    "issue": "The TMT selection criteria that decide who is offered bladder preservation are dropped: solitary cT2-T3a, no extensive or multifocal CIS, no or unilateral hydronephrosis, good bladder function, and maximal TURBT (Clinical boundaries, [^1]). The node gives no basis for selection.",
+    "fix": "Relabel the branch 'Favorable: solitary cT2-T3a, no extensive CIS, no/unilateral hydronephrosis, good bladder function[^1]', and add '- Unfavorable or not suitable -> Radical cystectomy pathway (neoadjuvant MIBC chapter)[^1]'.",
+    "status": "open"
+   },
+   {
+    "id": "URO-SP-tmt-2",
+    "severity": "minor",
+    "location": "Algorithm, '? Radiosensitizer'",
+    "issue": "This is faithful to the chapter table. Clinically, though, fluorouracil-mitomycin (BC2001) is used whatever the cisplatin fitness, and placing it only under 'Not a cisplatin candidate' may read as cisplatin being preferred when feasible. The chapter itself notes that cisplatin fitness is not required for every TMT regimen.",
+    "fix": "Optional: add 'cisplatin fitness not required' to the fluorouracil-mitomycin node, keeping [^1][^3].",
+    "status": "open"
+   }
+  ]
+ },
+ {
+  "role": "disease-specialist",
+  "chapter": "gu/bladder/mUC",
+  "content_hash": "e414b075f716837f8a689eb89f86a378f47a2ca41708989c512b15257e541280",
+  "status": "changes-requested",
+  "scope": "Round 1 disease-specialist review (urothelial). Read the fenced algorithm block node by node against the chapter's Treatment selection table, the moved 'Sequencing across lines' table, and the regimen, boundary and landmark sections where they decide a node; checked every {TRIAL} label against Landmark evidence/Sources and every [^n] against the Sources list; read the git diff against origin/main to confirm the moved section text is unchanged apart from the heading, and that the 2026-12-14 changelog line and source-audit claim algo-1 match the edit. Rest of chapter not re-reviewed (approved at prior hash). Content hash recomputed with validate_reviews.content_hash and matches algo-r1-hashes.json. DailyMed Section 1 read 2026-12-14: TECENTRIQ setid 6fa682c9-a312-4932-9831-f286908660ee (ctDNA MRD adjuvant MIBC); KEYTRUDA 9333c79b-d487-4538-a9f0-71b91a02b287 (perioperative EV+P MIBC, la/mUC, BCG-unresponsive CIS NMIBC, MSI-H/dMMR, TMB-H >=13 mut/Mb; indications revised 10/2026); PADCEV b5631d3e-4604-4363-8f20-11dfc5a4a8ed (perioperative MIBC, la/mUC); IMFINZI 8baba4ea-2855-42fa-9bd9-5a7548d4cec3 (NIAGARA MIBC, BCG-naive high-risk NMIBC); OPDIVO f570b9c4-6846-4de2-abfa-4d0a4ae4e394 (adjuvant high-risk UC, 1L with GC); BALVERSA 2a8aa5c0-6c92-4566-8c45-e8f4d1fc20ee (susceptible FGFR3 after >=1 line); ENHERTU 7e67e73e-ddf4-4e4d-8b50-09d7514910b6 (HER2 IHC3+ solid tumors, prior treatment, no satisfactory alternative, accelerated); ANKTIVA eae31db8-3e7a-d9e0-708d-74419d1b50ff (BCG-unresponsive NMIBC, no CIS restriction); INLEXZO 3aef8dbc-34d0-4150-89f0-3b16cf0fbfdb and ADSTILADRIN 5ca20ed4-da4f-463c-ac2a-ccd6ab3774fa (BCG-unresponsive CIS +/- papillary); ZUSDURI 8dc68793-bca8-4e3d-b672-622961b58255 (recurrent LG-IR NMIBC). Label checks: Padcev+Keytruda la/mUC (pembrolizumab up to 24 months), Opdivo with GC, Balversa FGFR3 after >=1 line, and Enhertu IHC3+ tumor-agnostic all match the nodes.",
+  "checks": [
+   "EP-016",
+   "EP-001",
+   "EP-004",
+   "EP-005",
+   "EP-006",
+   "fidelity-to-sequencing-table",
+   "qualifiers-retained",
+   "label-status",
+   "trial-label-match",
+   "citation-support",
+   "decision-changing-omissions",
+   "moved-text-unchanged",
+   "changelog-accuracy"
+  ],
+  "preferences_revision": "2026-12-14.1",
+  "preferences_sha256": "ad427e7142994479a7b71690aeb295df1e053671c417507821075b7a1708ca63",
+  "findings": [
+   {
+    "id": "URO-SP-muc-1",
+    "severity": "major",
+    "location": "Algorithm, first decision '? First line, untreated la/mUC'",
+    "issue": "Platinum induction chemotherapy is missing. The avelumab node assumes prior platinum, but no node offers gemcitabine plus cisplatin or carboplatin. So a patient for whom EV+pembrolizumab is unsuitable and who is not cisplatin-eligible (or not using nivolumab+GC) has no first-line branch. The chapter supports this chain: the sequencing row 'Platinum induction without progression -> avelumab' [^3], GC [^46], and gemcitabine-carboplatin for cisplatin-unfit patients [^47][^48].",
+    "fix": "Replace the avelumab branch with: '- EV + pembrolizumab not used, platinum-eligible' -> 'Gemcitabine + cisplatin or carboplatin 4-6 cycles[^46][^47] -> No progression: avelumab maintenance until progression or toxicity {JAVELIN Bladder 100}[^3]'.",
+    "status": "open"
+   },
+   {
+    "id": "URO-SP-muc-2",
+    "severity": "minor",
+    "location": "Algorithm, HER2 branch",
+    "issue": "The branch label 'HER2-expressing' is broader than the indication. The node says IHC 3+ but drops 'prior systemic treatment, no satisfactory alternative', which the chapter states [^45] and ENHERTU Section 1.6 confirms (accelerated approval).",
+    "fix": "Relabel the branch 'HER2 IHC 3+, prior therapy, no satisfactory alternative'; keep 'accelerated tumor-agnostic label'.",
+    "status": "open"
+   },
+   {
+    "id": "URO-SP-muc-3",
+    "severity": "minor",
+    "location": "Algorithm, subsequent-therapy decision",
+    "issue": "Not drawn: first-line pembrolizumab monotherapy for patients ineligible for any platinum, a current KEYTRUDA indication listed in the chapter's regimen table [^41]. It is not in the sequencing table, so this is a gap note.",
+    "fix": "Optional: add '- Not eligible for any platinum, EV+P unsuitable -> Pembrolizumab up to 24 months[^41]' under first line.",
+    "status": "open"
+   },
+   {
+    "id": "URO-SP-muc-4",
+    "severity": "minor",
+    "location": "source-audit.json algo-src-1,2,4,5,11",
+    "issue": "Author flag (algo-src stubs): resolved as non-blocking. The stubs expose pre-existing ledger gaps for sources already cited at the approved prior hash; I checked that each stubbed source supports the node it is cited on. [^11] is a bare EAU link. On the pembrolizumab and HER2 nodes it is co-cited with full sources ([^35][^41], [^45]), so node support does not rest on it.",
+    "fix": "Fill locations: EV-302 NEJM, Results; CheckMate 901 (see [^31]); EV-301 Ann Oncol abstract; THOR NEJM abstract; EAU 2026 MIBC section 9 (see [^48] if it is the same document).",
+    "status": "open"
+   }
+  ]
+ },
+ {
+  "role": "disease-specialist",
+  "chapter": "gu/bladder/neoadjuvant-mibc",
+  "content_hash": "31ef301149e4158810ae431b75f6b1e35f6c8d1128e1721c501c6d42ffa7e999",
+  "status": "approved",
+  "scope": "Round 1 disease-specialist review (urothelial). Read the fenced algorithm block node by node against the chapter's Treatment selection table, the moved 'Sequencing across lines' table, and the regimen, boundary and landmark sections where they decide a node; checked every {TRIAL} label against Landmark evidence/Sources and every [^n] against the Sources list; read the git diff against origin/main to confirm the moved section text is unchanged apart from the heading, and that the 2026-12-14 changelog line and source-audit claim algo-1 match the edit. Rest of chapter not re-reviewed (approved at prior hash). Content hash recomputed with validate_reviews.content_hash and matches algo-r1-hashes.json. DailyMed Section 1 read 2026-12-14: TECENTRIQ setid 6fa682c9-a312-4932-9831-f286908660ee (ctDNA MRD adjuvant MIBC); KEYTRUDA 9333c79b-d487-4538-a9f0-71b91a02b287 (perioperative EV+P MIBC, la/mUC, BCG-unresponsive CIS NMIBC, MSI-H/dMMR, TMB-H >=13 mut/Mb; indications revised 10/2026); PADCEV b5631d3e-4604-4363-8f20-11dfc5a4a8ed (perioperative MIBC, la/mUC); IMFINZI 8baba4ea-2855-42fa-9bd9-5a7548d4cec3 (NIAGARA MIBC, BCG-naive high-risk NMIBC); OPDIVO f570b9c4-6846-4de2-abfa-4d0a4ae4e394 (adjuvant high-risk UC, 1L with GC); BALVERSA 2a8aa5c0-6c92-4566-8c45-e8f4d1fc20ee (susceptible FGFR3 after >=1 line); ENHERTU 7e67e73e-ddf4-4e4d-8b50-09d7514910b6 (HER2 IHC3+ solid tumors, prior treatment, no satisfactory alternative, accelerated); ANKTIVA eae31db8-3e7a-d9e0-708d-74419d1b50ff (BCG-unresponsive NMIBC, no CIS restriction); INLEXZO 3aef8dbc-34d0-4150-89f0-3b16cf0fbfdb and ADSTILADRIN 5ca20ed4-da4f-463c-ac2a-ccd6ab3774fa (BCG-unresponsive CIS +/- papillary); ZUSDURI 8dc68793-bca8-4e3d-b672-622961b58255 (recurrent LG-IR NMIBC). Nodes match the chapter: NIAGARA (durvalumab+GC x4 -> cystectomy -> durvalumab x8), EV-304 (x4 -> EV x5 + pembrolizumab x13), EV-303 (x3 -> EV x6 + pembrolizumab x14), and the Padcev/Keytruda/Imfinzi perioperative MIBC labels.",
+  "checks": [
+   "EP-016",
+   "EP-001",
+   "EP-004",
+   "EP-005",
+   "EP-006",
+   "fidelity-to-sequencing-table",
+   "qualifiers-retained",
+   "label-status",
+   "trial-label-match",
+   "citation-support",
+   "decision-changing-omissions",
+   "moved-text-unchanged",
+   "changelog-accuracy"
+  ],
+  "preferences_revision": "2026-12-14.1",
+  "preferences_sha256": "ad427e7142994479a7b71690aeb295df1e053671c417507821075b7a1708ca63",
+  "findings": [
+   {
+    "id": "URO-SP-neo-1",
+    "severity": "minor",
+    "location": "Algorithm, '? Cisplatin eligibility, cystectomy planned'",
+    "issue": "Not drawn: cisplatin-based NAC alone (GC x4 or ddMVAC) for a cisplatin-fit patient who cannot receive ICI or EV. Both are in the chapter's guideline-supported regimen table [^16][^17][^18], but not in the sequencing table.",
+    "fix": "Optional: add '- Cisplatin-fit, ICI/EV contraindicated -> GC x4 or ddMVAC -> Cystectomy[^16][^17]'.",
+    "status": "open"
+   },
+   {
+    "id": "URO-SP-neo-2",
+    "severity": "minor",
+    "location": "source-audit.json algo-src-5 (NCCN)",
+    "issue": "Author flag (algo-src stubs): resolved as non-blocking. The stubs expose pre-existing ledger gaps for sources already cited at the approved prior hash; I checked that each stubbed source supports the node it is cited on. [^5] is the NCCN link, which cannot be read for AI review. On both nodes where it is cited it is co-cited with EAU [^6] or AUA [^7], so node support does not depend on it.",
+    "fix": "Record access as 'license-restricted, not read' rather than leaving location blank; do not let NCCN be a node's only citation.",
+    "status": "open"
+   }
+  ]
+ },
+ {
+  "role": "disease-specialist",
+  "chapter": "gu/bladder/nmibc",
+  "content_hash": "51bcb1bfd860c30ad2b1488cdea7877577f65638343216a6e7840b9ef85c8dcf",
+  "status": "approved",
+  "scope": "Round 1 disease-specialist review (urothelial). Read the fenced algorithm block node by node against the chapter's Treatment selection table, the moved 'Sequencing across lines' table, and the regimen, boundary and landmark sections where they decide a node; checked every {TRIAL} label against Landmark evidence/Sources and every [^n] against the Sources list; read the git diff against origin/main to confirm the moved section text is unchanged apart from the heading, and that the 2026-12-14 changelog line and source-audit claim algo-1 match the edit. Rest of chapter not re-reviewed (approved at prior hash). Content hash recomputed with validate_reviews.content_hash and matches algo-r1-hashes.json. DailyMed Section 1 read 2026-12-14: TECENTRIQ setid 6fa682c9-a312-4932-9831-f286908660ee (ctDNA MRD adjuvant MIBC); KEYTRUDA 9333c79b-d487-4538-a9f0-71b91a02b287 (perioperative EV+P MIBC, la/mUC, BCG-unresponsive CIS NMIBC, MSI-H/dMMR, TMB-H >=13 mut/Mb; indications revised 10/2026); PADCEV b5631d3e-4604-4363-8f20-11dfc5a4a8ed (perioperative MIBC, la/mUC); IMFINZI 8baba4ea-2855-42fa-9bd9-5a7548d4cec3 (NIAGARA MIBC, BCG-naive high-risk NMIBC); OPDIVO f570b9c4-6846-4de2-abfa-4d0a4ae4e394 (adjuvant high-risk UC, 1L with GC); BALVERSA 2a8aa5c0-6c92-4566-8c45-e8f4d1fc20ee (susceptible FGFR3 after >=1 line); ENHERTU 7e67e73e-ddf4-4e4d-8b50-09d7514910b6 (HER2 IHC3+ solid tumors, prior treatment, no satisfactory alternative, accelerated); ANKTIVA eae31db8-3e7a-d9e0-708d-74419d1b50ff (BCG-unresponsive NMIBC, no CIS restriction); INLEXZO 3aef8dbc-34d0-4150-89f0-3b16cf0fbfdb and ADSTILADRIN 5ca20ed4-da4f-463c-ac2a-ccd6ab3774fa (BCG-unresponsive CIS +/- papillary); ZUSDURI 8dc68793-bca8-4e3d-b672-622961b58255 (recurrent LG-IR NMIBC). Pembrolizumab, nadofaragene and the gemcitabine system are correctly confined to CIS +/- papillary, per their Section 1 text. Zusduri matches its LG-IR indication; POTOMAC matches the Imfinzi BCG-naive high-risk indication.",
+  "checks": [
+   "EP-016",
+   "EP-001",
+   "EP-004",
+   "EP-005",
+   "EP-006",
+   "fidelity-to-sequencing-table",
+   "qualifiers-retained",
+   "label-status",
+   "trial-label-match",
+   "citation-support",
+   "decision-changing-omissions",
+   "moved-text-unchanged",
+   "changelog-accuracy"
+  ],
+  "preferences_revision": "2026-12-14.1",
+  "preferences_sha256": "ad427e7142994479a7b71690aeb295df1e053671c417507821075b7a1708ca63",
+  "findings": [
+   {
+    "id": "URO-SP-nmibc-1",
+    "severity": "minor",
+    "location": "Algorithm 1, durvalumab node '(on label, >=30 kg)'",
+    "issue": "'>=30 kg' is a dosing threshold (1500 mg flat dose; 20 mg/kg if under 30 kg), not an eligibility limit. As written it implies patients under 30 kg are excluded.",
+    "fix": "Drop '>=30 kg' or write '1500 mg q4wk x13'.",
+    "status": "open"
+   },
+   {
+    "id": "URO-SP-nmibc-2",
+    "severity": "minor",
+    "location": "Algorithm 2, 'Nogapendekin + BCG (on label since October 2026)'",
+    "issue": "Verified: the current ANKTIVA Section 1 (DailyMed, Oct 2026) reads 'BCG-unresponsive NMIBC' with no CIS restriction. The chapter caveat that the expansion was extrapolated from CIS-containing evidence is not carried over.",
+    "fix": "Optional: append 'extrapolated from CIS data[^7]'.",
+    "status": "open"
+   }
+  ]
+ },
+ {
+  "role": "disease-specialist",
+  "chapter": "gu/bladder/post-ev-pembrolizumab",
+  "content_hash": "2f1ec0270953e9855e4655aa513d69e74b9ca1963c7599ee618756b4621b192c",
+  "status": "approved",
+  "scope": "Round 1 disease-specialist review (urothelial). Read the fenced algorithm block node by node against the chapter's Treatment selection table, the moved 'Sequencing across lines' table, and the regimen, boundary and landmark sections where they decide a node; checked every {TRIAL} label against Landmark evidence/Sources and every [^n] against the Sources list; read the git diff against origin/main to confirm the moved section text is unchanged apart from the heading, and that the 2026-12-14 changelog line and source-audit claim algo-1 match the edit. Rest of chapter not re-reviewed (approved at prior hash). Content hash recomputed with validate_reviews.content_hash and matches algo-r1-hashes.json. DailyMed Section 1 read 2026-12-14: TECENTRIQ setid 6fa682c9-a312-4932-9831-f286908660ee (ctDNA MRD adjuvant MIBC); KEYTRUDA 9333c79b-d487-4538-a9f0-71b91a02b287 (perioperative EV+P MIBC, la/mUC, BCG-unresponsive CIS NMIBC, MSI-H/dMMR, TMB-H >=13 mut/Mb; indications revised 10/2026); PADCEV b5631d3e-4604-4363-8f20-11dfc5a4a8ed (perioperative MIBC, la/mUC); IMFINZI 8baba4ea-2855-42fa-9bd9-5a7548d4cec3 (NIAGARA MIBC, BCG-naive high-risk NMIBC); OPDIVO f570b9c4-6846-4de2-abfa-4d0a4ae4e394 (adjuvant high-risk UC, 1L with GC); BALVERSA 2a8aa5c0-6c92-4566-8c45-e8f4d1fc20ee (susceptible FGFR3 after >=1 line); ENHERTU 7e67e73e-ddf4-4e4d-8b50-09d7514910b6 (HER2 IHC3+ solid tumors, prior treatment, no satisfactory alternative, accelerated); ANKTIVA eae31db8-3e7a-d9e0-708d-74419d1b50ff (BCG-unresponsive NMIBC, no CIS restriction); INLEXZO 3aef8dbc-34d0-4150-89f0-3b16cf0fbfdb and ADSTILADRIN 5ca20ed4-da4f-463c-ac2a-ccd6ab3774fa (BCG-unresponsive CIS +/- papillary); ZUSDURI 8dc68793-bca8-4e3d-b672-622961b58255 (recurrent LG-IR NMIBC). Erdafitinib (susceptible FGFR3, FDA CDx) and T-DXd (IHC3+, prior therapy, no satisfactory alternative, accelerated) nodes match Balversa and Enhertu Section 1.",
+  "checks": [
+   "EP-016",
+   "EP-001",
+   "EP-004",
+   "EP-005",
+   "EP-006",
+   "fidelity-to-sequencing-table",
+   "qualifiers-retained",
+   "label-status",
+   "trial-label-match",
+   "citation-support",
+   "decision-changing-omissions",
+   "moved-text-unchanged",
+   "changelog-accuracy"
+  ],
+  "preferences_revision": "2026-12-14.1",
+  "preferences_sha256": "ad427e7142994479a7b71690aeb295df1e053671c417507821075b7a1708ca63",
+  "findings": [
+   {
+    "id": "URO-SP-pev-1",
+    "severity": "minor",
+    "location": "Algorithm, node 'Reassess; avelumab maintenance unproven in this setting[^1]'",
+    "issue": "Author flag resolved. The chapter's sequencing row cites [^1][^9] for this claim, and the algorithm silently dropped [^9], the EAU UTUC chapter section 7.3.2.b.1. The point (JAVELIN Bladder 100 enrolled ICI-naive patients after first-line platinum) is clinically correct and stated in the EAU guideline, but neither EAU chapter is the primary source.",
+    "fix": "Cite [^1][^9] to match the chapter. Log a research task to add JAVELIN Bladder 100 (Powles 2020 NEJM, PMID 32945632) as the primary source in a later clinical update; do not add it in this pass.",
+    "status": "open"
+   },
+   {
+    "id": "URO-SP-pev-2",
+    "severity": "minor",
+    "location": "Algorithm, {Sternschuss 2026}",
+    "issue": "Author flag resolved. The label matches the Landmark evidence row, and it sits correctly on observational-only platinum nodes. Note the cohort was mostly carboplatin (34/46).",
+    "fix": "No change needed.",
+    "status": "open"
+   }
+  ]
+ },
+ {
+  "role": "disease-specialist",
+  "chapter": "gu/bladder/relapse-after-perioperative-therapy",
+  "content_hash": "e7d2cd8beb2aa80675a2c2b3208d57d6c06d3d7ccef0aae2156a4d850cd0aaa4",
+  "status": "approved",
+  "scope": "Round 1 disease-specialist review (urothelial). Read the fenced algorithm block node by node against the chapter's Treatment selection table, the moved 'Sequencing across lines' table, and the regimen, boundary and landmark sections where they decide a node; checked every {TRIAL} label against Landmark evidence/Sources and every [^n] against the Sources list; read the git diff against origin/main to confirm the moved section text is unchanged apart from the heading, and that the 2026-12-14 changelog line and source-audit claim algo-1 match the edit. Rest of chapter not re-reviewed (approved at prior hash). Content hash recomputed with validate_reviews.content_hash and matches algo-r1-hashes.json. DailyMed Section 1 read 2026-12-14: TECENTRIQ setid 6fa682c9-a312-4932-9831-f286908660ee (ctDNA MRD adjuvant MIBC); KEYTRUDA 9333c79b-d487-4538-a9f0-71b91a02b287 (perioperative EV+P MIBC, la/mUC, BCG-unresponsive CIS NMIBC, MSI-H/dMMR, TMB-H >=13 mut/Mb; indications revised 10/2026); PADCEV b5631d3e-4604-4363-8f20-11dfc5a4a8ed (perioperative MIBC, la/mUC); IMFINZI 8baba4ea-2855-42fa-9bd9-5a7548d4cec3 (NIAGARA MIBC, BCG-naive high-risk NMIBC); OPDIVO f570b9c4-6846-4de2-abfa-4d0a4ae4e394 (adjuvant high-risk UC, 1L with GC); BALVERSA 2a8aa5c0-6c92-4566-8c45-e8f4d1fc20ee (susceptible FGFR3 after >=1 line); ENHERTU 7e67e73e-ddf4-4e4d-8b50-09d7514910b6 (HER2 IHC3+ solid tumors, prior treatment, no satisfactory alternative, accelerated); ANKTIVA eae31db8-3e7a-d9e0-708d-74419d1b50ff (BCG-unresponsive NMIBC, no CIS restriction); INLEXZO 3aef8dbc-34d0-4150-89f0-3b16cf0fbfdb and ADSTILADRIN 5ca20ed4-da4f-463c-ac2a-ccd6ab3774fa (BCG-unresponsive CIS +/- papillary); ZUSDURI 8dc68793-bca8-4e3d-b672-622961b58255 (recurrent LG-IR NMIBC). EV-302 eligibility (platinum >12 months earlier, no prior EV/ICI), KEYNOTE-045 (ICI-naive, relapse within 12 months of platinum) and the EV monotherapy, erdafitinib and T-DXd label nodes match the chapter and Section 1.",
+  "checks": [
+   "EP-016",
+   "EP-001",
+   "EP-004",
+   "EP-005",
+   "EP-006",
+   "fidelity-to-sequencing-table",
+   "qualifiers-retained",
+   "label-status",
+   "trial-label-match",
+   "citation-support",
+   "decision-changing-omissions",
+   "moved-text-unchanged",
+   "changelog-accuracy"
+  ],
+  "preferences_revision": "2026-12-14.1",
+  "preferences_sha256": "ad427e7142994479a7b71690aeb295df1e053671c417507821075b7a1708ca63",
+  "findings": [
+   {
+    "id": "URO-SP-rel-1",
+    "severity": "minor",
+    "location": "Algorithm, '? Eligible label-defined options after relapse'",
+    "issue": "The second decision is not linked to the exposure branches above it, so a reader cannot tell which exposure state leads into it.",
+    "fix": "Optional: title it 'Any branch: label-defined options when eligible'.",
+    "status": "open"
+   }
+  ]
+ },
+ {
+  "role": "disease-specialist",
+  "chapter": "gu/variant-bladder/perioperative",
+  "content_hash": "eb5dbd3857f1bb67ed2f4afb88b043d7c8ba4d17cf088539b17bc73b850c7701",
+  "status": "changes-requested",
+  "scope": "Round 1 disease-specialist review (urothelial). Read the fenced algorithm block node by node against the chapter's Treatment selection table, the moved 'Sequencing across lines' table, and the regimen, boundary and landmark sections where they decide a node; checked every {TRIAL} label against Landmark evidence/Sources and every [^n] against the Sources list; read the git diff against origin/main to confirm the moved section text is unchanged apart from the heading, and that the 2026-12-14 changelog line and source-audit claim algo-1 match the edit. Rest of chapter not re-reviewed (approved at prior hash). Content hash recomputed with validate_reviews.content_hash and matches algo-r1-hashes.json. DailyMed Section 1 read 2026-12-14: TECENTRIQ setid 6fa682c9-a312-4932-9831-f286908660ee (ctDNA MRD adjuvant MIBC); KEYTRUDA 9333c79b-d487-4538-a9f0-71b91a02b287 (perioperative EV+P MIBC, la/mUC, BCG-unresponsive CIS NMIBC, MSI-H/dMMR, TMB-H >=13 mut/Mb; indications revised 10/2026); PADCEV b5631d3e-4604-4363-8f20-11dfc5a4a8ed (perioperative MIBC, la/mUC); IMFINZI 8baba4ea-2855-42fa-9bd9-5a7548d4cec3 (NIAGARA MIBC, BCG-naive high-risk NMIBC); OPDIVO f570b9c4-6846-4de2-abfa-4d0a4ae4e394 (adjuvant high-risk UC, 1L with GC); BALVERSA 2a8aa5c0-6c92-4566-8c45-e8f4d1fc20ee (susceptible FGFR3 after >=1 line); ENHERTU 7e67e73e-ddf4-4e4d-8b50-09d7514910b6 (HER2 IHC3+ solid tumors, prior treatment, no satisfactory alternative, accelerated); ANKTIVA eae31db8-3e7a-d9e0-708d-74419d1b50ff (BCG-unresponsive NMIBC, no CIS restriction); INLEXZO 3aef8dbc-34d0-4150-89f0-3b16cf0fbfdb and ADSTILADRIN 5ca20ed4-da4f-463c-ac2a-ccd6ab3774fa (BCG-unresponsive CIS +/- papillary); ZUSDURI 8dc68793-bca8-4e3d-b672-622961b58255 (recurrent LG-IR NMIBC). No regimen-specific DailyMed check applies to small-cell platinum-etoposide (off label); Opdivo adjuvant indication checked.",
+  "checks": [
+   "EP-016",
+   "EP-001",
+   "EP-004",
+   "EP-005",
+   "EP-006",
+   "fidelity-to-sequencing-table",
+   "qualifiers-retained",
+   "label-status",
+   "trial-label-match",
+   "citation-support",
+   "decision-changing-omissions",
+   "moved-text-unchanged",
+   "changelog-accuracy"
+  ],
+  "preferences_revision": "2026-12-14.1",
+  "preferences_sha256": "ad427e7142994479a7b71690aeb295df1e053671c417507821075b7a1708ca63",
+  "findings": [
+   {
+    "id": "URO-SP-var-1",
+    "severity": "major",
+    "location": "Algorithm, '? High risk after cystectomy, no neoadjuvant therapy'",
+    "issue": "Missing branch that changes who gets nivolumab: eligible residual high-risk UC after neoadjuvant cisplatin (ypT2-ypT4a or ypN+). The chapter states it explicitly in Surveillance ([^19]); it was the 2026-10-21 specialist correction, and it is in the CheckMate 274/OPDIVO population. The algorithm limits nivolumab to the no-NAC, platinum-unsuitable branch.",
+    "fix": "Retitle the decision '? High risk after cystectomy' and add '- ypT2-T4a or ypN+ after neoadjuvant cisplatin -> Adjuvant nivolumab; all-MIUC evidence {CheckMate 274}[^5][^19]'. Keep the existing no-NAC branches under '- No neoadjuvant therapy'.",
+    "status": "open"
+   },
+   {
+    "id": "URO-SP-var-2",
+    "severity": "minor",
+    "location": "Algorithm, 'Adjuvant cisplatin combination; conventional-UC evidence[^5][^6]'",
+    "issue": "[^5] (CheckMate 274) does not support adjuvant cisplatin, which leaves [^6] (the NCCN link, unreadable for AI review) as the only support. This copies the chapter row. Nivolumab applicability also depends on predominant urothelial histology (not small-cell).",
+    "fix": "Cite a readable chapter source for adjuvant cisplatin (e.g. EAU 2026 [^14] if its section covers it) in place of or with [^6]. Add 'predominant UC histology' to the nivolumab node.",
+    "status": "open"
+   },
+   {
+    "id": "URO-SP-var-3",
+    "severity": "minor",
+    "location": "source-audit.json algo-src-1,2,3,5,6,9",
+    "issue": "Author flag (algo-src stubs): resolved as non-blocking. The stubs expose pre-existing ledger gaps for sources already cited at the approved prior hash; I checked that each stubbed source supports the node it is cited on. algo-src-6 is NCCN.",
+    "fix": "Fill locations; record NCCN as license-restricted, not read.",
+    "status": "open"
+   }
+  ]
+ },
+ {
+  "role": "disease-specialist",
+  "chapter": "gu/utuc/adjuvant-post-nephroureterectomy",
+  "content_hash": "d0728d25785b48d461918d49cedf6d96c7d51dff735dffd341f6e272b4291046",
+  "status": "approved",
+  "scope": "Round 1 disease-specialist review (urothelial). Read the fenced algorithm block node by node against the chapter's Treatment selection table, the moved 'Sequencing across lines' table, and the regimen, boundary and landmark sections where they decide a node; checked every {TRIAL} label against Landmark evidence/Sources and every [^n] against the Sources list; read the git diff against origin/main to confirm the moved section text is unchanged apart from the heading, and that the 2026-12-14 changelog line and source-audit claim algo-1 match the edit. Rest of chapter not re-reviewed (approved at prior hash). Content hash recomputed with validate_reviews.content_hash and matches algo-r1-hashes.json. DailyMed Section 1 read 2026-12-14: TECENTRIQ setid 6fa682c9-a312-4932-9831-f286908660ee (ctDNA MRD adjuvant MIBC); KEYTRUDA 9333c79b-d487-4538-a9f0-71b91a02b287 (perioperative EV+P MIBC, la/mUC, BCG-unresponsive CIS NMIBC, MSI-H/dMMR, TMB-H >=13 mut/Mb; indications revised 10/2026); PADCEV b5631d3e-4604-4363-8f20-11dfc5a4a8ed (perioperative MIBC, la/mUC); IMFINZI 8baba4ea-2855-42fa-9bd9-5a7548d4cec3 (NIAGARA MIBC, BCG-naive high-risk NMIBC); OPDIVO f570b9c4-6846-4de2-abfa-4d0a4ae4e394 (adjuvant high-risk UC, 1L with GC); BALVERSA 2a8aa5c0-6c92-4566-8c45-e8f4d1fc20ee (susceptible FGFR3 after >=1 line); ENHERTU 7e67e73e-ddf4-4e4d-8b50-09d7514910b6 (HER2 IHC3+ solid tumors, prior treatment, no satisfactory alternative, accelerated); ANKTIVA eae31db8-3e7a-d9e0-708d-74419d1b50ff (BCG-unresponsive NMIBC, no CIS restriction); INLEXZO 3aef8dbc-34d0-4150-89f0-3b16cf0fbfdb and ADSTILADRIN 5ca20ed4-da4f-463c-ac2a-ccd6ab3774fa (BCG-unresponsive CIS +/- papillary); ZUSDURI 8dc68793-bca8-4e3d-b672-622961b58255 (recurrent LG-IR NMIBC). POUT GFR split (>=50 cisplatin, 30-49 carboplatin; x4 started within 90 days) matches the chapter and the primary report.",
+  "checks": [
+   "EP-016",
+   "EP-001",
+   "EP-004",
+   "EP-005",
+   "EP-006",
+   "fidelity-to-sequencing-table",
+   "qualifiers-retained",
+   "label-status",
+   "trial-label-match",
+   "citation-support",
+   "decision-changing-omissions",
+   "moved-text-unchanged",
+   "changelog-accuracy"
+  ],
+  "preferences_revision": "2026-12-14.1",
+  "preferences_sha256": "ad427e7142994479a7b71690aeb295df1e053671c417507821075b7a1708ca63",
+  "findings": [
+   {
+    "id": "URO-SP-utad-1",
+    "severity": "minor",
+    "location": "Algorithm, 'High risk, platinum-ineligible or declining' -> nivolumab",
+    "issue": "The node omits the 1-year maximum (EP-006; regimen table [^13]) and the CheckMate 274 risk definition. Without it, pT2N0 UTUC (eligible for POUT, not for CheckMate 274 without NAC) could be read as nivolumab-eligible.",
+    "fix": "Write 'Nivolumab up to 1 year (all-MIUC evidence; CheckMate 274 risk)'.",
+    "status": "open"
+   },
+   {
+    "id": "URO-SP-utad-2",
+    "severity": "minor",
+    "location": "Gap note",
+    "issue": "Nivolumab for residual ypT2+/ypN+ after neoadjuvant cisplatin (CheckMate 274) is not addressed in this chapter's sequencing content, so it is a gap, not an algorithm finding.",
+    "fix": "Route to research tasks or the next clinical update.",
+    "status": "open"
+   },
+   {
+    "id": "URO-SP-utad-3",
+    "severity": "minor",
+    "location": "source-audit.json algo-src-1,3,4",
+    "issue": "Author flag (algo-src stubs): resolved as non-blocking. The stubs expose pre-existing ledger gaps for sources already cited at the approved prior hash; I checked that each stubbed source supports the node it is cited on. POUT primary (also [^9]), the AUA/SUO guideline and the EAU UTUC link support their nodes.",
+    "fix": "Fill locations: POUT Lancet, Methods/Procedures (as for [^9]); EAU UTUC section 7.2.",
+    "status": "open"
+   }
+  ]
+ },
+ {
+  "role": "disease-specialist",
+  "chapter": "gu/utuc/localized-risk-adapted",
+  "content_hash": "71c54e09a1348de8afed6a67dca9fdb78bcb7aa4ed2b8a913d5df5b8600a8f33",
+  "status": "approved",
+  "scope": "Round 1 disease-specialist review (urothelial). Read the fenced algorithm block node by node against the chapter's Treatment selection table, the moved 'Sequencing across lines' table, and the regimen, boundary and landmark sections where they decide a node; checked every {TRIAL} label against Landmark evidence/Sources and every [^n] against the Sources list; read the git diff against origin/main to confirm the moved section text is unchanged apart from the heading, and that the 2026-12-14 changelog line and source-audit claim algo-1 match the edit. Rest of chapter not re-reviewed (approved at prior hash). Content hash recomputed with validate_reviews.content_hash and matches algo-r1-hashes.json. DailyMed Section 1 read 2026-12-14: TECENTRIQ setid 6fa682c9-a312-4932-9831-f286908660ee (ctDNA MRD adjuvant MIBC); KEYTRUDA 9333c79b-d487-4538-a9f0-71b91a02b287 (perioperative EV+P MIBC, la/mUC, BCG-unresponsive CIS NMIBC, MSI-H/dMMR, TMB-H >=13 mut/Mb; indications revised 10/2026); PADCEV b5631d3e-4604-4363-8f20-11dfc5a4a8ed (perioperative MIBC, la/mUC); IMFINZI 8baba4ea-2855-42fa-9bd9-5a7548d4cec3 (NIAGARA MIBC, BCG-naive high-risk NMIBC); OPDIVO f570b9c4-6846-4de2-abfa-4d0a4ae4e394 (adjuvant high-risk UC, 1L with GC); BALVERSA 2a8aa5c0-6c92-4566-8c45-e8f4d1fc20ee (susceptible FGFR3 after >=1 line); ENHERTU 7e67e73e-ddf4-4e4d-8b50-09d7514910b6 (HER2 IHC3+ solid tumors, prior treatment, no satisfactory alternative, accelerated); ANKTIVA eae31db8-3e7a-d9e0-708d-74419d1b50ff (BCG-unresponsive NMIBC, no CIS restriction); INLEXZO 3aef8dbc-34d0-4150-89f0-3b16cf0fbfdb and ADSTILADRIN 5ca20ed4-da4f-463c-ac2a-ccd6ab3774fa (BCG-unresponsive CIS +/- papillary); ZUSDURI 8dc68793-bca8-4e3d-b672-622961b58255 (recurrent LG-IR NMIBC). No other issues; nodes match the risk/anatomy table and the sequencing rows.",
+  "checks": [
+   "EP-016",
+   "EP-001",
+   "EP-004",
+   "EP-005",
+   "EP-006",
+   "fidelity-to-sequencing-table",
+   "qualifiers-retained",
+   "label-status",
+   "trial-label-match",
+   "citation-support",
+   "decision-changing-omissions",
+   "moved-text-unchanged",
+   "changelog-accuracy"
+  ],
+  "preferences_revision": "2026-12-14.1",
+  "preferences_sha256": "ad427e7142994479a7b71690aeb295df1e053671c417507821075b7a1708ca63",
+  "findings": [
+   {
+    "id": "URO-SP-utloc-1",
+    "severity": "minor",
+    "location": "Algorithm, UGN-101 node",
+    "issue": "The node omits 'biopsy-proven low grade' and the optional monthly maintenance (up to 11 instillations) after CR at 3 months, which are stated in the chapter [^4][^11] (EP-006 duration).",
+    "fix": "Write 'Mitomycin gel weekly x6 -> CR at 3 months: optional monthly maintenance x<=11 {OLYMPUS}[^4][^11]'.",
+    "status": "open"
+   }
+  ]
+ },
+ {
+  "role": "disease-specialist",
+  "chapter": "gu/utuc/neoadjuvant-node-positive",
+  "content_hash": "005c4d47f44024aa2c2b2da1d881e51900dec9d4a95d5c0b40c81a25fc70ffdd",
+  "status": "approved",
+  "scope": "Round 1 disease-specialist review (urothelial). Read the fenced algorithm block node by node against the chapter's Treatment selection table, the moved 'Sequencing across lines' table, and the regimen, boundary and landmark sections where they decide a node; checked every {TRIAL} label against Landmark evidence/Sources and every [^n] against the Sources list; read the git diff against origin/main to confirm the moved section text is unchanged apart from the heading, and that the 2026-12-14 changelog line and source-audit claim algo-1 match the edit. Rest of chapter not re-reviewed (approved at prior hash). Content hash recomputed with validate_reviews.content_hash and matches algo-r1-hashes.json. DailyMed Section 1 read 2026-12-14: TECENTRIQ setid 6fa682c9-a312-4932-9831-f286908660ee (ctDNA MRD adjuvant MIBC); KEYTRUDA 9333c79b-d487-4538-a9f0-71b91a02b287 (perioperative EV+P MIBC, la/mUC, BCG-unresponsive CIS NMIBC, MSI-H/dMMR, TMB-H >=13 mut/Mb; indications revised 10/2026); PADCEV b5631d3e-4604-4363-8f20-11dfc5a4a8ed (perioperative MIBC, la/mUC); IMFINZI 8baba4ea-2855-42fa-9bd9-5a7548d4cec3 (NIAGARA MIBC, BCG-naive high-risk NMIBC); OPDIVO f570b9c4-6846-4de2-abfa-4d0a4ae4e394 (adjuvant high-risk UC, 1L with GC); BALVERSA 2a8aa5c0-6c92-4566-8c45-e8f4d1fc20ee (susceptible FGFR3 after >=1 line); ENHERTU 7e67e73e-ddf4-4e4d-8b50-09d7514910b6 (HER2 IHC3+ solid tumors, prior treatment, no satisfactory alternative, accelerated); ANKTIVA eae31db8-3e7a-d9e0-708d-74419d1b50ff (BCG-unresponsive NMIBC, no CIS restriction); INLEXZO 3aef8dbc-34d0-4150-89f0-3b16cf0fbfdb and ADSTILADRIN 5ca20ed4-da4f-463c-ac2a-ccd6ab3774fa (BCG-unresponsive CIS +/- papillary); ZUSDURI 8dc68793-bca8-4e3d-b672-622961b58255 (recurrent LG-IR NMIBC). Nodes match the chapter, including the cN+ induction branch and the EA8192 trial-only boundary.",
+  "checks": [
+   "EP-016",
+   "EP-001",
+   "EP-004",
+   "EP-005",
+   "EP-006",
+   "fidelity-to-sequencing-table",
+   "qualifiers-retained",
+   "label-status",
+   "trial-label-match",
+   "citation-support",
+   "decision-changing-omissions",
+   "moved-text-unchanged",
+   "changelog-accuracy"
+  ],
+  "preferences_revision": "2026-12-14.1",
+  "preferences_sha256": "ad427e7142994479a7b71690aeb295df1e053671c417507821075b7a1708ca63",
+  "findings": [
+   {
+    "id": "URO-SP-utneo-1",
+    "severity": "minor",
+    "location": "Algorithm, 'Cisplatin-fit, high-risk localized'",
+    "issue": "Trial renal thresholds that decide regimen choice are in the chapter but not in the nodes: Coleman eGFR >=55 [^11]; EA8141 CrCl >50 [^3]. The branch also omits cN0.",
+    "fix": "Add '(trial eGFR >=55)' to the GC node and '(CrCl >50)' to the aMVAC node; label the branch 'Cisplatin-fit, high-risk, cN0'.",
+    "status": "open"
+   }
+  ]
+ },
+ {
+  "role": "disease-specialist",
+  "chapter": "gu/urethra/advanced",
+  "content_hash": "2cf76f112851dce6310694a2e2a08457e9a6a3e1e89b2ca0556cffc5e3e80a2f",
+  "status": "changes-requested",
+  "scope": "Round 1 disease-specialist review (urothelial). Read the fenced algorithm block node by node against the chapter's Treatment selection table, the moved 'Sequencing across lines' table, and the regimen, boundary and landmark sections where they decide a node; checked every {TRIAL} label against Landmark evidence/Sources and every [^n] against the Sources list; read the git diff against origin/main to confirm the moved section text is unchanged apart from the heading, and that the 2026-12-14 changelog line and source-audit claim algo-1 match the edit. Rest of chapter not re-reviewed (approved at prior hash). Content hash recomputed with validate_reviews.content_hash and matches algo-r1-hashes.json. DailyMed Section 1 read 2026-12-14: TECENTRIQ setid 6fa682c9-a312-4932-9831-f286908660ee (ctDNA MRD adjuvant MIBC); KEYTRUDA 9333c79b-d487-4538-a9f0-71b91a02b287 (perioperative EV+P MIBC, la/mUC, BCG-unresponsive CIS NMIBC, MSI-H/dMMR, TMB-H >=13 mut/Mb; indications revised 10/2026); PADCEV b5631d3e-4604-4363-8f20-11dfc5a4a8ed (perioperative MIBC, la/mUC); IMFINZI 8baba4ea-2855-42fa-9bd9-5a7548d4cec3 (NIAGARA MIBC, BCG-naive high-risk NMIBC); OPDIVO f570b9c4-6846-4de2-abfa-4d0a4ae4e394 (adjuvant high-risk UC, 1L with GC); BALVERSA 2a8aa5c0-6c92-4566-8c45-e8f4d1fc20ee (susceptible FGFR3 after >=1 line); ENHERTU 7e67e73e-ddf4-4e4d-8b50-09d7514910b6 (HER2 IHC3+ solid tumors, prior treatment, no satisfactory alternative, accelerated); ANKTIVA eae31db8-3e7a-d9e0-708d-74419d1b50ff (BCG-unresponsive NMIBC, no CIS restriction); INLEXZO 3aef8dbc-34d0-4150-89f0-3b16cf0fbfdb and ADSTILADRIN 5ca20ed4-da4f-463c-ac2a-ccd6ab3774fa (BCG-unresponsive CIS +/- papillary); ZUSDURI 8dc68793-bca8-4e3d-b672-622961b58255 (recurrent LG-IR NMIBC). Cohen protocol node (5-FU + mitomycin, 45-55 Gy, off label) and prostatic-urethral TURP+BCG branch match the chapter.",
+  "checks": [
+   "EP-016",
+   "EP-001",
+   "EP-004",
+   "EP-005",
+   "EP-006",
+   "fidelity-to-sequencing-table",
+   "qualifiers-retained",
+   "label-status",
+   "trial-label-match",
+   "citation-support",
+   "decision-changing-omissions",
+   "moved-text-unchanged",
+   "changelog-accuracy"
+  ],
+  "preferences_revision": "2026-12-14.1",
+  "preferences_sha256": "ad427e7142994479a7b71690aeb295df1e053671c417507821075b7a1708ca63",
+  "findings": [
+   {
+    "id": "URO-SP-ure-1",
+    "severity": "major",
+    "location": "Algorithm, 'Previously treated MSI-H/dMMR or TMB-H' -> pembrolizumab; and Commercial tests row 'MSI/dMMR or TMB testing' (line 39), which decides this node",
+    "issue": "Two problems. (1) The node drops the biomarker cut-off and the 'no satisfactory alternative treatment' requirement. (2) The chapter's cut-off is outdated. The current KEYTRUDA label (DailyMed setid 9333c79b-d487-4538-a9f0-71b91a02b287, effective 2026-10-16, Indications revised 10/2026, Sections 1.8 and 1.18) defines TMB-H as >=13 mut/Mb by an FDA-authorized test. The chapter's Commercial tests row says >=10 mut/Mb, citing [^6]. Following the chapter would select patients the label no longer covers.",
+    "fix": "Relabel the branch 'MSI-H/dMMR or TMB >=13 mut/Mb (FDA test), prior treatment, no satisfactory alternative'. Correct the Commercial tests row to >=13 mut/Mb after re-reading KEYTRUDA Section 1.18, and update the [^6] retrieval date. This is a source-verified clinical correction, so record its scope and changelog.",
+    "status": "open"
+   },
+   {
+    "id": "URO-SP-ure-2",
+    "severity": "minor",
+    "location": "Algorithm, '? Metastatic relapse - Any histology'",
+    "issue": "This branch and 'Distant metastatic urothelial' above it overlap.",
+    "fix": "Optional: merge them, or label the relapse branch 'After prior multimodality therapy'.",
+    "status": "open"
+   }
+  ]
+ }
+]

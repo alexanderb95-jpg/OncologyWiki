@@ -2,7 +2,7 @@
   "schema_version": 1,
   "setting_id": "gu/kidney/adjuvant-ccrcc",
   "searched_at": "2026-10-21",
-  "review_scope": "2026-10-21 diagnostic/staging/workup, testing and practical-prescribing additions; prior audited trial readouts retained. Independent specialist/editor review pending.",
+  "review_scope": "2026-10-21 diagnostic/staging/workup, testing and practical-prescribing additions; prior audited trial readouts retained. Independent specialist/editor review pending. | 2026-12-14 algorithm pass (claude-author-gu-kidney-testis-algorithm-20261214): added the EP-016 treatment-algorithm figure at the top of Treatment selection and sequencing, restating the chapter's sequencing rows with their existing citations, and retitled a dated update heading with the meeting label moved inline; revised after round-1 specialist and editor review; no clinical content changed; review dates unchanged; independent re-review pending.",
   "queries": [
     {
       "query": "FDA renal cell carcinoma approvals2026; current WELIREG prescribing information",
@@ -987,6 +987,24 @@
       "limitations": [
         "ESMO abstract full text retrieved; concurrent journal abstract where available, full journal text not retrieved."
       ]
+    },
+    {
+      "id": "algo-1",
+      "file": "evidence.md",
+      "section": "Treatment selection and sequencing",
+      "text": "Adjuvant therapy after nephrectomy for clear-cell RCC: Nephrectomy ± complete metastasectomy, NED; restage; Histology and trial-defined recurrence risk; Clear-cell, KEYNOTE-564 intermediate-high/high risk or M1 NED; Adjuvant therapy (EAU: preferably 12–16 wk post-op); Chooses adjuvant therapy; Pembrolizumab up to 12 months (trial: ≤17 cycles q3w) (KEYNOTE-564); US adult, LITESPARK-022 label risk, accepts more toxicity; Pembrolizumab ≤12 mo + belzutifan ≤54 wk (FDA-labeled; OS immature) (LITESPARK-022); Declines, frail, competing risk or immune-risk concern; Risk-adapted surveillance; Non-clear-cell, lower-risk or outside the pivotal population; Clinical trial or risk-adapted surveillance; Not supported; Intensifying either adjuvant regimen; Do not add a metastatic VEGFR-TKI",
+      "source_ids": [
+        "local-1",
+        "local-5",
+        "local-14",
+        "local-15",
+        "local-19",
+        "local-20",
+        "handbook-rcc-22",
+        "handbook-pembro-23"
+      ],
+      "location": "Algorithm restates sequencing table rows; see cited source locations",
+      "verification": "author-source-checked-review-pending"
     }
   ],
   "readouts": [

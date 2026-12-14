@@ -1,0 +1,80 @@
+[
+ {
+  "role": "journal-editor",
+  "chapter": "gu/prostate/commercial-tests",
+  "content_hash": "8ec9adbab4d7c66b6aba7d812848b1ca2477b13cb6cb1590275b3d3ad4f7e165",
+  "status": "approved",
+  "scope": "Journal-editor final confirmation, round 4. The current content_hash matches algo-r4-hashes.json. Reversing only the header wording change (back to round-3 \"merged sequencing section\") reproduces the round-3 content hash exactly, so the Review scope wording is the only byte change since round-3 approval. The revised wording is accurate.",
+  "checks": [
+   "EP-016",
+   "EP-001",
+   "EP-002",
+   "EP-005",
+   "EP-006",
+   "concision",
+   "fellow-readability",
+   "terminology-consistency",
+   "citation-adjacency",
+   "merged-section-coherence",
+   "changelog-accuracy",
+   "header-review-scope-accuracy",
+   "no-other-change-since-r2"
+  ],
+  "preferences_revision": "2026-12-14.1",
+  "preferences_sha256": "ad427e7142994479a7b71690aeb295df1e053671c417507821075b7a1708ca63",
+  "findings": [
+   {
+    "id": "ED-ct-5",
+    "severity": "minor",
+    "location": "Algorithm, actions for \"Before definitive RT\", \"Before salvage RT\" and \"Staging or suspected recurrence\"",
+    "issue": "Folding the caveats in (ED-ct-2) made these boxes 15–17 words, about twice the target. They still read correctly, so this does not block approval.",
+    "fix": "Optional trim, e.g. \"Biopsy assay + risk, morbidity, ADT burden; low score ≠ omit ADT\" and \"PSMA PET if it changes staging/field; negative ≠ cancel salvage RT\".",
+    "status": "open"
+   },
+   {
+    "id": "ED-ct-6",
+    "severity": "minor",
+    "location": "Header Review scope line",
+    "issue": "The line says \"merged sequencing section\". In this chapter, Therapy sequencing was renamed to Treatment selection and sequencing, not merged (as the changelog correctly says). Not blocking.",
+    "fix": "Optional: \"treatment-selection algorithm and renamed sequencing section independently reviewed ...\".",
+    "status": "resolved",
+    "resolution": "Resolved: header now says \"renamed sequencing section\", matching the edit and the changelog."
+   }
+  ]
+ },
+ {
+  "role": "journal-editor",
+  "chapter": "gu/testis/survivorship",
+  "content_hash": "80f8f39c3ad2e788209a6d47f16ee271cb4fa7c0b29409eb36e0be51e93bd314",
+  "status": "approved",
+  "scope": "Journal-editor final confirmation, round 4. The current content_hash matches algo-r4-hashes.json. Reversing only the header wording change (back to round-3 \"merged sequencing section\") reproduces the round-3 content hash exactly, so the Review scope wording is the only byte change since round-3 approval. The revised wording is accurate.",
+  "checks": [
+   "EP-016",
+   "EP-001",
+   "EP-002",
+   "EP-005",
+   "EP-006",
+   "concision",
+   "fellow-readability",
+   "terminology-consistency",
+   "citation-adjacency",
+   "merged-section-coherence",
+   "changelog-accuracy",
+   "header-review-scope-accuracy",
+   "no-other-change-since-r2"
+  ],
+  "preferences_revision": "2026-12-14.1",
+  "preferences_sha256": "ad427e7142994479a7b71690aeb295df1e053671c417507821075b7a1708ca63",
+  "findings": [
+   {
+    "id": "ED-surv-3",
+    "severity": "minor",
+    "location": "Header Review scope line",
+    "issue": "The line says \"merged sequencing section\", but survivorship had no Therapy sequencing section to merge; the pass only added the management algorithm (as the changelog correctly says). Not blocking.",
+    "fix": "Optional: \"management algorithm independently reviewed by a disease specialist and a journal editor\".",
+    "status": "resolved",
+    "resolution": "Resolved: header now says \"treatment-selection algorithm independently reviewed\" with no merge claim. The changelog calls it a management-algorithm figure; both terms are accurate for an algorithm under Treatment selection and sequencing."
+   }
+  ]
+ }
+]

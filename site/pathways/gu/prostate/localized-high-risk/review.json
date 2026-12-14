@@ -1,46 +1,174 @@
 {
-  "author_ids": [
-    "/root",
-    "/root/dasl_author",
-    "/root/esmo_bladder_expansion",
-    "/root/esmo_kidney_expansion",
-    "/root/esmo_prostate_expansion"
-  ],
-  "reviews": [
+ "author_ids": [
+  "/root",
+  "/root/dasl_author",
+  "/root/esmo_bladder_expansion",
+  "/root/esmo_kidney_expansion",
+  "/root/esmo_prostate_expansion",
+  "abbc1488a6affef2a",
+  "a5c722c05e62815e7",
+  "a7180b7187f65de7d",
+  "claude-coordinator-gu-algo-20261214"
+ ],
+ "reviews": [
+  {
+   "role": "disease-specialist",
+   "reviewer_id": "a41bfc2550b3c4348",
+   "status": "approved",
+   "content_hash": "a0b6c0807996036b89d748bf3f9448636380116d3dd5831ff21fe5fb141c5482",
+   "reviewed_at": "2026-12-14T18:49:30-05:00",
+   "reviewed_at_basis": "modification time of docs/gu-reviews/rounds/prostate-specialist-r3.json",
+   "rounds": [
+    "docs/gu-reviews/rounds/prostate-specialist-r1.json",
+    "docs/gu-reviews/rounds/prostate-specialist-r2.json",
+    "docs/gu-reviews/rounds/prostate-specialist-r3.json"
+   ],
+   "scope": "Round 3 final confirmation (prostate disease specialist). Recomputed the content hash with validate_reviews.content_hash; it matches algo-r3-hashes.json. To verify that nothing else changed since round 2, I copied the chapter to the scratchpad, replaced only the header 'Review scope:' line with its origin/main text and recomputed the hash. It reproduced the round-2 approved hash exactly, so the coordinator's Review scope rewrite is the only change. The new line is accurate: it starts with the 2026-12-14 algorithm and merged-sequencing review, says that review was independent by a disease specialist and a journal editor (specialist round 2 approved; prostate-editor-r2.json shows all prostate chapters approved), and keeps the prior scope verbatim after 'Earlier scope:'. No stale 'review pending' wording remains in the line. Algorithm content and all round-1 findings unchanged from the round-2 approval (all resolved).",
+   "checks": [
+    "EP-016",
+    "EP-001",
+    "EP-005",
+    "EP-006",
+    "EP-009",
+    "fidelity-to-sequencing-table",
+    "qualifiers-kept",
+    "label-status",
+    "trial-label-match",
+    "citation-adjacency",
+    "decision-changing-omissions",
+    "moved-text-unchanged",
+    "changelog-truthful",
+    "review-scope-line-accuracy",
+    "unchanged-since-prior-approval"
+   ],
+   "preferences_revision": "2026-12-14.1",
+   "preferences_sha256": "ad427e7142994479a7b71690aeb295df1e053671c417507821075b7a1708ca63",
+   "findings": [
     {
-      "role": "disease-specialist",
-      "reviewer_id": "/root/access_specialist_oct28",
-      "status": "approved",
-      "content_hash": "688942f74b11e9da1ccda37abcf526667eb98aa704cf6011523dc451bca7e123",
-      "reviewed_at": "2026-10-28T15:39:52.903070+00:00",
-      "preferences_revision": "2026-10-27.2",
-      "preferences_sha256": "bf6b06fe4f00cfc502135a6266062a4b23cdf0f2229506beb9c3231a85125970",
-      "scope": "2026-10-28 DASL-HiCaP UroToday access-provenance correction only. Independently compared final files with synchronized Site version 21 source and read changed access records plus DASL-HiCaP clinical context and paired counseling. Successful Chrome retrieval is the coordinator’s documented observation, not a claim of independent browser retrieval by this reviewer. No new clinical claims were introduced. Unchanged clinical claims retain prior reviews and are not recertified.",
-      "checks": [
-        "EP-004 and EP-014. Original ESMO LBA4 remains primary verification source. UroToday remains secondary coverage with access method and date distinguished from earlier automated HTTP 403 failures.",
-        "Verified exact diff contains only source-access label/provenance changes on this surface. Clinical outcomes, treatment duration, comparators, conference maturity and salvage-specific uncertainty remain unchanged.",
-        "EP-005 and EP-009. No exploratory UroToday outcome was substituted for primary MFS and no new prescribing indication inferred.",
-        "EP-010. Independent reviewer is not an author. Approval is limited to provenance correction and current hash, relying on preserved prior clinical reviews for unchanged content."
-      ],
-      "findings": []
+     "id": "PR-SP-lhr-1",
+     "severity": "minor",
+     "location": "Algorithm, ADT-duration branch label 'Do not shorten to' -> '6 months in high-risk disease'",
+     "issue": "Clinically correct (EORTC 22961), but the branch label is a sentence fragment split across two nodes.",
+     "fix": "Make it one action under the RT branch, e.g. 'Not 6 months in high-risk disease {EORTC 22961}[^1][^18]'.",
+     "status": "resolved",
+     "resolution": "Resolved: now the complete action 'Do not shorten ADT to 6 months {EORTC 22961}[^1][^18]' under '? Not supported in high-risk disease'."
     },
     {
-      "role": "journal-editor",
-      "reviewer_id": "/root/access_editor_oct28",
-      "status": "approved",
-      "content_hash": "688942f74b11e9da1ccda37abcf526667eb98aa704cf6011523dc451bca7e123",
-      "reviewed_at": "2026-10-28T15:40:19.841062+00:00",
-      "scope": "2026-10-28 UroToday DASL-HiCaP source-access provenance correction only. Read final access wording, relevant DASL-HiCaP newsletter/chapter/paired-counseling context and exact diff against synchronized published source. Successful Chrome retrieval is the coordinator's documented observation, not an independent article retrieval by this editor. Unchanged clinical claims and prior clinical review dates are not recertified.",
-      "checks": [
-        "EP-001 and EP-002. Concise access label with no unnecessary emphasis or clinical filler.",
-        "EP-004 and EP-014. Access date, browser method and secondary coverage status are distinct from the primary ESMO abstract and historical automated HTTP 403 failures.",
-        "EP-005, EP-006 and EP-009. Exact comparison to published source confirms clinical outcomes, named comparators, duration, interpretation, limitations and paired counseling remain unchanged.",
-        "EP-010. Actual independent editorial execution read the changed content and computed final hash. No independent primary-source clinical re-review is claimed.",
-        "Clinical evidence.md and dotphrase.md bytes and clinical review dates unchanged in both affected chapters. Conference item clinical fields and citation targets unchanged."
-      ],
-      "findings": [],
-      "preferences_revision": "2026-10-27.2",
-      "preferences_sha256": "bf6b06fe4f00cfc502135a6266062a4b23cdf0f2229506beb9c3231a85125970"
+     "id": "PR-SP-lhr-2",
+     "severity": "minor",
+     "location": "Algorithm, '? Not standard' -> 'ADT monotherapy instead of local treatment[^12]'",
+     "issue": "As in adjuvant RT, the action reads like a recommendation; the negation is only in the parent label.",
+     "fix": "Reword as 'Not recommended: ADT monotherapy instead of local treatment'.",
+     "status": "resolved",
+     "resolution": "Resolved: 'Not recommended: ADT monotherapy instead of local treatment[^12]'."
     }
-  ]
+   ]
+  },
+  {
+   "role": "journal-editor",
+   "reviewer_id": "acb8ec5115d097249",
+   "status": "approved",
+   "content_hash": "a0b6c0807996036b89d748bf3f9448636380116d3dd5831ff21fe5fb141c5482",
+   "reviewed_at": "2026-12-14T18:49:44-05:00",
+   "reviewed_at_basis": "modification time of docs/gu-reviews/rounds/prostate-testis-editor-r3.json",
+   "rounds": [
+    "docs/gu-reviews/rounds/prostate-testis-editor-r1.json",
+    "docs/gu-reviews/rounds/prostate-editor-r2.json",
+    "docs/gu-reviews/rounds/prostate-testis-editor-r3.json"
+   ],
+   "scope": "Journal-editor final confirmation, round 3. The only change since round 2 is the header \"Review scope:\" line. Verified: (1) the current content_hash matches algo-r3-hashes.json. (2) Putting the origin/main Review scope line back into the current evidence.md reproduces the round-2 content hash exactly, so the header line is the only byte change since round-2 approval. (3) The text after \"Earlier scope:\" is the original scope text, unchanged, except that the stale sentence \"Independent specialist/editor review pending.\" was dropped where it existed. (4) The new opening sentence matches what was reviewed (mCRPC also correctly records the pembrolizumab TMB-high ≥13 mut/Mb correction). Open minor findings from round 2 are carried forward unchanged. None blocks approval.",
+   "checks": [
+    "EP-016",
+    "EP-001",
+    "EP-002",
+    "EP-005",
+    "EP-006",
+    "concision",
+    "fellow-readability",
+    "terminology-consistency",
+    "citation-adjacency",
+    "merged-section-coherence",
+    "changelog-accuracy",
+    "header-review-scope-accuracy",
+    "no-other-change-since-r2"
+   ],
+   "preferences_revision": "2026-12-14.1",
+   "preferences_sha256": "ad427e7142994479a7b71690aeb295df1e053671c417507821075b7a1708ca63",
+   "findings": [
+    {
+     "id": "ED-lhr-1",
+     "severity": "major",
+     "location": "Algorithm, decision \"ADT duration with RT\", branch \"Do not shorten to\" -> action \"6 months in high-risk disease {EORTC 22961}[^1][^18]\"",
+     "issue": "The negative instruction is split across a branch caption and a box. As rendered, the box reads \"6 months in high-risk disease\" with the red label EORTC 22961. It sits as an alternative next to the real option (18 months) under the same decision. A fellow scanning the boxes could take 6 months as an option supported by EORTC 22961, which is the opposite of what that trial showed and what the chapter states (\"Do not use it to justify 6 months in high-risk disease\").",
+     "fix": "Put the whole negation in the action box, e.g. branch \"- Not in high-risk disease\" -> action \"Do not shorten ADT to 6 months {EORTC 22961}[^1][^18]\". Alternatively, move it under a separate \"? Not supported\" decision, as the chapter's \"Not standard\" block does.",
+     "status": "resolved",
+     "resolution": "Resolved: full negation in one box under \"? Not supported in high-risk disease\": \"Do not shorten ADT to 6 months {EORTC 22961}\". It no longer sits beside the 18-month option."
+    },
+    {
+     "id": "ED-lhr-2",
+     "severity": "minor",
+     "location": "Algorithm, branch \"STAMPEDE-eligible M0: cN1, or ≥2 of cT3–4, Gleason 8–10, PSA ≥40\"",
+     "issue": "It sits as a third local strategy beside surgery and radiation, although it is an RT-based regimen. Its qualifiers are decision-changing and correctly kept.",
+     "fix": "Nest it under \"Radiation selected\" as a branch of the ADT decision, or relabel it \"RT selected, STAMPEDE-eligible M0: ...\". Keep every qualifier.",
+     "status": "resolved",
+     "resolution": "Resolved: STAMPEDE nested under Radiation selected, qualifiers intact; sibling branches labelled Not STAMPEDE-eligible."
+    },
+    {
+     "id": "ED-lhr-3",
+     "severity": "minor",
+     "location": "## Upcoming research, \"### ENZARAD October 2026 journal update\"",
+     "issue": "This is a dated update heading, but the date is a journal date, not a meeting/year label, so the Upcoming-research exemption does not clearly cover it. The pass did not retitle it, and the changelog makes no retitling claim, so the record is consistent.",
+     "fix": "Optional: retitle to \"ENZARAD journal update\" with \"In October 2026, ...\" in the first sentence, and update the changelog line to say so.",
+     "status": "resolved",
+     "resolution": "Resolved (accepted reason): heading is under Upcoming research and is anchored from Conference Highlights; low value, churn risk."
+    },
+    {
+     "id": "ED-lhr-4",
+     "severity": "minor",
+     "location": "## Changelog, 2026-12-14 line",
+     "issue": "The new entry is appended at the bottom, below older entries, while the log's top entries run newest-first; a reader scanning the top will not see it. The text itself truthfully describes the edits (algorithm added; Therapy sequencing demoted in place to ### Sequencing across lines, text unchanged).",
+     "fix": "Move the 2026-12-14 line to the top of the Changelog, as the testis chapters do.",
+     "status": "resolved",
+     "resolution": "Resolved: 2026-12-14 line is at the top of the Changelog, appears once, and truthfully describes the original pass plus every round-1 change."
+    }
+   ]
+  }
+ ],
+ "prior_reviews": [
+  {
+   "role": "disease-specialist",
+   "reviewer_id": "/root/access_specialist_oct28",
+   "status": "approved",
+   "content_hash": "688942f74b11e9da1ccda37abcf526667eb98aa704cf6011523dc451bca7e123",
+   "reviewed_at": "2026-10-28T15:39:52.903070+00:00",
+   "preferences_revision": "2026-10-27.2",
+   "preferences_sha256": "bf6b06fe4f00cfc502135a6266062a4b23cdf0f2229506beb9c3231a85125970",
+   "scope": "2026-10-28 DASL-HiCaP UroToday access-provenance correction only. Independently compared final files with synchronized Site version 21 source and read changed access records plus DASL-HiCaP clinical context and paired counseling. Successful Chrome retrieval is the coordinator’s documented observation, not a claim of independent browser retrieval by this reviewer. No new clinical claims were introduced. Unchanged clinical claims retain prior reviews and are not recertified.",
+   "checks": [
+    "EP-004 and EP-014. Original ESMO LBA4 remains primary verification source. UroToday remains secondary coverage with access method and date distinguished from earlier automated HTTP 403 failures.",
+    "Verified exact diff contains only source-access label/provenance changes on this surface. Clinical outcomes, treatment duration, comparators, conference maturity and salvage-specific uncertainty remain unchanged.",
+    "EP-005 and EP-009. No exploratory UroToday outcome was substituted for primary MFS and no new prescribing indication inferred.",
+    "EP-010. Independent reviewer is not an author. Approval is limited to provenance correction and current hash, relying on preserved prior clinical reviews for unchanged content."
+   ],
+   "findings": []
+  },
+  {
+   "role": "journal-editor",
+   "reviewer_id": "/root/access_editor_oct28",
+   "status": "approved",
+   "content_hash": "688942f74b11e9da1ccda37abcf526667eb98aa704cf6011523dc451bca7e123",
+   "reviewed_at": "2026-10-28T15:40:19.841062+00:00",
+   "scope": "2026-10-28 UroToday DASL-HiCaP source-access provenance correction only. Read final access wording, relevant DASL-HiCaP newsletter/chapter/paired-counseling context and exact diff against synchronized published source. Successful Chrome retrieval is the coordinator's documented observation, not an independent article retrieval by this editor. Unchanged clinical claims and prior clinical review dates are not recertified.",
+   "checks": [
+    "EP-001 and EP-002. Concise access label with no unnecessary emphasis or clinical filler.",
+    "EP-004 and EP-014. Access date, browser method and secondary coverage status are distinct from the primary ESMO abstract and historical automated HTTP 403 failures.",
+    "EP-005, EP-006 and EP-009. Exact comparison to published source confirms clinical outcomes, named comparators, duration, interpretation, limitations and paired counseling remain unchanged.",
+    "EP-010. Actual independent editorial execution read the changed content and computed final hash. No independent primary-source clinical re-review is claimed.",
+    "Clinical evidence.md and dotphrase.md bytes and clinical review dates unchanged in both affected chapters. Conference item clinical fields and citation targets unchanged."
+   ],
+   "findings": [],
+   "preferences_revision": "2026-10-27.2",
+   "preferences_sha256": "bf6b06fe4f00cfc502135a6266062a4b23cdf0f2229506beb9c3231a85125970"
+  }
+ ]
 }

@@ -1,79 +1,192 @@
 {
-  "author_ids": [
-    "/root",
-    "/root/esmo_bladder_expansion",
-    "/root/esmo_kidney_expansion",
-    "/root/esmo_prostate_expansion",
-    "/root/renal_other_author",
-    "/root/takeaways_nonprostate"
-  ],
-  "reviews": [
+ "author_ids": [
+  "/root",
+  "/root/esmo_bladder_expansion",
+  "/root/esmo_kidney_expansion",
+  "/root/esmo_prostate_expansion",
+  "/root/renal_other_author",
+  "/root/takeaways_nonprostate",
+  "abbc1488a6affef2a",
+  "a5c722c05e62815e7",
+  "a7180b7187f65de7d",
+  "claude-coordinator-gu-algo-20261214"
+ ],
+ "reviews": [
+  {
+   "role": "disease-specialist",
+   "reviewer_id": "aefa3db1dd07c7d74",
+   "status": "approved",
+   "content_hash": "05f97da911cf2a2123c1ae3250655c7e82c25b83e400f82e88c365c3e0131368",
+   "reviewed_at": "2026-12-14T18:50:59-05:00",
+   "reviewed_at_basis": "modification time of docs/gu-reviews/rounds/rare-supportive-specialist-r3.json",
+   "rounds": [
+    "docs/gu-reviews/rounds/rare-supportive-specialist-r1.json",
+    "docs/gu-reviews/rounds/rare-supportive-specialist-r2.json",
+    "docs/gu-reviews/rounds/rare-supportive-specialist-r3.json"
+   ],
+   "scope": "Round 3 final confirmation. I recomputed the content hash with validate_reviews.content_hash; it matches algo-r4-hashes.json. I diffed evidence.md and source-audit.json against origin/main. Compared with my round-2 approval: the algorithm block is identical, line for line, to the block I approved in round 2; the source-audit.json diff has the same size and the same algo-1 claim; and the only new change in evidence.md is the header 'Review scope:' line. The header now begins '2026-12-14: treatment-selection algorithm and merged sequencing section independently reviewed by a disease specialist and a journal editor', and keeps the prior scope after 'Earlier scope:'. 'Merged' is accurate: Therapy sequencing became the '### Sequencing across lines' subsection of Treatment selection and sequencing. The line describes the algorithm-pass scope only and does not overstate a review of other clinical content (the earlier 'Unchanged ... not recertified' wording is retained). Clinical review dates are unchanged. dotphrase.md, review.json and review-history.json are not changed against origin/main.",
+   "checks": [
+    "EP-016",
+    "EP-010",
+    "header-scope-accuracy",
+    "no-other-change",
+    "changelog-truthful"
+   ],
+   "preferences_revision": "2026-12-14.1",
+   "preferences_sha256": "ad427e7142994479a7b71690aeb295df1e053671c417507821075b7a1708ca63",
+   "findings": [
     {
-      "role": "disease-specialist",
-      "reviewer_id": "/root/run176_specialist_review",
-      "status": "approved",
-      "content_hash": "e4b3db46887de42143026c25638bc561b955d4d15ecc29e45de5518de1852d2d",
-      "reviewed_at": "2026-10-28T17:05:45Z",
-      "scope": "Scoped review of the final FDA TMB-H threshold and regulatory-status correction in penile advanced evidence, paired phrase and source ledger; unchanged legacy clinical content excluded. Current conference package and one supporting primary congress abstract were also checked for stability and source access.",
-      "checks": [
-        "EP-001 and EP-002: concise specialist wording and restrained emphasis",
-        "EP-003 and EP-004: final evidence, paired phrase and source ledger read with adjacent numbered citations and exact FDA source location",
-        "EP-005 and EP-009: tissue-agnostic eligibility kept distinct from penile-specific efficacy and MSI-H/dMMR kept distinct from TMB-H",
-        "EP-006: pembrolizumab schedule and 24-month cap verified against the official FDA notice",
-        "EP-007: FDA-authorized test and >=13 mutations/Mb threshold verified",
-        "EP-010: independent specialist execution; author /root did not review own work",
-        "EP-014: current conference package hashes checked and primary ESMO 2026 abstract 1209RO reread",
-        "Official FDA notice verified unresectable/metastatic, progression-after-prior-treatment and no-satisfactory-alternative boundaries",
-        "Portable provenance check found no account-specific local path in the final chapter ledger"
-      ],
-      "findings": [],
-      "preferences_revision": "2026-10-27.2",
-      "preferences_sha256": "bf6b06fe4f00cfc502135a6266062a4b23cdf0f2229506beb9c3231a85125970",
-      "applicable_ep_ids": [
-        "EP-001",
-        "EP-002",
-        "EP-003",
-        "EP-004",
-        "EP-005",
-        "EP-006",
-        "EP-007",
-        "EP-009",
-        "EP-010",
-        "EP-014"
-      ]
+     "id": "ALG-SP-penile-1",
+     "severity": "major",
+     "location": "algorithm, pembrolizumab branch",
+     "issue": "Round-1 finding.",
+     "fix": "Resolved. The branch now reads 'MSI-H/dMMR or TMB ≥13 mut/Mb, FDA-authorized test' and the action reads 'Pembrolizumab ≤24 months if no satisfactory alternative (tissue-agnostic label)[^6][^9]'. Both match the chapter and the label. Placement under 'After platinum' keeps the progression-after-prior-treatment requirement.",
+     "status": "resolved"
     },
     {
-      "role": "journal-editor",
-      "reviewer_id": "/root/run176_editor_review",
-      "status": "approved",
-      "content_hash": "e4b3db46887de42143026c25638bc561b955d4d15ecc29e45de5518de1852d2d",
-      "reviewed_at": "2026-10-28T17:06:24Z",
-      "scope": "Scoped editorial review of the final FDA TMB-H threshold/status correction, paired counseling and source ledger; unchanged legacy claims excluded. Current conference package and ESMO 2026 abstract 2216O were checked for stability and source access.",
-      "checks": [
-        "EP-001 and EP-002: concise specialist utility without scattered bold emphasis",
-        "EP-003 and EP-004: final chapter, paired phrase and audit read; citations 6 and 9 remain source-adjacent",
-        "EP-005 and EP-009: no penile-specific efficacy inference and distinct MSI-H/dMMR criteria preserved",
-        "EP-006: dose, schedule and 24-month cap retained",
-        "EP-007: authorized-test and >=13 mutations/Mb language is operationally clear",
-        "EP-010: independent editor execution distinct from author and specialist",
-        "EP-014: unchanged conference package hashes checked and primary ESMO 2026 abstract 2216O reread",
-        "Portable provenance and public-receipt privacy checked"
-      ],
-      "findings": [],
-      "preferences_revision": "2026-10-27.2",
-      "preferences_sha256": "bf6b06fe4f00cfc502135a6266062a4b23cdf0f2229506beb9c3231a85125970",
-      "applicable_ep_ids": [
-        "EP-001",
-        "EP-002",
-        "EP-003",
-        "EP-004",
-        "EP-005",
-        "EP-006",
-        "EP-007",
-        "EP-009",
-        "EP-010",
-        "EP-014"
-      ]
+     "id": "ALG-SP-penile-2",
+     "severity": "minor",
+     "location": "algorithm, induction node",
+     "issue": "Round-1 finding.",
+     "fix": "Resolved. The node now reads 'Cisplatin/taxane induction, e.g. TIP ×4 q3–4 wk (phase 2)'.",
+     "status": "resolved"
+    },
+    {
+     "id": "ALG-SP-penile-3",
+     "severity": "minor",
+     "location": "algorithm, cN3-unfit branch",
+     "issue": "Round-1 finding.",
+     "fix": "Resolved. 'No debulking-first surgery' added, citing [^1].",
+     "status": "resolved"
+    },
+    {
+     "id": "ALG-SP-r3-advanced-1",
+     "severity": "minor",
+     "location": "## Changelog, 2026-12-14 line",
+     "issue": "The coordinator's note says stale 'review pending' wording was dropped, but the 2026-12-14 changelog line still ends 'Independent review pending.' It now contradicts the header, which says the section was independently reviewed. The source-audit algo-1 claim also still reads verification 'author-source-checked-review-pending'.",
+     "fix": "Optional, and does not affect clinical content: change the changelog line's ending to 'Independently reviewed (disease specialist and journal editor).' and update the algo-1 verification status according to the review workflow. If you do, rerun the hash and get a brief reconfirmation.",
+     "status": "open"
     }
-  ]
+   ]
+  },
+  {
+   "role": "journal-editor",
+   "reviewer_id": "a6a3e105c1f5eda63",
+   "status": "approved",
+   "content_hash": "05f97da911cf2a2123c1ae3250655c7e82c25b83e400f82e88c365c3e0131368",
+   "reviewed_at": "2026-12-14T18:49:34-05:00",
+   "reviewed_at_basis": "modification time of docs/gu-reviews/rounds/uro-kidney-supportive-editor-r3.json",
+   "rounds": [
+    "docs/gu-reviews/rounds/uro-kidney-supportive-editor-r1.json",
+    "docs/gu-reviews/rounds/uro-kidney-supportive-editor-r2.json",
+    "docs/gu-reviews/rounds/uro-kidney-supportive-editor-r3.json"
+   ],
+   "scope": "Round 3 final confirmation. Diffed every file in the chapter directory against a byte copy taken at my round-2 approval. Read 'Round 2' in fixes-urothelial-r1.md. Rebuilt in a scratch copy: build_wiki.py passed; check_chapter_draft.py shows only pre-existing messages. Content hash recomputed; matches algo-r3-hashes.json. Header 'Review scope:' line read: begins with the 2026-12-14 independent-review statement, keeps the old scope after 'Earlier scope:', and no longer says review is pending. Only change since round 2 is the header line; nothing else in the chapter directory changed.",
+   "checks": [
+    "EP-016",
+    "EP-001",
+    "EP-002",
+    "EP-005",
+    "EP-006",
+    "concision (labels about 8 words)",
+    "terminology consistency with chapter",
+    "trial-label and citation adjacency",
+    "merged Sequencing across lines coherence",
+    "changelog accuracy",
+    "rendered HTML figure (scratch build)",
+    "header review-scope line accuracy",
+    "no other changes since round 2",
+    "content hash matched coordinator"
+   ],
+   "preferences_revision": "2026-12-14.1",
+   "preferences_sha256": "ad427e7142994479a7b71690aeb295df1e053671c417507821075b7a1708ca63",
+   "findings": [
+    {
+     "id": "ALG-ED-penile-advanced-1",
+     "severity": "minor",
+     "location": "Algorithm, node 'TIP ×4, every 3–4 weeks -> Restage {Pagliaro TIP}'",
+     "issue": "Author flag: the single-study label does not show design; EP-005 asks that single-arm evidence be distinguished, and other chapters put the design in the label or node.",
+     "fix": "Add the design to the node, e.g. 'TIP ×4 q3–4 wk (phase 2) -> Restage'.",
+     "status": "open"
+    },
+    {
+     "id": "ALG-ED-penile-advanced-2",
+     "severity": "minor",
+     "location": "Algorithm, node '...; no bleomycin'",
+     "issue": "Terse; the reason (pulmonary toxicity), stated in the table, is lost.",
+     "fix": "'avoid bleomycin (pulmonary toxicity)'.",
+     "status": "open"
+    }
+   ]
+  }
+ ],
+ "prior_reviews": [
+  {
+   "role": "disease-specialist",
+   "reviewer_id": "/root/run176_specialist_review",
+   "status": "approved",
+   "content_hash": "e4b3db46887de42143026c25638bc561b955d4d15ecc29e45de5518de1852d2d",
+   "reviewed_at": "2026-10-28T17:05:45Z",
+   "scope": "Scoped review of the final FDA TMB-H threshold and regulatory-status correction in penile advanced evidence, paired phrase and source ledger; unchanged legacy clinical content excluded. Current conference package and one supporting primary congress abstract were also checked for stability and source access.",
+   "checks": [
+    "EP-001 and EP-002: concise specialist wording and restrained emphasis",
+    "EP-003 and EP-004: final evidence, paired phrase and source ledger read with adjacent numbered citations and exact FDA source location",
+    "EP-005 and EP-009: tissue-agnostic eligibility kept distinct from penile-specific efficacy and MSI-H/dMMR kept distinct from TMB-H",
+    "EP-006: pembrolizumab schedule and 24-month cap verified against the official FDA notice",
+    "EP-007: FDA-authorized test and >=13 mutations/Mb threshold verified",
+    "EP-010: independent specialist execution; author /root did not review own work",
+    "EP-014: current conference package hashes checked and primary ESMO 2026 abstract 1209RO reread",
+    "Official FDA notice verified unresectable/metastatic, progression-after-prior-treatment and no-satisfactory-alternative boundaries",
+    "Portable provenance check found no account-specific local path in the final chapter ledger"
+   ],
+   "findings": [],
+   "preferences_revision": "2026-10-27.2",
+   "preferences_sha256": "bf6b06fe4f00cfc502135a6266062a4b23cdf0f2229506beb9c3231a85125970",
+   "applicable_ep_ids": [
+    "EP-001",
+    "EP-002",
+    "EP-003",
+    "EP-004",
+    "EP-005",
+    "EP-006",
+    "EP-007",
+    "EP-009",
+    "EP-010",
+    "EP-014"
+   ]
+  },
+  {
+   "role": "journal-editor",
+   "reviewer_id": "/root/run176_editor_review",
+   "status": "approved",
+   "content_hash": "e4b3db46887de42143026c25638bc561b955d4d15ecc29e45de5518de1852d2d",
+   "reviewed_at": "2026-10-28T17:06:24Z",
+   "scope": "Scoped editorial review of the final FDA TMB-H threshold/status correction, paired counseling and source ledger; unchanged legacy claims excluded. Current conference package and ESMO 2026 abstract 2216O were checked for stability and source access.",
+   "checks": [
+    "EP-001 and EP-002: concise specialist utility without scattered bold emphasis",
+    "EP-003 and EP-004: final chapter, paired phrase and audit read; citations 6 and 9 remain source-adjacent",
+    "EP-005 and EP-009: no penile-specific efficacy inference and distinct MSI-H/dMMR criteria preserved",
+    "EP-006: dose, schedule and 24-month cap retained",
+    "EP-007: authorized-test and >=13 mutations/Mb language is operationally clear",
+    "EP-010: independent editor execution distinct from author and specialist",
+    "EP-014: unchanged conference package hashes checked and primary ESMO 2026 abstract 2216O reread",
+    "Portable provenance and public-receipt privacy checked"
+   ],
+   "findings": [],
+   "preferences_revision": "2026-10-27.2",
+   "preferences_sha256": "bf6b06fe4f00cfc502135a6266062a4b23cdf0f2229506beb9c3231a85125970",
+   "applicable_ep_ids": [
+    "EP-001",
+    "EP-002",
+    "EP-003",
+    "EP-004",
+    "EP-005",
+    "EP-006",
+    "EP-007",
+    "EP-009",
+    "EP-010",
+    "EP-014"
+   ]
+  }
+ ]
 }

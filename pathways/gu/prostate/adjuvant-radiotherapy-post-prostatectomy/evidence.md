@@ -6,7 +6,7 @@ Owner: GU clinic
 Purpose: Decision support for adverse-pathology prostate cancer with an undetectable postoperative PSA
 Status: current — modern trials support surveillance with early salvage radiotherapy for the studied population rather than routine adjuvant radiotherapy
 
-Review scope: 2026-10-21 new diagnosis/staging/workup organization, commercial-test decision context, prescribing and monitoring additions; prior clinical text retained with its existing source-specific limitations. Independent review status is recorded separately; no blanket recertification of legacy outcomes.
+Review scope: 2026-12-14: treatment-selection algorithm and merged sequencing section independently reviewed by a disease specialist and a journal editor. Earlier scope: 2026-10-21 new diagnosis/staging/workup organization, commercial-test decision context, prescribing and monitoring additions; prior clinical text retained with its existing source-specific limitations. Independent review status is recorded separately; no blanket recertification of legacy outcomes.
 
 ## Diagnosis
 
@@ -52,12 +52,26 @@ See [Commercial tests — assay comparison and primary studies](../commercial-te
 
 ## Treatment selection and sequencing
 
+```algorithm
+title: Adjuvant radiotherapy after radical prostatectomy
+? Postoperative PSA and pathology
+  - Adverse pathology, pN0, undetectable PSA
+    PSA surveillance -> Early salvage RT if recurrence criteria met {ARTISTIC}{RADICALS-RT}{RAVES}{GETUG-AFU 17}[^1][^2][^3][^4]
+  - Exceptional postoperative risk, after multidisciplinary review
+    Consider adjuvant RT; weigh durable urinary and sexual toxicity[^1][^2][^3][^5][^6]
+  - Persistent PSA, pN1 or imaging-detected recurrence
+    Go to persistent-PSA/pN1 or salvage RT chapter[^1][^4][^6]
+? Not established for pN0 with undetectable PSA
+  - Systemic therapy
+    Not established: routine adjuvant ADT, ARPI or PARP inhibitor[^14]
+```
+
 | Clinical context | Option | Key inclusion | Typical course |
 |---|---|---|---|
 | Adverse pathology with undetectable PSA | PSA surveillance with early salvage radiotherapy if indicated[^4] | Modern ARTISTIC-type population[^4]. | Trigger and field individualized to PSA kinetics, pathology, and imaging[^4][^6]. |
 | Selected exceptional postoperative risk | Adjuvant radiotherapy after multidisciplinary discussion[^5][^6] | Do not treat the randomized evidence as a blanket rule for persistent PSA or pN+ disease[^4]. | Individualized[^5][^6]. |
 
-## Therapy sequencing
+### Sequencing across lines
 
 | Postoperative state | Treatment order | Evidence boundary |
 |---|---|---|
@@ -170,6 +184,7 @@ Field direction: PET-M0 node-positive disease with detectable PSA is the main in
 
 ## Changelog
 
+- 2026-12-14: Added the treatment-algorithm figure (EP-016), restating the sequencing table, and merged the duplicate sequencing section without changing clinical text. After round-1 independent review, worded the systemic-therapy node as not established, named the destination chapter and ordered citations. Independent review pending.
 - 2026-10-26: Removed generated outcome figures at the owner’s request. Numerical evidence and source citations remain in tables. Presentation-only change, clinical review dates unchanged.
 - 2026-10-21: Reorganized into diagnostic, staging, workup and commercial-test sections; added setting-specific prescribing, regulatory boundaries, monitoring/holds and paired counseling. Newly added practical material source-checked; independent specialist/editor review required before publication. Unchanged legacy claims retain their previous audit scope.
 - 2026-10-21: Added disease-state definition/reference scope and reviewed Landmark evidence planned treatment duration, stopping rules and DOR applicability; added verified responder-subset outcomes where available, with explicit source-access limits. Existing efficacy and toxicity estimates were not otherwise re-audited.

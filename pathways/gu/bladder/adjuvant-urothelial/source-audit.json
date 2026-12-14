@@ -169,6 +169,50 @@
       "retrieved_at": "2026-10-21",
       "location": "§§1,2,5.1,14 POTOMAC/NIAGARA: regimen, selection, response assessments",
       "local_cache": "/Users/Alex/Documents/ChatGPT/Clinical/work/urothelial-handbook-20261021/imfinzi.txt"
+    },
+    {
+      "title": "Bajorin et al. (2021). CheckMate 274. *New England Journal of Medicine*. PMID: 34077643",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/34077643/",
+      "location": "Methods: Trial design and treatments (location reused from ledger entry duration-20261021-13, same publication)",
+      "access": "full-text via PMC efetch",
+      "pmid": "34077643",
+      "doi": "10.1056/NEJMoa2034442",
+      "retrieved_at": "2026-10-21",
+      "id": "algo-src-1",
+      "citation_number": 1
+    },
+    {
+      "title": "Apolo et al. (2025). AMBASSADOR. *New England Journal of Medicine*. PMID: 39282902",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/39282902/",
+      "location": "Methods: treatment (location reused from ledger entry duration-20261021-14, same publication)",
+      "access": "PMC BioC full-text",
+      "pmid": "39282902",
+      "doi": "10.1056/NEJMoa2401726",
+      "retrieved_at": "2026-10-21",
+      "id": "algo-src-2",
+      "citation_number": 2
+    },
+    {
+      "title": "Powles et al. (2024). NIAGARA. *New England Journal of Medicine*. PMID: 39282910",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/39282910/",
+      "location": "Abstract Methods (location reused from ledger entry duration-20261021-12, same publication)",
+      "access": "abstract-only",
+      "pmid": "39282910",
+      "doi": "10.1056/NEJMoa2408154",
+      "retrieved_at": "2026-10-21",
+      "id": "algo-src-3",
+      "citation_number": 3
+    },
+    {
+      "title": "FDA Padcev label, revised 2026",
+      "url": "https://astellas.us/docs/padcev_label.pdf",
+      "location": "§§1,2.1–2.2 Tables1–4,5.1–5.5,7.1,8.6,14; setting-specific schedules and toxicity actions (location reused from ledger entry handbook-20261021-ev, same publication)",
+      "access": "full-text",
+      "pmid": null,
+      "doi": null,
+      "retrieved_at": "2026-10-21",
+      "id": "algo-src-4",
+      "citation_number": 4
     }
   ],
   "claims": [
@@ -590,6 +634,33 @@
       "limitations": [
         "Independent review revision; source-specific access boundaries retained."
       ]
+    },
+    {
+      "id": "algo-1",
+      "file": "evidence.md",
+      "section": "Treatment selection and sequencing",
+      "text": "Adjuvant therapy after radical surgery for urothelial carcinoma: Perioperative therapy received; Perioperative EV + pembrolizumab; Complete protocol adjuvant EV + pembrolizumab (EV-303; EV-304); No added adjuvant nivolumab by default; High-risk residual at surgery: surveillance or trial; Perioperative durvalumab + GC; Complete adjuvant durvalumab q4wk ×8 (NIAGARA); High-risk residual at surgery: surveillance or trial; No perioperative ICI, high-risk disease; Choose after recovery and immune-risk review; No neoadjuvant platinum, cisplatin-eligible; Gemcitabine–cisplatin ×4, guideline-supported; High risk: ypT2+/ypN+ after NAC, or pT3+/pN+ (CheckMate 274); Nivolumab up to 1 year (CheckMate 274); Or pembrolizumab 1 year; DFS benefit, off label (AMBASSADOR); Or observation; Post-cystectomy ctDNA MRD-positive (Signatera CDx); Atezolizumab up to 1 year (IMvigor011); ctDNA negative; Does not by itself justify withholding nivolumab; Unselected, atezolizumab; Not supported; negative trial (IMvigor010)",
+      "source_ids": [
+        "algo-src-1",
+        "algo-src-2",
+        "algo-src-3",
+        "algo-src-4",
+        "duration-20261021-10",
+        "duration-20261021-11",
+        "duration-20261021-12",
+        "duration-20261021-13",
+        "duration-20261021-14",
+        "duration-20261021-15",
+        "duration-20261021-16",
+        "handbook-20261021-nivo",
+        "handbook-20261021-atezo",
+        "handbook-20261021-signatera",
+        "handbook-20261021-gc",
+        "handbook-20261021-pembro",
+        "handbook-20261021-mibc"
+      ],
+      "location": "Algorithm restates sequencing table rows; see cited source locations",
+      "verification": "author-source-checked-review-pending"
     }
   ],
   "readouts": [],
@@ -628,7 +699,7 @@
     }
   ],
   "searched_at": "2026-10-21",
-  "review_scope": "; 2026-10-21 scoped update: disease-state definition and all landmark planned treatment/response durations; other claims retain prior review scope; 2026-10-21 handbook clinical-front-matter and operational prescribing expansion; independent review pending",
+  "review_scope": "; 2026-10-21 scoped update: disease-state definition and all landmark planned treatment/response durations; other claims retain prior review scope; 2026-10-21 handbook clinical-front-matter and operational prescribing expansion; independent review pending | 2026-12-14 algorithm pass (claude-author-gu-urothelial-algorithm-20261214): added the EP-016 treatment-algorithm figure at the top of Treatment selection and sequencing, restating the chapter's sequencing rows with their existing citations and merged Therapy sequencing into it as \"Sequencing across lines\" unchanged; no clinical content changed; review dates unchanged; independent review pending. | 2026-12-14 round-1 revision (claude-author-gu-urothelial-algorithm-20261214): algorithm revised to address round-1 specialist and editor findings, restating existing chapter content; algo-src ledger stubs completed where a duplicate full entry exists.",
   "queries": [
     {
       "query": "Named landmark-trial PubMed/PMC primary reports and updates; treatment duration / stopping criteria / duration of response; NCI bladder TNM or EAU UTUC staging",

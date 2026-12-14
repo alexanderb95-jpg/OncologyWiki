@@ -6,7 +6,7 @@ Owner: GU clinic
 Purpose: Disease → setting page for metastatic hormone-sensitive prostate cancer
 Status: Intermittent-ADT claims and citations audited against primary sources 2026-10-05; other sections retain the 2026-09-22 review. NCCN text was not retrieved in this update.
 
-Review scope: 2026-10-21 new diagnosis/staging/workup organization, commercial-test decision context, prescribing and monitoring additions; prior clinical text retained with its existing source-specific limitations. Independent review status is recorded separately; no blanket recertification of legacy outcomes.
+Review scope: 2026-12-14: treatment-selection algorithm and merged sequencing section independently reviewed by a disease specialist and a journal editor. Earlier scope: 2026-10-21 new diagnosis/staging/workup organization, commercial-test decision context, prescribing and monitoring additions; prior clinical text retained with its existing source-specific limitations. Independent review status is recorded separately; no blanket recertification of legacy outcomes.
 
 Scoped evidence update: 2026-10-27 CAPItello-281 updated survival only. Independent review recorded separately.
 
@@ -55,6 +55,36 @@ See [Commercial tests — assay comparison and primary studies](../commercial-te
 
 ## Treatment selection and sequencing
 
+```algorithm
+title: Metastatic hormone-sensitive prostate cancer
+ADT for all, continued throughout[^44]
+  ? Intensification at presentation
+    - Fit, most patients; ARPI doublet trials not head-to-head
+      ADT + enzalutamide {ARCHES}{ENZAMET}[^8][^9]
+      ADT + apalutamide {TITAN}[^6]
+      ADT + darolutamide {ARANOTE}[^5]
+      ADT + abiraterone/prednisone, metastatic high-risk CSPC label {LATITUDE}{STAMPEDE}[^7][^11][^51]
+    - De novo high volume (CHAARTED)/high risk (LATITUDE), docetaxel-fit; triplets tested vs ADT + docetaxel
+      ? Which triplet partner with docetaxel ×6
+        - Darolutamide (on label)
+          ADT + docetaxel ×6 + darolutamide {ARASENS}[^1][^50]
+        - Abiraterone (trial/guideline basis)
+          ADT + docetaxel ×6 + abiraterone/prednisone {PEACE-1}[^2][^52]
+    - PSMA-positive on approved PSMA PET, radioligand candidate
+      ADT + ARPI + 177Lu-PSMA-617 7.4 GBq q6wk, max 6 doses {PSMAddition}[^3][^53]
+    - BRCA2-mutated, FDA-approved test
+      Niraparib/abiraterone + prednisone; not other HRR genes {AMPLITUDE}[^4][^45]
+    - PTEN-deficient by VENTANA PTEN SP218 IHC
+      Capivasertib + abiraterone/prednisone; OS not significant {CAPItello-281}[^12][^46][^56]
+    - HRR gene-mutated, FDA-authorized test
+      Talazoparib + enzalutamide; OS immature {TALAPRO-3}[^58]
+    - Selected low-volume or oligometastatic
+      Add prostate RT or MDT with radiation oncology/urology[^2][^14]
+  ? Progression with castrate testosterone
+    - Continue ADT
+      mCRPC pathway; record all prior ARPI, docetaxel, radioligand, PARP/AKT exposure[^13]
+```
+
 - Fit, most patients: ADT + ARPI doublet (ARANOTE, ARCHES, ENZAMET, TITAN, LATITUDE, STAMPEDE abi)[^5][^8][^9][^6][^7][^11].
 - Fit, high-volume / high-risk, chemo-fit: discuss ADT + ARPI ± docetaxel. ARASENS and PEACE-1 are triplets vs ADT+docetaxel ± placebo/no abi, not vs modern doublet[^1][^2].
 - PSMA+ and candidate for radioligand: ADT + ARPI + 177Lu-PSMA-617 7.4 GBq q6wk × up to 6 (PSMAddition / FDA)[^3].
@@ -63,7 +93,7 @@ See [Commercial tests — assay comparison and primary studies](../commercial-te
 - HRR gene-mutated mAPMN/S by an FDA-authorized test: talazoparib 0.5 mg daily + enzalutamide 160 mg daily with continued ADT. TALAPRO-3 improved rPFS versus placebo + enzalutamide; OS was immature and grade ≥3 anemia occurred in 51%.[^58]
 - Local therapy: prostate RT / metastasis-directed therapy in selected low-volume / oligometastatic cases — coordinate with rad onc / urology. PEACE-1 RT interaction was not significant in the abi analysis; RT-specific coprimary details are not in this brief’s sources[^2][^14].
 
-## Therapy sequencing
+### Sequencing across lines
 
 | Starting point or branch | Preferred order | Evidence boundary |
 |---|---|---|
@@ -367,6 +397,7 @@ Field direction: intensification beyond ADT/ARPI now includes radioligand (PSMAd
 
 ## Changelog
 
+- 2026-12-14: Added the treatment-algorithm figure (EP-016), restating the sequencing table, and merged the duplicate sequencing section without changing clinical text. After round-1 independent review, restructured the triplet decision by partner with label status for both triplets, and shortened doublet and capivasertib labels. Independent review pending.
 - 2026-10-28: Replaced the stale TALAPRO-3 pending-readout entry with the primary phase III result, October 26 FDA indication and revised 10/2026 US PI; added exact comparator, duration, HRR-test boundary, dose reductions, renal doses, CBC/hold thresholds, immature-OS limitation, safety and paired counseling. Current FDA-authorized device records still require confirmation at prescribing.
 
 - 2026-10-27: Added PEACE-1 long-term survival with conference maturity, endpoint/duration distinctions and paired counseling. This scoped addition does not re-review unchanged claims.

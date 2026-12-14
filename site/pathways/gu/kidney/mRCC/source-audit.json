@@ -2,7 +2,7 @@
   "schema_version": 1,
   "setting_id": "gu/kidney/mRCC",
   "searched_at": "2026-10-21",
-  "review_scope": "2026-10-21 diagnostic/staging/workup, testing and practical-prescribing additions; prior audited trial readouts retained. Independent specialist/editor review pending.",
+  "review_scope": "2026-10-21 diagnostic/staging/workup, testing and practical-prescribing additions; prior audited trial readouts retained. Independent specialist/editor review pending. | 2026-12-14 algorithm pass (claude-author-gu-kidney-testis-algorithm-20261214): added the EP-016 treatment-algorithm figure at the top of Treatment selection and sequencing, restating the chapter's sequencing rows with their existing citations; merged the duplicate Therapy sequencing section, moved or retitled dated update headings with meeting labels added inline, and added unverified ledger entries for Sources 1–9 so that algo-1 source_ids are complete; revised after round-1 specialist and editor review; no clinical content changed; review dates unchanged; independent re-review pending.",
   "queries": [
     {
       "query": "FDA renal cell carcinoma approvals2026; current WELIREG prescribing information",
@@ -30,6 +30,87 @@
     }
   ],
   "sources": [
+    {
+      "id": "local-1",
+      "citation_number": 1,
+      "title": "Motzer et al. (2018). CheckMate 214. *New England Journal of Medicine*. PMID: 29562145",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/29562145/",
+      "access": "not retrieved in the 2026-12-14 algorithm pass; ledger entry created from the chapter Sources list",
+      "retrieved_at": null,
+      "location": "Not verified: citation copied unchanged from the approved chapter tables; source-location audit pending"
+    },
+    {
+      "id": "local-2",
+      "citation_number": 2,
+      "title": "Rini et al. (2019). KEYNOTE-426. *New England Journal of Medicine*. PMID: 30779529",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/30779529/",
+      "access": "not retrieved in the 2026-12-14 algorithm pass; ledger entry created from the chapter Sources list",
+      "retrieved_at": null,
+      "location": "Not verified: citation copied unchanged from the approved chapter tables; source-location audit pending"
+    },
+    {
+      "id": "local-3",
+      "citation_number": 3,
+      "title": "Choueiri et al. (2021). CheckMate 9ER. *New England Journal of Medicine*. PMID: 33657295",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/33657295/",
+      "access": "not retrieved in the 2026-12-14 algorithm pass; ledger entry created from the chapter Sources list",
+      "retrieved_at": null,
+      "location": "Not verified: citation copied unchanged from the approved chapter tables; source-location audit pending"
+    },
+    {
+      "id": "local-4",
+      "citation_number": 4,
+      "title": "Motzer et al. (2021). CLEAR. *New England Journal of Medicine*. PMID: 33616314",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/33616314/",
+      "access": "not retrieved in the 2026-12-14 algorithm pass; ledger entry created from the chapter Sources list",
+      "retrieved_at": null,
+      "location": "Not verified: citation copied unchanged from the approved chapter tables; source-location audit pending"
+    },
+    {
+      "id": "local-5",
+      "citation_number": 5,
+      "title": "FDA Welireg label, revised 2025",
+      "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/215383s012lbl.pdf",
+      "access": "not retrieved in the 2026-12-14 algorithm pass; ledger entry created from the chapter Sources list",
+      "retrieved_at": null,
+      "location": "Not verified: citation copied unchanged from the approved chapter tables; source-location audit pending"
+    },
+    {
+      "id": "local-6",
+      "citation_number": 6,
+      "title": "NCCN Kidney Cancer",
+      "url": "https://www.nccn.org/guidelines/guidelines-detail?category=1&id=1440",
+      "access": "not retrieved in the 2026-12-14 algorithm pass; ledger entry created from the chapter Sources list",
+      "retrieved_at": null,
+      "location": "Not verified: citation copied unchanged from the approved chapter tables; source-location audit pending"
+    },
+    {
+      "id": "local-7",
+      "citation_number": 7,
+      "title": "EAU Renal Cell Carcinoma guideline",
+      "url": "https://uroweb.org/guidelines/renal-cell-carcinoma/chapter/disease-management",
+      "access": "not retrieved in the 2026-12-14 algorithm pass; ledger entry created from the chapter Sources list",
+      "retrieved_at": null,
+      "location": "Not verified: citation copied unchanged from the approved chapter tables; source-location audit pending"
+    },
+    {
+      "id": "local-8",
+      "citation_number": 8,
+      "title": "ESMO RCC guideline",
+      "url": "https://doi.org/10.1016/j.annonc.2024.05.537",
+      "access": "not retrieved in the 2026-12-14 algorithm pass; ledger entry created from the chapter Sources list",
+      "retrieved_at": null,
+      "location": "Not verified: citation copied unchanged from the approved chapter tables; source-location audit pending"
+    },
+    {
+      "id": "local-9",
+      "citation_number": 9,
+      "title": "AUA localized renal mass guideline",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/34115531/",
+      "access": "not retrieved in the 2026-12-14 algorithm pass; ledger entry created from the chapter Sources list",
+      "retrieved_at": null,
+      "location": "Not verified: citation copied unchanged from the approved chapter tables; source-location audit pending"
+    },
     {
       "id": "local-10",
       "citation_number": 10,
@@ -1064,6 +1145,36 @@
       "limitations": [
         "ESMO abstract full text retrieved; concurrent journal abstract where available, full journal text not retrieved."
       ]
+    },
+    {
+      "id": "algo-1",
+      "file": "evidence.md",
+      "section": "Treatment selection and sequencing",
+      "text": "Advanced and metastatic RCC: Histology; Non-clear-cell or atypical clinical context; Trial or individualized systemic approach; Clear-cell; Line of therapy and prior exposure; First line, IMDC intermediate/poor, durable-response priority; Nivolumab + ipilimumab ×4 -> Nivolumab maintenance (CheckMate 214); First line, any IMDC risk, response needed, TKI-suitable; Pembrolizumab ≤2 y + axitinib (KEYNOTE-426); Nivolumab ≤2 y + cabozantinib (CheckMate 9ER); Pembrolizumab ≤2 y + lenvatinib (CLEAR); After PD-(L)1 (prior VEGFR not required), incl. early post-adjuvant PD-1; Belzutifan + lenvatinib; PFS gain, OS not significant; after adjuvant belzutifan unproven (LITESPARK-011); After PD-(L)1 and antiangiogenic therapy; Belzutifan (PFS/ORR gain, OS not significant), or other agent matched to prior exposure (LITESPARK-005); After VEGFR therapy only (historical setting); Nivolumab (CheckMate 025); Consider CN or MDT; does not replace systemic therapy; Not supported as default; Cabozantinib added to nivolumab + ipilimumab; No OS gain, more grade 3/4 TRAE (COSMIC-313); Nivolumab added to tivozanib after ICI; No PFS gain (TiNivo-2)",
+      "source_ids": [
+        "local-1",
+        "local-2",
+        "local-3",
+        "local-4",
+        "local-5",
+        "local-6",
+        "local-7",
+        "local-10",
+        "local-11",
+        "local-16",
+        "local-17",
+        "local-18",
+        "local-19",
+        "local-20",
+        "handbook-pembro-30",
+        "handbook-nivo-31",
+        "handbook-cabo-32",
+        "handbook-len-33",
+        "handbook-bel-34",
+        "handbook-axi-35"
+      ],
+      "location": "Algorithm restates sequencing table rows; see cited source locations",
+      "verification": "author-source-checked-review-pending"
     }
   ],
   "readouts": [

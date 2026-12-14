@@ -933,6 +933,21 @@
       "limitations": [
         "Conference abstract only. Combined definitive/salvage population. Subgroup-specific efficacy not reported in abstract. Full journal report not located. No abiraterone comparator."
       ]
+    },
+    {
+      "id": "algo-1",
+      "file": "evidence.md",
+      "section": "Treatment selection and sequencing",
+      "text": "Salvage radiotherapy after radical prostatectomy: Evaluate PSA kinetics, pathology, testosterone and imaging; Staging result; PET-detected distant disease; Metastatic systemic-therapy pathway; No distant disease; Early salvage RT by PSA ≤0.5 ng/mL; consider <0.2 if high risk; Risk features (AUA/ASTRO/SUO framing); PSA ≥0.7 ng/mL, GG 4–5, PSADT ≤6 mo, persistent PSA or SV invasion; Add ADT, at least 4–6 months; longer may be considered if high risk (GETUG-AFU 16; RTOG 9601); Which trial ADT course (not interchangeable); GETUG-AFU 16 course; Goserelin 10.8 mg ×2, 6 months total (GETUG-AFU 16); RTOG 9601 course, benefit depends on entry PSA; Bicalutamide 150 mg daily ×24 months (off label; RTOG 9601); Selected nodal risk, SPPORT population (N0/Nx, PSA 0.1–2.0 ng/mL); Prostate bed + pelvic nodes + 4–6 months ADT (SPPORT); Other patients; RT ± ADT by adverse features, PSA and morbidity; Progression after salvage RT; Distant disease; Metastatic systemic-therapy pathway Revised 2026-12-14 after round-1 independent review: made the below-0.2 ng/mL salvage wording permissive, added PSA units, spelled out seminal-vesicle invasion and reworded the trial-course decision.",
+      "source_ids": [
+        "legacy-4",
+        "legacy-5",
+        "durations-pmid-31629656",
+        "durations-pmid-28146658",
+        "durations-pmid-35569466"
+      ],
+      "location": "Algorithm restates sequencing table rows; see cited source locations",
+      "verification": "author-source-checked-review-pending"
     }
   ],
   "readouts": [
@@ -991,7 +1006,7 @@
     "2026-10-26 LIGHTHOUSE publisher full text unavailable. Quantitative extraction confined to primary abstract. AUA 2024 official cached full text reread after fresh access failed. No head-to-head tracer efficacy or survival inference.",
     "DASL-HiCaP source is ESMO 2026 LBA4, not a full peer-reviewed trial report. Automated UroToday retrieval returned HTTP 403 on 2026-10-27 and 2026-10-28. The article text was successfully accessed and read through Chrome on 2026-10-28. UroToday is secondary coverage. The primary ESMO abstract remains the verification source for clinical claims."
   ],
-  "review_scope": "2026-10-26 PSMA PET registration studies, low-PSA interpretation and diagnostic-label counseling. Generated figure displays removed, cited numerical outcomes retained. Unchanged legacy claims retain prior review status. Added 2026-10-27 DASL-HiCaP conference abstract only. Independent final-hash reviews pending.",
+  "review_scope": "2026-10-26 PSMA PET registration studies, low-PSA interpretation and diagnostic-label counseling. Generated figure displays removed, cited numerical outcomes retained. Unchanged legacy claims retain prior review status. Added 2026-10-27 DASL-HiCaP conference abstract only. Independent final-hash reviews pending. 2026-12-14 GU algorithm pass (EP-016): added the treatment-algorithm figure at the top of Treatment selection and sequencing, restating the chapter's sequencing rows with their existing citations, and merged the duplicate sequencing section; no clinical content changed; review dates unchanged; independent review pending. 2026-12-14 round-1 algorithm revision after independent specialist and editor review: made the below-0.2 ng/mL salvage wording permissive, added PSA units, spelled out seminal-vesicle invasion and reworded the trial-course decision.",
   "searched_at": "2026-10-27",
   "regimens": [
     {

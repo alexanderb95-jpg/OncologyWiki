@@ -1,7 +1,7 @@
 # RCC → Locally advanced, oligometastatic and recurrent local disease
 
 Last reviewed: 2026-10-27
-Review scope: 2026-10-27 PE-PE evidence addition and paired counseling only. Earlier scopes remain in the source ledger; unchanged clinical content is not recertified.
+Review scope: 2026-12-14: treatment-selection algorithm and merged sequencing section independently reviewed by a disease specialist and a journal editor. Earlier scope: 2026-10-27 PE-PE evidence addition and paired counseling only. Earlier scopes remain in the source ledger; unchanged clinical content is not recertified.
 Next review: 2027-01-25
 Owner: GU clinic
 Purpose: Coordinate surgery, systemic therapy and metastasis-directed treatment without overextending TKI-era trials
@@ -40,6 +40,29 @@ Status: focused source-verified review; evidence and access limits documented be
 
 ## Treatment selection and sequencing
 
+```algorithm
+title: Locally advanced, oligometastatic and recurrent RCC
+? Disease state at presentation
+  - Resectable locally advanced M0 ± venous thrombus
+    Multidisciplinary nephrectomy ± thrombus surgery -> Adjuvant discussion by risk and histology[^1]
+    Neoadjuvant systemic therapy only in a trial[^1]
+  - Unresectable locally advanced M0
+    Biopsy -> Systemic therapy -> Reassess resectability after response[^1]
+  - Synchronous metastases, primary in place, systemic therapy needed
+    Systemic therapy first (no routine upfront CN in poor risk) -> Deferred CN in selected responders {CARMENA}[^1][^2]
+  - Fit, completely resectable oligometastases
+    Metastasectomy, SBRT or selected observation with restaging[^1][^3]
+  - Isolated local recurrence after nephrectomy or ablation
+    Complete local treatment in an experienced team; add systemic therapy if distant disease[^1]
+  - Symptomatic unresectable primary or metastasis
+    Palliative RT or embolization + systemic/supportive care[^1]
+? After local treatment or during systemic therapy
+  - Complete metastasectomy to M1 NED
+    Adjuvant eligibility: surgical M1 NED only, not SBRT NED[^1][^5]
+  - Oligoprogression on otherwise effective therapy
+    Multidisciplinary local ablation and continuation discussion[^1]
+```
+
 | Setting | Preferred discussion | Boundary |
 |---|---|---|
 | Resectable locally advanced M0 ± venous thrombus | Experienced urologic multidisciplinary assessment for nephrectomy and thrombus management; postoperative risk/histology determines adjuvant discussion.[^1] | Neoadjuvant systemic treatment is not routine outside a clinical trial.[^1] |
@@ -49,7 +72,7 @@ Status: focused source-verified review; evidence and access limits documented be
 | Isolated local recurrence after nephrectomy/ablation | Evaluate complete local treatment in an experienced team; integrate systemic options if concomitant distant disease.[^1] | Surgical series are selected observational cohorts, not causal proof that surgery improves survival in every patient.[^1] |
 | Symptomatic unresectable primary or metastasis | Palliative radiation or renal embolization for appropriate symptoms, with systemic/supportive care.[^1] | Palliation does not substitute for disease-wide treatment when required.[^1] |
 
-## Therapy sequencing
+### Sequencing across lines
 
 | Branch | Sequence | Evidence limit |
 |---|---|---|
@@ -164,6 +187,7 @@ EAU 2026 RCC §§7.3–7.4 and7.6 provides the local/systemic decision framework
 
 ## Changelog
 
+- 2026-12-14: Added the treatment-algorithm figure (EP-016), restating the sequencing table, and revised it after round-1 review; merged the duplicate Therapy sequencing section under Sequencing across lines without changing clinical text. Independent review pending.
 - 2026-10-27: Added PE-PE (ESMO 2026) trial evidence, planned duration, comparator, toxicity and interpretation with paired counseling. Scoped update only.
 
 - 2026-10-26: Presentation update. Made takeaway/interpretation explicit in landmark evidence tables, retaining cited outcomes, applicability limits and clinical review dates.

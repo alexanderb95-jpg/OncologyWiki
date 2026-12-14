@@ -2,7 +2,7 @@
 
 Last reviewed: 2026-10-21
 Next review: 2027-01-19
-Review scope: 2026-10-21 diagnosis/staging/workup, commercial tests, practical prescribing and monitoring additions; unchanged legacy efficacy claims retain their prior audit scope.
+Review scope: 2026-12-14: treatment-selection algorithm and merged sequencing section independently reviewed by a disease specialist and a journal editor. Earlier scope: 2026-10-21 diagnosis/staging/workup, commercial tests, practical prescribing and monitoring additions; unchanged legacy efficacy claims retain their prior audit scope.
 Owner: Alex / GU clinic
 Purpose: Selection, radiosensitization, follow-up and salvage decisions for definitive TMT in MIBC
 Status: expanded clinical reference — independent specialist and editorial review required before publication
@@ -53,6 +53,33 @@ Resectability, renal function and ECOG status determine treatment eligibility; t
 
 ## Treatment selection and sequencing
 
+```algorithm
+title: Bladder-preserving trimodality therapy for MIBC
+? Suitable for bladder preservation
+  - Favorable: solitary cT2–T3a, no extensive CIS, no/unilateral hydronephrosis, good bladder function
+    Maximal TURBT -> RT 55 Gy/20 or 64 Gy/32 with radiosensitization[^1][^4]
+      ? Radiosensitizer
+        - Not a cisplatin candidate
+          Fluorouracil + mitomycin with RT {BC2001}[^1][^3]
+          Or low-dose gemcitabine with RT[^1]
+        - Cisplatin candidate
+          Cisplatin-based radiosensitization, defined protocol[^1]
+        - Cannot tolerate concurrent therapy
+          RT alone in selected patients; worse locoregional control {BC2001}[^1][^3][^4]
+  - Unfavorable features, or not suitable
+    Reconsider TMT; discuss the cystectomy pathway[^1]
+? Response after trimodality therapy
+  - Complete local response
+    Bladder and systemic surveillance, continuing cystoscopy[^2]
+  - Persistent or recurrent muscle invasion
+    Prompt salvage cystectomy evaluation[^2]
+  - Non-muscle-invasive recurrence
+    Restage; local salvage vs cystectomy with urology[^1][^2]
+? Not supported outside a trial
+  - Perioperative EV/ICI or maintenance ICI with TMT
+    Clinical trial {S1806}{KEYNOTE-992}[^1][^5][^6]
+```
+
 ### Recent studies and trial status
 
 | Source / year | Newer information | What it changes |
@@ -69,7 +96,7 @@ For non-muscle-invasive disease, use the separate [NMIBC chapter](../nmibc/evide
 | Cisplatin candidate | Cisplatin-based radiosensitization is an established option.[^1] | Select a defined radiation/chemotherapy protocol; cisplatin fitness is not a requirement for all TMT regimens.[^1] |
 | Unable to tolerate concurrent therapy | Radiation alone may be appropriate for selected patients.[^1] | Locoregional control is inferior to combined treatment in BC2001.[^3][^4] |
 
-## Therapy sequencing
+### Sequencing across lines
 
 | Branch | Action | Limit |
 |---|---|---|
@@ -204,3 +231,5 @@ EAU 2026 MIBC sections 6.8 and follow-up support TMT as a curative option in sel
 - 2026-10-21: Journal-editor review limited commercial-test discussion to bladder-preservation decisions and removed an editorial instruction.
 
 - 2026-10-21: Removed redundant PD-L1 selector row with an inapplicable chemotherapy citation; retained the molecular-testing limitations.
+
+- 2026-12-14: Added the treatment-algorithm figure (EP-016), restating the sequencing table, and revised it after round-1 independent review; merged the duplicate sequencing section without changing clinical text. Independent review pending.

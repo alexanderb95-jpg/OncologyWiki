@@ -1,0 +1,212 @@
+[
+  {
+    "role": "disease-specialist",
+    "chapter": "gu/kidney/adjuvant-ccrcc",
+    "content_hash": "b5a87a378fb34a1f71d345649ce5c84ddf3cb4a50eacad8c7eb56feea09be50a",
+    "status": "approved",
+    "scope": "Round 2 kidney disease-specialist re-review under docs/gu-reviews/REVIEW_BRIEF.md, after the author fixes in docs/gu-reviews/fixes-kidney-supportive-r1.md. content_hash recomputed with validate_reviews.content_hash; it matches algo-r2-hashes-kidney-testis-supportive.json. The revised algorithm was re-read node by node against the chapter's sequencing table and text. A line-multiset diff against origin/main confirms that the only body-text changes outside the algorithm are the inline meeting/year labels reviewed in round 1, plus the 2026-12-14 changelog line, which was checked against the actual edits. check_chapter_draft.py output contains only failures that were already present at origin/main. Rest of chapter not re-reviewed (approved at prior hash). The only algorithm change is the relabelled branch 'US adult, LITESPARK-022 label risk, accepts more toxicity'. The changelog now names the inline ESMO 2026 label. Label basis unchanged: WELIREG DailyMed setid 13e15ee0-d679-4fa9-9430-e2e2170474da, §1.2 and §2.",
+    "checks": [
+      "EP-016",
+      "EP-001",
+      "EP-004",
+      "EP-005",
+      "EP-006",
+      "EP-014",
+      "fidelity-to-sequencing-table",
+      "qualifier-retention",
+      "label-status",
+      "trial-label-match",
+      "citation-adjacency",
+      "decision-changing-omissions",
+      "moved-text-unchanged"
+    ],
+    "preferences_revision": "2026-12-14.1",
+    "preferences_sha256": "ad427e7142994479a7b71690aeb295df1e053671c417507821075b7a1708ca63",
+    "findings": [
+      {
+        "id": "KID-SP-adj-1",
+        "severity": "minor",
+        "location": "Algorithm, combination branch",
+        "issue": "Round 1: the branch did not name the LITESPARK-022 label eligibility, which differs from KEYNOTE-564. Now reads 'US adult, LITESPARK-022 label risk, accepts more toxicity'.",
+        "fix": "Applied as proposed.",
+        "status": "resolved"
+      }
+    ]
+  },
+  {
+    "role": "disease-specialist",
+    "chapter": "gu/kidney/mRCC",
+    "content_hash": "8cc3062cebaa5565e4b4067334bd5c51171a20fe75da28b757cca7ba7d03f1a5",
+    "status": "approved",
+    "scope": "Round 2 kidney disease-specialist re-review under docs/gu-reviews/REVIEW_BRIEF.md, after the author fixes in docs/gu-reviews/fixes-kidney-supportive-r1.md. content_hash recomputed with validate_reviews.content_hash; it matches algo-r2-hashes-kidney-testis-supportive.json. The revised algorithm was re-read node by node against the chapter's sequencing table and text. A line-multiset diff against origin/main confirms that the only body-text changes outside the algorithm are the inline meeting/year labels reviewed in round 1, plus the 2026-12-14 changelog line, which was checked against the actual edits. check_chapter_draft.py output contains only failures that were already present at origin/main. Rest of chapter not re-reviewed (approved at prior hash). New citations checked against Sources: CheckMate 025 [^18]; COSMIC-313 [^7][^16]; TiNivo-2 [^7][^19]; LITESPARK-005 [^5][^17][^34]. Each supports its node. Moved paragraph 'After PD-1 therapy' now sits after the Sequencing across lines table, at the end of Treatment selection; its text is unchanged apart from 'As of September 2026, '. New ledger entries local-1 to local-9 match the chapter Sources list (titles and URLs). They are honestly marked not retrieved/not verified, with location audit pending. Spot-check via PubMed metadata 2026-12-14: PMID 29562145 = Motzer NEJM 2018 nivolumab+ipilimumab vs sunitinib (CheckMate 214); 30779529 = Rini NEJM 2019 pembrolizumab+axitinib (KEYNOTE-426); 33657295 = Choueiri NEJM 2021 nivolumab+cabozantinib (CheckMate 9ER); 33616314 = Motzer NEJM 2021 lenvatinib+pembrolizumab (CLEAR); 34115531 = AUA renal mass guideline Part II, J Urol 2021. All five correct. algo-1 source_ids now cover every cited source, and the 'Sources missing from source-audit.json [1-9]' check failure is gone. Remaining pre-existing gap, outside this pass: eight older claims (handbook-20261021-59 to -62, -68 to -71) still have empty source_ids.",
+    "checks": [
+      "EP-016",
+      "EP-001",
+      "EP-004",
+      "EP-005",
+      "EP-006",
+      "EP-014",
+      "fidelity-to-sequencing-table",
+      "qualifier-retention",
+      "label-status",
+      "trial-label-match",
+      "citation-adjacency",
+      "decision-changing-omissions",
+      "moved-text-unchanged"
+    ],
+    "preferences_revision": "2026-12-14.1",
+    "preferences_sha256": "ad427e7142994479a7b71690aeb295df1e053671c417507821075b7a1708ca63",
+    "findings": [
+      {
+        "id": "KID-SP-mrcc-1",
+        "severity": "minor",
+        "location": "Algorithm citations; source-audit algo-1",
+        "issue": "Round 1: sources 1-7 were not ledgered, and several trial nodes rested only on the NCCN link [^6]. Now: audited primary sources were added to the CheckMate 025, COSMIC-313, TiNivo-2 and LITESPARK-005 nodes, [^6] remains only on the non-clear-cell node (no audited alternative in this chapter), and ledger entries 1-9 were added, explicitly unverified. The PMIDs spot-checked are correct. Residual: entries 1-9 carry no verified supporting location. This is a pre-existing ledger gap, recorded transparently, and not blocking.",
+        "fix": "Applied. Route a source-location audit of entries 1-9 to the next clinical review of the chapter.",
+        "status": "resolved"
+      },
+      {
+        "id": "KID-SP-mrcc-2",
+        "severity": "minor",
+        "location": "Algorithm, post-ICI and antiangiogenic branch",
+        "issue": "Round 1: 'or other sequence matched to prior exposure' was dropped. Now restored as 'or other agent matched to prior exposure'.",
+        "fix": "Applied.",
+        "status": "resolved"
+      },
+      {
+        "id": "KID-SP-mrcc-3",
+        "severity": "minor",
+        "location": "Algorithm, first-line IO/TKI branch",
+        "issue": "Round 1: the TKI-partner qualifier was dropped. Now reads 'TKI-suitable'.",
+        "fix": "Applied.",
+        "status": "resolved"
+      },
+      {
+        "id": "KID-SP-mrcc-4",
+        "severity": "minor",
+        "location": "Algorithm, belzutifan + lenvatinib node",
+        "issue": "Round 1: the OS and prior-adjuvant-belzutifan caveats were missing. Both are now present and match the chapter text. The label is long; its length is for the editor to judge.",
+        "fix": "Applied.",
+        "status": "resolved"
+      }
+    ]
+  },
+  {
+    "role": "disease-specialist",
+    "chapter": "gu/kidney/non-clear-cell",
+    "content_hash": "3b6f4fa4578465cf679606abfe60e486ea1853d990e6c329f01dcfc1ef4c6018",
+    "status": "approved",
+    "scope": "Round 2 kidney disease-specialist re-review under docs/gu-reviews/REVIEW_BRIEF.md, after the author fixes in docs/gu-reviews/fixes-kidney-supportive-r1.md. content_hash recomputed with validate_reviews.content_hash; it matches algo-r2-hashes-kidney-testis-supportive.json. The revised algorithm was re-read node by node against the chapter's sequencing table and text. A line-multiset diff against origin/main confirms that the only body-text changes outside the algorithm are the inline meeting/year labels reviewed in round 1, plus the 2026-12-14 changelog line, which was checked against the actual edits. check_chapter_draft.py output contains only failures that were already present at origin/main. Rest of chapter not re-reviewed (approved at prior hash). Algorithm changes reviewed: 'Broad nccRCC (KEYNOTE-B61 population)' with 'response varies by subtype'; chromophobe options consolidated in the Chromophobe branch, which still includes lenvatinib/pembrolizumab, so no chromophobe option is lost; post-progression branches relabelled 'ICI candidate' and 'ICI + TKI or dual ICI'. All remain faithful to the table, with the same citations. The changelog now names the inline labels.",
+    "checks": [
+      "EP-016",
+      "EP-001",
+      "EP-004",
+      "EP-005",
+      "EP-006",
+      "EP-014",
+      "fidelity-to-sequencing-table",
+      "qualifier-retention",
+      "label-status",
+      "trial-label-match",
+      "citation-adjacency",
+      "decision-changing-omissions",
+      "moved-text-unchanged"
+    ],
+    "preferences_revision": "2026-12-14.1",
+    "preferences_sha256": "ad427e7142994479a7b71690aeb295df1e053671c417507821075b7a1708ca63",
+    "findings": [
+      {
+        "id": "KID-SP-ncc-1",
+        "severity": "minor",
+        "location": "SUNNIFORECAST subtype analyses bullets (pre-existing text)",
+        "issue": "Missing word/number spacing in approved text predating this pass. The author left it unchanged, as round 1 requested; it is outside this pass.",
+        "fix": "Presentation-only spacing fix in a later pass. Non-blocking.",
+        "status": "open"
+      }
+    ]
+  },
+  {
+    "role": "disease-specialist",
+    "chapter": "gu/kidney/oligometastatic-locally-advanced",
+    "content_hash": "911109d67fb25cb60363d3e611838cb5e68a122547ad028c2f8d8699a882f1d0",
+    "status": "approved",
+    "scope": "Round 2 kidney disease-specialist re-review under docs/gu-reviews/REVIEW_BRIEF.md, after the author fixes in docs/gu-reviews/fixes-kidney-supportive-r1.md. content_hash recomputed with validate_reviews.content_hash; it matches algo-r2-hashes-kidney-testis-supportive.json. The revised algorithm was re-read node by node against the chapter's sequencing table and text. A line-multiset diff against origin/main confirms that the only body-text changes outside the algorithm are the inline meeting/year labels reviewed in round 1, plus the 2026-12-14 changelog line, which was checked against the actual edits. check_chapter_draft.py output contains only failures that were already present at origin/main. Rest of chapter not re-reviewed (approved at prior hash). Algorithm changes reviewed: the local-recurrence node now ends 'add systemic therapy if distant disease'; the M1 NED node now reads 'Adjuvant eligibility: surgical M1 NED only, not SBRT NED'. Both match the table and the Biomarkers text, with the same citations.",
+    "checks": [
+      "EP-016",
+      "EP-001",
+      "EP-004",
+      "EP-005",
+      "EP-006",
+      "EP-014",
+      "fidelity-to-sequencing-table",
+      "qualifier-retention",
+      "label-status",
+      "trial-label-match",
+      "citation-adjacency",
+      "decision-changing-omissions",
+      "moved-text-unchanged"
+    ],
+    "preferences_revision": "2026-12-14.1",
+    "preferences_sha256": "ad427e7142994479a7b71690aeb295df1e053671c417507821075b7a1708ca63",
+    "findings": [
+      {
+        "id": "KID-SP-oligo-1",
+        "severity": "minor",
+        "location": "Algorithm, isolated local recurrence node",
+        "issue": "Round 1: the systemic-therapy qualifier was dropped. Now restored.",
+        "fix": "Applied.",
+        "status": "resolved"
+      },
+      {
+        "id": "KID-SP-oligo-2",
+        "severity": "minor",
+        "location": "Gap note",
+        "issue": "Active surveillance is not in the sequencing table. As intended, the author made no algorithm change and noted it for research tasks.",
+        "fix": "No algorithm change. Author's handling is acceptable.",
+        "status": "resolved"
+      }
+    ]
+  },
+  {
+    "role": "disease-specialist",
+    "chapter": "gu/kidney/post-adjuvant-io-relapse",
+    "content_hash": "5598f523b16ca84a771e591e6647b23c147f6112707cdfe1eb61fcedc5b6e1b2",
+    "status": "approved",
+    "scope": "Round 2 kidney disease-specialist re-review under docs/gu-reviews/REVIEW_BRIEF.md, after the author fixes in docs/gu-reviews/fixes-kidney-supportive-r1.md. content_hash recomputed with validate_reviews.content_hash; it matches algo-r2-hashes-kidney-testis-supportive.json. The revised algorithm was re-read node by node against the chapter's sequencing table and text. A line-multiset diff against origin/main confirms that the only body-text changes outside the algorithm are the inline meeting/year labels reviewed in round 1, plus the 2026-12-14 changelog line, which was checked against the actual edits. check_chapter_draft.py output contains only failures that were already present at origin/main. Rest of chapter not re-reviewed (approved at prior hash). Reordered branches reviewed: 'After adjuvant pembrolizumab + belzutifan' is now first; 'Adjuvant pembrolizumab alone: on it or ≤6 months after'; '>6 months after completing pembrolizumab alone'; then the PD-1-stopped-for-toxicity branch. The regimen branches no longer overlap, and only patients who received pembrolizumab alone reach belzutifan + lenvatinib. This matches the Sequencing across lines row 'Adjuvant PD1 alone, early recurrence' and the chapter's statement that recycling belzutifan is unproven. The toxicity branch is a modifier that can coexist with either regimen branch, which is clinically appropriate. 'No PFS benefit' accepted for both trials: TiNivo-2's primary endpoint was PFS, and CONTACT-03's co-primary PFS and OS were both negative. WELIREG §1.2 (setid 13e15ee0-d679-4fa9-9430-e2e2170474da) supports the combination after PD-(L)1.",
+    "checks": [
+      "EP-016",
+      "EP-001",
+      "EP-004",
+      "EP-005",
+      "EP-006",
+      "EP-014",
+      "fidelity-to-sequencing-table",
+      "qualifier-retention",
+      "label-status",
+      "trial-label-match",
+      "citation-adjacency",
+      "decision-changing-omissions",
+      "moved-text-unchanged"
+    ],
+    "preferences_revision": "2026-12-14.1",
+    "preferences_sha256": "ad427e7142994479a7b71690aeb295df1e053671c417507821075b7a1708ca63",
+    "findings": [
+      {
+        "id": "KID-SP-pair-1",
+        "severity": "major",
+        "location": "Algorithm, 'Prior adjuvant regimen and timing' branches",
+        "issue": "Round 1: the 'PD1 alone' qualifier was dropped, so patients relapsing after adjuvant pembrolizumab + belzutifan could be routed back to belzutifan. Now fixed: the belzutifan-exposed branch comes first and the pembrolizumab branches say 'alone'.",
+        "fix": "Applied as proposed.",
+        "status": "resolved"
+      },
+      {
+        "id": "KID-SP-pair-2",
+        "severity": "minor",
+        "location": "Algorithm, belzutifan + lenvatinib node",
+        "issue": "Round 1: the adjuvant-relapse subgroup caveat and EAU [^1] were missing. Both are now added.",
+        "fix": "Applied.",
+        "status": "resolved"
+      }
+    ]
+  }
+]

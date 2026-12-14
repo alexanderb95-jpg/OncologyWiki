@@ -2,7 +2,7 @@
   "schema_version": 1,
   "setting_id": "gu/bladder/mUC",
   "searched_at": "2026-10-21",
-  "review_scope": "EV+pembrolizumab de-escalation (label-directed modification, component withdrawal versus both-agent breaks, selected retrospective outcomes, prospective trial designs and source discrepancy), plus the prior JAVELIN duration/readout and current EV/FGFR3 label corrections. Other legacy mUC claims remain pending audit.; 2026-10-21 scoped update: disease-state definition and all landmark planned treatment/response durations; other claims retain prior review scope; 2026-10-21 handbook clinical-front-matter and operational prescribing expansion; independent review pending",
+  "review_scope": "EV+pembrolizumab de-escalation (label-directed modification, component withdrawal versus both-agent breaks, selected retrospective outcomes, prospective trial designs and source discrepancy), plus the prior JAVELIN duration/readout and current EV/FGFR3 label corrections. Other legacy mUC claims remain pending audit.; 2026-10-21 scoped update: disease-state definition and all landmark planned treatment/response durations; other claims retain prior review scope; 2026-10-21 handbook clinical-front-matter and operational prescribing expansion; independent review pending | 2026-12-14 algorithm pass (claude-author-gu-urothelial-algorithm-20261214): added the EP-016 treatment-algorithm figure at the top of Treatment selection and sequencing, restating the chapter's sequencing rows with their existing citations and merged Therapy sequencing into it as \"Sequencing across lines\" unchanged; no clinical content changed; review dates unchanged; independent review pending. | 2026-12-14 round-1 revision (claude-author-gu-urothelial-algorithm-20261214): algorithm revised to address round-1 specialist and editor findings, restating existing chapter content; algo-src ledger stubs completed where a duplicate full entry exists.",
   "queries": [
     {
       "query": "PMID 32945632,37071838",
@@ -426,6 +426,61 @@
       "retrieved_at": "2026-10-27",
       "location": "PDF page 1, Methods, Results and Conclusions",
       "local_cache": "non-portable retrieval path omitted"
+    },
+    {
+      "title": "Powles et al. (2024). EV-302. *New England Journal of Medicine*. PMID: 38446675",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38446675/",
+      "location": "EV-302 NEJM 2024, Results (location per round-1 specialist review URO-SP-muc-4; not re-read by author)",
+      "access": "not recorded",
+      "pmid": "38446675",
+      "doi": null,
+      "retrieved_at": null,
+      "id": "algo-src-1",
+      "citation_number": 1
+    },
+    {
+      "title": "van der Heijden et al. (2023). CheckMate 901. *New England Journal of Medicine*. PMID: 37870949",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37870949/",
+      "location": "Methods, Trial Design and Treatments; Results, Table 2 and Fig S5: total nivolumab course and DOR/CR duration (location reused from ledger entry duration-20261021-31, same publication)",
+      "access": "PMC efetch full-text",
+      "pmid": "37870949",
+      "doi": "10.1056/NEJMoa2309863",
+      "retrieved_at": "2026-10-21",
+      "id": "algo-src-2",
+      "citation_number": 2
+    },
+    {
+      "title": "Powles et al. (2023). EV-301 long-term outcomes. *Annals of Oncology*. PMID: 37678672",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37678672/",
+      "location": "EV-301 long-term outcomes, Annals of Oncology 2023, abstract (location per round-1 specialist review URO-SP-muc-4; not re-read by author)",
+      "access": "not recorded",
+      "pmid": "37678672",
+      "doi": null,
+      "retrieved_at": null,
+      "id": "algo-src-4",
+      "citation_number": 4
+    },
+    {
+      "title": "Loriot et al. (2023). THOR cohort 1. *New England Journal of Medicine*. PMID: 37870920",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37870920/",
+      "location": "Abstract: Methods and Results (location reused from post-ev-pembrolizumab ledger entry local-3, same publication)",
+      "access": "abstract-only",
+      "pmid": "37870920",
+      "doi": null,
+      "retrieved_at": "2026-10-19",
+      "id": "algo-src-5",
+      "citation_number": 5
+    },
+    {
+      "title": "EAU Muscle-invasive and metastatic bladder cancer guideline",
+      "url": "https://uroweb.org/guidelines/muscle-invasive-and-metastatic-bladder-cancer",
+      "location": "EAU 2026 MIBC guideline web chapter, metastatic disease (section 9 per round-1 specialist review URO-SP-muc-4; not re-read by author)",
+      "access": "not recorded",
+      "pmid": null,
+      "doi": null,
+      "retrieved_at": null,
+      "id": "algo-src-11",
+      "citation_number": 11
     }
   ],
   "claims": [
@@ -1267,6 +1322,32 @@
         "Conference abstract supports only reported analysis. No new prescribing approval inferred. Unchanged legacy claims not recertified.",
         "Treatment cap, DOR, PFS and OS not reported. Withdrawn monotherapy indication remains unchanged in existing chapter."
       ]
+    },
+    {
+      "id": "algo-1",
+      "file": "evidence.md",
+      "section": "Treatment selection and sequencing",
+      "text": "Locally advanced or metastatic urothelial carcinoma: First line, untreated la/mUC; EV + pembrolizumab eligible; EV + pembrolizumab (pembrolizumab ≤2 years); check neuropathy, glucose (EV-302); Cisplatin-eligible, EV + pembrolizumab not used; Nivolumab + GC up to 6 cycles → Nivolumab maintenance, 2 years total (CheckMate 901); EV + pembrolizumab not used, platinum-eligible; Gemcitabine + cisplatin or carboplatin, 4–6 cycles → No progression: avelumab maintenance (JAVELIN Bladder 100); Not eligible for any platinum, EV + pembrolizumab unsuitable; Pembrolizumab up to 24 months (on label); Subsequent therapy, matched to prior therapy and biomarkers; After platinum + PD-(L)1, no prior EV; EV monotherapy (EV-301); After platinum, no prior PD-1; Pembrolizumab, maximum 24 months (KEYNOTE-045); Susceptible FGFR3 alteration, after ≥1 systemic line; Erdafitinib; after PD-(L)1 when eligible (THOR); HER2 IHC 3+, prior therapy, no satisfactory alternative; T-DXd (accelerated tumor-agnostic label) or HER2 ADC trial; Progression after EV + pembrolizumab; Reassess FGFR3, HER2, trials; no established sequence",
+      "source_ids": [
+        "algo-src-1",
+        "algo-src-2",
+        "javelin-2023",
+        "algo-src-4",
+        "algo-src-5",
+        "label-7",
+        "label-8",
+        "algo-src-11",
+        "duration-20261021-28",
+        "duration-20261021-31",
+        "duration-20261021-35",
+        "handbook-20261021-pembro",
+        "handbook-20261021-dxd",
+        "handbook-20261021-gc",
+        "handbook-20261021-gemcarbo",
+        "handbook-20261021-mibc"
+      ],
+      "location": "Algorithm restates sequencing table rows; see cited source locations",
+      "verification": "author-source-checked-review-pending"
     }
   ],
   "readouts": [

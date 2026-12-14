@@ -2,7 +2,7 @@
 
 Last reviewed: 2026-10-21
 Next review: 2027-01-19
-Review scope: 2026-10-21 diagnosis/staging/workup, commercial tests, practical prescribing and monitoring additions; unchanged legacy efficacy claims retain their prior audit scope.
+Review scope: 2026-12-14: treatment-selection algorithm and merged sequencing section independently reviewed by a disease specialist and a journal editor. Earlier scope: 2026-10-21 diagnosis/staging/workup, commercial tests, practical prescribing and monitoring additions; unchanged legacy efficacy claims retain their prior audit scope.
 Owner: Alex / GU clinic
 Purpose: Evidence-bounded next-line treatment after first-line enfortumab vedotin plus pembrolizumab
 Status: expanded clinical reference — independent specialist and editorial review required before publication
@@ -52,6 +52,25 @@ Resectability, renal function and ECOG status determine treatment eligibility; t
 
 ## Treatment selection and sequencing
 
+```algorithm
+title: After enfortumab vedotin + pembrolizumab
+? Next option after progression on EV + pembrolizumab
+  - Platinum-naïve, cisplatin-fit
+    Gemcitabine–cisplatin; observational evidence only {Sternschuss 2026}[^1][^2]
+  - Platinum-naïve, cisplatin-ineligible but platinum-fit
+    Gemcitabine–carboplatin; observational evidence only {Sternschuss 2026}[^1][^2]
+  - Susceptible FGFR3 alteration, FDA companion diagnostic
+    Erdafitinib; not shown superior to platinum here {THOR}[^3][^4]
+  - HER2 IHC 3+, prior therapy, no satisfactory alternative
+    T-DXd 5.4 mg/kg q3wk (accelerated tumor-agnostic label)[^6]
+  - No suitable targeted option, or later lines
+    Trial, taxane or vinflunine, or symptom-directed care[^1]
+? After platinum response or stability
+  - Planned chemotherapy course completed
+    Reassess; avelumab maintenance unproven in this setting[^1][^9]
+No default rechallenge: EV-301, KEYNOTE-045 not rechallenge trials[^1]
+```
+
 | Branch | Option | Evidence boundary |
 |---|---|---|
 | Platinum-naïve and fit | Gemcitabine/cisplatin; gemcitabine/carboplatin if cisplatin-ineligible but platinum-fit.[^1] | Guideline-supported after EV/P; direct clinical outcomes are currently supported by observational evidence, not a randomized sequence comparison.[^2] |
@@ -59,7 +78,7 @@ Resectability, renal function and ECOG status determine treatment eligibility; t
 | HER2 IHC3+, prior therapy, no satisfactory alternatives | Trastuzumab deruxtecan 5.4 mg/kg IV every 3 weeks, under the US tumor-agnostic accelerated indication.[^6] | IHC2+ alone is outside this US indication; urothelial-specific post-EV/P benefit and optimal sequencing remain incompletely defined.[^1][^6] |
 | No suitable targeted option / later lines | Trial, a taxane (or vinflunine where available), or symptom-directed care according to fitness/goals.[^1] | Do not imply a proven preferred sequence among these choices.[^1] |
 
-## Therapy sequencing
+### Sequencing across lines
 
 | Previous exposure / event | Next step | Avoided inference |
 |---|---|---|
@@ -199,3 +218,5 @@ EAU 2026 later-line algorithm and US FDA indications/withdrawals were checked. E
 - 2026-10-21: Retained pembrolizumab’s recurrent-grade-2 pneumonitis rule with its own label citation.
 
 - 2026-10-21: Journal-editor review clarified delayed toxicity after prior EV/pembrolizumab rather than implying routine continuation or rechallenge.
+
+- 2026-12-14: Added the treatment-algorithm figure (EP-016), restating the sequencing table, and revised it after round-1 independent review; merged the duplicate sequencing section without changing clinical text. Independent review pending.

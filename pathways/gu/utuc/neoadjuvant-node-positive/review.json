@@ -1,51 +1,157 @@
 {
-  "author_ids": [
-    "/root",
-    "/root/esmo_bladder_expansion",
-    "/root/esmo_kidney_expansion",
-    "/root/esmo_prostate_expansion",
-    "/root/takeaways_nonprostate",
-    "/root/urothelial_author"
-  ],
-  "reviews": [
+ "author_ids": [
+  "/root",
+  "/root/esmo_bladder_expansion",
+  "/root/esmo_kidney_expansion",
+  "/root/esmo_prostate_expansion",
+  "/root/takeaways_nonprostate",
+  "/root/urothelial_author",
+  "abbc1488a6affef2a",
+  "a5c722c05e62815e7",
+  "a7180b7187f65de7d",
+  "claude-coordinator-gu-algo-20261214"
+ ],
+ "reviews": [
+  {
+   "role": "disease-specialist",
+   "reviewer_id": "a2907f4bf490ebd41",
+   "status": "approved",
+   "content_hash": "8430b9f1348ea5c94537f9d1a2381fc7e06e26ceaf6f69f79d287a76fcff391c",
+   "reviewed_at": "2026-12-14T18:50:14-05:00",
+   "reviewed_at_basis": "modification time of docs/gu-reviews/rounds/urothelial-specialist-r3.json",
+   "rounds": [
+    "docs/gu-reviews/rounds/urothelial-specialist-r1.json",
+    "docs/gu-reviews/rounds/urothelial-specialist-r2.json",
+    "docs/gu-reviews/rounds/urothelial-specialist-r3.json"
+   ],
+   "scope": "Round 3 final confirmation (urothelial disease specialist). Recomputed content hash with validate_reviews.content_hash; it matches algo-r3-hashes.json. Read the 'Round 2' section of fixes-urothelial-r1.md. Verified the variant [^14] citation and pages against the EAU 2026 MIBC PDF (pdftotext, page footers), read 2026-12-14. Verified the urethra [^10] citation and its ledger claim. Checked the coordinator's rewritten header 'Review scope:' line against git diff origin/main. Round-2 statuses carried forward unchanged except where noted. Rest of chapter not re-reviewed.",
+   "checks": [
+    "EP-016",
+    "EP-001",
+    "EP-004",
+    "EP-005",
+    "EP-006",
+    "fidelity-to-sequencing-table",
+    "qualifiers-retained",
+    "label-status",
+    "trial-label-match",
+    "citation-support",
+    "decision-changing-omissions",
+    "moved-text-unchanged",
+    "changelog-accuracy"
+   ],
+   "preferences_revision": "2026-12-14.1",
+   "preferences_sha256": "ad427e7142994479a7b71690aeb295df1e053671c417507821075b7a1708ca63",
+   "findings": [
     {
-      "role": "disease-specialist",
-      "reviewer_id": "/root/run176_specialist_review",
-      "status": "approved",
-      "content_hash": "83bc8fae2b4cbf042029552a7ca9e34d3530ff49060507500ce684cc61152a4c",
-      "reviewed_at": "2026-10-28T16:05:05Z",
-      "scope": "Conference stable identifiers and source-ledger provenance; final evidence and paired phrase read for consistency.",
-      "checks": [
-        "EP-001 through EP-014 applied",
-        "Named comparators and setting boundaries",
-        "Planned duration/caps/stopping and DOR/nonreporting",
-        "Paired counseling and numbered citation traceability",
-        "Claim-ledger source locations and portable provenance",
-        "Regulatory, congress, and publication boundaries"
-      ],
-      "findings": [],
-      "preferences_revision": "2026-10-27.2",
-      "preferences_sha256": "bf6b06fe4f00cfc502135a6266062a4b23cdf0f2229506beb9c3231a85125970"
+     "id": "URO-SP-utneo-1",
+     "severity": "minor",
+     "location": "Algorithm, 'Cisplatin-fit, high-risk localized'",
+     "issue": "Trial renal thresholds that decide regimen choice are in the chapter but not in the nodes: Coleman eGFR >=55 [^11]; EA8141 CrCl >50 [^3]. The branch also omits cN0.",
+     "fix": "Add '(trial eGFR >=55)' to the GC node and '(CrCl >50)' to the aMVAC node; label the branch 'Cisplatin-fit, high-risk, cN0'.",
+     "status": "resolved",
+     "round2": "cN0 and the trial renal thresholds (eGFR >=55 [^11]; CrCl >50 [^3]) added."
     },
     {
-      "role": "journal-editor",
-      "reviewer_id": "/root/run176_editor_review",
-      "status": "approved",
-      "content_hash": "83bc8fae2b4cbf042029552a7ca9e34d3530ff49060507500ce684cc61152a4c",
-      "reviewed_at": "2026-10-28T16:05:37Z",
-      "scope": "Independent editorial review of Conference stable identifiers and source-ledger provenance; final evidence and paired phrase read for consistency.",
-      "checks": [
-        "EP-001 through EP-014 applied",
-        "Specialist concision with decision-changing qualifications retained",
-        "Restrained emphasis",
-        "Comparator, design, duration and DOR boundaries retained",
-        "Counseling-ledger consistency",
-        "Numbered citations and portable provenance",
-        "Regulatory/congress/publication distinctions"
-      ],
-      "findings": [],
-      "preferences_revision": "2026-10-27.2",
-      "preferences_sha256": "bf6b06fe4f00cfc502135a6266062a4b23cdf0f2229506beb9c3231a85125970"
+     "id": "URO-SP-hdr-1",
+     "severity": "minor",
+     "location": "Header 'Review scope:' line",
+     "issue": "Header 'Review scope:' line checked against the diff. It is accurate in content: it names the actual 2026-12-14 scope, keeps the earlier scope after 'Earlier scope:', and drops the stale 'review pending' clause where one existed. Two cautions. (a) The phrase 'independently reviewed by a disease specialist and a journal editor' is true only once both final-hash approvals are recorded; the coordinator should not publish if the editor's round-3 approval is missing. (b) For the merged section, the review checked that the moved text is unchanged; it did not re-certify that text clinically. This is a minor wording point (URO-SP-hdr-1).",
+     "fix": "Optional: write 'merged sequencing section (text unchanged)'. Confirm the editor's final-hash approval is recorded before publication.",
+     "status": "open"
     }
-  ]
+   ]
+  },
+  {
+   "role": "journal-editor",
+   "reviewer_id": "a6a3e105c1f5eda63",
+   "status": "approved",
+   "content_hash": "8430b9f1348ea5c94537f9d1a2381fc7e06e26ceaf6f69f79d287a76fcff391c",
+   "reviewed_at": "2026-12-14T18:49:34-05:00",
+   "reviewed_at_basis": "modification time of docs/gu-reviews/rounds/uro-kidney-supportive-editor-r3.json",
+   "rounds": [
+    "docs/gu-reviews/rounds/uro-kidney-supportive-editor-r1.json",
+    "docs/gu-reviews/rounds/uro-kidney-supportive-editor-r2.json",
+    "docs/gu-reviews/rounds/uro-kidney-supportive-editor-r3.json"
+   ],
+   "scope": "Round 3 final confirmation. Diffed every file in the chapter directory against a byte copy taken at my round-2 approval. Read 'Round 2' in fixes-urothelial-r1.md. Rebuilt in a scratch copy: build_wiki.py passed; check_chapter_draft.py shows only pre-existing messages. Content hash recomputed; matches algo-r3-hashes.json. Header 'Review scope:' line read: begins with the 2026-12-14 independent-review statement, keeps the old scope after 'Earlier scope:', and no longer says review is pending. Only change since round 2 is the header line; nothing else in the chapter directory changed.",
+   "checks": [
+    "EP-016",
+    "EP-001",
+    "EP-002",
+    "EP-005",
+    "EP-006",
+    "concision (labels about 8 words)",
+    "terminology consistency with chapter",
+    "trial-label and citation adjacency",
+    "merged Sequencing across lines coherence",
+    "changelog accuracy",
+    "rendered HTML figure (scratch build)",
+    "header review-scope line accuracy",
+    "no other changes since round 2",
+    "content hash matched coordinator"
+   ],
+   "preferences_revision": "2026-12-14.1",
+   "preferences_sha256": "ad427e7142994479a7b71690aeb295df1e053671c417507821075b7a1708ca63",
+   "findings": [
+    {
+     "id": "ALG-ED-utuc-neoadjuvant-node-positive-1",
+     "severity": "minor",
+     "location": "Algorithm, root node and cN+ node",
+     "issue": "Two labels over the length target: 'Before NAC: confirm pathology, stage, renal and organ fitness; book surgery' (11 words) and 'Induction platinum chemo or EV + pembrolizumab may be considered' (10).",
+     "fix": "'Confirm pathology, stage, renal and organ fitness; book RNU' and 'Consider induction platinum chemo or EV + pembrolizumab'.",
+     "status": "open"
+    },
+    {
+     "id": "ALG-ED-utuc-neoadjuvant-node-positive-2",
+     "severity": "minor",
+     "location": "Algorithm, node 'RNU after EV/P unproven'",
+     "issue": "Mixes 'EV/P' with 'EV + pembrolizumab' within the same algorithm.",
+     "fix": "'RNU after EV + pembrolizumab unproven'.",
+     "status": "open"
+    }
+   ]
+  }
+ ],
+ "prior_reviews": [
+  {
+   "role": "disease-specialist",
+   "reviewer_id": "/root/run176_specialist_review",
+   "status": "approved",
+   "content_hash": "83bc8fae2b4cbf042029552a7ca9e34d3530ff49060507500ce684cc61152a4c",
+   "reviewed_at": "2026-10-28T16:05:05Z",
+   "scope": "Conference stable identifiers and source-ledger provenance; final evidence and paired phrase read for consistency.",
+   "checks": [
+    "EP-001 through EP-014 applied",
+    "Named comparators and setting boundaries",
+    "Planned duration/caps/stopping and DOR/nonreporting",
+    "Paired counseling and numbered citation traceability",
+    "Claim-ledger source locations and portable provenance",
+    "Regulatory, congress, and publication boundaries"
+   ],
+   "findings": [],
+   "preferences_revision": "2026-10-27.2",
+   "preferences_sha256": "bf6b06fe4f00cfc502135a6266062a4b23cdf0f2229506beb9c3231a85125970"
+  },
+  {
+   "role": "journal-editor",
+   "reviewer_id": "/root/run176_editor_review",
+   "status": "approved",
+   "content_hash": "83bc8fae2b4cbf042029552a7ca9e34d3530ff49060507500ce684cc61152a4c",
+   "reviewed_at": "2026-10-28T16:05:37Z",
+   "scope": "Independent editorial review of Conference stable identifiers and source-ledger provenance; final evidence and paired phrase read for consistency.",
+   "checks": [
+    "EP-001 through EP-014 applied",
+    "Specialist concision with decision-changing qualifications retained",
+    "Restrained emphasis",
+    "Comparator, design, duration and DOR boundaries retained",
+    "Counseling-ledger consistency",
+    "Numbered citations and portable provenance",
+    "Regulatory/congress/publication distinctions"
+   ],
+   "findings": [],
+   "preferences_revision": "2026-10-27.2",
+   "preferences_sha256": "bf6b06fe4f00cfc502135a6266062a4b23cdf0f2229506beb9c3231a85125970"
+  }
+ ]
 }

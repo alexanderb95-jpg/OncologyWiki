@@ -6,7 +6,7 @@ Owner: Alex / GU clinic
 Purpose: Select metastasis-directed treatment, pelvic nodal treatment and systemic therapy after prior definitive local therapy
 Status: source-reviewed core pathway — randomized phase II evidence; OS benefit and optimal systemic duration remain unsettled
 
-Review scope: 2026-10-21 new diagnosis/staging/workup organization, commercial-test decision context, prescribing and monitoring additions; prior clinical text retained with its existing source-specific limitations. Independent review status is recorded separately; no blanket recertification of legacy outcomes.
+Review scope: 2026-12-14: treatment-selection algorithm and merged sequencing section independently reviewed by a disease specialist and a journal editor. Earlier scope: 2026-10-21 new diagnosis/staging/workup organization, commercial-test decision context, prescribing and monitoring additions; prior clinical text retained with its existing source-specific limitations. Independent review status is recorded separately; no blanket recertification of legacy outcomes.
 
 ## Diagnosis
 
@@ -53,6 +53,28 @@ See [Commercial tests — assay comparison and primary studies](../commercial-te
 
 ## Treatment selection and sequencing
 
+```algorithm
+title: Oligorecurrent hormone-sensitive prostate cancer after local therapy
+Record every lesion; conventional and PSMA-PET stage separately[^1][^15]
+  ? Recurrence pattern
+    - PET-detected ≤5 pelvic nodes, pelvic RT appropriate
+      ? Map prior RT fields and nodal distribution
+        - Elective nodal treatment
+          Elective nodal RT + involved nodes + 6 months ADT; phase II {PEACE V-STORM}[^5]
+        - Focal treatment
+          Focal MDT + 6 months ADT {PEACE V-STORM}[^5]
+    - ≤3 metachronous nodal/bone lesions, hormone sensitive
+      SBRT to all lesions + 6 months ADT {RADIOSA}[^4]
+      SBRT alone: shorter PFS, OS equivalence not shown {RADIOSA}[^4]
+    - Asymptomatic, ≤3 lesions, prioritizing ADT deferral
+      MDT alone or surveillance, preferably in trial {STOMP}{ORIOLE}[^1][^2][^3]
+    - Conventional M1, symptomatic, broader or not fully treatable
+      mHSPC systemic therapy ± MDT in multidisciplinary plan {EXTEND}[^1][^7]
+    - Progression with castrate testosterone
+      CRPC framework; these trials do not apply[^1][^4]
+Recurrence after MDT: restage all disease -> Reassess systemic therapy; repeated MDT has no OS-equivalence rule[^1][^2][^3]
+```
+
 | Clinical situation | Option | Evidence boundary / course |
 |---|---|---|
 | PET-detected pelvic nodal oligorecurrence, appropriate for pelvic RT | Discuss elective nodal RT with treatment of involved nodes + 6 months ADT versus focal MDT + 6 months ADT.[^5] | PEACE V-STORM favors elective nodal treatment for MFS in a phase II study. Account for prior fields and organs at risk; it is not an OS-positive phase III comparison.[^5] |
@@ -60,7 +82,7 @@ See [Commercial tests — assay comparison and primary studies](../commercial-te
 | Asymptomatic, selected patient prioritizing ADT deferral | MDT alone or surveillance after a documented systemic-treatment discussion, preferably within a trial/prospective program.[^1][^2][^3] | STOMP/ORIOLE support delayed progression/ADT, not proof of cure or equivalence to modern ADT + ARPI therapy.[^2][^3] |
 | Conventional-imaging M1, symptomatic/broader burden or disease unsuitable for complete MDT | Use [mHSPC systemic therapy](../mHSPC/evidence.md); consider MDT as an addition in an appropriate multidisciplinary plan.[^1][^7] | EXTEND tests adding MDT to hormonal therapy; it does not justify omitting effective systemic therapy in an unselected M1 population.[^7] |
 
-## Therapy sequencing
+### Sequencing across lines
 
 | Branch point | Sequence |
 |---|---|
@@ -167,6 +189,7 @@ EAU 2026 treatment sections on PET-positive nodal recurrence and MDT support car
 
 ## Changelog
 
+- 2026-12-14: Added the treatment-algorithm figure (EP-016), restating the sequencing table, and merged the duplicate sequencing section without changing clinical text. After round-1 independent review, added the ≤3-lesion limit to the MDT-alone/surveillance branch and made post-MDT restaging an action. Independent review pending.
 - 2026-10-26: Removed generated outcome figures at the owner’s request. Numerical evidence and source citations remain in tables. Presentation-only change, clinical review dates unchanged.
 - 2026-10-21: Reorganized into diagnostic, staging, workup and commercial-test sections; added setting-specific prescribing, regulatory boundaries, monitoring/holds and paired counseling. Newly added practical material source-checked; independent specialist/editor review required before publication. Unchanged legacy claims retain their previous audit scope.
 - 2026-10-21: Added disease-state definition/reference scope and reviewed Landmark evidence planned treatment duration, stopping rules and DOR applicability; added verified responder-subset outcomes where available, with explicit source-access limits. Existing efficacy and toxicity estimates were not otherwise re-audited.

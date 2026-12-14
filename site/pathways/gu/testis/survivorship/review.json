@@ -1,55 +1,173 @@
 {
-  "reviews": [
+ "author_ids": [
+  "/root",
+  "/root/renal_other_author",
+  "/root/takeaways_nonprostate",
+  "abbc1488a6affef2a",
+  "a5c722c05e62815e7",
+  "a7180b7187f65de7d",
+  "claude-coordinator-gu-algo-20261214"
+ ],
+ "reviews": [
+  {
+   "role": "disease-specialist",
+   "reviewer_id": "a3cc23c7f3d4680d4",
+   "status": "approved",
+   "content_hash": "80f8f39c3ad2e788209a6d47f16ee271cb4fa7c0b29409eb36e0be51e93bd314",
+   "reviewed_at": "2026-12-14T18:50:29-05:00",
+   "reviewed_at_basis": "modification time of docs/gu-reviews/rounds/testis-specialist-r3.json",
+   "rounds": [
+    "docs/gu-reviews/rounds/testis-specialist-r1.json",
+    "docs/gu-reviews/rounds/testis-specialist-r2.json",
+    "docs/gu-reviews/rounds/testis-specialist-r3.json"
+   ],
+   "scope": "Round 3 final confirmation (disease specialist, testicular GCT). Only change since my round-2 approval (hash ff634eac...) is the 'Review scope:' header line. Verified by copying the chapter, restoring the origin/main 'Review scope:' line, and recomputing validate_reviews.content_hash: it reproduces the round-2 hash exactly, so nothing else in the hashed content changed. Current content_hash recomputed and matches algo-r4-hashes.json (survivorship header corrected after r3). New line checked: it begins '2026-12-14: treatment-selection algorithm independently reviewed by a disease specialist and a journal editor' (no merge claimed, correct because survivorship had no sequencing section), keeps the prior scope verbatim after 'Earlier scope:', and drops the stale 'Independent specialist/editor review pending.' The review claim is accurate: specialist round 2 (testis-specialist-r2.json) and editor round 2 (testis-editor-r2.json) both approved the round-2 hash. Retained earlier-scope sentence 'Independent specialist/editor review completed.' correctly refers to the 2026-10-28 review.",
+   "checks": [
+    "EP-010",
+    "EP-016",
+    "header-review-scope-accuracy",
+    "no-other-change-since-r2"
+   ],
+   "preferences_revision": "2026-12-14.1",
+   "preferences_sha256": "ad427e7142994479a7b71690aeb295df1e053671c417507821075b7a1708ca63",
+   "findings": [
     {
-      "role": "disease-specialist",
-      "reviewer_id": "/root/run176_specialist_review",
-      "status": "approved",
-      "content_hash": "380e732e05e47ba0daf6f20d4fe0d6957cd58cce29f643791e1606291a4a1e68",
-      "reviewed_at": "2026-10-28T19:21:13Z",
-      "preferences_revision": "2026-10-27.2",
-      "preferences_sha256": "bf6b06fe4f00cfc502135a6266062a4b23cdf0f2229506beb9c3231a85125970",
-      "scope": "Scoped independent review of new histology-specific biology, stage I relapse versus mortality, contemporary IGCCCG prognostic outcomes, and RPLND evidence/limitations in the final testis survivorship evidence, paired phrase and source ledger. Prior surveillance and late-effect material was read for context but not recertified; NCCN bibliography completeness was not newly attested.",
-      "checks": [
-        "Read final evidence.md, dotphrase.md and source-audit.json and independently retrieved EAU 2026, NCI PDQ, PMC8099402, PMC8099394, AH 01/94 PMID 18458040 and SEMS PMID 36913642",
-        "Verified EP-001 through EP-012 within scope and EP-014 conference stability; EP-013 was not applicable to this limited non-NCCN update",
-        "Checked histology and AFP boundaries, teratoma limitation, stage I relapse estimates, IGCCCG group outcomes and no poor-prognosis seminoma group",
-        "Checked AH 01/94 and SEMS populations, named comparators/design, planned one-cycle/one-operation duration, salvage boundary and DOR nonapplicability",
-        "Checked source-adjacent citations, paired counseling, exact ledger locations/access limits and portable provenance",
-        "Re-read corrected PMID 33822655 in official PMC8099402 and both final occurrences after the editor finding",
-        "Confirmed the final publication-state wording truthfully records completed independent review"
-      ],
-      "findings": []
+     "id": "ALG-SP-surv-1",
+     "severity": "minor",
+     "location": "Algorithm, node 'Stage I seminoma, surveillance or after carboplatin/RT' -> 'Markers + MRI or CT, EAU minimum schedule {TRISST}'",
+     "issue": "TRISST enrolled stage I seminoma on surveillance with no adjuvant treatment; the label sits on a node that also covers post-carboplatin/RT patients, whose schedule comes from EAU[^1] only. The chapter's qualifier that MRI replaces CT 'in experienced centers' is also dropped.",
+     "fix": "Split or annotate: 'MRI (experienced center) or CT; EAU schedule[^1]; MRI and 3-scan data in surveillance patients {TRISST}[^2]'.",
+     "status": "resolved",
+     "resolution": "Resolved: stage I seminoma split; {TRISST} only on the surveillance node with 'MRI (experienced center) or CT'; post-carboplatin/RT node has EAU schedule [^1] and no trial label."
     },
     {
-      "role": "journal-editor",
-      "reviewer_id": "/root/run176_editor_review",
-      "status": "approved",
-      "content_hash": "380e732e05e47ba0daf6f20d4fe0d6957cd58cce29f643791e1606291a4a1e68",
-      "reviewed_at": "2026-10-28T19:21:02Z",
-      "preferences_revision": "2026-10-27.2",
-      "preferences_sha256": "bf6b06fe4f00cfc502135a6266062a4b23cdf0f2229506beb9c3231a85125970",
-      "scope": "Independent journal-editor review of the final histology/prognosis/RPLND addition, paired counseling and ledger for concise specialist utility, evidence boundaries and citation integrity. Unchanged legacy survivorship material and NCCN-reference completeness were not newly recertified.",
-      "checks": [
-        "Read final evidence.md, dotphrase.md and source-audit.json and independently retrieved the same official/primary sources",
-        "Applied EP-001 through EP-012 within scope and confirmed EP-014 conference stability; EP-013 was not directly applicable",
-        "Checked restrained emphasis, clinical distinctions, named comparators, duration/DOR boundaries and source-adjacent numbered citations",
-        "Checked paired counseling retained decision-changing limits and the ledger used truthful full-text versus abstract-level access labels",
-        "Verified corrected PMID 33822655 against PMCID PMC8099402 and DOI 10.1200/JCO.20.03296",
-        "Confirmed the only post-review semantic change was the truthful publication-state label"
-      ],
-      "findings": [
-        {
-          "id": "editor-testis-nsgct-pmid",
-          "severity": "major",
-          "status": "resolved",
-          "resolution": "Replaced unrelated PMID 34014896 with official PMID 33822655 in evidence.md and source-audit.json; both final occurrences and the official PMC/PubMed record were reread before approval."
-        }
-      ]
+     "id": "ALG-SP-surv-2",
+     "severity": "minor",
+     "location": "Changelog line 2026-12-14; source-audit.json",
+     "issue": "Changelog is truthful (no sequencing section existed to merge; none claimed). The algorithm also restates the EAU follow-up table, which the source-audit review_scope states but the changelog does not. source-audit.json existing claims/readouts were reflowed (whitespace only; verified semantically identical to origin/main).",
+     "fix": "Optional: 'restating the sequencing table and EAU follow-up schedule'.",
+     "status": "resolved",
+     "resolution": "Resolved: changelog now says the figure restates the care-component table and the EAU follow-up schedules; source-audit whitespace reflow reverted (diff now only algo-1 and the review_scope sentence)."
+    },
+    {
+     "id": "ALG-SP-surv-r3-1",
+     "severity": "minor",
+     "location": "Header 'Review scope:' line",
+     "issue": "Says 'merged sequencing section' was reviewed, but survivorship had no Therapy sequencing section and nothing was merged (the changelog correctly omits a merge). Wording only; the algorithm review claim is accurate.",
+     "fix": "Optional: 'treatment-selection algorithm independently reviewed by a disease specialist and a journal editor' for this chapter.",
+     "status": "resolved",
+     "resolution": "Header corrected to 'treatment-selection algorithm independently reviewed'; merge wording removed."
     }
-  ],
-  "author_ids": [
-    "/root",
-    "/root/renal_other_author",
-    "/root/takeaways_nonprostate"
-  ]
+   ]
+  },
+  {
+   "role": "journal-editor",
+   "reviewer_id": "acb8ec5115d097249",
+   "status": "approved",
+   "content_hash": "80f8f39c3ad2e788209a6d47f16ee271cb4fa7c0b29409eb36e0be51e93bd314",
+   "reviewed_at": "2026-12-14T18:51:04-05:00",
+   "reviewed_at_basis": "modification time of docs/gu-reviews/rounds/prostate-testis-editor-r4.json",
+   "rounds": [
+    "docs/gu-reviews/rounds/prostate-testis-editor-r1.json",
+    "docs/gu-reviews/rounds/testis-editor-r2.json",
+    "docs/gu-reviews/rounds/prostate-testis-editor-r3.json",
+    "docs/gu-reviews/rounds/prostate-testis-editor-r4.json"
+   ],
+   "scope": "Journal-editor final confirmation, round 4. The current content_hash matches algo-r4-hashes.json. Reversing only the header wording change (back to round-3 \"merged sequencing section\") reproduces the round-3 content hash exactly, so the Review scope wording is the only byte change since round-3 approval. The revised wording is accurate.",
+   "checks": [
+    "EP-016",
+    "EP-001",
+    "EP-002",
+    "EP-005",
+    "EP-006",
+    "concision",
+    "fellow-readability",
+    "terminology-consistency",
+    "citation-adjacency",
+    "merged-section-coherence",
+    "changelog-accuracy",
+    "header-review-scope-accuracy",
+    "no-other-change-since-r2"
+   ],
+   "preferences_revision": "2026-12-14.1",
+   "preferences_sha256": "ad427e7142994479a7b71690aeb295df1e053671c417507821075b7a1708ca63",
+   "findings": [
+    {
+     "id": "ED-surv-1",
+     "severity": "minor",
+     "location": "## Changelog 2026-12-14 line; source-audit.json",
+     "issue": "The changelog says the figure restates \"the sequencing table\", but the surveillance branches restate the EAU follow-up schedules in Surveillance (as review_scope correctly says). The source-audit diff also reflows every existing claim's JSON arrays (whitespace only, about 100 lines). The changelog does not mention this. It is harmless, but it hides the real change in review.",
+     "fix": "Changelog: \"restating the care-component table and EAU follow-up schedules\". Optional: revert the whitespace-only reflow so the audit diff shows only algo-1 and the review_scope sentence.",
+     "status": "resolved",
+     "resolution": "Resolved: changelog says \"care-component table and the EAU follow-up schedules\"; the source-audit diff now shows only algo-1 and the review_scope sentence (15+/1-)."
+    },
+    {
+     "id": "ED-surv-2",
+     "severity": "minor",
+     "location": "Algorithm, node \"Handoff to primary care; scans ending is not discharge\"",
+     "issue": "Awkward phrasing.",
+     "fix": "\"Handoff to primary care; end of scans is not discharge[^1]\".",
+     "status": "resolved",
+     "resolution": "Resolved: \"end of scans is not discharge\"; prevention, fertility and handoff are top-level lines."
+    },
+    {
+     "id": "ED-surv-3",
+     "severity": "minor",
+     "location": "Header Review scope line",
+     "issue": "The line says \"merged sequencing section\", but survivorship had no Therapy sequencing section to merge; the pass only added the management algorithm (as the changelog correctly says). Not blocking.",
+     "fix": "Optional: \"management algorithm independently reviewed by a disease specialist and a journal editor\".",
+     "status": "resolved",
+     "resolution": "Resolved: header now says \"treatment-selection algorithm independently reviewed\" with no merge claim. The changelog calls it a management-algorithm figure; both terms are accurate for an algorithm under Treatment selection and sequencing."
+    }
+   ]
+  }
+ ],
+ "prior_reviews": [
+  {
+   "role": "disease-specialist",
+   "reviewer_id": "/root/run176_specialist_review",
+   "status": "approved",
+   "content_hash": "380e732e05e47ba0daf6f20d4fe0d6957cd58cce29f643791e1606291a4a1e68",
+   "reviewed_at": "2026-10-28T19:21:13Z",
+   "preferences_revision": "2026-10-27.2",
+   "preferences_sha256": "bf6b06fe4f00cfc502135a6266062a4b23cdf0f2229506beb9c3231a85125970",
+   "scope": "Scoped independent review of new histology-specific biology, stage I relapse versus mortality, contemporary IGCCCG prognostic outcomes, and RPLND evidence/limitations in the final testis survivorship evidence, paired phrase and source ledger. Prior surveillance and late-effect material was read for context but not recertified; NCCN bibliography completeness was not newly attested.",
+   "checks": [
+    "Read final evidence.md, dotphrase.md and source-audit.json and independently retrieved EAU 2026, NCI PDQ, PMC8099402, PMC8099394, AH 01/94 PMID 18458040 and SEMS PMID 36913642",
+    "Verified EP-001 through EP-012 within scope and EP-014 conference stability; EP-013 was not applicable to this limited non-NCCN update",
+    "Checked histology and AFP boundaries, teratoma limitation, stage I relapse estimates, IGCCCG group outcomes and no poor-prognosis seminoma group",
+    "Checked AH 01/94 and SEMS populations, named comparators/design, planned one-cycle/one-operation duration, salvage boundary and DOR nonapplicability",
+    "Checked source-adjacent citations, paired counseling, exact ledger locations/access limits and portable provenance",
+    "Re-read corrected PMID 33822655 in official PMC8099402 and both final occurrences after the editor finding",
+    "Confirmed the final publication-state wording truthfully records completed independent review"
+   ],
+   "findings": []
+  },
+  {
+   "role": "journal-editor",
+   "reviewer_id": "/root/run176_editor_review",
+   "status": "approved",
+   "content_hash": "380e732e05e47ba0daf6f20d4fe0d6957cd58cce29f643791e1606291a4a1e68",
+   "reviewed_at": "2026-10-28T19:21:02Z",
+   "preferences_revision": "2026-10-27.2",
+   "preferences_sha256": "bf6b06fe4f00cfc502135a6266062a4b23cdf0f2229506beb9c3231a85125970",
+   "scope": "Independent journal-editor review of the final histology/prognosis/RPLND addition, paired counseling and ledger for concise specialist utility, evidence boundaries and citation integrity. Unchanged legacy survivorship material and NCCN-reference completeness were not newly recertified.",
+   "checks": [
+    "Read final evidence.md, dotphrase.md and source-audit.json and independently retrieved the same official/primary sources",
+    "Applied EP-001 through EP-012 within scope and confirmed EP-014 conference stability; EP-013 was not directly applicable",
+    "Checked restrained emphasis, clinical distinctions, named comparators, duration/DOR boundaries and source-adjacent numbered citations",
+    "Checked paired counseling retained decision-changing limits and the ledger used truthful full-text versus abstract-level access labels",
+    "Verified corrected PMID 33822655 against PMCID PMC8099402 and DOI 10.1200/JCO.20.03296",
+    "Confirmed the only post-review semantic change was the truthful publication-state label"
+   ],
+   "findings": [
+    {
+     "id": "editor-testis-nsgct-pmid",
+     "severity": "major",
+     "status": "resolved",
+     "resolution": "Replaced unrelated PMID 34014896 with official PMID 33822655 in evidence.md and source-audit.json; both final occurrences and the official PMC/PubMed record were reread before approval."
+    }
+   ]
+  }
+ ]
 }

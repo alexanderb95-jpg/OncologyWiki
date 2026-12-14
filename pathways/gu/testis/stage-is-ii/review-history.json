@@ -11,7 +11,7 @@
         "status": "approved",
         "content_hash": "b729181b13be9f10783b33fa69038b03bfae67b53e16a54386fc47456eec26c0",
         "reviewed_at": "2026-10-21T18:45:48.178729+00:00",
-        "scope": "Independent AI clinical review of this final chapter revision: new diagnosis/staging/workup, commercial-testing and practical prescribing/monitoring additions, paired clinic-phrase consistency, and relevant ledger entries. EAU 2026 testicular staging/diagnostic/follow-up text and eviQ BEP320/adjuvantBEP, EP1617, VIP318, TIP316 and carboplatin schedules as applicable; miRNA/teratoma limits and salvage/residual/survivorship boundaries. Read corrected content after coordinator resolutions. Existing legacy efficacy readouts, DOR audits and figures were inspected for context but are not all freshly source-recertified by this review. Cached primary text from October19\u201321 used; direct EAU web refresh on October21 returned an error. Original penile TIP efficacy/full safety and some legacy trial data remain abstract/access-limited as disclosed. No human specialist credential is implied.",
+        "scope": "Independent AI clinical review of this final chapter revision: new diagnosis/staging/workup, commercial-testing and practical prescribing/monitoring additions, paired clinic-phrase consistency, and relevant ledger entries. EAU 2026 testicular staging/diagnostic/follow-up text and eviQ BEP320/adjuvantBEP, EP1617, VIP318, TIP316 and carboplatin schedules as applicable; miRNA/teratoma limits and salvage/residual/survivorship boundaries. Read corrected content after coordinator resolutions. Existing legacy efficacy readouts, DOR audits and figures were inspected for context but are not all freshly source-recertified by this review. Cached primary text from October19–21 used; direct EAU web refresh on October21 returned an error. Original penile TIP efficacy/full safety and some legacy trial data remain abstract/access-limited as disclosed. No human specialist credential is implied.",
         "checks": [
           "Read chapter, paired phrase and source-audit; assessed clinical setting and adjacent-state boundaries.",
           "Checked applicable risk/biomarker scope, regulatory versus guideline/off-label claims and current regimen selection boundaries.",
@@ -44,7 +44,7 @@
           "status": "approved",
           "content_hash": "b729181b13be9f10783b33fa69038b03bfae67b53e16a54386fc47456eec26c0",
           "reviewed_at": "2026-10-21T18:45:48.178729+00:00",
-          "scope": "Independent AI clinical review of this final chapter revision: new diagnosis/staging/workup, commercial-testing and practical prescribing/monitoring additions, paired clinic-phrase consistency, and relevant ledger entries. EAU 2026 testicular staging/diagnostic/follow-up text and eviQ BEP320/adjuvantBEP, EP1617, VIP318, TIP316 and carboplatin schedules as applicable; miRNA/teratoma limits and salvage/residual/survivorship boundaries. Read corrected content after coordinator resolutions. Existing legacy efficacy readouts, DOR audits and figures were inspected for context but are not all freshly source-recertified by this review. Cached primary text from October19\u201321 used; direct EAU web refresh on October21 returned an error. Original penile TIP efficacy/full safety and some legacy trial data remain abstract/access-limited as disclosed. No human specialist credential is implied.",
+          "scope": "Independent AI clinical review of this final chapter revision: new diagnosis/staging/workup, commercial-testing and practical prescribing/monitoring additions, paired clinic-phrase consistency, and relevant ledger entries. EAU 2026 testicular staging/diagnostic/follow-up text and eviQ BEP320/adjuvantBEP, EP1617, VIP318, TIP316 and carboplatin schedules as applicable; miRNA/teratoma limits and salvage/residual/survivorship boundaries. Read corrected content after coordinator resolutions. Existing legacy efficacy readouts, DOR audits and figures were inspected for context but are not all freshly source-recertified by this review. Cached primary text from October19–21 used; direct EAU web refresh on October21 returned an error. Original penile TIP efficacy/full safety and some legacy trial data remain abstract/access-limited as disclosed. No human specialist credential is implied.",
           "checks": [
             "Read chapter, paired phrase and source-audit; assessed clinical setting and adjacent-state boundaries.",
             "Checked applicable risk/biomarker scope, regulatory versus guideline/off-label claims and current regimen selection boundaries.",
@@ -98,7 +98,7 @@
         "status": "approved",
         "content_hash": "372d55a10b2f844965b3fea5e46c1ce557373dca346274b30dc74b26bbb401d3",
         "reviewed_at": "2026-10-21T18:59:15.120111+00:00",
-        "scope": "Independent AI clinical review of this final chapter revision: new diagnosis/staging/workup, commercial-testing and practical prescribing/monitoring additions, paired clinic-phrase consistency, and relevant ledger entries. EAU 2026 testicular staging/diagnostic/follow-up text and eviQ BEP320/adjuvantBEP, EP1617, VIP318, TIP316 and carboplatin schedules as applicable; miRNA/teratoma limits and salvage/residual/survivorship boundaries. Read corrected content after coordinator resolutions. Existing legacy efficacy readouts, DOR audits and figures were inspected for context but are not all freshly source-recertified by this review. Cached primary text from October19\u201321 used; direct EAU web refresh on October21 returned an error. Original penile TIP efficacy/full safety and some legacy trial data remain abstract/access-limited as disclosed. No human specialist credential is implied. Follow-up independent review after journal-editor changes: Re-read shortened treatment gate against retained staging table and EAU management good/intermediate/poor treatment paragraphs: BEP3/EP4 and BEP4/VIP4 remain correctly mapped; highest-risk-feature rule remains.",
+        "scope": "Independent AI clinical review of this final chapter revision: new diagnosis/staging/workup, commercial-testing and practical prescribing/monitoring additions, paired clinic-phrase consistency, and relevant ledger entries. EAU 2026 testicular staging/diagnostic/follow-up text and eviQ BEP320/adjuvantBEP, EP1617, VIP318, TIP316 and carboplatin schedules as applicable; miRNA/teratoma limits and salvage/residual/survivorship boundaries. Read corrected content after coordinator resolutions. Existing legacy efficacy readouts, DOR audits and figures were inspected for context but are not all freshly source-recertified by this review. Cached primary text from October19–21 used; direct EAU web refresh on October21 returned an error. Original penile TIP efficacy/full safety and some legacy trial data remain abstract/access-limited as disclosed. No human specialist credential is implied. Follow-up independent review after journal-editor changes: Re-read shortened treatment gate against retained staging table and EAU management good/intermediate/poor treatment paragraphs: BEP3/EP4 and BEP4/VIP4 remain correctly mapped; highest-risk-feature rule remains.",
         "checks": [
           "Read chapter, paired phrase and source-audit; assessed clinical setting and adjacent-state boundaries.",
           "Checked applicable risk/biomarker scope, regulatory versus guideline/off-label claims and current regimen selection boundaries.",
@@ -144,6 +144,54 @@
           }
         ]
       }
+    ]
+  },
+  {
+    "reviews": [
+      {
+        "role": "disease-specialist",
+        "reviewer_id": "/root/takeaway_specialist",
+        "status": "approved",
+        "content_hash": "876ca54213427fce479e76ae7369127b43453cc030fc39ad83dd1123512ceb60",
+        "reviewed_at": "2026-10-26T15:11:59.457789+00:00",
+        "preferences_revision": "2026-10-26.3",
+        "preferences_sha256": "a19bf8d926bb6f141246c312095afce5af48350d4053b54e5f5005fcddb214e9",
+        "scope": "Presentation-only landmark evidence header relabeling and changelog. Compared final evidence, paired phrase and ledger against pre-edit baseline. Retained clinical content is not newly recertified; NCCN bibliography completeness is not certified.",
+        "checks": [
+          "EP-001, EP-004, EP-005, EP-006, EP-009, EP-012 and EP-013 read and applied within scope",
+          "No numerical outcome, comparator, duration, applicability qualification or source citation changed",
+          "Paired phrase and clinical ledger unchanged",
+          "Clinical review dates retained; source-access limits retained"
+        ],
+        "findings": []
+      },
+      {
+        "role": "journal-editor",
+        "reviewer_id": "/root/takeaway_editor",
+        "status": "approved",
+        "content_hash": "876ca54213427fce479e76ae7369127b43453cc030fc39ad83dd1123512ceb60",
+        "reviewed_at": "2026-10-26T15:15:38.650296+00:00",
+        "scope": "Scoped editorial review of landmark/key evidence table headings and cited takeaway reorganization against /tmp/handbook-takeaway-baseline. Checked current table text, retained outcome/duration/comparator cells, paired phrase preservation and presentation provenance mappings where added. Does not recertify legacy claims or NCCN bibliography completeness.",
+        "checks": [
+          "EP-001 concise specialist utility",
+          "EP-002 restrained emphasis",
+          "EP-004 source-adjacent citation preservation",
+          "EP-005 comparator and applicability limits retained",
+          "EP-006 planned duration and DOR unchanged",
+          "EP-009 interpretation does not imply equivalence or causality",
+          "EP-012 explicit takeaway/interpretation table content",
+          "EP-013 no claim of completed NCCN audit",
+          "Inspected changed row structure and interpretation in context; no new malformed landmark row found"
+        ],
+        "findings": [],
+        "preferences_revision": "2026-10-26.3",
+        "preferences_sha256": "a19bf8d926bb6f141246c312095afce5af48350d4053b54e5f5005fcddb214e9"
+      }
+    ],
+    "author_ids": [
+      "/root",
+      "/root/renal_other_author",
+      "/root/takeaways_nonprostate"
     ]
   }
 ]

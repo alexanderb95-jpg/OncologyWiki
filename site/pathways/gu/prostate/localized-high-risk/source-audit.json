@@ -1020,6 +1020,25 @@
       "limitations": [
         "Independent specialist and editor review pending."
       ]
+    },
+    {
+      "id": "algo-1",
+      "file": "evidence.md",
+      "section": "Treatment selection and sequencing",
+      "text": "Localized high-risk prostate cancer: Local strategy: discuss both multimodality pathways; Surgery selected, surgically fit; Radical prostatectomy -> Pathology- and PSA-directed follow-up; After surgery; Biochemical persistence or recurrence; Early-salvage RT pathway; Radiation selected, high-risk or locally advanced; STAMPEDE eligibility and ADT course with RT; STAMPEDE-eligible M0: cN1, or ≥2 of cT3–4, Gleason 8–10, PSA ≥40; ADT 3 years + abiraterone/prednisolone 2 years + RT (off label; STAMPEDE); Not STAMPEDE-eligible; RT + long-course ADT, at least 2 years (EAU; EORTC 22961); Not STAMPEDE-eligible, treatment burden matters; RT + 18 months ADT discussable; not proven equivalent to 36 (PCS IV; RADAR); Not supported in high-risk disease; Shortening ADT with RT; Do not shorten ADT to 6 months (EORTC 22961); Fit, asymptomatic, local-treatment candidate; Not recommended: ADT monotherapy instead of local treatment Revised 2026-12-14 after round-1 independent review: rewrote the 6-month ADT node as an explicit \"do not\" instruction, nested STAMPEDE intensification under the radiation branch, and worded ADT monotherapy as not recommended.",
+      "source_ids": [
+        "legacy-3",
+        "legacy-4",
+        "legacy-6",
+        "durations-pmid-34953525",
+        "handbook-zytiga",
+        "durations-pmid-19516032",
+        "handbook-eau-clinical",
+        "pcs-iv-2018",
+        "radar-10year"
+      ],
+      "location": "Algorithm restates sequencing table rows; see cited source locations",
+      "verification": "author-source-checked-review-pending"
     }
   ],
   "readouts": [
@@ -1172,7 +1191,7 @@
     "MARCAP definitive-RT source has a linked correction PMID 35772463. Current primary abstract was verified; correction full text was inaccessible. Claims are restricted to the retrieved abstract.",
     "DASL-HiCaP source is ESMO 2026 LBA4, not a full peer-reviewed trial report. Automated UroToday retrieval returned HTTP 403 on 2026-10-27 and 2026-10-28. The article text was successfully accessed and read through Chrome on 2026-10-28. UroToday is secondary coverage. The primary ESMO abstract remains the verification source for clinical claims."
   ],
-  "review_scope": "2026-10-21 practical clinical chapter additions; independent review pending. Preserve earlier scoped claims and access limitations. Added 2026-10-26 duration and local-strategy evidence only. Prior scope retained. Added 2026-10-27 DASL-HiCaP conference abstract only. Independent final-hash reviews pending.",
+  "review_scope": "2026-10-21 practical clinical chapter additions; independent review pending. Preserve earlier scoped claims and access limitations. Added 2026-10-26 duration and local-strategy evidence only. Prior scope retained. Added 2026-10-27 DASL-HiCaP conference abstract only. Independent final-hash reviews pending. 2026-12-14 GU algorithm pass (EP-016): added the treatment-algorithm figure at the top of Treatment selection and sequencing, restating the chapter's sequencing rows with their existing citations, and merged the duplicate sequencing section; no clinical content changed; review dates unchanged; independent review pending. 2026-12-14 round-1 algorithm revision after independent specialist and editor review: rewrote the 6-month ADT node as an explicit \"do not\" instruction, nested STAMPEDE intensification under the radiation branch, and worded ADT monotherapy as not recommended.",
   "searched_at": "2026-10-27",
   "regimens": [
     {

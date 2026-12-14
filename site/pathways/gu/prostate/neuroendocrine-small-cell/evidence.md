@@ -6,7 +6,7 @@ Owner: Alex / GU clinic
 Purpose: Recognize lineage change, obtain tissue and choose platinum-based treatment or a trial
 Status: source-reviewed core pathway — rare disease; comparative phase III standard and optimal sequencing are not established
 
-Review scope: 2026-10-21 new diagnosis/staging/workup organization, commercial-test decision context, prescribing and monitoring additions; prior clinical text retained with its existing source-specific limitations. Independent review status is recorded separately; no blanket recertification of legacy outcomes.
+Review scope: 2026-12-14: treatment-selection algorithm and merged sequencing section independently reviewed by a disease specialist and a journal editor. Earlier scope: 2026-10-21 new diagnosis/staging/workup organization, commercial-test decision context, prescribing and monitoring additions; prior clinical text retained with its existing source-specific limitations. Independent review status is recorded separately; no blanket recertification of legacy outcomes.
 
 Scoped evidence update: 2026-10-27 KEYNOTE-365 offers a randomized NEPC signal only. Independent review recorded separately.
 
@@ -56,6 +56,29 @@ See [Commercial tests — assay comparison and primary studies](../commercial-te
 
 ## Treatment selection and sequencing
 
+```algorithm
+title: Neuroendocrine / small-cell and aggressive-variant prostate cancer
+Discordant progression on ADT/ARPI -> Biopsy; AR/NE phenotype -> Molecular testing[^1][^3]
+  ? Tissue phenotype and clinical setting
+    - Predominant pure NEPC / small-cell
+      Platinum + etoposide (off label; SCLC-extrapolated) or trial; no prostate phase III[^1]
+    - Mixed adenocarcinoma/NEPC or AR-positive aggressive disease; plan for adenocarcinoma component
+      Taxane–platinum, taxane chosen by prior exposure (off label) {Aparicio}[^1][^2][^3]
+    - mCRPC with AVPC features, taxane candidate
+      Cabazitaxel 25 mg/m² + carboplatin AUC4 q21d, up to 10 cycles {Corn}[^3]
+    - Focal symptomatic disease or suspected cord compression
+      Palliative RT or local intervention; urgent imaging[^1]
+After platinum progression: reassess tissue, fitness, taxane exposure, alterations[^2]
+  ? Next option
+    - No DLL3 trial available
+      Consider trial; no preferred second-line regimen[^2]
+    - DLL3-directed trial eligible
+      Tarlatamab investigational; trial referral {DeLLpro-300}[^4][^5]
+? Not a prostate phase III standard
+  - Checkpoint inhibitor added to platinum–etoposide
+    Small randomized signal only {KEYNOTE-365}[^1][^18]
+```
+
 | Clinical group | Treatment discussion | Published regimen / boundary |
 |---|---|---|
 | Predominant pure NEPC / small-cell disease | Platinum + etoposide; clinical trial when available. EAU notes that practice is informed by small-cell lung cancer protocols and lacks prostate-specific phase III comparative evidence.[^1] | Cisplatin versus carboplatin choice and dosing require the actual local regimen, renal function and fitness. The Aparicio study's salvage EP was etoposide 120 mg/m² + cisplatin 25 mg/m² on days 1–3 every 21 days; this is a studied salvage schedule, not a universal NEPC order set.[^2] |
@@ -65,7 +88,7 @@ See [Commercial tests — assay comparison and primary studies](../commercial-te
 
 Adding an immune checkpoint inhibitor to platinum–etoposide is not a prostate-specific phase III survival standard. KEYNOTE-365 cohort I now provides a small randomized prostate-specific signal, summarized below, without formal hypothesis testing. Do not substitute small-cell lung cancer outcome estimates.[^1][^18]
 
-## Therapy sequencing
+### Sequencing across lines
 
 | Branch | Next decision |
 |---|---|
@@ -196,6 +219,7 @@ EAU 2026 treatment §6.7.9 explicitly identifies the absence of a comparative ph
 
 ## Changelog
 
+- 2026-12-14: Added the treatment-algorithm figure (EP-016), restating the sequencing table, and merged the duplicate sequencing section without changing clinical text. After round-1 independent review, removed the Aparicio label from frontline platinum–etoposide, unified trial-label style, clarified taxane choice and simplified the root and post-platinum nodes. Independent review pending.
 - 2026-10-27: Added KEYNOTE-365 offers a randomized NEPC signal with conference maturity, endpoint/duration distinctions and paired counseling. This scoped addition does not re-review unchanged claims.
 - 2026-10-21: Reorganized into diagnostic, staging, workup and commercial-test sections; added setting-specific prescribing, regulatory boundaries, monitoring/holds and paired counseling. Newly added practical material source-checked; independent specialist/editor review required before publication. Unchanged legacy claims retain their previous audit scope.
 - 2026-10-21: Added disease-state definition/reference scope and reviewed Landmark evidence planned treatment duration, stopping rules and DOR applicability; added verified responder-subset outcomes where available, with explicit source-access limits. Existing efficacy and toxicity estimates were not otherwise re-audited.

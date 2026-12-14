@@ -2,7 +2,7 @@
 
 Last reviewed: 2026-10-27
 Next review: 2027-01-25
-Review scope: 2026-10-27 ESMO 2026 additions and paired counseling only. Earlier scopes remain in the source ledger, including existing VOLGA where applicable. Unchanged clinical content is not recertified.
+Review scope: 2026-12-14: treatment-selection algorithm and merged sequencing section independently reviewed by a disease specialist and a journal editor. Earlier scope: 2026-10-27 ESMO 2026 additions and paired counseling only. Earlier scopes remain in the source ledger, including existing VOLGA where applicable. Unchanged clinical content is not recertified.
 Owner: Alex / GU clinic
 Purpose: Risk-directed NMIBC and medical-oncology decisions after BCG, including verified 2026 US approvals
 Status: expanded clinical reference — independent specialist and editorial review required before publication
@@ -55,6 +55,53 @@ The original EAU progression estimates derive largely from patients not immediat
 
 ## Treatment selection and sequencing
 
+```algorithm
+title: NMIBC after TURBT: risk-directed first treatment
+? Risk group after complete TURBT
+  - Low risk
+    Immediate intravesical chemo dose when safe[^1]
+    Omit if perforation or significant bleeding[^1]
+  - Intermediate risk
+    Intravesical chemo up to 1 year, or 1-year BCG[^1]
+  - Recurrent low-grade intermediate risk, ENVISION criteria
+    Mitomycin solution (Zusduri) 75 mg weekly ×6 (on label) {ENVISION}[^12]
+  - BCG-naïve high risk
+    BCG induction + maintenance; discuss cystectomy by risk[^1]
+    Or durvalumab 1,500 mg q4wk ×13 + full BCG (on label) {POTOMAC}[^3][^4]
+  - Very high risk
+    Discuss early radical cystectomy[^1]
+    If preserving: document risk, intensive surveillance[^1]
+```
+
+```algorithm
+title: NMIBC after BCG
+? BCG exposure and response
+  - Incomplete BCG, or outside unresponsive window
+    Reclassify; additional BCG may be appropriate[^1]
+  - BCG-unresponsive, cystectomy feasible
+    Radical cystectomy, the preferred oncologic option[^1]
+  - BCG-unresponsive CIS ± papillary, cystectomy declined or unfit
+    ? Bladder-preserving option; single-arm data, no ranking
+      - Systemic
+        Pembrolizumab up to 24 months {KEYNOTE-057}[^5][^22]
+      - Intravesical gene therapy
+        Nadofaragene every 3 months {Nadofaragene phase 3}[^6][^11][^24]
+      - Intravesical IL-15 agonist + BCG
+        Nogapendekin + BCG, maximum 37 months {QUILT-3.032}[^7][^25]
+      - Intravesical gemcitabine system
+        Gemcitabine system, maximum 2 years {SunRISe-1}[^8][^26]
+  - BCG-unresponsive high-grade papillary-only
+    Discuss cystectomy or trial[^1]
+    Nogapendekin + BCG (on label since October 2026; extrapolated from CIS data)[^7]
+    Intravesical gemcitabine/docetaxel, mainly retrospective series[^1]
+    CIS-only indications of other agents do not transfer[^7][^8][^11]
+? Persistent or recurrent high grade on preservation
+  - Still non-muscle-invasive
+    Restage; cystectomy discussion; stop agent per label[^7][^8]
+  - New muscle invasion
+    Move to the MIBC pathway[^1]
+```
+
 ### Recent evidence and regulatory changes
 
 | Date / evidence | Why it is shown prominently | Clinical boundary |
@@ -73,7 +120,7 @@ The original EAU progression estimates derive largely from patients not immediat
 | BCG-unresponsive CIS ± papillary disease | Radical cystectomy remains the preferred oncologic option. If declined/unfit: trial or source-supported bladder-preserving options include intravesical nadofaragene, nogapendekin plus BCG, gemcitabine intravesical system, or systemic pembrolizumab.[^1][^5][^7][^8][^11] | These agents have different single-arm response populations and assessments; avoid efficacy ranking across trials.[^5][^6][^7][^8] |
 | BCG-unresponsive high-grade papillary-only disease | Discuss cystectomy or trial; nogapendekin plus BCG now has a US indication including papillary-only disease (October 14, 2026). Intravesical gemcitabine/docetaxel is another option supported mainly by retrospective series.[^1][^7] | The FDA expansion extrapolated efficacy from CIS-containing disease; it is not a new randomized papillary-only survival result. Do not transfer CIS-only indications for other products to papillary-only disease.[^7][^8][^11] |
 
-## Therapy sequencing
+### Sequencing across lines
 
 | Branch | Next decision | Evidence boundary |
 |---|---|---|
@@ -284,3 +331,5 @@ EAU 2026 risk-directed treatment and follow-up were read; US FDA 2026 durvalumab
 - 2026-10-21: Retained pembrolizumab’s recurrent-grade-2 pneumonitis rule with its own label citation.
 
 - 2026-10-21: Journal-editor review removed a repeated gemcitabine/docetaxel summary while retaining the detailed off-label protocol.
+
+- 2026-12-14: Added the treatment-algorithm figure (EP-016), restating the sequencing table, and revised it after round-1 independent review; merged the duplicate sequencing section without changing clinical text. Independent review pending.

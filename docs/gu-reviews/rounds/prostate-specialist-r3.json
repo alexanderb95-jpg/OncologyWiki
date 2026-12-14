@@ -1,0 +1,471 @@
+[
+ {
+  "role": "disease-specialist",
+  "chapter": "gu/prostate/adjuvant-radiotherapy-post-prostatectomy",
+  "content_hash": "0facf39502fa7bce074af43fcab5fdcb742a9fef3c32bbf4b88f51e52e92b0c2",
+  "status": "approved",
+  "scope": "Round 3 final confirmation (prostate disease specialist). Recomputed the content hash with validate_reviews.content_hash; it matches algo-r3-hashes.json. To verify that nothing else changed since round 2, I copied the chapter to the scratchpad, replaced only the header 'Review scope:' line with its origin/main text and recomputed the hash. It reproduced the round-2 approved hash exactly, so the coordinator's Review scope rewrite is the only change. The new line is accurate: it starts with the 2026-12-14 algorithm and merged-sequencing review, says that review was independent by a disease specialist and a journal editor (specialist round 2 approved; prostate-editor-r2.json shows all prostate chapters approved), and keeps the prior scope verbatim after 'Earlier scope:'. No stale 'review pending' wording remains in the line. Algorithm content and all round-1 findings unchanged from the round-2 approval (all resolved).",
+  "checks": [
+   "EP-016",
+   "EP-001",
+   "EP-005",
+   "EP-006",
+   "EP-009",
+   "fidelity-to-sequencing-table",
+   "qualifiers-kept",
+   "label-status",
+   "trial-label-match",
+   "citation-adjacency",
+   "decision-changing-omissions",
+   "moved-text-unchanged",
+   "changelog-truthful",
+   "review-scope-line-accuracy",
+   "unchanged-since-prior-approval"
+  ],
+  "preferences_revision": "2026-12-14.1",
+  "preferences_sha256": "ad427e7142994479a7b71690aeb295df1e053671c417507821075b7a1708ca63",
+  "findings": [
+   {
+    "id": "PR-SP-art-1",
+    "severity": "minor",
+    "location": "Algorithm, second root '? Not established for pN0 with undetectable PSA' -> 'Routine adjuvant ADT, ARPI or PARP inhibitor[^14]'",
+    "issue": "The negation sits only in the decision label; the action node itself reads like a regimen to give. A fellow scanning the tree could read it as a recommendation.",
+    "fix": "Reword the action as 'Not recommended: routine adjuvant ADT, ARPI or PARP inhibitor[^14]'.",
+    "status": "resolved",
+    "resolution": "Resolved: action now reads 'Not established: routine adjuvant ADT, ARPI or PARP inhibitor[^14]'."
+   }
+  ]
+ },
+ {
+  "role": "disease-specialist",
+  "chapter": "gu/prostate/biochemical-recurrence",
+  "content_hash": "8382905c41d22084d4712aad261b0dc6a5c5c5a8eec92fa8162799d599e84246",
+  "status": "approved",
+  "scope": "Round 3 final confirmation (prostate disease specialist). Recomputed the content hash with validate_reviews.content_hash; it matches algo-r3-hashes.json. To verify that nothing else changed since round 2, I copied the chapter to the scratchpad, replaced only the header 'Review scope:' line with its origin/main text and recomputed the hash. It reproduced the round-2 approved hash exactly, so the coordinator's Review scope rewrite is the only change. The new line is accurate: it starts with the 2026-12-14 algorithm and merged-sequencing review, says that review was independent by a disease specialist and a journal editor (specialist round 2 approved; prostate-editor-r2.json shows all prostate chapters approved), and keeps the prior scope verbatim after 'Earlier scope:'. No stale 'review pending' wording remains in the line. Algorithm content and all round-1 findings unchanged from the round-2 approval (all resolved).",
+  "checks": [
+   "EP-016",
+   "EP-001",
+   "EP-005",
+   "EP-006",
+   "EP-009",
+   "fidelity-to-sequencing-table",
+   "qualifiers-kept",
+   "label-status",
+   "trial-label-match",
+   "citation-adjacency",
+   "decision-changing-omissions",
+   "moved-text-unchanged",
+   "changelog-truthful",
+   "review-scope-line-accuracy",
+   "unchanged-since-prior-approval"
+  ],
+  "preferences_revision": "2026-12-14.1",
+  "preferences_sha256": "ad427e7142994479a7b71690aeb295df1e053671c417507821075b7a1708ca63",
+  "findings": [
+   {
+    "id": "PR-SP-bcr-1",
+    "severity": "minor",
+    "location": "Algorithm, EMBARK node 'Enzalutamide + ADT; suspend if week-36 PSA <0.2'",
+    "issue": "The suspension rule is kept but the restart thresholds (PSA >=2 after RP, >=5 after primary RT), stated in the chapter's prescribing and landmark text, are dropped (EP-006 stopping/restart rules).",
+    "fix": "Append 'restart PSA >=2 post-RP / >=5 post-RT' to the node, citing [^4] as the chapter does.",
+    "status": "resolved",
+    "resolution": "Resolved: EMBARK action now adds 'restart >=2 post-RP / >=5 post-RT', with [^4] among its citations, matching the chapter's prescribing and landmark rows."
+   }
+  ]
+ },
+ {
+  "role": "disease-specialist",
+  "chapter": "gu/prostate/commercial-tests",
+  "content_hash": "6eb8f5187bee887548018e7b4135f089f1283f8ad0cba916c94761da1a8250c7",
+  "status": "approved",
+  "scope": "Round 3 final confirmation (prostate disease specialist). Recomputed the content hash with validate_reviews.content_hash; it matches algo-r3-hashes.json. To verify that nothing else changed since round 2, I copied the chapter to the scratchpad, replaced only the header 'Review scope:' line with its origin/main text and recomputed the hash. It reproduced the round-2 approved hash exactly, so the coordinator's Review scope rewrite is the only change. The new line is accurate: it starts with the 2026-12-14 algorithm and merged-sequencing review, says that review was independent by a disease specialist and a journal editor (specialist round 2 approved; prostate-editor-r2.json shows all prostate chapters approved), and keeps the prior scope verbatim after 'Earlier scope:'. No stale 'review pending' wording remains in the line. Algorithm content and all round-1 findings unchanged from the round-2 approval (all resolved).",
+  "checks": [
+   "EP-016",
+   "EP-001",
+   "EP-005",
+   "EP-006",
+   "EP-009",
+   "fidelity-to-sequencing-table",
+   "qualifiers-kept",
+   "label-status",
+   "trial-label-match",
+   "citation-adjacency",
+   "decision-changing-omissions",
+   "moved-text-unchanged",
+   "changelog-truthful",
+   "review-scope-line-accuracy",
+   "unchanged-since-prior-approval"
+  ],
+  "preferences_revision": "2026-12-14.1",
+  "preferences_sha256": "ad427e7142994479a7b71690aeb295df1e053671c417507821075b7a1708ca63",
+  "findings": []
+ },
+ {
+  "role": "disease-specialist",
+  "chapter": "gu/prostate/localized-high-risk",
+  "content_hash": "a0b6c0807996036b89d748bf3f9448636380116d3dd5831ff21fe5fb141c5482",
+  "status": "approved",
+  "scope": "Round 3 final confirmation (prostate disease specialist). Recomputed the content hash with validate_reviews.content_hash; it matches algo-r3-hashes.json. To verify that nothing else changed since round 2, I copied the chapter to the scratchpad, replaced only the header 'Review scope:' line with its origin/main text and recomputed the hash. It reproduced the round-2 approved hash exactly, so the coordinator's Review scope rewrite is the only change. The new line is accurate: it starts with the 2026-12-14 algorithm and merged-sequencing review, says that review was independent by a disease specialist and a journal editor (specialist round 2 approved; prostate-editor-r2.json shows all prostate chapters approved), and keeps the prior scope verbatim after 'Earlier scope:'. No stale 'review pending' wording remains in the line. Algorithm content and all round-1 findings unchanged from the round-2 approval (all resolved).",
+  "checks": [
+   "EP-016",
+   "EP-001",
+   "EP-005",
+   "EP-006",
+   "EP-009",
+   "fidelity-to-sequencing-table",
+   "qualifiers-kept",
+   "label-status",
+   "trial-label-match",
+   "citation-adjacency",
+   "decision-changing-omissions",
+   "moved-text-unchanged",
+   "changelog-truthful",
+   "review-scope-line-accuracy",
+   "unchanged-since-prior-approval"
+  ],
+  "preferences_revision": "2026-12-14.1",
+  "preferences_sha256": "ad427e7142994479a7b71690aeb295df1e053671c417507821075b7a1708ca63",
+  "findings": [
+   {
+    "id": "PR-SP-lhr-1",
+    "severity": "minor",
+    "location": "Algorithm, ADT-duration branch label 'Do not shorten to' -> '6 months in high-risk disease'",
+    "issue": "Clinically correct (EORTC 22961), but the branch label is a sentence fragment split across two nodes.",
+    "fix": "Make it one action under the RT branch, e.g. 'Not 6 months in high-risk disease {EORTC 22961}[^1][^18]'.",
+    "status": "resolved",
+    "resolution": "Resolved: now the complete action 'Do not shorten ADT to 6 months {EORTC 22961}[^1][^18]' under '? Not supported in high-risk disease'."
+   },
+   {
+    "id": "PR-SP-lhr-2",
+    "severity": "minor",
+    "location": "Algorithm, '? Not standard' -> 'ADT monotherapy instead of local treatment[^12]'",
+    "issue": "As in adjuvant RT, the action reads like a recommendation; the negation is only in the parent label.",
+    "fix": "Reword as 'Not recommended: ADT monotherapy instead of local treatment'.",
+    "status": "resolved",
+    "resolution": "Resolved: 'Not recommended: ADT monotherapy instead of local treatment[^12]'."
+   }
+  ]
+ },
+ {
+  "role": "disease-specialist",
+  "chapter": "gu/prostate/localized-low-intermediate-risk",
+  "content_hash": "3d5894a4aa0ec50183237c5dfe7dfc473ec22ed5375ce82445f87fd206411c27",
+  "status": "approved",
+  "scope": "Round 3 final confirmation (prostate disease specialist). Recomputed the content hash with validate_reviews.content_hash; it matches algo-r3-hashes.json. To verify that nothing else changed since round 2, I copied the chapter to the scratchpad, replaced only the header 'Review scope:' line with its origin/main text and recomputed the hash. It reproduced the round-2 approved hash exactly, so the coordinator's Review scope rewrite is the only change. The new line is accurate: it starts with the 2026-12-14 algorithm and merged-sequencing review, says that review was independent by a disease specialist and a journal editor (specialist round 2 approved; prostate-editor-r2.json shows all prostate chapters approved), and keeps the prior scope verbatim after 'Earlier scope:'. No stale 'review pending' wording remains in the line. Algorithm content and all round-1 findings unchanged from the round-2 approval (all resolved).",
+  "checks": [
+   "EP-016",
+   "EP-001",
+   "EP-005",
+   "EP-006",
+   "EP-009",
+   "fidelity-to-sequencing-table",
+   "qualifiers-kept",
+   "label-status",
+   "trial-label-match",
+   "citation-adjacency",
+   "decision-changing-omissions",
+   "moved-text-unchanged",
+   "changelog-truthful",
+   "review-scope-line-accuracy",
+   "unchanged-since-prior-approval"
+  ],
+  "preferences_revision": "2026-12-14.1",
+  "preferences_sha256": "ad427e7142994479a7b71690aeb295df1e053671c417507821075b7a1708ca63",
+  "findings": []
+ },
+ {
+  "role": "disease-specialist",
+  "chapter": "gu/prostate/mCRPC",
+  "content_hash": "8bba61cf3390fae3a48c864c90128b2f26d92d4df35fb69c1b92599819754265",
+  "status": "approved",
+  "scope": "Round 3 final confirmation (prostate disease specialist). Recomputed the content hash with validate_reviews.content_hash; it matches algo-r3-hashes.json. To verify that nothing else changed since round 2, I copied the chapter to the scratchpad, replaced only the header 'Review scope:' line with its origin/main text and recomputed the hash. It reproduced the round-2 approved hash exactly, so the coordinator's Review scope rewrite is the only change. The new line is accurate: it starts with the 2026-12-14 algorithm and merged-sequencing review, says that review was independent by a disease specialist and a journal editor (specialist round 2 approved; prostate-editor-r2.json shows all prostate chapters approved), and keeps the prior scope verbatim after 'Earlier scope:'. No stale 'review pending' wording remains in the line. The mCRPC clause 'pembrolizumab TMB-high threshold corrected to >=13 mut/Mb per the current label' matches KEYTRUDA DailyMed setid 9333c79b-d487-4538-a9f0-71b91a02b287, Section 1.18, verified in round 2. Algorithm content and all round-1 findings unchanged from the round-2 approval (all resolved).",
+  "checks": [
+   "EP-016",
+   "EP-001",
+   "EP-005",
+   "EP-006",
+   "EP-009",
+   "fidelity-to-sequencing-table",
+   "qualifiers-kept",
+   "label-status",
+   "trial-label-match",
+   "citation-adjacency",
+   "decision-changing-omissions",
+   "moved-text-unchanged",
+   "changelog-truthful",
+   "label-verification-KEYTRUDA-1.18",
+   "review-scope-line-accuracy",
+   "unchanged-since-prior-approval"
+  ],
+  "preferences_revision": "2026-12-14.1",
+  "preferences_sha256": "ad427e7142994479a7b71690aeb295df1e053671c417507821075b7a1708ca63",
+  "findings": [
+   {
+    "id": "PR-SP-mcrpc-1",
+    "severity": "major",
+    "location": "Algorithm, branch 'Symptomatic bone-predominant, no visceral metastases' -> 'Enzalutamide + radium-223 with bone-protecting agent {PEACE-3}[^4]'",
+    "issue": "Dropped line-of-therapy qualifier that changes who gets the drug. PEACE-3 tested enzalutamide +/- radium-223 as first-line mCRPC therapy (chapter landmark row: '1L mCRPC bone mets'; primary abstract PMID 40450503: 'first-line therapy for mCRPC'). The branch sits beside the post-ARPI branches with no line qualifier, so it reads as applicable after prior ARPI, where enzalutamide is not supported by PEACE-3.",
+    "fix": "Split the node: keep 'Radium-223 x6; not with abiraterone {ALSYMPCA}' under the symptomatic branch, and label the combination 'First-line mCRPC, ARPI-naive for mCRPC: enzalutamide + radium-223 with bone-protecting agent {PEACE-3}[^4]' (or move it under the ARPI-naive branch).",
+    "status": "resolved",
+    "resolution": "Resolved: enzalutamide + radium-223 x6 {PEACE-3} now has its own branch, 'First-line mCRPC with bone metastases', matching the landmark row and PMID 40450503. Radium-223 alone stays under the symptomatic branch."
+   },
+   {
+    "id": "PR-SP-mcrpc-2",
+    "severity": "minor",
+    "location": "Algorithm, 'MSI-H/dMMR, or progression after standard options' -> 'Pembrolizumab (tumor-agnostic criteria), trial or supportive care[^19]'",
+    "issue": "Two populations share one action, so it can read as pembrolizumab after standard options regardless of MMR status.",
+    "fix": "Split: 'MSI-H/dMMR (tumor-agnostic criteria) -> Pembrolizumab' and 'After standard options -> Trial or supportive care'.",
+    "status": "resolved",
+    "resolution": "Resolved: split into 'MSI-H/dMMR (tumor-agnostic criteria)' -> Pembrolizumab and 'After standard options' -> Trial or supportive care."
+   },
+   {
+    "id": "PR-SP-mcrpc-3",
+    "severity": "minor",
+    "location": "Algorithm, Khalaf node 'Abiraterone then enzalutamide favored for PSA; no OS gain'",
+    "issue": "Chapter says the trial 'did not demonstrate an OS advantage'. 'No OS gain' reads as evidence of absence (EP-009).",
+    "fix": "Use 'OS advantage not shown'.",
+    "status": "resolved",
+    "resolution": "Resolved: 'Abiraterone then enzalutamide; OS advantage not shown {Khalaf}'."
+   },
+   {
+    "id": "PR-SP-mcrpc-4",
+    "severity": "minor",
+    "location": "Algorithm overall (39 nodes; author flag)",
+    "issue": "39 nodes is acceptable for mCRPC: the branches are distinct decision points and none is redundant with another. The second root (SWITCH, Khalaf, CONTACT-02) duplicates the 'Steroid switch and sequential ARPIs' prose directly below, though.",
+    "fix": "Optional: drop the second root to get about 32 nodes, and rely on the prose. Not required for approval once PR-SP-mcrpc-1 is fixed.",
+    "status": "resolved",
+    "resolution": "Resolved: the author's reason is accepted. This was optional; the off-label root keeps SWITCH, Khalaf and CONTACT-02 visible. 42 nodes is acceptable for mCRPC because every branch is a distinct decision point."
+   },
+   {
+    "id": "PR-SP-mcrpc-5",
+    "severity": "minor",
+    "location": "Algorithm, 'PSMA-positive on approved PSMA PET' -> '177Lu-PSMA-617 up to 6 doses; compared with ARPI switch {PSMAfore}'",
+    "issue": "Consistent with the chapter. The current PLUVICTO Section 1.2 limits the taxane-naive use to patients 'considered appropriate to delay taxane-based chemotherapy'. The parent decision node implies this but does not say it.",
+    "fix": "Optional: add 'taxane deferral appropriate' to the branch label.",
+    "status": "resolved",
+    "resolution": "Resolved: 'PSMA-positive on approved PSMA PET, taxane deferral appropriate', matching PLUVICTO Section 1.2 (setid 14908037-2892-4d98-a053-253ce35afb1a)."
+   }
+  ]
+ },
+ {
+  "role": "disease-specialist",
+  "chapter": "gu/prostate/mHSPC",
+  "content_hash": "bd99e5497c4b763751df4aa79c6fe6a771c68f27d87eea9241363143ea54ce20",
+  "status": "approved",
+  "scope": "Round 3 final confirmation (prostate disease specialist). Recomputed the content hash with validate_reviews.content_hash; it matches algo-r3-hashes.json. To verify that nothing else changed since round 2, I copied the chapter to the scratchpad, replaced only the header 'Review scope:' line with its origin/main text and recomputed the hash. It reproduced the round-2 approved hash exactly, so the coordinator's Review scope rewrite is the only change. The new line is accurate: it starts with the 2026-12-14 algorithm and merged-sequencing review, says that review was independent by a disease specialist and a journal editor (specialist round 2 approved; prostate-editor-r2.json shows all prostate chapters approved), and keeps the prior scope verbatim after 'Earlier scope:'. No stale 'review pending' wording remains in the line. Algorithm content and all round-1 findings unchanged from the round-2 approval (all resolved).",
+  "checks": [
+   "EP-016",
+   "EP-001",
+   "EP-005",
+   "EP-006",
+   "EP-009",
+   "fidelity-to-sequencing-table",
+   "qualifiers-kept",
+   "label-status",
+   "trial-label-match",
+   "citation-adjacency",
+   "decision-changing-omissions",
+   "moved-text-unchanged",
+   "changelog-truthful",
+   "review-scope-line-accuracy",
+   "unchanged-since-prior-approval"
+  ],
+  "preferences_revision": "2026-12-14.1",
+  "preferences_sha256": "ad427e7142994479a7b71690aeb295df1e053671c417507821075b7a1708ca63",
+  "findings": [
+   {
+    "id": "PR-SP-mhspc-1",
+    "severity": "minor",
+    "location": "Algorithm, triplet decision '? Triplet at presentation; tested vs ADT + docetaxel, not doublet' (author flag)",
+    "issue": "Clinically accurate and matches the table row 'De novo high-volume/high-risk and chemotherapy fit'. But the decision label is really an evidence caveat, and the actual choice (which ARPI partner goes with docetaxel) is left unstated.",
+    "fix": "Reword the decision as '? ARPI partner with docetaxel x6' and move the caveat into the parent branch: 'De novo high volume/high risk, docetaxel-fit; triplets beat ADT + docetaxel, not a doublet'.",
+    "status": "resolved",
+    "resolution": "Resolved: the parent branch now carries the comparator caveat, and the decision is '? Which triplet partner with docetaxel x6', with darolutamide (on label) and abiraterone (trial/guideline basis) branches. [^52] matches the chapter's docetaxel-intensification row, which cites [^1][^2][^52][^50] for the same statement."
+   },
+   {
+    "id": "PR-SP-mhspc-2",
+    "severity": "minor",
+    "location": "Algorithm, 'Selected low-volume or oligometastatic' -> 'Add prostate RT or MDT ...[^2][^14]'",
+    "issue": "Faithful to the chapter bullet and its citations. Gap note: the chapter has no low-volume prostate-RT randomized source (e.g. STAMPEDE arm H), and PEACE-1's abiraterone analysis [^2] supports the RT node only weakly.",
+    "fix": "No algorithm change; route to currency gaps/research tasks.",
+    "status": "resolved",
+    "resolution": "Resolved: no algorithm change, as advised. The gap is recorded in docs/gu-reviews/currency-gaps-prostate.md (mHSPC row)."
+   }
+  ]
+ },
+ {
+  "role": "disease-specialist",
+  "chapter": "gu/prostate/neuroendocrine-small-cell",
+  "content_hash": "0357f66236f5f8f7880657095dbee11f9a9d1d5b9e195251243f4f233eed6102",
+  "status": "approved",
+  "scope": "Round 3 final confirmation (prostate disease specialist). Recomputed the content hash with validate_reviews.content_hash; it matches algo-r3-hashes.json. To verify that nothing else changed since round 2, I copied the chapter to the scratchpad, replaced only the header 'Review scope:' line with its origin/main text and recomputed the hash. It reproduced the round-2 approved hash exactly, so the coordinator's Review scope rewrite is the only change. The new line is accurate: it starts with the 2026-12-14 algorithm and merged-sequencing review, says that review was independent by a disease specialist and a journal editor (specialist round 2 approved; prostate-editor-r2.json shows all prostate chapters approved), and keeps the prior scope verbatim after 'Earlier scope:'. No stale 'review pending' wording remains in the line. Algorithm content and all round-1 findings unchanged from the round-2 approval (all resolved).",
+  "checks": [
+   "EP-016",
+   "EP-001",
+   "EP-005",
+   "EP-006",
+   "EP-009",
+   "fidelity-to-sequencing-table",
+   "qualifiers-kept",
+   "label-status",
+   "trial-label-match",
+   "citation-adjacency",
+   "decision-changing-omissions",
+   "moved-text-unchanged",
+   "changelog-truthful",
+   "review-scope-line-accuracy",
+   "unchanged-since-prior-approval"
+  ],
+  "preferences_revision": "2026-12-14.1",
+  "preferences_sha256": "ad427e7142994479a7b71690aeb295df1e053671c417507821075b7a1708ca63",
+  "findings": [
+   {
+    "id": "PR-SP-nepc-1",
+    "severity": "minor",
+    "location": "Algorithm, 'Predominant pure NEPC / small-cell' -> 'Platinum + etoposide (off label) or trial; no prostate phase III {Aparicio}'",
+    "issue": "In Aparicio, etoposide-cisplatin was the salvage regimen; the frontline regimen was carboplatin-docetaxel. The chapter grounds frontline EP in EAU and small-cell lung protocols, so this trial label overstates Aparicio's support for frontline EP.",
+    "fix": "Drop {Aparicio} from this node and cite [^1] (EAU, SCLC-extrapolated), or qualify it as 'Aparicio salvage schedule'.",
+    "status": "resolved",
+    "resolution": "Resolved: {Aparicio} removed from frontline platinum-etoposide; the node cites [^1] '(off label; SCLC-extrapolated)'. {Aparicio} remains, correctly, on the taxane-platinum branch."
+   }
+  ]
+ },
+ {
+  "role": "disease-specialist",
+  "chapter": "gu/prostate/nmCRPC",
+  "content_hash": "b86f8128e2e292726b7875f3ed17b10c0f92baea9ee454074167eb5b5e8df40a",
+  "status": "approved",
+  "scope": "Round 3 final confirmation (prostate disease specialist). Recomputed the content hash with validate_reviews.content_hash; it matches algo-r3-hashes.json. To verify that nothing else changed since round 2, I copied the chapter to the scratchpad, replaced only the header 'Review scope:' line with its origin/main text and recomputed the hash. It reproduced the round-2 approved hash exactly, so the coordinator's Review scope rewrite is the only change. The new line is accurate: it starts with the 2026-12-14 algorithm and merged-sequencing review, says that review was independent by a disease specialist and a journal editor (specialist round 2 approved; prostate-editor-r2.json shows all prostate chapters approved), and keeps the prior scope verbatim after 'Earlier scope:'. No stale 'review pending' wording remains in the line. The mCRPC clause 'pembrolizumab TMB-high threshold corrected to >=13 mut/Mb per the current label' matches KEYTRUDA DailyMed setid 9333c79b-d487-4538-a9f0-71b91a02b287, Section 1.18, verified in round 2. Algorithm content and all round-1 findings unchanged from the round-2 approval (all resolved).",
+  "checks": [
+   "EP-016",
+   "EP-001",
+   "EP-005",
+   "EP-006",
+   "EP-009",
+   "fidelity-to-sequencing-table",
+   "qualifiers-kept",
+   "label-status",
+   "trial-label-match",
+   "citation-adjacency",
+   "decision-changing-omissions",
+   "moved-text-unchanged",
+   "changelog-truthful",
+   "label-verification-KEYTRUDA-1.18",
+   "review-scope-line-accuracy",
+   "unchanged-since-prior-approval"
+  ],
+  "preferences_revision": "2026-12-14.1",
+  "preferences_sha256": "ad427e7142994479a7b71690aeb295df1e053671c417507821075b7a1708ca63",
+  "findings": [
+   {
+    "id": "PR-SP-nmcrpc-1",
+    "severity": "minor",
+    "location": "Algorithm, '? Pivotal-trial population' branches",
+    "issue": "The branches present trial features as if they distinguished the agents, but only seizure history really does. 'SPARTAN: pelvic N1 <2 cm allowed' omits that ARAMIS also allowed pelvic nodes <2 cm (stated in the chapter's own M0-definition row). 'ARAMIS: PSA >=2, ECOG 0-1' implies the other trials did not require these, but PROSPER and SPARTAN also required PSA >=2 ng/mL (reviewer knowledge; not recorded in the chapter).",
+    "fix": "Keep a seizure-history branch (enzalutamide excluded it; ARAMIS allowed it). Move the shared criteria to the parent label: 'PSADT <=10 mo, conventional M0; pelvic N1 <2 cm allowed (SPARTAN, ARAMIS)'.",
+    "status": "resolved",
+    "resolution": "Resolved: the shared criteria are in the parent ('PSADT <=10 months; pelvic N1 <2 cm allowed (SPARTAN, ARAMIS)'), and seizure history is kept as the distinguishing qualifier. The ARAMIS PSA/ECOG detail was removed rather than adding unsourced PROSPER/SPARTAN criteria; that is acceptable."
+   },
+   {
+    "id": "PR-SP-nmcrpc-2",
+    "severity": "minor",
+    "location": "Algorithm, 'PSMA-positive, conventional-imaging M0' branch",
+    "issue": "It sits beside the PSADT branches, so it reads as a separate population. It is really a modifier within the PSADT <=10 months group.",
+    "fix": "Nest it under the PSADT <=10 months branch.",
+    "status": "resolved",
+    "resolution": "Resolved: the PSMA-only qualifier moved to the root action ('PSMA-only lesions do not bar ARPI[^20]')."
+   }
+  ]
+ },
+ {
+  "role": "disease-specialist",
+  "chapter": "gu/prostate/oligorecurrent",
+  "content_hash": "15584af9c15c4c6c06f8d6ecf739a012347051c6a2a74f94fa46e75efb7ee64e",
+  "status": "approved",
+  "scope": "Round 3 final confirmation (prostate disease specialist). Recomputed the content hash with validate_reviews.content_hash; it matches algo-r3-hashes.json. To verify that nothing else changed since round 2, I copied the chapter to the scratchpad, replaced only the header 'Review scope:' line with its origin/main text and recomputed the hash. It reproduced the round-2 approved hash exactly, so the coordinator's Review scope rewrite is the only change. The new line is accurate: it starts with the 2026-12-14 algorithm and merged-sequencing review, says that review was independent by a disease specialist and a journal editor (specialist round 2 approved; prostate-editor-r2.json shows all prostate chapters approved), and keeps the prior scope verbatim after 'Earlier scope:'. No stale 'review pending' wording remains in the line. Algorithm content and all round-1 findings unchanged from the round-2 approval (all resolved).",
+  "checks": [
+   "EP-016",
+   "EP-001",
+   "EP-005",
+   "EP-006",
+   "EP-009",
+   "fidelity-to-sequencing-table",
+   "qualifiers-kept",
+   "label-status",
+   "trial-label-match",
+   "citation-adjacency",
+   "decision-changing-omissions",
+   "moved-text-unchanged",
+   "changelog-truthful",
+   "review-scope-line-accuracy",
+   "unchanged-since-prior-approval"
+  ],
+  "preferences_revision": "2026-12-14.1",
+  "preferences_sha256": "ad427e7142994479a7b71690aeb295df1e053671c417507821075b7a1708ca63",
+  "findings": [
+   {
+    "id": "PR-SP-oligo-1",
+    "severity": "major",
+    "location": "Algorithm, branch 'Asymptomatic, selected, prioritizing ADT deferral' -> 'MDT alone or surveillance, preferably in trial {STOMP}{ORIOLE}'",
+    "issue": "Dropped qualifier that changes who forgoes ADT. The chapter's staging text says 'STOMP/ORIOLE studied <=3 lesions'. Without that limit, the branch extends ADT-free MDT or surveillance to any asymptomatic recurrence pattern.",
+    "fix": "Label the branch 'Asymptomatic, <=3 lesions, prioritizing ADT deferral' (cite [^1][^2][^3] as now).",
+    "status": "resolved",
+    "resolution": "Resolved: 'Asymptomatic, <=3 lesions, prioritizing ADT deferral', matching the chapter staging text."
+   }
+  ]
+ },
+ {
+  "role": "disease-specialist",
+  "chapter": "gu/prostate/persistent-psa-pn1",
+  "content_hash": "4e03e23dc9cb98a913f78fb6b16773e40e10396af5b64d3cc377c3fc31c52196",
+  "status": "approved",
+  "scope": "Round 3 final confirmation (prostate disease specialist). Recomputed the content hash with validate_reviews.content_hash; it matches algo-r3-hashes.json. To verify that nothing else changed since round 2, I copied the chapter to the scratchpad, replaced only the header 'Review scope:' line with its origin/main text and recomputed the hash. It reproduced the round-2 approved hash exactly, so the coordinator's Review scope rewrite is the only change. The new line is accurate: it starts with the 2026-12-14 algorithm and merged-sequencing review, says that review was independent by a disease specialist and a journal editor (specialist round 2 approved; prostate-editor-r2.json shows all prostate chapters approved), and keeps the prior scope verbatim after 'Earlier scope:'. No stale 'review pending' wording remains in the line. Algorithm content and all round-1 findings unchanged from the round-2 approval (all resolved).",
+  "checks": [
+   "EP-016",
+   "EP-001",
+   "EP-005",
+   "EP-006",
+   "EP-009",
+   "fidelity-to-sequencing-table",
+   "qualifiers-kept",
+   "label-status",
+   "trial-label-match",
+   "citation-adjacency",
+   "decision-changing-omissions",
+   "moved-text-unchanged",
+   "changelog-truthful",
+   "review-scope-line-accuracy",
+   "unchanged-since-prior-approval"
+  ],
+  "preferences_revision": "2026-12-14.1",
+  "preferences_sha256": "ad427e7142994479a7b71690aeb295df1e053671c417507821075b7a1708ca63",
+  "findings": []
+ },
+ {
+  "role": "disease-specialist",
+  "chapter": "gu/prostate/salvage-radiotherapy-post-prostatectomy",
+  "content_hash": "93cdcd59529a01c902d25a7020cd0d6de095c7f68ca0774f76afa7cb627b78da",
+  "status": "approved",
+  "scope": "Round 3 final confirmation (prostate disease specialist). Recomputed the content hash with validate_reviews.content_hash; it matches algo-r3-hashes.json. To verify that nothing else changed since round 2, I copied the chapter to the scratchpad, replaced only the header 'Review scope:' line with its origin/main text and recomputed the hash. It reproduced the round-2 approved hash exactly, so the coordinator's Review scope rewrite is the only change. The new line is accurate: it starts with the 2026-12-14 algorithm and merged-sequencing review, says that review was independent by a disease specialist and a journal editor (specialist round 2 approved; prostate-editor-r2.json shows all prostate chapters approved), and keeps the prior scope verbatim after 'Earlier scope:'. No stale 'review pending' wording remains in the line. Algorithm content and all round-1 findings unchanged from the round-2 approval (all resolved).",
+  "checks": [
+   "EP-016",
+   "EP-001",
+   "EP-005",
+   "EP-006",
+   "EP-009",
+   "fidelity-to-sequencing-table",
+   "qualifiers-kept",
+   "label-status",
+   "trial-label-match",
+   "citation-adjacency",
+   "decision-changing-omissions",
+   "moved-text-unchanged",
+   "changelog-truthful",
+   "review-scope-line-accuracy",
+   "unchanged-since-prior-approval"
+  ],
+  "preferences_revision": "2026-12-14.1",
+  "preferences_sha256": "ad427e7142994479a7b71690aeb295df1e053671c417507821075b7a1708ca63",
+  "findings": []
+ }
+]

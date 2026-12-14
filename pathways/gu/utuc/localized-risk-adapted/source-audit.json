@@ -2,7 +2,7 @@
   "schema_version": 1,
   "setting_id": "gu/utuc/localized-risk-adapted",
   "searched_at": "2026-10-21",
-  "review_scope": "Kidney preservation versus radical nephroureterectomy, chemoablation and surveillance for localized UTUC; 2026-10-21 scoped update: disease-state definition and all landmark planned treatment/response durations; other claims retain prior review scope; 2026-10-21 handbook clinical-front-matter and operational prescribing expansion; independent review pending",
+  "review_scope": "Kidney preservation versus radical nephroureterectomy, chemoablation and surveillance for localized UTUC; 2026-10-21 scoped update: disease-state definition and all landmark planned treatment/response durations; other claims retain prior review scope; 2026-10-21 handbook clinical-front-matter and operational prescribing expansion; independent review pending | 2026-12-14 algorithm pass (claude-author-gu-urothelial-algorithm-20261214): added the EP-016 treatment-algorithm figure at the top of Treatment selection and sequencing, restating the chapter's sequencing rows with their existing citations and merged Therapy sequencing into it as \"Sequencing across lines\" unchanged; no clinical content changed; review dates unchanged; independent review pending. | 2026-12-14 round-1 revision (claude-author-gu-urothelial-algorithm-20261214): algorithm revised to address round-1 specialist and editor findings, restating existing chapter content; algo-src ledger stubs completed where a duplicate full entry exists.",
   "queries": [
     {
       "query": "OLYMPUS mitomycin reverse thermal gel trial",
@@ -891,6 +891,20 @@
       "limitations": [
         "Independent review revision; source-specific access boundaries retained."
       ]
+    },
+    {
+      "id": "algo-1",
+      "file": "evidence.md",
+      "section": "Treatment selection and sequencing",
+      "text": "Localized upper-tract urothelial carcinoma: Risk and anatomy; Low risk, technically accessible; Endoscopic ablation → Second-look ureteroscopy within 8 weeks; Low risk, distal ureter; Endoscopic management or distal ureterectomy + reimplantation; Biopsy-proven low-grade pyelocalyceal (OLYMPUS: 5–15 mm); Mitomycin gel weekly ×6 → CR at 3 months: optional monthly ×≤11 (OLYMPUS); High-risk localized; RNU + bladder cuff; consider nodal dissection; Medical oncology before RNU if neoadjuvant cisplatin considered; Imperative renal preservation; Selected kidney-sparing treatment; higher progression risk; After local treatment; Upgrading, invasion, incomplete clearance or uncontrollable recurrence; Reassess for RNU and systemic treatment; RNU completed; Review pT/pN for adjuvant pathway → Single postoperative intravesical chemo when appropriate; Before any upper-tract instillation: exclude infection, leakage, obstruction",
+      "source_ids": [
+        "local-1",
+        "local-2",
+        "local-4",
+        "handbook-20261021-jelmyto"
+      ],
+      "location": "Algorithm restates sequencing table rows; see cited source locations",
+      "verification": "author-source-checked-review-pending"
     }
   ],
   "readouts": [

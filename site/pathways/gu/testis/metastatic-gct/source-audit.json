@@ -643,6 +643,21 @@
       "limitations": [
         "Independent review revision; source-specific access boundaries retained."
       ]
+    },
+    {
+      "id": "algo-1",
+      "file": "evidence.md",
+      "section": "Treatment selection and sequencing",
+      "text": "Metastatic testicular germ cell tumor, first line: IGCCCG risk from prechemotherapy AFP, hCG, LDH and sites; IGCCCG group; Good-risk seminoma or NSGCT; Bleomycin usable; BEP × 3, fixed course (EORTC/MRC); Bleomycin contraindicated; EP × 4; Intermediate-risk seminoma or intermediate/poor-risk NSGCT; Bleomycin usable; BEP × 4; Poor-risk NSGCT: marker decline after BEP cycle 1; Favorable decline; Complete BEP × 4; Unfavorable decline; Germ-cell center; consider marker-directed intensification (OS not significant) (GETUG-13); Bleomycin contraindicated; VIP × 4 + primary G-CSF, expert center; After chemotherapy: response assessment -> Residual-mass management",
+      "source_ids": [
+        "local-1",
+        "local-2",
+        "local-3",
+        "local-4",
+        "local-5"
+      ],
+      "location": "Algorithm restates sequencing table rows; see cited source locations",
+      "verification": "author-source-checked-review-pending"
     }
   ],
   "limitations": [],
@@ -752,7 +767,7 @@
       }
     }
   ],
-  "review_scope": "2026-10-21 diagnostic/staging/workup, testing and practical-prescribing additions; prior audited trial readouts retained. Independent specialist/editor review pending.",
+  "review_scope": "2026-10-21 diagnostic/staging/workup, testing and practical-prescribing additions; prior audited trial readouts retained. Independent specialist/editor review pending. | 2026-12-14 algorithm pass (claude-author-gu-kidney-testis-algorithm-20261214): added the EP-016 treatment-algorithm figure at the top of Treatment selection and sequencing, restating the chapter's sequencing rows with their existing citations, and merged the duplicate Therapy sequencing section; revised after round-1 specialist and editor review; no clinical content changed; review dates unchanged; independent re-review pending.",
   "searched_at": "2026-10-21",
   "prior_review_scopes": [
     "Review scope: Landmark treatment/response duration and explicit disease-state definition; unchanged sections retain their prior review."

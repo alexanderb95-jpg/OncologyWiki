@@ -23,3 +23,20 @@ Status: first three-report issue published in Site version 19 with synchronized 
 ## RT-008 — Comprehensive lung reference
 
 Status: all 20 chapters and the lung conference item approved locally and synced to the Site checkout on 2026-12-14; hosted publication and evidence-database refresh pending (Sites publishing tools unavailable in the authoring session). Requested 2026-12-13. Add 20 NSCLC, SCLC and shared-testing chapters with deeper sequencing, dedicated molecular chapters and decision-linked landmark evidence, plus lung conference highlights. Track reviewed batches in data/lung-implementation.json. Completion requires primary-source and eligibility review, independent specialist/editor approvals, guideline-reference scope disclosure, hosted publication and database synchronization. Existing GU and sarcoma work remains outside this request.
+
+## RT-009 — GU currency gaps found during the algorithm pass
+
+Status: pending retrieval. Requested 2026-12-14 (EP-016 GU algorithm pass). Author and reviewer agents listed evidence that may be newer than, or missing from, the GU chapters. Every item is unverified until its primary source is read. The full lists are in docs/gu-reviews/currency-gaps-prostate.md, docs/gu-reviews/currency-gaps-urothelial.md and docs/gu-reviews/currency-gaps-kidney-testis.md. Reviewer gap notes to add to those lists:
+
+- Neoadjuvant MIBC: no sequencing row for cisplatin chemotherapy alone (GC or ddMVAC); VOLGA appears only in Upcoming research.
+- Metastatic UC: confirm first-line coverage for patients ineligible for both platinum and EV + pembrolizumab.
+- NMIBC: cretostimogene is not in the sequencing table.
+- Variant bladder: EAU 2026 §6.5.2.a notes a database analysis finding no survival benefit from adjuvant chemotherapy in mixed histological subtypes; candidate addition.
+- Metastatic GCT: EP ×4 as an equal good-risk alternative to BEP ×3 (the chapter currently limits it to bleomycin contraindication).
+- Oligometastatic RCC: active surveillance (Rini phase II) is in the evidence but not in the sequencing table.
+- mHSPC: no source for low-volume prostate RT (e.g. STAMPEDE arm H); consider moving the PEACE-1 and CAPItello-281 ESMO 2026 readouts from Upcoming research to Landmark evidence.
+- Treatment toxicity: the current Padcev label holds for grade 2 pneumonitis and persistent grade 2 skin reactions; the current Balversa central serous retinopathy row (eye exam within 2 weeks, 14-day restart rule, no separate RPED row).
+- Ledgers: mRCC sources 1–9 lack checked locations, and eight older mRCC claims have no source_ids; several urothelial guideline stubs (EAU/AUA neoadjuvant, EAU–ESMO variant consensus, AUA/SUO UTUC adjuvant) lack locations.
+- Presentation-only: missing spaces in older text (SUNNIFORECAST bullets, testis tables); duplicated sequencing lists in mCRPC, mHSPC and adjuvant RT.
+
+Completion requires primary-source reading, chapter and ledger updates, and independent final-hash specialist/editor approvals.

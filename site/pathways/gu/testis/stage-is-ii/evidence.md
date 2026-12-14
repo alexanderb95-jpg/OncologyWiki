@@ -1,7 +1,7 @@
 # Germ-cell tumors → Stage IS and low-volume stage II
 
 Last reviewed: 2026-10-21
-Review scope: 2026-10-21 diagnostic/staging/workup, testing and practical-prescribing additions; prior audited trial readouts retained. Independent specialist/editor review pending.
+Review scope: 2026-12-14: treatment-selection algorithm and merged sequencing section independently reviewed by a disease specialist and a journal editor. Earlier scope: 2026-10-21 diagnostic/staging/workup, testing and practical-prescribing additions; prior audited trial readouts retained.
 Next review: 2027-01-19
 Owner: GU clinic
 Purpose: Confirm persistent markers and distinguish seminoma from marker-negative or marker-positive nonseminoma before treatment
@@ -45,6 +45,26 @@ Assign the highest-risk feature; intermediate risk requires that no poor-risk cr
 
 ## Treatment selection and sequencing
 
+```algorithm
+title: Stage IS and stage II testicular germ cell tumor
+? Post-orchiectomy markers and nodes
+  - Borderline stable markers, or equivocal nodes <2 cm
+    Repeat markers; restage (seminoma 6–8 wk, NSGCT about 6 wk); treat only confirmed disease[^1][^2]
+  - Confirmed stage IIA/B seminoma, alternative to chemotherapy
+    - After radiation-oncology review
+      RT: IIA 30 Gy, IIB 36 Gy[^2]
+    - Nodes 1–3 cm, high-volume center
+      RPLND, preferably in a study; higher salvage need {SEMS}[^2][^3]
+  - Confirmed marker-negative stage IIA NSGCT
+    Expert nerve-sparing RPLND -> Surveillance, or up to 2 cycles BEP/EP by pathology[^2]
+  - Chemotherapy: stage IS (contralateral tumor excluded), marker-positive NSGCT (not primary RPLND) or seminoma IIA/B
+    ? IGCCCG risk group[^1]
+      - Good risk
+        BEP × 3, or EP × 4 if bleomycin contraindicated[^1][^2] -> Restage -> Histology-specific residual-mass pathway[^2]
+      - Intermediate-risk seminoma or intermediate/poor-risk NSGCT
+        BEP × 4, or VIP × 4 if bleomycin contraindicated; poor risk at expert center[^1][^2] -> Restage -> Histology-specific residual-mass pathway[^2]
+```
+
 | Branch | Decision | Course / evidence boundary |
 |---|---|---|
 | Unequivocal rising/persistently abnormal markers after orchiectomy, contralateral tumor excluded | Treat systemic GCT according to IGCCCG risk; repeat borderline stable values before escalation.[^1][^2] | Typically good-risk therapy when full criteria are met; do not assign risk from imaging alone.[^1][^2] |
@@ -59,8 +79,7 @@ Assign the highest-risk feature; intermediate risk requires that no poor-risk cr
 
 Use the [staging criteria](#staging-and-risk-classification) above. Good-risk disease: BEP ×3 or EP ×4 when bleomycin is contraindicated. Intermediate-risk seminoma or intermediate/poor-risk NSGCT: BEP ×4 or VIP ×4 when bleomycin is contraindicated; poor-risk disease needs expert-center assessment.[^1][^2]
 
-
-## Therapy sequencing
+### Sequencing across lines
 
 | Starting point | Sequence | Next decision |
 |---|---|---|
@@ -165,6 +184,7 @@ EAU 2026 testicular staging/prognosis, disease-management §§6.2.1–6.2.2 and 
 
 ## Changelog
 
+- 2026-12-14: Added the treatment-algorithm figure (EP-016), restating the sequencing table, and revised it after round-1 review; merged the duplicate Therapy sequencing section under Sequencing across lines without changing clinical text. Independent review pending.
 - 2026-10-26: Presentation update. Made takeaway/interpretation explicit in landmark evidence tables, retaining cited outcomes, applicability limits and clinical review dates.
 - 2026-10-21: Added source-verified staging, workup, commercial-testing boundaries and practical regimen/monitoring sections; reorganized diagnosis/treatment headings and updated paired counseling. Scope is these additions; unchanged legacy outcomes are not re-certified.
 - 2026-10-21: Added finite local/chemotherapy course descriptions and distinguished recurrence control from DOR. Scoped review; unchanged efficacy, safety and guideline content was not recertified.

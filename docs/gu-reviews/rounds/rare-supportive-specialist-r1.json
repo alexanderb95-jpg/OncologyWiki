@@ -1,0 +1,170 @@
+[
+ {
+  "role": "disease-specialist",
+  "chapter": "gu/penile/advanced",
+  "content_hash": "fb202f9db4ed4460eab60f4cc10becbcd22171ef953cd164225279ed1c89a49f",
+  "status": "changes-requested",
+  "scope": "Reviewed the fenced algorithm block under Treatment selection and sequencing node by node against the chapter's sequencing/options tables and text (read in full), the heading move/rename (diffed against origin/main; text unchanged apart from the heading), the 2026-12-14 EP-016 changelog line, and source-audit claim algo-1 (source_ids cross-checked against every [^n] in the block). Block parsed with build_wiki.parse_algorithm without writing output (passes). Content hash recomputed with validate_reviews.content_hash; matches algo-r1-hashes.json. scripts/check_chapter_draft.py reports missing-section failures for this chapter that are pre-existing on origin/main (not introduced by this pass). Rest of chapter not re-reviewed (approved at prior hash). Labels read: DailyMed KEYTRUDA setid 9333c79b-d487-4538-a9f0-71b91a02b287 (Revised 10/2026), Section 1.8 MSI-H/dMMR and 1.18 TMB-H [>=13 mut/Mb] by FDA-authorized test, progressed after prior treatment, no satisfactory alternative; Table 1 duration up to 24 months. 19 nodes. Author flag 'Pagliaro TIP': acceptable; there is no trial acronym and the label matches the Landmark evidence row name.",
+  "checks": [
+   "EP-016",
+   "EP-001",
+   "EP-005",
+   "EP-006",
+   "EP-007",
+   "fidelity-to-sequencing-table",
+   "qualifier-retention",
+   "label-status",
+   "trial-label-match",
+   "citation-adjacency",
+   "decision-changing-omissions",
+   "move-unchanged",
+   "changelog-truthful"
+  ],
+  "preferences_revision": "2026-12-14.1",
+  "preferences_sha256": "ad427e7142994479a7b71690aeb295df1e053671c417507821075b7a1708ca63",
+  "findings": [
+   {
+    "id": "ALG-SP-penile-1",
+    "severity": "major",
+    "location": "algorithm, branch 'Qualifying MSI-H/dMMR or TMB-H' and its pembrolizumab action",
+    "issue": "The node drops the biomarker cut-off and assay requirement that the chapter (Commercial tests; FDA tissue-agnostic option) and the current label state: TMB-H means >=13 mut/Mb by an FDA-authorized test (corrected from >=10 on 2026-10-28), MSI-H/dMMR also by an FDA-authorized test, and both require progression after prior treatment with no satisfactory alternative. 'Qualifying' hides the threshold that decides who gets the drug; a reader could apply the old >=10 or an arbitrary NGS TMB value, which the chapter explicitly warns against.",
+    "fix": "Branch: 'MSI-H/dMMR or TMB >=13 mut/Mb, FDA-authorized test'. Action: 'Pembrolizumab up to 24 months if no satisfactory alternative (tissue-agnostic label)[^6][^9]'.",
+    "status": "open"
+   },
+   {
+    "id": "ALG-SP-penile-2",
+    "severity": "minor",
+    "location": "algorithm, action 'TIP x4, every 3–4 weeks -> Restage'",
+    "issue": "The sequencing table's strategy is 'neoadjuvant cisplatin/taxane-based chemotherapy', with TIP as the protocol example and no randomized proof that it beats another sequence. The node presents TIP as the only option.",
+    "fix": "'Cisplatin/taxane induction, e.g. TIP x4 q3–4 wk -> Restage {Pagliaro TIP}[^1][^2]'.",
+    "status": "open"
+   },
+   {
+    "id": "ALG-SP-penile-3",
+    "severity": "minor",
+    "location": "algorithm, branch 'cN3, unfit for multiagent chemotherapy'",
+    "issue": "The table's boundary 'avoid routine debulking-first surgery for fixed groin/pelvic disease' is the decision-relevant caution for this branch and is omitted.",
+    "fix": "Append 'no debulking-first surgery' to the action, or add it as a short child action citing [^1].",
+    "status": "open"
+   }
+  ]
+ },
+ {
+  "role": "disease-specialist",
+  "chapter": "gu/supportive/biomarker-testing",
+  "content_hash": "b42eac4d285f272713513db9a403ad3b535488eb18418d94bcdd1692d8e060f9",
+  "status": "approved",
+  "scope": "Reviewed the fenced algorithm block under Treatment selection and sequencing node by node against the chapter's sequencing/options tables and text (read in full), the heading move/rename (diffed against origin/main; text unchanged apart from the heading), the 2026-12-14 EP-016 changelog line, and source-audit claim algo-1 (source_ids cross-checked against every [^n] in the block). Block parsed with build_wiki.parse_algorithm without writing output (passes). Content hash recomputed with validate_reviews.content_hash; matches algo-r1-hashes.json. scripts/check_chapter_draft.py reports missing-section failures for this chapter that are pre-existing on origin/main (not introduced by this pass). Rest of chapter not re-reviewed (approved at prior hash). Rename of '## Therapy sequencing' to '## Treatment selection and sequencing' checked; following bullets unchanged. Labels read: DailyMed BALVERSA setid 2a8aa5c0-6c92-4566-8c45-e8f4d1fc20ee (Revised 10/2025), Section 1: la/mUC with susceptible FGFR3 alterations, progressed on or after >=1 prior systemic line; Limitation of Use: not recommended for patients eligible for and not having received prior PD-1/PD-L1 therapy. Erdafitinib node matches. RCC age <=46 and UTUC EAU weak-recommendation wording match the chapter. 23 nodes.",
+  "checks": [
+   "EP-016",
+   "EP-001",
+   "EP-007",
+   "EP-009",
+   "fidelity-to-sequencing-table",
+   "qualifier-retention",
+   "label-status",
+   "citation-adjacency",
+   "decision-changing-omissions",
+   "move-unchanged",
+   "changelog-truthful"
+  ],
+  "preferences_revision": "2026-12-14.1",
+  "preferences_sha256": "ad427e7142994479a7b71690aeb295df1e053671c417507821075b7a1708ca63",
+  "findings": [
+   {
+    "id": "ALG-SP-biomarker-1",
+    "severity": "minor",
+    "location": "algorithm, UTUC action chain",
+    "issue": "'MMR/MSI tumor screening -> Germline testing if hereditary disease suspected' reads as if germline testing follows tumor screening. In the chapter, clinical suspicion of Lynch leads to germline testing on its own, and a dMMR/MSI-H screen then goes through the germline pathway. The node is also about 14 words long.",
+    "fix": "Split it into two branches: 'Suspected Lynch (personal/family history) -> Germline testing[^3]'; 'No suspicion -> MMR/MSI tumor screen (EAU weak) -> dMMR/MSI-H: germline pathway[^3]'.",
+    "status": "open"
+   }
+  ]
+ },
+ {
+  "role": "disease-specialist",
+  "chapter": "gu/supportive/bone-cardiometabolic-health",
+  "content_hash": "f886f65560828cddd847d08cd310160754a9249331bacbba20aa08111f219e4e",
+  "status": "approved",
+  "scope": "Reviewed the fenced algorithm block under Treatment selection and sequencing node by node against the chapter's sequencing/options tables and text (read in full), the heading move/rename (diffed against origin/main; text unchanged apart from the heading), the 2026-12-14 EP-016 changelog line, and source-audit claim algo-1 (source_ids cross-checked against every [^n] in the block). Block parsed with build_wiki.parse_algorithm without writing output (passes). Content hash recomputed with validate_reviews.content_hash; matches algo-r1-hashes.json. scripts/check_chapter_draft.py reports missing-section failures for this chapter that are pre-existing on origin/main (not introduced by this pass). Rest of chapter not re-reviewed (approved at prior hash). Rename of '## Therapy sequencing' checked; following bullet unchanged. Labels read: DailyMed PROLIA setid 49e5afe9-a0c7-40c4-af9f-f287a80c5c88 (Revised 6/2026): Section 1.4 men receiving ADT for nonmetastatic prostate cancer; 60 mg SC every 6 months, calcium 1000 mg + vitamin D >=400 IU; boxed warning: evaluate CKD-MBD before initiating in advanced CKD; calcium weekly for the first month then monthly in advanced CKD; calcium/phosphorus/magnesium 10–14 days after injection if predisposed without advanced CKD; transition to an alternative antiresorptive on discontinuation. Thresholds and cadences in the tree match chapter and label. Author flag 'Smith 2009': acceptable; it matches the Landmark row name (the trial is also known as HALT 138, but the chapter does not use that name). 17 nodes.",
+  "checks": [
+   "EP-016",
+   "EP-001",
+   "EP-006",
+   "fidelity-to-sequencing-table",
+   "qualifier-retention",
+   "label-status",
+   "trial-label-match",
+   "citation-adjacency",
+   "decision-changing-omissions",
+   "move-unchanged",
+   "changelog-truthful"
+  ],
+  "preferences_revision": "2026-12-14.1",
+  "preferences_sha256": "ad427e7142994479a7b71690aeb295df1e053671c417507821075b7a1708ca63",
+  "findings": [
+   {
+    "id": "ALG-SP-bone-1",
+    "severity": "minor",
+    "location": "algorithm, '? Renal function' decision under the denosumab node",
+    "issue": "The CKD-MBD assessment for eGFR <30/dialysis sits after the denosumab node. The boxed warning and the chapter (Biomarkers; Surveillance) require it before initiation.",
+    "fix": "Move the renal decision above the denosumab action: '? eGFR <30 or dialysis -> CKD-MBD assessment, specialist supervision before dosing'. Keep 'weekly then monthly calcium' after the drug.",
+    "status": "open"
+   },
+   {
+    "id": "ALG-SP-bone-2",
+    "severity": "minor",
+    "location": "algorithm, branch 'High fracture risk, on ADT' / denosumab action",
+    "issue": "The label-status wording is dropped. The table says 'labeled option', and both the label and the chapter scope limit the indication to nonmetastatic prostate cancer on ADT.",
+    "fix": "Branch: 'High fracture risk, ADT for nonmetastatic disease'; or action 'Denosumab 60 mg SC q6 months (labeled)'. Shorten '(not the metastatic skeletal regimen)' to keep about 8 words.",
+    "status": "open"
+   },
+   {
+    "id": "ALG-SP-bone-3",
+    "severity": "minor",
+    "location": "algorithm, renal decision (single branch)",
+    "issue": "The renal decision has only one branch. The chapter's other monitoring rule (predisposed to hypocalcemia without advanced CKD: calcium, phosphorus and magnesium 10–14 days after injection) and labeled calcium/vitamin D supplementation are missing.",
+    "fix": "Add the branch 'Predisposed to hypocalcemia, no advanced CKD -> Ca/P/Mg 10–14 days post-dose[^3]'. Optionally add 'Calcium 1,000 mg + vitamin D >=400 IU daily[^3]' to the pre-dose action.",
+    "status": "open"
+   }
+  ]
+ },
+ {
+  "role": "disease-specialist",
+  "chapter": "gu/supportive/treatment-toxicity",
+  "content_hash": "1744ebecd87ad802082d300c0105a9618f007dedd834951c6addfb5f1f35b4dc",
+  "status": "approved",
+  "scope": "Reviewed the fenced algorithm block under Treatment selection and sequencing node by node against the chapter's sequencing/options tables and text (read in full), the heading move/rename (diffed against origin/main; text unchanged apart from the heading), the 2026-12-14 EP-016 changelog line, and source-audit claim algo-1 (source_ids cross-checked against every [^n] in the block). Block parsed with build_wiki.parse_algorithm without writing output (passes). Content hash recomputed with validate_reviews.content_hash; matches algo-r1-hashes.json. scripts/check_chapter_draft.py reports missing-section failures for this chapter that are pre-existing on origin/main (not introduced by this pass). Rest of chapter not re-reviewed (approved at prior hash). Rename of '## Therapy sequencing' checked; following bullets unchanged. Labels read: DailyMed PADCEV setid b5631d3e-4604-4363-8f20-11dfc5a4a8ed (Revised 7/2026), Table 3 skin, hyperglycemia, pneumonitis/ILD and peripheral neuropathy rows; DailyMed BALVERSA setid 2a8aa5c0-6c92-4566-8c45-e8f4d1fc20ee (Revised 10/2025), Table 2 CSR row. EV neuropathy, glucose >250 mg/dL, grade >=3 pneumonitis and skin discontinuation rules match the label. ICI grade rules match the chapter's ASCO/SITC rows. 25 nodes. Gap notes, not findings against the algorithm (missing from the chapter): EV grade 2 pneumonitis/ILD hold and persistent/recurrent grade 2 skin hold are in Padcev Table 3; the current Balversa CSR row specifies ophthalmic evaluation within 2 weeks and a 14-day restart rule, and lists CSR without a separate RPED row.",
+  "checks": [
+   "EP-016",
+   "EP-001",
+   "fidelity-to-sequencing-table",
+   "qualifier-retention",
+   "label-status",
+   "citation-adjacency",
+   "decision-changing-omissions",
+   "move-unchanged",
+   "changelog-truthful"
+  ],
+  "preferences_revision": "2026-12-14.1",
+  "preferences_sha256": "ad427e7142994479a7b71690aeb295df1e053671c417507821075b7a1708ca63",
+  "findings": [
+   {
+    "id": "ALG-SP-tox-1",
+    "severity": "minor",
+    "location": "algorithm, EV action 'Withhold; stop if SJS/TEN, grade 4 or recurrent grade 3'",
+    "issue": "The node drops 'confirmed'. The chapter and Padcev Table 3 discontinue permanently only for confirmed SJS/TEN. A suspected case is withheld and confirmed by a specialist, and if it is not SJS/TEN it follows the grade 2–4 skin rules.",
+    "fix": "'Withhold; stop if confirmed SJS/TEN, grade 4 or recurrent grade 3[^3]'.",
+    "status": "open"
+   },
+   {
+    "id": "ALG-SP-tox-2",
+    "severity": "minor",
+    "location": "algorithm, Erdafitinib branch",
+    "issue": "The chapter's phosphate rule (days 14–21 and monthly; guides the initial dose reassessment and later toxicity management) is missing. The branch has only the visual-change action.",
+    "fix": "Add 'Phosphate days 14–21, then monthly; dose per label[^4]' as a sibling action. Do not add a numeric threshold, which the chapter does not give.",
+    "status": "open"
+   }
+  ]
+ }
+]

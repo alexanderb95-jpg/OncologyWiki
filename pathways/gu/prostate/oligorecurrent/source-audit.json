@@ -475,7 +475,7 @@
   "schema_version": 1,
   "setting_id": "gu/prostate/oligorecurrent",
   "searched_at": "2026-10-21",
-  "review_scope": "2026-10-21 practical clinical chapter additions; independent review pending. Preserve earlier scoped claims and access limitations.",
+  "review_scope": "2026-10-21 practical clinical chapter additions; independent review pending. Preserve earlier scoped claims and access limitations. 2026-12-14 GU algorithm pass (EP-016): added the treatment-algorithm figure at the top of Treatment selection and sequencing, restating the chapter's sequencing rows with their existing citations, and merged the duplicate sequencing section; no clinical content changed; review dates unchanged; independent review pending. 2026-12-14 round-1 algorithm revision after independent specialist and editor review: added the ≤3-lesion limit to the MDT-alone/surveillance branch and made post-MDT restaging an action.",
   "claims": [
     {
       "id": "evidence-line-13",
@@ -1527,6 +1527,23 @@
       "limitations": [
         "Independent review revision; source-specific access boundaries retained."
       ]
+    },
+    {
+      "id": "algo-1",
+      "file": "evidence.md",
+      "section": "Treatment selection and sequencing",
+      "text": "Oligorecurrent hormone-sensitive prostate cancer after local therapy: Record every lesion; conventional and PSMA-PET stage separately; Recurrence pattern; PET-detected ≤5 pelvic nodes, pelvic RT appropriate; Map prior RT fields and nodal distribution; Elective nodal treatment; Elective nodal RT + involved nodes + 6 months ADT; phase II (PEACE V-STORM); Focal treatment; Focal MDT + 6 months ADT (PEACE V-STORM); ≤3 metachronous nodal/bone lesions, hormone sensitive; SBRT to all lesions + 6 months ADT (RADIOSA); SBRT alone: shorter PFS, OS equivalence not shown (RADIOSA); Asymptomatic, ≤3 lesions, prioritizing ADT deferral; MDT alone or surveillance, preferably in trial (STOMP; ORIOLE); Conventional M1, symptomatic, broader or not fully treatable; mHSPC systemic therapy ± MDT in multidisciplinary plan (EXTEND); Progression with castrate testosterone; CRPC framework; these trials do not apply; Recurrence after MDT: restage all disease -> Reassess systemic therapy; repeated MDT has no OS-equivalence rule Revised 2026-12-14 after round-1 independent review: added the ≤3-lesion limit to the MDT-alone/surveillance branch and made post-MDT restaging an action.",
+      "source_ids": [
+        "local-1",
+        "handbook-eau-clinical",
+        "durations-pmid-40339593",
+        "durations-pmid-40049196",
+        "local-2",
+        "durations-pmid-32215577",
+        "local-7"
+      ],
+      "location": "Algorithm restates sequencing table rows; see cited source locations",
+      "verification": "author-source-checked-review-pending"
     }
   ],
   "revision_history": [

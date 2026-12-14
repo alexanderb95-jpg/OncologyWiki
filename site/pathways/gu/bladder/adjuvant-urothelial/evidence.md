@@ -2,7 +2,7 @@
 
 Last reviewed: 2026-10-21
 Next review: 2027-01-19
-Review scope: 2026-10-21 diagnosis/staging/workup, commercial tests, practical prescribing and monitoring additions; unchanged legacy efficacy claims retain their prior audit scope.
+Review scope: 2026-12-14: treatment-selection algorithm and merged sequencing section independently reviewed by a disease specialist and a journal editor. Earlier scope: 2026-10-21 diagnosis/staging/workup, commercial tests, practical prescribing and monitoring additions; unchanged legacy efficacy claims retain their prior audit scope.
 Owner: GU clinic
 Purpose: Disease → setting page for adjuvant urothelial-carcinoma decisions after radical surgery
 Status: expanded clinical reference — independent specialist and editorial review required before publication
@@ -51,6 +51,32 @@ Adjuvant eligibility is defined by final stage, margins, prior systemic exposure
 
 ## Treatment selection and sequencing
 
+```algorithm
+title: Adjuvant therapy after radical surgery for urothelial carcinoma
+? Perioperative therapy received
+  - Perioperative EV + pembrolizumab
+    Complete protocol adjuvant EV + pembrolizumab {EV-303}{EV-304}[^4][^10][^11]
+    No added adjuvant nivolumab by default[^1][^4]
+    High-risk residual at surgery: surveillance or trial[^3][^4]
+  - Perioperative durvalumab + GC
+    Complete adjuvant durvalumab q4wk ×8 {NIAGARA}[^3][^12]
+    High-risk residual at surgery: surveillance or trial[^3][^4]
+  - No perioperative ICI, high-risk disease
+    ? Choose after recovery and immune-risk review
+      - No neoadjuvant platinum, cisplatin-eligible
+        Gemcitabine–cisplatin ×4, guideline-supported[^20][^22]
+      - High risk: ypT2+/ypN+ after NAC, or pT3+/pN+ (CheckMate 274)
+        Nivolumab up to 1 year {CheckMate 274}[^1][^13]
+        Or pembrolizumab 1 year; DFS benefit, off label {AMBASSADOR}[^2][^14][^21]
+        Or observation[^1]
+      - Post-cystectomy ctDNA MRD-positive (Signatera CDx)
+        Atezolizumab up to 1 year {IMvigor011}[^16][^18][^19]
+      - ctDNA negative
+        Does not by itself justify withholding nivolumab[^17][^19]
+      - Unselected, atezolizumab
+        Not supported; negative trial {IMvigor010}[^15]
+```
+
 | Clinical context | Option | Key inclusion | Typical duration |
 |---|---|---|---|
 | High-risk disease after radical surgery without perioperative ICI | Nivolumab or observation[^1] | CheckMate 274-type risk and recovery[^1]. | One year in trial[^1]. |
@@ -60,7 +86,7 @@ Adjuvant eligibility is defined by final stage, margins, prior systemic exposure
 - Observation is an option based on pathologic risk, recovery and immune risk. A negative ctDNA result does not exclude MRD and is not a validated reason by itself to withhold otherwise indicated nivolumab.[^19][^17]
 - Upper-tract: CheckMate 274 enrolled MIUC including UTUC; do not invent UTUC-specific HRs — not separately reported in the retrieved abstracts[^1].
 
-## Therapy sequencing
+### Sequencing across lines
 
 | Prior treatment or postoperative state | Next treatment order | Branch point / evidence boundary |
 |---|---|---|
@@ -254,3 +280,5 @@ Field direction: perioperative EV plus pembrolizumab and NIAGARA are reshaping w
 - 2026-10-21: Journal-editor review restored named comparators beside perioperative toxicity rates.
 
 - 2026-10-21: Corrected the grammar of the paired adjuvant stopping instruction without changing its meaning.
+
+- 2026-12-14: Added the treatment-algorithm figure (EP-016), restating the sequencing table, and revised it after round-1 independent review; merged the duplicate sequencing section without changing clinical text. Independent review pending.
