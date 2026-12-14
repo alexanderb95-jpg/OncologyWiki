@@ -50,6 +50,31 @@ This chapter covers newly diagnosed SCLC that is AJCC stage IV, or stage III dis
 
 ## Treatment selection and sequencing
 
+```algorithm
+title: Extensive-stage SCLC, first line
+? Fit for chemoimmunotherapy?
+  - ECOG 0–1, no IO contraindication
+    ? PD-L1 antibody
+      - Atezolizumab (carboplatin only)
+        Carboplatin–etoposide + atezolizumab x4 {IMpower133}[^3][^14]
+          Atezolizumab maintenance until progression, or with lurbinectedin if no CNS metastases (IMforte eligibility) {IMforte}[^3][^6][^19]
+      - Durvalumab (either platinum)
+        Platinum–etoposide + durvalumab x4 -> Durvalumab maintenance {CASPIAN}[^5][^16]
+      - Untreated asymptomatic brain metastases
+        Durvalumab regimen studied; CNS treatment as needed {CASPIAN}[^5]
+  - ECOG 2 due to SCLC, or IO-ineligible
+    Platinum–etoposide x4–6[^1][^3][^5]
+  - Autoimmune disease or paraneoplastic syndrome
+    Platinum–etoposide without immunotherapy[^1][^3][^5]
+? After first-line therapy
+  - Response with residual thoracic disease
+    Individualize thoracic RT {CREST}{TREASURE}[^1][^2][^30][^31]
+  - Response, brain MRI negative
+    MRI surveillance or PCI {MAVERICK}[^1][^2][^33][^34]
+  - Progression
+    Restage with brain MRI; see relapsed SCLC chapter[^6][^8][^12]
+```
+
 | Branch point | Decision | Evidence boundary |
 |---|---|---|
 | ES-SCLC, ECOG/WHO 0–1, no contraindication to immunotherapy | Carboplatin (or cisplatin) plus etoposide for 4 cycles with atezolizumab or durvalumab, then maintenance PD-L1 antibody until progression or unacceptable toxicity | FDA-labeled (IMpower133, CASPIAN). No head-to-head comparison between atezolizumab and durvalumab. ESMO I,A for either. [^1][^3][^5][^14][^16] |
@@ -244,3 +269,4 @@ See paired [clinic phrase](dotphrase.md).
 - 2026-12-13: Journal-editor minors (approved at 6dacc799d766) applied after source checks: trilaciclib endpoints reworded to the source (neutropenia primary endpoints, comparable efficacy; unsourced "not powered for survival" removed); first-line median OS stated as reported medians rather than a computed gain, with exploratory PD-L1/bTMB; CASPIAN PCI described as control-arm only per the Lancet report; Workup brain line shortened; DOR note, scope wording (hyponatremia monitoring; SIADH management not covered), transformation wording (Marcoux 59 genotyped), ASTRUM-005 schedule, CASPIAN 10% stage, abbreviation definitions, Epic phrase cycles and open-label qualifier. Presentation and qualifier changes only; no new efficacy data. Held pending independent review.
 - 2026-12-13: Revised after independent disease-specialist review (REQUEST CHANGES at hash 801432838f81). Each finding rechecked against its source before editing: IMpower133 PD-L1 subgroup OS HRs with confidence intervals and the authors' non-predictive conclusion (JCO 2021); brain-metastasis eligibility split by trial (IMpower133 excluded untreated CNS metastases; CASPIAN admitted asymptomatic or treated; IMforte excluded); CASPIAN exploratory OS by platinum (Imfinzi label); IMforte OS labeled interim with data cutoff; lurbinectedin hepatic dosing (Zepzelca label 2.4, 8.6); MAVERICK brain metastasis-free survival; SKYSCRAPER-02 analysis sets; limited-stage relapse boundary from IMpower133 and DeLLphi-305 registry eligibility; Marcoux immunotherapy denominator in the Epic phrase. Held pending independent review.
 - 2026-12-13: First authored from primary sources (execution claude-author-essclc-20261213). Current US labels for atezolizumab (IV and subcutaneous), durvalumab, lurbinectedin (monotherapy indication withdrawn 30 September 2026), trilaciclib and tarlatamab; IMpower133, CASPIAN, IMforte and DeLLphi-305; negative trials (KEYNOTE-604, CASPIAN tremelimumab arm, ipilimumab, CheckMate 451, SKYSCRAPER-02, KEYVIBE-008); thoracic RT (CREST, TREASURE) and PCI evidence. NCCN not used (license restriction). Held pending independent review.
+- 2026-12-14: Added the treatment-algorithm figure (EP-016), restating the sequencing table; no clinical content changed. Revised after independent specialist and editor review to restore qualifiers (maintenance duration and CNS qualifier placement). Independent review pending.

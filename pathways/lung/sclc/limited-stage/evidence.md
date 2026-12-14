@@ -4,7 +4,7 @@ Last reviewed: 2026-12-13
 Next review: 2027-03-13
 Owner: Alex
 Purpose: Specialist decision support for curative-intent limited-stage SCLC, from staging through consolidation, CNS strategy, surveillance and relapse handoff
-Status: Approved 2026-12-13 by separate AI disease-specialist and journal-editor review agents (not human specialist sign-off); remaining minor findings are listed in the chapter review record. NCCN reconciliation is pending licensed human review. Source-access limits are stated in Guideline references and in each Sources entry.
+Status: Approved 2026-12-14 by separate AI disease-specialist and journal-editor review agents (not human specialist sign-off); remaining minor findings are listed in the chapter review record. NCCN reconciliation is pending licensed human review. Source-access limits are stated in Guideline references and in each Sources entry.
 
 ## Disease-state definition
 
@@ -41,6 +41,32 @@ Confirm SCLC histologically or cytologically. Record pure versus combined histol
 | PD-L1, TMB, NGS or ctDNA | Not required | The durvalumab LS-SCLC indication contains no biomarker requirement. Do not delay CRT or consolidation for a biomarker. | No retrieved LS-SCLC randomized evidence validates a biomarker for selecting or omitting chemoradiation, PCI or durvalumab. [^3][^4] |
 
 ## Treatment selection and sequencing
+
+```algorithm
+title: Limited-stage SCLC
+? Stage and fitness
+  - cT1–2N0 after pathologic mediastinal staging, operable
+    Lobectomy + nodal dissection -> Adjuvant chemotherapy; add RT if N2 or R1–R2[^1][^2]
+  - Stage I–II N0, medically inoperable
+    SBRT or conventional RT ± chemotherapy[^2]
+  - Stage I–III, fit for concurrent treatment
+    Platinum–etoposide x4 + thoracic RT from cycle 1 or 2 {Intergroup 0096}{CONVERT}[^1][^2][^7][^8]
+      ? After concurrent CRT
+        - No progression, ECOG 0–1
+          Durvalumab up to 24 months (on label) {ADRIATIC}[^3][^5]
+        - Sequential CRT only
+          Durvalumab off label; individualize[^3][^5]
+        - Progression
+          Restage; see relapsed SCLC chapter[^1][^5]
+      ? Response, brain MRI negative
+        - Stage II–III
+          PCI 25 Gy/10 or MRI surveillance (shared decision) {MAVERICK}[^2][^16][^20]
+        - Stage I
+          PCI not routine[^2]
+? Not supported outside a trial
+  - Immunotherapy during CRT
+    Concurrent atezolizumab with CRT {LU005}[^15]
+```
 
 | Branch point | Decision | Evidence boundary |
 |---|---|---|
@@ -193,3 +219,4 @@ See paired [clinic phrase](dotphrase.md).
 - 2026-12-13: Journal-editor presentation edits at hash 0eee6600 (durvalumab toxicity cell restructured, CNS monitoring row points to Surveillance, ADRIATIC PFS CIs and medians in landmark row, Workup checklist, dotphrase TFI attribution). No numbers or attributions changed; clinical review dates unchanged.
 - 2026-12-13: Author resolution of 10 minor disease-specialist findings at hash af6671d7. Pneumonitis definitions, CI attribution, ADRIATIC Version 4 amendment, brain-imaging attribution, ASTRO PCI population, MAVERICK endpoint framing, CALGB eligibility, DeLLphi-306 note, NEJM placebo comparators and protocol-encouraged dosimetry. Held pending re-review of the new hash.
 - 2026-12-13: Re-authored from primary sources (execution claude-author-lssclc-20261213). Added the disease-state definition, RT fractionation evidence (CALGB, Scandinavian 60 Gy, Chinese 54 Gy), ADRIATIC label and protocol detail with subgroups, LU005, MAVERICK (congress-only), HA-PCI trials and the relapse handoff. Removed unverified earlier-draft content. NCCN not used because of a license restriction. Held pending independent review.
+- 2026-12-14: Added the treatment-algorithm figure (EP-016), restating the sequencing table; no clinical content changed. Revised after independent specialist and editor review to restore qualifiers (pathologic staging and RT for N2 or R1–R2 added). Independent review pending.

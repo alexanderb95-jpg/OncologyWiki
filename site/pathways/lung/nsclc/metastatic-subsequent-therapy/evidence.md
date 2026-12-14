@@ -45,6 +45,31 @@ Status: Approved 2026-12-14 by separate AI disease-specialist and journal-editor
 
 ## Treatment selection and sequencing
 
+```algorithm
+title: Metastatic NSCLC, second line and later
+? Prior therapy
+  - New driver, CNS-only or oligoprogression
+    See driver chapter or CNS and oligoprogression chapter
+  - Platinum, no prior immunotherapy
+    Nivolumab, pembrolizumab (TPS 1% or more) or atezolizumab {CheckMate 017}{CheckMate 057}{KEYNOTE-010}{OAK}[^4][^24][^25][^27][^30]
+  - Immunotherapy alone (TPS 50% or more), chemo-naive
+    Platinum doublet (author suggestion); see first-line chapter[^31][^34]
+  - Platinum and immunotherapy
+    ? Histology and c-Met
+      - Any histology, ECOG 0–1
+        Docetaxel ± ramucirumab {REVEL}[^1][^2][^22]
+        TTFields + docetaxel (device) {LUNAR}[^21][^32]
+      - Nonsquamous, EGFR wild type, c-Met high (SP44 ≥50% 3+)
+        Telisotuzumab vedotin (accelerated approval) {LUMINOSITY}[^10]
+      - Nonsquamous, pemetrexed-naive or docetaxel unsuitable
+        Pemetrexed {JMEI}[^7][^41]
+      - Squamous
+        Docetaxel ± ramucirumab, or afatinib (vs erlotinib only) {REVEL}{LUX-Lung 8}[^14][^22][^58]
+      - ECOG 2
+        Single agent or best supportive care (author suggestion)[^1][^44]
+    Not outside a trial: IO rechallenge, Dato-DXd or sacituzumab {CONTACT-01}{TROPION-Lung01}{EVOKE-01}[^31][^36][^38]
+```
+
 - Rows are cross-trial positioning by the author. No trial has compared the post-IO options with each other except against docetaxel. [^1][^2][^9][^10]
 
 <!-- .cross_trial -->
@@ -268,3 +293,4 @@ See paired [clinic phrase](dotphrase.md).
 - 2026-12-14: Revised for independent journal-editor requested changes at content hash 848c8087 (11 items; each rechecked against saved or newly retrieved sources). Placed the LUNAR overall and subgroup hazard ratios next to each TTFields claim and described LUNAR as a mixed population; renamed the landmark columns to match the first-line chapter and added the stopping rule and follow-up for every row (or stated that it is not in the retrieved source); listed the randomized post-IO trials instead of an exclusive claim; expanded the abbreviations; dated LUX-Lung 8 from its registry; qualified PePS2; added ramucirumab thyroid monitoring; corrected the TTFields wear-time wording in the phrase; reworded the post-IO counseling and the Pragmatica-Lung takeaway. Added source 58. Delivered errors logged in the integrity ledger. Re-review required.
 - 2026-12-14: Revised for independent disease-specialist requested changes at content hash 7c43a586 (17 items; each rechecked against saved or newly retrieved sources). Corrected the SP44 RxDx companion-diagnostic number to P240037; added the telisotuzumab vedotin hepatic-impairment and strong-CYP3A-inhibitor restrictions; removed the leftover "stopped for futility" wording for Pragmatica-Lung and noted that final results were presented at AACR 2026 (primary abstract not retrieved); took KEYNOTE-010's prior-IO exclusion from its registry record; added afatinib dose and LUX-Lung 8 vs erlotinib; quoted each label's prior-therapy wording; corrected the brain-metastasis eligibility for TROPION-Lung01; added the LUNAR prior-line discrepancy and actual device use; added the nivolumab subcutaneous dose; restored the LUMINOSITY ILD-within-3-months exclusion; noted that the TROPION-Lung01 non-squamous subgroup includes driver-positive patients; gave the JMEI response rate from both label and paper; described S1800E correctly; linked the CNS and oligoprogression draft; and updated the phrase. Added sources 56 and 57. Delivered errors logged in the integrity ledger. Re-review required.
 - 2026-12-14: New author draft (claude-author-nsclc-subsequent-20261214). Retrieved 14 current DailyMed labels, 2 FDA approval notices, the FDA approval, withdrawn-approval and companion-diagnostic lists, the Optune Lua PMA record and SSED, 25 PubMed abstracts, 8 PMC texts used for claims, 1 press release and 9 registry records. Separates IO-naive and post-IO evidence, covers docetaxel-based options, ADC label status and toxicity holds, c-Met IHC, TTFields, IO rechallenge, ECOG 2 and trial referral. NCCN text not used (license restriction). Publication held pending independent review.
+- 2026-12-14: Added the treatment-algorithm figure (EP-016), restating the sequencing table; no clinical content changed. Revised after independent specialist and editor review to restore qualifiers (SP44 cut-off added; afatinib comparator boundary added). Independent review pending.

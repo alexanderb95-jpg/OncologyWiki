@@ -44,6 +44,25 @@ Status: Approved 2026-12-14 by separate AI disease-specialist and journal-editor
 
 ## Treatment selection and sequencing
 
+```algorithm
+title: Advanced KRAS-mutant NSCLC
+? KRAS variant and line
+  - Any variant, first line
+    PD-(L)1-based therapy by PD-L1 and histology {KEYNOTE-042}{KEYNOTE-189}[^21][^22]
+    STK11/KEAP1: same options; CTLA-4 add-on hypothesis only {POSEIDON}[^23]
+    G12C inhibitor combinations: trial only[^28][^29][^30][^31]
+  - G12C, after platinum and/or PD-(L)1
+    ? Choose by toxicity, interactions, CNS disease
+      Sotorasib (accelerated; liver risk if IO <3 months) {CodeBreaK 200}[^1][^11][^19]
+      Adagrasib (accelerated; prospective CNS data) {KRYSTAL-12}[^2][^15][^16]
+  - Progression on sotorasib or adagrasib
+    Docetaxel-based or chemo-IO if not given, or trial[^1][^2]
+  - G12C inhibitor intolerance
+    Dose-reduce per label; switching untested[^1][^2]
+  - Non-G12C (G12D, G12V, G13, Q61)
+    Standard therapy by line and PD-L1; trial referral[^3][^32][^33]
+```
+
 No KRAS G12C inhibitor has an FDA first-line indication, and no randomized trial read here compares a G12C inhibitor-containing first-line regimen with PD-(L)1-based therapy. [^1][^2][^28][^29]
 
 | Branch point | Options | Evidence boundary |
@@ -214,3 +233,4 @@ See paired [clinic phrase](dotphrase.md).
 - 2026-12-14: Author revision after independent specialist review (requested changes at hash bdf49b81; 1 major, 10 minor). Each item rechecked against its source: added KRYSTAL-12 open-label, short follow-up, never-treated imbalance (12/152 vs 3/301) and registry crossover caveats (decision row, landmark takeaway, counseling, phrase); CodeBreaK 200 ODAC vote in decision row, imaging-charter deviation and FDA PFS-magnitude caveat; 28-day and 2-week exclusions; pooled phase 1/2 ORR labelled; Krascendo 1 G12C-naive, exclusions and recruitment status; KRYSTAL-12 registry exclusions and crossover rule; full Rasonque indication; rifampin single-dose vs steady-state qualifier; adagrasib pool composition; removed unsourced 'no premedication is required'; ODAC wording and BCRP action in phrase. Logged in integrity ledger. Publication held pending re-review.
 - 2026-12-14: Author revision after journal-editor approval with 12 minors (hash 9752e7a7). Rechecked against labels, abstracts and full texts: corrected phrase hepatotoxicity stop rule to both labels' permanent-discontinuation wording; relabelled sotorasib and adagrasib counseling populations; comparator and next-generation trial wording; adagrasib IO-timing caveat; toxicity table header; CNS table comparator and takeaway columns; POSEIDON 612 of 637; Krascendo 1 stopping rules per abstract; KRYSTAL-1 cutoffs; clause-level citations and OR CI; Krascendo 1 and decision phrase wording. Logged in integrity ledger. Publication held pending re-review.
 - 2026-12-14: Status line replaced in two passes after independent approval; the corrected line names separate AI review agents (not human sign-off), the approval date and the open-finding state, and points to where source-access limits are stated; leftover "draft" status wording changed to "chapter" (line 170); review-status items in the source-audit limitations updated to the approved state. No clinical content changed.
+- 2026-12-14: Added the treatment-algorithm figure (EP-016), restating the sequencing table; no clinical content changed. Independent review pending.

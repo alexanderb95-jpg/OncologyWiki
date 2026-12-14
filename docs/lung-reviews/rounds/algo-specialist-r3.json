@@ -1,0 +1,225 @@
+[
+ {
+  "role": "disease-specialist",
+  "chapter": "lung/nsclc/braf",
+  "content_hash": "1b5e13d97d3aaf4834f3a34a640e18398b20cf881edce8f8d6bb3512f31bed4c",
+  "status": "approved",
+  "scope": "Round 3 (status-line-only check). Computed hash 1b5e13d97d3aaf4834f3a34a640e18398b20cf881edce8f8d6bb3512f31bed4c matches algo-r3-hashes.json; round-2 hash was d6ecb626557295f4e704b18fea4d603d78710f67ddc943dae2988977ada7de15. Rebuilt the round-2 versions of evidence.md, dotphrase.md and source-audit.json by applying algo-r2-full.diff to the HEAD (dbf4048) files, then compared them byte for byte with the working tree: dotphrase.md and source-audit.json are identical, and evidence.md differs only at line 7 (Status). New line 7: approval date 2026-12-14 and \"remaining minor findings are listed in the chapter review record\"; review.json currently lists 1 open minor finding(s) across both roles and no open critical or major finding, so the clause is accurate. No clinical content changed; round-2 verdict and findings carried forward unchanged with their statuses. The coordinator corrected reviewed_at timestamps in review records; this reviewer did not inspect or alter them. Round-2 scope: Unchanged since round 1 (hash computed and equal to round-1 hash and algo-r2-hashes.json). Round-1 verdict and findings carried forward at the same hash. Round-1 scope: Reviewed the fenced algorithm block(s) under Treatment selection and sequencing node by node against the chapter sequencing table and text (read in full), the 2026-12-14 EP-016 changelog line, and source-audit claim algo-1 (source_ids cross-checked against every [^n] in the block; trial labels checked against Landmark evidence/Sources). Clinical correctness checked from reviewer knowledge of the pivotal trials plus the label sections listed. Rest of chapter not re-reviewed (approved at prior hash). No additional label retrieval needed for this chapter beyond reviewer verification of trial designs; see shared label reads: DailyMed Section 1 read 2026-12-14 for: zongertinib (setid d3fabf12), sevabertinib (d7a11334), neladalkib (cbfdd79a), zidesamtinib (3760e421), pralsetinib incl. boxed warning (16edd46e), telisotuzumab vedotin (bc04f980), amivantamab IV (1466c070), lurbinectedin incl. Recent Major Changes (632bb50c), tarlatamab (1e7b6163). Extracts saved under review-sources/algo-specialist-r1/.",
+  "checks": [
+   "EP-016",
+   "EP-001",
+   "EP-012",
+   "fidelity-to-sequencing-table",
+   "label-status",
+   "trial-label-match",
+   "citation-adjacency",
+   "decision-changing-omissions"
+  ],
+  "preferences_revision": "2026-12-14.1",
+  "preferences_sha256": "ad427e7142994479a7b71690aeb295df1e053671c417507821075b7a1708ca63",
+  "findings": []
+ },
+ {
+  "role": "disease-specialist",
+  "chapter": "lung/nsclc/cns-oligometastatic-progression",
+  "content_hash": "1223798496926f934e95eeda43a66d2fad3128a67fe201ba0083ef5f73963fc0",
+  "status": "approved",
+  "scope": "Round 3 (status-line-only check). Computed hash 1223798496926f934e95eeda43a66d2fad3128a67fe201ba0083ef5f73963fc0 matches algo-r3-hashes.json; round-2 hash was 6c8039e20f13118a479fa9255d7e09b4adb2442ed0e66490e8f02439edbf666d. Rebuilt the round-2 versions of evidence.md, dotphrase.md and source-audit.json by applying algo-r2-full.diff to the HEAD (dbf4048) files, then compared them byte for byte with the working tree: dotphrase.md and source-audit.json are identical, and evidence.md differs only at line 7 (Status). New line 7: approval date 2026-12-14 and \"remaining minor findings are listed in the chapter review record\"; review.json currently lists 2 open minor finding(s) across both roles and no open critical or major finding, so the clause is accurate. No clinical content changed; round-2 verdict and findings carried forward unchanged with their statuses. The coordinator corrected reviewed_at timestamps in review records; this reviewer did not inspect or alter them. Round-2 scope: Round 2: computed hash matches algo-r2-hashes.json. Re-read the full current algorithm block(s), every edit in algo_fix.py dict E for this chapter (old/new/note), the revised EP-016 changelog line and the algo claim (source_ids re-checked against every [^n]; trial labels re-checked against chapter text outside the block). Each new wording checked against the chapter table/landmark/methods text it restates (SINDAS node checked against the landmark and methods rows: first-generation TKI only, protocol-specified primary 6-month PFS comparison not significant, Expression of Concern source 56 PMID 35362056; STARLET EGFR-only; QUARTZ exploratory age interaction). Build not run by reviewer (it writes site files; reviewer is limited to this one output file). Clinical label facts rely on the round-1 DailyMed reads: DailyMed Section 1 read 2026-12-14 for: zongertinib (setid d3fabf12), sevabertinib (d7a11334), neladalkib (cbfdd79a), zidesamtinib (3760e421), pralsetinib incl. boxed warning (16edd46e), telisotuzumab vedotin (bc04f980), amivantamab IV (1466c070), lurbinectedin incl. Recent Major Changes (632bb50c), tarlatamab (1e7b6163). Extracts saved under review-sources/algo-specialist-r1/. Relevant here: NELKARMI Section 1.",
+  "checks": [
+   "EP-016",
+   "EP-001",
+   "EP-012",
+   "fidelity-to-sequencing-table",
+   "label-status",
+   "trial-label-match",
+   "citation-adjacency",
+   "decision-changing-omissions"
+  ],
+  "preferences_revision": "2026-12-14.1",
+  "preferences_sha256": "ad427e7142994479a7b71690aeb295df1e053671c417507821075b7a1708ca63",
+  "findings": [
+   {
+    "id": "ALG-SP-cns-1",
+    "severity": "minor",
+    "location": "Algorithm, \"1 to 4, no systemic option\" node",
+    "issue": "N0574 enrolled 1 to 3 metastases; the 1-to-4 range comes from the ASCO-SNO-ASTRO guideline. Node also drops \"asymptomatic, unresected\".",
+    "source": "Chapter table row \"1 to 4 unresected brain metastases\" (N0574 for 1 to 3)[^24]",
+    "proposed_fix": "Label as \"1 to 4 (N0574: 1 to 3), asymptomatic, unresected\".",
+    "status": "resolved",
+    "resolution": "resolved: node now \"1 to 4, asymptomatic ... for 1 to 3, not SRS + WBRT {N0574}\""
+   },
+   {
+    "id": "ALG-SP-cns-2",
+    "severity": "minor",
+    "location": "Algorithm, HA-WBRT node",
+    "issue": "Drops \"no metastasis in the hippocampal-avoidance region\", a CC001 eligibility condition the table states.",
+    "source": "Chapter table WBRT row; CC001[^21]",
+    "proposed_fix": "Add \"no lesion in hippocampal avoidance zone\".",
+    "status": "open",
+    "resolution": "open: HA-WBRT node still omits \"no metastasis in the hippocampal-avoidance region\""
+   },
+   {
+    "id": "ALG-SP-cns-3",
+    "severity": "minor",
+    "location": "Algorithm, CURB node",
+    "issue": "Drops \"5 or fewer progressing lesions\" and that the NSCLC result is a subgroup.",
+    "source": "Chapter table oligoprogression row[^16]",
+    "proposed_fix": "Add \"≤5 progressing lesions; NSCLC subgroup\".",
+    "status": "resolved",
+    "resolution": "resolved: \"(5 or fewer lesions)\" added"
+   }
+  ]
+ },
+ {
+  "role": "disease-specialist",
+  "chapter": "lung/nsclc/egfr",
+  "content_hash": "1d7899017a99bea2eb5b4f0fa44f007634b21b0ef4f8d4c2b486d717678f5bce",
+  "status": "approved",
+  "scope": "Round 3 (status-line-only check). Computed hash 1d7899017a99bea2eb5b4f0fa44f007634b21b0ef4f8d4c2b486d717678f5bce matches algo-r3-hashes.json; round-2 hash was 7c8333dd9063acc2df10cc5b8e9e0a26f4e3c561f7096317ba72a780a38956bc. Rebuilt the round-2 versions of evidence.md, dotphrase.md and source-audit.json by applying algo-r2-full.diff to the HEAD (dbf4048) files, then compared them byte for byte with the working tree: dotphrase.md and source-audit.json are identical, and evidence.md differs only at line 7 (Status). New line 7: approval date 2026-12-14 and \"remaining minor findings are listed in the chapter review record\"; review.json currently lists 1 open minor finding(s) across both roles and no open critical or major finding, so the clause is accurate. No clinical content changed; round-2 verdict and findings carried forward unchanged with their statuses. The coordinator corrected reviewed_at timestamps in review records; this reviewer did not inspect or alter them. Round-2 scope: Round 2: computed hash matches algo-r2-hashes.json. Re-read the full current algorithm block(s), every edit in algo_fix.py dict E for this chapter (old/new/note), the revised EP-016 changelog line and the algo claim (source_ids re-checked against every [^n]; trial labels re-checked against chapter text outside the block). Each new wording checked against the chapter table/landmark/methods text it restates. Build not run by reviewer (it writes site files; reviewer is limited to this one output file). Clinical label facts rely on the round-1 DailyMed reads: DailyMed Section 1 read 2026-12-14 for: zongertinib (setid d3fabf12), sevabertinib (d7a11334), neladalkib (cbfdd79a), zidesamtinib (3760e421), pralsetinib incl. boxed warning (16edd46e), telisotuzumab vedotin (bc04f980), amivantamab IV (1466c070), lurbinectedin incl. Recent Major Changes (632bb50c), tarlatamab (1e7b6163). Extracts saved under review-sources/algo-specialist-r1/. Relevant here: NELKARMI Section 1.",
+  "checks": [
+   "EP-016",
+   "EP-001",
+   "EP-012",
+   "fidelity-to-sequencing-table",
+   "label-status",
+   "trial-label-match",
+   "citation-adjacency",
+   "decision-changing-omissions"
+  ],
+  "preferences_revision": "2026-12-14.1",
+  "preferences_sha256": "ad427e7142994479a7b71690aeb295df1e053671c417507821075b7a1708ca63",
+  "findings": [
+   {
+    "id": "ALG-SP-egfr-1",
+    "severity": "minor",
+    "location": "Algorithm, exon 20 \"After platinum: amivantamab or sunvozertinib (accelerated)\"",
+    "issue": "The parenthetical reads as applying to both drugs. Current RYBREVANT Section 1.4 (single agent, exon 20 after platinum) carries no accelerated-approval statement; only sunvozertinib is accelerated. The chapter table row has the same ambiguity (outside this pass, flag for author).",
+    "source": "RYBREVANT IV USPI Section 1.4 (DailyMed setid 1466c070)",
+    "proposed_fix": "\"Amivantamab (labeled) or sunvozertinib (accelerated)\"; align table row wording.",
+    "status": "resolved",
+    "resolution": "resolved in the algorithm: \"amivantamab alone, or sunvozertinib (accelerated approval)\". The table row \"Exon 20 insertion after platinum\" keeps the ambiguous \"(accelerated approval)\"; outside this pass, author may align"
+   }
+  ]
+ },
+ {
+  "role": "disease-specialist",
+  "chapter": "lung/nsclc/ros1",
+  "content_hash": "0eaeac8310cbc8d45e49bb0098173c096dcf18238e0f6176a6207e090f9131d8",
+  "status": "approved",
+  "scope": "Round 3 (status-line-only check). Computed hash 0eaeac8310cbc8d45e49bb0098173c096dcf18238e0f6176a6207e090f9131d8 matches algo-r3-hashes.json; round-2 hash was d560590928c02875afc3b9d724ec8df8c25ce714cc5589bd348e2c61a42529b6. Rebuilt the round-2 versions of evidence.md, dotphrase.md and source-audit.json by applying algo-r2-full.diff to the HEAD (dbf4048) files, then compared them byte for byte with the working tree: dotphrase.md and source-audit.json are identical, and evidence.md differs only at line 7 (Status). New line 7: approval date 2026-12-14 and \"remaining minor findings are listed in the chapter review record\"; review.json currently lists 1 open minor finding(s) across both roles and no open critical or major finding, so the clause is accurate. No clinical content changed; round-2 verdict and findings carried forward unchanged with their statuses. The coordinator corrected reviewed_at timestamps in review records; this reviewer did not inspect or alter them. Round-2 scope: Unchanged since round 1 (hash computed and equal to round-1 hash and algo-r2-hashes.json). Round-1 verdict and findings carried forward at the same hash. Round-1 scope: Reviewed the fenced algorithm block(s) under Treatment selection and sequencing node by node against the chapter sequencing table and text (read in full), the 2026-12-14 EP-016 changelog line, and source-audit claim algo-1 (source_ids cross-checked against every [^n] in the block; trial labels checked against Landmark evidence/Sources). Clinical correctness checked from reviewer knowledge of the pivotal trials plus the label sections listed. Rest of chapter not re-reviewed (approved at prior hash). Label text read: DailyMed Section 1 read 2026-12-14 for: zongertinib (setid d3fabf12), sevabertinib (d7a11334), neladalkib (cbfdd79a), zidesamtinib (3760e421), pralsetinib incl. boxed warning (16edd46e), telisotuzumab vedotin (bc04f980), amivantamab IV (1466c070), lurbinectedin incl. Recent Major Changes (632bb50c), tarlatamab (1e7b6163). Extracts saved under review-sources/algo-specialist-r1/. Relevant here: JIDEYTRO Section 1 (prior ROS1 kinase inhibitor; confirmed).",
+  "checks": [
+   "EP-016",
+   "EP-001",
+   "EP-012",
+   "fidelity-to-sequencing-table",
+   "label-status",
+   "trial-label-match",
+   "citation-adjacency",
+   "decision-changing-omissions"
+  ],
+  "preferences_revision": "2026-12-14.1",
+  "preferences_sha256": "ad427e7142994479a7b71690aeb295df1e053671c417507821075b7a1708ca63",
+  "findings": []
+ },
+ {
+  "role": "disease-specialist",
+  "chapter": "lung/nsclc/unresectable-stage-iii",
+  "content_hash": "297f61cbe706baa19eb4441220a9d08c48b2e5707e6d7e6584651a51c567ef64",
+  "status": "approved",
+  "scope": "Round 3 (status-line-only check). Computed hash 297f61cbe706baa19eb4441220a9d08c48b2e5707e6d7e6584651a51c567ef64 matches algo-r3-hashes.json; round-2 hash was e22ceeb1b925ac95a4c9c2978907b7eaab5ad7a505b683d5ee898369042dd82f. Rebuilt the round-2 versions of evidence.md, dotphrase.md and source-audit.json by applying algo-r2-full.diff to the HEAD (dbf4048) files, then compared them byte for byte with the working tree: dotphrase.md and source-audit.json are identical, and evidence.md differs only at line 7 (Status). New line 7: approval date 2026-12-14 and \"remaining minor findings are listed in the chapter review record\"; review.json currently lists 2 open minor finding(s) across both roles and no open critical or major finding, so the clause is accurate. No clinical content changed; round-2 verdict and findings carried forward unchanged with their statuses. The coordinator corrected reviewed_at timestamps in review records; this reviewer did not inspect or alter them. Round-2 scope: Unchanged since round 1 (hash computed and equal to round-1 hash and algo-r2-hashes.json). Round-1 verdict and findings carried forward at the same hash. Round-1 scope: Reviewed the fenced algorithm block(s) under Treatment selection and sequencing node by node against the chapter sequencing table and text (read in full), the 2026-12-14 EP-016 changelog line, and source-audit claim algo-1 (source_ids cross-checked against every [^n] in the block; trial labels checked against Landmark evidence/Sources). Clinical correctness checked from reviewer knowledge of the pivotal trials plus the label sections listed. Rest of chapter not re-reviewed (approved at prior hash). No additional label retrieval needed for this chapter beyond reviewer verification of trial designs; see shared label reads: DailyMed Section 1 read 2026-12-14 for: zongertinib (setid d3fabf12), sevabertinib (d7a11334), neladalkib (cbfdd79a), zidesamtinib (3760e421), pralsetinib incl. boxed warning (16edd46e), telisotuzumab vedotin (bc04f980), amivantamab IV (1466c070), lurbinectedin incl. Recent Major Changes (632bb50c), tarlatamab (1e7b6163). Extracts saved under review-sources/algo-specialist-r1/.",
+  "checks": [
+   "EP-016",
+   "EP-001",
+   "EP-012",
+   "fidelity-to-sequencing-table",
+   "label-status",
+   "trial-label-match",
+   "citation-adjacency",
+   "decision-changing-omissions"
+  ],
+  "preferences_revision": "2026-12-14.1",
+  "preferences_sha256": "ad427e7142994479a7b71690aeb295df1e053671c417507821075b7a1708ca63",
+  "findings": []
+ },
+ {
+  "role": "disease-specialist",
+  "chapter": "lung/reference/diagnosis-staging-testing",
+  "content_hash": "b8e205581a0733d572ad6ac07faeb90cb343a69ce69bbd63c500c255d504835d",
+  "status": "approved",
+  "scope": "Round 3 (status-line-only check). Computed hash b8e205581a0733d572ad6ac07faeb90cb343a69ce69bbd63c500c255d504835d matches algo-r3-hashes.json; round-2 hash was e4fb5341ea0fe11f2b2d1ca6424a720feba696bf7f6fea13674b9874c3254ce1. Rebuilt the round-2 versions of evidence.md, dotphrase.md and source-audit.json by applying algo-r2-full.diff to the HEAD (dbf4048) files, then compared them byte for byte with the working tree: dotphrase.md and source-audit.json are identical, and evidence.md differs only at line 7 (Status). New line 7: approval date 2026-12-14 and \"remaining minor findings are listed in the chapter review record\"; review.json currently lists 1 open minor finding(s) across both roles and no open critical or major finding, so the clause is accurate. No clinical content changed; round-2 verdict and findings carried forward unchanged with their statuses. The coordinator corrected reviewed_at timestamps in review records; this reviewer did not inspect or alter them. Round-2 scope: Round 2: computed hash matches algo-r2-hashes.json. Re-read the full current algorithm block(s), every edit in algo_fix.py dict E for this chapter (old/new/note), the revised EP-016 changelog line and the algo claim (source_ids re-checked against every [^n]; trial labels re-checked against chapter text outside the block). Each new wording checked against the chapter table/landmark/methods text it restates (ES-SCLC, stage I and adjuvant nodes against the setting chapters; sources 60–77 unchanged from round 1 check). Build not run by reviewer (it writes site files; reviewer is limited to this one output file). Clinical label facts rely on the round-1 DailyMed reads: DailyMed Section 1 read 2026-12-14 for: zongertinib (setid d3fabf12), sevabertinib (d7a11334), neladalkib (cbfdd79a), zidesamtinib (3760e421), pralsetinib incl. boxed warning (16edd46e), telisotuzumab vedotin (bc04f980), amivantamab IV (1466c070), lurbinectedin incl. Recent Major Changes (632bb50c), tarlatamab (1e7b6163). Extracts saved under review-sources/algo-specialist-r1/. Relevant here: NELKARMI Section 1.",
+  "checks": [
+   "EP-016",
+   "EP-001",
+   "EP-012",
+   "fidelity-to-sequencing-table",
+   "label-status",
+   "trial-label-match",
+   "citation-adjacency",
+   "decision-changing-omissions"
+  ],
+  "preferences_revision": "2026-12-14.1",
+  "preferences_sha256": "ad427e7142994479a7b71690aeb295df1e053671c417507821075b7a1708ca63",
+  "findings": [
+   {
+    "id": "ALG-SP-dxref-1",
+    "severity": "minor",
+    "location": "Master algorithm, ES-SCLC node",
+    "issue": "Drops that atezolizumab is labeled/studied with carboplatin only (IMpower133); durvalumab with either platinum.",
+    "source": "extensive-stage chapter table \"Cisplatin preferred\" row",
+    "proposed_fix": "\"Carboplatin–etoposide + atezolizumab, or platinum–etoposide + durvalumab\".",
+    "status": "resolved",
+    "resolution": "resolved: \"Carboplatin–etoposide + atezolizumab, or platinum–etoposide + durvalumab, x4\""
+   },
+   {
+    "id": "ALG-SP-dxref-2",
+    "severity": "minor",
+    "location": "Master algorithm, surgery-first adjuvant node",
+    "issue": "Atezolizumab label requires stage II–IIIA as well as PD-L1 ≥1%; stage qualifier lost.",
+    "source": "resectable-perioperative chapter surgery-first row; source [^68]",
+    "proposed_fix": "\"Atezolizumab (II–IIIA, PD-L1 ≥1%)\".",
+    "status": "resolved",
+    "resolution": "resolved: \"Atezolizumab (stage II–IIIA, PD-L1 1% or more)\""
+   },
+   {
+    "id": "ALG-SP-dxref-3",
+    "severity": "minor",
+    "location": "Master algorithm, stage I node",
+    "issue": "Segmentectomy criterion drops consolidation-to-tumor ratio >0.5 (JCOG0802) and the ground-glass-dominant JCOG1211 route; pointer to early-stage chapter mitigates.",
+    "source": "early-localized chapter table rows 1–2; source [^64]",
+    "proposed_fix": "\"segmentectomy if peripheral ≤2 cm (CTR >0.5)\".",
+    "status": "resolved",
+    "resolution": "resolved: \"and CTR above 0.5\" added (JCOG1211 route still only in early-stage chapter; acceptable for master figure)"
+   },
+   {
+    "id": "ALG-SP-dxref-4",
+    "severity": "minor",
+    "location": "Changelog",
+    "issue": "New EP-016 line appended at the bottom while the log otherwise runs newest-first.",
+    "source": "evidence.md ## Changelog",
+    "proposed_fix": "Move the line to the top.",
+    "status": "resolved",
+    "resolution": "resolved: EP-016 line moved to top of newest-first changelog"
+   }
+  ]
+ },
+ {
+  "role": "disease-specialist",
+  "chapter": "lung/sclc/limited-stage",
+  "content_hash": "ee3d26c2c44f90730a61a7e8103532fae2da74c9e28631ef0e6a10df40892d26",
+  "status": "approved",
+  "scope": "Round 3 (status-line-only check). Computed hash ee3d26c2c44f90730a61a7e8103532fae2da74c9e28631ef0e6a10df40892d26 matches algo-r3-hashes.json; round-2 hash was 90583bef720e9066cc769c73f4ff20d075c7bda5209a1b321bc85a69371449ba. Rebuilt the round-2 versions of evidence.md, dotphrase.md and source-audit.json by applying algo-r2-full.diff to the HEAD (dbf4048) files, then compared them byte for byte with the working tree: dotphrase.md and source-audit.json are identical, and evidence.md differs only at line 7 (Status). New line 7: approval date 2026-12-14 and \"remaining minor findings are listed in the chapter review record\"; review.json currently lists 1 open minor finding(s) across both roles and no open critical or major finding, so the clause is accurate. No clinical content changed; round-2 verdict and findings carried forward unchanged with their statuses. The coordinator corrected reviewed_at timestamps in review records; this reviewer did not inspect or alter them. Round-2 scope: Round 2: computed hash matches algo-r2-hashes.json. Re-read the full current algorithm block(s), every edit in algo_fix.py dict E for this chapter (old/new/note), the revised EP-016 changelog line and the algo claim (source_ids re-checked against every [^n]; trial labels re-checked against chapter text outside the block). Each new wording checked against the chapter table/landmark/methods text it restates (surgery row: pathologic mediastinal staging; thoracic RT for unexpected N2 or R1–R2). Build not run by reviewer (it writes site files; reviewer is limited to this one output file). Clinical label facts rely on the round-1 DailyMed reads: DailyMed Section 1 read 2026-12-14 for: zongertinib (setid d3fabf12), sevabertinib (d7a11334), neladalkib (cbfdd79a), zidesamtinib (3760e421), pralsetinib incl. boxed warning (16edd46e), telisotuzumab vedotin (bc04f980), amivantamab IV (1466c070), lurbinectedin incl. Recent Major Changes (632bb50c), tarlatamab (1e7b6163). Extracts saved under review-sources/algo-specialist-r1/. Relevant here: NELKARMI Section 1.",
+  "checks": [
+   "EP-016",
+   "EP-001",
+   "EP-012",
+   "fidelity-to-sequencing-table",
+   "label-status",
+   "trial-label-match",
+   "citation-adjacency",
+   "decision-changing-omissions"
+  ],
+  "preferences_revision": "2026-12-14.1",
+  "preferences_sha256": "ad427e7142994479a7b71690aeb295df1e053671c417507821075b7a1708ca63",
+  "findings": []
+ }
+]

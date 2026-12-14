@@ -14,7 +14,7 @@
       "reviewer_id": "a5d4a7e67a29b8803",
       "status": "approved",
       "content_hash": "7ebe5d75d59e3ab4dbfa6bae41a07a8b8bc3f120f9b630d893dbb1dc8e2ce915",
-      "reviewed_at": "2026-12-14T20:10:00-05:00",
+      "reviewed_at": "2026-12-14T02:48:27-05:00",
       "preferences_revision": "2026-12-13.1",
       "preferences_sha256": "d35e3f021225b9e4c92eb49e3b6bb616de53e3855047b3f8a5d08efe983f2022",
       "scope": "Combined conference unit. Lung item dellphi-304-asco-2025: full source-first review (ASCO 2025 LBA8008 abstract and table via Crossref; NEJM 2025 PMID 40454646 abstract; Imdelltra SPL v8 sections 1, 6.1, 14.1; FDA 19 Nov 2025 notice; ClinicalTrials.gov NCT05740566 incl. posted results; protocol 20210004 Amendment 4 pages 1-2, 58-62, 112-114 as images; Rudin Ann Oncol 2026 PMC13718749). NEJM full text and supplement not accessible. GU issue (22 items) and 22 GU audit claims verified identical to the content approved at 45b36173; GU clinical content not re-reviewed. NCCN not used (license).",
@@ -60,14 +60,16 @@
           "status": "open",
           "resolution": "Optional: untreated asymptomatic brain metastases allowed only if not needing corticosteroids or local therapy (protocol p59 exclusion 238)."
         }
-      ]
+      ],
+      "reviewed_at_original": "2026-12-14T20:10:00-05:00",
+      "reviewed_at_basis": "mtime of latest saved round file docs/lung-reviews/rounds/conference-specialist-r2.json"
     },
     {
       "role": "journal-editor",
       "reviewer_id": "a0ba1f3a93fa704a7",
       "status": "approved",
       "content_hash": "7ebe5d75d59e3ab4dbfa6bae41a07a8b8bc3f120f9b630d893dbb1dc8e2ce915",
-      "reviewed_at": "2026-12-14T20:15:00-05:00",
+      "reviewed_at": "2026-12-14T02:49:20-05:00",
       "preferences_revision": "2026-12-13.1",
       "preferences_sha256": "d35e3f021225b9e4c92eb49e3b6bb616de53e3855047b3f8a5d08efe983f2022",
       "scope": "Lung item read as rendered in site/conference-highlights.html#lung-highlights with full editorial review and numeric spot-checks against PMID 40454646, ASCO LBA8008 (Crossref), Imdelltra SPL v8, FDA notice, protocol 20210004 pages 2, 58, 61, 114, registry NCT05740566 and PMC13718749. GU issue verified unchanged and rendering (22 stories); GU clinical content not re-reviewed. NCCN not used.",
@@ -114,7 +116,9 @@
           "status": "open",
           "resolution": "Optional: add 'and earlier versions were not reviewed' to the protocol-version sentence."
         }
-      ]
+      ],
+      "reviewed_at_original": "2026-12-14T20:15:00-05:00",
+      "reviewed_at_basis": "mtime of latest saved round file docs/lung-reviews/rounds/conference-editor-r2.json"
     }
   ]
 }

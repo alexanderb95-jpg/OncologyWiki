@@ -9,7 +9,7 @@
   "author_role": "clinical AUTHOR only (Claude subagent; no separate agent id exposed)",
   "preferences_revision": "2026-12-13.1",
   "preferences_sha256": "d35e3f021225b9e4c92eb49e3b6bb616de53e3855047b3f8a5d08efe983f2022",
-  "review_scope": "Author revision for specialist optional minor at 65d18ed3 (row header ADC scope); earlier revision after specialist review of be924d26 (DESTINY-Lung02 prior HER2 TKI correction); earlier presentation-only revision after journal-editor approval of de26b23f (ed-12 plain-language DOR wording); earlier author revision after journal-editor review of 245fc564 (2 major, 9 minor) and the specialist optional minor, each rechecked against saved sources; earlier revision after independent disease-specialist review of 14990c4a (3 major, 12 minor findings), each rechecked against a source retrieved by the author. Initial author draft: Built from current DailyMed labels (Enhertu v28, Hernexeos v7, Hyrnuo v10, Kadcyla v36 section 1), FDA approval notices, FDA ongoing/verified/withdrawn accelerated-approval lists and CDx list, PubMed abstracts and PMC full text, ClinicalTrials.gov records and secondary congress reports for DESTINY-Lung04. Full-text sources saved under /Volumes/EXTERNAL_USB/Mac-offload-20261208/Documents/ChatGPT/Clinical/work/lung-handbook-20261213/author-sources/her2/. No NCCN content used. | 2026-12-14 status-only pass (claude-author-lung-status-pass-20261214): header Status line replaced after independent approval; Changelog line added; no clinical content changed; review dates unchanged. | 2026-12-14 status correction pass (claude-author-lung-status-pass-20261214, second pass): Status line reworded to name separate AI review agents, the latest approval date and the open-finding state; review-status limitations items updated to the approved state, source-access items kept; first-pass Changelog bullet revised in place; no clinical content changed. | 2026-12-14 third pass (claude-author-lung-status-pass-20261214, after round-2 reviews): publication_status set to approved-ai-review with publication_status_note; no clinical content changed.",
+  "review_scope": "Author revision for specialist optional minor at 65d18ed3 (row header ADC scope); earlier revision after specialist review of be924d26 (DESTINY-Lung02 prior HER2 TKI correction); earlier presentation-only revision after journal-editor approval of de26b23f (ed-12 plain-language DOR wording); earlier author revision after journal-editor review of 245fc564 (2 major, 9 minor) and the specialist optional minor, each rechecked against saved sources; earlier revision after independent disease-specialist review of 14990c4a (3 major, 12 minor findings), each rechecked against a source retrieved by the author. Initial author draft: Built from current DailyMed labels (Enhertu v28, Hernexeos v7, Hyrnuo v10, Kadcyla v36 section 1), FDA approval notices, FDA ongoing/verified/withdrawn accelerated-approval lists and CDx list, PubMed abstracts and PMC full text, ClinicalTrials.gov records and secondary congress reports for DESTINY-Lung04. Full-text sources saved under /Volumes/EXTERNAL_USB/Mac-offload-20261208/Documents/ChatGPT/Clinical/work/lung-handbook-20261213/author-sources/her2/. No NCCN content used. | 2026-12-14 status-only pass (claude-author-lung-status-pass-20261214): header Status line replaced after independent approval; Changelog line added; no clinical content changed; review dates unchanged. | 2026-12-14 status correction pass (claude-author-lung-status-pass-20261214, second pass): Status line reworded to name separate AI review agents, the latest approval date and the open-finding state; review-status limitations items updated to the approved state, source-access items kept; first-pass Changelog bullet revised in place; no clinical content changed. | 2026-12-14 third pass (claude-author-lung-status-pass-20261214, after round-2 reviews): publication_status set to approved-ai-review with publication_status_note; no clinical content changed. | 2026-12-14 algorithm pass (EP-016): added a treatment-algorithm figure as the first item under Treatment selection and sequencing, restating the existing sequencing table and chapter text with the same citations; each node was checked against its table row, chapter text and cited source entries; no table row, source, number or label status changed; independent review pending.",
   "sources": [
     {
       "id": "s1",
@@ -1738,6 +1738,33 @@
         "s14"
       ],
       "location": "[1] Boxed warning; sections 1.4, 1.6, 2.1 to 2.4 (Tables 1 to 3), 5.1 to 5.4, 6.1 (DESTINY-Lung02 Tables 20 and 21; IHC 3+ safety), 8.2, 8.3, 8.6, 8.7, 14.4 (Table 34), 14.6 (Tables 36 and 37). Retrieved 2026-12-14. | [2] Sections 1, 2.1 to 2.4, 5.1 to 5.4, 6.1 (Tables 3 and 4), 7, 8, 12.3, 14 (Tables 5 and 6). Retrieved 2026-12-14. | [3] Sections 1, 2.1 to 2.4, 5.1 to 5.7, 6.1 (Tables 4 and 5), 7, 8, 12.3, 14.1 (Tables 8 and 9). Retrieved 2026-12-14. | [14] Open-access full text: Methods, Results, Safety, Discussion; Figure 1 (prior HER2 TKI row) and Table 1. Supplement and protocol not retrieved. Retrieved 2026-12-14.",
+      "verification": "author-source-checked-review-pending"
+    },
+    {
+      "id": "algo-1",
+      "file": "evidence.md",
+      "section": "Treatment selection and sequencing",
+      "source_line": 55,
+      "text": "Advanced HER2-mutant NSCLC. Algorithm nodes: Zongertinib (accelerated approval) (Beamion LUNG-1); Sevabertinib (accelerated approval) (SOHO-01); Pembrolizumab + platinum-pemetrexed (shared decision); T-DXd first line off label (congress data) (DESTINY-Lung04); Chemo-IO; T-DXd after one prior line; TKIs off label; T-DXd 5.4 mg/kg (labeled) (DESTINY-Lung02); Zongertinib or sevabertinib (TKD, nonsquamous) (Beamion LUNG-1, SOHO-01); T-DXd (labeled); chemo-IO if not given (DESTINY-Lung01); Zongertinib or sevabertinib (TKD, nonsquamous) (Beamion LUNG-1, SOHO-01); HER2 TKI after resolution, close monitoring (unstudied); Local therapy review; zongertinib exploratory CNS cohort (Beamion LUNG-1); T-DXd tumor-agnostic (accelerated approval) (DESTINY-Lung01); Standard NSCLC therapy; trial referral; Chemotherapy not yet given; trials.",
+      "source_ids": [
+        "s1",
+        "s2",
+        "s3",
+        "s4",
+        "s13",
+        "s14",
+        "s17",
+        "s19",
+        "s21",
+        "s22",
+        "s23",
+        "s24",
+        "s46",
+        "s47",
+        "s49",
+        "s50"
+      ],
+      "location": "Algorithm restates sequencing table rows; see cited source locations",
       "verification": "author-source-checked-review-pending"
     }
   ],

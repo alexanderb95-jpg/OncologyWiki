@@ -2,65 +2,143 @@
   "author_ids": [
     "a3d2e4efb12faa7c9",
     "a53e9c6e3d707a696",
+    "a82925e740b73b050",
+    "a8915aeeea70c5f22",
     "claude-author-dxref-20261213",
+    "claude-author-lung-algo-revision-20261214",
     "claude-author-lung-status-pass-20261214"
   ],
   "reviews": [
     {
       "role": "disease-specialist",
-      "reviewer_id": "a1a096fea752122dc",
+      "reviewer_id": "a48a4446605ca44ea",
       "status": "approved",
-      "content_hash": "dd4688b9326cb9ea01c7990a84bfff7749fdc6417d3d55b4707885c3117571ba",
-      "reviewed_at": "2026-12-14T23:20:00-05:00",
-      "preferences_revision": "2026-12-13.1",
-      "preferences_sha256": "d35e3f021225b9e4c92eb49e3b6bb616de53e3855047b3f8a5d08efe983f2022",
-      "scope": "Status-only delta review (3 rounds) of the status-line and residual-status-wording passes against the pre-pass snapshot of the clinically approved content; unchanged clinical content not re-reviewed; NCCN not used. Delta re-review of status pass 3 across 20 lung chapters. I recomputed all 20 hashes, ran diff -r against after-pass2 and against the original pre-pass snapshot, and ran a structured JSON diff of every source-audit.json against after-pass2. I did word-level diffs of the two changed SCLC evidence files, a claim-text vs source-line check for all chapters, and a site/ link check for the two SCLC pages. I spot-checked the author's grep3_after.txt (286 lines; all non-changelog hits classified) and ran my own grep for chapter or review status wording outside changelogs in evidence, dotphrase and aud",
+      "content_hash": "b8e205581a0733d572ad6ac07faeb90cb343a69ce69bbd63c500c255d504835d",
+      "reviewed_at": "2026-12-14T07:55:12-05:00",
+      "preferences_revision": "2026-12-14.1",
+      "preferences_sha256": "ad427e7142994479a7b71690aeb295df1e053671c417507821075b7a1708ca63",
+      "scope": "Round 3 (status-line-only check). Computed hash b8e205581a0733d572ad6ac07faeb90cb343a69ce69bbd63c500c255d504835d matches algo-r3-hashes.json; round-2 hash was e4fb5341ea0fe11f2b2d1ca6424a720feba696bf7f6fea13674b9874c3254ce1. Rebuilt the round-2 versions of evidence.md, dotphrase.md and source-audit.json by applying algo-r2-full.diff to the HEAD (dbf4048) files, then compared them byte for byte with the working tree: dotphrase.md and source-audit.json are identical, and evidence.md differs only at line 7 (Status). New line 7: approval date 2026-12-14 and \"remaining minor findings are listed in the chapter review record\"; review.json currently lists 1 open minor finding(s) across both roles and no open critical or major finding, so the clause is accurate. No clinical content changed; round-2 verdict and findings carried forward unchanged with their statuses. The coordinator corrected reviewed_at timestamps in review records; this reviewer did not inspect or alter them. Round-2 scope: Round 2: computed hash matches algo-r2-hashes.json. Re-read the full current algorithm block(s), every edit in algo_fix.py dict E for this chapter (old/new/note), the revised EP-016 changelog line and the algo claim (source_ids re-checked against every [^n]; trial labels re-checked against chapter text outside the block). Each new wording checked against the chapter table/landmark/methods text it restates (ES-SCLC, stage I and adjuvant nodes against the setting chapters; sources 60\u201377 unchanged from round 1 check). Build not run by reviewer (it writes site files; reviewer is limited to this one output file). Clinical label facts rely on the round-1 DailyMed reads: DailyMed Section 1 read 2026-12-14 for: zongertinib (setid d3fabf12), sevabertinib (d7a11334), neladalkib (cbfdd79a), zidesamtinib (3760e421), pralsetinib incl. boxed warning (16edd46e), telisotuzumab vedotin (bc04f980), amivantamab IV (1466c070), lurbinectedin incl. Recent Major Changes (632bb50c), tarlatamab (1e7b6163). Extracts saved under review-sources/algo-specialist-r1/. Relevant here: NELKARMI Section 1.",
       "checks": [
-        "review.json unchanged; snapshot hash == both review.json content_hash: 20/20",
-        "22 files changed vs pass 2: 20 source-audit.json + limited-stage and extensive-stage evidence.md",
-        "source-audit changes vs pass 2 limited to: publication_status held-pending-independent-review -> approved-ai-review (20), new publication_status_note (20), review_scope append with prior text kept (20), limited-stage limitations[6] and claims[2]/[25]/[49], extensive-stage claims[4]/[61]",
-        "evidence changes limited to the relapse-handoff links (limited 14, 56, 103; extensive 16, 114) and the matching changelog bullets; word diff shows only '(pending)' removed and link markup added; clinical meaning unchanged",
-        "claim texts match their lines verbatim in both SCLC chapters; the only claim/line mismatches anywhere are the met (17) and subsequent-therapy (5) offsets, which predate the pass",
-        "links resolve: pathways/lung/sclc/relapsed-refractory/evidence.md exists; site/lung/sclc/relapsed-refractory.html exists; built limited-stage page has 3 and extensive-stage page 2 relative links to it; the only remaining '(pending)' in the limited-stage site page is inside the changelog quote",
-        "limited-stage limitations[6] and changelog now match the chapter text",
-        "grep3_after spot-check: no live text describes a lung chapter's or review's status as draft or pending. The remaining hits are clinical (trial results pending, drug not approved, NGS pending, planned dose), NCCN reconciliation pending licensed review (accurate), historical changelog entries, or historical review_scope appends",
-        "cns: review.json still lists jlgk-margin-provenance as open (must be recorded as resolved)"
+        "EP-016",
+        "EP-001",
+        "EP-012",
+        "fidelity-to-sequencing-table",
+        "label-status",
+        "trial-label-match",
+        "citation-adjacency",
+        "decision-changing-omissions"
       ],
-      "findings": []
+      "findings": [
+        {
+          "id": "ALG-SP-dxref-1",
+          "severity": "minor",
+          "location": "Master algorithm, ES-SCLC node",
+          "issue": "Drops that atezolizumab is labeled/studied with carboplatin only (IMpower133); durvalumab with either platinum.",
+          "source": "extensive-stage chapter table \"Cisplatin preferred\" row",
+          "proposed_fix": "\"Carboplatin\u2013etoposide + atezolizumab, or platinum\u2013etoposide + durvalumab\".",
+          "status": "resolved",
+          "resolution": "resolved: \"Carboplatin\u2013etoposide + atezolizumab, or platinum\u2013etoposide + durvalumab, x4\""
+        },
+        {
+          "id": "ALG-SP-dxref-2",
+          "severity": "minor",
+          "location": "Master algorithm, surgery-first adjuvant node",
+          "issue": "Atezolizumab label requires stage II\u2013IIIA as well as PD-L1 \u22651%; stage qualifier lost.",
+          "source": "resectable-perioperative chapter surgery-first row; source [^68]",
+          "proposed_fix": "\"Atezolizumab (II\u2013IIIA, PD-L1 \u22651%)\".",
+          "status": "resolved",
+          "resolution": "resolved: \"Atezolizumab (stage II\u2013IIIA, PD-L1 1% or more)\""
+        },
+        {
+          "id": "ALG-SP-dxref-3",
+          "severity": "minor",
+          "location": "Master algorithm, stage I node",
+          "issue": "Segmentectomy criterion drops consolidation-to-tumor ratio >0.5 (JCOG0802) and the ground-glass-dominant JCOG1211 route; pointer to early-stage chapter mitigates.",
+          "source": "early-localized chapter table rows 1\u20132; source [^64]",
+          "proposed_fix": "\"segmentectomy if peripheral \u22642 cm (CTR >0.5)\".",
+          "status": "resolved",
+          "resolution": "resolved: \"and CTR above 0.5\" added (JCOG1211 route still only in early-stage chapter; acceptable for master figure)"
+        },
+        {
+          "id": "ALG-SP-dxref-4",
+          "severity": "minor",
+          "location": "Changelog",
+          "issue": "New EP-016 line appended at the bottom while the log otherwise runs newest-first.",
+          "source": "evidence.md ## Changelog",
+          "proposed_fix": "Move the line to the top.",
+          "status": "resolved",
+          "resolution": "resolved: EP-016 line moved to top of newest-first changelog"
+        }
+      ],
+      "reviewed_at_basis": "mtime of docs/lung-reviews/rounds/algo-specialist-r3.json"
     },
     {
       "role": "journal-editor",
-      "reviewer_id": "a8ea477067f33c943",
+      "reviewer_id": "a3cdaa2c6cfa27f31",
       "status": "approved",
-      "content_hash": "dd4688b9326cb9ea01c7990a84bfff7749fdc6417d3d55b4707885c3117571ba",
-      "reviewed_at": "2026-12-14T23:25:00-05:00",
-      "preferences_revision": "2026-12-13.1",
-      "preferences_sha256": "d35e3f021225b9e4c92eb49e3b6bb616de53e3855047b3f8a5d08efe983f2022",
-      "scope": "Status-only editorial delta review (3 rounds) of the status-line passes; rendered pages checked; unchanged clinical content not re-reviewed; NCCN not used. Read-only delta re-review of the third status pass across 20 lung chapters. I compared the current pathways/lung against the state I approved in round 2 (after-pass2) using my own diff -r and a field-level classifier. I checked the publication_status edits, the limited-stage and extensive-stage relapse-handoff links, the claims sync, the limitations[6] wording, the changelog bullets and review_scope appends, and the links on the rebuilt site pages (read only). I did not re-review unchanged clinical content. I did not open NCCN or docs/lung-reviews/rounds/. Outputs are under /Volumes/EXTERNAL_U",
+      "content_hash": "b8e205581a0733d572ad6ac07faeb90cb343a69ce69bbd63c500c255d504835d",
+      "reviewed_at": "2026-12-14T07:55:06-05:00",
+      "preferences_revision": "2026-12-14.1",
+      "preferences_sha256": "ad427e7142994479a7b71690aeb295df1e053671c417507821075b7a1708ca63",
+      "scope": "Round 3, status-line-only check. Recomputed hash equals algo-r3-hashes.json. Verified that only line 7 changed since round 2: a temporary copy with line 7 reverted to its HEAD text hashes exactly to the round-2 hash, so all other bytes of evidence.md, dotphrase.md and source-audit.json are unchanged. Read the new line 7 and HEAD line 7. Read review.json: open minor findings with explicit status 'open' are ALG-ED-dx-2, so 'remaining minor findings are listed in the chapter review record' is accurate. Approval date 2026-12-14 matches the round-2 approvals. Wording is clear and consistent with the met, ntrk and ret lines, which say 'no findings remain open' and have none open. review.json content_hash values still point to the round-2 hash and need updating to this hash when this round is recorded. Round-2 findings and statuses carried forward unchanged. Round-2 scope: Round 2. Read algo_fix.py dict E (every old/new pair and note) and confirmed each new string is present once in evidence.md. Ran scripts/build_wiki.py (passed) and read the rebuilt left-to-right figure HTML for the changed nodes (captions, trial labels, citations). Read the revised EP-016 changelog line and algo-1 claim; script check confirmed algo-1/algo-2 source_ids equal the algorithm's cited set and every id has a source entry. Each edited node compared with the unchanged sequencing table row it restates. Round-1 scope also applied: Read REVIEW_BRIEF.md, ALGORITHM_BRIEF.md, EDITORIAL_PREFERENCES.md (rev 2026-12-14.1) and handbook-feedback SKILL.md. Ran scripts/build_wiki.py (passed: 60 articles, trial labels and citations validated) and read the rendered algorithm HTML (figure/ul tree, trial links, cite links). Read this chapter's algorithm block in full, the full '## Treatment selection and sequencing' table and notes, the changelog line, the algo-1 claim and review_scope tail in source-audit.json; script check confirmed algo-1 source_ids exactly equal the set of [^n] cited in the algorithm. Spot-checked dot phrase lines where a node could conflict. Both algorithms (master and biomarker testing) read; master nodes compared with the setting chapters' sequencing rows (ES-SCLC, LS-SCLC, early, resectable, stage III, first line); sources 60\u201377 entries read and confirmed in source-audit (s60\u2013s77); algo-1 and algo-2 claims read; lung home page HTML checked (master renders, cite links resolve to this chapter's refs). Content hash recomputed; matches coordinator algo-r1-hashes.json.",
       "checks": [
-        "Hashes: I recomputed all 20 new hashes. The after-pass2 copy equals the hash I approved in round 2 in 20/20. review.json content_hash still equals the pre-pass snapshot in 20/20, so the new records must be written at the new hashes.",
-        "Changes: 22 files, matching the coordinator's count. In 20 source-audit.json files, publication_status changed from held-pending-independent-review to approved-ai-review, a publication_status_note was added (accurate, and it names AI agents) and review_scope was appended. Two evidence.md files changed (limited-stage lines 14, 56, 103 and 192; extensive-stage lines 16, 114 and 242). Their audit claims[].text values match the evidence lines word for word (limited-stage claims 2, 25 and 49; extensive-stage claims 4 and 61). limited-stage limitations[6] now names the linked lines accurately. No other field and no dotphrase changed.",
-        "Clinical meaning: the edits remove '(pending)' and add links to the same chapter the text already named. No number, regimen, criterion or recommendation changed. 'No clinical content changed' is accurate.",
-        "Links: 3 in limited-stage and 2 in extensive-stage. All resolve on the rebuilt pages to site/lung/sclc/relapsed-refractory.html and read naturally ('hands off to the relapsed SCLC chapter'). '(pending)' now appears only inside the limited-stage changelog bullet that describes this fix.",
-        "Broader sweep: a regex for any parenthesised or prefixed pending, planned, draft, forthcoming or not-yet chapter pointer, run over all 40 lung evidence and dotphrase files above their Changelog sections, found no hits. 'Author draft held' appears nowhere in pathways/lung or site/lung.",
-        "Line 7 status was unchanged in this pass and remains verified from round 2.",
-        "Recorded follow-up, not blocking: the per-claim verification value 'author-source-checked-review-pending' is a fixed schema value from the author brief. It records the author's own check, not the publication status.",
-        "Coordinator: when recording reviews at the new hashes, carry forward the still-open minor findings from the prior records (14 chapters). Record jlgk-margin-provenance as resolved, as you stated. Add the status-pass author IDs to author_ids.",
-        "Integrity ledger: in round 2 I approved limited-stage limitations[6] and reported no stale status wording while the '(pending)' relapse handoffs remained in limited-stage and extensive-stage. The specialist caught it; my review did not. I logged it as INC-833 (RC7, serious). Round 3 used a broader regex to confirm the fix."
+        "EP-016",
+        "EP-001",
+        "EP-002",
+        "EP-005",
+        "EP-006",
+        "EP-012",
+        "consistency with sequencing table and dot phrase",
+        "trial-label and citation adjacency",
+        "changelog and algo-1 audit claim accuracy",
+        "rendered HTML figure",
+        "content hash matched coordinator"
       ],
-      "findings": []
+      "findings": [
+        {
+          "id": "ALG-ED-dx-1",
+          "severity": "minor",
+          "location": "Master algorithm / extensive stage",
+          "issue": "'Platinum\u2013etoposide x4 + atezolizumab or durvalumab' drops the carboplatin-only qualifier for atezolizumab that the ES chapter's own algorithm keeps.",
+          "source": "sclc/extensive-stage sequencing row 'Cisplatin preferred'",
+          "proposed_fix": "'Carboplatin\u2013etoposide + atezolizumab, or platinum\u2013etoposide + durvalumab'.",
+          "status": "resolved",
+          "round2_note": "'Carboplatin\u2013etoposide + atezolizumab, or platinum\u2013etoposide + durvalumab'."
+        },
+        {
+          "id": "ALG-ED-dx-2",
+          "severity": "minor",
+          "location": "Master algorithm / resectable and stage IV nodes",
+          "issue": "Adjuvant IO durations (up to 13/12 cycles, 39 weeks, 1 year) and ECOG 0\u20131 for stage IV are absent, while the stage III node keeps 'up to 12 months' (EP-006 consistency).",
+          "source": "resectable-perioperative and metastatic-first-line sequencing rows",
+          "proposed_fix": "Add durations or 'duration per chapter'; add 'ECOG 0\u20131' to the PD-L1 decision.",
+          "status": "open",
+          "round2_note": "Master still omits adjuvant immunotherapy durations and ECOG 0\u20131 on the stage IV PD-L1 decision. Minor; not blocking."
+        },
+        {
+          "id": "ALG-ED-dx-3",
+          "severity": "minor",
+          "location": "Changelog line",
+          "issue": "Says 'restating the sequencing table', but the master algorithm restates the setting chapters and the chapter now carries two figures.",
+          "source": "evidence.md changelog 2026-12-14; algo-1 location text (which is correct)",
+          "proposed_fix": "'Added two EP-016 figures: a master algorithm restating the setting chapters and a testing algorithm restating this chapter's rows'.",
+          "status": "resolved",
+          "round2_note": "Changelog now says it restates this chapter's testing rows and, in a master figure, the setting chapters' sequencing; moved to the top of the newest-first log."
+        }
+      ],
+      "reviewed_at_basis": "mtime of docs/lung-reviews/rounds/algo-editor-r3.json"
     }
   ],
   "prior_reviews": [
     {
-      "superseded_at": "2026-12-14T23:30:00-05:00",
+      "superseded_at": "2026-12-14T03:07:14-05:00",
       "reviews": [
         {
           "role": "disease-specialist",
           "reviewer_id": "ac80842e0e1250d5d",
           "status": "approved",
           "content_hash": "1be15952503c270bffc3c18f1d7465c845d01829deabc56837800528edaa2b30",
-          "reviewed_at": "2026-12-14T03:50:00-05:00",
+          "reviewed_at": "2026-12-14T00:16:00-05:00",
           "preferences_revision": "2026-12-13.1",
           "preferences_sha256": "d35e3f021225b9e4c92eb49e3b6bb616de53e3855047b3f8a5d08efe983f2022",
           "scope": "Rounds 1-3 source-first. Own retrieval: FDA CDx list and withdrawn accelerated-approval list; DailyMed section 1/2/14 of all test-linked NSCLC and SCLC agents; NCI PDQ NSCLC and SCLC HP (AJCC v9 tables, PET/CT staging evidence); CAP/IASLC/AMP 2013 (PMC4162344); ESMO Pan-Asian (PMC11648200); PubMed abstracts for NILE, GEOMETRY, Marcoux, Rami-Porta, Fischer, Oxnard, Aggarwal and others. Final 1be15952: hash recomputed; each change read and checked at source; ten approved decision-relevant statements confirmed verbatim (not a byte diff). Not retrieved: CAP 2018 full text, current ASCO/CAP squamous guidance, ACCP/ESTS invasive-staging criteria; 7th-edition T2N2 grouping unverified. NCCN not used (license prohibits AI use).",
@@ -188,14 +266,16 @@
               "status": "resolved",
               "resolution": "Verified; statement retained lines 71/77."
             }
-          ]
+          ],
+          "reviewed_at_original": "2026-12-14T03:50:00-05:00",
+          "reviewed_at_basis": "mtime of latest saved round file docs/lung-reviews/rounds/dxref-specialist-r3.json"
         },
         {
           "role": "journal-editor",
           "reviewer_id": "a3e8c2aea1ae32f66",
           "status": "approved",
           "content_hash": "1be15952503c270bffc3c18f1d7465c845d01829deabc56837800528edaa2b30",
-          "reviewed_at": "2026-12-14T03:45:00-05:00",
+          "reviewed_at": "2026-12-14T00:16:45-05:00",
           "preferences_revision": "2026-12-13.1",
           "preferences_sha256": "d35e3f021225b9e4c92eb49e3b6bb616de53e3855047b3f8a5d08efe983f2022",
           "scope": "Round 1 full read, 34 items spot-checked against own retrieval (FDA CDx list 11/03/2026, withdrawn AA list, PDQ NSCLC/SCLC, CAP 2013 full text, ESMO Pan-Asian, 12 DailyMed labels, 10 abstracts). Rounds 2-3: byte diff vs reviewed text for evidence.md and line read for dotphrase.md; specimen-rule survival checked; each resolution re-verified at source incl. 5 newly retrieved labels. source-audit.json internals not certified beyond hash. NCCN not used.",
@@ -281,7 +361,190 @@
               "status": "resolved",
               "resolution": "Applied after source check; verified by editor at final hash."
             }
-          ]
+          ],
+          "reviewed_at_original": "2026-12-14T03:45:00-05:00",
+          "reviewed_at_basis": "mtime of latest saved round file docs/lung-reviews/rounds/dxref-editor-r2.json"
+        }
+      ],
+      "superseded_at_original": "2026-12-14T23:30:00-05:00"
+    },
+    {
+      "superseded_at": "2026-12-14T07:54:06-05:00",
+      "reviews": [
+        {
+          "role": "disease-specialist",
+          "reviewer_id": "a1a096fea752122dc",
+          "status": "approved",
+          "content_hash": "dd4688b9326cb9ea01c7990a84bfff7749fdc6417d3d55b4707885c3117571ba",
+          "reviewed_at": "2026-12-14T03:07:14-05:00",
+          "preferences_revision": "2026-12-13.1",
+          "preferences_sha256": "d35e3f021225b9e4c92eb49e3b6bb616de53e3855047b3f8a5d08efe983f2022",
+          "scope": "Status-only delta review (3 rounds) of the status-line and residual-status-wording passes against the pre-pass snapshot of the clinically approved content; unchanged clinical content not re-reviewed; NCCN not used. Delta re-review of status pass 3 across 20 lung chapters. I recomputed all 20 hashes, ran diff -r against after-pass2 and against the original pre-pass snapshot, and ran a structured JSON diff of every source-audit.json against after-pass2. I did word-level diffs of the two changed SCLC evidence files, a claim-text vs source-line check for all chapters, and a site/ link check for the two SCLC pages. I spot-checked the author's grep3_after.txt (286 lines; all non-changelog hits classified) and ran my own grep for chapter or review status wording outside changelogs in evidence, dotphrase and aud",
+          "checks": [
+            "review.json unchanged; snapshot hash == both review.json content_hash: 20/20",
+            "22 files changed vs pass 2: 20 source-audit.json + limited-stage and extensive-stage evidence.md",
+            "source-audit changes vs pass 2 limited to: publication_status held-pending-independent-review -> approved-ai-review (20), new publication_status_note (20), review_scope append with prior text kept (20), limited-stage limitations[6] and claims[2]/[25]/[49], extensive-stage claims[4]/[61]",
+            "evidence changes limited to the relapse-handoff links (limited 14, 56, 103; extensive 16, 114) and the matching changelog bullets; word diff shows only '(pending)' removed and link markup added; clinical meaning unchanged",
+            "claim texts match their lines verbatim in both SCLC chapters; the only claim/line mismatches anywhere are the met (17) and subsequent-therapy (5) offsets, which predate the pass",
+            "links resolve: pathways/lung/sclc/relapsed-refractory/evidence.md exists; site/lung/sclc/relapsed-refractory.html exists; built limited-stage page has 3 and extensive-stage page 2 relative links to it; the only remaining '(pending)' in the limited-stage site page is inside the changelog quote",
+            "limited-stage limitations[6] and changelog now match the chapter text",
+            "grep3_after spot-check: no live text describes a lung chapter's or review's status as draft or pending. The remaining hits are clinical (trial results pending, drug not approved, NGS pending, planned dose), NCCN reconciliation pending licensed review (accurate), historical changelog entries, or historical review_scope appends",
+            "cns: review.json still lists jlgk-margin-provenance as open (must be recorded as resolved)"
+          ],
+          "findings": [],
+          "reviewed_at_original": "2026-12-14T23:20:00-05:00",
+          "reviewed_at_basis": "status-line pass approval recorded by coordinator no later than mtime of rereview-spec.json (session scratchpad)"
+        },
+        {
+          "role": "journal-editor",
+          "reviewer_id": "a8ea477067f33c943",
+          "status": "approved",
+          "content_hash": "dd4688b9326cb9ea01c7990a84bfff7749fdc6417d3d55b4707885c3117571ba",
+          "reviewed_at": "2026-12-14T03:07:14-05:00",
+          "preferences_revision": "2026-12-13.1",
+          "preferences_sha256": "d35e3f021225b9e4c92eb49e3b6bb616de53e3855047b3f8a5d08efe983f2022",
+          "scope": "Status-only editorial delta review (3 rounds) of the status-line passes; rendered pages checked; unchanged clinical content not re-reviewed; NCCN not used. Read-only delta re-review of the third status pass across 20 lung chapters. I compared the current pathways/lung against the state I approved in round 2 (after-pass2) using my own diff -r and a field-level classifier. I checked the publication_status edits, the limited-stage and extensive-stage relapse-handoff links, the claims sync, the limitations[6] wording, the changelog bullets and review_scope appends, and the links on the rebuilt site pages (read only). I did not re-review unchanged clinical content. I did not open NCCN or docs/lung-reviews/rounds/. Outputs are under /Volumes/EXTERNAL_U",
+          "checks": [
+            "Hashes: I recomputed all 20 new hashes. The after-pass2 copy equals the hash I approved in round 2 in 20/20. review.json content_hash still equals the pre-pass snapshot in 20/20, so the new records must be written at the new hashes.",
+            "Changes: 22 files, matching the coordinator's count. In 20 source-audit.json files, publication_status changed from held-pending-independent-review to approved-ai-review, a publication_status_note was added (accurate, and it names AI agents) and review_scope was appended. Two evidence.md files changed (limited-stage lines 14, 56, 103 and 192; extensive-stage lines 16, 114 and 242). Their audit claims[].text values match the evidence lines word for word (limited-stage claims 2, 25 and 49; extensive-stage claims 4 and 61). limited-stage limitations[6] now names the linked lines accurately. No other field and no dotphrase changed.",
+            "Clinical meaning: the edits remove '(pending)' and add links to the same chapter the text already named. No number, regimen, criterion or recommendation changed. 'No clinical content changed' is accurate.",
+            "Links: 3 in limited-stage and 2 in extensive-stage. All resolve on the rebuilt pages to site/lung/sclc/relapsed-refractory.html and read naturally ('hands off to the relapsed SCLC chapter'). '(pending)' now appears only inside the limited-stage changelog bullet that describes this fix.",
+            "Broader sweep: a regex for any parenthesised or prefixed pending, planned, draft, forthcoming or not-yet chapter pointer, run over all 40 lung evidence and dotphrase files above their Changelog sections, found no hits. 'Author draft held' appears nowhere in pathways/lung or site/lung.",
+            "Line 7 status was unchanged in this pass and remains verified from round 2.",
+            "Recorded follow-up, not blocking: the per-claim verification value 'author-source-checked-review-pending' is a fixed schema value from the author brief. It records the author's own check, not the publication status.",
+            "Coordinator: when recording reviews at the new hashes, carry forward the still-open minor findings from the prior records (14 chapters). Record jlgk-margin-provenance as resolved, as you stated. Add the status-pass author IDs to author_ids.",
+            "Integrity ledger: in round 2 I approved limited-stage limitations[6] and reported no stale status wording while the '(pending)' relapse handoffs remained in limited-stage and extensive-stage. The specialist caught it; my review did not. I logged it as INC-833 (RC7, serious). Round 3 used a broader regex to confirm the fix."
+          ],
+          "findings": [],
+          "reviewed_at_original": "2026-12-14T23:25:00-05:00",
+          "reviewed_at_basis": "status-line pass approval recorded by coordinator no later than mtime of rereview-spec.json (session scratchpad)"
+        }
+      ],
+      "superseded_at_original": "2026-12-14T23:50:00-05:00"
+    },
+    {
+      "superseded_at": "2026-12-14T07:55:28-05:00",
+      "reviews": [
+        {
+          "role": "disease-specialist",
+          "reviewer_id": "a48a4446605ca44ea",
+          "status": "approved",
+          "content_hash": "e4fb5341ea0fe11f2b2d1ca6424a720feba696bf7f6fea13674b9874c3254ce1",
+          "reviewed_at": "2026-12-14T07:52:24-05:00",
+          "preferences_revision": "2026-12-14.1",
+          "preferences_sha256": "ad427e7142994479a7b71690aeb295df1e053671c417507821075b7a1708ca63",
+          "scope": "Round 2: computed hash matches algo-r2-hashes.json. Re-read the full current algorithm block(s), every edit in algo_fix.py dict E for this chapter (old/new/note), the revised EP-016 changelog line and the algo claim (source_ids re-checked against every [^n]; trial labels re-checked against chapter text outside the block). Each new wording checked against the chapter table/landmark/methods text it restates (ES-SCLC, stage I and adjuvant nodes against the setting chapters; sources 60\u201377 unchanged from round 1 check). Build not run by reviewer (it writes site files; reviewer is limited to this one output file). Clinical label facts rely on the round-1 DailyMed reads: DailyMed Section 1 read 2026-12-14 for: zongertinib (setid d3fabf12), sevabertinib (d7a11334), neladalkib (cbfdd79a), zidesamtinib (3760e421), pralsetinib incl. boxed warning (16edd46e), telisotuzumab vedotin (bc04f980), amivantamab IV (1466c070), lurbinectedin incl. Recent Major Changes (632bb50c), tarlatamab (1e7b6163). Extracts saved under review-sources/algo-specialist-r1/. Relevant here: NELKARMI Section 1.",
+          "checks": [
+            "EP-016",
+            "EP-001",
+            "EP-012",
+            "fidelity-to-sequencing-table",
+            "label-status",
+            "trial-label-match",
+            "citation-adjacency",
+            "decision-changing-omissions"
+          ],
+          "findings": [
+            {
+              "id": "ALG-SP-dxref-1",
+              "severity": "minor",
+              "location": "Master algorithm, ES-SCLC node",
+              "issue": "Drops that atezolizumab is labeled/studied with carboplatin only (IMpower133); durvalumab with either platinum.",
+              "source": "extensive-stage chapter table \"Cisplatin preferred\" row",
+              "proposed_fix": "\"Carboplatin\u2013etoposide + atezolizumab, or platinum\u2013etoposide + durvalumab\".",
+              "status": "resolved",
+              "resolution": "resolved: \"Carboplatin\u2013etoposide + atezolizumab, or platinum\u2013etoposide + durvalumab, x4\""
+            },
+            {
+              "id": "ALG-SP-dxref-2",
+              "severity": "minor",
+              "location": "Master algorithm, surgery-first adjuvant node",
+              "issue": "Atezolizumab label requires stage II\u2013IIIA as well as PD-L1 \u22651%; stage qualifier lost.",
+              "source": "resectable-perioperative chapter surgery-first row; source [^68]",
+              "proposed_fix": "\"Atezolizumab (II\u2013IIIA, PD-L1 \u22651%)\".",
+              "status": "resolved",
+              "resolution": "resolved: \"Atezolizumab (stage II\u2013IIIA, PD-L1 1% or more)\""
+            },
+            {
+              "id": "ALG-SP-dxref-3",
+              "severity": "minor",
+              "location": "Master algorithm, stage I node",
+              "issue": "Segmentectomy criterion drops consolidation-to-tumor ratio >0.5 (JCOG0802) and the ground-glass-dominant JCOG1211 route; pointer to early-stage chapter mitigates.",
+              "source": "early-localized chapter table rows 1\u20132; source [^64]",
+              "proposed_fix": "\"segmentectomy if peripheral \u22642 cm (CTR >0.5)\".",
+              "status": "resolved",
+              "resolution": "resolved: \"and CTR above 0.5\" added (JCOG1211 route still only in early-stage chapter; acceptable for master figure)"
+            },
+            {
+              "id": "ALG-SP-dxref-4",
+              "severity": "minor",
+              "location": "Changelog",
+              "issue": "New EP-016 line appended at the bottom while the log otherwise runs newest-first.",
+              "source": "evidence.md ## Changelog",
+              "proposed_fix": "Move the line to the top.",
+              "status": "resolved",
+              "resolution": "resolved: EP-016 line moved to top of newest-first changelog"
+            }
+          ],
+          "reviewed_at_original": "2026-12-14T23:58:00-05:00",
+          "reviewed_at_basis": "mtime of docs/lung-reviews/rounds/algo-specialist-r2.json"
+        },
+        {
+          "role": "journal-editor",
+          "reviewer_id": "a3cdaa2c6cfa27f31",
+          "status": "approved",
+          "content_hash": "e4fb5341ea0fe11f2b2d1ca6424a720feba696bf7f6fea13674b9874c3254ce1",
+          "reviewed_at": "2026-12-14T07:52:40-05:00",
+          "preferences_revision": "2026-12-14.1",
+          "preferences_sha256": "ad427e7142994479a7b71690aeb295df1e053671c417507821075b7a1708ca63",
+          "scope": "Round 2. Read algo_fix.py dict E (every old/new pair and note) and confirmed each new string is present once in evidence.md. Ran scripts/build_wiki.py (passed) and read the rebuilt left-to-right figure HTML for the changed nodes (captions, trial labels, citations). Read the revised EP-016 changelog line and algo-1 claim; script check confirmed algo-1/algo-2 source_ids equal the algorithm's cited set and every id has a source entry. Each edited node compared with the unchanged sequencing table row it restates. Round-1 scope also applied: Read REVIEW_BRIEF.md, ALGORITHM_BRIEF.md, EDITORIAL_PREFERENCES.md (rev 2026-12-14.1) and handbook-feedback SKILL.md. Ran scripts/build_wiki.py (passed: 60 articles, trial labels and citations validated) and read the rendered algorithm HTML (figure/ul tree, trial links, cite links). Read this chapter's algorithm block in full, the full '## Treatment selection and sequencing' table and notes, the changelog line, the algo-1 claim and review_scope tail in source-audit.json; script check confirmed algo-1 source_ids exactly equal the set of [^n] cited in the algorithm. Spot-checked dot phrase lines where a node could conflict. Both algorithms (master and biomarker testing) read; master nodes compared with the setting chapters' sequencing rows (ES-SCLC, LS-SCLC, early, resectable, stage III, first line); sources 60\u201377 entries read and confirmed in source-audit (s60\u2013s77); algo-1 and algo-2 claims read; lung home page HTML checked (master renders, cite links resolve to this chapter's refs). Content hash recomputed; matches coordinator algo-r1-hashes.json.",
+          "checks": [
+            "EP-016",
+            "EP-001",
+            "EP-002",
+            "EP-005",
+            "EP-006",
+            "EP-012",
+            "consistency with sequencing table and dot phrase",
+            "trial-label and citation adjacency",
+            "changelog and algo-1 audit claim accuracy",
+            "rendered HTML figure",
+            "content hash matched coordinator"
+          ],
+          "findings": [
+            {
+              "id": "ALG-ED-dx-1",
+              "severity": "minor",
+              "location": "Master algorithm / extensive stage",
+              "issue": "'Platinum\u2013etoposide x4 + atezolizumab or durvalumab' drops the carboplatin-only qualifier for atezolizumab that the ES chapter's own algorithm keeps.",
+              "source": "sclc/extensive-stage sequencing row 'Cisplatin preferred'",
+              "proposed_fix": "'Carboplatin\u2013etoposide + atezolizumab, or platinum\u2013etoposide + durvalumab'.",
+              "status": "resolved",
+              "round2_note": "'Carboplatin\u2013etoposide + atezolizumab, or platinum\u2013etoposide + durvalumab'."
+            },
+            {
+              "id": "ALG-ED-dx-2",
+              "severity": "minor",
+              "location": "Master algorithm / resectable and stage IV nodes",
+              "issue": "Adjuvant IO durations (up to 13/12 cycles, 39 weeks, 1 year) and ECOG 0\u20131 for stage IV are absent, while the stage III node keeps 'up to 12 months' (EP-006 consistency).",
+              "source": "resectable-perioperative and metastatic-first-line sequencing rows",
+              "proposed_fix": "Add durations or 'duration per chapter'; add 'ECOG 0\u20131' to the PD-L1 decision.",
+              "status": "open",
+              "round2_note": "Master still omits adjuvant immunotherapy durations and ECOG 0\u20131 on the stage IV PD-L1 decision. Minor; not blocking."
+            },
+            {
+              "id": "ALG-ED-dx-3",
+              "severity": "minor",
+              "location": "Changelog line",
+              "issue": "Says 'restating the sequencing table', but the master algorithm restates the setting chapters and the chapter now carries two figures.",
+              "source": "evidence.md changelog 2026-12-14; algo-1 location text (which is correct)",
+              "proposed_fix": "'Added two EP-016 figures: a master algorithm restating the setting chapters and a testing algorithm restating this chapter's rows'.",
+              "status": "resolved",
+              "round2_note": "Changelog now says it restates this chapter's testing rows and, in a master figure, the setting chapters' sequencing; moved to the top of the newest-first log."
+            }
+          ],
+          "reviewed_at_original": "2026-12-15T00:02:00-05:00",
+          "reviewed_at_basis": "mtime of docs/lung-reviews/rounds/algo-editor-r2.json"
         }
       ]
     }

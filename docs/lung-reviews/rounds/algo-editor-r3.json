@@ -1,0 +1,256 @@
+[
+ {
+  "role": "journal-editor",
+  "chapter": "lung/nsclc/braf",
+  "content_hash": "1b5e13d97d3aaf4834f3a34a640e18398b20cf881edce8f8d6bb3512f31bed4c",
+  "status": "approved",
+  "scope": "Round 3, status-line-only check. Recomputed hash equals algo-r3-hashes.json. Verified that only line 7 changed since round 2: a temporary copy with line 7 reverted to its HEAD text hashes exactly to the round-2 hash, so all other bytes of evidence.md, dotphrase.md and source-audit.json are unchanged. Read the new line 7 and HEAD line 7. Read review.json: open minor findings with explicit status 'open' are EJ-09-changelog-completeness, so 'remaining minor findings are listed in the chapter review record' is accurate. Approval date 2026-12-14 matches the round-2 approvals. Wording is clear and consistent with the met, ntrk and ret lines, which say 'no findings remain open' and have none open. review.json content_hash values still point to the round-2 hash and need updating to this hash when this round is recorded. Round-2 findings and statuses carried forward unchanged. Round-2 scope: Unchanged since round 1: recomputed hash equals the round-1 and round-2 coordinator hashes, so the round-1 journal-editor verdict and findings are carried forward at the same hash. Rebuilt site and confirmed the figure still renders under the new left-to-right layout. Round-1 scope: Read REVIEW_BRIEF.md, ALGORITHM_BRIEF.md, EDITORIAL_PREFERENCES.md (rev 2026-12-14.1) and handbook-feedback SKILL.md. Ran scripts/build_wiki.py (passed: 60 articles, trial labels and citations validated) and read the rendered algorithm HTML (figure/ul tree, trial links, cite links). Read this chapter's algorithm block in full, the full '## Treatment selection and sequencing' table and notes, the changelog line, the algo-1 claim and review_scope tail in source-audit.json; script check confirmed algo-1 source_ids exactly equal the set of [^n] cited in the algorithm. Spot-checked dot phrase lines where a node could conflict. BRAF sequencing table rows read against each node (V600E first line, after IO, intolerance, non-E V600, class II/III). Content hash recomputed; matches coordinator algo-r1-hashes.json.",
+  "checks": [
+   "EP-016",
+   "EP-001",
+   "EP-002",
+   "EP-005",
+   "EP-006",
+   "EP-012",
+   "consistency with sequencing table and dot phrase",
+   "trial-label and citation adjacency",
+   "changelog and algo-1 audit claim accuracy",
+   "rendered HTML figure",
+   "content hash matched coordinator"
+  ],
+  "preferences_revision": "2026-12-14.1",
+  "preferences_sha256": "ad427e7142994479a7b71690aeb295df1e053671c417507821075b7a1708ca63",
+  "findings": []
+ },
+ {
+  "role": "journal-editor",
+  "chapter": "lung/nsclc/cns-oligometastatic-progression",
+  "content_hash": "1223798496926f934e95eeda43a66d2fad3128a67fe201ba0083ef5f73963fc0",
+  "status": "approved",
+  "scope": "Round 3, status-line-only check. Recomputed hash equals algo-r3-hashes.json. Verified that only line 7 changed since round 2: a temporary copy with line 7 reverted to its HEAD text hashes exactly to the round-2 hash, so all other bytes of evidence.md, dotphrase.md and source-audit.json are unchanged. Read the new line 7 and HEAD line 7. Read review.json: open minor findings with explicit status 'open' are ALG-SP-cns-2, ALG-ED-cns-4, so 'remaining minor findings are listed in the chapter review record' is accurate. Approval date 2026-12-14 matches the round-2 approvals. Wording is clear and consistent with the met, ntrk and ret lines, which say 'no findings remain open' and have none open. review.json content_hash values still point to the round-2 hash and need updating to this hash when this round is recorded. Round-2 findings and statuses carried forward unchanged. Round-2 scope: Round 2. Read algo_fix.py dict E (every old/new pair and note) and confirmed each new string is present once in evidence.md. Ran scripts/build_wiki.py (passed) and read the rebuilt left-to-right figure HTML for the changed nodes (captions, trial labels, citations). Read the revised EP-016 changelog line and algo-1 claim; script check confirmed algo-1/algo-2 source_ids equal the algorithm's cited set and every id has a source entry. Each edited node compared with the unchanged sequencing table row it restates. Round-1 scope also applied: Read REVIEW_BRIEF.md, ALGORITHM_BRIEF.md, EDITORIAL_PREFERENCES.md (rev 2026-12-14.1) and handbook-feedback SKILL.md. Ran scripts/build_wiki.py (passed: 60 articles, trial labels and citations validated) and read the rendered algorithm HTML (figure/ul tree, trial links, cite links). Read this chapter's algorithm block in full, the full '## Treatment selection and sequencing' table and notes, the changelog line, the algo-1 claim and review_scope tail in source-audit.json; script check confirmed algo-1 source_ids exactly equal the set of [^n] cited in the algorithm. Spot-checked dot phrase lines where a node could conflict. All 13 sequencing rows compared with nodes; dot phrase SINDAS line read. Content hash recomputed; matches coordinator algo-r1-hashes.json.",
+  "checks": [
+   "EP-016",
+   "EP-001",
+   "EP-002",
+   "EP-005",
+   "EP-006",
+   "EP-012",
+   "consistency with sequencing table and dot phrase",
+   "trial-label and citation adjacency",
+   "changelog and algo-1 audit claim accuracy",
+   "rendered HTML figure",
+   "content hash matched coordinator"
+  ],
+  "preferences_revision": "2026-12-14.1",
+  "preferences_sha256": "ad427e7142994479a7b71690aeb295df1e053671c417507821075b7a1708ca63",
+  "findings": [
+   {
+    "id": "ALG-ED-cns-1",
+    "severity": "minor",
+    "location": "Algorithm / 'Synchronous, EGFR-mutant' node",
+    "issue": "'First-generation TKI ± RT to all sites {SINDAS}' can read as recommending a first-generation TKI, and drops the chapter's qualifiers (osimertinib not allowed; protocol 6-month PFS endpoint not significant; journal Expression of Concern).",
+    "source": "evidence.md sequencing row 'Synchronous oligometastatic, EGFR-mutant'; dot phrase line 8",
+    "proposed_fix": "'EGFR TKI ± upfront RT to all sites (SINDAS: first-generation TKI only; Expression of Concern)'.",
+    "status": "resolved",
+    "round2_note": "SINDAS node now carries first-generation TKI, non-significant primary comparison and Expression of Concern, with [^56] (verified as the JNCI 2023 Expression of Concern)."
+   },
+   {
+    "id": "ALG-ED-cns-2",
+    "severity": "minor",
+    "location": "Algorithm / '1 to 4, no systemic option'",
+    "issue": "N0574 enrolled 1 to 3 metastases; the label attaches N0574 to 1 to 4 (the 1 to 4 statement is ASCO-SNO-ASTRO).",
+    "source": "sequencing row '1 to 4 unresected brain metastases'",
+    "proposed_fix": "'SRS alone (1–4); not SRS + WBRT for 1–3 {N0574}'.",
+    "status": "resolved",
+    "round2_note": "'1 to 4, asymptomatic' with N0574 limited to 1 to 3."
+   },
+   {
+    "id": "ALG-ED-cns-3",
+    "severity": "minor",
+    "location": "Algorithm / QUARTZ node and STARLET node",
+    "issue": "'age 60 or older' omits that the age cut is an exploratory interaction; STARLET node omits that the randomized data are EGFR-only.",
+    "source": "sequencing rows 'Not a surgery or SRS candidate' and 'Asymptomatic brain metastases'",
+    "proposed_fix": "Add '(exploratory age subgroup)' and '(EGFR data)'.",
+    "status": "resolved",
+    "round2_note": "QUARTZ marked exploratory; STARLET marked EGFR-only."
+   },
+   {
+    "id": "ALG-ED-cns-4",
+    "severity": "minor",
+    "status": "open",
+    "location": "Algorithm / SINDAS node",
+    "issue": "The restored qualifiers make the node about 17 words, well past the brief's ~8-word label target; it is the longest label in the figure and hard to read at a glance.",
+    "source": "ALGORITHM_BRIEF.md syntax rules (labels at most about 8 words)",
+    "proposed_fix": "Split into an action and a child note: 'TKI ± RT to all sites {SINDAS}' then 'First-gen TKI only; primary endpoint not met; Expression of Concern'. Keep all qualifiers."
+   }
+  ]
+ },
+ {
+  "role": "journal-editor",
+  "chapter": "lung/nsclc/egfr",
+  "content_hash": "1d7899017a99bea2eb5b4f0fa44f007634b21b0ef4f8d4c2b486d717678f5bce",
+  "status": "approved",
+  "scope": "Round 3, status-line-only check. Recomputed hash equals algo-r3-hashes.json. Verified that only line 7 changed since round 2: a temporary copy with line 7 reverted to its HEAD text hashes exactly to the round-2 hash, so all other bytes of evidence.md, dotphrase.md and source-audit.json are unchanged. Read the new line 7 and HEAD line 7. Read review.json: open minor findings with explicit status 'open' are ALG-ED-egfr-1, so 'remaining minor findings are listed in the chapter review record' is accurate. Approval date 2026-12-14 matches the round-2 approvals. Wording is clear and consistent with the met, ntrk and ret lines, which say 'no findings remain open' and have none open. review.json content_hash values still point to the round-2 hash and need updating to this hash when this round is recorded. Round-2 findings and statuses carried forward unchanged. Round-2 scope: Round 2. Read algo_fix.py dict E (every old/new pair and note) and confirmed each new string is present once in evidence.md. Ran scripts/build_wiki.py (passed) and read the rebuilt left-to-right figure HTML for the changed nodes (captions, trial labels, citations). Read the revised EP-016 changelog line and algo-1 claim; script check confirmed algo-1/algo-2 source_ids equal the algorithm's cited set and every id has a source entry. Each edited node compared with the unchanged sequencing table row it restates. Round-1 scope also applied: Read REVIEW_BRIEF.md, ALGORITHM_BRIEF.md, EDITORIAL_PREFERENCES.md (rev 2026-12-14.1) and handbook-feedback SKILL.md. Ran scripts/build_wiki.py (passed: 60 articles, trial labels and citations validated) and read the rendered algorithm HTML (figure/ul tree, trial links, cite links). Read this chapter's algorithm block in full, the full '## Treatment selection and sequencing' table and notes, the changelog line, the algo-1 claim and review_scope tail in source-audit.json; script check confirmed algo-1 source_ids exactly equal the set of [^n] cited in the algorithm. Spot-checked dot phrase lines where a node could conflict. All EGFR sequencing rows read; rendered tree checked for node nesting. Content hash recomputed; matches coordinator algo-r1-hashes.json.",
+  "checks": [
+   "EP-016",
+   "EP-001",
+   "EP-002",
+   "EP-005",
+   "EP-006",
+   "EP-012",
+   "consistency with sequencing table and dot phrase",
+   "trial-label and citation adjacency",
+   "changelog and algo-1 audit claim accuracy",
+   "rendered HTML figure",
+   "content hash matched coordinator"
+  ],
+  "preferences_revision": "2026-12-14.1",
+  "preferences_sha256": "ad427e7142994479a7b71690aeb295df1e053671c417507821075b7a1708ca63",
+  "findings": [
+   {
+    "id": "ALG-ED-egfr-1",
+    "severity": "minor",
+    "location": "Algorithm / resistance subtree",
+    "issue": "MET amplification, small cell transformation, Dato-DXd and the checkpoint-inhibitor caution hang only under first-line osimertinib monotherapy, though the chapter rows apply after any first-line EGFR therapy; 'CNS: any' in the branch label is cryptic.",
+    "source": "sequencing rows 'MET amplification', 'Small cell transformation', 'Immunotherapy after TKI'",
+    "proposed_fix": "Move the shared resistance nodes to a separate '? Progression, any first line' decision; replace 'CNS: any' with 'with or without brain metastases'.",
+    "status": "open",
+    "round2_note": "CNS wording fixed ('any CNS status'), but MET amplification, small cell transformation, Dato-DXd and the checkpoint caution still sit only under first-line osimertinib monotherapy. Minor; not blocking."
+   }
+  ]
+ },
+ {
+  "role": "journal-editor",
+  "chapter": "lung/nsclc/ros1",
+  "content_hash": "0eaeac8310cbc8d45e49bb0098173c096dcf18238e0f6176a6207e090f9131d8",
+  "status": "approved",
+  "scope": "Round 3, status-line-only check. Recomputed hash equals algo-r3-hashes.json. Verified that only line 7 changed since round 2: a temporary copy with line 7 reverted to its HEAD text hashes exactly to the round-2 hash, so all other bytes of evidence.md, dotphrase.md and source-audit.json are unchanged. Read the new line 7 and HEAD line 7. Read review.json: open minor findings with explicit status 'open' are ros1-spec-14-dotphrase-entrectinib-denominator-mix, so 'remaining minor findings are listed in the chapter review record' is accurate. Approval date 2026-12-14 matches the round-2 approvals. Wording is clear and consistent with the met, ntrk and ret lines, which say 'no findings remain open' and have none open. review.json content_hash values still point to the round-2 hash and need updating to this hash when this round is recorded. Round-2 findings and statuses carried forward unchanged. Round-2 scope: Unchanged since round 1: recomputed hash equals the round-1 and round-2 coordinator hashes, so the round-1 journal-editor verdict and findings are carried forward at the same hash. Rebuilt site and confirmed the figure still renders under the new left-to-right layout. Round-1 scope: Read REVIEW_BRIEF.md, ALGORITHM_BRIEF.md, EDITORIAL_PREFERENCES.md (rev 2026-12-14.1) and handbook-feedback SKILL.md. Ran scripts/build_wiki.py (passed: 60 articles, trial labels and citations validated) and read the rendered algorithm HTML (figure/ul tree, trial links, cite links). Read this chapter's algorithm block in full, the full '## Treatment selection and sequencing' table and notes, the changelog line, the algo-1 claim and review_scope tail in source-audit.json; script check confirmed algo-1 source_ids exactly equal the set of [^n] cited in the algorithm. Spot-checked dot phrase lines where a node could conflict. All ROS1 rows read. Content hash recomputed; matches coordinator algo-r1-hashes.json.",
+  "checks": [
+   "EP-016",
+   "EP-001",
+   "EP-002",
+   "EP-005",
+   "EP-006",
+   "EP-012",
+   "consistency with sequencing table and dot phrase",
+   "trial-label and citation adjacency",
+   "changelog and algo-1 audit claim accuracy",
+   "rendered HTML figure",
+   "content hash matched coordinator"
+  ],
+  "preferences_revision": "2026-12-14.1",
+  "preferences_sha256": "ad427e7142994479a7b71690aeb295df1e053671c417507821075b7a1708ca63",
+  "findings": []
+ },
+ {
+  "role": "journal-editor",
+  "chapter": "lung/nsclc/unresectable-stage-iii",
+  "content_hash": "297f61cbe706baa19eb4441220a9d08c48b2e5707e6d7e6584651a51c567ef64",
+  "status": "approved",
+  "scope": "Round 3, status-line-only check. Recomputed hash equals algo-r3-hashes.json. Verified that only line 7 changed since round 2: a temporary copy with line 7 reverted to its HEAD text hashes exactly to the round-2 hash, so all other bytes of evidence.md, dotphrase.md and source-audit.json are unchanged. Read the new line 7 and HEAD line 7. Read review.json: open minor findings with explicit status 'open' are S3-RESECTABILITY-MDT, S3-IO-THEN-OSIMERTINIB-GAP, so 'remaining minor findings are listed in the chapter review record' is accurate. Approval date 2026-12-14 matches the round-2 approvals. Wording is clear and consistent with the met, ntrk and ret lines, which say 'no findings remain open' and have none open. review.json content_hash values still point to the round-2 hash and need updating to this hash when this round is recorded. Round-2 findings and statuses carried forward unchanged. Round-2 scope: Unchanged since round 1: recomputed hash equals the round-1 and round-2 coordinator hashes, so the round-1 journal-editor verdict and findings are carried forward at the same hash. Rebuilt site and confirmed the figure still renders under the new left-to-right layout. Round-1 scope: Read REVIEW_BRIEF.md, ALGORITHM_BRIEF.md, EDITORIAL_PREFERENCES.md (rev 2026-12-14.1) and handbook-feedback SKILL.md. Ran scripts/build_wiki.py (passed: 60 articles, trial labels and citations validated) and read the rendered algorithm HTML (figure/ul tree, trial links, cite links). Read this chapter's algorithm block in full, the full '## Treatment selection and sequencing' table and notes, the changelog line, the algo-1 claim and review_scope tail in source-audit.json; script check confirmed algo-1 source_ids exactly equal the set of [^n] cited in the algorithm. Spot-checked dot phrase lines where a node could conflict. All rows read. External check: DailyMed Imfinzi maximum 12 months after concurrent CRT matches node. Content hash recomputed; matches coordinator algo-r1-hashes.json.",
+  "checks": [
+   "EP-016",
+   "EP-001",
+   "EP-002",
+   "EP-005",
+   "EP-006",
+   "EP-012",
+   "consistency with sequencing table and dot phrase",
+   "trial-label and citation adjacency",
+   "changelog and algo-1 audit claim accuracy",
+   "rendered HTML figure",
+   "content hash matched coordinator"
+  ],
+  "preferences_revision": "2026-12-14.1",
+  "preferences_sha256": "ad427e7142994479a7b71690aeb295df1e053671c417507821075b7a1708ca63",
+  "findings": []
+ },
+ {
+  "role": "journal-editor",
+  "chapter": "lung/reference/diagnosis-staging-testing",
+  "content_hash": "b8e205581a0733d572ad6ac07faeb90cb343a69ce69bbd63c500c255d504835d",
+  "status": "approved",
+  "scope": "Round 3, status-line-only check. Recomputed hash equals algo-r3-hashes.json. Verified that only line 7 changed since round 2: a temporary copy with line 7 reverted to its HEAD text hashes exactly to the round-2 hash, so all other bytes of evidence.md, dotphrase.md and source-audit.json are unchanged. Read the new line 7 and HEAD line 7. Read review.json: open minor findings with explicit status 'open' are ALG-ED-dx-2, so 'remaining minor findings are listed in the chapter review record' is accurate. Approval date 2026-12-14 matches the round-2 approvals. Wording is clear and consistent with the met, ntrk and ret lines, which say 'no findings remain open' and have none open. review.json content_hash values still point to the round-2 hash and need updating to this hash when this round is recorded. Round-2 findings and statuses carried forward unchanged. Round-2 scope: Round 2. Read algo_fix.py dict E (every old/new pair and note) and confirmed each new string is present once in evidence.md. Ran scripts/build_wiki.py (passed) and read the rebuilt left-to-right figure HTML for the changed nodes (captions, trial labels, citations). Read the revised EP-016 changelog line and algo-1 claim; script check confirmed algo-1/algo-2 source_ids equal the algorithm's cited set and every id has a source entry. Each edited node compared with the unchanged sequencing table row it restates. Round-1 scope also applied: Read REVIEW_BRIEF.md, ALGORITHM_BRIEF.md, EDITORIAL_PREFERENCES.md (rev 2026-12-14.1) and handbook-feedback SKILL.md. Ran scripts/build_wiki.py (passed: 60 articles, trial labels and citations validated) and read the rendered algorithm HTML (figure/ul tree, trial links, cite links). Read this chapter's algorithm block in full, the full '## Treatment selection and sequencing' table and notes, the changelog line, the algo-1 claim and review_scope tail in source-audit.json; script check confirmed algo-1 source_ids exactly equal the set of [^n] cited in the algorithm. Spot-checked dot phrase lines where a node could conflict. Both algorithms (master and biomarker testing) read; master nodes compared with the setting chapters' sequencing rows (ES-SCLC, LS-SCLC, early, resectable, stage III, first line); sources 60–77 entries read and confirmed in source-audit (s60–s77); algo-1 and algo-2 claims read; lung home page HTML checked (master renders, cite links resolve to this chapter's refs). Content hash recomputed; matches coordinator algo-r1-hashes.json.",
+  "checks": [
+   "EP-016",
+   "EP-001",
+   "EP-002",
+   "EP-005",
+   "EP-006",
+   "EP-012",
+   "consistency with sequencing table and dot phrase",
+   "trial-label and citation adjacency",
+   "changelog and algo-1 audit claim accuracy",
+   "rendered HTML figure",
+   "content hash matched coordinator"
+  ],
+  "preferences_revision": "2026-12-14.1",
+  "preferences_sha256": "ad427e7142994479a7b71690aeb295df1e053671c417507821075b7a1708ca63",
+  "findings": [
+   {
+    "id": "ALG-ED-dx-1",
+    "severity": "minor",
+    "location": "Master algorithm / extensive stage",
+    "issue": "'Platinum–etoposide x4 + atezolizumab or durvalumab' drops the carboplatin-only qualifier for atezolizumab that the ES chapter's own algorithm keeps.",
+    "source": "sclc/extensive-stage sequencing row 'Cisplatin preferred'",
+    "proposed_fix": "'Carboplatin–etoposide + atezolizumab, or platinum–etoposide + durvalumab'.",
+    "status": "resolved",
+    "round2_note": "'Carboplatin–etoposide + atezolizumab, or platinum–etoposide + durvalumab'."
+   },
+   {
+    "id": "ALG-ED-dx-2",
+    "severity": "minor",
+    "location": "Master algorithm / resectable and stage IV nodes",
+    "issue": "Adjuvant IO durations (up to 13/12 cycles, 39 weeks, 1 year) and ECOG 0–1 for stage IV are absent, while the stage III node keeps 'up to 12 months' (EP-006 consistency).",
+    "source": "resectable-perioperative and metastatic-first-line sequencing rows",
+    "proposed_fix": "Add durations or 'duration per chapter'; add 'ECOG 0–1' to the PD-L1 decision.",
+    "status": "open",
+    "round2_note": "Master still omits adjuvant immunotherapy durations and ECOG 0–1 on the stage IV PD-L1 decision. Minor; not blocking."
+   },
+   {
+    "id": "ALG-ED-dx-3",
+    "severity": "minor",
+    "location": "Changelog line",
+    "issue": "Says 'restating the sequencing table', but the master algorithm restates the setting chapters and the chapter now carries two figures.",
+    "source": "evidence.md changelog 2026-12-14; algo-1 location text (which is correct)",
+    "proposed_fix": "'Added two EP-016 figures: a master algorithm restating the setting chapters and a testing algorithm restating this chapter's rows'.",
+    "status": "resolved",
+    "round2_note": "Changelog now says it restates this chapter's testing rows and, in a master figure, the setting chapters' sequencing; moved to the top of the newest-first log."
+   }
+  ]
+ },
+ {
+  "role": "journal-editor",
+  "chapter": "lung/sclc/limited-stage",
+  "content_hash": "ee3d26c2c44f90730a61a7e8103532fae2da74c9e28631ef0e6a10df40892d26",
+  "status": "approved",
+  "scope": "Round 3, status-line-only check. Recomputed hash equals algo-r3-hashes.json. Verified that only line 7 changed since round 2: a temporary copy with line 7 reverted to its HEAD text hashes exactly to the round-2 hash, so all other bytes of evidence.md, dotphrase.md and source-audit.json are unchanged. Read the new line 7 and HEAD line 7. Read review.json: open minor findings with explicit status 'open' are lssclc-spec-10-omissions, so 'remaining minor findings are listed in the chapter review record' is accurate. Approval date 2026-12-14 matches the round-2 approvals. Wording is clear and consistent with the met, ntrk and ret lines, which say 'no findings remain open' and have none open. review.json content_hash values still point to the round-2 hash and need updating to this hash when this round is recorded. Round-2 findings and statuses carried forward unchanged. Round-2 scope: Round 2. Read algo_fix.py dict E (every old/new pair and note) and confirmed each new string is present once in evidence.md. Ran scripts/build_wiki.py (passed) and read the rebuilt left-to-right figure HTML for the changed nodes (captions, trial labels, citations). Read the revised EP-016 changelog line and algo-1 claim; script check confirmed algo-1/algo-2 source_ids equal the algorithm's cited set and every id has a source entry. Each edited node compared with the unchanged sequencing table row it restates. Round-1 scope also applied: Read REVIEW_BRIEF.md, ALGORITHM_BRIEF.md, EDITORIAL_PREFERENCES.md (rev 2026-12-14.1) and handbook-feedback SKILL.md. Ran scripts/build_wiki.py (passed: 60 articles, trial labels and citations validated) and read the rendered algorithm HTML (figure/ul tree, trial links, cite links). Read this chapter's algorithm block in full, the full '## Treatment selection and sequencing' table and notes, the changelog line, the algo-1 claim and review_scope tail in source-audit.json; script check confirmed algo-1 source_ids exactly equal the set of [^n] cited in the algorithm. Spot-checked dot phrase lines where a node could conflict. All rows read. External check: DailyMed Imfinzi LS-SCLC 1,500 mg q4w up to 24 months matches node. Content hash recomputed; matches coordinator algo-r1-hashes.json.",
+  "checks": [
+   "EP-016",
+   "EP-001",
+   "EP-002",
+   "EP-005",
+   "EP-006",
+   "EP-012",
+   "consistency with sequencing table and dot phrase",
+   "trial-label and citation adjacency",
+   "changelog and algo-1 audit claim accuracy",
+   "rendered HTML figure",
+   "content hash matched coordinator"
+  ],
+  "preferences_revision": "2026-12-14.1",
+  "preferences_sha256": "ad427e7142994479a7b71690aeb295df1e053671c417507821075b7a1708ca63",
+  "findings": [
+   {
+    "id": "ALG-ED-ls-1",
+    "severity": "minor",
+    "location": "Algorithm / surgical branch",
+    "issue": "'mediastinum staged' omits 'pathologic' and the chapter's RT add-on for unexpected N2 or R1–R2.",
+    "source": "sequencing row 'cT1–2N0 after pathologic mediastinal staging'",
+    "proposed_fix": "'cT1–2N0, pathologic mediastinal staging'; add child 'Unexpected N2 or R1–2: add thoracic RT'.",
+    "status": "resolved",
+    "round2_note": "'after pathologic mediastinal staging' and 'add RT if N2 or R1–R2'."
+   }
+  ]
+ }
+]

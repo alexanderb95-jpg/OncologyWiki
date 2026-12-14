@@ -9,7 +9,7 @@
  "author_role": "clinical AUTHOR only",
  "preferences_revision": "2026-12-13.1",
  "preferences_sha256": "d35e3f021225b9e4c92eb49e3b6bb616de53e3855047b3f8a5d08efe983f2022",
- "review_scope": "Revised 2026-12-14 for independent journal-editor requested changes at 848c8087 (see review_responses_editor) after specialist approval of that hash; re-review required. New chapter authored from sources retrieved 2026-12-14 (14 DailyMed SPLs, 2 FDA approval notices, FDA approval, withdrawn-approval and companion-diagnostic lists, openFDA PMA record and FDA SSED for Optune Lua, 25 PubMed abstracts, PMC text for 8 trial papers, 1 SWOG press release, 9 registry records cited). Author performed a source-first recheck of numbers and qualifiers before delivery (not an independent reviewer). Independent disease-specialist and journal-editor review required before publication. | 2026-12-14 status-only pass (claude-author-lung-status-pass-20261214): header Status line replaced after independent approval; Changelog line added; no clinical content changed; review dates unchanged. CNS chapter pointer 'draft' label removed (evidence lines 15 and 25, dotphrase line 7); matching claim texts updated. | 2026-12-14 status correction pass (claude-author-lung-status-pass-20261214, second pass): Status line reworded to name separate AI review agents, the latest approval date and the open-finding state; leftover lung-chapter \"draft\" status wording changed (evidence lines 63, 201); review-status limitations items updated to the approved state, source-access items kept; first-pass Changelog bullet revised in place; no clinical content changed. | 2026-12-14 third pass (claude-author-lung-status-pass-20261214, after round-2 reviews): publication_status set to approved-ai-review with publication_status_note; no clinical content changed.",
+ "review_scope": "Revised 2026-12-14 for independent journal-editor requested changes at 848c8087 (see review_responses_editor) after specialist approval of that hash; re-review required. New chapter authored from sources retrieved 2026-12-14 (14 DailyMed SPLs, 2 FDA approval notices, FDA approval, withdrawn-approval and companion-diagnostic lists, openFDA PMA record and FDA SSED for Optune Lua, 25 PubMed abstracts, PMC text for 8 trial papers, 1 SWOG press release, 9 registry records cited). Author performed a source-first recheck of numbers and qualifiers before delivery (not an independent reviewer). Independent disease-specialist and journal-editor review required before publication. | 2026-12-14 status-only pass (claude-author-lung-status-pass-20261214): header Status line replaced after independent approval; Changelog line added; no clinical content changed; review dates unchanged. CNS chapter pointer 'draft' label removed (evidence lines 15 and 25, dotphrase line 7); matching claim texts updated. | 2026-12-14 status correction pass (claude-author-lung-status-pass-20261214, second pass): Status line reworded to name separate AI review agents, the latest approval date and the open-finding state; leftover lung-chapter \"draft\" status wording changed (evidence lines 63, 201); review-status limitations items updated to the approved state, source-access items kept; first-pass Changelog bullet revised in place; no clinical content changed. | 2026-12-14 third pass (claude-author-lung-status-pass-20261214, after round-2 reviews): publication_status set to approved-ai-review with publication_status_note; no clinical content changed. | 2026-12-14 algorithm pass (claude-author-lung-algorithm-20261214): added the EP-016 treatment-algorithm figure at the top of Treatment selection and sequencing, restating the chapter's sequencing rows with their existing citations; no clinical content changed; review dates unchanged; independent review pending. 2026-12-14 algorithm qualifier revision after independent specialist and editor review (SP44 cut-off added; afatinib comparator boundary added).",
  "integrity_precheck": {
   "ledger": "/Users/Alex/Documents/EpiAI/.claude/integrity-ledger/LEDGER.md",
   "likely_root_causes": [
@@ -2266,6 +2266,36 @@
     "s52"
    ],
    "location": "Record updated 2026-12-07; read 2026-12-14.; Record updated 2026-10-29; read 2026-12-14.; Record updated 2026-10-09; read 2026-12-14.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "algo-1",
+   "file": "evidence.md",
+   "section": "Treatment selection and sequencing",
+   "text": "Metastatic NSCLC, second line and later: Prior therapy; New driver, CNS-only or oligoprogression; See driver chapter or CNS and oligoprogression chapter; Platinum, no prior immunotherapy; Nivolumab, pembrolizumab (TPS 1% or more) or atezolizumab (CheckMate 017; CheckMate 057; KEYNOTE-010; OAK); Immunotherapy alone (TPS 50% or more), chemo-naive; Platinum doublet (author suggestion); see first-line chapter; Platinum and immunotherapy; Histology and c-Met; Any histology, ECOG 0–1; Docetaxel ± ramucirumab (REVEL); TTFields + docetaxel (device) (LUNAR); Nonsquamous, EGFR wild type, c-Met high; Telisotuzumab vedotin (accelerated approval) (LUMINOSITY); Nonsquamous, pemetrexed-naive or docetaxel unsuitable; Pemetrexed (JMEI); Squamous; Docetaxel ± ramucirumab, or afatinib (REVEL; LUX-Lung 8); ECOG 2; Single agent or best supportive care (author suggestion); Not outside a trial: IO rechallenge, Dato-DXd or sacituzumab (CONTACT-01; TROPION-Lung01; EVOKE-01) Revised 2026-12-14 after independent review: SP44 cut-off added; afatinib comparator boundary added.",
+   "source_ids": [
+    "s1",
+    "s2",
+    "s4",
+    "s7",
+    "s10",
+    "s14",
+    "s21",
+    "s22",
+    "s24",
+    "s25",
+    "s27",
+    "s30",
+    "s31",
+    "s32",
+    "s34",
+    "s36",
+    "s38",
+    "s41",
+    "s44",
+    "s58"
+   ],
+   "location": "Algorithm restates sequencing table rows; see cited source locations",
    "verification": "author-source-checked-review-pending"
   }
  ],

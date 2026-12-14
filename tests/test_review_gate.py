@@ -49,6 +49,13 @@ class ReviewGateTest(unittest.TestCase):
             (root/'style.css').write_text('body { color: black; }')
             self.assertEqual(validate(root),1)
 
+    def test_future_review_timestamp_blocks(self):
+        with tempfile.TemporaryDirectory() as d:
+            root=Path(d);folder,record=self.fixture(root)
+            record['reviews'][0]['reviewed_at']='2999-01-01T00:00:00-05:00';self.save(folder,record)
+            self.assertEqual(review_status(folder)['status'],'review-required')
+            self.assertIn('Review timestamp is in the future: disease-specialist', review_status(folder)['errors'])
+
     def test_author_or_same_reviewer_cannot_self_approve(self):
         for identity in ('author','specialist'):
             with tempfile.TemporaryDirectory() as d:

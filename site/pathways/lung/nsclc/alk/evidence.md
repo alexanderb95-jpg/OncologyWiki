@@ -48,6 +48,35 @@ Status: Approved 2026-12-14 by separate AI disease-specialist and journal-editor
 
 ## Treatment selection and sequencing
 
+```algorithm
+title: Advanced ALK-positive NSCLC: first line through resistance
+? Setting and prior ALK TKI
+  - Resected, ≥4 cm or node positive (pointer)
+    Adjuvant alectinib 2 years (labeled): see perioperative chapter[^1]
+  - ALK TKI-naive (one prior chemotherapy allowed)
+    ? Shared decision: CNS benefit vs lorlatinib toxicity
+      - Longest PFS and CNS protection; toxicity acceptable
+        Lorlatinib (labeled; largest CNS data set) {CROWN}[^3][^20]
+          ? Progression on first-line lorlatinib
+            Resistance NGS; trial or histology-appropriate chemotherapy[^20]
+            If ≥2 ALK TKIs + platinum given: neladalkib (label)[^6]
+      - CNS, mood or lipid toxicity unacceptable, or psychiatric history
+        Alectinib, brigatinib or ensartinib (labeled) {ALEX}{ALTA-1L}{eXalt3}[^1][^2][^4]
+          ? Progression: resistance NGS first
+            - ALK resistance mutation
+              Lorlatinib (labeled) {Lorlatinib phase 2}[^3][^25]
+              Neladalkib if alectinib was the only ALK TKI (accelerated) {ALKOVE-1}[^6]
+            - No ALK mutation, after alectinib
+              Trial; lorlatinib, neladalkib or brigatinib; chemotherapy[^3][^6][^25][^29]
+  - After ≥2 ALK TKIs
+    Neladalkib if platinum also given (accelerated) {ALKOVE-1}[^6][^8]
+    Platinum-pemetrexed if chemotherapy-naive, or trial[^6][^8]
+  - Oligo- or CNS-only progression on effective TKI
+    Local therapy; continue the same TKI[^31]
+  - ALK TKI options exhausted
+    Platinum-pemetrexed or trial; avoid PD-(L)1 monotherapy {IMMUNOTARGET}[^23][^30]
+```
+
 Lorlatinib, alectinib, brigatinib and ensartinib each beat crizotinib in randomized first-line trials. None has been compared with another in a completed randomized trial; ALKAZAR (neladalkib vs alectinib) is recruiting. All post-progression efficacy figures below are single-arm. [^1][^2][^3][^4][^36]
 
 | Branch point | Options | Evidence and boundary |
@@ -215,3 +244,4 @@ See paired [clinic phrase](dotphrase.md).
 - 2026-12-13 (Claude author revision after independent disease-specialist review at 4bc83ccb): Each finding re-verified against the source. Added label CYP3A/P-gp substrate review and lipid timing for lorlatinib, plus the CROWN investigators' statin guide (attributed to authors, not label). Corrected ECOG 0 to 1 proportions, neladalkib safety-population attribution and hepatotoxicity rules, J-ALEX dose wording, brigatinib moderate-inducer rule, ALKOVE-1 prior-therapy qualifier, Gainor and Shaw 2019 context. PROFILE 1014 84% crossover retained: it is stated in the Xalkori label section 14.1. Lorlatinib phase 2 correction still unread. Chemoimmunotherapy ALK subgroup remains a gap.
 - 2026-12-13 (Claude author minor revision after specialist and journal-editor approval at 7ffc67af): Each residual re-verified against source. Citations placed beside their own figures; eXalt3 CNS-protection and prior-chemotherapy qualifiers added (PMC8414368); CROWN follow-up given for both arms; ALKOVE-1 prior-TKI order qualifier; Shaw 2019 takeaway narrowed; duplicate ALKAZAR/MAIC bullet removed (content and [^36] retained in Treatment selection); dose-reduction sentence cross-referenced. Phrase: alectinib CYP3A note and CROWN later-follow-up qualifier.
 - 2026-12-14: Status line replaced in two passes after independent approval; the corrected line names separate AI review agents (not human sign-off), the approval date and the open-finding state, and points to where source-access limits are stated. No clinical content changed.
+- 2026-12-14: Added the treatment-algorithm figure (EP-016), restating the sequencing table; no clinical content changed. Revised after independent specialist and editor review to restore qualifiers (neladalkib condition made explicit). Independent review pending.

@@ -9,7 +9,7 @@
   "author_role": "clinical AUTHOR only",
   "preferences_revision": "2026-12-13.1",
   "preferences_sha256": "d35e3f021225b9e4c92eb49e3b6bb616de53e3855047b3f8a5d08efe983f2022",
-  "review_scope": "All evidence and phrase content newly authored. Current US labels (DailyMed SPL XML), EU SmPC, cited primary publications at the access level recorded per source, NCI PDQ, and registries. The earlier Codex draft was used only for discovery. NCCN excluded under coordinator license correction. Independent specialist and editorial reviews pending. | 2026-12-14 status-only pass (claude-author-lung-status-pass-20261214): header Status line replaced after independent approval; Changelog line added; no clinical content changed; review dates unchanged. | 2026-12-14 status correction pass (claude-author-lung-status-pass-20261214, second pass): Status line reworded to name separate AI review agents, the latest approval date and the open-finding state; leftover lung-chapter \"draft\" status wording changed (evidence lines 56, 91, 169); review-status limitations items updated to the approved state, source-access items kept; claims updated verbatim: ev-line-91; first-pass Changelog bullet revised in place; no clinical content changed. | 2026-12-14 third pass (claude-author-lung-status-pass-20261214, after round-2 reviews): publication_status set to approved-ai-review with publication_status_note; no clinical content changed.",
+  "review_scope": "All evidence and phrase content newly authored. Current US labels (DailyMed SPL XML), EU SmPC, cited primary publications at the access level recorded per source, NCI PDQ, and registries. The earlier Codex draft was used only for discovery. NCCN excluded under coordinator license correction. Independent specialist and editorial reviews pending. | 2026-12-14 status-only pass (claude-author-lung-status-pass-20261214): header Status line replaced after independent approval; Changelog line added; no clinical content changed; review dates unchanged. | 2026-12-14 status correction pass (claude-author-lung-status-pass-20261214, second pass): Status line reworded to name separate AI review agents, the latest approval date and the open-finding state; leftover lung-chapter \"draft\" status wording changed (evidence lines 56, 91, 169); review-status limitations items updated to the approved state, source-access items kept; claims updated verbatim: ev-line-91; first-pass Changelog bullet revised in place; no clinical content changed. | 2026-12-14 third pass (claude-author-lung-status-pass-20261214, after round-2 reviews): publication_status set to approved-ai-review with publication_status_note; no clinical content changed. | 2026-12-14 algorithm pass (claude-author-lung-algorithm-20261214): added the EP-016 treatment-algorithm figure at the top of Treatment selection and sequencing, restating the chapter's sequencing rows with their existing citations; no clinical content changed; review dates unchanged; independent review pending.",
   "sources": [
     {
       "id": "s1",
@@ -1483,6 +1483,29 @@
         "s21"
       ],
       "location": "[2] Sections 1.2; 2.1; 2.2 Table 1; 2.3 Table 2; 2.5 Table 3; 5.1-5.3; 5.7-5.9; 6.1 LAURA and Table 6; 7.1-7.3; 8.6-8.7; 14.2 Table 15 | [6] Section 4.1 (PD-L1 >=1% TC indication); 5.1 PACIFIC design paragraph (tumour assessments q8w x12 months then q12w; 63% PD-L1 evaluable; 451 with PD-L1, 67% >=1%) | [7] PDF pp 1-9: Abstract; Methods Patients, Trial Design, Assessments; Results Efficacy and Safety; Table 2; Table 3 | [21] Abstract Results and Recommendations",
+      "verification": "author-source-checked-review-pending"
+    },
+    {
+      "id": "algo-1",
+      "file": "evidence.md",
+      "section": "Treatment selection and sequencing",
+      "text": "Unresectable stage III NSCLC: Fit for concurrent chemoradiation?; Fit, PS 0–1; Concurrent platinum doublet + thoracic RT 60 Gy (RTOG 9410; RTOG 0617); Status after concurrent CRT; No progression, no EGFR ex19del or L858R; Durvalumab up to 12 months (on label) (PACIFIC); No progression, EGFR ex19del or L858R; Osimertinib until progression (on label) (LAURA); No progression, ALK fusion; Durvalumab on label; ALK TKI off label, retrospective only; Grade 2+ pneumonitis, or ILD before CRT; Outside trial populations; individualize and document; Progression during or after CRT; Not eligible; restage as advanced disease; Too frail for concurrent CRT; Sequential CRT; EGFR status after sequential CRT; EGFR ex19del or L858R; Osimertinib (on label) (LAURA); No EGFR ex19del or L858R; Durvalumab off label after sequential CRT (PACIFIC-5; PACIFIC-6); Not supported outside a trial; Dose escalation; 74 Gy instead of 60 Gy (RTOG 0617); Immunotherapy during CRT; Durvalumab from day 1 of CRT (PACIFIC-2); TIGIT added to consolidation; Tiragolumab + atezolizumab instead of durvalumab (SKYSCRAPER-03)",
+      "source_ids": [
+        "s1",
+        "s2",
+        "s5",
+        "s7",
+        "s8",
+        "s9",
+        "s10",
+        "s11",
+        "s13",
+        "s14",
+        "s16",
+        "s17",
+        "s18"
+      ],
+      "location": "Algorithm restates sequencing table rows; see cited source locations",
       "verification": "author-source-checked-review-pending"
     }
   ],

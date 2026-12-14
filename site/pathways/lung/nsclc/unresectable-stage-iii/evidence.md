@@ -4,7 +4,7 @@ Last reviewed: 2026-12-13
 Next review: 2027-03-13
 Owner: Alex
 Purpose: Specialist decision support for definitive chemoradiation and post-chemoradiation consolidation in unresectable stage III NSCLC
-Status: Approved 2026-12-13 by separate AI disease-specialist and journal-editor review agents (not human specialist sign-off); remaining minor findings are listed in the chapter review record. NCCN reconciliation is pending licensed human review. Source-access limits are stated in Guideline references and in each Sources entry.
+Status: Approved 2026-12-14 by separate AI disease-specialist and journal-editor review agents (not human specialist sign-off); remaining minor findings are listed in the chapter review record. NCCN reconciliation is pending licensed human review. Source-access limits are stated in Guideline references and in each Sources entry.
 
 ## Disease-state definition
 
@@ -65,6 +65,38 @@ NCI PDQ uses AJCC version 9. Under version 9, stage III is: [^20]
 | ctDNA after treatment | ASCO advises against circulating biomarkers for surveillance after curative-intent therapy. [^21] | None at present for consolidation duration or surveillance. [^21] | No trial in this chapter validates ctDNA-guided escalation or de-escalation. [^1][^2][^21] |
 
 ## Treatment selection and sequencing
+
+```algorithm
+title: Unresectable stage III NSCLC
+? Fit for concurrent chemoradiation?
+  - Fit, PS 0–1
+    Concurrent platinum doublet + thoracic RT 60 Gy {RTOG 9410}{RTOG 0617}[^8][^10][^11]
+      ? Status after concurrent CRT
+        - No progression, no EGFR ex19del or L858R
+          Durvalumab up to 12 months (on label) {PACIFIC}[^1][^5]
+        - No progression, EGFR ex19del or L858R
+          Osimertinib until progression (on label) {LAURA}[^2][^7]
+        - No progression, ALK fusion
+          Durvalumab on label; ALK TKI off label, retrospective only[^1][^5][^18]
+        - Grade 2+ pneumonitis, or ILD before CRT
+          Outside trial populations; individualize and document[^1][^2]
+        - Progression during or after CRT
+          Not eligible; restage as advanced disease[^1][^2]
+  - Too frail for concurrent CRT
+    Sequential CRT[^11]
+      ? EGFR status after sequential CRT
+        - EGFR ex19del or L858R
+          Osimertinib (on label) {LAURA}[^2][^7]
+        - No EGFR ex19del or L858R
+          Durvalumab off label after sequential CRT {PACIFIC-5}{PACIFIC-6}[^1][^16][^17]
+? Not supported outside a trial
+  - Dose escalation
+    74 Gy instead of 60 Gy {RTOG 0617}[^8][^9]
+  - Immunotherapy during CRT
+    Durvalumab from day 1 of CRT {PACIFIC-2}[^13]
+  - TIGIT added to consolidation
+    Tiragolumab + atezolizumab instead of durvalumab {SKYSCRAPER-03}[^14]
+```
 
 | Branch point | Decision | Evidence boundary |
 |---|---|---|
@@ -206,3 +238,4 @@ The paired phrase `#nsclc_stage3_unresectable` records the resectability decisio
 - 2026-12-13: Corrected the RTOG 9410 radiation dose for arms 1 and 2 from 60 Gy to 63 Gy once daily (arm 2 from day 1; arm 1 sequential from day 50). The earlier figure came from an uncorrected PMC copy of the abstract; the PubMed record carries the erratum (J Natl Cancer Inst 2012;104:79). The previous entry wrongly kept 60 Gy after the specialist flagged it. Independent review pending.
 - 2026-12-13: Integrated minor edits from the approving disease-specialist and journal-editor reviews at hash 20950193. Placed citations beside each claim in the concurrent-CRT row. Named the comparator arm beside each number for RTOG 0617, PROCLAIM, PACIFIC-2 and GEMSTONE-301. Labeled the PACIFIC 5-year results as an exploratory update and added the PFS HR and follow-up range. Named the label section 5.1 durvalumab pneumonitis grouping and noted that it differs from Table 7. Removed a duplicated staging-edition paragraph. Reworded the eighth-edition table limitation. In the phrase, added the label pneumonitis groupings and the LAURA interim OS HR with its maturity. No new sources were added.
 - 2026-12-14: Status line replaced in two passes after independent approval; the corrected line names separate AI review agents (not human sign-off), the approval date and the open-finding state, and points to where source-access limits are stated; leftover "draft" status wording changed to "chapter" (lines 56, 91, 169); review-status items in the source-audit limitations updated to the approved state. No clinical content changed.
+- 2026-12-14: Added the treatment-algorithm figure (EP-016), restating the sequencing table; no clinical content changed. Independent review pending.

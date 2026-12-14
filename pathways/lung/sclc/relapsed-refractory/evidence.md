@@ -57,6 +57,31 @@ Record the date of the last platinum dose, the date of the last immunotherapy do
 
 ## Treatment selection and sequencing
 
+```algorithm
+title: Relapsed or refractory SCLC
+? CNS status at relapse
+  - Symptomatic brain or leptomeningeal disease
+    CNS-directed treatment first[^1][^17][^20]
+  - Untreated asymptomatic brain metastases
+    Tarlatamab studied; individualize local therapy {DeLLphi-304}[^17][^20][^22][^39]
+? Tarlatamab candidate (ECOG 0–1, can follow monitoring)
+  - Yes, CFI under 90 days
+    Tarlatamab {DeLLphi-304}[^1][^15][^18][^37]
+  - Yes, CFI 90 days or more
+    Discuss tarlatamab vs carboplatin–etoposide rechallenge {DeLLphi-304}{Baize}[^1][^32][^37]
+  - Not a candidate
+    Topotecan, platinum rechallenge if sensitive, or trial {von Pawel}{O'Brien}[^3][^4]
+    Lurbinectedin alone only off label {LAGOON}[^10][^27]
+  - Third line or later, tarlatamab not yet given
+    Tarlatamab (label does not limit line) {DeLLphi-301}[^1][^16]
+? After tarlatamab
+  - Progression
+    Screen for a trial first -> Topotecan or platinum rechallenge[^19][^42][^44]
+  - Permanently stopped for toxicity
+    No rechallenge; chemotherapy or trial[^1]
+Prior PD-(L)1 therapy: no checkpoint monotherapy outside a trial[^10][^37]
+```
+
 | Branch point | Decision | Evidence boundary |
 |---|---|---|
 | Progression during or after first-line platinum ± PD-L1 inhibitor, ECOG 0–1, able to follow the label monitoring recommendations | Tarlatamab | FDA traditional approval (DeLLphi-304, open-label randomized OS benefit versus topotecan, lurbinectedin or amrubicin). Comparator was not platinum rechallenge. [^1][^15][^18] |
@@ -262,3 +287,4 @@ See paired [clinic phrase](dotphrase.md).
 - 2026-12-14 (author revision after independent specialist review of hash 596d3aeb; each item re-verified against retrieved sources): completed tarlatamab hold and discontinuation rules from Imdelltra SPL version 8 section 2.5 Tables 5–7 and section 5.6, including next-dose monitoring and the label term "neurologic toxicity including ICANS"; corrected the Baize endpoint to PFS, added its responder and 90-day eligibility, and recorded that the OS result could not be retrieved (ESMO 2021: comparable outcomes); added EVOKE-SCLC-04 and IDeate-Lung02 registry exclusions and trial screening before topotecan or rechallenge; labelled the DeLLphi-304 adverse-event comparison by analysis; added trilaciclib modification, hepatic and 96-hour rules; added ESMO 2021 general follow-up schedule; kept two internal source discrepancies (late serious CRS in DeLLphi-304 extended follow-up; grade 5 ILD count in IDeate-Lung01); added boxed warnings; G-CSF in both ATLANTIS arms; LAGOON combination PFS and ORR; separated trial-eligibility reasons from the label's 48-hour recommendation; phase I–II wording; two DeLLphi-304 protocol criteria (104, 204). Held pending re-review.
 - 2026-12-14 (author revision after journal-editor review of hash 1c9c3ad7 and one open specialist minor; each item re-verified against retrieved sources): moved tarlatamab withhold and stop rules into a separate table checked against label Tables 4–7 and section 5.6, with "no dose reduction" attributed to section 2.5; anchored the 8% fatal adverse reactions to tarlatamab-treated patients with causes from section 6.1; reworded IV topotecan versus CAV as no significant difference (not an equivalence test); added LAGOON monotherapy PFS to the non-candidate row; labelled serious, fatal and discontinuation rates as tarlatamab arm only and added chemotherapy-arm grade 3–4 CRS; defined CFI/CTFI, PCI, ILD, CRS and ICANS at first use; qualified the rebiopsy author suggestion; phrase wording, restart thresholds, imaging attribution, trial-screening qualifier and a first-line-progression option in the CFI select. Held pending re-review.
 - 2026-12-14: Status line replaced in two passes after independent approval; the corrected line names separate AI review agents (not human sign-off), the approval date and the open-finding state, and points to where source-access limits are stated; review-status items in the source-audit limitations updated to the approved state. No clinical content changed.
+- 2026-12-14: Added the treatment-algorithm figure (EP-016), restating the sequencing table; no clinical content changed. Revised after independent specialist and editor review to restore qualifiers (third-line tarlatamab row added). Independent review pending.

@@ -352,7 +352,7 @@
       ]
     },
     "final": {
-      "author": "a3d2e4efb12faa7c9 (3 passes; INC-827\u2013832)",
+      "author": "a3d2e4efb12faa7c9 (3 passes; INC-827–832)",
       "specialist": "a1a096fea752122dc approved 20/20 round 3",
       "editor": "a8ea477067f33c943 approved 20/20 round 3 (self-logged INC-833)",
       "hashes": {
@@ -383,6 +383,37 @@
   "follow_ups": [
     "Per-claim verification value 'author-source-checked-review-pending' is a fixed AUTHOR_BRIEF schema value; decide whether to add an approved state.",
     "Pre-existing claim-text vs source-line mismatches: cns 3, met 17, metastatic-first-line 15, metastatic-subsequent-therapy 12, unresectable-stage-iii 6.",
-    "Conference lung item open minors: dellphi304-brainmet-qualifier, lung-r2-protocol-version-consequence."
-  ]
+    "Conference lung item open minors: dellphi304-brainmet-qualifier, lung-r2-protocol-version-consequence.",
+    "Review timestamps corrected 2026-12-14 to saved round-file mtimes (INC-835); gate now rejects future timestamps."
+  ],
+  "algorithm_figures": {
+    "state": "approved",
+    "preference": "EP-016",
+    "date": "2026-12-14",
+    "authors": [
+      "a82925e740b73b050",
+      "a8915aeeea70c5f22",
+      "claude-author-lung-algo-revision-20261214"
+    ],
+    "reviewers": {
+      "disease-specialist": "a48a4446605ca44ea",
+      "journal-editor": "a3cdaa2c6cfa27f31"
+    },
+    "rounds": [
+      "algo-*-r1 (specialist: met changes-requested, 1 major; editor: 20 approved, 16 minor)",
+      "algo-*-r2 (both 20 approved after qualifier revision)",
+      "algo-*-r3 (7 status lines confirmed)"
+    ],
+    "hashes": "docs/lung-reviews/rounds/algo-r3-hashes.json",
+    "open_minor_examples": [
+      "egfr resistance nodes only under osimertinib alone",
+      "cns SINDAS label length; HA-WBRT hippocampal condition",
+      "master lacks adjuvant IO durations and ECOG 0-1 for stage IV",
+      "relapsed third-line branch label"
+    ],
+    "gaps": [
+      "No Pancoast/superior sulcus content in any lung chapter",
+      "EGFR and ALK chapters cite adjuvant osimertinib/alectinib only as label pointers (no ADAURA/ALINA trial label there)"
+    ]
+  }
 }

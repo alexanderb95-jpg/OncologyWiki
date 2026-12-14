@@ -9,7 +9,7 @@
  "author_role": "clinical AUTHOR only",
  "preferences_revision": "2026-12-13.1",
  "preferences_sha256": "d35e3f021225b9e4c92eb49e3b6bb616de53e3855047b3f8a5d08efe983f2022",
- "review_scope": "Revised 2026-12-14 for independent journal-editor requested changes at 003dd0c5 (review_responses_editor), after specialist approval of 003dd0c5; re-review required. Sources unchanged in count (57): PubMed abstracts, PMC full texts (incl. 2 SINDAS notices), 1 table image, 3 DailyMed SPLs, 20 ClinicalTrials.gov records (12 cited). Alpha and follow-up in the brain/LMD landmark table taken from N0574, N107C, Mahajan, Yale and QUARTZ full texts; others from abstracts or marked not stated. | 2026-12-14 status-only pass (claude-author-lung-status-pass-20261214): header Status line replaced after independent approval; Changelog line added; no clinical content changed; review dates unchanged. JLGK0901 margin rechecked against the PubMed abstract Methods and kept; claim ev-line-149 location updated. | 2026-12-14 status correction pass (claude-author-lung-status-pass-20261214, second pass): Status line reworded to name separate AI review agents, the latest approval date and the open-finding state; leftover lung-chapter \"draft\" status wording changed (evidence lines 16, 200); review-status limitations items updated to the approved state, source-access items kept; first-pass Changelog bullet revised in place; no clinical content changed. | 2026-12-14 third pass (claude-author-lung-status-pass-20261214, after round-2 reviews): publication_status set to approved-ai-review with publication_status_note; no clinical content changed.",
+ "review_scope": "Revised 2026-12-14 for independent journal-editor requested changes at 003dd0c5 (review_responses_editor), after specialist approval of 003dd0c5; re-review required. Sources unchanged in count (57): PubMed abstracts, PMC full texts (incl. 2 SINDAS notices), 1 table image, 3 DailyMed SPLs, 20 ClinicalTrials.gov records (12 cited). Alpha and follow-up in the brain/LMD landmark table taken from N0574, N107C, Mahajan, Yale and QUARTZ full texts; others from abstracts or marked not stated. | 2026-12-14 status-only pass (claude-author-lung-status-pass-20261214): header Status line replaced after independent approval; Changelog line added; no clinical content changed; review dates unchanged. JLGK0901 margin rechecked against the PubMed abstract Methods and kept; claim ev-line-149 location updated. | 2026-12-14 status correction pass (claude-author-lung-status-pass-20261214, second pass): Status line reworded to name separate AI review agents, the latest approval date and the open-finding state; leftover lung-chapter \"draft\" status wording changed (evidence lines 16, 200); review-status limitations items updated to the approved state, source-access items kept; first-pass Changelog bullet revised in place; no clinical content changed. | 2026-12-14 third pass (claude-author-lung-status-pass-20261214, after round-2 reviews): publication_status set to approved-ai-review with publication_status_note; no clinical content changed. | 2026-12-14 algorithm pass (claude-author-lung-algorithm-20261214): added the EP-016 treatment-algorithm figure at the top of Treatment selection and sequencing, restating the chapter's sequencing rows with their existing citations; no clinical content changed; review dates unchanged; independent review pending. 2026-12-14 algorithm qualifier revision after independent specialist and editor review (STARLET limited to EGFR; N0574 limited to 1 to 3; QUARTZ age cut-off marked exploratory; SINDAS boundaries and Expression of Concern added; CURB lesion limit added).",
  "integrity_precheck": {
   "ledger": "/Users/Alex/Documents/EpiAI/.claude/integrity-ledger/LEDGER.md",
   "likely_root_causes": [
@@ -2330,6 +2330,35 @@
     "s53"
    ],
    "location": "[5] Abstract read 2026-12-14. | [35] Abstract read 2026-12-14; PMC sent no full text. | [45] Title, eligibility, enrollment, status. Read 2026-12-14 (last update 2026-05-06). | [46] Read 2026-12-14 (last update 2026-09-18). | [47] Read 2026-12-14 (last update 2026-09-18). | [48] Read 2026-12-14 (last update 2026-11-05). | [49] Read 2026-12-14 (last update 2026-06-09). | [52] Read 2026-12-14. | [53] Read 2026-12-14.",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "algo-1",
+   "file": "evidence.md",
+   "section": "Treatment selection and sequencing",
+   "text": "Brain metastases, oligometastatic and oligoprogressive NSCLC: Brain metastases; Symptomatic, any genotype; Upfront local therapy; neurosurgery if mass effect or over 4 cm; Asymptomatic, CNS-active systemic option; Multidisciplinary decision on deferring local therapy (STARLET); 1 to 4, no systemic option; SRS alone, not SRS + WBRT (N0574); 5 to 10 (up to 20 in one trial); SRS (conditional) (JLGK0901; Aizer); WBRT needed, survival 4 months or more; HA-WBRT + memantine (CC001); Not SRS or surgery candidate, age 60 or older; Supportive care with dexamethasone (QUARTZ); Resected metastasis; Cavity SRS (N107C); Leptomeningeal, KPS 60 or more; Proton craniospinal RT where available (pCSI); Extracranial limited disease; Synchronous, EGFR-mutant, no brain metastases; First-generation TKI ± RT to all sites (SINDAS); 3 or fewer residual sites after IO induction; Adding LCT did not improve PFS or OS (NRG-LU002); Residual after chemo or TKI, pre-IO; LCT may be discussed (Gomez; Iyengar); Oligoprogression, driver-negative, mostly post-IO; SBRT to progressing sites + continue SOC (CURB); Oligoprogression on a TKI; Local therapy, continue same TKI (retrospective) Revised 2026-12-14 after independent review: STARLET limited to EGFR; N0574 limited to 1 to 3; QUARTZ age cut-off marked exploratory; SINDAS boundaries and Expression of Concern added; CURB lesion limit added.",
+   "source_ids": [
+    "s4",
+    "s5",
+    "s6",
+    "s8",
+    "s12",
+    "s13",
+    "s14",
+    "s16",
+    "s18",
+    "s21",
+    "s24",
+    "s26",
+    "s27",
+    "s28",
+    "s29",
+    "s33",
+    "s35",
+    "s54",
+    "s56"
+   ],
+   "location": "Algorithm restates sequencing table rows; see cited source locations",
    "verification": "author-source-checked-review-pending"
   }
  ],

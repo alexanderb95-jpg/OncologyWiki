@@ -4,7 +4,7 @@ Last reviewed: 2026-12-13
 Next review: 2027-03-13
 Owner: Alex
 Purpose: Molecularly selected metastatic NSCLC decision support
-Status: Approved 2026-12-13 by separate AI disease-specialist and journal-editor review agents (not human specialist sign-off); remaining minor findings are listed in the chapter review record. NCCN reconciliation is pending licensed human review. Source-access limits are stated in Guideline references and in each Sources entry.
+Status: Approved 2026-12-14 by separate AI disease-specialist and journal-editor review agents (not human specialist sign-off); remaining minor findings are listed in the chapter review record. NCCN reconciliation is pending licensed human review. Source-access limits are stated in Guideline references and in each Sources entry.
 
 ## Disease-state definition
 
@@ -46,6 +46,31 @@ Record separately: the exact variant and assay, the metastatic treatment line, p
 Discrepancy to note: the Braftovi label reports PHAROS local testing as 78% tissue and 22% blood. The updated PHAROS report tabulates local testing as 72% tissue NGS, 26% PCR and 1% plasma NGS. [^3][^12]
 
 ## Treatment selection and sequencing
+
+```algorithm
+title: Metastatic BRAF-mutant NSCLC
+? BRAF variant
+  - V600E (FDA-approved or authorized test)
+    ? Line of therapy or event
+      - No prior systemic therapy, PS 0–1
+        Encorafenib + binimetinib (labeled) {PHAROS}[^3][^12]
+        Dabrafenib + trametinib (labeled) {BRF113928 cohort C}[^1][^9]
+        Alternative: IO ± chemo (general labels; retrospective) {FRONT-BRAF}[^16]
+      - V600E found after chemo-IO started
+        Finish induction then BRAF/MEK, or switch early[^3][^12][^16]
+      - After chemotherapy and/or PD-(L)1, BRAF/MEK-naive
+        Encorafenib + binimetinib or dabrafenib + trametinib {PHAROS}{BRF113928 cohort B}[^1][^3]
+      - Brain metastases
+        Local therapy review; BRAF/MEK if stable, asymptomatic[^8][^13]
+      - Progression on BRAF/MEK
+        Repeat NGS; chemo-IO, IO, chemotherapy or trial[^12][^22]
+      - Intolerance without progression
+        Dose-reduce; single-agent BRAF inhibitor off label[^1][^2][^7][^21]
+  - Non-E V600 (V600K, V600D)
+    Off-label targeted use after tumor board review[^1][^3]
+  - Class II or III, or BRAF fusion
+    Standard therapy by histology and PD-L1, or trial[^20][^21]
+```
 
 No randomized trial has compared BRAF/MEK therapy with immunotherapy-based treatment, or dabrafenib/trametinib with encorafenib/binimetinib, in BRAF V600E NSCLC. All targeted efficacy data are single-arm, and the only head-to-head comparison is retrospective. [^11][^12][^16]
 
@@ -198,3 +223,4 @@ See paired [clinic phrase](dotphrase.md).
 - 2026-12-13: Author revision after specialist review (requested changes at hash 5dd4d1c4). Each item rechecked against the labels and full texts: added the encorafenib rule when binimetinib is permanently stopped (reduce, not stop) with single-agent skin-toxicity and efficacy caveats; restated LVEF holds in label wording per drug; added the branch for V600E reported after chemoimmunotherapy has started; reconciled PHAROS pretreated ORR (46% vs 49%); added QTc recurrence rule; made interactions regimen-specific; corrected FRONT-BRAF subgroup and Ortiz-Cuaran progression wording; added COMBI-MB melanoma CNS data as indirect; added PHAROS later BRAF/MEK use. Confirmed cohort B grade 3 to 4 AEs and discontinuation and the IMMUNOTARGET V600E split from full texts. Publication held pending re-review.
 - 2026-12-13: Author revision after journal-editor review (requested changes at hash 036f88eb; specialist approved with open minor braf-ds-13). Dabrafenib LVEF hold restated as absolute decrease from baseline (Tafinlar dosage table); workup interaction bullet shortened to a pointer; FRONT-BRAF subgroup HRs kept only in the retrospective table; duplicated PHAROS prior-immunotherapy sentences replaced with a pointer; assessor labeled on dabrafenib/trametinib ORRs; 5-year follow-up and cohort C 5-year ORR added from the 5-year update abstract; uncited NCCN disclaimer citation removed. Publication held pending re-review.
 - 2026-12-14: Status line replaced in two passes after independent approval; the corrected line names separate AI review agents (not human sign-off), the approval date and the open-finding state, and points to where source-access limits are stated; leftover "draft" status wording changed to "chapter" (line 162); review-status items in the source-audit limitations updated to the approved state. No clinical content changed.
+- 2026-12-14: Added the treatment-algorithm figure (EP-016), restating the sequencing table; no clinical content changed. Independent review pending.

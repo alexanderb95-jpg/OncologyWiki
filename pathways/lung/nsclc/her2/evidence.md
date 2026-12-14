@@ -52,6 +52,35 @@ Abbreviations: ADC, antibody-drug conjugate; BICR, blinded independent central r
 
 ## Treatment selection and sequencing
 
+```algorithm
+title: Advanced HER2-mutant NSCLC
+? HER2 alteration and line
+  - TKD mutation, nonsquamous, first line
+    Zongertinib (accelerated approval) {Beamion LUNG-1}[^2][^23]
+    Sevabertinib (accelerated approval) {SOHO-01}[^3][^24]
+    Pembrolizumab + platinum-pemetrexed (shared decision)[^21][^46][^47]
+    T-DXd first line off label (congress data) {DESTINY-Lung04}[^1][^19][^50]
+  - ECD or transmembrane mutation, or squamous
+    Chemo-IO; T-DXd after one prior line; TKIs off label[^1][^2][^3][^22]
+  - After platinum ± IO, no prior HER2 ADC
+    T-DXd 5.4 mg/kg (labeled) {DESTINY-Lung02}[^1][^14]
+    Zongertinib or sevabertinib (TKD, nonsquamous) {Beamion LUNG-1}{SOHO-01}[^2][^3]
+  - Progression on first-line HER2 TKI
+    T-DXd (labeled); chemo-IO if not given {DESTINY-Lung01}[^1][^13]
+  - Progression on T-DXd
+    Zongertinib or sevabertinib (TKD, nonsquamous) {Beamion LUNG-1}{SOHO-01}[^2][^3]
+  - T-DXd stopped for grade ≥2 ILD
+    HER2 TKI after resolution, close monitoring (unstudied)[^1][^2][^3]
+  - Active or untreated brain metastases
+    Local therapy review; zongertinib exploratory CNS cohort {Beamion LUNG-1}[^23]
+  - IHC 3+ without mutation, pretreated
+    T-DXd tumor-agnostic (accelerated approval) {DESTINY-Lung01}[^1][^4]
+  - IHC 2+ or amplification only
+    Standard NSCLC therapy; trial referral[^1][^17]
+  - HER2 options exhausted
+    Chemotherapy not yet given; trials[^49]
+```
+
 No completed randomized trial compares a HER2 TKI with chemoimmunotherapy, T-DXd or each other. TKI and second-line T-DXd efficacy below is single-arm. DESTINY-Lung04 (T-DXd versus chemoimmunotherapy) is congress-only. Rows mark label-supported (L), off-label (OL) and author suggestion (A). [^1][^2][^3][^19][^46][^47]
 
 | Branch point | Options | Evidence and boundary |
@@ -228,3 +257,4 @@ See paired [clinic phrase](dotphrase.md).
 - 2026-12-14 (Claude author revision, specialist review of be924d26): corrected the DESTINY-Lung02 prior-therapy note in the post-platinum sequencing row; the primary paper's Figure 1 shows per-patient prior HER2 TKI use (some patients, no total reported) and the registry excluded prior topoisomerase I-payload ADCs (new source 52); row header qualified accordingly. Author source review only.
 - 2026-12-14 (Claude author revision, specialist optional minor at 65d18ed3): post-platinum row header now states that DESTINY-Lung02 excluded only prior topoisomerase I-payload ADCs (NCT04644237). Author source review only.
 - 2026-12-14: Status line replaced in two passes after independent approval; the corrected line names separate AI review agents (not human sign-off), the approval date and the open-finding state, and points to where source-access limits are stated; review-status items in the source-audit limitations updated to the approved state. No clinical content changed.
+- 2026-12-14: Added the treatment-algorithm figure (EP-016), restating the sequencing table; no clinical content changed. Independent review pending.

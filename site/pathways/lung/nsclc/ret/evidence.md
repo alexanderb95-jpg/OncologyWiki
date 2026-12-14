@@ -47,6 +47,32 @@ Status: Approved 2026-12-14 by separate AI disease-specialist and journal-editor
 
 ## Treatment selection and sequencing
 
+```algorithm
+title: RET fusion-positive NSCLC
+? Setting and prior therapy
+  - Resected stage IB–IIIA (pointer)
+    Adjuvant selpercatinib up to 3 years; not FDA-labeled {LIBRETTO-432}[^1][^14]
+  - Advanced, no prior systemic therapy
+    Selpercatinib (labeled; PFS benefit vs chemo-pembrolizumab) {LIBRETTO-431}[^1][^7]
+    Pralsetinib (labeled, metastatic; boxed infection warning) {ARROW}{AcceleRET-Lung}[^2][^12][^13]
+  - Found after first-line chemo ± IO started
+    Switch to a RET inhibitor; timing is judgment[^1][^2]
+  - Platinum-pretreated, RET inhibitor-naive
+    Selpercatinib or pralsetinib (labeled) {LIBRETTO-001}{ARROW}[^1][^2]
+  - Brain metastases
+    Selpercatinib favored; local therapy if symptomatic {LIBRETTO-431}{LIBRETTO-001}[^7][^9][^10]
+  - Progression on selpercatinib or pralsetinib
+    ? Rebiopsy NGS (tissue or plasma)
+      - G810 solvent-front mutation
+        Trial of next-generation RET inhibitor[^23][^35][^37]
+      - MET amplification or other bypass
+        Trial; selpercatinib + crizotinib on protocol only[^22][^25]
+      - No targetable mechanism
+        Trial, or platinum-pemetrexed ± IO if not given[^22][^35][^36]
+  - CNS-only or oligoprogression
+    Local therapy; continue the RET inhibitor[^7]
+```
+
 Selpercatinib is the only RET inhibitor with peer-reviewed randomized first-line data. Pralsetinib first-line evidence is single-arm (ARROW) plus registry-posted results of a terminated randomized trial. No head-to-head RET inhibitor trial exists. [^7][^12][^13]
 
 | Branch point | Options | Evidence and boundary |
@@ -206,3 +232,4 @@ See paired [clinic phrase](dotphrase.md).
 - 2026-12-14 (Claude author revision after journal-editor minors RET-ED-01 to 09): dotphrase imaging schedule restated as actual trial schedules (not a validated cadence); urgent-contact bullet aligned with phrase; LIBRETTO-432 OS not yet reported in phrase; AcceleRET-Lung comparator named and clause-level citations in first-line row and benefit framing; ARROW severe-infection wording; CNS-pembrolizumab population label; DOR assessor and responder counts; label laboratory-abnormality label for ALT.
 - 2026-12-14 (Claude author revision RET-SPEC-13 and RET-ED-10): LIBRETTO-432 OS phrased as not reported in the abstract; OS confounding by crossover attributed to LIBRETTO-431 [^7] with Duke 2026 [^17] as interpretive commentary.
 - 2026-12-14: Status line replaced in two passes after independent approval; the corrected line names separate AI review agents (not human sign-off), the approval date and the open-finding state, and points to where source-access limits are stated; review-status items in the source-audit limitations updated to the approved state. No clinical content changed.
+- 2026-12-14: Added the treatment-algorithm figure (EP-016), restating the sequencing table; no clinical content changed. Independent review pending.

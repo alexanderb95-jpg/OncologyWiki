@@ -62,6 +62,8 @@ def review_status(folder, names=None, review_name='review.json'):
             stamp = datetime.fromisoformat(r.get('reviewed_at', '').replace('Z', '+00:00'))
             if not stamp.tzinfo:
                 raise ValueError('timezone required')
+            if stamp > datetime.now(stamp.tzinfo):
+                errors.append('Review timestamp is in the future: ' + role)
         except ValueError:
             errors.append('Invalid review timestamp: ' + role)
         for finding in r.get('findings', []):

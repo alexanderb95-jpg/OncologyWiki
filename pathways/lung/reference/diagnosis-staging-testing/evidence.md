@@ -4,7 +4,7 @@ Last reviewed: 2026-12-13
 Next review: 2027-03-13
 Owner: Alex
 Purpose: Shared reference module for every NSCLC and SCLC chapter: histologic diagnosis and tissue stewardship, AJCC version 9 staging, staging imaging and mediastinal sampling, who and when to test, biomarker panel by specimen, PD-L1 assay applicability, label-linked companion diagnostics and resistance rebiopsy
-Status: Approved 2026-12-14 by separate AI disease-specialist and journal-editor review agents (not human specialist sign-off); no findings remain open. NCCN reconciliation is pending licensed human review. Source-access limits are stated in Guideline references and in each Sources entry.
+Status: Approved 2026-12-14 by separate AI disease-specialist and journal-editor review agents (not human specialist sign-off); remaining minor findings are listed in the chapter review record. NCCN reconciliation is pending licensed human review. Source-access limits are stated in Guideline references and in each Sources entry.
 
 ## Disease-state definition
 
@@ -118,6 +118,77 @@ Status: Approved 2026-12-14 by separate AI disease-specialist and journal-editor
 - Blueprint phase 1 (39 tumors) and phase 2 (81 clinical specimens): 22C3, 28-8 and SP263 stained tumor cells comparably, SP142 stained fewer; 37% (14/38) of cases would be classified differently depending on assay and cutoff. Immune-cell scoring was unreliable between pathologists (ICC 0.18 to 0.19) while tumor-cell scoring was reliable (0.86 to 0.93), and cytology cell blocks scored well (ICC 0.78 to 0.85). [^50][^51]
 
 ## Treatment selection and sequencing
+
+```algorithm
+title: Lung cancer master algorithm (detail and citations in each setting chapter)
+? Histology on lung pathologist review
+  - Small cell lung cancer
+    ? Stage (limited vs extensive)
+      - Limited stage
+        Platinum–etoposide x4 + concurrent thoracic RT {Intergroup 0096}[^60]
+          Durvalumab up to 24 months if no progression {ADRIATIC}[^17][^61]
+      - Extensive stage, PS 0–1
+        Carboplatin–etoposide + atezolizumab, or platinum–etoposide + durvalumab, x4 -> Maintenance {IMpower133}{CASPIAN}[^62][^63]
+  - Non-small cell lung cancer
+    ? Stage (AJCC 9) and resectability
+      - Stage I, node negative, under 4 cm
+        Lobectomy, or segmentectomy if peripheral 2 cm or less and CTR above 0.5; SBRT if inoperable {JCOG0802}{RTOG 0236}[^64][^65]
+          Adjuvant decision by stage and driver: see early-stage chapter
+      - Resectable, 4 cm or more or node positive
+        ? EGFR and ALK on the biopsy
+          - EGFR and ALK negative
+            Chemo-nivolumab x3 -> Surgery {CheckMate 816}[^16][^66]
+            Chemo-IO up to 4 -> Surgery -> Adjuvant IO {CheckMate 77T}{KEYNOTE-671}{AEGEAN}[^13][^16][^17][^67]
+            Surgery -> Chemo -> Atezolizumab (stage II–IIIA, PD-L1 1% or more) or pembrolizumab {IMpower010}{PEARLS}[^13][^14][^68][^69]
+          - EGFR ex19del or L858R
+            Surgery ± chemo -> Osimertinib 3 years {ADAURA}[^18][^70]
+          - ALK positive
+            Surgery -> Alectinib 2 years {ALINA}[^23][^71]
+      - Unresectable stage III, PS 0–1
+        Concurrent platinum chemoradiation {RTOG 9410}[^72]
+          ? No progression: EGFR status
+            - No EGFR ex19del or L858R
+              Durvalumab up to 12 months {PACIFIC}[^17][^73]
+            - EGFR ex19del or L858R
+              Osimertinib until progression {LAURA}[^18][^74]
+      - Stage IV
+        ? Actionable driver on broad testing
+          - EGFR, ALK, ROS1, BRAF, MET, RET, NTRK, HER2, NRG1
+            See the matching biomarker chapter
+          - None (KRAS G12C first line stays here)
+            ? PD-L1 TPS (22C3)
+              - 50% or more
+                Pembrolizumab alone {KEYNOTE-024}[^13][^75]
+              - Under 50%, nonsquamous
+                Pembrolizumab + pemetrexed-platinum {KEYNOTE-189}[^13][^76]
+              - Under 50%, squamous
+                Pembrolizumab + carboplatin-(nab-)paclitaxel {KEYNOTE-407}[^13][^77]
+```
+
+```algorithm
+title: Biomarker testing and timing
+? When the result is needed
+  - Advanced nonsquamous, results pending, stable
+    Wait for results; start plasma NGS with tissue {Marmarelis}{NILE}[^39][^41][^47]
+  - Results pending, treatment cannot wait
+    Avoid PD-(L)1 until EGFR, ALK and ROS1 known {Schoenfeld}[^13][^14][^15][^45][^46]
+  - Driver found after PD-(L)1 started
+    Switch to targeted therapy; watch for irAEs {Schoenfeld}{IMMUNOTARGET}[^45][^49]
+  - Resectable, before neoadjuvant or perioperative IO
+    Test EGFR, ALK and PD-L1 on the biopsy[^16][^17][^18][^23]
+? Plasma result
+  - Actionable driver found
+    Treat; tissue confirmation not required by plasma labels {NILE}[^18][^23][^39]
+  - Negative or uninformative
+    Tissue NGS with RNA fusion testing {NILE}[^9][^39][^52]
+? At progression or histologic change
+  - Progression on EGFR TKI
+    Plasma NGS; tissue rebiopsy if negative {FLAURA}[^42][^43][^44]
+  - Suspected SCLC transformation
+    Tissue biopsy; founder EGFR mutation retained {Marcoux}[^44]
+  - HER2-altered
+    Mutation and IHC 3+ are separate branches {DESTINY-Lung01}[^34][^35][^36]
+```
 
 | Branch point | Action | Evidence and boundary |
 |---|---|---|
@@ -289,9 +360,28 @@ See paired [clinic phrase](dotphrase.md).
 57. [NCT07733024, 68Ga-DLL3 nanobody PET/CT, ClinicalTrials.gov (last update 28 Sep 2026)](https://clinicaltrials.gov/study/NCT07733024). Status, enrollment, primary outcome. Retrieved 2026-12-13.
 58. [NCT04928846, telisotuzumab vedotin vs docetaxel, ClinicalTrials.gov (last update 29 Oct 2026)](https://clinicaltrials.gov/study/NCT04928846). Status, enrollment, primary outcomes. Retrieved 2026-12-13.
 59. [Lee SH, et al. Pan-Asian adapted ESMO Clinical Practice Guidelines for oncogene-addicted metastatic NSCLC. ESMO Open 2024;9:103996. PMC11648200](https://pmc.ncbi.nlm.nih.gov/articles/PMC11648200/). Full text: recommendation 1d (testing in squamous carcinoma). Retrieved 2026-12-13.
+60. [Turrisi AT et al. Twice-daily compared with once-daily thoracic radiotherapy in limited SCLC (Intergroup 0096). N Engl J Med 1999;340:265-71. PMID 9920950](https://pubmed.ncbi.nlm.nih.gov/9920950/). Abstract only. Accessed 2026-12-13. Trial: Intergroup 0096. Same publication and location as limited-stage SCLC chapter source 7; added for the master algorithm.
+61. [Cheng Y et al. Durvalumab after Chemoradiotherapy in Limited-Stage Small-Cell Lung Cancer. N Engl J Med 2024;391:1313-27. PMID 39268857](https://pubmed.ncbi.nlm.nih.gov/39268857/). Abstract only; full text and supplement access-limited. Accessed 2026-12-13. Trial: ADRIATIC. Same publication and location as limited-stage SCLC chapter source 4; added for the master algorithm.
+62. [Horn L et al. First-Line Atezolizumab plus Chemotherapy in Extensive-Stage Small-Cell Lung Cancer. N Engl J Med 2018;379:2220-29. PMID 30280641](https://pubmed.ncbi.nlm.nih.gov/30280641/). Abstract only. Accessed 2026-12-13. Trial: IMpower133. Same publication and location as extensive-stage SCLC chapter source 14; added for the master algorithm.
+63. [Paz-Ares L et al. Durvalumab plus platinum-etoposide in first-line ES-SCLC (CASPIAN). Lancet 2019;394:1929-39. PMID 31590988](https://pubmed.ncbi.nlm.nih.gov/31590988/). Abstract only. Accessed 2026-12-13. Trial: CASPIAN. Same publication and location as extensive-stage SCLC chapter source 16; added for the master algorithm.
+64. [Saji H, et al. Segmentectomy versus lobectomy in small-sized peripheral non-small-cell lung cancer (JCOG0802/WJOG4607L). Lancet 2022;399:1607-1617. PMID 35461558](https://pubmed.ncbi.nlm.nih.gov/35461558/). Abstract only (including Methods). Retrieved 2026-12-14. Trial: JCOG0802. Same publication and location as early-stage NSCLC chapter source 18; added for the master algorithm.
+65. [Timmerman R, et al. Stereotactic body radiation therapy for inoperable early stage lung cancer (RTOG 0236). JAMA 2010;303:1070-6. PMID 20233825; PMC2907644](https://pmc.ncbi.nlm.nih.gov/articles/PMC2907644/). Full text (eligibility, follow-up schedule, results). Retrieved 2026-12-14. Trial: RTOG 0236. Same publication and location as early-stage NSCLC chapter source 24; added for the master algorithm.
+66. [Forde et al. Neoadjuvant Nivolumab plus Chemotherapy in Resectable Lung Cancer. N Engl J Med 2022;386:1973-1985. PMID 35403841; PMC9844511](https://pmc.ncbi.nlm.nih.gov/articles/PMC9844511/). PMC full text: Methods, Results, Table 1 and footnotes, Table 2. Supplement not read. Retrieved 2026-12-14. Trial: CheckMate 816. Same publication and location as resectable perioperative NSCLC chapter source 23; added for the master algorithm.
+67. [Cascone et al. Perioperative Nivolumab in Resectable Lung Cancer. N Engl J Med 2024;390:1756-1769. PMID 38749033](https://pubmed.ncbi.nlm.nih.gov/38749033/). Abstract only. Retrieved 2026-12-14. Trial: CheckMate 77T. Same publication and location as resectable perioperative NSCLC chapter source 25; added for the master algorithm.
+68. [Felip et al. Adjuvant atezolizumab after adjuvant chemotherapy in resected stage IB-IIIA non-small-cell lung cancer (IMpower010): a randomised, multicentre, open-label, phase 3 trial. Lancet 2021;398:1344-1357. PMID 34555333](https://pubmed.ncbi.nlm.nih.gov/34555333/). Abstract only. Retrieved 2026-12-14. Trial: IMpower010. Same publication and location as resectable perioperative NSCLC chapter source 36; added for the master algorithm.
+69. [O'Brien et al. Pembrolizumab versus placebo as adjuvant therapy for completely resected stage IB-IIIA non-small-cell lung cancer (PEARLS/KEYNOTE-091): an interim analysis of a randomised, triple-blind, phase 3 trial. Lancet Oncol 2022;23:1274-1286. PMID 36108662](https://pubmed.ncbi.nlm.nih.gov/36108662/). Abstract only. Retrieved 2026-12-14. Trial: PEARLS. Same publication and location as resectable perioperative NSCLC chapter source 39; added for the master algorithm.
+70. [Tsuboi et al. Overall Survival with Osimertinib in Resected EGFR-Mutated NSCLC. N Engl J Med 2023;389:137-147. PMID 37272535](https://pubmed.ncbi.nlm.nih.gov/37272535/). Abstract only. Retrieved 2026-12-14. Trial: ADAURA. Same publication and location as resectable perioperative NSCLC chapter source 42; added for the master algorithm.
+71. [Wu et al. Alectinib in Resected ALK-Positive Non-Small-Cell Lung Cancer. N Engl J Med 2024;390:1265-1276. PMID 38598794](https://pubmed.ncbi.nlm.nih.gov/38598794/). Abstract only. Retrieved 2026-12-14. Trial: ALINA. Same publication and location as resectable perioperative NSCLC chapter source 43; added for the master algorithm.
+72. [Curran WJ Jr, et al. RTOG 9410. J Natl Cancer Inst 2011;103:1452–1460. PMID 21903745](https://pubmed.ncbi.nlm.nih.gov/21903745/). Abstract only, PubMed version as corrected by the erratum J Natl Cancer Inst 2012;104:79. Trial: RTOG 9410. Same publication and location as unresectable stage III NSCLC chapter source 10; added for the master algorithm.
+73. [Antonia SJ, et al. Durvalumab after chemoradiotherapy in stage III NSCLC. N Engl J Med 2017;377:1919–1929. PMID 28885881](https://pubmed.ncbi.nlm.nih.gov/28885881/). Abstract only. Trial: PACIFIC. Same publication and location as unresectable stage III NSCLC chapter source 3; added for the master algorithm.
+74. [Lu S, et al. Osimertinib after chemoradiotherapy in stage III EGFR-mutated NSCLC (LAURA). N Engl J Med 2024;391:585–597. PMID 38828946](https://mediacenteratypon.nejmgroup-production.org/NEJMoa2402614.pdf). Full-text article PDF pp 1–9, Tables 2–3. Supplement and protocol not read. Trial: LAURA. Same publication and location as unresectable stage III NSCLC chapter source 7; added for the master algorithm.
+75. [Reck M, et al. Five-year outcomes with pembrolizumab versus chemotherapy for metastatic NSCLC with PD-L1 TPS ≥50%. J Clin Oncol. 2021. PMID 33872070, PMC8280089](https://pubmed.ncbi.nlm.nih.gov/33872070/). Full text. Trial: KEYNOTE-024. Same publication and location as metastatic first-line NSCLC chapter source 24; added for the master algorithm.
+76. [Garassino MC, et al. Pembrolizumab plus pemetrexed and platinum in nonsquamous NSCLC: 5-year outcomes from KEYNOTE-189. J Clin Oncol. 2023. PMID 36809080, PMC10082311](https://pubmed.ncbi.nlm.nih.gov/36809080/). Full text. Trial: KEYNOTE-189. Same publication and location as metastatic first-line NSCLC chapter source 28; added for the master algorithm.
+77. [Novello S, et al. Pembrolizumab plus chemotherapy in squamous NSCLC: 5-year update of KEYNOTE-407. J Clin Oncol. 2023. PMID 36735893, PMC10082300](https://pubmed.ncbi.nlm.nih.gov/36735893/). Full text. Trial: KEYNOTE-407. Same publication and location as metastatic first-line NSCLC chapter source 30; added for the master algorithm.
 
 ## Changelog
 
+- 2026-12-14: Added the treatment-algorithm figure (EP-016), restating this chapter's testing rows and, in a master figure, the setting chapters' sequencing; no clinical content changed. Added sources 60 to 77 (the primary publications already cited in the setting chapters, with the same access and location) so each master-algorithm node carries its trial label and citation. Revised after independent specialist and editor review to restore qualifiers (atezolizumab with carboplatin only; segmentectomy CTR condition; atezolizumab stage range). Independent review pending.
 - 2026-12-14: Status line replaced in two passes after independent approval; the corrected line names separate AI review agents (not human sign-off), the approval date and the open-finding state, and points to where source-access limits are stated; leftover "draft" status wording changed to "chapter" (line 51). No clinical content changed.
 - 2026-12-14 (Claude author, final reviewer residuals at hash 9f994f71): Correction to the previous entry: the earlier revision added "no comparator" only to the landmark comparator cells, which already said single arm; this round adds the single-arm, no-comparator label to the panel MET amplification row (GEOMETRY) and the treatment-selection HER2 row (DESTINY-Lung01 IHC 3+). Deleted the surveillance no-retest bullet (kept in Who and when and the EGFR panel cell). Fischer row restored PDQ's "not significantly fewer thoracotomies" qualifier and dropped "Danish" (not stated in the abstract). Dotphrase squamous clause aligned with ESMO Pan-Asian 1d.
 - 2026-12-14 (Claude author revision after journal-editor review of hash 2b5dd17c; specialist approved with minors): Each item checked against the FDA CDx list or label section 1/2. Corrected EGFR CDx cell (Oncomine Dx Target listed for gefitinib only; added TKI group labeling and ONCO/Reveal); restated adjuvant IO/alectinib stage descriptors from section 1; added Guardant360 Liquid CDx to T790M; split BRAF CDx by regimen; moved specimen rules into the panel and dropped the Specimen column; extended the PD-L1 none-required row with label driver conditions; removed two duplicate surveillance bullets (retest at progression; plasma sparing biopsy); added "no comparator" to the GEOMETRY and DESTINY-Lung01 landmark comparator cells; revised Oxnard population, Fischer takeaway and PET normal-node wording.

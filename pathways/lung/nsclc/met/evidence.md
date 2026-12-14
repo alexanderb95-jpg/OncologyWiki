@@ -51,6 +51,34 @@ Discrepancy to note: the current Tepmetko label (SPL effective 17 Apr 2025; 2/20
 
 ## Treatment selection and sequencing
 
+```algorithm
+title: Advanced MET-altered NSCLC
+? MET state
+  - METex14 skipping
+    ? Line, PD-L1 and events
+      - First line, PD-L1 <50%
+        Capmatinib or tepotinib (labeled, any line) {GEOMETRY mono-1}{VISION}[^1][^2][^21]
+      - First line, PD-L1 50–79%
+        MET TKI or IO-based; order not established (retrospective) {Pecci 2025}[^21]
+      - First line, PD-L1 ≥80%
+        MET TKI or IO-based after discussion (retrospective) {Pecci 2025}[^19][^21]
+      - Found after chemo-IO started
+        Finish induction then MET TKI, or switch early[^1][^2][^15]
+      - Brain metastases
+        MET TKI; local therapy if symptomatic {VISION}[^14]
+      - Progression on MET TKI
+        Rebiopsy; trial, chemotherapy or IO[^27][^29]
+      - MET TKI intolerance
+        Dose-reduce; switching MET TKIs unlikely to help[^1][^2][^17]
+    Crizotinib off label if capmatinib and tepotinib unavailable {PROFILE 1001}[^4][^18]
+  - De novo high-level amplification
+    Standard therapy or trial; MET TKI off label (tumor board)[^11][^23][^24]
+  - Amplification acquired on EGFR TKI
+    See EGFR chapter (investigational combinations)[^9]
+  - Nonsquamous, high c-Met (SP44 ≥50% 3+), after prior therapy
+    Telisotuzumab vedotin (accelerated approval) {LUMINOSITY}[^3][^7][^25]
+```
+
 No randomized trial has compared a MET TKI with chemotherapy, immunotherapy or chemoimmunotherapy, or capmatinib with tepotinib. All MET TKI and telisotuzumab vedotin efficacy data are single-arm; the only comparison with immunotherapy-based first-line therapy is retrospective. [^1][^2][^3][^21]
 
 | Branch point | Options | Evidence boundary |
@@ -226,3 +254,4 @@ See paired [clinic phrase](dotphrase.md).
 - 2026-12-14: Revision for journal-editor minor comments on cab3cfa4 (met-ed-01 to 08), each verified against its source: added the Pecci PD-L1 50% to 79% row (exploratory, no significant difference); tepotinib pretreated DOR 12.6 months added to counseling and both DORs to the phrase; brain-metastasis citations placed per claim with RANO-BM cutoff 20 Feb 2022; MET TKI edema hold rule attributed to the labels' general "other adverse reactions" rows; SP44 RxDx retest denominator (38 of 84) added; PD-L1 under 50% options cite the labels; telisotuzumab vedotin treatment row points to Approved drugs for confirmatory-trial detail; phrase adds ILD history and breastfeeding intervals. Specialist and editor approvals were given on cab3cfa4; re-approval on the new hash required.
 - 2026-12-14: met-spec-12: dotphrase PD-L1 50% to 79% wording changed to "no significant difference" to match Pecci 2025 (no equivalence claim).
 - 2026-12-14: Status line replaced in two passes after independent approval; the corrected line names separate AI review agents (not human sign-off), the approval date and the open-finding state, and points to where source-access limits are stated; leftover "draft" status wording changed to "chapter" (line 177); review-status items in the source-audit limitations updated to the approved state. No clinical content changed.
+- 2026-12-14: Added the treatment-algorithm figure (EP-016), restating the sequencing table; no clinical content changed. Revised after independent specialist and editor review to restore qualifiers (high c-Met cut-off (≥50% of cells 3+) restored; Pecci 2025 labeled retrospective). Independent review pending.

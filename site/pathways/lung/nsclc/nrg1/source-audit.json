@@ -9,7 +9,7 @@
  "author_role": "clinical AUTHOR only (Claude subagent; no separate agent id exposed)",
  "preferences_revision": "2026-12-13.1",
  "preferences_sha256": "d35e3f021225b9e4c92eb49e3b6bb616de53e3855047b3f8a5d08efe983f2022",
- "review_scope": "Author revision after journal-editor approval with 9 minors at hash cb2849a3 and disease-specialist review at hash 8cbd02b3 (1 major, 11 minor), each finding rechecked against the retrieved source. Original basis: Built from DailyMed SPL XML (current and prior Bizengri; Gilotrif), FDA approval notice, ongoing/verified/withdrawn accelerated-approval lists and CDx list, PMC JATS XML (tables and footnotes extracted separately) for open full texts, PubMed abstracts where full text was unavailable, and ClinicalTrials.gov API records. Absence claims (no FDA test, no CDx row, no verified/withdrawn entry, no NRG1 in PDQ, no NRG1 in Gilotrif label, no intracranial data in NEJM) were checked in two renderings (raw HTML/XML and text). | 2026-12-14 status-only pass (claude-author-lung-status-pass-20261214): header Status line replaced after independent approval; Changelog line added; no clinical content changed; review dates unchanged. | 2026-12-14 status correction pass (claude-author-lung-status-pass-20261214, second pass): Status line reworded to name separate AI review agents, the latest approval date and the open-finding state; review-status limitations items updated to the approved state, source-access items kept; first-pass Changelog bullet revised in place; no clinical content changed. | 2026-12-14 third pass (claude-author-lung-status-pass-20261214, after round-2 reviews): publication_status set to approved-ai-review with publication_status_note; no clinical content changed.",
+ "review_scope": "Author revision after journal-editor approval with 9 minors at hash cb2849a3 and disease-specialist review at hash 8cbd02b3 (1 major, 11 minor), each finding rechecked against the retrieved source. Original basis: Built from DailyMed SPL XML (current and prior Bizengri; Gilotrif), FDA approval notice, ongoing/verified/withdrawn accelerated-approval lists and CDx list, PMC JATS XML (tables and footnotes extracted separately) for open full texts, PubMed abstracts where full text was unavailable, and ClinicalTrials.gov API records. Absence claims (no FDA test, no CDx row, no verified/withdrawn entry, no NRG1 in PDQ, no NRG1 in Gilotrif label, no intracranial data in NEJM) were checked in two renderings (raw HTML/XML and text). | 2026-12-14 status-only pass (claude-author-lung-status-pass-20261214): header Status line replaced after independent approval; Changelog line added; no clinical content changed; review dates unchanged. | 2026-12-14 status correction pass (claude-author-lung-status-pass-20261214, second pass): Status line reworded to name separate AI review agents, the latest approval date and the open-finding state; review-status limitations items updated to the approved state, source-access items kept; first-pass Changelog bullet revised in place; no clinical content changed. | 2026-12-14 third pass (claude-author-lung-status-pass-20261214, after round-2 reviews): publication_status set to approved-ai-review with publication_status_note; no clinical content changed. | 2026-12-14 algorithm pass (EP-016): added a treatment-algorithm figure as the first item under Treatment selection and sequencing, restating the existing sequencing table and chapter text with the same citations; each node was checked against its table row, chapter text and cited source entries; no table row, source, number or label status changed; independent review pending.",
  "sources": [
   {
    "id": "s1",
@@ -1584,6 +1584,27 @@
     "s20"
    ],
    "location": "[1] USPI boxed warning; 1.1-1.3; 2.1 (no FDA-approved test); 2.2 LVEF; 2.3 750 mg q2w; 2.4 Table 1 premedication; 2.5 Table 2 holds; 2.7 4-h infusion, 0.2 um PES filter, 1-h observation; 5.1 IRR 13% pooled, 91% first infusion, onset 63 min; 5.2 ILD 2 (1.1%); 5.3 LVEF grade 2 2%, cardiac failure 1.7% incl 1 fatal; 5.4 contraception 2 months; 6.1 NSCLC n=99 serious 25%, fatal 3%, discontinuation 3%, interruptions 29%, Table 3, Table 4 (lab denominators 93-96); 8.2 lactation; 12.3 PK special populations; 14.1 n=64, Table 9 ORR 33% (22-46), DOR 7.4 (4.0-16.6), DOR>=6 mo 43%; Table 10 partners || [8] Abstract; Methods (eligibility, primary efficacy set definition, 4-h first infusion then 2 h, q8w imaging, continuation beyond progression); Results (204 treated 25 Sep 2019-31 Jan 2024; 43 excluded; NSCLC 94, 82 pretreated, platinum 76%, IO 56%, afatinib 9%; CD74 56%, SLC3A2 23%; 10/204 co-drivers; previously treated NSCLC ORR 28% (19-39) n=81; NSCLC PFS 6.8 (5.3-7.5); TTR 1.8 mo); Table 1 (CNS mets 14 (9%); footnote 14 IMA); Table 2 (NSCLC inv 27/93 29% (20-39), DOR 12.7; BICR 29/94 31% (22-41), DOR 13.4); Table 3 (grade 3-4 35%, TR 7%); Safety (1 TR discontinuation grade 2 pneumonitis); Discussion (registry figures, RNA superiority) || [9] Patients/eligibility paragraph; Table 1 inclusion/exclusion with footnotes (dagger: post-afatinib biopsy preferred; section: asymptomatic brain mets stable >=1 month, steroids stable >=1 month); treatment paragraph; sample-size paragraph (NSCLC limited to 100; >=100 NSCLC post platinum) || [11] Abstract Methods and Results: 110 patients, 57% never smokers, 57% mucinous, 43% nonmucinous, 6% nonadenocarcinoma, 71% nonmetastatic, RNA 74%, ORR/PFS by regimen, PD-L1 28%, TMB 0.9; full text access-limited || [16] SPL v20 (effective 2025-11-13): 1.1, 1.2, 2.2 (40 mg daily); full text searched for NRG1: none || [19] statusModule RECRUITING; PCD 2027-04-30 estimated; primary outcome ORR; eligibility (prior anti-HER3 excluded) || [20] statusModule ACTIVE_NOT_RECRUITING; eligibility (prior pan-HER TKI excluded)",
+   "verification": "author-source-checked-review-pending"
+  },
+  {
+   "id": "algo-1",
+   "file": "evidence.md",
+   "section": "Treatment selection and sequencing",
+   "source_line": 55,
+   "text": "Advanced NRG1 fusion-positive NSCLC. Algorithm nodes: Histology-appropriate platinum-based therapy or trial; Zenocutuzumab off label: author suggestion to discuss; Zenocutuzumab 750 mg IV every 2 weeks (accelerated) (eNRGy); Zenocutuzumab outside literal label wording; Zenocutuzumab remains an option (eNRGy); Trial; unused chemotherapy; afatinib off label; Zenocutuzumab can be considered; Local therapy first; no zenocutuzumab data; Treat the established driver per its pathway.",
+   "source_ids": [
+    "s1",
+    "s8",
+    "s9",
+    "s10",
+    "s11",
+    "s16",
+    "s19",
+    "s20",
+    "s21",
+    "s33"
+   ],
+   "location": "Algorithm restates sequencing table rows; see cited source locations",
    "verification": "author-source-checked-review-pending"
   }
  ],

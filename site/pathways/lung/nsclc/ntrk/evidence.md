@@ -49,6 +49,32 @@ Status: Approved 2026-12-14 by separate AI disease-specialist and journal-editor
 
 ## Treatment selection and sequencing
 
+```algorithm
+title: NTRK fusion-positive advanced NSCLC
+? Prior TRK inhibitor
+  - None; labels need no satisfactory alternative
+    ? First line or after chemo-IO: clinical judgment
+      Larotrectinib (labeled) {NAVIGATE}[^2][^10]
+      Entrectinib (labeled; intracranial data) {STARTRK-2}[^3][^14]
+      Repotrectinib (labeled; intracranial data) {TRIDENT-1}[^4][^15]
+  - Progression on larotrectinib or entrectinib
+    ? Resistance NGS
+      - Solvent-front mutation
+        Repotrectinib (labeled) {TRIDENT-1}[^4][^15]
+      - No on-target mutation identified
+        Repotrectinib or trial; chemotherapy[^4][^15]
+      - xDFG mutation
+        Clinical trial[^27]
+  - Progression on repotrectinib
+    Clinical trial[^27]
+  - CNS-only or oligoprogression
+    Local therapy; continue the TRK inhibitor[^10]
+  - Intolerance without progression
+    Dose-reduce per label; then switch TRK inhibitor[^17]
+  - TRK inhibitor options exhausted
+    Platinum-based chemotherapy ± IO, or trial[^10][^15]
+```
+
 No randomized trial has compared TRK inhibitors with each other, with chemotherapy or with immunotherapy. Every efficacy value below is single-arm, with different eligibility, assessors and cutoffs, and the lung subsets are small. [^4][^10][^14][^15]
 
 | Branch point | Options | Evidence and boundary |
@@ -209,3 +235,4 @@ See paired [clinic phrase](dotphrase.md).
 - 2026-12-14 (Claude author revision after journal-editor review of hash d0b85fff): Removed a residual false claim that the label was the only NSCLC-specific repotrectinib source; reworded the TRIDENT-1 immunotherapy footnote data to the source's wording (cohort not stated in the footnote); added solvent-front DOR and PFS, BIRC label, grapefruit for repotrectinib, and vision and muscle symptoms to urgent contacts; qualified phrase imaging and taper wording. Errors logged in the integrity ledger. Publication held pending re-review.
 - 2026-12-14 (Claude author revision after disease-specialist review of hash a092c041): Added TRIDENT-1 Nat Med NSCLC subset ORR (27 naïve, 17 pretreated; overlapping, not additive) to landmark, sequencing and phrase, correcting a false statement that it was absent; completed entrectinib and repotrectinib hold rules from the label dose-modification tables and added uric acid holds to the phrase; applied 11 source-verified minor qualifiers (CYP3A dosing, fracture denominator, washout, zurletrectinib, weight drugs, CAP cfDNA scope, withdrawal pain population, intrapatient censoring, NAVIGATE TRK exclusion, non-solvent-front composition, phrase overlap). Errors logged in the integrity ledger. Publication held pending re-review.
 - 2026-12-14 (Claude author draft): New chapter built from current DailyMed labels, FDA approval letter and notices, the FDA companion-diagnostic and withdrawn-approval lists, primary publications and current registries. NCCN text excluded on license grounds; reconciliation pending licensed human review. Author source review only; publication held pending independent reviews.
+- 2026-12-14: Added the treatment-algorithm figure (EP-016), restating the sequencing table; no clinical content changed. Independent review pending.

@@ -9,7 +9,7 @@
   "author_role": "clinical AUTHOR only (Claude subagent; no separate agent id exposed)",
   "preferences_revision": "2026-12-13.1",
   "preferences_sha256": "d35e3f021225b9e4c92eb49e3b6bb616de53e3855047b3f8a5d08efe983f2022",
-  "review_scope": "Author revision after journal-editor REQUEST CHANGES on hash d0b85fff (majors ntrk-ed-01, ntrk-ed-02; minors ed-03 to ed-08), each rechecked against source; ed-02 adapted to the footnote wording. Earlier: author revision after disease-specialist REQUEST CHANGES on hash a092c041 (majors ntrk-repo-natmed-nsclc-subset and ntrk-hold-rules-incomplete; 11 minors), each rechecked against the retrieved source; integrity ledger INC-615 to INC-627. Original: new author draft. Built from re-retrieved current DailyMed labels (larotrectinib, entrectinib, repotrectinib), the FDA larotrectinib S-012 conversion letter, FDA notices and lists (approvals, companion diagnostics, withdrawn accelerated approvals), primary publications (PMC full text where available; abstracts where noted), and current ClinicalTrials.gov records. No number copied from the ROS1 or ALK chapters without re-verification. | 2026-12-14 status-only pass (claude-author-lung-status-pass-20261214): header Status line replaced after independent approval; Changelog line added; no clinical content changed; review dates unchanged. | 2026-12-14 status correction pass (claude-author-lung-status-pass-20261214, second pass): Status line reworded to name separate AI review agents, the latest approval date and the open-finding state; first-pass Changelog bullet revised in place; no clinical content changed. | 2026-12-14 third pass (claude-author-lung-status-pass-20261214, after round-2 reviews): publication_status set to approved-ai-review with publication_status_note; no clinical content changed.",
+  "review_scope": "Author revision after journal-editor REQUEST CHANGES on hash d0b85fff (majors ntrk-ed-01, ntrk-ed-02; minors ed-03 to ed-08), each rechecked against source; ed-02 adapted to the footnote wording. Earlier: author revision after disease-specialist REQUEST CHANGES on hash a092c041 (majors ntrk-repo-natmed-nsclc-subset and ntrk-hold-rules-incomplete; 11 minors), each rechecked against the retrieved source; integrity ledger INC-615 to INC-627. Original: new author draft. Built from re-retrieved current DailyMed labels (larotrectinib, entrectinib, repotrectinib), the FDA larotrectinib S-012 conversion letter, FDA notices and lists (approvals, companion diagnostics, withdrawn accelerated approvals), primary publications (PMC full text where available; abstracts where noted), and current ClinicalTrials.gov records. No number copied from the ROS1 or ALK chapters without re-verification. | 2026-12-14 status-only pass (claude-author-lung-status-pass-20261214): header Status line replaced after independent approval; Changelog line added; no clinical content changed; review dates unchanged. | 2026-12-14 status correction pass (claude-author-lung-status-pass-20261214, second pass): Status line reworded to name separate AI review agents, the latest approval date and the open-finding state; first-pass Changelog bullet revised in place; no clinical content changed. | 2026-12-14 third pass (claude-author-lung-status-pass-20261214, after round-2 reviews): publication_status set to approved-ai-review with publication_status_note; no clinical content changed. | 2026-12-14 algorithm pass (EP-016): added a treatment-algorithm figure as the first item under Treatment selection and sequencing, restating the existing sequencing table and chapter text with the same citations; each node was checked against its table row, chapter text and cited source entries; no table row, source, number or label status changed; independent review pending.",
   "sources": [
     {
       "id": "s1",
@@ -1565,6 +1565,25 @@
         "s10"
       ],
       "location": "Sections 1, 2.1 to 2.8, 5.1 to 5.4, 6.1, 7, 8, 12.1, 12.3, 14. Retrieved 2026-12-14.; Sections 1.2, 2.1, 2.2, 2.4, 2.6 to 2.8, 5.1 to 5.8, 6.1, 6.2, 7, 8, 14.2. Retrieved 2026-12-14.; Sections 1.2, 2.1 to 2.6, 5.1 to 5.7, 6.1, 7, 8, 14.2 (Tables 6 to 10). Retrieved 2026-12-14.; Open-access full text: Methods, Results, Discussion. Tables 1 and 2 and Data Supplement not retrieved. Retrieved 2026-12-14.",
+      "verification": "author-source-checked-review-pending"
+    },
+    {
+      "id": "algo-1",
+      "file": "evidence.md",
+      "section": "Treatment selection and sequencing",
+      "source_line": 52,
+      "text": "NTRK fusion-positive advanced NSCLC. Algorithm nodes: Larotrectinib (labeled) (NAVIGATE); Entrectinib (labeled; intracranial data) (STARTRK-2); Repotrectinib (labeled; intracranial data) (TRIDENT-1); Repotrectinib (labeled) (TRIDENT-1); Repotrectinib or trial; chemotherapy; Clinical trial; Clinical trial; Local therapy; continue the TRK inhibitor; Dose-reduce per label; then switch TRK inhibitor; Platinum-based chemotherapy ± IO, or trial.",
+      "source_ids": [
+        "s2",
+        "s3",
+        "s4",
+        "s10",
+        "s14",
+        "s15",
+        "s17",
+        "s27"
+      ],
+      "location": "Algorithm restates sequencing table rows; see cited source locations",
       "verification": "author-source-checked-review-pending"
     }
   ],
