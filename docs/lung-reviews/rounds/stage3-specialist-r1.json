@@ -1,0 +1,27 @@
+{
+  "chapter": "lung/nsclc/unresectable-stage-iii",
+  "round": 1,
+  "role": "disease-specialist",
+  "reviewer_id": "aeb42650a6772e8ba",
+  "reviewed_at": "2026-12-13T21:40:00-05:00",
+  "content_hash": "cf1f15c5c5f68322a5148f5670e329befe0f7284817e42195d18cef09ad91b77",
+  "status": "changes-requested",
+  "open_major": [
+    "S3-ALK-LABEL-STATUS",
+    "S3-RTOG9410-DOSE",
+    "S3-CISETOP-SCHEDULE"
+  ],
+  "minor": [
+    "S3-PACIFIC-IMAGING-CITE",
+    "S3-LAURA-ASSAY-WORDING",
+    "S3-LAURA-REPLACES-DURVA",
+    "S3-GEMSTONE-SCRT",
+    "S3-PACIFIC5-PDL1-SUBGROUP",
+    "S3-RTOG0617-ELIGIBILITY",
+    "S3-RESECTABILITY-MDT",
+    "S3-IO-THEN-OSIMERTINIB-GAP"
+  ],
+  "reviewer_sources": "review-sources/stage3-specialist (copied by coordinator from session scratch)",
+  "preferences_revision": "2026-12-13.1",
+  "preferences_sha256": "d35e3f021225b9e4c92eb49e3b6bb616de53e3855047b3f8a5d08efe983f2022"
+}

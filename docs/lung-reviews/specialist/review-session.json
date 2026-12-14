@@ -1,0 +1,19 @@
+{
+  "reviewer_id": "01a27219-6eca-77b2-9c7b-bb1e39fe0f8e",
+  "role": "disease-specialist",
+  "preferences_revision": "2026-12-13.1",
+  "preferences_sha256": "d35e3f021225b9e4c92eb49e3b6bb616de53e3855047b3f8a5d08efe983f2022",
+  "started_at": "2026-12-14T01:12:08.670533+00:00",
+  "status": "reviewing-ros1-awaiting-batch-freeze",
+  "chapter_approvals": [],
+  "independence": "Separate execution. No clinical authorship or chapter changes. No other reviewer verdicts used.",
+  "communication_limit": "send_message_to_thread rejects messages to native ancestor. No native collaboration messaging tool exposed. Actionable coordinator notices saved here.",
+  "author_ids": {
+    "drivers": "01a27215-37c1-78e1-9539-19035202dcaa",
+    "metastatic": "01a27215-3755-78c3-af33-95bd44313a5c",
+    "core": "01a27215-368f-7140-b0a4-4cc479543764",
+    "sclc": "01a27215-3839-7182-86de-c2007efe2766"
+  },
+  "source_cache": "/Users/Alex/Documents/ChatGPT/Clinical/work/lung-handbook-20261213/specialist-sources",
+  "source_cache_policy": "Full retrieved source documents retained only in authorized scratch. Canonical docs contain concise original findings and provenance."
+}

@@ -1,0 +1,163 @@
+{
+  "author_ids": [
+    "a3d2e4efb12faa7c9",
+    "aa210b4e545d34ecb",
+    "claude-author-lung-status-pass-20261214",
+    "claude-author-nsclc-resectable-perioperative-20261214"
+  ],
+  "reviews": [
+    {
+      "role": "disease-specialist",
+      "reviewer_id": "a1a096fea752122dc",
+      "status": "approved",
+      "content_hash": "5590dc936562a6e879c79c4b0d9786b876573d014176e5a9f5c1493b9488a013",
+      "reviewed_at": "2026-12-14T23:20:00-05:00",
+      "preferences_revision": "2026-12-13.1",
+      "preferences_sha256": "d35e3f021225b9e4c92eb49e3b6bb616de53e3855047b3f8a5d08efe983f2022",
+      "scope": "Status-only delta review (3 rounds) of the status-line and residual-status-wording passes against the pre-pass snapshot of the clinically approved content; unchanged clinical content not re-reviewed; NCCN not used. Delta re-review of status pass 3 across 20 lung chapters. I recomputed all 20 hashes, ran diff -r against after-pass2 and against the original pre-pass snapshot, and ran a structured JSON diff of every source-audit.json against after-pass2. I did word-level diffs of the two changed SCLC evidence files, a claim-text vs source-line check for all chapters, and a site/ link check for the two SCLC pages. I spot-checked the author's grep3_after.txt (286 lines; all non-changelog hits classified) and ran my own grep for chapter or review status wording outside changelogs in evidence, dotphrase and aud",
+      "checks": [
+        "review.json unchanged; snapshot hash == both review.json content_hash: 20/20",
+        "22 files changed vs pass 2: 20 source-audit.json + limited-stage and extensive-stage evidence.md",
+        "source-audit changes vs pass 2 limited to: publication_status held-pending-independent-review -> approved-ai-review (20), new publication_status_note (20), review_scope append with prior text kept (20), limited-stage limitations[6] and claims[2]/[25]/[49], extensive-stage claims[4]/[61]",
+        "evidence changes limited to the relapse-handoff links (limited 14, 56, 103; extensive 16, 114) and the matching changelog bullets; word diff shows only '(pending)' removed and link markup added; clinical meaning unchanged",
+        "claim texts match their lines verbatim in both SCLC chapters; the only claim/line mismatches anywhere are the met (17) and subsequent-therapy (5) offsets, which predate the pass",
+        "links resolve: pathways/lung/sclc/relapsed-refractory/evidence.md exists; site/lung/sclc/relapsed-refractory.html exists; built limited-stage page has 3 and extensive-stage page 2 relative links to it; the only remaining '(pending)' in the limited-stage site page is inside the changelog quote",
+        "limited-stage limitations[6] and changelog now match the chapter text",
+        "grep3_after spot-check: no live text describes a lung chapter's or review's status as draft or pending. The remaining hits are clinical (trial results pending, drug not approved, NGS pending, planned dose), NCCN reconciliation pending licensed review (accurate), historical changelog entries, or historical review_scope appends",
+        "cns: review.json still lists jlgk-margin-provenance as open (must be recorded as resolved)"
+      ],
+      "findings": []
+    },
+    {
+      "role": "journal-editor",
+      "reviewer_id": "a8ea477067f33c943",
+      "status": "approved",
+      "content_hash": "5590dc936562a6e879c79c4b0d9786b876573d014176e5a9f5c1493b9488a013",
+      "reviewed_at": "2026-12-14T23:25:00-05:00",
+      "preferences_revision": "2026-12-13.1",
+      "preferences_sha256": "d35e3f021225b9e4c92eb49e3b6bb616de53e3855047b3f8a5d08efe983f2022",
+      "scope": "Status-only editorial delta review (3 rounds) of the status-line passes; rendered pages checked; unchanged clinical content not re-reviewed; NCCN not used. Read-only delta re-review of the third status pass across 20 lung chapters. I compared the current pathways/lung against the state I approved in round 2 (after-pass2) using my own diff -r and a field-level classifier. I checked the publication_status edits, the limited-stage and extensive-stage relapse-handoff links, the claims sync, the limitations[6] wording, the changelog bullets and review_scope appends, and the links on the rebuilt site pages (read only). I did not re-review unchanged clinical content. I did not open NCCN or docs/lung-reviews/rounds/. Outputs are under /Volumes/EXTERNAL_U",
+      "checks": [
+        "Hashes: I recomputed all 20 new hashes. The after-pass2 copy equals the hash I approved in round 2 in 20/20. review.json content_hash still equals the pre-pass snapshot in 20/20, so the new records must be written at the new hashes.",
+        "Changes: 22 files, matching the coordinator's count. In 20 source-audit.json files, publication_status changed from held-pending-independent-review to approved-ai-review, a publication_status_note was added (accurate, and it names AI agents) and review_scope was appended. Two evidence.md files changed (limited-stage lines 14, 56, 103 and 192; extensive-stage lines 16, 114 and 242). Their audit claims[].text values match the evidence lines word for word (limited-stage claims 2, 25 and 49; extensive-stage claims 4 and 61). limited-stage limitations[6] now names the linked lines accurately. No other field and no dotphrase changed.",
+        "Clinical meaning: the edits remove '(pending)' and add links to the same chapter the text already named. No number, regimen, criterion or recommendation changed. 'No clinical content changed' is accurate.",
+        "Links: 3 in limited-stage and 2 in extensive-stage. All resolve on the rebuilt pages to site/lung/sclc/relapsed-refractory.html and read naturally ('hands off to the relapsed SCLC chapter'). '(pending)' now appears only inside the limited-stage changelog bullet that describes this fix.",
+        "Broader sweep: a regex for any parenthesised or prefixed pending, planned, draft, forthcoming or not-yet chapter pointer, run over all 40 lung evidence and dotphrase files above their Changelog sections, found no hits. 'Author draft held' appears nowhere in pathways/lung or site/lung.",
+        "Line 7 status was unchanged in this pass and remains verified from round 2.",
+        "Recorded follow-up, not blocking: the per-claim verification value 'author-source-checked-review-pending' is a fixed schema value from the author brief. It records the author's own check, not the publication status.",
+        "Coordinator: when recording reviews at the new hashes, carry forward the still-open minor findings from the prior records (14 chapters). Record jlgk-margin-provenance as resolved, as you stated. Add the status-pass author IDs to author_ids.",
+        "Integrity ledger: in round 2 I approved limited-stage limitations[6] and reported no stale status wording while the '(pending)' relapse handoffs remained in limited-stage and extensive-stage. The specialist caught it; my review did not. I logged it as INC-833 (RC7, serious). Round 3 used a broader regex to confirm the fix."
+      ],
+      "findings": [
+        {
+          "id": "RP-SPEC-017",
+          "severity": "minor",
+          "status": "open",
+          "resolution": "ECTOP-1030 described as perioperative vs adjuvant; registry lists a third neoadjuvant-only arm and status recruiting. Optional wording fix recorded for a later revision.",
+          "carried_from": "a486e8b3760996b5b"
+        },
+        {
+          "id": "ED-RP-010",
+          "severity": "minor",
+          "status": "open",
+          "resolution": "Optional sourced narrowing of 4.0 cm N0 KEYNOTE-671/AEGEAN statement using Rami-Porta 2015; current hedge accepted as accurate.",
+          "carried_from": "a0d1a0eabcd67224f"
+        }
+      ]
+    }
+  ],
+  "prior_reviews": [
+    {
+      "superseded_at": "2026-12-14T23:30:00-05:00",
+      "reviews": [
+        {
+          "role": "disease-specialist",
+          "reviewer_id": "a486e8b3760996b5b",
+          "status": "approved",
+          "content_hash": "eee437fc9c7e7d4b9f8dc96bdb609e2cc3def196178676d15b8dd380d2fa9e66",
+          "reviewed_at": "2026-12-14T18:45:00-05:00",
+          "preferences_revision": "2026-12-13.1",
+          "preferences_sha256": "d35e3f021225b9e4c92eb49e3b6bb616de53e3855047b3f8a5d08efe983f2022",
+          "scope": "Rounds 1-4 source-first review: Opdivo, Keytruda, Imfinzi, Tagrisso, Alecensa, Tecentriq SPL sections 1, 6.1 and 14; CheckMate 816, KEYNOTE-671 (NEJM 2023 Fig 1B, Lancet 2024 Fig 2B images viewed, Ann Oncol 2026), AEGEAN, CheckMate 77T, ADAURA, ALINA, IMpower010, KEYNOTE-091 abstracts/full texts; registry NCT07554846. Final-hash delta from 16b60b7f: mechanical diff, 129/129 audit claims matched. Not independently checked beyond abstracts and labels: 77T, Neotorch, RATIONALE-315, NADIM II full texts; registries [^53]-[^71]. NCCN not used (license).",
+          "checks": [
+            "hash recomputed",
+            "scope routing vs sibling chapters",
+            "4.0 cm edge",
+            "T3-T4 N0 label caveat",
+            "EGFR-mutant subgroup figures",
+            "comparators",
+            "contraception intervals",
+            "EP-001",
+            "EP-004",
+            "EP-005",
+            "EP-009",
+            "EP-010",
+            "EP-012",
+            "EP-015"
+          ],
+          "findings": [
+            {
+              "id": "RP-SPEC-001-to-015",
+              "severity": "major",
+              "status": "resolved",
+              "resolution": "All earlier specialist findings resolved, including RP-SPEC-014 KEYNOTE-671 EGFR-mutant OS and RP-SPEC-015 T3-T4 N0 <4 cm scope (INC-748 to 759, INC-763, INC-764)."
+            },
+            {
+              "id": "RP-SPEC-017",
+              "severity": "minor",
+              "status": "open",
+              "resolution": "ECTOP-1030 described as perioperative vs adjuvant; registry lists a third neoadjuvant-only arm and status recruiting. Optional wording fix recorded for a later revision."
+            }
+          ]
+        },
+        {
+          "role": "journal-editor",
+          "reviewer_id": "a0d1a0eabcd67224f",
+          "status": "approved",
+          "content_hash": "eee437fc9c7e7d4b9f8dc96bdb609e2cc3def196178676d15b8dd380d2fa9e66",
+          "reviewed_at": "2026-12-14T18:20:00-05:00",
+          "preferences_revision": "2026-12-13.1",
+          "preferences_sha256": "d35e3f021225b9e4c92eb49e3b6bb616de53e3855047b3f8a5d08efe983f2022",
+          "scope": "Round 1 full read with numeric checks against own retrieval (DailyMed SPL XML for Opdivo, Keytruda, Imfinzi, Tagrisso, Alecensa, Tecentriq; 10 PubMed abstracts; AEGEAN PMC13850801 full text; KEYNOTE-671 figure images). Round 2 full diff vs private copy; resolutions verified against saved SPL text, abstracts and NCT07554846. NCCN not used.",
+          "checks": [
+            "hash recomputed",
+            "boundary routing",
+            "author-synthesis labeling",
+            "China-only separation",
+            "abbreviations",
+            "comparators",
+            "evidence vs dotphrase consistency",
+            "EP-001",
+            "EP-002",
+            "EP-004",
+            "EP-005",
+            "EP-006",
+            "EP-009",
+            "EP-012",
+            "EP-015"
+          ],
+          "findings": [
+            {
+              "id": "ED-RP-001-002",
+              "severity": "major",
+              "status": "resolved",
+              "resolution": "Routing line rewritten with explicit coverage gap for medically inoperable stage II; preference over upfront surgery labeled author synthesis with reasoning and what would change it (INC-801, INC-802)."
+            },
+            {
+              "id": "ED-RP-003-to-009",
+              "severity": "minor",
+              "status": "resolved",
+              "resolution": "4.0 cm N0 trial enrollment, scope wording, abbreviations, comparators, KEYNOTE-671 data cuts, de-duplication, China-only separator (INC-803 to 805)."
+            },
+            {
+              "id": "ED-RP-010",
+              "severity": "minor",
+              "status": "open",
+              "resolution": "Optional sourced narrowing of 4.0 cm N0 KEYNOTE-671/AEGEAN statement using Rami-Porta 2015; current hedge accepted as accurate."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

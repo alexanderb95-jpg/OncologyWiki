@@ -1,0 +1,23 @@
+{
+  "chapter": "lung/nsclc/braf",
+  "round": 1,
+  "role": "journal-editor",
+  "reviewer_id": "abb4132a53d107ffa",
+  "reviewed_at": "2026-12-13T22:50:00-05:00",
+  "content_hash": "036f88eb3f271fd28037d5afe466bf0a3c746f88f8c47e78efc6ae67c00a9ae0",
+  "status": "changes-requested",
+  "open_major": [
+    "EJ-01-dabrafenib-lvef-threshold (same as specialist braf-ds-13)"
+  ],
+  "minor": [
+    "EJ-02-interaction-duplication",
+    "EJ-03-branch-table-repetition",
+    "EJ-04-assessor-labels-dab-tram-orr",
+    "EJ-05-dotphrase-parallel-os-metric",
+    "EJ-06-five-year-followup-label",
+    "EJ-07-fever-plan-hold-wording",
+    "EJ-08-nccn-citation-adjacency"
+  ],
+  "preferences_revision": "2026-12-13.1",
+  "preferences_sha256": "d35e3f021225b9e4c92eb49e3b6bb616de53e3855047b3f8a5d08efe983f2022"
+}

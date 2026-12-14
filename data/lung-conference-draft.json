@@ -1,0 +1,104 @@
+{
+  "issues": [
+    {
+      "id": "lung-conference-evidence-2026-12-13",
+      "domain": "lung",
+      "meeting": "ASCO",
+      "year": 2025,
+      "title": "Lung conference highlights with follow-up through 13 December 2026",
+      "date": "2026-12-13",
+      "updated": "2026-12-13",
+      "status": "integrated-into-conference-highlights-2026-12-14",
+      "intro": "Three selected ASCO 2025 reports with source-supported follow-up available through 13 December 2026. S1914 includes its September 2026 journal update. This is a curated initial issue. Newer ESMO 2026 candidates remain outside the issue because original abstract text or enrollment-era eligibility could not be fully retrieved. Chapter links point to planned lung chapters.",
+      "meeting_dates": {
+        "start": "2025-05-30",
+        "end": "2025-06-03"
+      },
+      "items": [
+        {
+          "id": "dellphi-304-asco-2025",
+          "title": "DeLLphi-304 improves survival after one platinum-based SCLC regimen",
+          "disease": "Relapsed SCLC after one platinum-based regimen",
+          "status": "ASCO 2025 · LBA8008 · Concurrent NEJM paper published online 2 June 2025 · Author draft",
+          "meeting": {
+            "name": "ASCO Annual Meeting",
+            "year": 2025,
+            "start": "2025-05-30",
+            "end": "2025-06-03",
+            "abstract_id": "LBA8008",
+            "presentation_date": null,
+            "date_note": "Meeting window confirmed. Exact presentation day was not independently established and is not inferred from journal publication."
+          },
+          "summary": "In 509 randomized patients after progression during or after one platinum-based SCLC regimen, tarlatamab (n=254) improved median OS to 13.6 months versus 8.3 months with investigator-selected topotecan, lurbinectedin or amrubicin (n=255). The death HR was 0.60 (95% CI 0.47–0.77, P<0.001). At the 29 January 2025 cutoff, median follow-up was 11.2 versus 11.7 months. Median PFS was 4.2 versus 3.2 months (HR 0.72, 95% CI 0.59–0.88). Grade ≥3 treatment-related adverse events occurred in 27% versus 62%.",
+          "interpretation": "Supports a second-line tarlatamab discussion for the studied population. Eligibility permitted recurrence after treatment of limited-stage disease, including prior adjuvant platinum–etoposide, as well as progression after first-line extensive-stage treatment. Prior PD-(L)1 exposure was a stratification factor. This trial does not establish treatment after prior tarlatamab maintenance or other DLL3-directed therapy.",
+          "limitations": "Open-label interim analysis. The chemotherapy comparator was predominantly topotecan, with intended treatment counts of 185 topotecan, 47 lurbinectedin and 23 amrubicin. The protocol excluded transformed NSCLC and prior DLL3-directed treatment. Exact enrolled frequencies of prior limited-stage origin and individual prior therapies were not recovered from the accessible paper abstract. NEJM full text and supplement access was blocked. Some treated-brain-metastasis criteria are redacted in the retrieved protocol.",
+          "population": "Adults with histologically or cytologically confirmed SCLC that progressed or recurred after one platinum-based regimen, measurable disease and ECOG PS 0–1. The July 2024 protocol permits limited-stage recurrence and predominant SCLC mixed histology, but excludes transformed NSCLC. Untreated asymptomatic brain metastases not requiring corticosteroids or local treatment were permitted. Treated brain metastases were permitted with partially redacted criteria.",
+          "prior_exposure": "One prior SCLC systemic regimen. Platinum–etoposide plus PD-(L)1 therapy followed by PD-(L)1 maintenance counts as one regimen. Prior tarlatamab, selective DLL3 inhibitors and the study comparator chemotherapy agents were excluded. Prior PD-(L)1 exposure was not universal by eligibility and actual exposure must be read from the enrolled-patient table.",
+          "duration": "Protocol tarlatamab step-up was 1 mg IV on cycle 1 day 1, then 10 mg on days 8 and 15 and every 2 weeks thereafter in 28-day cycles. Chemotherapy used 21-day cycles. Both arms continued until radiographic progression, unacceptable toxicity, withdrawal, death or study end. Protocol section 6.1.7 permitted selected patients to continue beyond first progression with clinical benefit. There was no fixed total cycle cap in this retrieved treatment passage.",
+          "dor": "The ASCO abstract table reports median DOR of 6.9 months (95% CI 4.5–12.4) with tarlatamab versus 5.5 months (4.2–5.7) with chemotherapy. ORR was 35% versus 20% in randomized arms of 254 versus 255. Exact responder counts were not supplied in that table and are not reconstructed from rounded percentages.",
+          "chapter_links": [
+            {
+              "label": "Relapsed and refractory SCLC",
+              "href": "lung/sclc/relapsed-refractory.html",
+              "status": "planned-chapter"
+            }
+          ],
+          "sources": [
+            {
+              "label": "ASCO 2025 LBA8008, original abstract",
+              "url": "https://doi.org/10.1200/JCO.2025.43.17_suppl.LBA8008"
+            },
+            {
+              "label": "Concurrent NEJM paper, PubMed abstract",
+              "url": "https://pubmed.ncbi.nlm.nih.gov/40454646/"
+            },
+            {
+              "label": "Protocol 20210004, 19 July 2024",
+              "url": "https://cdn.clinicaltrials.gov/large-docs/66/NCT05740566/Prot_000.pdf"
+            },
+            {
+              "label": "Publisher-deposited original abstract and table",
+              "url": "https://api.crossref.org/works/10.1200/JCO.2025.43.17_suppl.LBA8008"
+            }
+          ],
+          "summary_refs": [
+            1,
+            2,
+            4
+          ],
+          "interpretation_refs": [
+            1,
+            3,
+            4
+          ],
+          "limitations_refs": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "population_refs": [
+            3
+          ],
+          "prior_exposure_refs": [
+            3
+          ],
+          "duration_refs": [
+            3
+          ],
+          "dor_refs": [
+            1,
+            4
+          ],
+          "review_status": "pending-independent-specialist-and-editor",
+          "source_access_gaps": [
+            "NEJM full text and supplementary appendix returned HTTP 403. The complete journal article was not read.",
+            "Exact responder counts and enrolled-patient prior-history proportions were not recovered.",
+            "The available protocol is an enrollment-era amendment, not the complete amendment history.",
+            "ASCO publisher page returned HTTP 403. Original publisher-deposited abstract and its table were retrieved through Crossref."
+          ]
+        }
+      ]
+    }
+  ]
+}

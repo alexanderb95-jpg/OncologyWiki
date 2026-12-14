@@ -638,6 +638,82 @@
         }
       ],
       "updated": "2026-10-29"
+    },
+    {
+      "id": "lung-conference-evidence-2026-12-13",
+      "domain": "lung",
+      "meeting": "ASCO",
+      "year": 2025,
+      "title": "ASCO 2025 lung cancer",
+      "date": "2026-12-14",
+      "intro": "One selected ASCO 2025 lung cancer report. A curated issue, not an abstract catalogue.",
+      "items": [
+        {
+          "id": "dellphi-304-asco-2025",
+          "title": "DeLLphi-304: tarlatamab improves survival over chemotherapy after one platinum regimen",
+          "disease": "Small-cell lung cancer",
+          "status": "ASCO 2025 · LBA8008 · Phase 3 interim analysis · NEJM publication online 2 June 2025",
+          "summary": "Phase 3: 509 patients with SCLC progressing during or after one platinum-based regimen (ECOG 0–1) were randomized to tarlatamab (1 mg cycle 1 day 1, then 10 mg days 8 and 15 and every 2 weeks, until progression or unacceptable toxicity; n=254) or investigator's choice of topotecan, lurbinectedin or amrubicin (n=255). At the interim analysis (cutoff 29 January 2025; median follow-up 11.2 versus 11.7 months), median OS was 13.6 versus 8.3 months (HR 0.60, 95% CI 0.47–0.77; P<0.001). Investigator-assessed median PFS was 4.2 versus 3.2 months (HR 0.72, 0.59–0.88); ORR 35% versus 20%, median DOR 6.9 versus 5.5 months. Grade ≥3 adverse events: 54% versus 80%; grade 3 cytokine release syndrome with tarlatamab 1%. With about 23 months' follow-up (same cohort, not additive), OS HR was 0.62 (0.51–0.76) and 24-month OS 30.3% versus 14.9%.",
+          "interpretation": "Basis of FDA traditional approval (19 November 2025; accelerated 2024) for adults with extensive-stage SCLC progressing on or after platinum-based chemotherapy. Recurrence after limited-stage treatment was eligible; 100% had extensive-stage disease at baseline. Prior PD-(L)1 therapy was required where first-line standard unless ineligible (71% received it). Not informative after prior tarlatamab, a selective DLL3-pathway inhibitor, topotecan, lurbinectedin or amrubicin, all excluded. Not a guideline recommendation.",
+          "limitations": "Open-label. The interim analysis served as the primary OS analysis, not the final one. Comparator mostly topotecan (185 of 255; lurbinectedin 47, amrubicin 23, Japan only), without platinum rechallenge. Excluded: symptomatic CNS metastases, leptomeningeal disease, interstitial lung disease or active pneumonitis, severe immune-mediated events on prior checkpoint inhibitors and transformed NSCLC; untreated asymptomatic brain metastases were allowed. Eligibility per protocol Amendment 4 (July 2024); enrollment began May 2023.",
+          "chapter_links": [
+            {
+              "label": "Relapsed and refractory SCLC",
+              "href": "lung/sclc/relapsed-refractory.html"
+            }
+          ],
+          "sources": [
+            {
+              "label": "Rudin et al. ASCO 2025 LBA8008, primary abstract (J Clin Oncol 2025;43[17 suppl])",
+              "url": "https://doi.org/10.1200/JCO.2025.43.17_suppl.LBA8008"
+            },
+            {
+              "label": "Mountzios et al. N Engl J Med 2025;393:349–61, PMID 40454646 (abstract read)",
+              "url": "https://pubmed.ncbi.nlm.nih.gov/40454646/"
+            },
+            {
+              "label": "Imdelltra US prescribing information, DailyMed SPL version 8 (published 25 September 2026)",
+              "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=1e7b6163-5d83-42ea-82c9-cf7620cdc782"
+            },
+            {
+              "label": "FDA traditional approval notice for tarlatamab-dlle (19 November 2025)",
+              "url": "https://www.fda.gov/drugs/cancer-approvals/fda-grants-traditional-approval-tarlatamab-dlle-extensive-stage-small-cell-lung-cancer"
+            },
+            {
+              "label": "DeLLphi-304 protocol 20210004, dated 19 July 2024 (ClinicalTrials.gov document)",
+              "url": "https://cdn.clinicaltrials.gov/large-docs/66/NCT05740566/Prot_000.pdf"
+            },
+            {
+              "label": "ClinicalTrials.gov registry record NCT05740566",
+              "url": "https://clinicaltrials.gov/study/NCT05740566"
+            },
+            {
+              "label": "Rudin et al. Ann Oncol 2026;37:1669–75, DeLLphi-304 extended follow-up (PMC13718749)",
+              "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13718749/"
+            }
+          ],
+          "summary_refs": [
+            1,
+            2,
+            3,
+            5,
+            6,
+            7
+          ],
+          "interpretation_refs": [
+            3,
+            4,
+            5
+          ],
+          "limitations_refs": [
+            1,
+            2,
+            5,
+            6
+          ]
+        }
+      ],
+      "updated": "2026-12-14"
     }
   ]
 }

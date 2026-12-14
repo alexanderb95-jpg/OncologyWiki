@@ -1,0 +1,2215 @@
+{
+  "schema_version": 1,
+  "setting_id": "lung/nsclc/her2",
+  "searched_at": "2026-12-14",
+  "cutoff": "2026-12-14",
+  "author_agent_id": null,
+  "author_execution_id": "claude-author-her2-20261214",
+  "author_session_id": null,
+  "author_role": "clinical AUTHOR only (Claude subagent; no separate agent id exposed)",
+  "preferences_revision": "2026-12-13.1",
+  "preferences_sha256": "d35e3f021225b9e4c92eb49e3b6bb616de53e3855047b3f8a5d08efe983f2022",
+  "review_scope": "Author revision for specialist optional minor at 65d18ed3 (row header ADC scope); earlier revision after specialist review of be924d26 (DESTINY-Lung02 prior HER2 TKI correction); earlier presentation-only revision after journal-editor approval of de26b23f (ed-12 plain-language DOR wording); earlier author revision after journal-editor review of 245fc564 (2 major, 9 minor) and the specialist optional minor, each rechecked against saved sources; earlier revision after independent disease-specialist review of 14990c4a (3 major, 12 minor findings), each rechecked against a source retrieved by the author. Initial author draft: Built from current DailyMed labels (Enhertu v28, Hernexeos v7, Hyrnuo v10, Kadcyla v36 section 1), FDA approval notices, FDA ongoing/verified/withdrawn accelerated-approval lists and CDx list, PubMed abstracts and PMC full text, ClinicalTrials.gov records and secondary congress reports for DESTINY-Lung04. Full-text sources saved under /Volumes/EXTERNAL_USB/Mac-offload-20261208/Documents/ChatGPT/Clinical/work/lung-handbook-20261213/author-sources/her2/. No NCCN content used. | 2026-12-14 status-only pass (claude-author-lung-status-pass-20261214): header Status line replaced after independent approval; Changelog line added; no clinical content changed; review dates unchanged. | 2026-12-14 status correction pass (claude-author-lung-status-pass-20261214, second pass): Status line reworded to name separate AI review agents, the latest approval date and the open-finding state; review-status limitations items updated to the approved state, source-access items kept; first-pass Changelog bullet revised in place; no clinical content changed. | 2026-12-14 third pass (claude-author-lung-status-pass-20261214, after round-2 reviews): publication_status set to approved-ai-review with publication_status_note; no clinical content changed.",
+  "sources": [
+    {
+      "id": "s1",
+      "citation_number": 1,
+      "title": "ENHERTU (fam-trastuzumab deruxtecan-nxki) US prescribing information, DailyMed setid 7e67e73e-ddf4-4e4d-8b50-09d7514910b6, SPL version 28 published 28 May 2026; revised 05/2026",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=7e67e73e-ddf4-4e4d-8b50-09d7514910b6",
+      "location": "Boxed warning; sections 1.4, 1.6, 2.1 to 2.4 (Tables 1 to 3), 5.1 to 5.4, 6.1 (DESTINY-Lung02 Tables 20 and 21; IHC 3+ safety), 8.2, 8.3, 8.6, 8.7, 14.4 (Table 34), 14.6 (Tables 36 and 37). Retrieved 2026-12-14.",
+      "access": "full text read (public)",
+      "retrieved_at": "2026-12-14",
+      "label_published_date": "2026-05-28"
+    },
+    {
+      "id": "s2",
+      "citation_number": 2,
+      "title": "HERNEXEOS (zongertinib) US prescribing information, DailyMed setid d3fabf12-354e-4e5c-b5de-20fdb579b783, SPL version 7 published 17 Aug 2026 (effective 13 Aug 2026)",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=d3fabf12-354e-4e5c-b5de-20fdb579b783",
+      "location": "Sections 1, 2.1 to 2.4, 5.1 to 5.4, 6.1 (Tables 3 and 4), 7, 8, 12.3, 14 (Tables 5 and 6). Retrieved 2026-12-14.",
+      "access": "full text read (public)",
+      "retrieved_at": "2026-12-14",
+      "label_published_date": "2026-08-17"
+    },
+    {
+      "id": "s3",
+      "citation_number": 3,
+      "title": "HYRNUO (sevabertinib) US prescribing information, DailyMed setid d7a11334-6e7a-445b-9a16-bdcd9acbe61f, SPL version 10 published 23 Sep 2026; revised 09/2026",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=d7a11334-6e7a-445b-9a16-bdcd9acbe61f",
+      "location": "Sections 1, 2.1 to 2.4, 5.1 to 5.7, 6.1 (Tables 4 and 5), 7, 8, 12.3, 14.1 (Tables 8 and 9). Retrieved 2026-12-14.",
+      "access": "full text read (public)",
+      "retrieved_at": "2026-12-14",
+      "label_published_date": "2026-09-23"
+    },
+    {
+      "id": "s4",
+      "citation_number": 4,
+      "title": "FDA grants accelerated approval to fam-trastuzumab deruxtecan-nxki for unresectable or metastatic HER2-positive solid tumors. FDA notice, 5 Apr 2024",
+      "url": "https://www.fda.gov/drugs/cancer-approvals/fda-grants-accelerated-approval-fam-trastuzumab-deruxtecan-nxki-unresectable-or-metastatic-her2",
+      "location": "Indication and efficacy paragraphs. Retrieved 2026-12-14.",
+      "access": "full text read (public)",
+      "retrieved_at": "2026-12-14"
+    },
+    {
+      "id": "s5",
+      "citation_number": 5,
+      "title": "FDA grants accelerated approval to zongertinib for non-squamous NSCLC with HER2 TKD activating mutations. FDA notice, 8 Aug 2025",
+      "url": "https://www.fda.gov/drugs/cancer-approvals/fda-grants-accelerated-approval-zongertinib-non-squamous-nsclc-her2-tkd-activating-mutations",
+      "location": "Indication, CDx and efficacy paragraphs. Retrieved 2026-12-14.",
+      "access": "full text read (public)",
+      "retrieved_at": "2026-12-14"
+    },
+    {
+      "id": "s6",
+      "citation_number": 6,
+      "title": "FDA grants accelerated approval to zongertinib for unresectable or metastatic non-squamous NSCLC. FDA notice, 26 Feb 2026",
+      "url": "https://www.fda.gov/drugs/cancer-approvals/fda-grants-accelerated-approval-zongertinib-unresectable-or-metastatic-non-squamous-non-small-cell",
+      "location": "Expanded indication and efficacy paragraphs. Retrieved 2026-12-14.",
+      "access": "full text read (public)",
+      "retrieved_at": "2026-12-14"
+    },
+    {
+      "id": "s7",
+      "citation_number": 7,
+      "title": "FDA grants accelerated approval to sevabertinib for non-squamous NSCLC. FDA notice, 19 Nov 2025",
+      "url": "https://www.fda.gov/drugs/cancer-approvals/fda-grants-accelerated-approval-sevabertinib-non-squamous-non-small-cell-lung-cancer",
+      "location": "Indication, CDx and efficacy paragraphs. Retrieved 2026-12-14.",
+      "access": "full text read (public)",
+      "retrieved_at": "2026-12-14"
+    },
+    {
+      "id": "s8",
+      "citation_number": 8,
+      "title": "FDA grants accelerated approval to sevabertinib for locally advanced or metastatic non-squamous NSCLC. FDA notice, 9 Sep 2026",
+      "url": "https://www.fda.gov/drugs/cancer-approvals/fda-grants-accelerated-approval-sevabertinib-locally-advanced-or-metastatic-non-squamous-non-small",
+      "location": "Opening two paragraphs and SOHO-01 paragraph. Retrieved 2026-12-14.",
+      "access": "full text read (public)",
+      "retrieved_at": "2026-12-14"
+    },
+    {
+      "id": "s9",
+      "citation_number": 9,
+      "title": "FDA Ongoing Cancer Accelerated Approvals (content current 11 Dec 2026)",
+      "url": "https://www.fda.gov/drugs/cancer-approvals/ongoing-cancer-accelerated-approvals",
+      "location": "Enhertu, Hernexeos and Hyrnuo rows with postmarketing requirements. Retrieved 2026-12-14.",
+      "access": "full text read (public)",
+      "retrieved_at": "2026-12-14"
+    },
+    {
+      "id": "s10",
+      "citation_number": 10,
+      "title": "FDA Verified Clinical Benefit Cancer Accelerated Approvals (content current 11 Dec 2026)",
+      "url": "https://www.fda.gov/drugs/cancer-approvals/verified-clinical-benefit-cancer-accelerated-approvals",
+      "location": "Full list checked; only an Enhertu breast indication is listed. Retrieved 2026-12-14.",
+      "access": "full text read (public)",
+      "retrieved_at": "2026-12-14"
+    },
+    {
+      "id": "s11",
+      "citation_number": 11,
+      "title": "FDA Withdrawn Cancer Accelerated Approvals (content current 5 Oct 2026)",
+      "url": "https://www.fda.gov/drugs/cancer-approvals/withdrawn-cancer-accelerated-approvals",
+      "location": "Full list checked for HER2 lung agents. Retrieved 2026-12-14.",
+      "access": "full text read (public)",
+      "retrieved_at": "2026-12-14"
+    },
+    {
+      "id": "s12",
+      "citation_number": 12,
+      "title": "FDA List of FDA-Authorized Companion Diagnostic Devices (In Vitro and Imaging Tools) (content current 3 Nov 2026)",
+      "url": "https://www.fda.gov/medical-devices/in-vitro-diagnostics/list-fda-authorized-companion-diagnostic-devices-in-vitro-and-imaging-tools",
+      "location": "ERBB2 NSCLC rows for Enhertu, Hernexeos and Hyrnuo. Retrieved 2026-12-14.",
+      "access": "full text read (public)",
+      "retrieved_at": "2026-12-14"
+    },
+    {
+      "id": "s13",
+      "citation_number": 13,
+      "title": "Li et al. Trastuzumab Deruxtecan in HER2-Mutant Non-Small-Cell Lung Cancer. N Engl J Med 2022;386:241-251. PMID 34534430; PMC9066448",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9066448/",
+      "location": "Author manuscript full text: Methods, Results, Table 1, Discussion. Supplement not retrieved. Retrieved 2026-12-14.",
+      "access": "full text read (public)",
+      "retrieved_at": "2026-12-14"
+    },
+    {
+      "id": "s14",
+      "citation_number": 14,
+      "title": "Goto et al. Trastuzumab Deruxtecan in Patients With HER2-Mutant Metastatic Non-Small-Cell Lung Cancer: Primary Results From the Randomized, Phase II DESTINY-Lung02 Trial. J Clin Oncol 2023;41:4852-4863. PMID 37694347; PMC10617843",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10617843/",
+      "location": "Open-access full text: Methods, Results, Safety, Discussion; Figure 1 (prior HER2 TKI row) and Table 1. Supplement and protocol not retrieved. Retrieved 2026-12-14.",
+      "access": "full text read (public)",
+      "retrieved_at": "2026-12-14"
+    },
+    {
+      "id": "s15",
+      "citation_number": 15,
+      "title": "Jänne et al. Final Analysis Results and Patient-Reported Outcomes From DESTINY-Lung02-A Dose-Blinded, Randomized, Phase 2 Study of Trastuzumab Deruxtecan in Patients With HER2-Mutant Metastatic NSCLC. J Thorac Oncol 2025;20:1814-1828. PMID 40749900",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40749900/",
+      "location": "Abstract only; corrigendum (PMID 41729148) has no abstract and was not read. Retrieved 2026-12-14.",
+      "access": "abstract only",
+      "retrieved_at": "2026-12-14"
+    },
+    {
+      "id": "s16",
+      "citation_number": 16,
+      "title": "Jänne et al. Trastuzumab Deruxtecan for ERBB2-Mutant Metastatic Non-Small Cell Lung Cancer With or Without Brain Metastases: A Secondary Analysis of Randomized Clinical Trials. JAMA Netw Open 2025;8:e2543107. PMID 41222935",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12612940/",
+      "location": "Open-access full text (PMC12612940), abstract and Results; post hoc pooled DESTINY-Lung01/02. Retrieved 2026-12-14.",
+      "access": "full text read (public)",
+      "retrieved_at": "2026-12-14"
+    },
+    {
+      "id": "s17",
+      "citation_number": 17,
+      "title": "Smit et al. Trastuzumab deruxtecan in patients with metastatic non-small-cell lung cancer (DESTINY-Lung01): primary results of the HER2-overexpressing cohorts from a single-arm, phase 2 trial. Lancet Oncol 2024;25:439-454. PMID 38547891",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38547891/",
+      "location": "Abstract only. Retrieved 2026-12-14.",
+      "access": "abstract only",
+      "retrieved_at": "2026-12-14"
+    },
+    {
+      "id": "s18",
+      "citation_number": 18,
+      "title": "Meric-Bernstam et al. Efficacy and Safety of Trastuzumab Deruxtecan in Patients With HER2-Expressing Solid Tumors: Primary Results From the DESTINY-PanTumor02 Phase II Trial. J Clin Oncol 2024;42:47-58. PMID 37870536; PMC10730032",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10730032/",
+      "location": "Full text: eligibility (NSCLC excluded), results. Retrieved 2026-12-14.",
+      "access": "full text read (public)",
+      "retrieved_at": "2026-12-14"
+    },
+    {
+      "id": "s19",
+      "citation_number": 19,
+      "title": "The ASCO Post. First-Line Trastuzumab Deruxtecan Prolongs PFS in HER2-Mutant NSCLC (reports DESTINY-Lung04, IASLC WCLC 2026 Abstract PL03.08), September 2026",
+      "url": "https://ascopost.com/articles/2026/09-september/first-line-trastuzumab-deruxtecan-prolongs-pfs-in-her2-mutant-nsclc/",
+      "location": "Secondary news report; Study Methods and Key Findings paragraphs. Primary congress abstract not retrieved. Retrieved 2026-12-14.",
+      "access": "secondary news report",
+      "retrieved_at": "2026-12-14"
+    },
+    {
+      "id": "s20",
+      "citation_number": 20,
+      "title": "Dana-Farber Cancer Institute news release. Phase 3 DESTINY-Lung04 Trial Shows First-Line Trastuzumab Deruxtecan Improves Progression-Free Survival in HER2-Mutant NSCLC, September 2026",
+      "url": "https://www.dana-farber.org/newsroom/news-releases/2026/phase-3-destiny-lung04-trial-shows-first-line-trastuzumab-deruxtecan-improves-progression-free-survival-in-her2-mutant-nsclc",
+      "location": "Institutional release; population and results paragraphs. Retrieved 2026-12-14.",
+      "access": "secondary news report",
+      "retrieved_at": "2026-12-14"
+    },
+    {
+      "id": "s21",
+      "citation_number": 21,
+      "title": "DESTINY-Lung04, NCT05048797, ClinicalTrials.gov (last update 21 Oct 2026)",
+      "url": "https://clinicaltrials.gov/study/NCT05048797",
+      "location": "Status, arms, primary outcome, eligibility. Current registry only. Retrieved 2026-12-14.",
+      "access": "full text read (public)",
+      "retrieved_at": "2026-12-14"
+    },
+    {
+      "id": "s22",
+      "citation_number": 22,
+      "title": "Heymach et al. Zongertinib in Previously Treated HER2-Mutant Non-Small-Cell Lung Cancer. N Engl J Med 2025;392:2321-2333. PMID 40293180",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40293180/",
+      "location": "Abstract only (Methods and Results). Retrieved 2026-12-14.",
+      "access": "abstract only",
+      "retrieved_at": "2026-12-14"
+    },
+    {
+      "id": "s23",
+      "citation_number": 23,
+      "title": "Heymach et al. First-Line Zongertinib in Advanced HER2-Mutant Non-Small-Cell Lung Cancer. N Engl J Med 2026;394:1675-1684. PMID 41985129",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41985129/",
+      "location": "Abstract only (Methods and Results). Retrieved 2026-12-14.",
+      "access": "abstract only",
+      "retrieved_at": "2026-12-14"
+    },
+    {
+      "id": "s24",
+      "citation_number": 24,
+      "title": "Le et al. Sevabertinib in Advanced HER2-Mutant Non-Small-Cell Lung Cancer. N Engl J Med 2025;393:1819-1832. PMID 41104928",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41104928/",
+      "location": "Abstract only (Methods and Results). Retrieved 2026-12-14.",
+      "access": "abstract only",
+      "retrieved_at": "2026-12-14"
+    },
+    {
+      "id": "s25",
+      "citation_number": 25,
+      "title": "Beamion LUNG-1, NCT04886804, ClinicalTrials.gov (last update 9 Dec 2026)",
+      "url": "https://clinicaltrials.gov/study/NCT04886804",
+      "location": "Status, cohorts, eligibility. Current registry only. Retrieved 2026-12-14.",
+      "access": "full text read (public)",
+      "retrieved_at": "2026-12-14"
+    },
+    {
+      "id": "s26",
+      "citation_number": 26,
+      "title": "SOHO-01, NCT05099172, ClinicalTrials.gov (last update 9 Dec 2026)",
+      "url": "https://clinicaltrials.gov/study/NCT05099172",
+      "location": "Status, groups, eligibility. Current registry only. Retrieved 2026-12-14.",
+      "access": "full text read (public)",
+      "retrieved_at": "2026-12-14"
+    },
+    {
+      "id": "s27",
+      "citation_number": 27,
+      "title": "Le et al. Poziotinib in Non-Small-Cell Lung Cancer Harboring HER2 Exon 20 Insertion Mutations After Prior Therapies: ZENITH20-2 Trial. J Clin Oncol 2022;40:710-718. PMID 34843401",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/34843401/",
+      "location": "Abstract. Retrieved 2026-12-14.",
+      "access": "abstract read",
+      "retrieved_at": "2026-12-14"
+    },
+    {
+      "id": "s28",
+      "citation_number": 28,
+      "title": "Cornelissen et al. Poziotinib in Treatment-Naive NSCLC Harboring HER2 Exon 20 Mutations: ZENITH20-4, A Multicenter, Multicohort, Open-Label, Phase 2 Trial (Cohort 4). J Thorac Oncol 2023;18:1031-1041. PMID 36958688",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/36958688/",
+      "location": "Abstract. Retrieved 2026-12-14.",
+      "access": "abstract read",
+      "retrieved_at": "2026-12-14"
+    },
+    {
+      "id": "s29",
+      "citation_number": 29,
+      "title": "Zhou et al. Pyrotinib in HER2-Mutant Advanced Lung Adenocarcinoma After Platinum-Based Chemotherapy: A Multicenter, Open-Label, Single-Arm, Phase II Study. J Clin Oncol 2020;38:2753-2761. PMID 32614698",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/32614698/",
+      "location": "Abstract only. Retrieved 2026-12-14.",
+      "access": "abstract only",
+      "retrieved_at": "2026-12-14"
+    },
+    {
+      "id": "s30",
+      "citation_number": 30,
+      "title": "Li et al. Ado-Trastuzumab Emtansine for Patients With HER2-Mutant Lung Cancers: Results From a Phase II Basket Trial. J Clin Oncol 2018;36:2532-2537. PMID 29989854",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/29989854/",
+      "location": "Abstract only. Retrieved 2026-12-14.",
+      "access": "abstract only",
+      "retrieved_at": "2026-12-14"
+    },
+    {
+      "id": "s31",
+      "citation_number": 31,
+      "title": "Dziadziuszko et al. Afatinib in NSCLC With HER2 Mutations: Results of the Prospective, Open-Label Phase II NICHE Trial of European Thoracic Oncology Platform (ETOP). J Thorac Oncol 2019;14:1086-1094. PMID 30825613",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/30825613/",
+      "location": "Abstract only. Retrieved 2026-12-14.",
+      "access": "abstract only",
+      "retrieved_at": "2026-12-14"
+    },
+    {
+      "id": "s32",
+      "citation_number": 32,
+      "title": "KADCYLA (ado-trastuzumab emtansine) US prescribing information, DailyMed setid 23f3c1f4-0fc8-4804-a9e3-04cf25dd302e, SPL version 36 published 7 Dec 2026",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=23f3c1f4-0fc8-4804-a9e3-04cf25dd302e",
+      "location": "Section 1 only. Retrieved 2026-12-14.",
+      "access": "full text read (public)",
+      "retrieved_at": "2026-12-14",
+      "label_published_date": "2026-12-07"
+    },
+    {
+      "id": "s33",
+      "citation_number": 33,
+      "title": "Mazieres et al. Immune checkpoint inhibitors for patients with advanced lung cancer and oncogenic driver alterations: results from the IMMUNOTARGET registry. Ann Oncol 2019;30:1321-1328. PMID 31125062",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/31125062/",
+      "location": "Abstract. Retrieved 2026-12-14.",
+      "access": "abstract read",
+      "retrieved_at": "2026-12-14"
+    },
+    {
+      "id": "s34",
+      "citation_number": 34,
+      "title": "Saalfeld et al. Efficacy of Immune Checkpoint Inhibitors Alone or in Combination With Chemotherapy in NSCLC Harboring ERBB2 Mutations. J Thorac Oncol 2021;16:1952-1958. PMID 34245914",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/34245914/",
+      "location": "Abstract only. Retrieved 2026-12-14.",
+      "access": "abstract only",
+      "retrieved_at": "2026-12-14"
+    },
+    {
+      "id": "s35",
+      "citation_number": 35,
+      "title": "Stockhammer et al. ERBB2-Activating Mutations and Co-Occurring Genomic Alterations Contribute to Disease Heterogeneity in Patients With ERBB2-Mutant Lung Cancer. J Thorac Oncol 2026;21:103708. PMID 41932614",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41932614/",
+      "location": "Abstract only. Retrieved 2026-12-14.",
+      "access": "abstract only",
+      "retrieved_at": "2026-12-14"
+    },
+    {
+      "id": "s36",
+      "citation_number": 36,
+      "title": "Yoshimura et al. Association of TP53 Truncating Mutations with Time to Treatment Failure after First-Line Chemoimmunotherapy in HER2-Mutant Non-Small Cell Lung Cancer. Target Oncol 2026;21:1023-1032. PMID 42891904",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42891904/",
+      "location": "Abstract only. Retrieved 2026-12-14.",
+      "access": "abstract only",
+      "retrieved_at": "2026-12-14"
+    },
+    {
+      "id": "s37",
+      "citation_number": 37,
+      "title": "Li et al. HER2 Amplification and HER2 Mutation Are Distinct Molecular Targets in Lung Cancers. J Thorac Oncol 2016;11:414-9. PMID 26723242",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/26723242/",
+      "location": "Abstract. Retrieved 2026-12-14.",
+      "access": "abstract read",
+      "retrieved_at": "2026-12-14"
+    },
+    {
+      "id": "s38",
+      "citation_number": 38,
+      "title": "Arcila et al. Prevalence, clinicopathologic associations, and molecular spectrum of ERBB2 (HER2) tyrosine kinase mutations in lung adenocarcinomas. Clin Cancer Res 2012;18:4910-8. PMID 22761469",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/22761469/",
+      "location": "Abstract. Retrieved 2026-12-14.",
+      "access": "abstract read",
+      "retrieved_at": "2026-12-14"
+    },
+    {
+      "id": "s39",
+      "citation_number": 39,
+      "title": "Offin et al. Frequency and outcomes of brain metastases in patients with HER2-mutant lung cancers. Cancer 2019;125:4380-4387. PMID 31469421",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/31469421/",
+      "location": "Abstract. Retrieved 2026-12-14.",
+      "access": "abstract read",
+      "retrieved_at": "2026-12-14"
+    },
+    {
+      "id": "s40",
+      "citation_number": 40,
+      "title": "Lindeman et al. Updated Molecular Testing Guideline for the Selection of Lung Cancer Patients for Treatment With Targeted Tyrosine Kinase Inhibitors: Guideline From the College of American Pathologists, the International Association for the Study of Lung Cancer, and the Association for Molecular Pathology. Arch Pathol Lab Med 2018;142:321-346. PMID 29355391",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/29355391/",
+      "location": "Abstract only. Retrieved 2026-12-14.",
+      "access": "abstract only",
+      "retrieved_at": "2026-12-14"
+    },
+    {
+      "id": "s41",
+      "citation_number": 41,
+      "title": "Qi et al. Analytical and Clinical Validation of the Plasma-Based Guardant360 CDx Test for Assessing HER2 (ERBB2) Mutation Status in Patients with Non-Small-Cell Lung Cancer for Treatment with Trastuzumab Deruxtecan in DESTINY-Lung01/02. J Mol Diagn 2025;27:119-129. PMID 39880580",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/39880580/",
+      "location": "Abstract only. Retrieved 2026-12-14.",
+      "access": "abstract only",
+      "retrieved_at": "2026-12-14"
+    },
+    {
+      "id": "s42",
+      "citation_number": 42,
+      "title": "Qi et al. Analytical and Clinical Validation of the Oncomine Dx Target Test to Assess HER2 Mutation Status in Tumor Tissue Samples From Patients With Non-Small Cell Lung Cancer Treated With Trastuzumab Deruxtecan in the DESTINY-Lung01 and DESTINY-Lung02 Studies. Arch Pathol Lab Med 2025;149:542-549. PMID 39299708",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/39299708/",
+      "location": "Abstract only. Retrieved 2026-12-14.",
+      "access": "abstract only",
+      "retrieved_at": "2026-12-14"
+    },
+    {
+      "id": "s43",
+      "citation_number": 43,
+      "title": "Nilsson et al. Loss of Payload Sensitivity and Other Mechanisms of Resistance to T-DXd in HER2-Mutant NSCLC: Implications for Subsequent Responsiveness to HER2 TKIs. J Thorac Oncol 2026;21:103555. PMID 41548807",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41548807/",
+      "location": "Abstract. Retrieved 2026-12-14.",
+      "access": "abstract read",
+      "retrieved_at": "2026-12-14"
+    },
+    {
+      "id": "s44",
+      "citation_number": 44,
+      "title": "Liu et al. Trastuzumab Deruxtecan in Patients From China With Pretreated HER2-Mutant Non-Small Cell Lung Cancer: Final Analysis of the Phase 2, Single-Arm DESTINY-Lung05 Trial. Clin Lung Cancer 2026;27:24-32. PMID 42480250",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42480250/",
+      "location": "Abstract only. Retrieved 2026-12-14.",
+      "access": "abstract only",
+      "retrieved_at": "2026-12-14"
+    },
+    {
+      "id": "s45",
+      "citation_number": 45,
+      "title": "Park et al. Characterization of the safety profile of trastuzumab deruxtecan by dose: a pooled analysis across DESTINY studies. Oncologist 2025;31. PMID 41330717",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41330717/",
+      "location": "Abstract. Retrieved 2026-12-14.",
+      "access": "abstract read",
+      "retrieved_at": "2026-12-14"
+    },
+    {
+      "id": "s46",
+      "citation_number": 46,
+      "title": "Beamion LUNG-2, NCT06151574, ClinicalTrials.gov (last update 1 Oct 2026)",
+      "url": "https://clinicaltrials.gov/study/NCT06151574",
+      "location": "Status, arms, primary outcome, eligibility. Retrieved 2026-12-14.",
+      "access": "full text read (public)",
+      "retrieved_at": "2026-12-14"
+    },
+    {
+      "id": "s47",
+      "citation_number": 47,
+      "title": "SOHO-02, NCT06452277, ClinicalTrials.gov (last update 30 Nov 2026)",
+      "url": "https://clinicaltrials.gov/study/NCT06452277",
+      "location": "Status, arms, primary outcome, eligibility. Retrieved 2026-12-14.",
+      "access": "full text read (public)",
+      "retrieved_at": "2026-12-14"
+    },
+    {
+      "id": "s48",
+      "citation_number": 48,
+      "title": "Jänne et al. DESTINY-Lung06: trastuzumab deruxtecan and pembrolizumab as first-line treatment for HER2-overexpressing, PD-L1 TPS <50% NSCLC. Future Oncol 2026;22:2559-2567. PMID 42682104; NCT06899126",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13750221/",
+      "location": "Trial-in-progress article, open-access full text (PMC13750221): Study design and Key eligibility criteria paragraphs. Retrieved 2026-12-14.",
+      "access": "trial-in-progress article, full text read",
+      "retrieved_at": "2026-12-14"
+    },
+    {
+      "id": "s49",
+      "citation_number": 49,
+      "title": "Eng et al. Outcomes of chemotherapies and HER2 directed therapies in advanced HER2-mutant lung cancers. Lung Cancer 2016;99:53-6. PMID 27565914",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/27565914/",
+      "location": "Abstract. Retrieved 2026-12-14.",
+      "access": "abstract read",
+      "retrieved_at": "2026-12-14"
+    },
+    {
+      "id": "s50",
+      "citation_number": 50,
+      "title": "OncLive. DESTINY-Lung04 Showcases PFS Benefit With First-Line T-DXd in HER2-Mutant NSCLC, 13 Sep 2026",
+      "url": "https://www.onclive.com/view/destiny-lung04-showcases-pfs-benefit-with-first-line-t-dxd-in-her2-mutant-nsclc",
+      "location": "Secondary news report of IASLC WCLC 2026; dose, cutoff and follow-up paragraphs and OS section (first interim analysis, 46.9% maturity, no formal hypothesis testing; subsequent HER2-directed therapy 48.0% vs 22.9%). Retrieved 2026-12-14.",
+      "access": "secondary news report",
+      "retrieved_at": "2026-12-14"
+    },
+    {
+      "id": "s51",
+      "citation_number": 51,
+      "title": "The ASCO Post. First-Line T-DXd: A Change of DESTINY for HER2-Mutant NSCLC?, 10 Nov 2026",
+      "url": "https://www.ascopost.com/articles/2026/11-november/first-line-t-dxd-a-change-of-destiny-for-her2-mutant-nsclc/",
+      "location": "Secondary news report; dose, follow-up, overall survival (administrative analysis, no formal hypothesis testing) and Subsequent Therapy paragraphs (HER2-directed 48.0% vs 23.3%). Retrieved 2026-12-14.",
+      "access": "secondary news report",
+      "retrieved_at": "2026-12-14"
+    },
+    {
+      "id": "s52",
+      "citation_number": 52,
+      "title": "DESTINY-Lung02, NCT04644237, ClinicalTrials.gov (last update 21 Nov 2025)",
+      "url": "https://clinicaltrials.gov/study/NCT04644237",
+      "location": "Eligibility: exclusion of prior treatment with any agent, including an ADC, containing a topoisomerase I-targeting chemotherapeutic. Current registry version. Retrieved 2026-12-14.",
+      "access": "full text read (public)",
+      "retrieved_at": "2026-12-14"
+    }
+  ],
+  "claims": [
+    {
+      "id": "evidence-line-12",
+      "file": "evidence.md",
+      "section": "Disease-state definition",
+      "source_line": 12,
+      "text": "- Scope: unresectable, locally advanced or metastatic NSCLC with an activating HER2 (ERBB2) mutation, from first systemic therapy through resistance. HER2 IHC 3+ overexpression without a mutation is covered only where a label or trial addresses it; it is a different target. [^1][^37]",
+      "source_ids": [
+        "s1",
+        "s37"
+      ],
+      "location": "[1] Boxed warning; sections 1.4, 1.6, 2.1 to 2.4 (Tables 1 to 3), 5.1 to 5.4, 6.1 (DESTINY-Lung02 Tables 20 and 21; IHC 3+ safety), 8.2, 8.3, 8.6, 8.7, 14.4 (Table 34), 14.6 (Tables 36 and 37). Retrieved 2026-12-14. | [37] Abstract. Retrieved 2026-12-14.",
+      "verification": "author-source-checked-review-pending"
+    },
+    {
+      "id": "evidence-line-13",
+      "file": "evidence.md",
+      "section": "Disease-state definition",
+      "source_line": 13,
+      "text": "- HER2 mutation, amplification and IHC overexpression are distinct: in 175 lung adenocarcinomas none of the 4 HER2-mutant tumors was amplified, and in DESTINY-Lung01 9 of 53 HER2-mutant tumors had IHC 0 and 2 of 45 were amplified. [^13][^37]",
+      "source_ids": [
+        "s13",
+        "s37"
+      ],
+      "location": "[13] Author manuscript full text: Methods, Results, Table 1, Discussion. Supplement not retrieved. Retrieved 2026-12-14. | [37] Abstract. Retrieved 2026-12-14.",
+      "verification": "author-source-checked-review-pending"
+    },
+    {
+      "id": "evidence-line-14",
+      "file": "evidence.md",
+      "section": "Disease-state definition",
+      "source_line": 14,
+      "text": "- Labels define three populations that must not be blurred. Zongertinib and sevabertinib: nonsquamous NSCLC with a HER2 tyrosine kinase domain (TKD) activating mutation. Trastuzumab deruxtecan (T-DXd): NSCLC with an activating HER2 mutation after a prior systemic therapy. T-DXd tumor-agnostic: HER2 IHC 3+ solid tumors after prior systemic treatment with no satisfactory alternative. [^1][^2][^3]",
+      "source_ids": [
+        "s1",
+        "s2",
+        "s3"
+      ],
+      "location": "[1] Boxed warning; sections 1.4, 1.6, 2.1 to 2.4 (Tables 1 to 3), 5.1 to 5.4, 6.1 (DESTINY-Lung02 Tables 20 and 21; IHC 3+ safety), 8.2, 8.3, 8.6, 8.7, 14.4 (Table 34), 14.6 (Tables 36 and 37). Retrieved 2026-12-14. | [2] Sections 1, 2.1 to 2.4, 5.1 to 5.4, 6.1 (Tables 3 and 4), 7, 8, 12.3, 14 (Tables 5 and 6). Retrieved 2026-12-14. | [3] Sections 1, 2.1 to 2.4, 5.1 to 5.7, 6.1 (Tables 4 and 5), 7, 8, 12.3, 14.1 (Tables 8 and 9). Retrieved 2026-12-14.",
+      "verification": "author-source-checked-review-pending"
+    },
+    {
+      "id": "evidence-line-15",
+      "file": "evidence.md",
+      "section": "Disease-state definition",
+      "source_line": 15,
+      "text": "- Record separately: histology (squamous excluded from both TKI labels), mutation and domain (TKD, which the TKI companion diagnostics define as SNVs in exons 18 to 21 and exon 20 insertions, versus extracellular or transmembrane), CNS status, and each prior chemotherapy, immunotherapy, HER2 TKI and HER2 ADC with dates and whether it stopped for progression or intolerance. Trial cohorts were defined by prior therapy class, not line number. [^2][^3][^12][^22][^24]",
+      "source_ids": [
+        "s2",
+        "s3",
+        "s12",
+        "s22",
+        "s24"
+      ],
+      "location": "[2] Sections 1, 2.1 to 2.4, 5.1 to 5.4, 6.1 (Tables 3 and 4), 7, 8, 12.3, 14 (Tables 5 and 6). Retrieved 2026-12-14. | [3] Sections 1, 2.1 to 2.4, 5.1 to 5.7, 6.1 (Tables 4 and 5), 7, 8, 12.3, 14.1 (Tables 8 and 9). Retrieved 2026-12-14. | [12] ERBB2 NSCLC rows for Enhertu, Hernexeos and Hyrnuo. Retrieved 2026-12-14. | [22] Abstract only (Methods and Results). Retrieved 2026-12-14. | [24] Abstract only (Methods and Results). Retrieved 2026-12-14.",
+      "verification": "author-source-checked-review-pending"
+    },
+    {
+      "id": "evidence-line-19",
+      "file": "evidence.md",
+      "section": "Diagnosis",
+      "source_line": 19,
+      "text": "- HER2 mutations occur in about 2% to 4% of NSCLC. In a US series that screened 1,478 lung adenocarcinomas (assay covered HER2 exons 19 to 20 only), HER2 mutations were 6% of EGFR/KRAS/ALK-negative tumors, 96% (24/25) were exon 20 insertions (83% of these YVMA), and they were more frequent in never-smokers. [^24][^38]",
+      "source_ids": [
+        "s24",
+        "s38"
+      ],
+      "location": "[24] Abstract only (Methods and Results). Retrieved 2026-12-14. | [38] Abstract. Retrieved 2026-12-14.",
+      "verification": "author-source-checked-review-pending"
+    },
+    {
+      "id": "evidence-line-20",
+      "file": "evidence.md",
+      "section": "Diagnosis",
+      "source_line": 20,
+      "text": "- TKD mutations made up 75% and 71% of HER2-mutant NSCLC in two US genomic cohorts (GENIE n=483, Flatiron-FMI n=286); extracellular-domain (ECD) mutations were 18% and 24% and were more frequent in men, smokers and squamous tumors, with more EGFR, KRAS, STK11 and KEAP1 co-mutations. [^35]",
+      "source_ids": [
+        "s35"
+      ],
+      "location": "[35] Abstract only. Retrieved 2026-12-14.",
+      "verification": "author-source-checked-review-pending"
+    },
+    {
+      "id": "evidence-line-21",
+      "file": "evidence.md",
+      "section": "Diagnosis",
+      "source_line": 21,
+      "text": "- An ECD or transmembrane mutation is outside the zongertinib and sevabertinib labels (TKD only). The T-DXd mutation label is not restricted to TKD; 3% of DESTINY-Lung02 and 7% of DESTINY-Lung01 patients had ECD mutations. [^1][^2][^3][^13]",
+      "source_ids": [
+        "s1",
+        "s2",
+        "s3",
+        "s13"
+      ],
+      "location": "[1] Boxed warning; sections 1.4, 1.6, 2.1 to 2.4 (Tables 1 to 3), 5.1 to 5.4, 6.1 (DESTINY-Lung02 Tables 20 and 21; IHC 3+ safety), 8.2, 8.3, 8.6, 8.7, 14.4 (Table 34), 14.6 (Tables 36 and 37). Retrieved 2026-12-14. | [2] Sections 1, 2.1 to 2.4, 5.1 to 5.4, 6.1 (Tables 3 and 4), 7, 8, 12.3, 14 (Tables 5 and 6). Retrieved 2026-12-14. | [3] Sections 1, 2.1 to 2.4, 5.1 to 5.7, 6.1 (Tables 4 and 5), 7, 8, 12.3, 14.1 (Tables 8 and 9). Retrieved 2026-12-14. | [13] Author manuscript full text: Methods, Results, Table 1, Discussion. Supplement not retrieved. Retrieved 2026-12-14.",
+      "verification": "author-source-checked-review-pending"
+    },
+    {
+      "id": "evidence-line-22",
+      "file": "evidence.md",
+      "section": "Diagnosis",
+      "source_line": 22,
+      "text": "- HER2 IHC does not identify mutation-positive patients: in DESTINY-Lung01, responses were observed in most of the 9 HER2-mutant tumors with IHC 0 (of 53 tested), and in the T-DM1 basket trial IHC (0 to 2+) did not predict response. [^13][^30]",
+      "source_ids": [
+        "s13",
+        "s30"
+      ],
+      "location": "[13] Author manuscript full text: Methods, Results, Table 1, Discussion. Supplement not retrieved. Retrieved 2026-12-14. | [30] Abstract only. Retrieved 2026-12-14.",
+      "verification": "author-source-checked-review-pending"
+    },
+    {
+      "id": "evidence-line-27",
+      "file": "evidence.md",
+      "section": "Staging and risk classification",
+      "source_line": 27,
+      "text": "- Brain metastases: 19% at metastatic diagnosis and 47% over the disease course in a consecutive series of 98 HER2-mutant patients; patients developed more brain metastases on treatment than KRAS-mutant patients (28% vs 8%; HR 5.2). Baseline CNS metastases were present in 36% of DESTINY-Lung01, 34% of the DESTINY-Lung02 5.4 mg/kg arm, 31% and 37% of the Beamion LUNG-1 untreated and pretreated label sets, and 12% to 29% of SOHO-01 label groups. [^1][^2][^3][^13][^39]",
+      "source_ids": [
+        "s1",
+        "s2",
+        "s3",
+        "s13",
+        "s39"
+      ],
+      "location": "[1] Boxed warning; sections 1.4, 1.6, 2.1 to 2.4 (Tables 1 to 3), 5.1 to 5.4, 6.1 (DESTINY-Lung02 Tables 20 and 21; IHC 3+ safety), 8.2, 8.3, 8.6, 8.7, 14.4 (Table 34), 14.6 (Tables 36 and 37). Retrieved 2026-12-14. | [2] Sections 1, 2.1 to 2.4, 5.1 to 5.4, 6.1 (Tables 3 and 4), 7, 8, 12.3, 14 (Tables 5 and 6). Retrieved 2026-12-14. | [3] Sections 1, 2.1 to 2.4, 5.1 to 5.7, 6.1 (Tables 4 and 5), 7, 8, 12.3, 14.1 (Tables 8 and 9). Retrieved 2026-12-14. | [13] Author manuscript full text: Methods, Results, Table 1, Discussion. Supplement not retrieved. Retrieved 2026-12-14. | [39] Abstract. Retrieved 2026-12-14.",
+      "verification": "author-source-checked-review-pending"
+    },
+    {
+      "id": "evidence-line-28",
+      "file": "evidence.md",
+      "section": "Staging and risk classification",
+      "source_line": 28,
+      "text": "- Prognosis: median OS was 1.6 years for HER2-mutant versus 3.0 years for EGFR-mutant disease in the same retrospective series, and brain metastases were associated with shorter OS (HR 2.7). [^39]",
+      "source_ids": [
+        "s39"
+      ],
+      "location": "[39] Abstract. Retrieved 2026-12-14.",
+      "verification": "author-source-checked-review-pending"
+    },
+    {
+      "id": "evidence-line-29",
+      "file": "evidence.md",
+      "section": "Staging and risk classification",
+      "source_line": 29,
+      "text": "- Performance status: pivotal HER2 trials enrolled ECOG 0 to 1. SOHO-01 Group F reported 1.4% ECOG 2 despite the ECOG 0 to 1 entry criterion. Use in ECOG 2 is outside the trial evidence. [^1][^3][^13][^26]",
+      "source_ids": [
+        "s1",
+        "s3",
+        "s13",
+        "s26"
+      ],
+      "location": "[1] Boxed warning; sections 1.4, 1.6, 2.1 to 2.4 (Tables 1 to 3), 5.1 to 5.4, 6.1 (DESTINY-Lung02 Tables 20 and 21; IHC 3+ safety), 8.2, 8.3, 8.6, 8.7, 14.4 (Table 34), 14.6 (Tables 36 and 37). Retrieved 2026-12-14. | [3] Sections 1, 2.1 to 2.4, 5.1 to 5.7, 6.1 (Tables 4 and 5), 7, 8, 12.3, 14.1 (Tables 8 and 9). Retrieved 2026-12-14. | [13] Author manuscript full text: Methods, Results, Table 1, Discussion. Supplement not retrieved. Retrieved 2026-12-14. | [26] Status, groups, eligibility. Current registry only. Retrieved 2026-12-14.",
+      "verification": "author-source-checked-review-pending"
+    },
+    {
+      "id": "evidence-line-33",
+      "file": "evidence.md",
+      "section": "Workup",
+      "source_line": 33,
+      "text": "- Broad NGS on tissue at diagnosis of advanced nonsquamous NSCLC, including ERBB2; CAP/IASLC/AMP recommends ERBB2 in NGS panels and cfDNA to rule in targetable mutations when tissue is limited. [^38][^40]",
+      "source_ids": [
+        "s38",
+        "s40"
+      ],
+      "location": "[38] Abstract. Retrieved 2026-12-14. | [40] Abstract only. Retrieved 2026-12-14.",
+      "verification": "author-source-checked-review-pending"
+    },
+    {
+      "id": "evidence-line-34",
+      "file": "evidence.md",
+      "section": "Workup",
+      "source_line": 34,
+      "text": "- Baseline brain MRI. Trials required brain imaging in patients with stable brain metastases (DESTINY-Lung02) and excluded untreated brain metastases (DESTINY-Lung04). [^1][^21]",
+      "source_ids": [
+        "s1",
+        "s21"
+      ],
+      "location": "[1] Boxed warning; sections 1.4, 1.6, 2.1 to 2.4 (Tables 1 to 3), 5.1 to 5.4, 6.1 (DESTINY-Lung02 Tables 20 and 21; IHC 3+ safety), 8.2, 8.3, 8.6, 8.7, 14.4 (Table 34), 14.6 (Tables 36 and 37). Retrieved 2026-12-14. | [21] Status, arms, primary outcome, eligibility. Current registry only. Retrieved 2026-12-14.",
+      "verification": "author-source-checked-review-pending"
+    },
+    {
+      "id": "evidence-line-35",
+      "file": "evidence.md",
+      "section": "Workup",
+      "source_line": 35,
+      "text": "- Baseline LVEF for all three HER2 agents; none was studied with LVEF below 50%. [^1][^2][^3]",
+      "source_ids": [
+        "s1",
+        "s2",
+        "s3"
+      ],
+      "location": "[1] Boxed warning; sections 1.4, 1.6, 2.1 to 2.4 (Tables 1 to 3), 5.1 to 5.4, 6.1 (DESTINY-Lung02 Tables 20 and 21; IHC 3+ safety), 8.2, 8.3, 8.6, 8.7, 14.4 (Table 34), 14.6 (Tables 36 and 37). Retrieved 2026-12-14. | [2] Sections 1, 2.1 to 2.4, 5.1 to 5.4, 6.1 (Tables 3 and 4), 7, 8, 12.3, 14 (Tables 5 and 6). Retrieved 2026-12-14. | [3] Sections 1, 2.1 to 2.4, 5.1 to 5.7, 6.1 (Tables 4 and 5), 7, 8, 12.3, 14.1 (Tables 8 and 9). Retrieved 2026-12-14.",
+      "verification": "author-source-checked-review-pending"
+    },
+    {
+      "id": "evidence-line-36",
+      "file": "evidence.md",
+      "section": "Workup",
+      "source_line": 36,
+      "text": "- Chest CT review for preexisting ILD: every pivotal trial excluded steroid-requiring ILD history (DESTINY-Lung01/02, SOHO-01) or any noninfectious ILD history (Beamion LUNG-1, DESTINY-Lung04). [^2][^3][^13][^14][^21]",
+      "source_ids": [
+        "s2",
+        "s3",
+        "s13",
+        "s14",
+        "s21"
+      ],
+      "location": "[2] Sections 1, 2.1 to 2.4, 5.1 to 5.4, 6.1 (Tables 3 and 4), 7, 8, 12.3, 14 (Tables 5 and 6). Retrieved 2026-12-14. | [3] Sections 1, 2.1 to 2.4, 5.1 to 5.7, 6.1 (Tables 4 and 5), 7, 8, 12.3, 14.1 (Tables 8 and 9). Retrieved 2026-12-14. | [13] Author manuscript full text: Methods, Results, Table 1, Discussion. Supplement not retrieved. Retrieved 2026-12-14. | [14] Open-access full text: Methods, Results, Safety, Discussion; Figure 1 (prior HER2 TKI row) and Table 1. Supplement and protocol not retrieved. Retrieved 2026-12-14. | [21] Status, arms, primary outcome, eligibility. Current registry only. Retrieved 2026-12-14.",
+      "verification": "author-source-checked-review-pending"
+    },
+    {
+      "id": "evidence-line-37",
+      "file": "evidence.md",
+      "section": "Workup",
+      "source_line": 37,
+      "text": "- Baseline labs: CBC (T-DXd before each dose); liver tests with bilirubin (zongertinib, sevabertinib); amylase and lipase (sevabertinib); renal function (T-DXd moderate renal impairment raises grade 1 to 2 ILD). [^1][^2][^3]",
+      "source_ids": [
+        "s1",
+        "s2",
+        "s3"
+      ],
+      "location": "[1] Boxed warning; sections 1.4, 1.6, 2.1 to 2.4 (Tables 1 to 3), 5.1 to 5.4, 6.1 (DESTINY-Lung02 Tables 20 and 21; IHC 3+ safety), 8.2, 8.3, 8.6, 8.7, 14.4 (Table 34), 14.6 (Tables 36 and 37). Retrieved 2026-12-14. | [2] Sections 1, 2.1 to 2.4, 5.1 to 5.4, 6.1 (Tables 3 and 4), 7, 8, 12.3, 14 (Tables 5 and 6). Retrieved 2026-12-14. | [3] Sections 1, 2.1 to 2.4, 5.1 to 5.7, 6.1 (Tables 4 and 5), 7, 8, 12.3, 14.1 (Tables 8 and 9). Retrieved 2026-12-14.",
+      "verification": "author-source-checked-review-pending"
+    },
+    {
+      "id": "evidence-line-38",
+      "file": "evidence.md",
+      "section": "Workup",
+      "source_line": 38,
+      "text": "- Pregnancy test where applicable; reconcile CYP3A interactions (zongertinib: strong inducers; sevabertinib: strong or moderate inhibitors and inducers) and BCRP or P-gp substrates. [^2][^3]",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "location": "[2] Sections 1, 2.1 to 2.4, 5.1 to 5.4, 6.1 (Tables 3 and 4), 7, 8, 12.3, 14 (Tables 5 and 6). Retrieved 2026-12-14. | [3] Sections 1, 2.1 to 2.4, 5.1 to 5.7, 6.1 (Tables 4 and 5), 7, 8, 12.3, 14.1 (Tables 8 and 9). Retrieved 2026-12-14.",
+      "verification": "author-source-checked-review-pending"
+    },
+    {
+      "id": "evidence-line-44",
+      "file": "evidence.md",
+      "section": "Commercial tests",
+      "source_line": 44,
+      "text": "| Tissue NGS panel with ERBB2 at diagnosis | Is there an activating HER2 mutation, and in which domain? | CAP/IASLC/AMP includes ERBB2 for labs running NGS panels [^40] | Directs first-line HER2 TKI selection (TKD only) or later T-DXd. Report the exact variant and domain [^1][^2][^3] |",
+      "source_ids": [
+        "s1",
+        "s2",
+        "s3",
+        "s40"
+      ],
+      "location": "[1] Boxed warning; sections 1.4, 1.6, 2.1 to 2.4 (Tables 1 to 3), 5.1 to 5.4, 6.1 (DESTINY-Lung02 Tables 20 and 21; IHC 3+ safety), 8.2, 8.3, 8.6, 8.7, 14.4 (Table 34), 14.6 (Tables 36 and 37). Retrieved 2026-12-14. | [2] Sections 1, 2.1 to 2.4, 5.1 to 5.4, 6.1 (Tables 3 and 4), 7, 8, 12.3, 14 (Tables 5 and 6). Retrieved 2026-12-14. | [3] Sections 1, 2.1 to 2.4, 5.1 to 5.7, 6.1 (Tables 4 and 5), 7, 8, 12.3, 14.1 (Tables 8 and 9). Retrieved 2026-12-14. | [40] Abstract only. Retrieved 2026-12-14.",
+      "verification": "author-source-checked-review-pending"
+    },
+    {
+      "id": "evidence-line-45",
+      "file": "evidence.md",
+      "section": "Commercial tests",
+      "source_line": 45,
+      "text": "| Oncomine Dx Target Test (tissue) | FDA companion diagnostic | CDx for T-DXd (SNVs and exon 20 insertions), zongertinib and sevabertinib (TKD: SNVs in exons 18 to 21 and exon 20 insertions). In DESTINY-Lung01/02 it agreed with trial assays (PPA 98.0% and 96.7%, NPA 100%) [^12][^42] | Retrospective label testing was incomplete: in Beamion LUNG-1 untreated set 43/72 tested, 14% of tested unevaluable; in SOHO-01 Group F 58/69 tested, 12.1% unevaluable [^2][^3] |",
+      "source_ids": [
+        "s2",
+        "s3",
+        "s12",
+        "s42"
+      ],
+      "location": "[2] Sections 1, 2.1 to 2.4, 5.1 to 5.4, 6.1 (Tables 3 and 4), 7, 8, 12.3, 14 (Tables 5 and 6). Retrieved 2026-12-14. | [3] Sections 1, 2.1 to 2.4, 5.1 to 5.7, 6.1 (Tables 4 and 5), 7, 8, 12.3, 14.1 (Tables 8 and 9). Retrieved 2026-12-14. | [12] ERBB2 NSCLC rows for Enhertu, Hernexeos and Hyrnuo. Retrieved 2026-12-14. | [42] Abstract only. Retrieved 2026-12-14.",
+      "verification": "author-source-checked-review-pending"
+    },
+    {
+      "id": "evidence-line-46",
+      "file": "evidence.md",
+      "section": "Commercial tests",
+      "source_line": 46,
+      "text": "| Oncomine Dx Express Test (tissue) | FDA companion diagnostic | CDx for sevabertinib only [^12] | Tissue-only; sevabertinib label selects on tumor specimens [^3] |",
+      "source_ids": [
+        "s3",
+        "s12"
+      ],
+      "location": "[3] Sections 1, 2.1 to 2.4, 5.1 to 5.7, 6.1 (Tables 4 and 5), 7, 8, 12.3, 14.1 (Tables 8 and 9). Retrieved 2026-12-14. | [12] ERBB2 NSCLC rows for Enhertu, Hernexeos and Hyrnuo. Retrieved 2026-12-14.",
+      "verification": "author-source-checked-review-pending"
+    },
+    {
+      "id": "evidence-line-47",
+      "file": "evidence.md",
+      "section": "Commercial tests",
+      "source_line": 47,
+      "text": "| Guardant360 CDx and Guardant360 Liquid CDx (plasma) | Mutation detection when tissue is limited | Guardant360 CDx is a plasma CDx for T-DXd and zongertinib; Guardant360 Liquid CDx for T-DXd. Versus DESTINY-Lung02 trial tissue assays PPA 86.0%, NPA 100% [^12][^41] | Plasma rules in. T-DXd and zongertinib labels: if plasma is negative, test tissue. No plasma CDx is listed for sevabertinib [^1][^2][^3][^12] |",
+      "source_ids": [
+        "s1",
+        "s2",
+        "s3",
+        "s12",
+        "s41"
+      ],
+      "location": "[1] Boxed warning; sections 1.4, 1.6, 2.1 to 2.4 (Tables 1 to 3), 5.1 to 5.4, 6.1 (DESTINY-Lung02 Tables 20 and 21; IHC 3+ safety), 8.2, 8.3, 8.6, 8.7, 14.4 (Table 34), 14.6 (Tables 36 and 37). Retrieved 2026-12-14. | [2] Sections 1, 2.1 to 2.4, 5.1 to 5.4, 6.1 (Tables 3 and 4), 7, 8, 12.3, 14 (Tables 5 and 6). Retrieved 2026-12-14. | [3] Sections 1, 2.1 to 2.4, 5.1 to 5.7, 6.1 (Tables 4 and 5), 7, 8, 12.3, 14.1 (Tables 8 and 9). Retrieved 2026-12-14. | [12] ERBB2 NSCLC rows for Enhertu, Hernexeos and Hyrnuo. Retrieved 2026-12-14. | [41] Abstract only. Retrieved 2026-12-14.",
+      "verification": "author-source-checked-review-pending"
+    },
+    {
+      "id": "evidence-line-48",
+      "file": "evidence.md",
+      "section": "Commercial tests",
+      "source_line": 48,
+      "text": "| HER2 IHC | Overexpression (separate target) | No FDA-authorized test exists for the T-DXd IHC 3+ tumor-agnostic indication [^1] | IHC 3+ supports the tumor-agnostic T-DXd label after prior therapy. IHC is not a surrogate for mutation status [^1][^13][^37] |",
+      "source_ids": [
+        "s1",
+        "s13",
+        "s37"
+      ],
+      "location": "[1] Boxed warning; sections 1.4, 1.6, 2.1 to 2.4 (Tables 1 to 3), 5.1 to 5.4, 6.1 (DESTINY-Lung02 Tables 20 and 21; IHC 3+ safety), 8.2, 8.3, 8.6, 8.7, 14.4 (Table 34), 14.6 (Tables 36 and 37). Retrieved 2026-12-14. | [13] Author manuscript full text: Methods, Results, Table 1, Discussion. Supplement not retrieved. Retrieved 2026-12-14. | [37] Abstract. Retrieved 2026-12-14.",
+      "verification": "author-source-checked-review-pending"
+    },
+    {
+      "id": "evidence-line-49",
+      "file": "evidence.md",
+      "section": "Commercial tests",
+      "source_line": 49,
+      "text": "| HER2 FISH or NGS copy number | Amplification | Amplification and mutation rarely co-occur [^37][^38] | No FDA-labeled lung indication is based on amplification alone [^1][^32] |",
+      "source_ids": [
+        "s1",
+        "s32",
+        "s37",
+        "s38"
+      ],
+      "location": "[1] Boxed warning; sections 1.4, 1.6, 2.1 to 2.4 (Tables 1 to 3), 5.1 to 5.4, 6.1 (DESTINY-Lung02 Tables 20 and 21; IHC 3+ safety), 8.2, 8.3, 8.6, 8.7, 14.4 (Table 34), 14.6 (Tables 36 and 37). Retrieved 2026-12-14. | [32] Section 1 only. Retrieved 2026-12-14. | [37] Abstract. Retrieved 2026-12-14. | [38] Abstract. Retrieved 2026-12-14.",
+      "verification": "author-source-checked-review-pending"
+    },
+    {
+      "id": "evidence-line-50",
+      "file": "evidence.md",
+      "section": "Commercial tests",
+      "source_line": 50,
+      "text": "| PD-L1 IHC | Immunotherapy context | ICI monotherapy ORR 7% in 29 HER2 patients (IMMUNOTARGET, retrospective) [^33] | PD-L1 does not override a HER2 TKD mutation for first-line targeted therapy; the registry authors advise targeted therapy and chemotherapy before single-agent ICI [^33] |",
+      "source_ids": [
+        "s33"
+      ],
+      "location": "[33] Abstract. Retrieved 2026-12-14.",
+      "verification": "author-source-checked-review-pending"
+    },
+    {
+      "id": "evidence-line-51",
+      "file": "evidence.md",
+      "section": "Commercial tests",
+      "source_line": 51,
+      "text": "| Repeat tissue or plasma NGS at progression | Resistance mechanism | Preclinical and clinical analyses found T-DXd resistance through payload resistance or HER2 domain IV mutations with HER2 signaling preserved [^43] | Supports trying a HER2 TKI after T-DXd; mechanism-directed choice is not yet validated [^43] |",
+      "source_ids": [
+        "s43"
+      ],
+      "location": "[43] Abstract. Retrieved 2026-12-14.",
+      "verification": "author-source-checked-review-pending"
+    },
+    {
+      "id": "evidence-line-55",
+      "file": "evidence.md",
+      "section": "Treatment selection and sequencing",
+      "source_line": 55,
+      "text": "No completed randomized trial compares a HER2 TKI with chemoimmunotherapy, T-DXd or each other. TKI and second-line T-DXd efficacy below is single-arm. DESTINY-Lung04 (T-DXd versus chemoimmunotherapy) is congress-only. Rows mark label-supported (L), off-label (OL) and author suggestion (A). [^1][^2][^3][^19][^46][^47]",
+      "source_ids": [
+        "s1",
+        "s2",
+        "s3",
+        "s19",
+        "s46",
+        "s47"
+      ],
+      "location": "[1] Boxed warning; sections 1.4, 1.6, 2.1 to 2.4 (Tables 1 to 3), 5.1 to 5.4, 6.1 (DESTINY-Lung02 Tables 20 and 21; IHC 3+ safety), 8.2, 8.3, 8.6, 8.7, 14.4 (Table 34), 14.6 (Tables 36 and 37). Retrieved 2026-12-14. | [2] Sections 1, 2.1 to 2.4, 5.1 to 5.4, 6.1 (Tables 3 and 4), 7, 8, 12.3, 14 (Tables 5 and 6). Retrieved 2026-12-14. | [3] Sections 1, 2.1 to 2.4, 5.1 to 5.7, 6.1 (Tables 4 and 5), 7, 8, 12.3, 14.1 (Tables 8 and 9). Retrieved 2026-12-14. | [19] Secondary news report; Study Methods and Key Findings paragraphs. Primary congress abstract not retrieved. Retrieved 2026-12-14. | [46] Status, arms, primary outcome, eligibility. Retrieved 2026-12-14. | [47] Status, arms, primary outcome, eligibility. Retrieved 2026-12-14.",
+      "verification": "author-source-checked-review-pending"
+    },
+    {
+      "id": "evidence-line-59",
+      "file": "evidence.md",
+      "section": "Treatment selection and sequencing",
+      "source_line": 59,
+      "text": "| First line, nonsquamous, HER2 TKD mutation | L: zongertinib (no prior-therapy requirement since 26 Feb 2026) [^2][^6] or sevabertinib (no prior-therapy requirement since 9 Sep 2026) [^3][^8], both accelerated approvals. Pembrolizumab with platinum-pemetrexed is the comparator in all three first-line phase 3 trials [^21][^46][^47]. OL: T-DXd (label requires a prior systemic therapy) [^1]. A: offer a TKI or chemoimmunotherapy as a shared decision; no data rank them | Single-arm ORR: zongertinib 76% (95% CI 65 to 85; n=72, label) [^2]; sevabertinib 75% (64 to 85; n=69, label) [^3]. NEJM first-line zongertinib cohort: median PFS 14.4 months (11.1 to NE; n=74) [^23]. DESTINY-Lung04 (congress-only, secondary reports; not a US-labeled first-line use; T-DXd 5.4 mg/kg every 3 weeks; cutoff 9 Jun 2026) [^50][^51]: PFS 14.3 vs 8.3 months with chemoimmunotherapy (HR 0.63, 0.50 to 0.79) [^19]. OS at the first interim analysis (46.9% maturity, no formal hypothesis testing): 29.3 vs 33.1 months (HR 1.15, 0.88 to 1.52) [^50]; investigators suggested the OS trend may partly reflect more subsequent HER2-directed therapy in the control arm (48.0% vs 22.9% [^50] or 23.3% [^51] by report). Adjudicated ILD 20.8% vs 2.3% [^19][^50]. Randomized TKI vs chemoimmunotherapy trials (Beamion LUNG-2, SOHO-02) are pending [^46][^47] |",
+      "source_ids": [
+        "s1",
+        "s2",
+        "s3",
+        "s6",
+        "s8",
+        "s19",
+        "s21",
+        "s23",
+        "s46",
+        "s47",
+        "s50",
+        "s51"
+      ],
+      "location": "[1] Boxed warning; sections 1.4, 1.6, 2.1 to 2.4 (Tables 1 to 3), 5.1 to 5.4, 6.1 (DESTINY-Lung02 Tables 20 and 21; IHC 3+ safety), 8.2, 8.3, 8.6, 8.7, 14.4 (Table 34), 14.6 (Tables 36 and 37). Retrieved 2026-12-14. | [2] Sections 1, 2.1 to 2.4, 5.1 to 5.4, 6.1 (Tables 3 and 4), 7, 8, 12.3, 14 (Tables 5 and 6). Retrieved 2026-12-14. | [3] Sections 1, 2.1 to 2.4, 5.1 to 5.7, 6.1 (Tables 4 and 5), 7, 8, 12.3, 14.1 (Tables 8 and 9). Retrieved 2026-12-14. | [6] Expanded indication and efficacy paragraphs. Retrieved 2026-12-14. | [8] Opening two paragraphs and SOHO-01 paragraph. Retrieved 2026-12-14. | [19] Secondary news report; Study Methods and Key Findings paragraphs. Primary congress abstract not retrieved. Retrieved 2026-12-14. | [21] Status, arms, primary outcome, eligibility. Current registry only. Retrieved 2026-12-14. | [23] Abstract only (Methods and Results). Retrieved 2026-12-14. | [46] Status, arms, primary outcome, eligibility. Retrieved 2026-12-14. | [47] Status, arms, primary outcome, eligibility. Retrieved 2026-12-14. | [50] Secondary news report of IASLC WCLC 2026; dose, cutoff and follow-up paragraphs and OS section (first interim analysis, 46.9% maturity, no formal hypothesis testing; subsequent HER2-directed therapy 48.0% vs 22.9%). Retrieved 2026-12-14. | [51] Secondary news report; dose, follow-up, overall survival (administrative analysis, no formal hypothesis testing) and Subsequent Therapy paragraphs (HER2-directed 48.0% vs 23.3%). Retrieved 2026-12-14.",
+      "verification": "author-source-checked-review-pending"
+    },
+    {
+      "id": "evidence-line-60",
+      "file": "evidence.md",
+      "section": "Treatment selection and sequencing",
+      "source_line": 60,
+      "text": "| First line, ECD or transmembrane mutation, or squamous histology | Chemoimmunotherapy (L); T-DXd after one prior systemic therapy (L, mutation label not TKD-restricted). Zongertinib and sevabertinib are off-label here [^1][^2][^3] | Zongertinib non-TKD cohort: ORR 30% (15 to 52; n=20, investigator-assessed, pretreated; 240 mg initially, then 120 mg). Retrospective Flatiron-FMI: ECD tumors had longer 12-month PFS on first-line chemoimmunotherapy than TKD (35% vs 18%; HR 0.72) [^22][^35] |",
+      "source_ids": [
+        "s1",
+        "s2",
+        "s3",
+        "s22",
+        "s35"
+      ],
+      "location": "[1] Boxed warning; sections 1.4, 1.6, 2.1 to 2.4 (Tables 1 to 3), 5.1 to 5.4, 6.1 (DESTINY-Lung02 Tables 20 and 21; IHC 3+ safety), 8.2, 8.3, 8.6, 8.7, 14.4 (Table 34), 14.6 (Tables 36 and 37). Retrieved 2026-12-14. | [2] Sections 1, 2.1 to 2.4, 5.1 to 5.4, 6.1 (Tables 3 and 4), 7, 8, 12.3, 14 (Tables 5 and 6). Retrieved 2026-12-14. | [3] Sections 1, 2.1 to 2.4, 5.1 to 5.7, 6.1 (Tables 4 and 5), 7, 8, 12.3, 14.1 (Tables 8 and 9). Retrieved 2026-12-14. | [22] Abstract only (Methods and Results). Retrieved 2026-12-14. | [35] Abstract only. Retrieved 2026-12-14.",
+      "verification": "author-source-checked-review-pending"
+    },
+    {
+      "id": "evidence-line-61",
+      "file": "evidence.md",
+      "section": "Treatment selection and sequencing",
+      "source_line": 61,
+      "text": "| HER2 found during first-line chemoimmunotherapy | A: complete or stop the current regimen by response and tolerance, then a HER2 agent [^1][^2][^3] | No HER2 data on switch timing. Labeled second-line options apply after any prior systemic therapy [^1][^2][^3] |",
+      "source_ids": [
+        "s1",
+        "s2",
+        "s3"
+      ],
+      "location": "[1] Boxed warning; sections 1.4, 1.6, 2.1 to 2.4 (Tables 1 to 3), 5.1 to 5.4, 6.1 (DESTINY-Lung02 Tables 20 and 21; IHC 3+ safety), 8.2, 8.3, 8.6, 8.7, 14.4 (Table 34), 14.6 (Tables 36 and 37). Retrieved 2026-12-14. | [2] Sections 1, 2.1 to 2.4, 5.1 to 5.4, 6.1 (Tables 3 and 4), 7, 8, 12.3, 14 (Tables 5 and 6). Retrieved 2026-12-14. | [3] Sections 1, 2.1 to 2.4, 5.1 to 5.7, 6.1 (Tables 4 and 5), 7, 8, 12.3, 14.1 (Tables 8 and 9). Retrieved 2026-12-14.",
+      "verification": "author-source-checked-review-pending"
+    },
+    {
+      "id": "evidence-line-62",
+      "file": "evidence.md",
+      "section": "Treatment selection and sequencing",
+      "source_line": 62,
+      "text": "| After platinum with or without immunotherapy; no prior HER2 ADC (TKI label cohorts also had no prior HER2 TKI; DESTINY-Lung02 excluded only prior topoisomerase I-payload ADCs and did not exclude a prior HER2 TKI, see T-DXd entry) | L: T-DXd 5.4 mg/kg, zongertinib or sevabertinib (TKD, nonsquamous) [^1][^2][^3] | Single-arm ORR: T-DXd 50.0% (39.9 to 60.1; n=102, DESTINY-Lung02 5.4 mg/kg; median DOR 12.6 months; some patients had a prior HER2 TKI (shown per patient in the primary paper's Figure 1; no total reported in the text, Table 1 or label 14.4); prior topoisomerase I-payload ADC excluded per registry) [^14][^52]; zongertinib 75% (63 to 83; n=71); sevabertinib 71% (59 to 82; n=70, median DOR 9.2 months). Different eligibility and cutoffs preclude ranking; ILD rates differ (see toxicity) [^1][^2][^3] |",
+      "source_ids": [
+        "s1",
+        "s2",
+        "s3",
+        "s14",
+        "s52"
+      ],
+      "location": "[1] Boxed warning; sections 1.4, 1.6, 2.1 to 2.4 (Tables 1 to 3), 5.1 to 5.4, 6.1 (DESTINY-Lung02 Tables 20 and 21; IHC 3+ safety), 8.2, 8.3, 8.6, 8.7, 14.4 (Table 34), 14.6 (Tables 36 and 37). Retrieved 2026-12-14. | [2] Sections 1, 2.1 to 2.4, 5.1 to 5.4, 6.1 (Tables 3 and 4), 7, 8, 12.3, 14 (Tables 5 and 6). Retrieved 2026-12-14. | [3] Sections 1, 2.1 to 2.4, 5.1 to 5.7, 6.1 (Tables 4 and 5), 7, 8, 12.3, 14.1 (Tables 8 and 9). Retrieved 2026-12-14. | [14] Open-access full text: Methods, Results, Safety, Discussion; Figure 1 (prior HER2 TKI row) and Table 1. Supplement and protocol not retrieved. Retrieved 2026-12-14. | [52] Eligibility: exclusion of prior treatment with any agent, including an ADC, containing a topoisomerase I-targeting chemotherapeutic. Current registry version. Retrieved 2026-12-14.",
+      "verification": "author-source-checked-review-pending"
+    },
+    {
+      "id": "evidence-line-63",
+      "file": "evidence.md",
+      "section": "Treatment selection and sequencing",
+      "source_line": 63,
+      "text": "| Progression on first-line HER2 TKI | L: T-DXd (prior systemic therapy satisfied). A: chemoimmunotherapy if not yet given [^1] | DESTINY-Lung01 allowed prior HER2 TKIs (14% had one) and reported activity in that subgroup. No published T-DXd data after zongertinib or sevabertinib were identified [^13] |",
+      "source_ids": [
+        "s1",
+        "s13"
+      ],
+      "location": "[1] Boxed warning; sections 1.4, 1.6, 2.1 to 2.4 (Tables 1 to 3), 5.1 to 5.4, 6.1 (DESTINY-Lung02 Tables 20 and 21; IHC 3+ safety), 8.2, 8.3, 8.6, 8.7, 14.4 (Table 34), 14.6 (Tables 36 and 37). Retrieved 2026-12-14. | [13] Author manuscript full text: Methods, Results, Table 1, Discussion. Supplement not retrieved. Retrieved 2026-12-14.",
+      "verification": "author-source-checked-review-pending"
+    },
+    {
+      "id": "evidence-line-64",
+      "file": "evidence.md",
+      "section": "Treatment selection and sequencing",
+      "source_line": 64,
+      "text": "| Progression on T-DXd | L: zongertinib or sevabertinib (TKD, nonsquamous) [^2][^3] | Post-ADC ORR: zongertinib 44% (29 to 61; n=34, label; median DOR 5.4 months); sevabertinib 38% (25 to 53; n=52, label; median DOR 7 months). Lower than in ADC-naive cohorts [^2][^3] |",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "location": "[2] Sections 1, 2.1 to 2.4, 5.1 to 5.4, 6.1 (Tables 3 and 4), 7, 8, 12.3, 14 (Tables 5 and 6). Retrieved 2026-12-14. | [3] Sections 1, 2.1 to 2.4, 5.1 to 5.7, 6.1 (Tables 4 and 5), 7, 8, 12.3, 14.1 (Tables 8 and 9). Retrieved 2026-12-14.",
+      "verification": "author-source-checked-review-pending"
+    },
+    {
+      "id": "evidence-line-65",
+      "file": "evidence.md",
+      "section": "Treatment selection and sequencing",
+      "source_line": 65,
+      "text": "| T-DXd stopped for ILD grade ≥2 | A: HER2 TKI with close respiratory monitoring, after ILD resolution [^1][^2][^3] | Label: grade ≥2 ILD requires permanent T-DXd discontinuation. Both TKI trials excluded ILD history (Beamion: any noninfectious ILD; SOHO-01: steroid-dependent ILD), so TKI safety after T-DXd ILD is unstudied [^1][^2][^3] |",
+      "source_ids": [
+        "s1",
+        "s2",
+        "s3"
+      ],
+      "location": "[1] Boxed warning; sections 1.4, 1.6, 2.1 to 2.4 (Tables 1 to 3), 5.1 to 5.4, 6.1 (DESTINY-Lung02 Tables 20 and 21; IHC 3+ safety), 8.2, 8.3, 8.6, 8.7, 14.4 (Table 34), 14.6 (Tables 36 and 37). Retrieved 2026-12-14. | [2] Sections 1, 2.1 to 2.4, 5.1 to 5.4, 6.1 (Tables 3 and 4), 7, 8, 12.3, 14 (Tables 5 and 6). Retrieved 2026-12-14. | [3] Sections 1, 2.1 to 2.4, 5.1 to 5.7, 6.1 (Tables 4 and 5), 7, 8, 12.3, 14.1 (Tables 8 and 9). Retrieved 2026-12-14.",
+      "verification": "author-source-checked-review-pending"
+    },
+    {
+      "id": "evidence-line-66",
+      "file": "evidence.md",
+      "section": "Treatment selection and sequencing",
+      "source_line": 66,
+      "text": "| TKI intolerance without progression | L: dose reduce per label; A: switch to the other TKI or to T-DXd if toxicity persists [^2][^3] | Toxicity profiles differ (sevabertinib: diarrhea 90%, grade 3 14%; zongertinib: diarrhea 56%, grade 3 2.8%), but no cross-intolerance data exist. Post-intolerance efficacy cannot be inferred from post-progression cohorts [^2][^3] |",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "location": "[2] Sections 1, 2.1 to 2.4, 5.1 to 5.4, 6.1 (Tables 3 and 4), 7, 8, 12.3, 14 (Tables 5 and 6). Retrieved 2026-12-14. | [3] Sections 1, 2.1 to 2.4, 5.1 to 5.7, 6.1 (Tables 4 and 5), 7, 8, 12.3, 14.1 (Tables 8 and 9). Retrieved 2026-12-14.",
+      "verification": "author-source-checked-review-pending"
+    },
+    {
+      "id": "evidence-line-67",
+      "file": "evidence.md",
+      "section": "Treatment selection and sequencing",
+      "source_line": 67,
+      "text": "| Active or untreated brain metastases | A: local therapy review first. Zongertinib has a prospective exploratory active-CNS cohort; no comparable prospective cohort was identified for T-DXd or sevabertinib [^3][^16][^23] | Zongertinib exploratory cohort 4 (active brain metastases not eligible for immediate local therapy, n=30): intracranial ORR 47% (30 to 64) by RANO-BM (registry primary outcome specifies central independent review; review type not stated in the published abstract). T-DXd 5.4 mg/kg (post hoc, DESTINY-Lung02 patients with measurable baseline brain metastases, previously treated or untreated stable): intracranial ORR 50% (7/14; 95% CI 23 to 77) by RECIST 1.1 on BICR. Criteria and populations differ; not comparable. Sevabertinib: label efficacy groups enrolled treated, stable brain metastases only [^3][^16][^23][^25] |",
+      "source_ids": [
+        "s3",
+        "s16",
+        "s23",
+        "s25"
+      ],
+      "location": "[3] Sections 1, 2.1 to 2.4, 5.1 to 5.7, 6.1 (Tables 4 and 5), 7, 8, 12.3, 14.1 (Tables 8 and 9). Retrieved 2026-12-14. | [16] Open-access full text (PMC12612940), abstract and Results; post hoc pooled DESTINY-Lung01/02. Retrieved 2026-12-14. | [23] Abstract only (Methods and Results). Retrieved 2026-12-14. | [25] Status, cohorts, eligibility. Current registry only. Retrieved 2026-12-14.",
+      "verification": "author-source-checked-review-pending"
+    },
+    {
+      "id": "evidence-line-68",
+      "file": "evidence.md",
+      "section": "Treatment selection and sequencing",
+      "source_line": 68,
+      "text": "| HER2 IHC 3+ without mutation, after prior therapy | L: T-DXd tumor-agnostic accelerated approval when no satisfactory alternative [^1][^4] | DESTINY-Lung01 IHC 3+ NSCLC (n=17): ORR 52.9% (27.8 to 77.0); median DOR 6.9 months. No FDA-authorized IHC test for this indication [^1] |",
+      "source_ids": [
+        "s1",
+        "s4"
+      ],
+      "location": "[1] Boxed warning; sections 1.4, 1.6, 2.1 to 2.4 (Tables 1 to 3), 5.1 to 5.4, 6.1 (DESTINY-Lung02 Tables 20 and 21; IHC 3+ safety), 8.2, 8.3, 8.6, 8.7, 14.4 (Table 34), 14.6 (Tables 36 and 37). Retrieved 2026-12-14. | [4] Indication and efficacy paragraphs. Retrieved 2026-12-14.",
+      "verification": "author-source-checked-review-pending"
+    },
+    {
+      "id": "evidence-line-69",
+      "file": "evidence.md",
+      "section": "Treatment selection and sequencing",
+      "source_line": 69,
+      "text": "| HER2 IHC 2+ without mutation, or amplification alone | A: standard NSCLC therapy; trial referral [^1][^17] | No US label. DESTINY-Lung01 IHC 3+ or 2+ cohorts: ORR 26.5% (6.4 mg/kg) and 34.1% (5.4 mg/kg) [^17] |",
+      "source_ids": [
+        "s1",
+        "s17"
+      ],
+      "location": "[1] Boxed warning; sections 1.4, 1.6, 2.1 to 2.4 (Tables 1 to 3), 5.1 to 5.4, 6.1 (DESTINY-Lung02 Tables 20 and 21; IHC 3+ safety), 8.2, 8.3, 8.6, 8.7, 14.4 (Table 34), 14.6 (Tables 36 and 37). Retrieved 2026-12-14. | [17] Abstract only. Retrieved 2026-12-14.",
+      "verification": "author-source-checked-review-pending"
+    },
+    {
+      "id": "evidence-line-70",
+      "file": "evidence.md",
+      "section": "Treatment selection and sequencing",
+      "source_line": 70,
+      "text": "| HER2 options exhausted | Chemotherapy not previously given (for example pemetrexed-based); trials [^49] | Retrospective MSK series: median chemotherapy duration 4.3 months overall, 6.2 months for pemetrexed-based [^49] |",
+      "source_ids": [
+        "s49"
+      ],
+      "location": "[49] Abstract. Retrieved 2026-12-14.",
+      "verification": "author-source-checked-review-pending"
+    },
+    {
+      "id": "evidence-line-74",
+      "file": "evidence.md",
+      "section": "Approved drugs and regimens",
+      "source_line": 74,
+      "text": "All three are continued until progression or unacceptable toxicity. Each lung indication is an accelerated approval based on ORR and DOR; all three remain on FDA's ongoing accelerated-approval list (content current 11 Dec 2026); none appears on the verified-benefit list (11 Dec 2026) or the withdrawn list (5 Oct 2026). No combination is approved. [^1][^2][^3][^9][^10][^11]",
+      "source_ids": [
+        "s1",
+        "s2",
+        "s3",
+        "s9",
+        "s10",
+        "s11"
+      ],
+      "location": "[1] Boxed warning; sections 1.4, 1.6, 2.1 to 2.4 (Tables 1 to 3), 5.1 to 5.4, 6.1 (DESTINY-Lung02 Tables 20 and 21; IHC 3+ safety), 8.2, 8.3, 8.6, 8.7, 14.4 (Table 34), 14.6 (Tables 36 and 37). Retrieved 2026-12-14. | [2] Sections 1, 2.1 to 2.4, 5.1 to 5.4, 6.1 (Tables 3 and 4), 7, 8, 12.3, 14 (Tables 5 and 6). Retrieved 2026-12-14. | [3] Sections 1, 2.1 to 2.4, 5.1 to 5.7, 6.1 (Tables 4 and 5), 7, 8, 12.3, 14.1 (Tables 8 and 9). Retrieved 2026-12-14. | [9] Enhertu, Hernexeos and Hyrnuo rows with postmarketing requirements. Retrieved 2026-12-14. | [10] Full list checked; only an Enhertu breast indication is listed. Retrieved 2026-12-14. | [11] Full list checked for HER2 lung agents. Retrieved 2026-12-14.",
+      "verification": "author-source-checked-review-pending"
+    },
+    {
+      "id": "evidence-line-78",
+      "file": "evidence.md",
+      "section": "Approved drugs and regimens",
+      "source_line": 78,
+      "text": "| Trastuzumab deruxtecan (Enhertu). (a) Adults with unresectable or metastatic NSCLC with activating HER2 mutations detected by an FDA-authorized test, after a prior systemic therapy; accelerated approval 11 Aug 2022. (b) Adults with unresectable or metastatic HER2 IHC 3+ solid tumors after prior systemic treatment with no satisfactory alternative; accelerated approval 5 Apr 2024 | 5.4 mg/kg IV every 3 weeks; first infusion over 90 minutes, then 30 minutes if tolerated; 0.20 or 0.22 micron in-line filter; dextrose only. Highly emetogenic: prophylactic antiemetics. Missed dose: give as soon as possible and keep a 3-week interval. Do not substitute for trastuzumab or T-DM1. Gastric dose (6.4 mg/kg) does not apply [^1] | 4.4 then 3.2 mg/kg; stop if further reduction is needed; no re-escalation. No adjustment for mild or moderate renal or hepatic impairment; not established for CLcr <30 or severe hepatic impairment; monitor moderate renal impairment more often (more grade 1 to 2 ILD) [^1] | The label has no drug interaction section. Contraception: females of reproductive potential 7 months after the last dose; men with female partners of reproductive potential 4 months. No breastfeeding for 7 months [^1] |",
+      "source_ids": [
+        "s1"
+      ],
+      "location": "[1] Boxed warning; sections 1.4, 1.6, 2.1 to 2.4 (Tables 1 to 3), 5.1 to 5.4, 6.1 (DESTINY-Lung02 Tables 20 and 21; IHC 3+ safety), 8.2, 8.3, 8.6, 8.7, 14.4 (Table 34), 14.6 (Tables 36 and 37). Retrieved 2026-12-14.",
+      "verification": "author-source-checked-review-pending"
+    },
+    {
+      "id": "evidence-line-79",
+      "file": "evidence.md",
+      "section": "Approved drugs and regimens",
+      "source_line": 79,
+      "text": "| Zongertinib (Hernexeos). Adults with unresectable or metastatic nonsquamous NSCLC with HER2 TKD activating mutations detected by an FDA-authorized test. Accelerated approval after prior therapy 8 Aug 2025; expanded to all lines 26 Feb 2026 | 120 mg (<90 kg) or 180 mg (≥90 kg) orally once daily, with or without food, swallowed whole. Missed dose: take if within 12 hours, otherwise skip. Vomited dose: no extra dose [^2][^5][^6] | 180 to 120 to 60 mg; 120 to 60 mg then stop; stop if 60 mg is not tolerated. Not studied at eGFR <60 or severe hepatic impairment; no PK difference in mild or moderate hepatic impairment [^2] | Avoid strong CYP3A inducers; if unavoidable, 240 mg (<90 kg) or 360 mg (≥90 kg), resuming the prior dose 7 to 14 days after stopping the inducer. BCRP inhibitor (rosuvastatin AUC 2.3-fold): avoid certain BCRP substrates where minimal concentration changes may cause serious adverse reactions; if unavoidable, monitor. Contraception and no breastfeeding for 2 weeks [^2] |",
+      "source_ids": [
+        "s2",
+        "s5",
+        "s6"
+      ],
+      "location": "[2] Sections 1, 2.1 to 2.4, 5.1 to 5.4, 6.1 (Tables 3 and 4), 7, 8, 12.3, 14 (Tables 5 and 6). Retrieved 2026-12-14. | [5] Indication, CDx and efficacy paragraphs. Retrieved 2026-12-14. | [6] Expanded indication and efficacy paragraphs. Retrieved 2026-12-14.",
+      "verification": "author-source-checked-review-pending"
+    },
+    {
+      "id": "evidence-line-80",
+      "file": "evidence.md",
+      "section": "Approved drugs and regimens",
+      "source_line": 80,
+      "text": "| Sevabertinib (Hyrnuo). Adults with locally advanced or metastatic nonsquamous NSCLC with HER2 TKD activating mutations detected by an FDA-authorized test. Accelerated approval after prior therapy 19 Nov 2025; expanded to all lines 9 Sep 2026 | 20 mg orally twice daily with food, swallowed whole. Missed dose: take before the next scheduled dose; do not double. Vomited dose: no extra dose [^3][^7][^8] | 10 mg twice daily, then 10 mg once daily; stop if not tolerated. Unknown for eGFR <30, moderate or severe hepatic impairment [^3] | Avoid strong CYP3A inhibitors (if unavoidable 20 to 10 mg twice daily; 10 mg twice daily to 10 mg once daily; withhold at 10 mg once daily) and strong or moderate inducers; monitor with moderate inhibitors. Weak to moderate CYP3A inhibitor (midazolam AUC 2-fold) and P-gp inhibitor. Contraception (both sexes) and no breastfeeding for 1 week [^3] |",
+      "source_ids": [
+        "s3",
+        "s7",
+        "s8"
+      ],
+      "location": "[3] Sections 1, 2.1 to 2.4, 5.1 to 5.7, 6.1 (Tables 4 and 5), 7, 8, 12.3, 14.1 (Tables 8 and 9). Retrieved 2026-12-14. | [7] Indication, CDx and efficacy paragraphs. Retrieved 2026-12-14. | [8] Opening two paragraphs and SOHO-01 paragraph. Retrieved 2026-12-14.",
+      "verification": "author-source-checked-review-pending"
+    },
+    {
+      "id": "evidence-line-82",
+      "file": "evidence.md",
+      "section": "Approved drugs and regimens",
+      "source_line": 82,
+      "text": "- Not FDA-approved for HER2-mutant NSCLC: poziotinib and pyrotinib (no DailyMed label found 2026-12-14), T-DM1 (Kadcyla label is breast-only) and afatinib. Their data appear below as historical evidence. [^27][^28][^29][^30][^31][^32]",
+      "source_ids": [
+        "s27",
+        "s28",
+        "s29",
+        "s30",
+        "s31",
+        "s32"
+      ],
+      "location": "[27] Abstract. Retrieved 2026-12-14. | [28] Abstract. Retrieved 2026-12-14. | [29] Abstract only. Retrieved 2026-12-14. | [30] Abstract only. Retrieved 2026-12-14. | [31] Abstract only. Retrieved 2026-12-14. | [32] Section 1 only. Retrieved 2026-12-14.",
+      "verification": "author-source-checked-review-pending"
+    },
+    {
+      "id": "evidence-line-83",
+      "file": "evidence.md",
+      "section": "Approved drugs and regimens",
+      "source_line": 83,
+      "text": "- Confirmatory requirements: zongertinib, Beamion LUNG-2 (due 30 Nov 2029); sevabertinib, SOHO-02 (due 31 Oct 2029); T-DXd NSCLC, a randomized trial in treatment-naive HER2-mutant NSCLC with final PFS and OS. T-DXd IHC 3+, completion of DESTINY-PanTumor02 Part 2 Cohort A. [^9]",
+      "source_ids": [
+        "s9"
+      ],
+      "location": "[9] Enhertu, Hernexeos and Hyrnuo rows with postmarketing requirements. Retrieved 2026-12-14.",
+      "verification": "author-source-checked-review-pending"
+    },
+    {
+      "id": "evidence-line-87",
+      "file": "evidence.md",
+      "section": "Counseling, toxicity, and monitoring",
+      "source_line": 87,
+      "text": "- Benefit framing: the goal is disease control, not cure. TKI and second-line T-DXd figures are single-arm with no randomized comparator; quote them from the sequencing table. The only randomized HER2 data (DESTINY-Lung04) are congress-only, read through secondary reports, and not a US-labeled use: PFS improved over chemoimmunotherapy, while OS at the first interim analysis (46.9% maturity, no formal hypothesis testing) did not favor T-DXd, with control-arm patients more often receiving later HER2-directed therapy. [^1][^2][^3][^19][^50]",
+      "source_ids": [
+        "s1",
+        "s2",
+        "s3",
+        "s19",
+        "s50"
+      ],
+      "location": "[1] Boxed warning; sections 1.4, 1.6, 2.1 to 2.4 (Tables 1 to 3), 5.1 to 5.4, 6.1 (DESTINY-Lung02 Tables 20 and 21; IHC 3+ safety), 8.2, 8.3, 8.6, 8.7, 14.4 (Table 34), 14.6 (Tables 36 and 37). Retrieved 2026-12-14. | [2] Sections 1, 2.1 to 2.4, 5.1 to 5.4, 6.1 (Tables 3 and 4), 7, 8, 12.3, 14 (Tables 5 and 6). Retrieved 2026-12-14. | [3] Sections 1, 2.1 to 2.4, 5.1 to 5.7, 6.1 (Tables 4 and 5), 7, 8, 12.3, 14.1 (Tables 8 and 9). Retrieved 2026-12-14. | [19] Secondary news report; Study Methods and Key Findings paragraphs. Primary congress abstract not retrieved. Retrieved 2026-12-14. | [50] Secondary news report of IASLC WCLC 2026; dose, cutoff and follow-up paragraphs and OS section (first interim analysis, 46.9% maturity, no formal hypothesis testing; subsequent HER2-directed therapy 48.0% vs 22.9%). Retrieved 2026-12-14.",
+      "verification": "author-source-checked-review-pending"
+    },
+    {
+      "id": "evidence-line-91",
+      "file": "evidence.md",
+      "section": "Counseling, toxicity, and monitoring",
+      "source_line": 91,
+      "text": "| T-DXd 5.4 mg/kg (DESTINY-Lung02 label, n=101) | Serious 40%; fatal 3% (ILD, stroke, sepsis, one each). Drug-related grade ≥3 TEAEs 39.6% (final analysis) [^1][^15] | 17%; dose reduction 20%; interruption 50% [^1] | Nausea 67% (grade 3 to 4 4%), fatigue 48% (8%), neutrophil decrease 59% (19%), alopecia 22%, adjudicated ILD 15% (grade 3 to 4 1%) [^1] |",
+      "source_ids": [
+        "s1",
+        "s15"
+      ],
+      "location": "[1] Boxed warning; sections 1.4, 1.6, 2.1 to 2.4 (Tables 1 to 3), 5.1 to 5.4, 6.1 (DESTINY-Lung02 Tables 20 and 21; IHC 3+ safety), 8.2, 8.3, 8.6, 8.7, 14.4 (Table 34), 14.6 (Tables 36 and 37). Retrieved 2026-12-14. | [15] Abstract only; corrigendum (PMID 41729148) has no abstract and was not read. Retrieved 2026-12-14.",
+      "verification": "author-source-checked-review-pending"
+    },
+    {
+      "id": "evidence-line-92",
+      "file": "evidence.md",
+      "section": "Counseling, toxicity, and monitoring",
+      "source_line": 92,
+      "text": "| T-DXd 6.4 mg/kg (not the lung dose; DESTINY-Lung02 n=50, DESTINY-Lung01 n=91) | Drug-related grade ≥3 TEAEs 60.0% and 46% [^13][^15] | Drug-related 20.0% (DESTINY-Lung02 primary) [^14] | Adjudicated ILD 32.0% (one grade 5) and 26% (two grade 5); higher than at 5.4 mg/kg [^13][^15] |",
+      "source_ids": [
+        "s13",
+        "s14",
+        "s15"
+      ],
+      "location": "[13] Author manuscript full text: Methods, Results, Table 1, Discussion. Supplement not retrieved. Retrieved 2026-12-14. | [14] Open-access full text: Methods, Results, Safety, Discussion; Figure 1 (prior HER2 TKI row) and Table 1. Supplement and protocol not retrieved. Retrieved 2026-12-14. | [15] Abstract only; corrigendum (PMID 41729148) has no abstract and was not read. Retrieved 2026-12-14.",
+      "verification": "author-source-checked-review-pending"
+    },
+    {
+      "id": "evidence-line-93",
+      "file": "evidence.md",
+      "section": "Counseling, toxicity, and monitoring",
+      "source_line": 93,
+      "text": "| Zongertinib 120 mg (Beamion LUNG-1 label, n=177) | Serious 36%; fatal 0.6% (pneumonia) [^2] | 6%; dose reduction 9%; interruption 34% [^2] | Diarrhea 56% (grade 3 2.8%), rash 32%, ALT increase 41% (grade 3 to 4 7%), lymphocytes decreased 56% (12%). Pooled n=292: hepatotoxicity 27%, LVEF decrease 6% (grade 3 1.7%), ILD 2.1% [^2] |",
+      "source_ids": [
+        "s2"
+      ],
+      "location": "[2] Sections 1, 2.1 to 2.4, 5.1 to 5.4, 6.1 (Tables 3 and 4), 7, 8, 12.3, 14 (Tables 5 and 6). Retrieved 2026-12-14.",
+      "verification": "author-source-checked-review-pending"
+    },
+    {
+      "id": "evidence-line-94",
+      "file": "evidence.md",
+      "section": "Counseling, toxicity, and monitoring",
+      "source_line": 94,
+      "text": "| Sevabertinib 20 mg twice daily (SOHO-01 label, n=191) | Serious 33%; fatal 0.5% (cerebral infarction) [^3] | 4.2%; dose reduction 32%; interruption 49% [^3] | Diarrhea 90% (grade 3 14%), rash 76%, stomatitis 37%, paronychia 36%, lipase increase 53% (grade 3 to 4 18%), potassium decrease 51% (18%). Pooled n=287: ocular toxicity 17%, ILD 1.4%, LVEF decrease 0.3% [^3] |",
+      "source_ids": [
+        "s3"
+      ],
+      "location": "[3] Sections 1, 2.1 to 2.4, 5.1 to 5.7, 6.1 (Tables 4 and 5), 7, 8, 12.3, 14.1 (Tables 8 and 9). Retrieved 2026-12-14.",
+      "verification": "author-source-checked-review-pending"
+    },
+    {
+      "id": "evidence-line-96",
+      "file": "evidence.md",
+      "section": "Counseling, toxicity, and monitoring",
+      "source_line": 96,
+      "text": "These rates come from separate single-arm safety sets with different event definitions (label adverse reactions versus drug-related TEAEs) and are not comparative. [^1][^2][^3]",
+      "source_ids": [
+        "s1",
+        "s2",
+        "s3"
+      ],
+      "location": "[1] Boxed warning; sections 1.4, 1.6, 2.1 to 2.4 (Tables 1 to 3), 5.1 to 5.4, 6.1 (DESTINY-Lung02 Tables 20 and 21; IHC 3+ safety), 8.2, 8.3, 8.6, 8.7, 14.4 (Table 34), 14.6 (Tables 36 and 37). Retrieved 2026-12-14. | [2] Sections 1, 2.1 to 2.4, 5.1 to 5.4, 6.1 (Tables 3 and 4), 7, 8, 12.3, 14 (Tables 5 and 6). Retrieved 2026-12-14. | [3] Sections 1, 2.1 to 2.4, 5.1 to 5.7, 6.1 (Tables 4 and 5), 7, 8, 12.3, 14.1 (Tables 8 and 9). Retrieved 2026-12-14.",
+      "verification": "author-source-checked-review-pending"
+    },
+    {
+      "id": "evidence-line-102",
+      "file": "evidence.md",
+      "section": "On-treatment monitoring",
+      "source_line": 102,
+      "text": "| T-DXd | CBC before each dose; LVEF at baseline and regularly; respiratory symptom review each visit; imaging in DESTINY-Lung02 every 6 weeks [^1] | Cough, dyspnea, fever: image promptly. Grade 1 ILD: hold until grade 0; same dose if resolved within 28 days, reduce one level if longer; consider steroids (≥0.5 mg/kg/day prednisolone). Grade ≥2: stop permanently; prednisolone ≥1 mg/kg/day for ≥14 days then taper over ≥4 weeks. Grade 4 neutropenia or febrile neutropenia: hold, then reduce one level. Grade 4 thrombocytopenia: hold until grade 1 or less, then reduce one level. LVEF 40% to 45% with a 10- to 20-point fall: hold, repeat within 3 weeks; stop if not recovered to within 10 points of baseline, otherwise resume same dose. LVEF <40% or fall >20 points confirmed: stop. Symptomatic CHF: stop [^1] |",
+      "source_ids": [
+        "s1"
+      ],
+      "location": "[1] Boxed warning; sections 1.4, 1.6, 2.1 to 2.4 (Tables 1 to 3), 5.1 to 5.4, 6.1 (DESTINY-Lung02 Tables 20 and 21; IHC 3+ safety), 8.2, 8.3, 8.6, 8.7, 14.4 (Table 34), 14.6 (Tables 36 and 37). Retrieved 2026-12-14.",
+      "verification": "author-source-checked-review-pending"
+    },
+    {
+      "id": "evidence-line-103",
+      "file": "evidence.md",
+      "section": "On-treatment monitoring",
+      "source_line": 103,
+      "text": "| Zongertinib | ALT, AST and bilirubin every 2 weeks for 12 weeks, then monthly; LVEF at baseline and regularly [^2] | Grade 3 to 4 ALT/AST without raised bilirubin, or grade 3 bilirubin: hold until grade 1 or baseline, resume reduced. ALT/AST ≥3 times ULN with bilirubin ≥2 times ULN, or grade 4 bilirubin: stop. Grade 2 ILD: hold, resume reduced; grade 3 to 4 or recurrent: stop. LVEF 40% to 50% with a 10- to 19-point fall: hold, same dose if recovered within 4 weeks. LVEF 20% to 39% or a fall of ≥20 points: hold, reduced dose if recovered within 4 weeks. Not recovered within 4 weeks, or symptomatic CHF: stop. Diarrhea grade 2 for ≥2 days despite antidiarrheals: hold, resume reduced; grade 3 to 4: hold, resume reduced, stop if not grade 1 or less within 14 days despite supportive care. Other grade 3: hold, resume reduced; other grade 4: stop [^2] |",
+      "source_ids": [
+        "s2"
+      ],
+      "location": "[2] Sections 1, 2.1 to 2.4, 5.1 to 5.4, 6.1 (Tables 3 and 4), 7, 8, 12.3, 14 (Tables 5 and 6). Retrieved 2026-12-14.",
+      "verification": "author-source-checked-review-pending"
+    },
+    {
+      "id": "evidence-line-104",
+      "file": "evidence.md",
+      "section": "On-treatment monitoring",
+      "source_line": 104,
+      "text": "| Sevabertinib | Liver tests every 2 weeks for the first month, then monthly; amylase and lipase regularly; LVEF at baseline and regularly [^3] | Start loperamide and fluids at the first loose stool. Intolerable grade 2 or grade 3 diarrhea: hold until grade 1 or less, resume same or next lower dose; grade 4: stop. Grade 2 to 4 ALT/AST without raised bilirubin, or grade 3 bilirubin: hold, resume one level lower. ALT/AST ≥3 times ULN with bilirubin ≥2 times ULN, or grade 4 bilirubin: stop. ILD of any grade: stop permanently. LVEF 40% to 50% with a 10- to 19-point fall: hold, same dose if recovered within 4 weeks. LVEF 20% to 39% or a fall of ≥20 points: hold, next lower dose if recovered within 4 weeks. Not recovered within 4 weeks, or symptomatic CHF: stop. New eye symptoms: ophthalmology; grade 2 ocular toxicity: hold, resume next lower dose; grade 3 to 4: stop. Grade 3 lipase or amylase: hold until grade 2 or less, resume next lower dose; grade 4: stop. Avoid grapefruit [^3] |",
+      "source_ids": [
+        "s3"
+      ],
+      "location": "[3] Sections 1, 2.1 to 2.4, 5.1 to 5.7, 6.1 (Tables 4 and 5), 7, 8, 12.3, 14.1 (Tables 8 and 9). Retrieved 2026-12-14.",
+      "verification": "author-source-checked-review-pending"
+    },
+    {
+      "id": "evidence-line-106",
+      "file": "evidence.md",
+      "section": "On-treatment monitoring",
+      "source_line": 106,
+      "text": "- ILD differs by agent: T-DXd 5.4 mg/kg pooled label 12% (fatal 0.9%) across tumor types and 14.9% in DESTINY-Lung02 final analysis; zongertinib 2.1%; sevabertinib 1.4%. T-DXd ILD median onset was 88 days in the DESTINY-Lung02 5.4 mg/kg arm. Across nine T-DXd trials (J101 and eight DESTINY trials; n=1,678; breast, gastric and lung), adjudicated drug-related ILD was 12.0% at 5.4 mg/kg. [^1][^2][^3][^14][^15][^45]",
+      "source_ids": [
+        "s1",
+        "s2",
+        "s3",
+        "s14",
+        "s15",
+        "s45"
+      ],
+      "location": "[1] Boxed warning; sections 1.4, 1.6, 2.1 to 2.4 (Tables 1 to 3), 5.1 to 5.4, 6.1 (DESTINY-Lung02 Tables 20 and 21; IHC 3+ safety), 8.2, 8.3, 8.6, 8.7, 14.4 (Table 34), 14.6 (Tables 36 and 37). Retrieved 2026-12-14. | [2] Sections 1, 2.1 to 2.4, 5.1 to 5.4, 6.1 (Tables 3 and 4), 7, 8, 12.3, 14 (Tables 5 and 6). Retrieved 2026-12-14. | [3] Sections 1, 2.1 to 2.4, 5.1 to 5.7, 6.1 (Tables 4 and 5), 7, 8, 12.3, 14.1 (Tables 8 and 9). Retrieved 2026-12-14. | [14] Open-access full text: Methods, Results, Safety, Discussion; Figure 1 (prior HER2 TKI row) and Table 1. Supplement and protocol not retrieved. Retrieved 2026-12-14. | [15] Abstract only; corrigendum (PMID 41729148) has no abstract and was not read. Retrieved 2026-12-14. | [45] Abstract. Retrieved 2026-12-14.",
+      "verification": "author-source-checked-review-pending"
+    },
+    {
+      "id": "evidence-line-107",
+      "file": "evidence.md",
+      "section": "On-treatment monitoring",
+      "source_line": 107,
+      "text": "- DESTINY-Lung02 primary analysis, descriptive subgroups: adjudicated ILD at 5.4 mg/kg was 14.9% (11/74) with prior anti-PD-(L)1 and 7.4% (2/27) without; at 6.4 mg/kg 28.2% (11/39) and 27.3% (3/11). Small numbers; no causal inference. [^14]",
+      "source_ids": [
+        "s14"
+      ],
+      "location": "[14] Open-access full text: Methods, Results, Safety, Discussion; Figure 1 (prior HER2 TKI row) and Table 1. Supplement and protocol not retrieved. Retrieved 2026-12-14.",
+      "verification": "author-source-checked-review-pending"
+    },
+    {
+      "id": "evidence-line-108",
+      "file": "evidence.md",
+      "section": "On-treatment monitoring",
+      "source_line": 108,
+      "text": "- Urgent contact: new or worse cough, breathlessness or fever; fever on T-DXd (neutropenia); diarrhea that is severe or lasts 2 days or more despite loperamide; jaundice or dark urine; palpitations, leg swelling or breathlessness on exertion; new eye pain or vision change on sevabertinib. [^1][^2][^3]",
+      "source_ids": [
+        "s1",
+        "s2",
+        "s3"
+      ],
+      "location": "[1] Boxed warning; sections 1.4, 1.6, 2.1 to 2.4 (Tables 1 to 3), 5.1 to 5.4, 6.1 (DESTINY-Lung02 Tables 20 and 21; IHC 3+ safety), 8.2, 8.3, 8.6, 8.7, 14.4 (Table 34), 14.6 (Tables 36 and 37). Retrieved 2026-12-14. | [2] Sections 1, 2.1 to 2.4, 5.1 to 5.4, 6.1 (Tables 3 and 4), 7, 8, 12.3, 14 (Tables 5 and 6). Retrieved 2026-12-14. | [3] Sections 1, 2.1 to 2.4, 5.1 to 5.7, 6.1 (Tables 4 and 5), 7, 8, 12.3, 14.1 (Tables 8 and 9). Retrieved 2026-12-14.",
+      "verification": "author-source-checked-review-pending"
+    },
+    {
+      "id": "evidence-line-109",
+      "file": "evidence.md",
+      "section": "On-treatment monitoring",
+      "source_line": 109,
+      "text": "- Lasting effects to discuss: ILD can be fatal (0.9% with T-DXd 5.4 mg/kg in the pooled label set) and some DESTINY-Lung02 patients had not recovered at data cutoff; T-DXd alopecia 22%; nail disorders 21% with zongertinib and paronychia 36% with sevabertinib. [^1][^2][^3][^14]",
+      "source_ids": [
+        "s1",
+        "s2",
+        "s3",
+        "s14"
+      ],
+      "location": "[1] Boxed warning; sections 1.4, 1.6, 2.1 to 2.4 (Tables 1 to 3), 5.1 to 5.4, 6.1 (DESTINY-Lung02 Tables 20 and 21; IHC 3+ safety), 8.2, 8.3, 8.6, 8.7, 14.4 (Table 34), 14.6 (Tables 36 and 37). Retrieved 2026-12-14. | [2] Sections 1, 2.1 to 2.4, 5.1 to 5.4, 6.1 (Tables 3 and 4), 7, 8, 12.3, 14 (Tables 5 and 6). Retrieved 2026-12-14. | [3] Sections 1, 2.1 to 2.4, 5.1 to 5.7, 6.1 (Tables 4 and 5), 7, 8, 12.3, 14.1 (Tables 8 and 9). Retrieved 2026-12-14. | [14] Open-access full text: Methods, Results, Safety, Discussion; Figure 1 (prior HER2 TKI row) and Table 1. Supplement and protocol not retrieved. Retrieved 2026-12-14.",
+      "verification": "author-source-checked-review-pending"
+    },
+    {
+      "id": "evidence-line-115",
+      "file": "evidence.md",
+      "section": "Surveillance and treatment de-escalation",
+      "source_line": 115,
+      "text": "| DESTINY-Lung02 | Every 6 weeks from cycle 1 day 1; brain CT or MRI mandatory with stable baseline brain metastases [^1][^14] |",
+      "source_ids": [
+        "s1",
+        "s14"
+      ],
+      "location": "[1] Boxed warning; sections 1.4, 1.6, 2.1 to 2.4 (Tables 1 to 3), 5.1 to 5.4, 6.1 (DESTINY-Lung02 Tables 20 and 21; IHC 3+ safety), 8.2, 8.3, 8.6, 8.7, 14.4 (Table 34), 14.6 (Tables 36 and 37). Retrieved 2026-12-14. | [14] Open-access full text: Methods, Results, Safety, Discussion; Figure 1 (prior HER2 TKI row) and Table 1. Supplement and protocol not retrieved. Retrieved 2026-12-14.",
+      "verification": "author-source-checked-review-pending"
+    },
+    {
+      "id": "evidence-line-116",
+      "file": "evidence.md",
+      "section": "Surveillance and treatment de-escalation",
+      "source_line": 116,
+      "text": "| Beamion LUNG-1, SOHO-01, DESTINY-Lung04 | Tumor-assessment intervals not stated in the retrieved label sections, abstracts, registry summaries or DESTINY-Lung04 news reports [^2][^3][^21] |",
+      "source_ids": [
+        "s2",
+        "s3",
+        "s21"
+      ],
+      "location": "[2] Sections 1, 2.1 to 2.4, 5.1 to 5.4, 6.1 (Tables 3 and 4), 7, 8, 12.3, 14 (Tables 5 and 6). Retrieved 2026-12-14. | [3] Sections 1, 2.1 to 2.4, 5.1 to 5.7, 6.1 (Tables 4 and 5), 7, 8, 12.3, 14.1 (Tables 8 and 9). Retrieved 2026-12-14. | [21] Status, arms, primary outcome, eligibility. Current registry only. Retrieved 2026-12-14.",
+      "verification": "author-source-checked-review-pending"
+    },
+    {
+      "id": "evidence-line-118",
+      "file": "evidence.md",
+      "section": "Surveillance and treatment de-escalation",
+      "source_line": 118,
+      "text": "- These are trial schedules, not a validated surveillance cadence. A: brain MRI at regular intervals given the 47% lifetime brain-metastasis rate, and chest CT promptly for new respiratory symptoms on any HER2 agent. [^1][^39]",
+      "source_ids": [
+        "s1",
+        "s39"
+      ],
+      "location": "[1] Boxed warning; sections 1.4, 1.6, 2.1 to 2.4 (Tables 1 to 3), 5.1 to 5.4, 6.1 (DESTINY-Lung02 Tables 20 and 21; IHC 3+ safety), 8.2, 8.3, 8.6, 8.7, 14.4 (Table 34), 14.6 (Tables 36 and 37). Retrieved 2026-12-14. | [39] Abstract. Retrieved 2026-12-14.",
+      "verification": "author-source-checked-review-pending"
+    },
+    {
+      "id": "evidence-line-119",
+      "file": "evidence.md",
+      "section": "Surveillance and treatment de-escalation",
+      "source_line": 119,
+      "text": "- Continue an effective HER2 agent until progression or unacceptable toxicity; no study supports elective stopping, a fixed duration or ctDNA-guided discontinuation. [^1][^2][^3]",
+      "source_ids": [
+        "s1",
+        "s2",
+        "s3"
+      ],
+      "location": "[1] Boxed warning; sections 1.4, 1.6, 2.1 to 2.4 (Tables 1 to 3), 5.1 to 5.4, 6.1 (DESTINY-Lung02 Tables 20 and 21; IHC 3+ safety), 8.2, 8.3, 8.6, 8.7, 14.4 (Table 34), 14.6 (Tables 36 and 37). Retrieved 2026-12-14. | [2] Sections 1, 2.1 to 2.4, 5.1 to 5.4, 6.1 (Tables 3 and 4), 7, 8, 12.3, 14 (Tables 5 and 6). Retrieved 2026-12-14. | [3] Sections 1, 2.1 to 2.4, 5.1 to 5.7, 6.1 (Tables 4 and 5), 7, 8, 12.3, 14.1 (Tables 8 and 9). Retrieved 2026-12-14.",
+      "verification": "author-source-checked-review-pending"
+    },
+    {
+      "id": "evidence-line-120",
+      "file": "evidence.md",
+      "section": "Surveillance and treatment de-escalation",
+      "source_line": 120,
+      "text": "- T-DXd rechallenge after ILD: the label allows resumption only after resolved grade 1 ILD; two DESTINY-Lung02 6.4 mg/kg patients rechallenged after grade 1 ILD had no recurrence. [^1][^14]",
+      "source_ids": [
+        "s1",
+        "s14"
+      ],
+      "location": "[1] Boxed warning; sections 1.4, 1.6, 2.1 to 2.4 (Tables 1 to 3), 5.1 to 5.4, 6.1 (DESTINY-Lung02 Tables 20 and 21; IHC 3+ safety), 8.2, 8.3, 8.6, 8.7, 14.4 (Table 34), 14.6 (Tables 36 and 37). Retrieved 2026-12-14. | [14] Open-access full text: Methods, Results, Safety, Discussion; Figure 1 (prior HER2 TKI row) and Table 1. Supplement and protocol not retrieved. Retrieved 2026-12-14.",
+      "verification": "author-source-checked-review-pending"
+    },
+    {
+      "id": "evidence-line-127",
+      "file": "evidence.md",
+      "section": "Landmark evidence",
+      "source_line": 127,
+      "text": "| DESTINY-Lung01 cohort 2 (T-DXd 6.4 mg/kg) | Metastatic nonsquamous HER2-mutant, refractory to standard therapy; ECOG 0 to 1; asymptomatic brain metastases allowed; prior HER2 antibody or ADC excluded, prior HER2 TKI allowed | 91 enrolled and treated (cutoff 3 May 2021) | 6.4 mg/kg every 3 weeks until progression | None (single-arm) | ICR ORR 55% (44 to 65); PFS 8.2 months (6.0 to 11.9); OS 17.8 months (13.8 to 22.1) [^13] | DOR 9.3 months (5.7 to 14.7); median follow-up 13.1 months [^13] | Drug-related grade ≥3 46%; adjudicated ILD 26%, two fatal [^13] | Proof of activity; dose is not the approved lung dose [^1][^13] |",
+      "source_ids": [
+        "s1",
+        "s13"
+      ],
+      "location": "[1] Boxed warning; sections 1.4, 1.6, 2.1 to 2.4 (Tables 1 to 3), 5.1 to 5.4, 6.1 (DESTINY-Lung02 Tables 20 and 21; IHC 3+ safety), 8.2, 8.3, 8.6, 8.7, 14.4 (Table 34), 14.6 (Tables 36 and 37). Retrieved 2026-12-14. | [13] Author manuscript full text: Methods, Results, Table 1, Discussion. Supplement not retrieved. Retrieved 2026-12-14.",
+      "verification": "author-source-checked-review-pending"
+    },
+    {
+      "id": "evidence-line-128",
+      "file": "evidence.md",
+      "section": "Landmark evidence",
+      "source_line": 128,
+      "text": "| DESTINY-Lung02 (T-DXd, blinded dose randomization) | Metastatic HER2-mutant (SNV or exon 20 insertion) after ≥1 platinum regimen; ECOG 0 to 1 (label); stable brain metastases allowed; other drivers excluded | Randomized 2:1, 102 at 5.4 and 50 at 6.4 mg/kg; efficacy in all randomized, safety in treated (101/50) | 5.4 or 6.4 mg/kg every 3 weeks until progression | Doses compared; no non-T-DXd arm; not powered to compare doses | Final (cutoff 25 Aug 2023) ORR 50.0% (39.9 to 60.1) vs 56.0% (41.3 to 70.0). Primary (cutoff 23 Dec 2022) PFS 9.9 months (7.4 to NE) and 15.4 months (8.3 to NE); OS 19.5 months (13.6 to NE) and NE [^14][^15] | Label DOR 12.6 months (6.4 to NE) at 5.4 mg/kg; primary DOR 16.8 months (6.4 to NE). Median follow-up 15.8 and 16.5 months (final) [^1][^14][^15] | ILD 14.9% (5.4) vs 32.0% (6.4), one grade 5 each; drug-related grade ≥3 39.6% vs 60.0% [^15] | Basis of the 5.4 mg/kg approval: similar response with half the ILD rate. A final-analysis corrigendum exists and was not read [^1][^15] |",
+      "source_ids": [
+        "s1",
+        "s14",
+        "s15"
+      ],
+      "location": "[1] Boxed warning; sections 1.4, 1.6, 2.1 to 2.4 (Tables 1 to 3), 5.1 to 5.4, 6.1 (DESTINY-Lung02 Tables 20 and 21; IHC 3+ safety), 8.2, 8.3, 8.6, 8.7, 14.4 (Table 34), 14.6 (Tables 36 and 37). Retrieved 2026-12-14. | [14] Open-access full text: Methods, Results, Safety, Discussion; Figure 1 (prior HER2 TKI row) and Table 1. Supplement and protocol not retrieved. Retrieved 2026-12-14. | [15] Abstract only; corrigendum (PMID 41729148) has no abstract and was not read. Retrieved 2026-12-14.",
+      "verification": "author-source-checked-review-pending"
+    },
+    {
+      "id": "evidence-line-129",
+      "file": "evidence.md",
+      "section": "Landmark evidence",
+      "source_line": 129,
+      "text": "| DESTINY-Lung04 (T-DXd vs chemoimmunotherapy) | Treatment-naive nonsquamous, HER2 exon 19 or 20 mutation (tissue NGS or ctDNA); ECOG 0 to 1; LVEF ≥50%; untreated brain metastases and ILD history excluded (current registry) | 454 randomized 1:1; stratified by smoking and brain metastases | T-DXd 5.4 mg/kg every 3 weeks; treatment duration not stated in retrieved reports [^50][^51] | Pembrolizumab 200 mg every 3 weeks plus investigator-choice platinum and pemetrexed for up to 4 cycles, then pemetrexed maintenance; pembrolizumab duration cap not stated in retrieved reports [^50] | BICR PFS 14.3 (12.4 to 16.5) vs 8.3 months (7.0 to 9.9), HR 0.63 (0.50 to 0.79). ORR 70% vs 44.5%. OS (first interim analysis, 46.9% maturity, no formal hypothesis testing) 29.3 vs 33.1 months, HR 1.15 (0.88 to 1.52) [^19][^20][^50] | DOR 13.4 vs 9.7 months. Investigator-assessed PFS2 22.7 vs 17.3 months, HR 0.80 (0.62 to 1.02). Cutoff 9 Jun 2026; median follow-up 21.6 vs 20.4 months [^19][^50][^51] | Adjudicated ILD 20.8% vs 2.3%; drug-related deaths 4 (all pneumonitis) vs 1 (sepsis); LVEF decrease 3.1% vs 0.5% [^19][^50] | Congress-only (WCLC 2026 PL03.08), read through secondary reports. Immature OS does not favor T-DXd; subsequent HER2-directed therapy 48.0% (control) vs 22.9% (OncLive) or 23.3% (ASCO Post) (T-DXd). Formal OS testing planned at later analyses; not a US first-line indication [^1][^19][^20][^50][^51] |",
+      "source_ids": [
+        "s1",
+        "s19",
+        "s20",
+        "s50",
+        "s51"
+      ],
+      "location": "[1] Boxed warning; sections 1.4, 1.6, 2.1 to 2.4 (Tables 1 to 3), 5.1 to 5.4, 6.1 (DESTINY-Lung02 Tables 20 and 21; IHC 3+ safety), 8.2, 8.3, 8.6, 8.7, 14.4 (Table 34), 14.6 (Tables 36 and 37). Retrieved 2026-12-14. | [19] Secondary news report; Study Methods and Key Findings paragraphs. Primary congress abstract not retrieved. Retrieved 2026-12-14. | [20] Institutional release; population and results paragraphs. Retrieved 2026-12-14. | [50] Secondary news report of IASLC WCLC 2026; dose, cutoff and follow-up paragraphs and OS section (first interim analysis, 46.9% maturity, no formal hypothesis testing; subsequent HER2-directed therapy 48.0% vs 22.9%). Retrieved 2026-12-14. | [51] Secondary news report; dose, follow-up, overall survival (administrative analysis, no formal hypothesis testing) and Subsequent Therapy paragraphs (HER2-directed 48.0% vs 23.3%). Retrieved 2026-12-14.",
+      "verification": "author-source-checked-review-pending"
+    },
+    {
+      "id": "evidence-line-130",
+      "file": "evidence.md",
+      "section": "Landmark evidence",
+      "source_line": 130,
+      "text": "| Beamion LUNG-1 (zongertinib), pretreated | Nonsquamous HER2 TKD-mutant after platinum; stable brain metastases allowed; ILD history excluded. Separate post-ADC (cohort 5) and non-TKD (cohort 3) cohorts | NEJM cohort 1 n=75 at 120 mg (cutoff 29 Nov 2024); label n=71 (no prior HER2 TKI or ADC) and 34 post-ADC | 120 mg daily (≥90 kg: 180 mg per label) until progression | None (single-arm) | NEJM ORR 71% (60 to 80), PFS 12.4 months (8.2 to NE). Label ORR 75% (63 to 83); post-ADC 44% (29 to 61) [^2][^22] | NEJM DOR 14.1 months (6.9 to NE). Label 58% of responders ≥6 months; post-ADC median DOR 5.4 months [^2][^22] | Drug-related grade ≥3 17%; no drug-related ILD in the NEJM cohorts [^22] | Oral option with low ILD signal. Label and NEJM sets differ; do not combine [^2][^22] |",
+      "source_ids": [
+        "s2",
+        "s22"
+      ],
+      "location": "[2] Sections 1, 2.1 to 2.4, 5.1 to 5.4, 6.1 (Tables 3 and 4), 7, 8, 12.3, 14 (Tables 5 and 6). Retrieved 2026-12-14. | [22] Abstract only (Methods and Results). Retrieved 2026-12-14.",
+      "verification": "author-source-checked-review-pending"
+    },
+    {
+      "id": "evidence-line-131",
+      "file": "evidence.md",
+      "section": "Landmark evidence",
+      "source_line": 131,
+      "text": "| Beamion LUNG-1 (zongertinib), first line and active CNS | Previously untreated nonsquamous HER2-mutant (cohort 2); active brain metastases (cohort 4) | Cohort 2 n=74 (cutoff 21 Aug 2025); label untreated set 72; cohort 4 n=30 | 120 mg daily until progression | None (single-arm) | ORR 76% (65 to 84); PFS 14.4 months (11.1 to NE). Cohort 4 intracranial ORR 47% (30 to 64) [^23] | DOR 15.2 months (9.8 to NE). Label: 64% and 44% of responders ≥6 and ≥12 months [^2][^23] | Treatment-related grade ≥3 19% (cohort 2) [^23] | Basis of the first-line accelerated approval; no randomized comparator [^2][^6] |",
+      "source_ids": [
+        "s2",
+        "s6",
+        "s23"
+      ],
+      "location": "[2] Sections 1, 2.1 to 2.4, 5.1 to 5.4, 6.1 (Tables 3 and 4), 7, 8, 12.3, 14 (Tables 5 and 6). Retrieved 2026-12-14. | [6] Expanded indication and efficacy paragraphs. Retrieved 2026-12-14. | [23] Abstract only (Methods and Results). Retrieved 2026-12-14.",
+      "verification": "author-source-checked-review-pending"
+    },
+    {
+      "id": "evidence-line-132",
+      "file": "evidence.md",
+      "section": "Landmark evidence",
+      "source_line": 132,
+      "text": "| SOHO-01 (sevabertinib) | HER2-mutant NSCLC, ECOG 0 to 1; treated stable brain metastases allowed; symptomatic CNS, significant cardiac disease and steroid-dependent ILD excluded. Cohorts D (pretreated, HER2-naive), E (post-ADC), F (untreated) | NEJM (cutoff 27 Jun 2025): D 81, E 55, F 73. Label (TKD, nonsquamous): D 70, E 52, F 69 | 20 mg twice daily until progression | None (single-arm) | NEJM ORR D 64% (53 to 75), E 38% (25 to 52), F 71% (59 to 81); PFS D 8.3 months (6.9 to 12.3), E 5.5 months, F immature. Label ORR F 75%, D 71%, E 38% [^3][^24] | NEJM DOR D 9.2 months (6.3 to 13.5), E 8.5, F 11.0. Median follow-up D 13.8, E 11.7, F 9.9 months [^24] | Drug-related grade ≥3 31%; diarrhea 84% to 91% (grade ≥3 5% to 23%); drug-related discontinuation 3% [^24] | Reversible TKI; diarrhea dominates. Label and NEJM denominators differ; do not combine [^3][^24] |",
+      "source_ids": [
+        "s3",
+        "s24"
+      ],
+      "location": "[3] Sections 1, 2.1 to 2.4, 5.1 to 5.7, 6.1 (Tables 4 and 5), 7, 8, 12.3, 14.1 (Tables 8 and 9). Retrieved 2026-12-14. | [24] Abstract only (Methods and Results). Retrieved 2026-12-14.",
+      "verification": "author-source-checked-review-pending"
+    },
+    {
+      "id": "evidence-line-133",
+      "file": "evidence.md",
+      "section": "Landmark evidence",
+      "source_line": 133,
+      "text": "| DESTINY-Lung01 cohorts 1 and 1A (HER2 overexpression) | Nonsquamous, IHC 3+ or 2+ without known HER2 mutation, pretreated, ECOG 0 to 1 | 49 (6.4 mg/kg) and 41 (5.4 mg/kg); full analysis set | Every 3 weeks until progression | None (single-arm) | ICR ORR 26.5% (15.0 to 41.1) and 34.1% (20.1 to 50.6) [^17] | Median follow-up 12.0 and 10.6 months; DOR not in abstract [^17] | Drug-related ILD 20% and 5%, with grade 5 events in both cohorts [^17] | Overexpression responds less than mutation. Label IHC 3+ NSCLC subset (n=17) ORR 52.9% [^1][^17] |",
+      "source_ids": [
+        "s1",
+        "s17"
+      ],
+      "location": "[1] Boxed warning; sections 1.4, 1.6, 2.1 to 2.4 (Tables 1 to 3), 5.1 to 5.4, 6.1 (DESTINY-Lung02 Tables 20 and 21; IHC 3+ safety), 8.2, 8.3, 8.6, 8.7, 14.4 (Table 34), 14.6 (Tables 36 and 37). Retrieved 2026-12-14. | [17] Abstract only. Retrieved 2026-12-14.",
+      "verification": "author-source-checked-review-pending"
+    },
+    {
+      "id": "evidence-line-134",
+      "file": "evidence.md",
+      "section": "Landmark evidence",
+      "source_line": 134,
+      "text": "| Historical HER2 agents (not FDA-approved for lung) | Pretreated or untreated HER2-mutant (poziotinib: exon 20 insertions after prior therapy, ZENITH20-2; treatment-naive exon 20 mutations, ZENITH20-4) | Poziotinib n=90 pretreated and n=80 untreated; pyrotinib n=60; T-DM1 n=18; afatinib n=13 | Daily oral TKI or T-DM1 3.6 mg/kg every 3 weeks | None (single-arm) | ORR: poziotinib 27.8% and 39%; pyrotinib 30.0%; T-DM1 44% (22 to 69). Afatinib NICHE stopped at stage 1: 7/13 disease control at 12 weeks [^27][^28][^29][^30][^31] | DOR: poziotinib 5.1 and 5.7 months; pyrotinib 6.9 months; T-DM1 DOR not in abstract (PFS 5 months) [^27][^28][^29][^30] | Poziotinib grade ≥3 rash 48.9% with 76.7% dose reduced; pyrotinib grade 3 diarrhea 20.0% [^27][^29] | Short responses and EGFR-type toxicity; superseded by labeled agents [^27][^28][^29][^30][^31] |",
+      "source_ids": [
+        "s27",
+        "s28",
+        "s29",
+        "s30",
+        "s31"
+      ],
+      "location": "[27] Abstract. Retrieved 2026-12-14. | [28] Abstract. Retrieved 2026-12-14. | [29] Abstract only. Retrieved 2026-12-14. | [30] Abstract only. Retrieved 2026-12-14. | [31] Abstract only. Retrieved 2026-12-14.",
+      "verification": "author-source-checked-review-pending"
+    },
+    {
+      "id": "evidence-line-135",
+      "file": "evidence.md",
+      "section": "Landmark evidence",
+      "source_line": 135,
+      "text": "| Immunotherapy in HER2-mutant NSCLC (contrary evidence) | Retrospective registries | IMMUNOTARGET 29 HER2 patients (ICI monotherapy); German network 27 first-line (ICI ± chemotherapy) and 34 later-line ICI | PD-1/PD-L1 alone or with platinum doublet | None (retrospective, no control) | ICI alone ORR 7% (IMMUNOTARGET) and 16% (later line); first-line ICI-chemotherapy ORR 52%, median PFS 6 months. Japanese registry (n=69, first-line pembrolizumab-pemetrexed-platinum): median time to treatment failure 6.0 months with vs 7.6 months without TP53 truncating mutations [^33][^34][^36] | Not reported [^33][^34] | Not reported by driver [^33] | Chemoimmunotherapy is the active non-HER2 benchmark; ICI monotherapy is weak [^33][^34] |",
+      "source_ids": [
+        "s33",
+        "s34",
+        "s36"
+      ],
+      "location": "[33] Abstract. Retrieved 2026-12-14. | [34] Abstract only. Retrieved 2026-12-14. | [36] Abstract only. Retrieved 2026-12-14.",
+      "verification": "author-source-checked-review-pending"
+    },
+    {
+      "id": "evidence-line-137",
+      "file": "evidence.md",
+      "section": "Landmark evidence",
+      "source_line": 137,
+      "text": "- Supporting 5.4 mg/kg data: DESTINY-Lung05 (China, single-arm, n=72 pretreated) ICR ORR 56.9% (44.7 to 68.6), PFS 9.9 months, adjudicated ILD 12.5%; not pooled with DESTINY-Lung02. [^44]",
+      "source_ids": [
+        "s44"
+      ],
+      "location": "[44] Abstract only. Retrieved 2026-12-14.",
+      "verification": "author-source-checked-review-pending"
+    },
+    {
+      "id": "evidence-line-138",
+      "file": "evidence.md",
+      "section": "Landmark evidence",
+      "source_line": 138,
+      "text": "- Negative boundary: no completed randomized comparison exists for any HER2 TKI; DESTINY-Lung04 has not shown OS benefit at its first interim analysis (46.9% maturity, no formal hypothesis testing) and is unpublished; activity after HER2 TKI failure and after T-DXd ILD is essentially unstudied. [^2][^3][^19][^50]",
+      "source_ids": [
+        "s2",
+        "s3",
+        "s19",
+        "s50"
+      ],
+      "location": "[2] Sections 1, 2.1 to 2.4, 5.1 to 5.4, 6.1 (Tables 3 and 4), 7, 8, 12.3, 14 (Tables 5 and 6). Retrieved 2026-12-14. | [3] Sections 1, 2.1 to 2.4, 5.1 to 5.7, 6.1 (Tables 4 and 5), 7, 8, 12.3, 14.1 (Tables 8 and 9). Retrieved 2026-12-14. | [19] Secondary news report; Study Methods and Key Findings paragraphs. Primary congress abstract not retrieved. Retrieved 2026-12-14. | [50] Secondary news report of IASLC WCLC 2026; dose, cutoff and follow-up paragraphs and OS section (first interim analysis, 46.9% maturity, no formal hypothesis testing; subsequent HER2-directed therapy 48.0% vs 22.9%). Retrieved 2026-12-14.",
+      "verification": "author-source-checked-review-pending"
+    },
+    {
+      "id": "evidence-line-142",
+      "file": "evidence.md",
+      "section": "Eligibility and analyzed subsets",
+      "source_line": 142,
+      "text": "- DESTINY-Lung01 (enrolled May 2018 to July 2020): unresectable or metastatic nonsquamous NSCLC relapsed on or refractory to standard treatment; 95% prior platinum, 66% prior anti-PD-(L)1, 14% prior HER2 TKI; local tissue mutation testing; enrollment expanded from 40 to 90 by protocol amendment. Efficacy and safety in all 91 treated. [^13]",
+      "source_ids": [
+        "s13"
+      ],
+      "location": "[13] Author manuscript full text: Methods, Results, Table 1, Discussion. Supplement not retrieved. Retrieved 2026-12-14.",
+      "verification": "author-source-checked-review-pending"
+    },
+    {
+      "id": "evidence-line-143",
+      "file": "evidence.md",
+      "section": "Eligibility and analyzed subsets",
+      "source_line": 143,
+      "text": "- DESTINY-Lung02 (enrolled March 2021 to March 2022): ≥1 prior platinum regimen in the metastatic or locally advanced setting; measurable by BICR; stable brain metastases allowed; ILD requiring steroids excluded; 74% prior anti-PD-(L)1. Efficacy in all randomized (one 5.4 mg/kg patient untreated). The label efficacy population is the 102 randomized to 5.4 mg/kg, reported at the final analysis. [^1][^14][^15]",
+      "source_ids": [
+        "s1",
+        "s14",
+        "s15"
+      ],
+      "location": "[1] Boxed warning; sections 1.4, 1.6, 2.1 to 2.4 (Tables 1 to 3), 5.1 to 5.4, 6.1 (DESTINY-Lung02 Tables 20 and 21; IHC 3+ safety), 8.2, 8.3, 8.6, 8.7, 14.4 (Table 34), 14.6 (Tables 36 and 37). Retrieved 2026-12-14. | [14] Open-access full text: Methods, Results, Safety, Discussion; Figure 1 (prior HER2 TKI row) and Table 1. Supplement and protocol not retrieved. Retrieved 2026-12-14. | [15] Abstract only; corrigendum (PMID 41729148) has no abstract and was not read. Retrieved 2026-12-14.",
+      "verification": "author-source-checked-review-pending"
+    },
+    {
+      "id": "evidence-line-144",
+      "file": "evidence.md",
+      "section": "Eligibility and analyzed subsets",
+      "source_line": 144,
+      "text": "- DESTINY-Lung04 (start October 2021; 454 enrolled): eligibility from the current registry only; the protocol version for the enrollment period was not retrieved. [^21]",
+      "source_ids": [
+        "s21"
+      ],
+      "location": "[21] Status, arms, primary outcome, eligibility. Current registry only. Retrieved 2026-12-14.",
+      "verification": "author-source-checked-review-pending"
+    },
+    {
+      "id": "evidence-line-145",
+      "file": "evidence.md",
+      "section": "Eligibility and analyzed subsets",
+      "source_line": 145,
+      "text": "- Beamion LUNG-1 (start July 2021): cohort 1 was initially randomized 120 versus 240 mg; cohorts 3 and 5 started at 240 mg, then all moved to 120 mg after an interim analysis. Label untreated set: 72 with no prior systemic therapy for advanced disease; pretreated set: 71, all prior platinum, 78% prior anti-PD-(L)1, no prior HER2 TKI or ADC. The registry permits ECOG 2 only in cohorts 6, 7 and 9, which are outside the label sets. [^2][^22][^25]",
+      "source_ids": [
+        "s2",
+        "s22",
+        "s25"
+      ],
+      "location": "[2] Sections 1, 2.1 to 2.4, 5.1 to 5.4, 6.1 (Tables 3 and 4), 7, 8, 12.3, 14 (Tables 5 and 6). Retrieved 2026-12-14. | [22] Abstract only (Methods and Results). Retrieved 2026-12-14. | [25] Status, cohorts, eligibility. Current registry only. Retrieved 2026-12-14.",
+      "verification": "author-source-checked-review-pending"
+    },
+    {
+      "id": "evidence-line-146",
+      "file": "evidence.md",
+      "section": "Eligibility and analyzed subsets",
+      "source_line": 146,
+      "text": "- SOHO-01 (start October 2021): Groups D and E required progression after ≥1 prior systemic therapy; Group F no prior systemic therapy for advanced disease. The label reports 7% prior platinum and 2.9% prior immunotherapy in Group F; the source does not say whether this was perioperative. [^3][^26]",
+      "source_ids": [
+        "s3",
+        "s26"
+      ],
+      "location": "[3] Sections 1, 2.1 to 2.4, 5.1 to 5.7, 6.1 (Tables 4 and 5), 7, 8, 12.3, 14.1 (Tables 8 and 9). Retrieved 2026-12-14. | [26] Status, groups, eligibility. Current registry only. Retrieved 2026-12-14.",
+      "verification": "author-source-checked-review-pending"
+    },
+    {
+      "id": "evidence-line-147",
+      "file": "evidence.md",
+      "section": "Eligibility and analyzed subsets",
+      "source_line": 147,
+      "text": "- Gaps: historical protocols and supplements for Beamion LUNG-1, SOHO-01 and DESTINY-Lung04 were not retrieved; amendment-to-enrollment mapping is not certified. DESTINY-PanTumor02 excluded NSCLC, so the IHC 3+ lung evidence comes only from DESTINY-Lung01 (n=17). [^1][^18][^21][^25][^26]",
+      "source_ids": [
+        "s1",
+        "s18",
+        "s21",
+        "s25",
+        "s26"
+      ],
+      "location": "[1] Boxed warning; sections 1.4, 1.6, 2.1 to 2.4 (Tables 1 to 3), 5.1 to 5.4, 6.1 (DESTINY-Lung02 Tables 20 and 21; IHC 3+ safety), 8.2, 8.3, 8.6, 8.7, 14.4 (Table 34), 14.6 (Tables 36 and 37). Retrieved 2026-12-14. | [18] Full text: eligibility (NSCLC excluded), results. Retrieved 2026-12-14. | [21] Status, arms, primary outcome, eligibility. Current registry only. Retrieved 2026-12-14. | [25] Status, cohorts, eligibility. Current registry only. Retrieved 2026-12-14. | [26] Status, groups, eligibility. Current registry only. Retrieved 2026-12-14.",
+      "verification": "author-source-checked-review-pending"
+    },
+    {
+      "id": "evidence-line-153",
+      "file": "evidence.md",
+      "section": "Upcoming research",
+      "source_line": 153,
+      "text": "| DESTINY-Lung04, NCT05048797 | Phase 3, first-line T-DXd vs pembrolizumab, platinum and pemetrexed; BICR PFS | Primary completion 9 June 2026; congress-only results (WCLC 2026); no posted results; OS follow-up pending [^19][^21] |",
+      "source_ids": [
+        "s19",
+        "s21"
+      ],
+      "location": "[19] Secondary news report; Study Methods and Key Findings paragraphs. Primary congress abstract not retrieved. Retrieved 2026-12-14. | [21] Status, arms, primary outcome, eligibility. Current registry only. Retrieved 2026-12-14.",
+      "verification": "author-source-checked-review-pending"
+    },
+    {
+      "id": "evidence-line-154",
+      "file": "evidence.md",
+      "section": "Upcoming research",
+      "source_line": 154,
+      "text": "| Beamion LUNG-2, NCT06151574 | Phase 3, first-line zongertinib vs pembrolizumab with platinum-pemetrexed; BICR PFS; 428 enrolled | Active, not recruiting; estimated primary completion 10 Dec 2026; FDA confirmatory trial [^9][^46] |",
+      "source_ids": [
+        "s9",
+        "s46"
+      ],
+      "location": "[9] Enhertu, Hernexeos and Hyrnuo rows with postmarketing requirements. Retrieved 2026-12-14. | [46] Status, arms, primary outcome, eligibility. Retrieved 2026-12-14.",
+      "verification": "author-source-checked-review-pending"
+    },
+    {
+      "id": "evidence-line-155",
+      "file": "evidence.md",
+      "section": "Upcoming research",
+      "source_line": 155,
+      "text": "| SOHO-02, NCT06452277 | Phase 3, first-line sevabertinib vs pembrolizumab with platinum chemotherapy; BICR PFS | Recruiting; estimated primary completion 28 Oct 2027; FDA confirmatory trial [^9][^47] |",
+      "source_ids": [
+        "s9",
+        "s47"
+      ],
+      "location": "[9] Enhertu, Hernexeos and Hyrnuo rows with postmarketing requirements. Retrieved 2026-12-14. | [47] Status, arms, primary outcome, eligibility. Retrieved 2026-12-14.",
+      "verification": "author-source-checked-review-pending"
+    },
+    {
+      "id": "evidence-line-156",
+      "file": "evidence.md",
+      "section": "Upcoming research",
+      "source_line": 156,
+      "text": "| DESTINY-Lung06, NCT06899126 | Phase 3, first-line T-DXd 5.4 mg/kg plus pembrolizumab vs pembrolizumab with platinum-pemetrexed in previously untreated nonsquamous NSCLC with centrally confirmed HER2 overexpression (≥25% of tumor cells with moderate or strong membrane staining), PD-L1 TPS <50%, and no known HER2 mutation on existing local testing | Trial in progress; planned about 686 patients [^48] |",
+      "source_ids": [
+        "s48"
+      ],
+      "location": "[48] Trial-in-progress article, open-access full text (PMC13750221): Study design and Key eligibility criteria paragraphs. Retrieved 2026-12-14.",
+      "verification": "author-source-checked-review-pending"
+    },
+    {
+      "id": "evidence-line-165",
+      "file": "evidence.md",
+      "section": "Guideline references",
+      "source_line": 165,
+      "text": "- CAP/IASLC/AMP 2018 molecular testing guideline (abstract) informs testing scope. ESMO and ASCO HER2 recommendations were not reviewed. [^40]",
+      "source_ids": [
+        "s40"
+      ],
+      "location": "[40] Abstract only. Retrieved 2026-12-14.",
+      "verification": "author-source-checked-review-pending"
+    },
+    {
+      "id": "dotphrase-line-2",
+      "file": "dotphrase.md",
+      "section": "Epic trigger",
+      "source_line": 2,
+      "text": "- Counseling. Advanced HER2 (ERBB2)-mutant NSCLC; goal is prolonged disease control, not cure. HER2 pill and second-line T-DXd results are single-arm with no randomized comparator, and all three US approvals are accelerated approvals pending confirmatory trials. With no prior treatment, tumors shrank in about 76 in 100 with zongertinib and 75 in 100 with sevabertinib. After prior chemotherapy (almost all platinum), about 75 in 100 with zongertinib and 71 in 100 with sevabertinib in patients with no prior HER2 drug, and 50 in 100 with T-DXd 5.4 mg/kg (responses lasted a median of 12.6 months). After a HER2 antibody-drug conjugate such as T-DXd, about 44 in 100 (zongertinib) and 38 in 100 (sevabertinib). These trials differ and cannot rank the drugs. A first-line T-DXd trial (DESTINY-Lung04), so far only presented at a congress and reported secondhand, improved progression-free survival over chemotherapy-immunotherapy; survival at an early interim look (about half of expected events, not formally tested) did not favor T-DXd; the investigators suggested this may partly reflect that more patients in the comparison group later received HER2 drugs. Lung inflammation occurred in about 21 in 100 with T-DXd vs about 2 in 100 with chemotherapy-immunotherapy. It is not an approved first-line use. Discussed lung inflammation risk (about 15 in 100 with second-line T-DXd, about 1 to 2 in 100 with the pills), diarrhea, and liver and heart monitoring. [^1][^2][^3][^19][^50][^51]",
+      "source_ids": [
+        "s1",
+        "s2",
+        "s3",
+        "s19",
+        "s50",
+        "s51"
+      ],
+      "location": "[1] Boxed warning; sections 1.4, 1.6, 2.1 to 2.4 (Tables 1 to 3), 5.1 to 5.4, 6.1 (DESTINY-Lung02 Tables 20 and 21; IHC 3+ safety), 8.2, 8.3, 8.6, 8.7, 14.4 (Table 34), 14.6 (Tables 36 and 37). Retrieved 2026-12-14. | [2] Sections 1, 2.1 to 2.4, 5.1 to 5.4, 6.1 (Tables 3 and 4), 7, 8, 12.3, 14 (Tables 5 and 6). Retrieved 2026-12-14. | [3] Sections 1, 2.1 to 2.4, 5.1 to 5.7, 6.1 (Tables 4 and 5), 7, 8, 12.3, 14.1 (Tables 8 and 9). Retrieved 2026-12-14. | [19] Secondary news report; Study Methods and Key Findings paragraphs. Primary congress abstract not retrieved. Retrieved 2026-12-14. | [50] Secondary news report of IASLC WCLC 2026; dose, cutoff and follow-up paragraphs and OS section (first interim analysis, 46.9% maturity, no formal hypothesis testing; subsequent HER2-directed therapy 48.0% vs 22.9%). Retrieved 2026-12-14. | [51] Secondary news report; dose, follow-up, overall survival (administrative analysis, no formal hypothesis testing) and Subsequent Therapy paragraphs (HER2-directed 48.0% vs 23.3%). Retrieved 2026-12-14.",
+      "verification": "author-source-checked-review-pending"
+    },
+    {
+      "id": "dotphrase-line-3",
+      "file": "dotphrase.md",
+      "section": "Epic trigger",
+      "source_line": 3,
+      "text": "- Decision. HER2 variant, domain (tyrosine kinase domain vs extracellular or transmembrane), assay and specimen ***. Histology (squamous excluded from both pill labels) ***. Brain MRI result and whether lesions are treated, stable or active ***. Prior chemotherapy, immunotherapy, HER2 pill and T-DXd with dates and reason stopped (progression vs intolerance vs lung inflammation) ***. Chosen treatment ***. Label boundaries: zongertinib and sevabertinib need a tyrosine kinase domain mutation, any line; T-DXd for HER2 mutation needs a prior systemic therapy; T-DXd for HER2 IHC 3+ without mutation needs prior treatment and no satisfactory alternative. HER2 IHC is not a substitute for mutation testing. [^1][^2][^3][^13]",
+      "source_ids": [
+        "s1",
+        "s2",
+        "s3",
+        "s13"
+      ],
+      "location": "[1] Boxed warning; sections 1.4, 1.6, 2.1 to 2.4 (Tables 1 to 3), 5.1 to 5.4, 6.1 (DESTINY-Lung02 Tables 20 and 21; IHC 3+ safety), 8.2, 8.3, 8.6, 8.7, 14.4 (Table 34), 14.6 (Tables 36 and 37). Retrieved 2026-12-14. | [2] Sections 1, 2.1 to 2.4, 5.1 to 5.4, 6.1 (Tables 3 and 4), 7, 8, 12.3, 14 (Tables 5 and 6). Retrieved 2026-12-14. | [3] Sections 1, 2.1 to 2.4, 5.1 to 5.7, 6.1 (Tables 4 and 5), 7, 8, 12.3, 14.1 (Tables 8 and 9). Retrieved 2026-12-14. | [13] Author manuscript full text: Methods, Results, Table 1, Discussion. Supplement not retrieved. Retrieved 2026-12-14.",
+      "verification": "author-source-checked-review-pending"
+    },
+    {
+      "id": "dotphrase-line-4",
+      "file": "dotphrase.md",
+      "section": "Epic trigger",
+      "source_line": 4,
+      "text": "- Labs/NGS. Tissue NGS including ERBB2 ***. Plasma used to rule in; tissue if plasma negative (sevabertinib selection is tissue only) ***. Baseline LVEF for all three ***. Chest CT review for prior or current ILD ***. Baseline per drug: CBC (T-DXd); liver tests and bilirubin (zongertinib, sevabertinib); amylase and lipase (sevabertinib); renal function ***. [^1][^2][^3][^12][^40]",
+      "source_ids": [
+        "s1",
+        "s2",
+        "s3",
+        "s12",
+        "s40"
+      ],
+      "location": "[1] Boxed warning; sections 1.4, 1.6, 2.1 to 2.4 (Tables 1 to 3), 5.1 to 5.4, 6.1 (DESTINY-Lung02 Tables 20 and 21; IHC 3+ safety), 8.2, 8.3, 8.6, 8.7, 14.4 (Table 34), 14.6 (Tables 36 and 37). Retrieved 2026-12-14. | [2] Sections 1, 2.1 to 2.4, 5.1 to 5.4, 6.1 (Tables 3 and 4), 7, 8, 12.3, 14 (Tables 5 and 6). Retrieved 2026-12-14. | [3] Sections 1, 2.1 to 2.4, 5.1 to 5.7, 6.1 (Tables 4 and 5), 7, 8, 12.3, 14.1 (Tables 8 and 9). Retrieved 2026-12-14. | [12] ERBB2 NSCLC rows for Enhertu, Hernexeos and Hyrnuo. Retrieved 2026-12-14. | [40] Abstract only. Retrieved 2026-12-14.",
+      "verification": "author-source-checked-review-pending"
+    },
+    {
+      "id": "dotphrase-line-5",
+      "file": "dotphrase.md",
+      "section": "Epic trigger",
+      "source_line": 5,
+      "text": "- Meds. Agent and dose ***. T-DXd 5.4 mg/kg IV every 3 weeks with antiemetic prophylaxis; missed dose given as soon as possible, then every 3 weeks. Zongertinib 120 mg daily (180 mg if 90 kg or more), with or without food; missed dose only if within 12 hours. Sevabertinib 20 mg twice daily with food; missed dose taken before the next scheduled dose, never doubled. Loperamide supply with sevabertinib ***. Interaction review (zongertinib: strong CYP3A inducers, BCRP substrates such as rosuvastatin; sevabertinib: strong or moderate CYP3A inhibitors and inducers, sensitive CYP3A and P-gp substrates) ***. Renal and hepatic dose review ***. [^1][^2][^3]",
+      "source_ids": [
+        "s1",
+        "s2",
+        "s3"
+      ],
+      "location": "[1] Boxed warning; sections 1.4, 1.6, 2.1 to 2.4 (Tables 1 to 3), 5.1 to 5.4, 6.1 (DESTINY-Lung02 Tables 20 and 21; IHC 3+ safety), 8.2, 8.3, 8.6, 8.7, 14.4 (Table 34), 14.6 (Tables 36 and 37). Retrieved 2026-12-14. | [2] Sections 1, 2.1 to 2.4, 5.1 to 5.4, 6.1 (Tables 3 and 4), 7, 8, 12.3, 14 (Tables 5 and 6). Retrieved 2026-12-14. | [3] Sections 1, 2.1 to 2.4, 5.1 to 5.7, 6.1 (Tables 4 and 5), 7, 8, 12.3, 14.1 (Tables 8 and 9). Retrieved 2026-12-14.",
+      "verification": "author-source-checked-review-pending"
+    },
+    {
+      "id": "dotphrase-line-6",
+      "file": "dotphrase.md",
+      "section": "Epic trigger",
+      "source_line": 6,
+      "text": "- Safety. Call the same day for new or worse cough, breathlessness or fever; diarrhea that is severe or lasts 2 days or more despite loperamide; yellow skin or dark urine; leg swelling, palpitations or breathlessness on exertion; new eye pain or vision change on sevabertinib. Contraception and no breastfeeding: T-DXd 7 months for females of reproductive potential and 4 months for men with female partners of reproductive potential; zongertinib 2 weeks; sevabertinib 1 week ***. [^1][^2][^3]",
+      "source_ids": [
+        "s1",
+        "s2",
+        "s3"
+      ],
+      "location": "[1] Boxed warning; sections 1.4, 1.6, 2.1 to 2.4 (Tables 1 to 3), 5.1 to 5.4, 6.1 (DESTINY-Lung02 Tables 20 and 21; IHC 3+ safety), 8.2, 8.3, 8.6, 8.7, 14.4 (Table 34), 14.6 (Tables 36 and 37). Retrieved 2026-12-14. | [2] Sections 1, 2.1 to 2.4, 5.1 to 5.4, 6.1 (Tables 3 and 4), 7, 8, 12.3, 14 (Tables 5 and 6). Retrieved 2026-12-14. | [3] Sections 1, 2.1 to 2.4, 5.1 to 5.7, 6.1 (Tables 4 and 5), 7, 8, 12.3, 14.1 (Tables 8 and 9). Retrieved 2026-12-14.",
+      "verification": "author-source-checked-review-pending"
+    },
+    {
+      "id": "dotphrase-line-7",
+      "file": "dotphrase.md",
+      "section": "Epic trigger",
+      "source_line": 7,
+      "text": "- Follow-up. T-DXd: CBC before each dose, LVEF at regular intervals, stop permanently for grade 2 or higher ILD. Zongertinib: liver tests every 2 weeks for 12 weeks, then monthly; grade 2 ILD hold until resolved then reduce, stop for grade 3 to 4 or recurrent ILD. Sevabertinib: liver tests every 2 weeks for the first month, then monthly; amylase and lipase regularly; stop permanently for ILD of any grade. LVEF at regular intervals on both pills. Imaging and brain MRI interval ***; DESTINY-Lung02 imaged every 6 weeks. Continue while effective and tolerated; no planned stop. [^1][^2][^3][^14]",
+      "source_ids": [
+        "s1",
+        "s2",
+        "s3",
+        "s14"
+      ],
+      "location": "[1] Boxed warning; sections 1.4, 1.6, 2.1 to 2.4 (Tables 1 to 3), 5.1 to 5.4, 6.1 (DESTINY-Lung02 Tables 20 and 21; IHC 3+ safety), 8.2, 8.3, 8.6, 8.7, 14.4 (Table 34), 14.6 (Tables 36 and 37). Retrieved 2026-12-14. | [2] Sections 1, 2.1 to 2.4, 5.1 to 5.4, 6.1 (Tables 3 and 4), 7, 8, 12.3, 14 (Tables 5 and 6). Retrieved 2026-12-14. | [3] Sections 1, 2.1 to 2.4, 5.1 to 5.7, 6.1 (Tables 4 and 5), 7, 8, 12.3, 14.1 (Tables 8 and 9). Retrieved 2026-12-14. | [14] Open-access full text: Methods, Results, Safety, Discussion; Figure 1 (prior HER2 TKI row) and Table 1. Supplement and protocol not retrieved. Retrieved 2026-12-14.",
+      "verification": "author-source-checked-review-pending"
+    }
+  ],
+  "readouts": [
+    {
+      "id": "dl01-mut",
+      "trial": "DESTINY-Lung01 cohort 2",
+      "n": "91 enrolled and treated",
+      "population": "Metastatic nonsquamous HER2-mutant NSCLC refractory to standard therapy; ECOG 0-1; 95% prior platinum, 66% prior anti-PD-(L)1, 14% prior HER2 TKI",
+      "design": "Phase 2, single-arm",
+      "intervention": "T-DXd 6.4 mg/kg q3w",
+      "comparator": "None",
+      "endpoint": "ICR confirmed ORR",
+      "result": "ORR 55% (44-65); DOR 9.3 mo (5.7-14.7); PFS 8.2 mo (6.0-11.9); OS 17.8 mo (13.8-22.1); follow-up 13.1 mo; drug-related grade >=3 46%; adjudicated ILD 26% (2 grade 5). Cutoff 3 May 2021",
+      "source_ids": [
+        "s13"
+      ],
+      "location": "NEJM 2022 Results, Table 1 (PMC9066448)",
+      "verification": "author-source-checked-review-pending"
+    },
+    {
+      "id": "dl02-primary",
+      "trial": "DESTINY-Lung02 primary",
+      "n": "152 randomized (102 at 5.4, 50 at 6.4); safety 101/50",
+      "population": "HER2-mutant mNSCLC after >=1 platinum; stable brain metastases allowed; ECOG 0-1",
+      "design": "Phase 2, blinded 2:1 dose randomization, not powered for dose comparison",
+      "intervention": "T-DXd 5.4 or 6.4 mg/kg q3w",
+      "comparator": "Other dose only",
+      "endpoint": "BICR confirmed ORR",
+      "result": "5.4: ORR 49.0% (39.0-59.1), DOR 16.8 mo (6.4-NE), PFS 9.9 mo (7.4-NE), OS 19.5 mo (13.6-NE). 6.4: ORR 56.0% (41.3-70.0), PFS 15.4 mo (8.3-NE). ILD 12.9% vs 28.0%. Cutoff 23 Dec 2022",
+      "source_ids": [
+        "s14"
+      ],
+      "location": "JCO 2023 Results, Safety (PMC10617843)",
+      "verification": "author-source-checked-review-pending"
+    },
+    {
+      "id": "dl02-final",
+      "trial": "DESTINY-Lung02 final",
+      "n": "102 / 50; safety 101 / 50",
+      "population": "As primary",
+      "design": "As primary",
+      "intervention": "As primary",
+      "comparator": "Other dose only",
+      "endpoint": "BICR confirmed ORR",
+      "result": "ORR 50.0% (51/102; 39.9-60.1) vs 56.0% (28/50; 41.3-70.0); drug-related grade >=3 39.6% vs 60.0%; adjudicated ILD 14.9% vs 32.0%, one grade 5 each; follow-up 15.8 vs 16.5 mo. Cutoff 25 Aug 2023. Label: ORR 50.0%, DOR 12.6 mo (6.4-NE)",
+      "source_ids": [
+        "s15",
+        "s1"
+      ],
+      "location": "JTO 2025 abstract Results; USPI 14.4 Table 34",
+      "verification": "author-source-checked-review-pending"
+    },
+    {
+      "id": "dl04",
+      "trial": "DESTINY-Lung04",
+      "n": "454 randomized 1:1",
+      "population": "Treatment-naive nonsquamous NSCLC with HER2 exon 19/20 mutation; ECOG 0-1; untreated brain metastases and ILD history excluded (current registry)",
+      "design": "Phase 3 randomized open-label; congress-only, secondary reports",
+      "intervention": "T-DXd 5.4 mg/kg q3w",
+      "comparator": "Pembrolizumab + platinum + pemetrexed",
+      "endpoint": "BICR PFS",
+      "result": "Cutoff 9 Jun 2026; median follow-up 21.6 vs 20.4 mo. PFS 14.3 (12.4-16.5) vs 8.3 mo (7.0-9.9), HR 0.63 (0.50-0.79); ORR 70% vs 44.5%; DOR 13.4 vs 9.7 mo; OS first interim analysis (46.9% maturity, no formal hypothesis testing) 29.3 vs 33.1 mo, HR 1.15 (0.88-1.52); subsequent HER2-directed therapy 48.0% (control) vs 22.9% (OncLive) or 23.3% (ASCO Post Nov) (T-DXd); investigator-assessed PFS2 22.7 vs 17.3 mo, HR 0.80 (0.62-1.02); adjudicated ILD 20.8% vs 2.3%; drug-related deaths 4 (all pneumonitis) vs 1 (sepsis). Comparator: pembrolizumab 200 mg q3w + platinum/pemetrexed up to 4 cycles then pemetrexed maintenance; T-DXd duration and pembrolizumab cap not stated in retrieved reports",
+      "source_ids": [
+        "s19",
+        "s20",
+        "s21",
+        "s50",
+        "s51"
+      ],
+      "location": "ASCO Post Sep Study Methods and Key Findings; OncLive 13 Sep 2026 dose, cutoff and OS paragraphs; ASCO Post 10 Nov 2026 follow-up, OS and Subsequent Therapy paragraphs; Dana-Farber release; NCT05048797 registry",
+      "verification": "author-source-checked-review-pending"
+    },
+    {
+      "id": "beamion-pretreated",
+      "trial": "Beamion LUNG-1 pretreated",
+      "n": "NEJM cohort 1 n=75 (120 mg), cohort 5 n=31, cohort 3 n=20; label n=71 and n=34",
+      "population": "Nonsquamous HER2-mutant after prior therapy; ILD history excluded",
+      "design": "Phase 1a/1b, single-arm cohorts",
+      "intervention": "Zongertinib 120 mg daily",
+      "comparator": "None",
+      "endpoint": "BICR ORR (cohorts 1, 5); investigator (cohort 3)",
+      "result": "NEJM: ORR 71% (60-80), DOR 14.1 mo (6.9-NE), PFS 12.4 mo (8.2-NE); cohort 5 48% (32-65); cohort 3 30% (15-52); no drug-related ILD. Label: 75% (63-83); post-ADC 44% (29-61), median DOR 5.4 mo. Cutoff 29 Nov 2024",
+      "source_ids": [
+        "s22",
+        "s2"
+      ],
+      "location": "NEJM 2025 abstract Results; Hernexeos USPI 14 Tables 5-6",
+      "verification": "author-source-checked-review-pending"
+    },
+    {
+      "id": "beamion-1l",
+      "trial": "Beamion LUNG-1 first line and active CNS",
+      "n": "Cohort 2 n=74 (label 72); cohort 4 n=30",
+      "population": "Previously untreated nonsquamous HER2-mutant; cohort 4 active brain metastases",
+      "design": "Phase 1b, single-arm cohorts",
+      "intervention": "Zongertinib 120 mg daily",
+      "comparator": "None",
+      "endpoint": "BICR ORR; intracranial ORR (RANO-BM) cohort 4",
+      "result": "ORR 76% (65-84), DOR 15.2 mo (9.8-NE), PFS 14.4 mo (11.1-NE); treatment-related grade >=3 19%; cohort 4 intracranial ORR 47% (30-64). Label: 76% (65-85). Cutoff 21 Aug 2025",
+      "source_ids": [
+        "s23",
+        "s2"
+      ],
+      "location": "NEJM 2026 abstract Results; Hernexeos USPI 14",
+      "verification": "author-source-checked-review-pending"
+    },
+    {
+      "id": "soho01",
+      "trial": "SOHO-01",
+      "n": "NEJM D 81, E 55, F 73; label D 70, E 52, F 69",
+      "population": "HER2-mutant NSCLC ECOG 0-1; treated stable asymptomatic brain metastases allowed",
+      "design": "Phase 1/2, single-arm cohorts",
+      "intervention": "Sevabertinib 20 mg BID",
+      "comparator": "None",
+      "endpoint": "BICR ORR",
+      "result": "NEJM ORR D 64% (53-75), E 38% (25-52), F 71% (59-81); PFS D 8.3 mo (6.9-12.3), E 5.5 mo; DOR D 9.2 mo (6.3-13.5), E 8.5, F 11.0. Label F 75% (64-85), D 71% (59-82), E 38% (25-53). Cutoff 27 Jun 2025",
+      "source_ids": [
+        "s24",
+        "s3"
+      ],
+      "location": "NEJM 2025 abstract Results; Hyrnuo USPI 14.1 Tables 8-9",
+      "verification": "author-source-checked-review-pending"
+    },
+    {
+      "id": "dl01-overexp",
+      "trial": "DESTINY-Lung01 cohorts 1 and 1A",
+      "n": "49 and 41 (full analysis set)",
+      "population": "Nonsquamous NSCLC, HER2 IHC 3+ or 2+ without known mutation, pretreated, ECOG 0-1",
+      "design": "Phase 2, single-arm, sequential cohorts",
+      "intervention": "T-DXd 6.4 or 5.4 mg/kg q3w",
+      "comparator": "None",
+      "endpoint": "ICR confirmed ORR",
+      "result": "ORR 26.5% (15.0-41.1) and 34.1% (20.1-50.6); drug-related ILD 20% and 5%. Label IHC 3+ NSCLC subset n=17 ORR 52.9% (27.8-77.0), DOR 6.9 mo",
+      "source_ids": [
+        "s17",
+        "s1"
+      ],
+      "location": "Lancet Oncol 2024 abstract Findings; Enhertu USPI 14.6",
+      "verification": "author-source-checked-review-pending"
+    },
+    {
+      "id": "historic",
+      "trial": "Poziotinib, pyrotinib, T-DM1, afatinib",
+      "n": "ZENITH20-2 90; ZENITH20-4 80; pyrotinib 60; T-DM1 18; NICHE 13",
+      "population": "HER2-mutant (poziotinib exon 20) NSCLC",
+      "design": "Single-arm phase 2",
+      "intervention": "Poziotinib; pyrotinib 400 mg/d; T-DM1 3.6 mg/kg q3w; afatinib",
+      "comparator": "None",
+      "endpoint": "ORR or disease control",
+      "result": "ORR 27.8%, 39%, 30.0%, 44% (22-69); NICHE 7/13 disease control at 12 weeks, stopped at stage 1",
+      "source_ids": [
+        "s27",
+        "s28",
+        "s29",
+        "s30",
+        "s31"
+      ],
+      "location": "Abstract Results of each",
+      "verification": "author-source-checked-review-pending"
+    },
+    {
+      "id": "ici",
+      "trial": "IMMUNOTARGET; German network",
+      "n": "HER2 n=29; 27 first-line, 34 later-line",
+      "population": "HER2-mutant NSCLC treated with ICI",
+      "design": "Retrospective registries",
+      "intervention": "ICI alone or with chemotherapy",
+      "comparator": "None",
+      "endpoint": "ORR, PFS",
+      "result": "ICI alone ORR 7%, PFS 2.5 mo (IMMUNOTARGET); first-line ICI-chemotherapy ORR 52%, PFS 6 mo; later-line ICI ORR 16%",
+      "source_ids": [
+        "s33",
+        "s34"
+      ],
+      "location": "Abstract Results",
+      "verification": "author-source-checked-review-pending"
+    }
+  ],
+  "regimens": [
+    {
+      "id": "tdxd",
+      "name": "trastuzumab deruxtecan (Enhertu)",
+      "population": "Adults, unresectable or metastatic NSCLC with activating HER2 mutation by FDA-authorized test after a prior systemic therapy (AA 2022); HER2 IHC 3+ solid tumors after prior treatment with no satisfactory alternative (AA 2024)",
+      "dose": "5.4 mg/kg IV",
+      "schedule": "Every 3 weeks; first infusion 90 min then 30 min; antiemetic prophylaxis",
+      "missed_dose": "Give as soon as possible; keep 3-week interval",
+      "duration": "Until progression or unacceptable toxicity",
+      "reductions": "4.4 then 3.2 mg/kg; then discontinue; no re-escalation",
+      "monitoring": "CBC before each dose; LVEF baseline and regular intervals; ILD symptoms",
+      "safety": "Boxed ILD and embryo-fetal toxicity; grade >=2 ILD permanent discontinuation; DESTINY-Lung02 label n=101 serious 40%, fatal 3%, discontinuation 17%, ILD 15%",
+      "source_ids": [
+        "s1"
+      ],
+      "location": "USPI Boxed warning, 1.4, 1.6, 2.2-2.3 Tables 2-3, 5.1-5.4, 6.1 Tables 20-21",
+      "verification": "author-source-checked-review-pending"
+    },
+    {
+      "id": "zongertinib",
+      "name": "zongertinib (Hernexeos)",
+      "population": "Adults, unresectable or metastatic nonsquamous NSCLC with HER2 TKD activating mutation by FDA-authorized test; any line (AA 8 Aug 2025; expanded 26 Feb 2026)",
+      "dose": "120 mg daily (<90 kg) or 180 mg (>=90 kg)",
+      "schedule": "Oral daily, with or without food",
+      "missed_dose": "Take if within 12 hours, else skip; no extra dose after vomiting",
+      "duration": "Until progression or unacceptable toxicity",
+      "reductions": "180 to 120 to 60 mg; 120 to 60 mg; discontinue if 60 mg not tolerated",
+      "monitoring": "Liver tests q2w x12 weeks then monthly; LVEF baseline and regular",
+      "safety": "Label n=177 serious 36%, fatal 0.6%, discontinuation 6%; diarrhea 56%; pooled hepatotoxicity 27%, ILD 2.1%, LVEF decrease 6%",
+      "source_ids": [
+        "s2",
+        "s5",
+        "s6"
+      ],
+      "location": "USPI 1, 2.2-2.4, 5.1-5.4, 6.1, 7; FDA notices",
+      "verification": "author-source-checked-review-pending"
+    },
+    {
+      "id": "sevabertinib",
+      "name": "sevabertinib (Hyrnuo)",
+      "population": "Adults, locally advanced or metastatic nonsquamous NSCLC with HER2 TKD activating mutation by FDA-authorized test; any line (AA 19 Nov 2025; expanded 9 Sep 2026)",
+      "dose": "20 mg BID",
+      "schedule": "Oral twice daily with food",
+      "missed_dose": "Take before next scheduled dose; do not double; no extra dose after vomiting",
+      "duration": "Until progression or unacceptable toxicity",
+      "reductions": "10 mg BID then 10 mg daily then discontinue",
+      "monitoring": "Liver tests q2w month 1 then monthly; amylase/lipase regularly; LVEF baseline and regular; ophthalmology for eye symptoms",
+      "safety": "Label n=191 serious 33%, fatal 0.5%, discontinuation 4.2%; diarrhea 90% (grade 3-4 14%); any-grade ILD permanent discontinuation; pooled ILD 1.4%, ocular 17%",
+      "source_ids": [
+        "s3",
+        "s7",
+        "s8"
+      ],
+      "location": "USPI 1, 2.1-2.4, 5.1-5.7, 6.1, 7; FDA notices",
+      "verification": "author-source-checked-review-pending"
+    }
+  ],
+  "eligibility_review": [
+    {
+      "trials": [
+        "DESTINY-Lung01",
+        "DESTINY-Lung02",
+        "DESTINY-Lung04",
+        "Beamion LUNG-1",
+        "SOHO-01",
+        "DESTINY-Lung01 cohorts 1/1A"
+      ],
+      "source_ids": [
+        "s1",
+        "s2",
+        "s3",
+        "s13",
+        "s14",
+        "s15",
+        "s17",
+        "s21",
+        "s22",
+        "s23",
+        "s24",
+        "s25",
+        "s26"
+      ],
+      "parent_eligibility": "DESTINY-Lung01: nonsquamous, relapsed/refractory to standard treatment, ECOG 0-1, asymptomatic brain metastases without steroids/anticonvulsants, prior HER2 antibody/ADC excluded, prior HER2 TKI allowed, steroid-treated or current ILD excluded (NEJM Methods). DESTINY-Lung02: >=1 prior platinum in metastatic/locally advanced setting, BICR-measurable, other drivers excluded, clinically active brain metastases excluded, stable allowed, steroid-requiring ILD excluded (JCO Methods; USPI 14.4 adds ECOG >1 excluded). DESTINY-Lung04: treatment-naive, exon 19/20 by tissue NGS or ctDNA, ECOG 0-1, LVEF >=50%, untreated brain metastases and ILD history excluded (current registry only). Beamion LUNG-1: stable brain metastases eligible, non-infectious ILD history excluded (USPI 14); ECOG 2 only cohorts 6/7/9 (registry); cohort 2 treatment-naive, cohort 4 active brain metastases (registry; NEJM 2026). SOHO-01: ECOG 0-1, treated stable asymptomatic brain metastases, symptomatic CNS, significant cardiac disease and steroid-dependent ILD excluded; D/E progression after >=1 prior systemic therapy, F no prior systemic therapy for advanced disease (USPI 14.1; registry).",
+      "enrolled_vs_analyzed": "DL01 91 enrolled = treated = analyzed (cutoff 3 May 2021). DL02 152 randomized; efficacy in randomized, safety 101/50; label uses final 5.4 mg/kg n=102; some patients had a prior HER2 TKI (Figure 1 per-patient row; no total reported) and prior topoisomerase I-payload ADC was excluded (registry). Beamion: NEJM cohort 1 n=75 at 120 mg vs label pretreated n=71 (no prior HER2 TKI/ADC), post-ADC NEJM n=31 vs label n=34; first-line NEJM n=74 vs label n=72. SOHO-01: NEJM D/E/F 81/55/73 vs label 70/52/69 (TKD nonsquamous). DL01 overexpression cohorts full analysis set 49/41; label IHC 3+ NSCLC n=17 centrally confirmed.",
+      "protocol_version_gaps": "Protocols and supplements were not retrieved for any trial. DL01 cohort expanded from 40 to 90 by amendment (NEJM Statistics). Beamion cohorts 3/5 started at 240 mg and moved to 120 mg after interim analysis (NEJM 2025 Methods). DESTINY-Lung04, Beamion LUNG-1 and SOHO-01 eligibility read from current registry versions, not enrollment-era protocol versions; mapping not certified."
+    }
+  ],
+  "limitations": [
+    "DESTINY-Lung04 is congress-only (WCLC 2026 PL03.08) and read through secondary reports (ASCO Post Sep and Nov 2026, OncLive, Dana-Farber); the primary abstract and slides were not retrieved. Dose (5.4 mg/kg q3w), cutoff (9 Jun 2026), follow-up and OS maturity (first interim, 46.9%, no formal hypothesis testing) come from OncLive and ASCO Post. Reports differ on subsequent HER2-directed therapy in the T-DXd arm (22.9% OncLive vs 23.3% ASCO Post); both are shown. Not a US-labeled use.",
+    "Beamion LUNG-1 (NEJM 2025, 2026), SOHO-01 (NEJM 2025), DESTINY-Lung02 final (JTO 2025), DESTINY-Lung01 overexpression (Lancet Oncol 2024), T-DM1, pyrotinib, afatinib, IMMUNOTARGET and Saalfeld were read as abstracts only; DESTINY-Lung02 final corrigendum (PMID 41729148) has no abstract and was not read.",
+    "FDA 11 Aug 2022 T-DXd HER2-mutant NSCLC approval notice not retrieved (URL returned Page Not Found); approval date taken from FDA ongoing accelerated-approval list.",
+    "DESTINY-PanTumor02 excluded NSCLC; no PanTumor02 lung cohort exists. Lung IHC 3+ evidence is the DESTINY-Lung01 subset (n=17) in the Enhertu label.",
+    "Label and publication denominators differ for Beamion LUNG-1 and SOHO-01; figures are reported separately, never pooled.",
+    "ESMO and ASCO HER2 NSCLC guidance not reviewed; CAP/IASLC/AMP 2018 read as abstract only.",
+    "Trial tumor-assessment intervals for Beamion LUNG-1, SOHO-01 and DESTINY-Lung04 not found in retrieved sources.",
+    "Approved 2026-12-14 at hash 4c77a941 by separate AI disease-specialist and journal-editor review agents (not human specialist sign-off); remaining minor findings are listed in review.json."
+  ],
+  "guideline_coverage": {
+    "nccn": "license-restricted-not-used-by-ai",
+    "version": null,
+    "bibliography_reconciled": false,
+    "note": "NCCN text was not opened, retrieved or used. No NCCN content, category or citation appears. Pending human/licensed review.",
+    "other": {
+      "cap_iaslc_amp_2018": "abstract read; testing scope",
+      "esmo": "not reviewed",
+      "asco": "not reviewed"
+    }
+  },
+  "coordinator_notices": {
+    "CURRENT_004": "Confirmed: Hyrnuo USPI v10 section 1 and FDA 9 Sep 2026 notice have no prior-therapy condition (Group F n=69, ORR 75%). Hernexeos USPI v7 section 1 and FDA 26 Feb 2026 notice have no prior-therapy condition (untreated n=72, ORR 76%). Both are limited to HER2 TKD activating mutations in nonsquamous NSCLC; the chapter does not extend them to HER2 IHC, amplification or non-TKD mutations."
+  },
+  "review_response": [
+    {
+      "finding": "her2-dl04-os-maturity-dose",
+      "severity": "major",
+      "status": "applied-adapted",
+      "note": "OncLive and ASCO Post Nov 2026 retrieved and read. Dose 5.4 mg/kg q3w, cutoff 9 Jun 2026, follow-up 21.6 vs 20.4 mo, first interim OS at 46.9% maturity with no formal testing confirmed. Subsequent HER2-directed therapy in T-DXd arm is 22.9% (OncLive) but 23.3% (ASCO Post); both shown. Added s50, s51; lines 58, 86, 128, 137, dotphrase counseling and limitations updated."
+    },
+    {
+      "finding": "her2-tki-lvef-holds",
+      "severity": "major",
+      "status": "applied",
+      "note": "Hernexeos and Hyrnuo section 2.3 Table 2 LV dysfunction rows confirmed verbatim; added to both monitoring rows (Hyrnuo resumes at next lower dose)."
+    },
+    {
+      "finding": "her2-seva-hepatic-stop",
+      "severity": "major",
+      "status": "applied",
+      "note": "Hyrnuo Table 2 hepatotoxicity rows confirmed; bilirubin condition and stop rule added."
+    },
+    {
+      "finding": "her2-zong-other-holds",
+      "severity": "minor",
+      "status": "applied",
+      "note": "Hernexeos Table 2 confirmed."
+    },
+    {
+      "finding": "her2-tdxd-other-holds",
+      "severity": "minor",
+      "status": "applied",
+      "note": "Enhertu Table 3 grade 4 thrombocytopenia and LVEF 40-45% with 10-20% fall rows confirmed."
+    },
+    {
+      "finding": "her2-seva-ocular-pancreas-grapefruit",
+      "severity": "minor",
+      "status": "applied",
+      "note": "Hyrnuo Table 2 ocular and pancreatic rows; grapefruit in section 17 and patient information."
+    },
+    {
+      "finding": "her2-groupD-platinum",
+      "severity": "minor",
+      "status": "applied",
+      "note": "Hyrnuo 14.1: Group D 94% prior platinum."
+    },
+    {
+      "finding": "her2-postADC-wording",
+      "severity": "minor",
+      "status": "applied",
+      "note": "Label cohorts defined by prior HER2 ADC."
+    },
+    {
+      "finding": "her2-ihc0-most",
+      "severity": "minor",
+      "status": "applied-adapted",
+      "note": "NEJM 2022 says responses in the majority of the small number with IHC 0; kept \"most\" with the 9 of 53 denominator."
+    },
+    {
+      "finding": "her2-li2016-denominator",
+      "severity": "minor",
+      "status": "applied",
+      "note": "Abstract: 4 of 148 mutated, none amplified."
+    },
+    {
+      "finding": "her2-cns-criteria",
+      "severity": "minor",
+      "status": "applied-adapted",
+      "note": "Cohort 4 eligibility from registry (not eligible for immediate local therapy); RANO-BM from NEJM 2026 abstract, which does not state central review, so text says review type not stated. T-DXd RECIST 1.1 by BICR from JAMA Netw Open full text."
+    },
+    {
+      "finding": "her2-nontkd-dose",
+      "severity": "minor",
+      "status": "applied",
+      "note": "NEJM 2025 Methods."
+    },
+    {
+      "finding": "her2-dl06-threshold",
+      "severity": "minor",
+      "status": "applied",
+      "note": "PMC13750221 full text, Key eligibility criteria: centrally confirmed >=25% moderate/strong membrane staining, PD-L1 TPS <50%, no known HER2 mutation on existing local testing, no prior systemic therapy."
+    },
+    {
+      "finding": "her2-pooled-ild-wording",
+      "severity": "minor",
+      "status": "applied",
+      "note": "Oncologist 2025 Methods list J101 plus eight DESTINY trials."
+    },
+    {
+      "finding": "her2-arcila-assay",
+      "severity": "minor",
+      "status": "applied",
+      "note": "Clin Cancer Res 2012 design: HER2 exons 19-20."
+    },
+    {
+      "finding": "her2-ed-01-dl04-os-causal",
+      "severity": "major",
+      "status": "applied",
+      "note": "OncLive and ASCO Post Nov say the trend may partly reflect subsequent-therapy imbalance; dotphrase and evidence line 58 now attribute this to investigators as a possibility."
+    },
+    {
+      "finding": "her2-ed-02-dl04-ild-comparator",
+      "severity": "major",
+      "status": "applied",
+      "note": "ILD 20.8% vs 2.3% (ASCO Post Sep; OncLive) in dotphrase and line 58."
+    },
+    {
+      "finding": "ed-03",
+      "severity": "minor",
+      "status": "applied",
+      "note": "No prior HER2 drug restricted to TKI cohorts; DESTINY-Lung02 prior HER2-directed therapy not characterized in Enhertu 14.4 or JCO 2023 text, flagged on line 61."
+    },
+    {
+      "finding": "ed-04",
+      "severity": "minor",
+      "status": "applied",
+      "note": "Enhertu 5.4/8.3: advise male patients with female partners of reproductive potential, 4 months."
+    },
+    {
+      "finding": "ed-05",
+      "severity": "minor",
+      "status": "applied",
+      "note": "Hernexeos Table 2 ILD rows."
+    },
+    {
+      "finding": "ed-06",
+      "severity": "minor",
+      "status": "applied",
+      "note": "Wording as proposed; sevabertinib label groups enrolled treated stable brain metastases; T-DXd CNS data post hoc."
+    },
+    {
+      "finding": "ed-07",
+      "severity": "minor",
+      "status": "applied",
+      "note": "Hernexeos 7.2 BCRP substrates action."
+    },
+    {
+      "finding": "ed-08",
+      "severity": "minor",
+      "status": "applied",
+      "note": "Both TKI indications are nonsquamous."
+    },
+    {
+      "finding": "ed-09",
+      "severity": "minor",
+      "status": "applied",
+      "note": "Citations per claim; checked: zongertinib 76% (65-85) n=72 USPI 14; sevabertinib 75% (64-85) n=69 USPI 14.1; PFS 14.4 mo (11.1-NE) n=74 NEJM 2026 abstract; dates 26 Feb 2026 zongertinib (FDA notice), 9 Sep 2026 sevabertinib (FDA notice)."
+    },
+    {
+      "finding": "ed-10",
+      "severity": "minor",
+      "status": "applied",
+      "note": "OncLive: comparator schedule, PFS2 22.7 vs 17.3 HR 0.80 (0.62-1.02), deaths 4 all pneumonitis vs 1 sepsis; durations not stated."
+    },
+    {
+      "finding": "ed-11",
+      "severity": "minor",
+      "status": "applied",
+      "note": "Abbreviations line added; IO replaced."
+    },
+    {
+      "finding": "her2-ed-12-dor-plain-language",
+      "severity": "minor-presentation",
+      "status": "applied",
+      "note": "Dotphrase wording only; Enhertu USPI 14.4 Table 34 median DOR 12.6 months (6.4-NE) verified."
+    },
+    {
+      "finding": "her2-dl02-prior-her2-tki",
+      "severity": "major",
+      "status": "applied",
+      "note": "Viewed PMC10617843 Figure 1 image (jco-41-4852-g003.jpg) myself: per-patient Prior HER2 TKI therapy Y/N row in panels A and B with some Y cells; cells not legible enough for a count, so none given. Table 1 (g001) has no prior HER2 row. NCT04644237 excludes prior topoisomerase I-payload agents including ADCs (added s52). Sequencing row header qualified because DESTINY-Lung02 did not exclude prior HER2 TKI or non-topoisomerase-I HER2 ADCs."
+    },
+    {
+      "finding": "her2-row62-header-adc",
+      "severity": "minor-optional",
+      "status": "applied",
+      "note": "NCT04644237 eligibility rechecked: the only HER2/ADC/antibody exclusion is prior treatment with any agent, including an ADC, containing a topoisomerase I-targeting chemotherapeutic. Header wording as proposed."
+    },
+    {
+      "finding": "her2-cns-registry-review",
+      "severity": "minor-optional",
+      "status": "applied",
+      "note": "NCT04886804 primary outcome: Cohort 4 objective response per RANO-BM by central independent review."
+    }
+  ],
+  "publication_status": "approved-ai-review",
+  "publication_status_note": "Approved by separate AI disease-specialist and journal-editor review agents; see review.json for the approved content hash."
+}

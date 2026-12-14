@@ -1,0 +1,19 @@
+{
+  "chapter": "lung/nsclc/nrg1",
+  "round": 3,
+  "role": "journal-editor",
+  "reviewer_id": "acbd63bb52119ca65",
+  "content_hash": "c02be966b7cc008d5260c5941d3c55691d4f8c4804d4233b264615786eb60d90",
+  "status": "changes-requested",
+  "reviewed_at": "2026-12-14T12:10:00-05:00",
+  "major": [
+    "ed-nrg1-phrase-registry-design-propagation"
+  ],
+  "minor_open": [
+    "ed-nrg1-audit-limitations-propagation"
+  ],
+  "reviewer_incidents": [
+    "INC-707",
+    "INC-708"
+  ]
+}

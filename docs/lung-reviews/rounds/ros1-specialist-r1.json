@@ -1,0 +1,26 @@
+{
+  "chapter": "lung/nsclc/ros1",
+  "round": 1,
+  "role": "disease-specialist",
+  "reviewer_id": "a73fca6c4f05b8dba",
+  "reviewed_at": "2026-12-13T21:30:00-05:00",
+  "content_hash": "20ca23dfe9b9d0bbec7a04c6ee4488d4f2cbc9ae554f3c22fabf05e37424ea21",
+  "status": "changes-requested",
+  "open_major": [
+    "ros1-spec-01-first-line-mislabel",
+    "ros1-spec-02-post-nextgen-labeled-option",
+    "ros1-spec-03-post-entrectinib-repotrectinib-unsourced"
+  ],
+  "minor": [
+    "ros1-spec-04-pdq-version-and-qualifiers",
+    "ros1-spec-05-L2086F-model-overstatement",
+    "ros1-spec-06-chen-single-center",
+    "ros1-spec-07-prescribing-omissions",
+    "ros1-spec-08-safety-denominators",
+    "ros1-spec-09-trident-brain-imaging",
+    "ros1-spec-10-zidesamtinib-approval-wording",
+    "ros1-spec-11-lorlatinib-g2032r-wording"
+  ],
+  "preferences_revision": "2026-12-13.1",
+  "preferences_sha256": "d35e3f021225b9e4c92eb49e3b6bb616de53e3855047b3f8a5d08efe983f2022"
+}

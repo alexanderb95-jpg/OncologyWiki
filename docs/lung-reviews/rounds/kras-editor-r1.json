@@ -1,0 +1,24 @@
+{
+  "chapter": "lung/nsclc/kras",
+  "round": 1,
+  "role": "journal-editor",
+  "reviewer_id": "a7b95df097eaae4d7",
+  "content_hash": "9752e7a7fdd61ad7ab6c82cbd5c187530a2dc558f124a00bccc3941b439b4f5e",
+  "status": "approved",
+  "reviewed_at": "2026-12-14T06:00:00-05:00",
+  "open_minor": [
+    "ed-kras-01",
+    "ed-kras-02",
+    "ed-kras-03",
+    "ed-kras-04",
+    "ed-kras-05",
+    "ed-kras-06",
+    "ed-kras-07",
+    "ed-kras-08",
+    "ed-kras-09",
+    "ed-kras-10",
+    "ed-kras-11",
+    "ed-kras-12"
+  ],
+  "coordinator_decision": "ed-11 is a safety-relevant stop-rule error in the dotphrase; apply all 12 before promotion, then both reviewers confirm the final hash."
+}

@@ -1,0 +1,252 @@
+{
+  "author_ids": [
+    "01a27215-368f-7140-b0a4-4cc479543764",
+    "a3d2e4efb12faa7c9",
+    "ad43fbfd188526405",
+    "claude-author-lung-status-pass-20261214",
+    "claude-author-stage3-20261213"
+  ],
+  "reviews": [
+    {
+      "role": "disease-specialist",
+      "reviewer_id": "a1a096fea752122dc",
+      "status": "approved",
+      "content_hash": "3a219c4d207c471c32bdf435f35548df749dd9e9475b4ca9e2efca45dffb0b7b",
+      "reviewed_at": "2026-12-14T23:20:00-05:00",
+      "preferences_revision": "2026-12-13.1",
+      "preferences_sha256": "d35e3f021225b9e4c92eb49e3b6bb616de53e3855047b3f8a5d08efe983f2022",
+      "scope": "Status-only delta review (3 rounds) of the status-line and residual-status-wording passes against the pre-pass snapshot of the clinically approved content; unchanged clinical content not re-reviewed; NCCN not used. Delta re-review of status pass 3 across 20 lung chapters. I recomputed all 20 hashes, ran diff -r against after-pass2 and against the original pre-pass snapshot, and ran a structured JSON diff of every source-audit.json against after-pass2. I did word-level diffs of the two changed SCLC evidence files, a claim-text vs source-line check for all chapters, and a site/ link check for the two SCLC pages. I spot-checked the author's grep3_after.txt (286 lines; all non-changelog hits classified) and ran my own grep for chapter or review status wording outside changelogs in evidence, dotphrase and aud",
+      "checks": [
+        "review.json unchanged; snapshot hash == both review.json content_hash: 20/20",
+        "22 files changed vs pass 2: 20 source-audit.json + limited-stage and extensive-stage evidence.md",
+        "source-audit changes vs pass 2 limited to: publication_status held-pending-independent-review -> approved-ai-review (20), new publication_status_note (20), review_scope append with prior text kept (20), limited-stage limitations[6] and claims[2]/[25]/[49], extensive-stage claims[4]/[61]",
+        "evidence changes limited to the relapse-handoff links (limited 14, 56, 103; extensive 16, 114) and the matching changelog bullets; word diff shows only '(pending)' removed and link markup added; clinical meaning unchanged",
+        "claim texts match their lines verbatim in both SCLC chapters; the only claim/line mismatches anywhere are the met (17) and subsequent-therapy (5) offsets, which predate the pass",
+        "links resolve: pathways/lung/sclc/relapsed-refractory/evidence.md exists; site/lung/sclc/relapsed-refractory.html exists; built limited-stage page has 3 and extensive-stage page 2 relative links to it; the only remaining '(pending)' in the limited-stage site page is inside the changelog quote",
+        "limited-stage limitations[6] and changelog now match the chapter text",
+        "grep3_after spot-check: no live text describes a lung chapter's or review's status as draft or pending. The remaining hits are clinical (trial results pending, drug not approved, NGS pending, planned dose), NCCN reconciliation pending licensed review (accurate), historical changelog entries, or historical review_scope appends",
+        "cns: review.json still lists jlgk-margin-provenance as open (must be recorded as resolved)"
+      ],
+      "findings": []
+    },
+    {
+      "role": "journal-editor",
+      "reviewer_id": "a8ea477067f33c943",
+      "status": "approved",
+      "content_hash": "3a219c4d207c471c32bdf435f35548df749dd9e9475b4ca9e2efca45dffb0b7b",
+      "reviewed_at": "2026-12-14T23:25:00-05:00",
+      "preferences_revision": "2026-12-13.1",
+      "preferences_sha256": "d35e3f021225b9e4c92eb49e3b6bb616de53e3855047b3f8a5d08efe983f2022",
+      "scope": "Status-only editorial delta review (3 rounds) of the status-line passes; rendered pages checked; unchanged clinical content not re-reviewed; NCCN not used. Read-only delta re-review of the third status pass across 20 lung chapters. I compared the current pathways/lung against the state I approved in round 2 (after-pass2) using my own diff -r and a field-level classifier. I checked the publication_status edits, the limited-stage and extensive-stage relapse-handoff links, the claims sync, the limitations[6] wording, the changelog bullets and review_scope appends, and the links on the rebuilt site pages (read only). I did not re-review unchanged clinical content. I did not open NCCN or docs/lung-reviews/rounds/. Outputs are under /Volumes/EXTERNAL_U",
+      "checks": [
+        "Hashes: I recomputed all 20 new hashes. The after-pass2 copy equals the hash I approved in round 2 in 20/20. review.json content_hash still equals the pre-pass snapshot in 20/20, so the new records must be written at the new hashes.",
+        "Changes: 22 files, matching the coordinator's count. In 20 source-audit.json files, publication_status changed from held-pending-independent-review to approved-ai-review, a publication_status_note was added (accurate, and it names AI agents) and review_scope was appended. Two evidence.md files changed (limited-stage lines 14, 56, 103 and 192; extensive-stage lines 16, 114 and 242). Their audit claims[].text values match the evidence lines word for word (limited-stage claims 2, 25 and 49; extensive-stage claims 4 and 61). limited-stage limitations[6] now names the linked lines accurately. No other field and no dotphrase changed.",
+        "Clinical meaning: the edits remove '(pending)' and add links to the same chapter the text already named. No number, regimen, criterion or recommendation changed. 'No clinical content changed' is accurate.",
+        "Links: 3 in limited-stage and 2 in extensive-stage. All resolve on the rebuilt pages to site/lung/sclc/relapsed-refractory.html and read naturally ('hands off to the relapsed SCLC chapter'). '(pending)' now appears only inside the limited-stage changelog bullet that describes this fix.",
+        "Broader sweep: a regex for any parenthesised or prefixed pending, planned, draft, forthcoming or not-yet chapter pointer, run over all 40 lung evidence and dotphrase files above their Changelog sections, found no hits. 'Author draft held' appears nowhere in pathways/lung or site/lung.",
+        "Line 7 status was unchanged in this pass and remains verified from round 2.",
+        "Recorded follow-up, not blocking: the per-claim verification value 'author-source-checked-review-pending' is a fixed schema value from the author brief. It records the author's own check, not the publication status.",
+        "Coordinator: when recording reviews at the new hashes, carry forward the still-open minor findings from the prior records (14 chapters). Record jlgk-margin-provenance as resolved, as you stated. Add the status-pass author IDs to author_ids.",
+        "Integrity ledger: in round 2 I approved limited-stage limitations[6] and reported no stale status wording while the '(pending)' relapse handoffs remained in limited-stage and extensive-stage. The specialist caught it; my review did not. I logged it as INC-833 (RC7, serious). Round 3 used a broader regex to confirm the fix."
+      ],
+      "findings": [
+        {
+          "id": "S3-RESECTABILITY-MDT",
+          "severity": "minor",
+          "status": "open",
+          "resolution": "Accepted retrieval gap; chapter does not assert unsupported guidance; re-search ASCO stage III guideline next cycle.",
+          "carried_from": "aeb42650a6772e8ba"
+        },
+        {
+          "id": "S3-IO-THEN-OSIMERTINIB-GAP",
+          "severity": "minor",
+          "status": "open",
+          "resolution": "Accepted retrieval gap; re-search next cycle.",
+          "carried_from": "aeb42650a6772e8ba"
+        }
+      ]
+    }
+  ],
+  "prior_reviews": [
+    {
+      "superseded_at": "2026-12-14T23:30:00-05:00",
+      "reviews": [
+        {
+          "role": "disease-specialist",
+          "reviewer_id": "aeb42650a6772e8ba",
+          "status": "approved",
+          "content_hash": "432a624772fca0f506aa3a82fede920a451439b6918a82522b8c997b35121400",
+          "reviewed_at": "2026-12-13T23:50:00-05:00",
+          "preferences_revision": "2026-12-13.1",
+          "preferences_sha256": "d35e3f021225b9e4c92eb49e3b6bb616de53e3855047b3f8a5d08efe983f2022",
+          "scope": "Rounds 1-4 source-first. Final (432a6247): hash recomputed; full dotphrase and all changed regions of evidence.md checked against saved extracts: IMFINZI USPI 5.1 and Table 7, TAGRISSO USPI 5.1, PMC9015199 (PACIFIC 5-year), LAURA NEJM PDF, PMC4419359 (RTOG 0617), PMID 21903745 (RTOG 9410), PROCLAIM abstract, PMC12622289, GEMSTONE-301 abstract, NCT00686959. Accepted gaps: unresectability determination guidance; osimertinib-after-durvalumab pneumonitis evidence. NCCN not used (license prohibits AI use).",
+          "checks": [
+            "hash recomputed",
+            "changed numbers vs sources",
+            "LAURA concurrent/sequential eligibility retained",
+            "dotphrase-evidence consistency",
+            "EP-001",
+            "EP-004",
+            "EP-005",
+            "EP-006",
+            "EP-010",
+            "EP-012"
+          ],
+          "findings": [
+            {
+              "id": "S3-ALK-LABEL-STATUS",
+              "severity": "major",
+              "status": "resolved",
+              "resolution": "ALK row matches IMFINZI USPI 1.1."
+            },
+            {
+              "id": "S3-RTOG9410-DOSE",
+              "severity": "major",
+              "status": "resolved",
+              "resolution": "63 Gy both once-daily arms (PMID 21903745 corrected abstract; erratum JNCI 2012;104:79); INC-536."
+            },
+            {
+              "id": "S3-CISETOP-SCHEDULE",
+              "severity": "major",
+              "status": "resolved",
+              "resolution": "Matches NCT00686959 Arm B."
+            },
+            {
+              "id": "S3-PACIFIC-IMAGING-CITE",
+              "severity": "minor",
+              "status": "resolved",
+              "resolution": "USPI 14.1; SmPC 5.1."
+            },
+            {
+              "id": "S3-LAURA-ASSAY-WORDING",
+              "severity": "minor",
+              "status": "resolved",
+              "resolution": "LAURA NEJM Methods."
+            },
+            {
+              "id": "S3-LAURA-REPLACES-DURVA",
+              "severity": "minor",
+              "status": "resolved",
+              "resolution": "LAURA NEJM; PMC9015199."
+            },
+            {
+              "id": "S3-GEMSTONE-SCRT",
+              "severity": "minor",
+              "status": "resolved",
+              "resolution": "PMID 35038429."
+            },
+            {
+              "id": "S3-PACIFIC5-PDL1-SUBGROUP",
+              "severity": "minor",
+              "status": "resolved",
+              "resolution": "PMC12696894."
+            },
+            {
+              "id": "S3-RTOG0617-ELIGIBILITY",
+              "severity": "minor",
+              "status": "resolved",
+              "resolution": "PMC4419359."
+            },
+            {
+              "id": "S3-CHANGELOG-RTOG9410",
+              "severity": "minor",
+              "status": "resolved",
+              "resolution": "Accurate."
+            },
+            {
+              "id": "S3-LINE73-CITE-ADJACENCY",
+              "severity": "minor",
+              "status": "resolved",
+              "resolution": "Citations beside supported claims."
+            },
+            {
+              "id": "S3-RESECTABILITY-MDT",
+              "severity": "minor",
+              "status": "open",
+              "resolution": "Accepted retrieval gap; chapter does not assert unsupported guidance; re-search ASCO stage III guideline next cycle."
+            },
+            {
+              "id": "S3-IO-THEN-OSIMERTINIB-GAP",
+              "severity": "minor",
+              "status": "open",
+              "resolution": "Accepted retrieval gap; re-search next cycle."
+            }
+          ]
+        },
+        {
+          "role": "journal-editor",
+          "reviewer_id": "a8d6cf485597bb775",
+          "status": "approved",
+          "content_hash": "432a624772fca0f506aa3a82fede920a451439b6918a82522b8c997b35121400",
+          "reviewed_at": "2026-12-13T23:55:00-05:00",
+          "preferences_revision": "2026-12-13.1",
+          "preferences_sha256": "d35e3f021225b9e4c92eb49e3b6bb616de53e3855047b3f8a5d08efe983f2022",
+          "scope": "Round 1 (20950193): full read, 30 numeric spot-checks vs PMC9015199, PMC4419359, LAURA abstract, IMFINZI and TAGRISSO labels. Final (432a6247): hash recomputed; full line-by-line diff of evidence.md vs reviewed text; dotphrase re-read; 94/94 ledger claim texts match final files; new wording re-checked against labels, PMC9015199, PMC4419359, PMID 38828946. PROCLAIM HR direction accepted from author ledger (not independently re-retrieved). NCCN not used.",
+          "checks": [
+            "hash recomputed",
+            "full diff",
+            "ledger consistency",
+            "EP-001",
+            "EP-002",
+            "EP-005",
+            "EP-006",
+            "EP-010",
+            "EP-012",
+            "EP-015",
+            "citation adjacency"
+          ],
+          "findings": [
+            {
+              "id": "JE-01-dotphrase-citation-adjacency",
+              "severity": "minor",
+              "status": "resolved",
+              "resolution": "[^5] and LAURA interim OS HR 0.81 (0.42-1.56), 20% mature."
+            },
+            {
+              "id": "JE-02-dotphrase-pneumonitis-counseling",
+              "severity": "minor",
+              "status": "resolved",
+              "resolution": "Label groupings: 34% vs 25%; 56% vs 38%."
+            },
+            {
+              "id": "JE-03-rtog0617-arm-order",
+              "severity": "minor",
+              "status": "resolved",
+              "resolution": "Arms named, 74 vs 60 Gy."
+            },
+            {
+              "id": "JE-04-durvalumab-pneumonitis-groupings",
+              "severity": "minor",
+              "status": "resolved",
+              "resolution": "Section 5.1 grouping named and distinguished from Table 7."
+            },
+            {
+              "id": "JE-05-comparators-in-words",
+              "severity": "minor",
+              "status": "resolved",
+              "resolution": "Arms named for PROCLAIM, PACIFIC-2, GEMSTONE-301."
+            },
+            {
+              "id": "JE-06-pacific-row-followup-and-pfs-hr",
+              "severity": "minor",
+              "status": "resolved",
+              "resolution": "5-year exploratory update with range and PFS HR."
+            },
+            {
+              "id": "JE-07-repetition-staging-edition",
+              "severity": "minor",
+              "status": "resolved",
+              "resolution": "Duplicate removed; no qualification lost."
+            },
+            {
+              "id": "JE-08-process-language",
+              "severity": "minor",
+              "status": "resolved",
+              "resolution": "Limitation retained."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

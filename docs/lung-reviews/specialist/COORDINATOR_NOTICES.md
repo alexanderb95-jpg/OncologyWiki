@@ -1,0 +1,12 @@
+# Coordinator notices
+
+## Initial source-first findings awaiting chapter comparison
+
+No pathways/lung directory existed at initial inspection. No chapter approved. Messaging to parent coordinator was rejected by desktop tool. This file is the actionable fallback.
+
+- CURRENT-001. Check relapse SCLC prescribing and sequencing against September 2026 Zepzelca USPI. Highlights page 1 and section 1 remove the accelerated monotherapy indication, while retaining maintenance with atezolizumab after the specified atezolizumab/carboplatin/etoposide induction. FDA withdrawn approvals table lists withdrawal 30 September 2026. A historical monotherapy study can remain evidence, but cannot be called a current FDA indication. Sources https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/213702s013lbl.pdf and https://www.fda.gov/drugs/cancer-approvals/withdrawn-cancer-accelerated-approvals, Zepzelca row.
+- CURRENT-002. Check ALK sequencing against FDA notice 17 November 2026. Neladalkib accelerated approval has specific prior-exposure branches of one prior ALK TKI consisting of alectinib, or at least two prior ALK TKIs plus platinum chemotherapy in the unresectable locally advanced/metastatic setting. Do not generalize to unrestricted second-line ALK therapy. Source https://www.fda.gov/drugs/cancer-approvals/fda-grants-accelerated-approval-neladalkib-previously-treated-locally-advanced-or-metastatic-alk, indication and ALKOVE-1 efficacy paragraphs. Full USPI/protocol review pending.
+- CURRENT-003. Check ROS1 sequencing against zidesamtinib approval 22 July 2026 after at least one prior ROS1 TKI. Source https://www.fda.gov/drugs/cancer-approvals/fda-approves-zidesamtinib-ros1-positive-non-small-cell-lung-cancer, indication and ARROS-1 paragraphs. Full USPI/protocol review pending.
+- CURRENT-004. Check HER2 sequence against sevabertinib expansion 9 September 2026, which removes the prior systemic therapy condition in the approved HER2 TKD-mutant nonsquamous population. Source https://www.fda.gov/drugs/cancer-approvals/fda-grants-accelerated-approval-sevabertinib-locally-advanced-or-metastatic-non-squamous-non-small, opening two paragraphs and SOHO-01 paragraph. Zongertinib expansion 26 February 2026 discovered in FDA notification list and requires individual notice/label review. These mutation indications must not be generalized to HER2 IHC alone.
+
+These are independently extracted regulatory review findings, not chapter verdicts or full prescribing verification.

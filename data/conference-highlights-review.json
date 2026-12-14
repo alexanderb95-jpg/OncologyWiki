@@ -1,1 +1,120 @@
-{"author_ids":["/root","/root/run2355_author","/root/esmo_prostate_expansion","/root/esmo_kidney_expansion","/root/esmo_bladder_expansion"],"reviews":[{"role":"disease-specialist","reviewer_id":"/root/run2355_final_specialist","status":"approved","content_hash":"45b361738cc84ec943e810819e42e80d7c3c0174d2383c3be00724963be758b6","reviewed_at":"2026-10-29T04:11:22Z","scope":"Final conference newsletter and claim audit plus coverage inventory SHA256 f4f2a52b8f621f99b8846709bac87ccc647134137d121563d3b313fc7a48ea3c; stable IDs, JNJ historical/current readouts, negative trials, mature follow-up, rare-GU studies and meeting/publication boundaries.","checks":["EP-001 through EP-014 applied","Conference content/audit and coverage hashes independently recomputed","All 22 newsletter items have one matching audit record","JNJ-6143 presenter-deck outcomes, duration, DOR, safety and limitations verified against primary slides","March abstract and September presentation use distinct stable readout IDs under the same trial ID","Important negative, mature-follow-up and rare-GU items retained","No congress finding converted into approval or standard-of-care status"],"findings":[],"preferences_revision":"2026-10-27.2","preferences_sha256":"bf6b06fe4f00cfc502135a6266062a4b23cdf0f2229506beb9c3231a85125970"},{"role":"journal-editor","reviewer_id":"/root/run2355_final_editor","status":"approved","content_hash":"45b361738cc84ec943e810819e42e80d7c3c0174d2383c3be00724963be758b6","reviewed_at":"2026-10-29T04:11:50Z","scope":"Final original conference newsletter, audit and coverage inventory SHA256 f4f2a52b8f621f99b8846709bac87ccc647134137d121563d3b313fc7a48ea3c, including source-adjacent citations, stable IDs/history and decision-changing qualifications.","checks":["EP-001 through EP-014 applied","Conference content/audit and coverage hashes independently recomputed","Named comparator/design, duration, DOR and limitations retained","Stable IDs, meeting/publication distinctions, negative trials, mature follow-up and rare-GU coverage checked","Newsletter remains concise and original with restrained emphasis","No approval or standard-of-care inference from conference data"],"findings":[{"id":"JNJ-STALE-SNAPSHOT","severity":"critical","status":"resolved","resolution":"The conference item now uses the official September 21 presenter-deck analysis and preserves the March abstract as a distinct earlier readout."}],"preferences_revision":"2026-10-27.2","preferences_sha256":"bf6b06fe4f00cfc502135a6266062a4b23cdf0f2229506beb9c3231a85125970"}]}
+{
+  "author_ids": [
+    "/root",
+    "/root/run2355_author",
+    "/root/esmo_prostate_expansion",
+    "/root/esmo_kidney_expansion",
+    "/root/esmo_bladder_expansion",
+    "a8718eeee03e89fb6",
+    "claude-author-lung-conference-20261214"
+  ],
+  "reviews": [
+    {
+      "role": "disease-specialist",
+      "reviewer_id": "a5d4a7e67a29b8803",
+      "status": "approved",
+      "content_hash": "7ebe5d75d59e3ab4dbfa6bae41a07a8b8bc3f120f9b630d893dbb1dc8e2ce915",
+      "reviewed_at": "2026-12-14T20:10:00-05:00",
+      "preferences_revision": "2026-12-13.1",
+      "preferences_sha256": "d35e3f021225b9e4c92eb49e3b6bb616de53e3855047b3f8a5d08efe983f2022",
+      "scope": "Combined conference unit. Lung item dellphi-304-asco-2025: full source-first review (ASCO 2025 LBA8008 abstract and table via Crossref; NEJM 2025 PMID 40454646 abstract; Imdelltra SPL v8 sections 1, 6.1, 14.1; FDA 19 Nov 2025 notice; ClinicalTrials.gov NCT05740566 incl. posted results; protocol 20210004 Amendment 4 pages 1-2, 58-62, 112-114 as images; Rudin Ann Oncol 2026 PMC13718749). NEJM full text and supplement not accessible. GU issue (22 items) and 22 GU audit claims verified identical to the content approved at 45b36173; GU clinical content not re-reviewed. NCCN not used (license).",
+      "checks": [
+        "hash recomputed",
+        "eligibility vs protocol era",
+        "comparator mix",
+        "interim vs primary vs final labelling",
+        "congress vs journal vs regulatory",
+        "chapter consistency",
+        "chapter link resolves",
+        "GU unchanged",
+        "EP-001",
+        "EP-004",
+        "EP-005",
+        "EP-006",
+        "EP-009",
+        "EP-014",
+        "EP-015"
+      ],
+      "findings": [
+        {
+          "id": "dellphi304-pdl1-qualifier",
+          "severity": "major",
+          "status": "resolved",
+          "resolution": "'unless ineligible' restored per protocol p58 inclusion 104 (INC-823)."
+        },
+        {
+          "id": "dellphi304-prior-soc-exclusion",
+          "severity": "major",
+          "status": "resolved",
+          "resolution": "Prior topotecan, lurbinectedin, amrubicin exclusion added per protocol p61 exclusion 237 (INC-824)."
+        },
+        {
+          "id": "dellphi304-r1-minors",
+          "severity": "minor",
+          "status": "resolved",
+          "resolution": "Interim-as-primary labelling, Amendment 4, amrubicin Japan only, registry results in audit."
+        },
+        {
+          "id": "dellphi304-brainmet-qualifier",
+          "severity": "minor",
+          "status": "open",
+          "resolution": "Optional: untreated asymptomatic brain metastases allowed only if not needing corticosteroids or local therapy (protocol p59 exclusion 238)."
+        }
+      ]
+    },
+    {
+      "role": "journal-editor",
+      "reviewer_id": "a0ba1f3a93fa704a7",
+      "status": "approved",
+      "content_hash": "7ebe5d75d59e3ab4dbfa6bae41a07a8b8bc3f120f9b630d893dbb1dc8e2ce915",
+      "reviewed_at": "2026-12-14T20:15:00-05:00",
+      "preferences_revision": "2026-12-13.1",
+      "preferences_sha256": "d35e3f021225b9e4c92eb49e3b6bb616de53e3855047b3f8a5d08efe983f2022",
+      "scope": "Lung item read as rendered in site/conference-highlights.html#lung-highlights with full editorial review and numeric spot-checks against PMID 40454646, ASCO LBA8008 (Crossref), Imdelltra SPL v8, FDA notice, protocol 20210004 pages 2, 58, 61, 114, registry NCT05740566 and PMC13718749. GU issue verified unchanged and rendering (22 stories); GU clinical content not re-reviewed. NCCN not used.",
+      "checks": [
+        "hash recomputed",
+        "length and style vs GU",
+        "provenance moved to audit",
+        "qualifier adjacency",
+        "CIs",
+        "congress/publication/regulatory distinction",
+        "abbreviations",
+        "chapter link",
+        "GU unchanged and rendering",
+        "EP-001",
+        "EP-002",
+        "EP-005",
+        "EP-006",
+        "EP-012",
+        "EP-014",
+        "EP-015"
+      ],
+      "findings": [
+        {
+          "id": "lung-ch-length-style",
+          "severity": "major",
+          "status": "resolved",
+          "resolution": "Rewritten to 267 words; extra length is consequential qualifiers; provenance notes moved to the audit."
+        },
+        {
+          "id": "lung-ch-mature-followup",
+          "severity": "minor",
+          "status": "resolved",
+          "resolution": "2026 extended follow-up sentence added (source 7)."
+        },
+        {
+          "id": "lung-ch-pdl1-ineligible",
+          "severity": "minor",
+          "status": "resolved",
+          "resolution": "Covered by specialist fix."
+        },
+        {
+          "id": "lung-r2-protocol-version-consequence",
+          "severity": "minor",
+          "status": "open",
+          "resolution": "Optional: add 'and earlier versions were not reviewed' to the protocol-version sentence."
+        }
+      ]
+    }
+  ]
+}

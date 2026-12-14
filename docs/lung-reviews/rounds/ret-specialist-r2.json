@@ -1,0 +1,19 @@
+{
+  "chapter": "lung/nsclc/ret",
+  "round": 2,
+  "role": "disease-specialist",
+  "reviewer_id": "a2c38e4f850429783",
+  "content_hash": "d00f240cdc506ad45de0c0f032b7d25eaeb5ef66550d59ea90e688116e966520",
+  "status": "changes-requested",
+  "reviewed_at": "2026-12-14T05:40:00-05:00",
+  "open": [
+    "RET-SPEC-09 false source statement (July 2018 in Table 1 fn d; coordinator confirmed in saved text lines 211, 805)",
+    "RET-SPEC-12 Retevmo 5.6 vs Table 3"
+  ],
+  "resolved_major": [
+    "01",
+    "02",
+    "03",
+    "04"
+  ]
+}

@@ -292,6 +292,86 @@
           "chapters": []
         }
       ]
+    },
+    {
+      "id": "lung/reference",
+      "title": "Lung cancer testing and staging",
+      "groups": [
+        {
+          "id": "testing",
+          "title": "Diagnosis, staging and biomarkers",
+          "chapters": [
+            "lung/reference/diagnosis-staging-testing"
+          ],
+          "planned": []
+        }
+      ]
+    },
+    {
+      "id": "lung/nsclc",
+      "title": "Non-small-cell lung cancer (NSCLC)",
+      "groups": [
+        {
+          "id": "curative",
+          "title": "Localized and locally advanced disease",
+          "chapters": [
+            "lung/nsclc/unresectable-stage-iii",
+            "lung/nsclc/early-localized",
+            "lung/nsclc/resectable-perioperative"
+          ],
+          "planned": []
+        },
+        {
+          "id": "metastatic",
+          "title": "Metastatic treatment and progression",
+          "chapters": [
+            "lung/nsclc/metastatic-first-line",
+            "lung/nsclc/metastatic-subsequent-therapy",
+            "lung/nsclc/cns-oligometastatic-progression"
+          ],
+          "planned": []
+        },
+        {
+          "id": "molecular",
+          "title": "Molecularly defined treatment pathways",
+          "chapters": [
+            "lung/nsclc/ros1",
+            "lung/nsclc/braf",
+            "lung/nsclc/alk",
+            "lung/nsclc/egfr",
+            "lung/nsclc/kras",
+            "lung/nsclc/ret",
+            "lung/nsclc/ntrk",
+            "lung/nsclc/met",
+            "lung/nsclc/nrg1",
+            "lung/nsclc/her2"
+          ],
+          "planned": []
+        }
+      ]
+    },
+    {
+      "id": "lung/sclc",
+      "title": "Small-cell lung cancer (SCLC)",
+      "groups": [
+        {
+          "id": "initial-treatment",
+          "title": "Initial treatment",
+          "chapters": [
+            "lung/sclc/limited-stage",
+            "lung/sclc/extensive-stage"
+          ],
+          "planned": []
+        },
+        {
+          "id": "relapse",
+          "title": "Relapsed and refractory disease",
+          "chapters": [
+            "lung/sclc/relapsed-refractory"
+          ],
+          "planned": []
+        }
+      ]
     }
   ]
 }
