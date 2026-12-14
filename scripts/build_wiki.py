@@ -489,6 +489,125 @@ def render_ordered_list(
     return render_level(items[0][0])
 
 
+ALGORITHM_FENCE = "```algorithm"
+ALGORITHM_LINE = re.compile(r"^(?P<indent> *)(?P<marker>\? |- )?(?P<text>\S.*)$")
+ALGORITHM_TRIAL = re.compile(r"\{([^{}]+)\}")
+
+
+def _normalize_label(text: str) -> str:
+    return re.sub(r"[^a-z0-9]", "", text.lower())
+
+
+def _section_text(block: str, heading: str) -> str:
+    match = re.search(r"^## " + re.escape(heading) + r"\s*$(.*?)(?=^## |\Z)", block, re.M | re.S)
+    return match.group(1) if match else ""
+
+
+def parse_algorithm(lines: list[str], block: str) -> tuple[str, list[dict]]:
+    """Parse a fenced treatment algorithm into a node tree, failing on unsourced labels.
+
+    Each line is one node; two-space indentation makes it a child of the line above.
+    `? ` marks a decision, `- ` a branch label, anything else an action; `A -> B` chains
+    actions. `{TRIAL}` names the supporting trial and must appear in the chapter's
+    Landmark evidence or Sources; `[^n]` must point to an existing numbered source.
+    """
+    title = ""
+    roots: list[dict] = []
+    stack: list[tuple[int, dict]] = []
+    sources = _section_text(block, "Sources")
+    source_numbers = set(re.findall(r"^(\d+)\.\s", sources, re.M))
+    evidence_text = _normalize_label(_section_text(block, "Landmark evidence") + sources)
+    for raw in lines:
+        if not raw.strip():
+            continue
+        if raw.startswith("title:"):
+            if title or roots:
+                raise ValueError("Algorithm title must be the first line, once: " + raw)
+            title = raw[len("title:"):].strip()
+            continue
+        match = ALGORITHM_LINE.match(raw.rstrip())
+        if not match or len(match.group("indent")) % 2:
+            raise ValueError("Algorithm line needs two-space indentation steps: " + raw)
+        depth = len(match.group("indent")) // 2
+        marker = (match.group("marker") or "").strip()
+        kind = {"?": "decision", "-": "branch"}.get(marker, "action")
+        text = match.group("text").strip()
+        for trial in ALGORITHM_TRIAL.findall(text):
+            if _normalize_label(trial) not in evidence_text:
+                raise ValueError(f"Algorithm trial label {{{trial}}} is not in Landmark evidence or Sources")
+        for number in FOOTNOTE_MARKER.findall(text):
+            if number not in source_numbers:
+                raise ValueError(f"Algorithm citation [^{number}] has no numbered source")
+        steps = [step.strip() for step in text.split(" -> ")] if kind == "action" else [text]
+        if any(not step for step in steps):
+            raise ValueError("Algorithm chain has an empty step: " + raw)
+        node = {"kind": kind, "steps": steps, "children": []}
+        while stack and stack[-1][0] >= depth:
+            stack.pop()
+        if depth == 0:
+            roots.append(node)
+        elif not stack or stack[-1][0] != depth - 1:
+            raise ValueError("Algorithm line is indented more than one level below its parent: " + raw)
+        else:
+            stack[-1][1]["children"].append(node)
+        stack.append((depth, node))
+    if not title or not roots:
+        raise ValueError("Algorithm needs a title line and at least one node")
+    return title, roots
+
+
+def _algorithm_step_html(step: str, link_trials: bool) -> str:
+    trials = ALGORITHM_TRIAL.findall(step)
+    label = md_inline(ALGORITHM_TRIAL.sub("", step).strip())
+    tags = ""
+    if trials:
+        names = [html.escape(t.strip()) for t in trials]
+        if link_trials:
+            names = [f'<a href="#landmark-evidence">{n}</a>' for n in names]
+        tags = '<span class="algo-trial">' + " / ".join(names) + "</span>"
+    return f'<span class="algo-label">{label}</span>{tags}'
+
+
+def render_algorithm(title: str, roots: list[dict], link_trials: bool = True, key_html: str | None = None) -> str:
+    def node_html(node: dict) -> str:
+        boxes = "".join(
+            f'<div class="algo-node algo-{node["kind"]}">{_algorithm_step_html(step, link_trials)}</div>'
+            for step in node["steps"]
+        )
+        children = ""
+        if node["children"]:
+            children = "<ul>" + "".join(node_html(child) for child in node["children"]) + "</ul>"
+        return f'<li><div class="algo-chain">{boxes}</div>{children}</li>'
+
+    tree = "<ul>" + "".join(node_html(root) for root in roots) + "</ul>"
+    return (
+        f'<figure class="algorithm" aria-label="{html.escape(title, quote=True)}">'
+        f'<figcaption>{md_inline(title)}</figcaption>'
+        f'<div class="algo-scroll"><div class="algo-tree">{tree}</div></div>'
+        + '<p class="algo-key">'
+        + (key_html or "Red labels name the supporting trial; select one to open the landmark evidence table.")
+        + "</p></figure>"
+    )
+
+
+def extract_algorithm_blocks(block: str) -> list[list[str]]:
+    """Return the raw lines of each fenced algorithm in an evidence body."""
+    found = []
+    lines = block.splitlines()
+    i = 0
+    while i < len(lines):
+        if lines[i].strip() == ALGORITHM_FENCE:
+            j = i + 1
+            while j < len(lines) and lines[j].strip() != "```":
+                j += 1
+            if j >= len(lines):
+                raise ValueError("Unclosed algorithm fence")
+            found.append(lines[i + 1:j])
+            i = j
+        i += 1
+    return found
+
+
 def md_block_to_html(block: str) -> str:
     """Minimal markdown → HTML for tables, figures, and concise evidence pages."""
     lines = block.splitlines()
@@ -508,6 +627,15 @@ def md_block_to_html(block: str) -> str:
         line = raw.rstrip()
         if not line.strip():
             i += 1
+            continue
+        if line.strip() == ALGORITHM_FENCE:
+            end = i + 1
+            while end < len(lines) and lines[end].strip() != "```":
+                end += 1
+            if end >= len(lines):
+                raise ValueError("Unclosed algorithm fence")
+            out.append(render_algorithm(*parse_algorithm(lines[i + 1:end], block)))
+            i = end + 1
             continue
         css_class = ""
         if line.strip() == "<!-- .cross_trial -->":
@@ -1143,6 +1271,15 @@ def render_lung_home(articles: list[Article]) -> str:
         cards.append('</section>')
     body = '<header class="page-head"><p class="crumb"><a href="../index.html">Home</a> / Lung cancer</p><p class="handbook-eyebrow">Clinical reference</p><h1>Lung cancer</h1><p class="lede">NSCLC and SCLC by disease setting, with dedicated molecular pathways, therapy sequencing, landmark evidence and clinic counseling.</p></header>'
     body += '<p><a href="../conference-highlights.html#lung-highlights">Lung conference highlights</a> · <a href="../evidence.html">Search trial evidence</a> · <a href="../coverage.html">Coverage and review status</a></p>'
+    reference = lookup.get('lung/reference/diagnosis-staging-testing')
+    if reference:
+        blocks = extract_algorithm_blocks(reference.evidence_body)
+        if blocks:
+            title, roots = parse_algorithm(blocks[0], reference.evidence_body)
+            body += render_algorithm(title, roots, link_trials=False, key_html=(
+                'Red labels name the supporting trial. Citations and reviewed evidence are in <a href="../'
+                + reference.href + '#treatment-selection-and-sequencing">' + html.escape(reference.title)
+                + '</a> and each setting chapter.'))
     body += ''.join(cards)
     body += '<p class="meta">Each chapter records its source-review scope and remaining evidence limits. Guideline-reference reconciliation is tracked in the coverage map.</p>'
     return wiki_shell('Lung cancer', body, depth=1, active=None, nav_html=build_nav(articles, None, 1), search_json=search_index_json(articles, 1))
@@ -1527,6 +1664,34 @@ body {
 .table-wrap.cross_trial tbody tr:hover td { background: #f0f7ff; }
 .evidence-figure { margin: 0.7rem 0 1rem; padding: 0.5rem; border: 1px solid var(--line); background: #f8f9fb; }
 .evidence-figure img { display: block; width: 100%; height: auto; }
+.algorithm { margin: 0.8rem 0 1.2rem; padding: 0.7rem 0.6rem 0.5rem; border: 1px solid var(--line); border-radius: 8px; background: #fbfcfe; }
+.algorithm figcaption { font-family: var(--sans); font-weight: 650; font-size: 0.92rem; margin: 0 0 0.4rem; }
+.algo-scroll { overflow-x: auto; -webkit-overflow-scrolling: touch; padding-bottom: 0.3rem; }
+.algo-tree { display: inline-block; min-width: 100%; }
+.algo-tree ul { display: flex; justify-content: center; margin: 0; padding: 16px 0 0; position: relative; }
+.algo-tree > ul { padding-top: 0; }
+.algo-tree li { list-style: none; position: relative; padding: 16px 5px 0; text-align: center; display: flex; flex-direction: column; align-items: center; flex: 1 1 0; min-width: 8.5rem; }
+.algo-tree li::before, .algo-tree li::after { content: ""; position: absolute; top: 0; right: 50%; width: 50%; height: 16px; border-top: 2px solid #9aa4b2; }
+.algo-tree li::after { right: auto; left: 50%; border-left: 2px solid #9aa4b2; }
+.algo-tree li:only-child::before, .algo-tree li:only-child::after { display: none; }
+.algo-tree li:only-child { padding-top: 0; }
+.algo-tree li:first-child::before, .algo-tree li:last-child::after { border: 0 none; }
+.algo-tree li:last-child::before { border-right: 2px solid #9aa4b2; border-radius: 0 6px 0 0; }
+.algo-tree li:first-child::after { border-radius: 6px 0 0 0; }
+.algo-tree > ul > li::before, .algo-tree > ul > li::after { display: none; }
+.algo-tree > ul > li { padding-top: 0; }
+.algo-tree ul ul::before { content: ""; position: absolute; top: 0; left: 50%; height: 16px; border-left: 2px solid #9aa4b2; }
+.algo-chain { display: flex; flex-direction: column; align-items: center; }
+.algo-node { font-family: var(--sans); font-size: 0.78rem; line-height: 1.3; max-width: 13rem; padding: 0.35rem 0.55rem; border: 1.5px solid #4b5563; border-radius: 6px; background: #fff; }
+.algo-node + .algo-node { margin-top: 14px; position: relative; }
+.algo-node + .algo-node::before { content: ""; position: absolute; top: -15px; left: 50%; height: 13px; border-left: 2px solid #9aa4b2; }
+.algo-decision { border-color: #1e3a8a; background: #eef3ff; border-radius: 14px; font-weight: 650; }
+.algo-branch { border: 0; background: #eef0f3; border-radius: 999px; font-size: 0.74rem; color: #374151; }
+.algo-label { display: block; }
+.algo-trial { display: block; margin-top: 0.2rem; color: #c81e1e; font-weight: 650; font-size: 0.74rem; }
+.algo-trial a { color: inherit; }
+.algo-key { font-family: var(--sans); font-size: 0.72rem; color: #6b7280; margin: 0.35rem 0 0; }
+@media print { .algo-scroll { overflow: visible; } .algorithm { break-inside: avoid; } }
 .related { font-family: var(--sans); font-size: 0.8rem; margin: 0.55rem 0 0; }
 .related a { color: var(--accent); }
 .phrase {
