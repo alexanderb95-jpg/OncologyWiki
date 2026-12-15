@@ -75,6 +75,44 @@ def review_status(folder, names=None, review_name='review.json'):
             'reviews': records, 'author_ids': sorted(authors), 'errors': errors}
 
 
+def glossary_review_errors(root=ROOT):
+    """The abbreviation glossary needs one independent journal-editor approval of its exact bytes."""
+    glossary = Path(root) / 'data/glossary.json'
+    if not glossary.exists():
+        return []
+    current = hashlib.sha256(glossary.read_bytes()).hexdigest()
+    path = glossary.with_name('glossary-review.json')
+    if not path.exists():
+        return ['Glossary: missing journal-editor review']
+    try:
+        r = json.loads(path.read_text())
+    except ValueError:
+        return ['Glossary: invalid review record']
+    errors = []
+    if r.get('role') != 'journal-editor':
+        errors.append('Glossary: review role must be journal-editor')
+    if not r.get('reviewer_id'):
+        errors.append('Glossary: missing reviewer identity')
+    if r.get('content_hash') != current:
+        errors.append('Glossary: stale review')
+    if r.get('status') != 'approved':
+        errors.append('Glossary: review not approved')
+    if not r.get('scope') or not r.get('checks'):
+        errors.append('Glossary: missing review scope/checks')
+    try:
+        stamp = datetime.fromisoformat(r.get('reviewed_at', '').replace('Z', '+00:00'))
+        if not stamp.tzinfo:
+            raise ValueError('timezone required')
+        if stamp > datetime.now(stamp.tzinfo):
+            errors.append('Glossary: review timestamp is in the future')
+    except ValueError:
+        errors.append('Glossary: invalid review timestamp')
+    for finding in r.get('findings', []):
+        if finding.get('severity') in ('critical', 'major') and finding.get('status') not in ('resolved', 'dismissed-with-evidence'):
+            errors.append('Glossary: unresolved consequential finding ' + str(finding.get('id')))
+    return errors
+
+
 def validate(root=ROOT):
     errors = []
     count = 0
@@ -102,6 +140,7 @@ def validate(root=ROOT):
             errors.append('Conference highlights: missing claim-to-source ledger')
         status = review_status(conference.parent, names, 'conference-highlights-review.json')
         errors.extend('Conference highlights: ' + error for error in status['errors'])
+    errors.extend(glossary_review_errors(root))
     if errors:
         raise ValueError('Clinical publication held:\n' + '\n'.join(errors))
     return count

@@ -1,0 +1,600 @@
+{
+  "version": 1,
+  "note": "Presentation aid. Expansions only; clinical meaning stays in the chapters.",
+  "terms": [
+    {
+      "term": "ADC",
+      "expansion": "antibody–drug conjugate"
+    },
+    {
+      "term": "ADCs",
+      "expansion": "antibody–drug conjugates"
+    },
+    {
+      "term": "ADT",
+      "expansion": "androgen deprivation therapy"
+    },
+    {
+      "term": "AE",
+      "expansion": "adverse event"
+    },
+    {
+      "term": "AEs",
+      "expansion": "adverse events"
+    },
+    {
+      "term": "AFP",
+      "expansion": "alpha-fetoprotein",
+      "definition": "Serum tumor marker in nonseminomatous germ-cell tumors."
+    },
+    {
+      "term": "AJCC",
+      "expansion": "American Joint Committee on Cancer",
+      "definition": "Publishes the TNM staging manual used in the US."
+    },
+    {
+      "term": "ALK",
+      "expansion": "anaplastic lymphoma kinase"
+    },
+    {
+      "term": "ALP",
+      "expansion": "alkaline phosphatase"
+    },
+    {
+      "term": "ALT",
+      "expansion": "alanine aminotransferase"
+    },
+    {
+      "term": "ANC",
+      "expansion": "absolute neutrophil count"
+    },
+    {
+      "term": "AR",
+      "expansion": "androgen receptor",
+      "skip_in": [
+        "lung/nsclc/metastatic-first-line"
+      ]
+    },
+    {
+      "term": "ARPI",
+      "expansion": "androgen receptor pathway inhibitor",
+      "definition": "Abiraterone, enzalutamide, apalutamide or darolutamide."
+    },
+    {
+      "term": "ASCO",
+      "expansion": "American Society of Clinical Oncology"
+    },
+    {
+      "term": "AST",
+      "expansion": "aspartate aminotransferase"
+    },
+    {
+      "term": "ASTRO",
+      "expansion": "American Society for Radiation Oncology"
+    },
+    {
+      "term": "AUA",
+      "expansion": "American Urological Association"
+    },
+    {
+      "term": "AUC",
+      "expansion": "area under the curve",
+      "definition": "Carboplatin dosing target, or a pharmacokinetic or diagnostic-accuracy measure, depending on context."
+    },
+    {
+      "term": "BCG",
+      "expansion": "bacillus Calmette–Guérin",
+      "definition": "Intravesical immunotherapy for non-muscle-invasive bladder cancer."
+    },
+    {
+      "term": "BCR",
+      "expansion": "biochemical recurrence",
+      "definition": "PSA rise above a defined threshold after radical prostatectomy or radiotherapy."
+    },
+    {
+      "term": "BEP",
+      "expansion": "bleomycin, etoposide and cisplatin"
+    },
+    {
+      "term": "BICR",
+      "expansion": "blinded independent central review"
+    },
+    {
+      "term": "BID",
+      "expansion": "twice daily"
+    },
+    {
+      "term": "BP",
+      "expansion": "blood pressure"
+    },
+    {
+      "term": "CBC",
+      "expansion": "complete blood count"
+    },
+    {
+      "term": "ccRCC",
+      "expansion": "clear cell renal cell carcinoma"
+    },
+    {
+      "term": "cfDNA",
+      "expansion": "cell-free DNA"
+    },
+    {
+      "term": "CI",
+      "expansion": "confidence interval"
+    },
+    {
+      "term": "CIS",
+      "expansion": "carcinoma in situ"
+    },
+    {
+      "term": "CNS",
+      "expansion": "central nervous system"
+    },
+    {
+      "term": "CR",
+      "expansion": "complete response"
+    },
+    {
+      "term": "CrCl",
+      "expansion": "creatinine clearance"
+    },
+    {
+      "term": "CRPC",
+      "expansion": "castration-resistant prostate cancer"
+    },
+    {
+      "term": "CRS",
+      "expansion": "cytokine release syndrome"
+    },
+    {
+      "term": "CRT",
+      "expansion": "chemoradiotherapy"
+    },
+    {
+      "term": "CT",
+      "expansion": "computed tomography"
+    },
+    {
+      "term": "ctDNA",
+      "expansion": "circulating tumor DNA",
+      "definition": "Tumor-derived fraction of cell-free DNA in blood."
+    },
+    {
+      "term": "DFS",
+      "expansion": "disease-free survival"
+    },
+    {
+      "term": "dMMR",
+      "expansion": "mismatch repair–deficient"
+    },
+    {
+      "term": "DNA",
+      "expansion": "deoxyribonucleic acid"
+    },
+    {
+      "term": "DOR",
+      "expansion": "duration of response",
+      "definition": "Measured only in patients who responded."
+    },
+    {
+      "term": "DXA",
+      "expansion": "dual-energy X-ray absorptiometry",
+      "definition": "Bone-density scan."
+    },
+    {
+      "term": "EAU",
+      "expansion": "European Association of Urology"
+    },
+    {
+      "term": "ECG",
+      "expansion": "electrocardiogram"
+    },
+    {
+      "term": "ECOG",
+      "expansion": "Eastern Cooperative Oncology Group",
+      "definition": "Usually refers to the ECOG performance-status scale (0 to 5)."
+    },
+    {
+      "term": "EFS",
+      "expansion": "event-free survival"
+    },
+    {
+      "term": "EGFR",
+      "expansion": "epidermal growth factor receptor"
+    },
+    {
+      "term": "eGFR",
+      "expansion": "estimated glomerular filtration rate",
+      "definition": "Not to be confused with EGFR, the receptor gene."
+    },
+    {
+      "term": "ESMO",
+      "expansion": "European Society for Medical Oncology"
+    },
+    {
+      "term": "EV",
+      "expansion": "enfortumab vedotin"
+    },
+    {
+      "term": "FDA",
+      "expansion": "US Food and Drug Administration"
+    },
+    {
+      "term": "FFPE",
+      "expansion": "formalin-fixed, paraffin-embedded",
+      "definition": "Standard processed tissue block used for most pathology and molecular tests."
+    },
+    {
+      "term": "FISH",
+      "expansion": "fluorescence in situ hybridization"
+    },
+    {
+      "term": "GCT",
+      "expansion": "germ-cell tumor"
+    },
+    {
+      "term": "GFR",
+      "expansion": "glomerular filtration rate"
+    },
+    {
+      "term": "GnRH",
+      "expansion": "gonadotropin-releasing hormone"
+    },
+    {
+      "term": "GU",
+      "expansion": "genitourinary"
+    },
+    {
+      "term": "HbA1c",
+      "expansion": "glycated hemoglobin"
+    },
+    {
+      "term": "hCG",
+      "expansion": "human chorionic gonadotropin",
+      "definition": "Serum tumor marker in germ-cell tumors."
+    },
+    {
+      "term": "HR",
+      "expansion": "hazard ratio"
+    },
+    {
+      "term": "HRR",
+      "expansion": "homologous recombination repair"
+    },
+    {
+      "term": "IASLC",
+      "expansion": "International Association for the Study of Lung Cancer"
+    },
+    {
+      "term": "ICI",
+      "expansion": "immune checkpoint inhibitor"
+    },
+    {
+      "term": "ICIs",
+      "expansion": "immune checkpoint inhibitors"
+    },
+    {
+      "term": "IGCCCG",
+      "expansion": "International Germ Cell Cancer Collaborative Group",
+      "definition": "Prognostic classification for metastatic germ-cell tumors."
+    },
+    {
+      "term": "IHC",
+      "expansion": "immunohistochemistry"
+    },
+    {
+      "term": "ILD",
+      "expansion": "interstitial lung disease"
+    },
+    {
+      "term": "IM",
+      "expansion": "intramuscular"
+    },
+    {
+      "term": "IMDC",
+      "expansion": "International Metastatic Renal Cell Carcinoma Database Consortium",
+      "definition": "Prognostic risk model for metastatic renal cell carcinoma."
+    },
+    {
+      "term": "IO",
+      "expansion": "immuno-oncology (immunotherapy)"
+    },
+    {
+      "term": "ITT",
+      "expansion": "intention to treat"
+    },
+    {
+      "term": "KPS",
+      "expansion": "Karnofsky performance status"
+    },
+    {
+      "term": "LDH",
+      "expansion": "lactate dehydrogenase"
+    },
+    {
+      "term": "LLN",
+      "expansion": "lower limit of normal"
+    },
+    {
+      "term": "LVEF",
+      "expansion": "left ventricular ejection fraction"
+    },
+    {
+      "term": "mCRPC",
+      "expansion": "metastatic castration-resistant prostate cancer"
+    },
+    {
+      "term": "mCSPC",
+      "expansion": "metastatic castration-sensitive prostate cancer"
+    },
+    {
+      "term": "MDT",
+      "expansion": "metastasis-directed therapy",
+      "skip_in": [
+        "gu/penile/advanced"
+      ]
+    },
+    {
+      "term": "MFS",
+      "expansion": "metastasis-free survival"
+    },
+    {
+      "term": "mHSPC",
+      "expansion": "metastatic hormone-sensitive prostate cancer"
+    },
+    {
+      "term": "MIBC",
+      "expansion": "muscle-invasive bladder cancer"
+    },
+    {
+      "term": "MMR",
+      "expansion": "mismatch repair"
+    },
+    {
+      "term": "MRD",
+      "expansion": "minimal (molecular) residual disease"
+    },
+    {
+      "term": "MRI",
+      "expansion": "magnetic resonance imaging"
+    },
+    {
+      "term": "MSI",
+      "expansion": "microsatellite instability"
+    },
+    {
+      "term": "MSI-H",
+      "expansion": "microsatellite instability–high"
+    },
+    {
+      "term": "mUC",
+      "expansion": "metastatic urothelial carcinoma"
+    },
+    {
+      "term": "NCCN",
+      "expansion": "National Comprehensive Cancer Network"
+    },
+    {
+      "term": "NGS",
+      "expansion": "next-generation sequencing"
+    },
+    {
+      "term": "nmCRPC",
+      "expansion": "nonmetastatic castration-resistant prostate cancer"
+    },
+    {
+      "term": "NMIBC",
+      "expansion": "non-muscle-invasive bladder cancer"
+    },
+    {
+      "term": "NR",
+      "expansion": "not reached"
+    },
+    {
+      "term": "NSCLC",
+      "expansion": "non-small-cell lung cancer"
+    },
+    {
+      "term": "NSGCT",
+      "expansion": "nonseminomatous germ-cell tumor"
+    },
+    {
+      "term": "ORR",
+      "expansion": "objective response rate"
+    },
+    {
+      "term": "OS",
+      "expansion": "overall survival"
+    },
+    {
+      "term": "PARP",
+      "expansion": "poly(ADP-ribose) polymerase"
+    },
+    {
+      "term": "PCI",
+      "expansion": "prophylactic cranial irradiation"
+    },
+    {
+      "term": "pCR",
+      "expansion": "pathologic complete response"
+    },
+    {
+      "term": "PD-1",
+      "expansion": "programmed cell death protein 1"
+    },
+    {
+      "term": "PD-L1",
+      "expansion": "programmed death-ligand 1"
+    },
+    {
+      "term": "PET",
+      "expansion": "positron emission tomography"
+    },
+    {
+      "term": "PET/CT",
+      "expansion": "positron emission tomography–computed tomography"
+    },
+    {
+      "term": "PFS",
+      "expansion": "progression-free survival"
+    },
+    {
+      "term": "PO",
+      "expansion": "by mouth"
+    },
+    {
+      "term": "PR",
+      "expansion": "partial response",
+      "skip_in": [
+        "lung/nsclc/alk"
+      ]
+    },
+    {
+      "term": "PSA",
+      "expansion": "prostate-specific antigen"
+    },
+    {
+      "term": "PSADT",
+      "expansion": "PSA doubling time"
+    },
+    {
+      "term": "PSMA",
+      "expansion": "prostate-specific membrane antigen"
+    },
+    {
+      "term": "QTc",
+      "expansion": "corrected QT interval"
+    },
+    {
+      "term": "RCC",
+      "expansion": "renal cell carcinoma"
+    },
+    {
+      "term": "RECIST",
+      "expansion": "Response Evaluation Criteria in Solid Tumors"
+    },
+    {
+      "term": "RFS",
+      "expansion": "recurrence-free survival"
+    },
+    {
+      "term": "RNA",
+      "expansion": "ribonucleic acid"
+    },
+    {
+      "term": "RP",
+      "expansion": "radical prostatectomy"
+    },
+    {
+      "term": "rPFS",
+      "expansion": "radiographic progression-free survival"
+    },
+    {
+      "term": "RPLND",
+      "expansion": "retroperitoneal lymph node dissection"
+    },
+    {
+      "term": "RT",
+      "expansion": "radiotherapy"
+    },
+    {
+      "term": "SABR",
+      "expansion": "stereotactic ablative radiotherapy"
+    },
+    {
+      "term": "SBRT",
+      "expansion": "stereotactic body radiotherapy"
+    },
+    {
+      "term": "SC",
+      "expansion": "subcutaneous"
+    },
+    {
+      "term": "SCLC",
+      "expansion": "small-cell lung cancer"
+    },
+    {
+      "term": "SD",
+      "expansion": "stable disease"
+    },
+    {
+      "term": "SJS",
+      "expansion": "Stevens–Johnson syndrome"
+    },
+    {
+      "term": "SOC",
+      "expansion": "standard of care"
+    },
+    {
+      "term": "SRS",
+      "expansion": "stereotactic radiosurgery"
+    },
+    {
+      "term": "TEN",
+      "expansion": "toxic epidermal necrolysis"
+    },
+    {
+      "term": "TKI",
+      "expansion": "tyrosine kinase inhibitor"
+    },
+    {
+      "term": "TKIs",
+      "expansion": "tyrosine kinase inhibitors"
+    },
+    {
+      "term": "TMB",
+      "expansion": "tumor mutational burden"
+    },
+    {
+      "term": "TNM",
+      "expansion": "tumor, node, metastasis",
+      "definition": "Anatomic staging system."
+    },
+    {
+      "term": "TPS",
+      "expansion": "tumor proportion score",
+      "definition": "Percentage of viable tumor cells with membranous PD-L1 staining."
+    },
+    {
+      "term": "TRAE",
+      "expansion": "treatment-related adverse event"
+    },
+    {
+      "term": "TRAEs",
+      "expansion": "treatment-related adverse events"
+    },
+    {
+      "term": "TSH",
+      "expansion": "thyroid-stimulating hormone"
+    },
+    {
+      "term": "TURBT",
+      "expansion": "transurethral resection of bladder tumor"
+    },
+    {
+      "term": "UC",
+      "expansion": "urothelial carcinoma"
+    },
+    {
+      "term": "UICC",
+      "expansion": "Union for International Cancer Control"
+    },
+    {
+      "term": "ULN",
+      "expansion": "upper limit of normal"
+    },
+    {
+      "term": "UTUC",
+      "expansion": "upper tract urothelial carcinoma"
+    },
+    {
+      "term": "VTE",
+      "expansion": "venous thromboembolism"
+    },
+    {
+      "term": "WBRT",
+      "expansion": "whole-brain radiotherapy"
+    }
+  ]
+}
