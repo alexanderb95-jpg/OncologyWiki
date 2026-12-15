@@ -1,6 +1,6 @@
 # Handbook editorial preferences
 
-Revision: 2026-12-14.1
+Revision: 2026-12-14.2
 
 This is the authoritative record of Alex's handbook preferences. It is agent workflow memory, not clinical evidence or model training. Apply active entries only within their scope. Read alongside the evidence rules; preferences never relax source verification or independent publication review.
 
@@ -25,6 +25,7 @@ This is the authoritative record of Alex's handbook preferences. It is agent wor
 
 | EP-015 | active | Lung cancer reference | 2026-12-13 | Build a comprehensive NSCLC and SCLC reference with detailed therapy sequencing, dedicated biomarker pathways and decision-linked landmark evidence. Include a separate lung conference area. Publish reviewed groups and retain visible remaining coverage. Use UroToday as a depth and navigation benchmark with original primary-source-linked writing. | Explicit lung handbook request and approved implementation plan. |
 | EP-016 | active | Every clinical setting chapter (lung first, then GU) | 2026-12-14 | Open "Treatment selection and sequencing" with a decision algorithm: decisions, regimens and the supporting trial named under each regimen, drawn as a tree. The algorithm restates only that chapter's sourced sequencing content, with adjacent citations; trial labels must match the chapter's landmark evidence. A decision algorithm is not an outcome figure, so EP-011 is unaffected. | Explicit owner request with an example lung flowchart. |
+| EP-017 | active | Handbook presentation for oncology fellows (all chapters) | 2026-12-14 | Present chapters as a modern fellow reference: canonical section order at render time (definition, diagnosis, staging, workup, treatment selection and sequencing, regimens, counseling and monitoring, surveillance, landmark evidence, biomarkers and commercial tests, upcoming research, Epic phrase, guideline references, sources, changelog); a readable measure with a sticky "On this page" panel; sticky table headers; review status in a small footer, not the page lead; plain-language titles; a disease map on each disease overview; one trial index per disease, built only from that disease's chapters (never mix diseases, e.g. no lung trials in bladder); and an abbreviation glossary whose first use per chapter shows its expansion. Presentation only: source files, content hashes and clinical review dates are unchanged. The glossary needs its own independent journal-editor approval of its exact hash. | Explicit owner request to make the handbook a modern fellow reference, keeping the existing Site name. |
 
 ## Updating this record
 
@@ -51,3 +52,5 @@ The owner's latest explicit instruction supersedes conflicting preferences withi
 - 2026-12-13.1: Added EP-015 for the authorized lung reference expansion. GU and sarcoma clinical scope unchanged.
 
 - 2026-12-14.1: Added EP-016 treatment-algorithm figures. Applies to lung chapters now and GU chapters in a later pass; no clinical claims changed by this entry.
+
+- 2026-12-14.2: Added EP-017 fellow-readability presentation (render-time section order, layout, per-disease trial indexes, disease maps, reviewed abbreviation glossary). No clinical claims or review dates changed.

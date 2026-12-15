@@ -1,0 +1,87 @@
+{
+  "role": "journal-editor",
+  "reviewer_id": "a8111b3e8765b4fb4",
+  "status": "approved",
+  "content_hash": "f00350712fc21d441291d399b17f146c9571d3324eaa54064a679a5445970b25",
+  "reviewed_at": "2026-12-14T23:30:08+00:00",
+  "scope": "I re-read the whole revised data/glossary.json (142 entries) and the new matcher and skip logic in scripts/build_wiki.py (load_glossary, chapter_glossary, _glossary_pattern, tag_abbreviations, Article.active_key). I then ran the real build functions in memory, without writing site/ or any file, to print the first tagged use and its context for every new or changed term in all 60 chapters. I also searched the raw evidence.md files for every use of PR, EV, CRT, WBRT, ccRCC, mCSPC, ADCs and ICIs.",
+  "checks": [
+    "Confirmed that skip_in ids use the same format as Article.active_key ('{domain}/{disease}/{setting}', directory case). gu/penile/advanced, lung/nsclc/metastatic-first-line and lung/nsclc/alk all match existing chapter folders.",
+    "Ran the real tagging in memory over all 60 chapters (md_block_to_html, reorder_sections, tag_abbreviations, chapter_glossary). Read the first tagged use and surrounding text for PR, EV, CRT, WBRT, ccRCC, mCSPC, PET/CT, TRAEs, ADCs, ICIs, MDT, AR, BCR and IMDC.",
+    "Confirmed MDT is no longer tagged in gu/penile/advanced. Its first tagged uses in kidney/mRCC, kidney/oligometastatic, prostate/biochemical-recurrence, prostate/mHSPC and prostate/oligorecurrent all mean metastasis-directed therapy.",
+    "Confirmed AR is no longer tagged in lung/nsclc/metastatic-first-line. Its first tagged uses in prostate/mCRPC and prostate/neuroendocrine-small-cell mean androgen receptor.",
+    "Searched every standalone PR (25 hits, 10 files). The only ECG PR interval is lung/nsclc/alk line 137, which skip_in covers. The PR.7 trial uses in prostate/biochemical-recurrence and prostate/mHSPC are now blocked by the period-plus-digit rule, and the in-memory run confirmed they are not tagged. Every PR that is tagged means partial response: gene-cellular, bladder/mUC, penile/advanced, cns-oligometastatic, nrg1, diagnosis-staging-testing and sclc/limited-stage.",
+    "Searched every term in the glossary for an occurrence followed by a period and a digit, to see what the new rule blocks. Besides PR.7, the only hit is 'PO.18.00037' in a lung/nsclc/ntrk reference, and that is correct to block. No legitimate use is blocked.",
+    "Checked EV in all 8 files: enfortumab vedotin in every chapter, including kidney/non-clear-cell line 127, supportive/treatment-toxicity and urethra/advanced.",
+    "Checked CRT in its 2 files (lung/nsclc/unresectable-stage-iii and lung/sclc/limited-stage): always chemoradiotherapy.",
+    "Checked WBRT, ccRCC, mCSPC, ADCs, ICIs and TRAEs in context. No alternate meanings found.",
+    "Confirmed PET/CT tags as one unit, for example 'PSMA PET/CT' in the prostate chapters. 'PET-CT' with a hyphen (sclc/limited-stage line 156) is simply untagged, which is harmless.",
+    "Re-checked accuracy of the new or changed expansions and definitions: BCR, IMDC, TRAEs, ADCs, ICIs, PR, mCSPC, EV, CRT, WBRT, ccRCC, PET/CT.",
+    "Checked for duplicates. None; load_glossary also rejects duplicate terms case-sensitively."
+  ],
+  "findings": [
+    {
+      "id": "mdt-penile-multidisciplinary-team",
+      "severity": "major",
+      "term": "MDT",
+      "status": "resolved",
+      "resolution": "skip_in gu/penile/advanced is in place, and the in-memory build shows no MDT tag in that chapter. All other chapters still tag MDT correctly as metastasis-directed therapy."
+    },
+    {
+      "id": "ar-lung-adverse-reaction",
+      "severity": "major",
+      "term": "AR",
+      "status": "resolved",
+      "resolution": "skip_in lung/nsclc/metastatic-first-line is in place, and that chapter has no AR tag. Prostate chapters still tag AR correctly as androgen receptor."
+    },
+    {
+      "id": "bcr-definition-imaging-claim",
+      "severity": "minor",
+      "term": "BCR",
+      "status": "resolved",
+      "resolution": "The definition now reads 'PSA rise above a defined threshold after radical prostatectomy or radiotherapy.' It is accurate and makes no imaging claim."
+    },
+    {
+      "id": "imdc-expansion-official-name",
+      "severity": "minor",
+      "term": "IMDC",
+      "status": "resolved",
+      "resolution": "The expansion now reads 'International Metastatic Renal Cell Carcinoma Database Consortium'."
+    },
+    {
+      "id": "plural-entries-inconsistent",
+      "severity": "minor",
+      "term": "TRAEs / ADCs / ICIs",
+      "status": "resolved",
+      "resolution": "Added TRAEs, ADCs and ICIs with correct plural expansions; all tag correctly in context."
+    },
+    {
+      "id": "response-category-gap-pr",
+      "severity": "minor",
+      "term": "PR",
+      "status": "resolved",
+      "resolution": "Added PR (partial response). The ECG PR interval in alk is excluded by skip_in, and PR.7 is excluded by the matcher."
+    },
+    {
+      "id": "missing-heavy-unambiguous-terms",
+      "severity": "minor",
+      "term": "IV / mCSPC / EV / CRT / WBRT / ccRCC",
+      "status": "resolved",
+      "resolution": "Added mCSPC, EV, CRT, WBRT and ccRCC. IV left out because 'stage IV' would be expanded as intravenous."
+    },
+    {
+      "id": "slash-compounds-never-tagged",
+      "severity": "minor",
+      "term": "PET/CT",
+      "status": "resolved",
+      "resolution": "Added the PET/CT entry; it tags as one unit."
+    },
+    {
+      "id": "skip-in-ids-not-validated",
+      "severity": "minor",
+      "term": "skip_in (all)",
+      "status": "resolved",
+      "resolution": "Coordinator added a build check after review: build_wiki.main raises ValueError naming the term and id when a skip_in id is not an existing chapter (test_skip_in_must_name_an_existing_chapter). Code-only change; glossary bytes unchanged."
+    }
+  ]
+}

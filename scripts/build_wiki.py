@@ -194,7 +194,6 @@ class Article:
     status: str = ""
     purpose: str = ""
     evidence_body: str = ""
-    evidence_html: str = ""
     trigger: str = ""
     phrase_lines: list[str] = field(default_factory=list)
     phrase_text: str = ""
@@ -662,6 +661,10 @@ def md_block_to_html(block: str) -> str:
                 i += 1
             out.append(render_table(header, rows, css_class=css_class))
             continue
+        if line.startswith("#### "):
+            out.append(f'<h4>{md_inline(line[5:].strip())}</h4>')
+            i += 1
+            continue
         if line.startswith("### "):
             title = line[4:].strip()
             anchor = slugify(title)
@@ -749,7 +752,10 @@ def render_section_toc(
 ) -> str:
     """Compact sticky in-page TOC for handbook chapter navigation."""
     items = list(headings)
-    if has_phrase:
+    if has_phrase and any(hid == "epic-phrase" for hid, _ in items):
+        # The chapter's own "Epic phrase" pointer section sits just above the phrase.
+        items = [("dotphrase", t) if hid == "epic-phrase" else (hid, t) for hid, t in items]
+    elif has_phrase:
         insert_at = len(items)
         for i, (hid, _) in enumerate(items):
             if hid in {"guideline-references", "sources", "changelog"}:
@@ -768,6 +774,325 @@ def render_section_toc(
         f'<div class="section-toc-links">{links}</div>'
         "</nav>"
     )
+
+
+# Render-time chapter order (EP-017). Source files keep their own order, so content
+# hashes and reviews are unaffected; each known heading maps to one canonical slot.
+CANONICAL_SECTIONS: list[tuple[str, ...]] = [
+    ("Disease-state definition", "Disease definition", "Who this applies to"),
+    ("Diagnosis",),
+    ("Staging and risk classification", "Staging"),
+    ("Workup",),
+    ("Treatment selection and sequencing", "Treatment selection", "Therapy sequencing", "Standard options"),
+    ("Approved drugs and regimens",),
+    ("Counseling, toxicity, and monitoring", "Toxicity"),
+    ("Surveillance and treatment de-escalation", "Surveillance and de-escalation"),
+    ("Landmark evidence",),
+    ("Biomarkers", "Commercial tests"),
+    ("Upcoming research",),
+    ("Epic phrase",),
+    ("Guideline references",),
+    ("Sources",),
+    ("Changelog",),
+]
+SECTION_SLOT = {title: slot for slot, titles in enumerate(CANONICAL_SECTIONS) for title in titles}
+SEQUENCING_HEADINGS = CANONICAL_SECTIONS[4]
+
+
+def split_sections(block: str) -> tuple[list[str], list[tuple[str, list[str]]]]:
+    """Split Markdown into preamble lines and (## heading, lines) sections, ignoring fences."""
+    preamble: list[str] = []
+    sections: list[tuple[str, list[str]]] = []
+    in_fence = False
+    for line in block.splitlines():
+        if line.strip().startswith("```"):
+            in_fence = not in_fence
+        if not in_fence and line.startswith("## "):
+            sections.append((line[3:].strip(), [line]))
+        elif sections:
+            sections[-1][1].append(line)
+        else:
+            preamble.append(line)
+    return preamble, sections
+
+
+def reorder_sections(block: str) -> str:
+    """Return the body with ## sections in canonical order.
+
+    An unknown heading travels with the nearest known heading above it, keeping its
+    relative place; unknown headings before any known one stay at the top.
+    """
+    preamble, sections = split_sections(block)
+    groups: list[tuple[int, list[str]]] = []
+    for title, lines in sections:
+        slot = SECTION_SLOT.get(title)
+        if slot is None and groups:
+            groups[-1][1].extend(lines)
+        else:
+            groups.append((-1 if slot is None else slot, list(lines)))
+    groups.sort(key=lambda group: group[0])  # stable: equal slots keep source order
+    out = list(preamble)
+    for _, lines in groups:
+        if out and out[-1].strip():
+            out.append("")
+        out.extend(lines)
+    return "\n".join(out) + ("\n" if block.endswith("\n") else "")
+
+
+# Abbreviation glossary (EP-017). First prose use per chapter becomes <abbr title>.
+GLOSSARY_SKIP_TAGS = {"h1", "h2", "h3", "h4", "h5", "h6", "a", "code", "pre", "th", "abbr",
+                      "sup", "script", "style", "button", "select", "option", "label", "summary"}
+VOID_TAGS = {"br", "img", "hr", "input", "meta", "link", "wbr", "source", "col"}
+
+
+def load_glossary(root: Path | None = None) -> list[dict]:
+    """Read data/glossary.json; duplicate or incomplete terms fail the build."""
+    path = (root or ROOT) / "data/glossary.json"
+    if not path.exists():
+        return []
+    terms = json.loads(path.read_text(encoding="utf-8"))["terms"]
+    seen: set[str] = set()
+    for entry in terms:
+        term = entry.get("term", "").strip()
+        if not term or not entry.get("expansion", "").strip():
+            raise ValueError("Glossary entry needs a term and an expansion: " + repr(entry))
+        if not all(isinstance(c, str) for c in entry.get("skip_in", [])):
+            raise ValueError("Glossary skip_in must list chapter ids: " + term)
+        if term in seen:  # case-sensitive, like matching: EGFR and eGFR differ
+            raise ValueError("Duplicate glossary term: " + term)
+        seen.add(term)
+    return terms
+
+
+def chapter_glossary(glossary: list[dict], chapter: str) -> list[dict]:
+    """Terms that apply in one chapter; skip_in lists chapters where a term means something else."""
+    return [entry for entry in glossary if chapter not in entry.get("skip_in", [])]
+
+
+def _glossary_pattern(term: str) -> re.Pattern[str]:
+    escaped = re.escape(html.escape(term, quote=False))
+    # Letters, digits, hyphens and slashes join words; "PR.7" is a trial name, not "PR".
+    return re.compile(r"(?<![A-Za-z0-9\-/])" + escaped + r"(?![A-Za-z0-9\-/]|\.\d)")
+
+
+def tag_abbreviations(fragment: str, glossary: list[dict]) -> str:
+    """Wrap the first prose use of each glossary term in <abbr title>.
+
+    Skips headings, links, code, table header cells, citation markers and algorithm
+    figures. Matching is case-sensitive and whole-word.
+    """
+    if not glossary:
+        return fragment
+    pending = [(entry, _glossary_pattern(entry["term"])) for entry in
+               sorted(glossary, key=lambda e: -len(e["term"]))]
+    stack: list[tuple[str, bool]] = []
+    out: list[str] = []
+    for token in re.split(r"(<[^>]+>)", fragment):
+        if token.startswith("<"):
+            match = re.match(r"<(/?)([a-zA-Z0-9]+)", token)
+            if match:
+                closing, tag = match.group(1), match.group(2).lower()
+                if closing:
+                    while stack:
+                        if stack.pop()[0] == tag:
+                            break
+                elif tag not in VOID_TAGS and not token.endswith("/>"):
+                    skip = (tag in GLOSSARY_SKIP_TAGS
+                            or (tag == "figure" and "algorithm" in token)
+                            or (bool(stack) and stack[-1][1]))
+                    stack.append((tag, skip))
+            out.append(token)
+            continue
+        if not token or (stack and stack[-1][1]) or not pending:
+            out.append(token)
+            continue
+        hits = []
+        for entry, pattern in pending:
+            found = pattern.search(token)
+            if found:
+                hits.append((found.start(), found.end(), entry))
+        hits.sort(key=lambda hit: (hit[0], -(hit[1] - hit[0])))
+        chosen, cursor = [], 0
+        for start, end, entry in hits:
+            if start >= cursor:
+                chosen.append((start, end, entry))
+                cursor = end
+        if not chosen:
+            out.append(token)
+            continue
+        used = {id(entry) for _, _, entry in chosen}
+        pending = [(e, p) for e, p in pending if id(e) not in used]
+        pieces, cursor = [], 0
+        for start, end, entry in chosen:
+            title = html.escape(entry["expansion"], quote=True)
+            pieces.append(token[cursor:start] + f'<abbr title="{title}">{token[start:end]}</abbr>')
+            cursor = end
+        out.append("".join(pieces) + token[cursor:])
+    return "".join(out)
+
+
+def render_glossary(articles: list[Article], glossary: list[dict]) -> str:
+    rows = []
+    letters: list[str] = []
+    for entry in sorted(glossary, key=lambda e: e["term"].casefold()):
+        letter = entry["term"][0].upper() if entry["term"][0].isalpha() else "#"
+        anchor = ""
+        if letter not in letters:
+            letters.append(letter)
+            anchor = f' id="glossary-{letter.lower() if letter != "#" else "num"}"'
+        rows.append(f'<tr{anchor}><td><abbr title="{html.escape(entry["expansion"], quote=True)}">{html.escape(entry["term"])}</abbr></td>'
+                    f'<td>{html.escape(entry["expansion"])}</td><td>{html.escape(entry.get("definition", ""))}</td></tr>')
+    jump = " ".join(f'<a href="#glossary-{l.lower() if l != "#" else "num"}">{l}</a>' for l in letters)
+    body = ('<header class="page-head"><p class="handbook-eyebrow">Reference</p><h1>Abbreviations</h1>'
+            '<p class="lede">Abbreviations used across the chapters. In a chapter, the first use of each one shows its expansion on hover or long-press.</p></header>'
+            f'<nav class="az-jump" aria-label="Jump to letter">{jump}</nav>'
+            '<section class="evidence"><div class="table-wrap"><table><thead><tr><th>Abbreviation</th><th>Meaning</th><th>Note</th></tr></thead>'
+            f'<tbody>{"".join(rows)}</tbody></table></div></section>')
+    return wiki_shell("Abbreviations", body, depth=0, active=None,
+                      nav_html=build_nav(articles, None, 0), search_json=search_index_json(articles, 0))
+
+
+# Per-disease trial index (EP-017). Built only from one disease's own chapters.
+def trial_key(name: str) -> str:
+    return "".join(re.findall(r"[a-z0-9]", name.lower()))
+
+
+def _trial_pattern(label: str) -> re.Pattern[str] | None:
+    chars = re.findall(r"[a-z0-9]", label.lower())
+    if not chars:
+        return None
+    return re.compile(r"(?<![a-z0-9])" + r"[^a-z0-9]*".join(chars) + r"(?![a-z0-9])")
+
+
+def _plain_cell(cell: str) -> str:
+    text = FOOTNOTE_MARKER.sub("", cell)
+    text = re.sub(r"\[([^\]]+)\]\([^)]*\)", r"\1", text)
+    return re.sub(r"[*`]", "", text).strip()
+
+
+def trial_display_name(cell: str) -> str:
+    """Short trial name: the first-column text before its first qualifier."""
+    text = re.sub(r"\s*\(?NCT\d{8}\)?", "", _plain_cell(cell))
+    cut = len(text)
+    for sep in ("; ", ", ", " (", ". ", ": ", " — ", " – "):
+        at = text.find(sep)
+        if 0 < at < cut:
+            cut = at
+    return text[:cut].strip(" .;,") or text
+
+
+def chapter_trials(art: Article) -> list[tuple[str, str]]:
+    """(display name, full first-column text) for each landmark row and algorithm label."""
+    found: list[tuple[str, str]] = []
+    lines = _section_text(art.evidence_body, "Landmark evidence").splitlines()
+    i = 0
+    while i < len(lines) - 1:
+        if "|" in lines[i] and is_table_divider(lines[i + 1].rstrip()):
+            i += 2
+            while i < len(lines) and "|" in lines[i] and lines[i].strip():
+                cell = table_cells(lines[i])[0]
+                name = trial_display_name(cell)
+                if name:
+                    found.append((name, _plain_cell(cell)))
+                i += 1
+            continue
+        i += 1
+    rows = list(found)
+    for block in extract_algorithm_blocks(art.evidence_body):
+        for line in block:
+            for label in ALGORITHM_TRIAL.findall(line):
+                label = label.strip()
+                pattern = _trial_pattern(label)
+                if pattern and any(pattern.search(full.lower()) for _, full in rows):
+                    continue  # whole-name match: same trial as a landmark row
+                if label and all(trial_key(label) != trial_key(name) for name, _ in found):
+                    found.append((label, label))
+    return found
+
+
+def trial_index_scope(disease_id: str) -> str:
+    """Lung is one reference with one index; other diseases index themselves."""
+    return "lung" if disease_id.startswith("lung/") else disease_id
+
+
+_TRIAL_INDEX_CACHE: dict[tuple[str, int], tuple[list[Article], list[dict]]] = {}
+
+
+def build_trial_index(scope: str, articles: list[Article]) -> list[dict]:
+    cached = _TRIAL_INDEX_CACHE.get((scope, id(articles)))
+    if cached and cached[0] is articles:
+        return cached[1]
+    entries = _build_trial_index(scope, articles)
+    _TRIAL_INDEX_CACHE[(scope, id(articles))] = (articles, entries)
+    return entries
+
+
+def _build_trial_index(scope: str, articles: list[Article]) -> list[dict]:
+    """Merge one disease's trials across its chapters, A–Z.
+
+    Spellings merge on letters and digits only (KEYNOTE-564 = KEYNOTE 564); algorithm
+    labels merge with a landmark row by the whole-name rule used for {TRIAL} checks.
+    """
+    entries: dict[str, dict] = {}
+    for art in sorted(articles, key=article_setting_order):
+        if trial_index_scope(f"{art.domain}/{art.disease}") != scope:
+            continue
+        for name, _ in chapter_trials(art):
+            key = trial_key(name)
+            if not key:
+                continue
+            entry = entries.setdefault(key, {"name": name, "chapters": []})
+            if art not in entry["chapters"]:
+                entry["chapters"].append(art)
+    return sorted(entries.values(), key=lambda e: (e["name"].casefold(), e["name"]))
+
+
+def trial_index_href(scope: str) -> str:
+    return scope + "/trials.html"
+
+
+def render_trial_index(scope: str, title: str, articles: list[Article]) -> str:
+    depth = scope.count("/") + 1
+    prefix = "../" * depth
+    entries = build_trial_index(scope, articles)
+    letters: list[str] = []
+    rows = []
+    for entry in entries:
+        first = entry["name"][0].upper()
+        letter = first if first.isalpha() else "#"
+        anchor = ""
+        if letter not in letters:
+            letters.append(letter)
+            anchor = f' id="trials-{letter.lower() if letter != "#" else "num"}"'
+        links = " · ".join(f'<a href="{prefix}{a.href}#landmark-evidence">{html.escape(article_setting_label(a))}</a>'
+                           for a in entry["chapters"])
+        rows.append(f'<tr{anchor}><td>{html.escape(entry["name"])}</td><td>{links}</td></tr>')
+    jump = " ".join(f'<a href="#trials-{l.lower() if l != "#" else "num"}">{l}</a>' for l in letters)
+    home = (f'<a href="{prefix}lung/index.html">Lung cancer</a>' if scope == "lung"
+            else f'<a href="index.html">{html.escape(title)}</a>')
+    body = (f'<header class="page-head"><p class="crumb"><a href="{prefix}index.html">Home</a> / {home} / Trial index</p>'
+            f'<h1>{html.escape(title)}: trial index</h1>'
+            f'<p class="lede">{len(entries)} trials named in the {html.escape(title.lower() if scope != "lung" else "lung cancer")} chapters, A to Z. '
+            'Each link opens the landmark evidence table of the chapter that discusses the trial.</p></header>'
+            f'<nav class="az-jump" aria-label="Jump to letter">{jump}</nav>'
+            '<section class="evidence"><div class="table-wrap trial-index"><table><thead><tr><th>Trial</th><th>Setting(s)</th></tr></thead>'
+            f'<tbody>{"".join(rows)}</tbody></table></div></section>')
+    return wiki_shell(title + " trial index", body, depth=depth, active=None,
+                      nav_html=build_nav(articles, None, depth), search_json=search_index_json(articles, depth))
+
+
+def render_disease_map(disease: dict, articles: list[Article]) -> str:
+    """Ordered strip of disease states; navigation only, no clinical claims."""
+    lookup = {a.active_key: a for a in articles}
+    steps = []
+    for n, group in enumerate(disease["groups"], 1):
+        links = "".join(f'<li><a href="../../{lookup[key].href}">{html.escape(article_setting_label(lookup[key]))}</a></li>'
+                        for key in group["chapters"] if key in lookup)
+        steps.append(f'<li class="map-step"><span class="map-num" aria-hidden="true">{n}</span>'
+                     f'<a class="map-state" href="overview-{group["id"]}.html">{html.escape(group["title"])}</a>'
+                     + (f'<ul>{links}</ul>' if links else '') + '</li>')
+    return ('<nav class="disease-map" aria-label="Disease map"><h2>Disease map</h2>'
+            f'<ol>{"".join(steps)}</ol></nav>')
 
 
 def load_articles() -> list[Article]:
@@ -825,7 +1150,6 @@ def load_articles() -> list[Article]:
                     status=fields.get("status", ""),
                     purpose=fields.get("purpose", ""),
                     evidence_body=body,
-                    evidence_html=md_block_to_html(body),
                     trigger=trigger,
                     phrase_lines=phrase_lines,
                     phrase_text=phrase_text,
@@ -932,6 +1256,7 @@ def wiki_shell(
   <a href="{prefix}coverage.html">Coverage &amp; review status</a><br>
   <a href="{prefix}workspace.html">My workspace</a><br>
   <a href="{prefix}updates.html">Evidence updates &amp; change log</a><br>
+  <a href="{prefix}glossary.html">Abbreviations</a><br>
   <a href="{prefix}standards.html">Citation &amp; review standards</a><br>
   <a href="{prefix}inbox.html">Unreviewed inbox</a></p>
 </aside>
@@ -990,6 +1315,9 @@ def build_nav(articles: list[Article], active: str | None, depth: int) -> str:
                 expanded = ' open' if active and active.startswith(node['id'] + '/') else ''
                 parts.append(f'<details class="nav-disease-tree"{expanded}><summary>{html.escape(node["title"])}</summary>')
                 parts.append(f'<a class="overview-link" href="{prefix}{node["id"]}/index.html">Disease overview</a>')
+                scope = trial_index_scope(node['id'])
+                if build_trial_index(scope, articles):
+                    parts.append(f'<a class="overview-link" href="{prefix}{trial_index_href(scope)}">Trial index</a>')
                 lookup = {a.active_key: a for a in arts}
                 for group in node['groups']:
                     opened = ' open' if active in group['chapters'] else ''
@@ -1274,7 +1602,7 @@ def render_lung_home(articles: list[Article]) -> str:
             cards.append('</ul>')
         cards.append('</section>')
     body = '<header class="page-head"><p class="crumb"><a href="../index.html">Home</a> / Lung cancer</p><p class="handbook-eyebrow">Clinical reference</p><h1>Lung cancer</h1><p class="lede">NSCLC and SCLC by disease setting, with dedicated molecular pathways, therapy sequencing, landmark evidence and clinic counseling.</p></header>'
-    body += '<p><a href="../conference-highlights.html#lung-highlights">Lung conference highlights</a> · <a href="../evidence.html">Search trial evidence</a> · <a href="../coverage.html">Coverage and review status</a></p>'
+    body += '<p><a href="trials.html">Lung trial index</a> · <a href="../conference-highlights.html#lung-highlights">Lung conference highlights</a> · <a href="../evidence.html">Search trial evidence</a> · <a href="../coverage.html">Coverage and review status</a></p>'
     reference = lookup.get('lung/reference/diagnosis-staging-testing')
     if reference:
         blocks = extract_algorithm_blocks(reference.evidence_body)
@@ -1309,11 +1637,17 @@ def render_overview(disease, articles, group=None):
     parent = f'<a href="index.html">{html.escape(disease["title"])}</a> / ' if group else ''
     domain_label = DOMAIN_LABEL.get(disease['id'].split('/')[0], 'Oncology')
     description = 'Section structure is ready. Clinical chapters will be added here after source verification and review.' if disease.get('scaffold') else 'Choose the clinical setting. Each chapter contains the diagnostic criteria, workup, testing, treatment evidence, and practical prescribing guidance for that setting.'
+    disease_tools = ''
+    if not group and not disease.get('scaffold'):
+        scope = trial_index_scope(disease['id'])
+        if build_trial_index(scope, articles):
+            disease_tools += f'<p class="disease-links"><a href="../../{trial_index_href(scope)}">Trial index</a>: every trial named in these chapters, A to Z.</p>'
+        disease_tools += render_disease_map(disease, articles)
     footer = 'Section outline created 2026-11-16.' if disease.get('scaffold') else 'Clinical criteria, citations, and review scope are recorded in the linked chapters.'
     body = f'''<header class="page-head"><p class="crumb"><a href="../../index.html">Home</a> / {html.escape(domain_label)} / {parent}{html.escape(group['title'] if group else disease['title'])}</p>
 <p class="handbook-eyebrow">Disease-state guide</p><h1>{html.escape(title)}</h1>
 <p class="lede">{description}</p></header>
-{''.join(cards)}
+{disease_tools}{''.join(cards)}
 <p class="meta">{footer}</p>'''
     return wiki_shell(title, body, depth=2, active=None, nav_html=build_nav(articles, None, 2), search_json=search_index_json(articles, 2))
 
@@ -1364,7 +1698,9 @@ def render_article(art: Article, articles: list[Article]) -> str:
 </section>
 """
 
-    evidence_rest = art.evidence_html
+    ordered_body = reorder_sections(art.evidence_body)
+    evidence_rest = tag_abbreviations(md_block_to_html(ordered_body),
+                                     chapter_glossary(load_glossary(), art.active_key))
     references_marker = '<h2 id="guideline-references">'
     if phrase_block and references_marker in evidence_rest:
         clinical_content, bottom_references = evidence_rest.split(
@@ -1376,39 +1712,50 @@ def render_article(art: Article, articles: list[Article]) -> str:
     dislabel = DISEASE_LABEL.get(art.disease, art.disease)
     context = chapter_context(ROOT, art.active_key)
     breadcrumb = html.escape(dislabel)
+    kicker = html.escape(dislabel)
     if context:
         breadcrumb = f'<a href="{prefix}{context["disease_href"]}">{html.escape(context["disease_title"])}</a> / <a href="{prefix}{context["group_href"]}">{html.escape(context["group_title"])}</a>'
+        kicker = f'{html.escape(context["disease_title"])} · {html.escape(context["group_title"])}'
     section_toc = render_section_toc(
-        collect_section_headings(art.evidence_body),
+        collect_section_headings(ordered_body),
         has_phrase=bool(art.phrase_text),
     )
+    trials_link = ""
+    if context:
+        scope = trial_index_scope(context["disease_href"].rsplit("/", 1)[0])
+        if build_trial_index(scope, articles):
+            trials_link = f' · <a href="{prefix}{trial_index_href(scope)}">Trial index</a>'
 
     body = f"""
 <article data-chapter-path="{html.escape(art.href, quote=True)}" data-chapter-title="{html.escape(art.title, quote=True)}" data-chapter-source="{html.escape(art.md_rel, quote=True)}/evidence.md">
 <header class="page-head">
   <p class="crumb"><a href="{prefix}index.html">Home</a> /
   {html.escape(dlabel)} / {breadcrumb} / {html.escape(article_setting_label(art))}</p>
-  <h1>{html.escape(art.title)} {badge_html}</h1>
-  <p class="meta-line">
-    Last reviewed: <strong>{html.escape(art.last_reviewed or "—")}</strong>
-    · Next review: <strong>{html.escape(art.next_review or "—")}</strong>
-  </p>
-  <p class="status-line">{html.escape(art.status)}</p>
+  <p class="chapter-kicker">{kicker}</p>
+  <h1>{html.escape(article_setting_label(art))} {badge_html}</h1>
   <div class="chapter-actions"><button type="button" class="handbook-button" id="chapter-save" aria-pressed="false">Save chapter</button>
   <a class="handbook-button" data-cloud-edit href="{prefix}workspace.html?chapter={art.domain}/{art.disease}/{art.setting}">Refine this chapter</a>
   <button type="button" class="handbook-button" id="chapter-print">Print chapter</button></div>
   {related_html}
-  <div class="verification-banner" data-verification="{art.domain}/{art.disease}/{art.setting}"></div>
 </header>
+<div class="chapter-layout">
 {section_toc}
-
+<div class="chapter-body">
 <section class="evidence" id="evidence">
   <h2 class="sr-only">Evidence page</h2>
   {evidence_rest}
-  <p class="src"><a href="{prefix}{art.md_rel}/evidence.md">Chapter source</a> · <a href="{prefix}standards.html">Citation standards</a></p>
 </section>
 
 {phrase_block}
+<footer class="review-status" aria-labelledby="review-status-title">
+  <h2 id="review-status-title">Review status</h2>
+  <p>Last reviewed {html.escape(art.last_reviewed or "—")} · Next review {html.escape(art.next_review or "—")}</p>
+  <p class="status-line">{html.escape(art.status)}</p>
+  <div class="verification-banner" data-verification="{art.domain}/{art.disease}/{art.setting}"></div>
+  <p class="src"><a href="{prefix}{art.md_rel}/evidence.md">Chapter source</a> · <a href="{prefix}standards.html">Citation standards</a> · <a href="{prefix}glossary.html">Abbreviations</a>{trials_link}</p>
+</footer>
+</div>
+</div>
 </article>
 """
     return wiki_shell(
@@ -2109,6 +2456,22 @@ def main() -> int:
     if any(d['id'].startswith('lung/') for d in load_structure(ROOT)['diseases']):
         (SITE / 'lung').mkdir(parents=True, exist_ok=True)
         (SITE / 'lung/index.html').write_text(render_lung_home(articles), encoding='utf-8')
+    glossary = load_glossary()
+    chapter_ids = {a.active_key for a in articles}
+    for entry in glossary:
+        for chapter in entry.get("skip_in", []):
+            if chapter not in chapter_ids:
+                raise ValueError(f"Glossary term {entry['term']} skip_in names a missing chapter: {chapter}")
+    if glossary:
+        (SITE / "glossary.html").write_text(render_glossary(articles, glossary), encoding="utf-8")
+    trial_scopes: dict[str, str] = {}
+    for disease in load_structure(ROOT)['diseases']:
+        scope = trial_index_scope(disease['id'])
+        trial_scopes.setdefault(scope, 'Lung cancer' if scope == 'lung' else disease['title'])
+    for scope, title in trial_scopes.items():
+        if build_trial_index(scope, articles):
+            (SITE / scope).mkdir(parents=True, exist_ok=True)
+            (SITE / trial_index_href(scope)).write_text(render_trial_index(scope, title, articles), encoding="utf-8")
     for disease in load_structure(ROOT)['diseases']:
         folder = SITE / disease['id']
         folder.mkdir(parents=True, exist_ok=True)
