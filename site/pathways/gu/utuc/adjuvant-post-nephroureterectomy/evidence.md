@@ -2,7 +2,7 @@
 
 Last reviewed: 2026-10-21
 Next review: 2027-01-19
-Review scope: 2026-10-21 diagnosis/staging/workup, commercial tests, practical prescribing and monitoring additions; unchanged legacy efficacy claims retain their prior audit scope.
+Review scope: 2026-12-14: treatment-selection algorithm and merged sequencing section independently reviewed by a disease specialist and a journal editor. Earlier scope: 2026-10-21 diagnosis/staging/workup, commercial tests, practical prescribing and monitoring additions; unchanged legacy efficacy claims retain their prior audit scope.
 Owner: GU clinic
 Purpose: Shared decision support for high-risk UTUC after radical nephroureterectomy
 Status: expanded clinical reference — independent specialist and editorial review required before publication
@@ -51,13 +51,29 @@ Clinical risk predicts occult invasion; it is not a substitute for the final p/y
 
 ## Treatment selection and sequencing
 
+```algorithm
+title: Adjuvant therapy after nephroureterectomy for UTUC
+? Bladder-recurrence prevention
+  - No prior bladder cancer
+    Single postoperative intravesical chemotherapy[^3][^4]
+? Systemic adjuvant therapy
+  - pT2–T4 and/or pN+, no prior neoadjuvant platinum
+    ? Post-RNU GFR (POUT protocol rule)
+      - GFR ≥50 mL/min
+        Gemcitabine–cisplatin ×4, start within 90 days {POUT}[^1]
+      - GFR 30–49 mL/min
+        Gemcitabine–carboplatin ×4, start within 90 days {POUT}[^1]
+  - High risk, platinum-ineligible or declining
+    Nivolumab up to 1 year (all-MIUC; CheckMate 274 risk), trial or surveillance {CheckMate 274}[^4][^10][^13]
+```
+
 | Clinical context | Option | Key inclusion | Typical course |
 |---|---|---|---|
 | pT2–T4 and/or pN+ UTUC after RNU, no prior neoadjuvant platinum | Adjuvant gemcitabine–platinum[^1] | POUT eligibility and organ function[^1]. | Four 21-day cycles beginning within 90 days after RNU[^1]. |
 | No prior bladder cancer after RNU | Single postoperative intravesical chemotherapy[^3][^4] | Bladder-recurrence prevention, not systemic recurrence treatment[^3][^4]. | Separate perioperative intervention per guideline[^3][^4]. |
 | Platinum-ineligible or declining platinum, high-risk UC | Discuss adjuvant nivolumab only with explicit evidence boundary[^4][^6] | Regulatory all-MIUC option; UTUC subgroup benefit was not established in the retrieved guideline[^4][^6]. | Individualized[^4][^6]. |
 
-## Therapy sequencing
+### Sequencing across lines
 
 | Postoperative state | Next treatment order | Branch point / evidence boundary |
 |---|---|---|
@@ -210,3 +226,5 @@ No care-changing prospective UTUC-specific result was identified in the retrieve
 - 2026-10-21: Independent specialist review clarified agent-specific pneumonitis recurrence and, where applicable, erdafitinib ocular restart/discontinuation rules.
 
 - 2026-10-21: Journal-editor review corrected POUT initiation-versus-completion timing and focused workup on postoperative decisions.
+
+- 2026-12-14: Added the treatment-algorithm figure (EP-016), restating the sequencing table, and revised it after round-1 independent review; merged the duplicate sequencing section without changing clinical text. Independent review pending.

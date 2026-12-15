@@ -1,0 +1,723 @@
+[
+ {
+  "role": "journal-editor",
+  "chapter": "gu/bladder/adjuvant-urothelial",
+  "content_hash": "e3ead1a01af290e42099cfe24a13a38fca3d7d5801f6606b6b24a9b99df8748e",
+  "status": "approved",
+  "scope": "Read REVIEW_BRIEF.md, ALGORITHM_BRIEF.md, EDITORIAL_PREFERENCES.md (rev 2026-12-14.1) and handbook-feedback SKILL.md. Read git diff origin/main for evidence.md, the full algorithm block(s), the full '## Treatment selection and sequencing' section including the table and the merged 'Sequencing across lines' text, and the 2026-12-14 changelog line. Checked label length (about 8 words), readability for a fellow, terminology against the chapter, restrained emphasis (no bold in blocks), trial-label and [^n] adjacency, heading structure after the merge (no orphaned ### subheadings, no residual '## Therapy sequencing'), and that no dated heading remains outside Upcoming research. Built the site and ran check_chapter_draft.py in a scratch copy of the worktree (no worktree files written): build_wiki.py passed (60 articles; trial labels and citations validated) and the rendered figure was inspected; check_chapter_draft.py results are unchanged from or better than origin/main (remaining messages are pre-existing). Content hash recomputed with validate_reviews.content_hash; matches algo-r1-hashes.json. Clinical correctness, source-audit mapping and label verification left to the disease specialist; rest of chapter not re-reviewed (approved at prior hash). Move was an in-place rename directly after the table; reads coherently.",
+  "checks": [
+   "EP-016",
+   "EP-001",
+   "EP-002",
+   "EP-005",
+   "EP-006",
+   "concision (labels about 8 words)",
+   "terminology consistency with chapter",
+   "trial-label and citation adjacency",
+   "merged Sequencing across lines coherence",
+   "changelog accuracy",
+   "rendered HTML figure (scratch build)",
+   "content hash matched coordinator"
+  ],
+  "preferences_revision": "2026-12-14.1",
+  "preferences_sha256": "ad427e7142994479a7b71690aeb295df1e053671c417507821075b7a1708ca63",
+  "findings": [
+   {
+    "id": "ALG-ED-bladder-adjuvant-urothelial-1",
+    "severity": "minor",
+    "location": "Algorithm, first decision 'Perioperative systemic therapy before surgery'",
+    "issue": "The branch 'High-risk residual after either package' is a postoperative finding, not an answer to a question about pre-surgical therapy, so the decision mixes two axes.",
+    "fix": "Retitle the decision 'Perioperative therapy received' or nest the residual-disease branch under the EV + pembrolizumab and durvalumab + GC branches as '- High-risk residual at surgery'.",
+    "status": "open"
+   }
+  ]
+ },
+ {
+  "role": "journal-editor",
+  "chapter": "gu/bladder/bladder-preservation",
+  "content_hash": "fed757c131f639f7a642216bbf0bd2f2a34cf01a678069015d426502c9171700",
+  "status": "approved",
+  "scope": "Read REVIEW_BRIEF.md, ALGORITHM_BRIEF.md, EDITORIAL_PREFERENCES.md (rev 2026-12-14.1) and handbook-feedback SKILL.md. Read git diff origin/main for evidence.md, the full algorithm block(s), the full '## Treatment selection and sequencing' section including the table and the merged 'Sequencing across lines' text, and the 2026-12-14 changelog line. Checked label length (about 8 words), readability for a fellow, terminology against the chapter, restrained emphasis (no bold in blocks), trial-label and [^n] adjacency, heading structure after the merge (no orphaned ### subheadings, no residual '## Therapy sequencing'), and that no dated heading remains outside Upcoming research. Built the site and ran check_chapter_draft.py in a scratch copy of the worktree (no worktree files written): build_wiki.py passed (60 articles; trial labels and citations validated) and the rendered figure was inspected; check_chapter_draft.py results are unchanged from or better than origin/main (remaining messages are pre-existing). Content hash recomputed with validate_reviews.content_hash; matches algo-r1-hashes.json. Clinical correctness, source-audit mapping and label verification left to the disease specialist; rest of chapter not re-reviewed (approved at prior hash). Merged section follows the 'Unable to tolerate concurrent therapy' table; coherent.",
+  "checks": [
+   "EP-016",
+   "EP-001",
+   "EP-002",
+   "EP-005",
+   "EP-006",
+   "concision (labels about 8 words)",
+   "terminology consistency with chapter",
+   "trial-label and citation adjacency",
+   "merged Sequencing across lines coherence",
+   "changelog accuracy",
+   "rendered HTML figure (scratch build)",
+   "content hash matched coordinator"
+  ],
+  "preferences_revision": "2026-12-14.1",
+  "preferences_sha256": "ad427e7142994479a7b71690aeb295df1e053671c417507821075b7a1708ca63",
+  "findings": [
+   {
+    "id": "ALG-ED-bladder-bladder-preservation-1",
+    "severity": "minor",
+    "location": "Algorithm, decision 'Suitable for bladder preservation'",
+    "issue": "Single 'Yes' branch; a fellow is left without a pointer for patients who are not candidates.",
+    "fix": "Optional: add '- No' -> 'Cystectomy pathway (neoadjuvant MIBC chapter)' using the chapter's existing cross-reference and citation, or convert the decision into a plain entry action.",
+    "status": "open"
+   }
+  ]
+ },
+ {
+  "role": "journal-editor",
+  "chapter": "gu/bladder/mUC",
+  "content_hash": "e414b075f716837f8a689eb89f86a378f47a2ca41708989c512b15257e541280",
+  "status": "approved",
+  "scope": "Read REVIEW_BRIEF.md, ALGORITHM_BRIEF.md, EDITORIAL_PREFERENCES.md (rev 2026-12-14.1) and handbook-feedback SKILL.md. Read git diff origin/main for evidence.md, the full algorithm block(s), the full '## Treatment selection and sequencing' section including the table and the merged 'Sequencing across lines' text, and the 2026-12-14 changelog line. Checked label length (about 8 words), readability for a fellow, terminology against the chapter, restrained emphasis (no bold in blocks), trial-label and [^n] adjacency, heading structure after the merge (no orphaned ### subheadings, no residual '## Therapy sequencing'), and that no dated heading remains outside Upcoming research. Built the site and ran check_chapter_draft.py in a scratch copy of the worktree (no worktree files written): build_wiki.py passed (60 articles; trial labels and citations validated) and the rendered figure was inspected; check_chapter_draft.py results are unchanged from or better than origin/main (remaining messages are pre-existing). Content hash recomputed with validate_reviews.content_hash; matches algo-r1-hashes.json. Clinical correctness, source-audit mapping and label verification left to the disease specialist; rest of chapter not re-reviewed (approved at prior hash). Merged section follows the first table and bullets; coherent.",
+  "checks": [
+   "EP-016",
+   "EP-001",
+   "EP-002",
+   "EP-005",
+   "EP-006",
+   "concision (labels about 8 words)",
+   "terminology consistency with chapter",
+   "trial-label and citation adjacency",
+   "merged Sequencing across lines coherence",
+   "changelog accuracy",
+   "rendered HTML figure (scratch build)",
+   "content hash matched coordinator"
+  ],
+  "preferences_revision": "2026-12-14.1",
+  "preferences_sha256": "ad427e7142994479a7b71690aeb295df1e053671c417507821075b7a1708ca63",
+  "findings": [
+   {
+    "id": "ALG-ED-bladder-mUC-1",
+    "severity": "minor",
+    "location": "Algorithm, first-line branch 'Default for many; record neuropathy, glucose, prior exposure'",
+    "issue": "Branch label is a workup instruction rather than a condition, and is 7 words of non-decision text.",
+    "fix": "Use '- Untreated, EV + pembrolizumab eligible' and, if wanted, append 'check neuropathy, glucose' to the action.",
+    "status": "open"
+   },
+   {
+    "id": "ALG-ED-bladder-mUC-2",
+    "severity": "minor",
+    "location": "Algorithm, branch 'HER2-expressing'",
+    "issue": "Branch is broader than the action's IHC 3+ qualifier and differs from the 'HER2 IHC 3+' wording in the relapse and post-EV chapters; a fellow skimming branches could read any HER2 expression as qualifying.",
+    "fix": "Change the branch to '- HER2 IHC 3+, previously treated' and keep the action as is.",
+    "status": "open"
+   },
+   {
+    "id": "ALG-ED-bladder-mUC-3",
+    "severity": "minor",
+    "location": "Algorithm, FGFR3 node 'not before an eligible PD-1 pathway'",
+    "issue": "Awkward phrasing.",
+    "fix": "'Erdafitinib; after PD-(L)1 when eligible {THOR}'.",
+    "status": "open"
+   }
+  ]
+ },
+ {
+  "role": "journal-editor",
+  "chapter": "gu/bladder/neoadjuvant-mibc",
+  "content_hash": "31ef301149e4158810ae431b75f6b1e35f6c8d1128e1721c501c6d42ffa7e999",
+  "status": "approved",
+  "scope": "Read REVIEW_BRIEF.md, ALGORITHM_BRIEF.md, EDITORIAL_PREFERENCES.md (rev 2026-12-14.1) and handbook-feedback SKILL.md. Read git diff origin/main for evidence.md, the full algorithm block(s), the full '## Treatment selection and sequencing' section including the table and the merged 'Sequencing across lines' text, and the 2026-12-14 changelog line. Checked label length (about 8 words), readability for a fellow, terminology against the chapter, restrained emphasis (no bold in blocks), trial-label and [^n] adjacency, heading structure after the merge (no orphaned ### subheadings, no residual '## Therapy sequencing'), and that no dated heading remains outside Upcoming research. Built the site and ran check_chapter_draft.py in a scratch copy of the worktree (no worktree files written): build_wiki.py passed (60 articles; trial labels and citations validated) and the rendered figure was inspected; check_chapter_draft.py results are unchanged from or better than origin/main (remaining messages are pre-existing). Content hash recomputed with validate_reviews.content_hash; matches algo-r1-hashes.json. Clinical correctness, source-audit mapping and label verification left to the disease specialist; rest of chapter not re-reviewed (approved at prior hash). Merged section follows the clinical-context table; coherent.",
+  "checks": [
+   "EP-016",
+   "EP-001",
+   "EP-002",
+   "EP-005",
+   "EP-006",
+   "concision (labels about 8 words)",
+   "terminology consistency with chapter",
+   "trial-label and citation adjacency",
+   "merged Sequencing across lines coherence",
+   "changelog accuracy",
+   "rendered HTML figure (scratch build)",
+   "content hash matched coordinator"
+  ],
+  "preferences_revision": "2026-12-14.1",
+  "preferences_sha256": "ad427e7142994479a7b71690aeb295df1e053671c417507821075b7a1708ca63",
+  "findings": [
+   {
+    "id": "ALG-ED-bladder-neoadjuvant-mibc-1",
+    "severity": "minor",
+    "location": "Algorithm, node 'Distinct strategies, not a sequence of one after the other'",
+    "issue": "10 words; wordy.",
+    "fix": "'Alternatives, not sequential strategies'.",
+    "status": "open"
+   }
+  ]
+ },
+ {
+  "role": "journal-editor",
+  "chapter": "gu/bladder/nmibc",
+  "content_hash": "51bcb1bfd860c30ad2b1488cdea7877577f65638343216a6e7840b9ef85c8dcf",
+  "status": "approved",
+  "scope": "Read REVIEW_BRIEF.md, ALGORITHM_BRIEF.md, EDITORIAL_PREFERENCES.md (rev 2026-12-14.1) and handbook-feedback SKILL.md. Read git diff origin/main for evidence.md, the full algorithm block(s), the full '## Treatment selection and sequencing' section including the table and the merged 'Sequencing across lines' text, and the 2026-12-14 changelog line. Checked label length (about 8 words), readability for a fellow, terminology against the chapter, restrained emphasis (no bold in blocks), trial-label and [^n] adjacency, heading structure after the merge (no orphaned ### subheadings, no residual '## Therapy sequencing'), and that no dated heading remains outside Upcoming research. Built the site and ran check_chapter_draft.py in a scratch copy of the worktree (no worktree files written): build_wiki.py passed (60 articles; trial labels and citations validated) and the rendered figure was inspected; check_chapter_draft.py results are unchanged from or better than origin/main (remaining messages are pre-existing). Content hash recomputed with validate_reviews.content_hash; matches algo-r1-hashes.json. Clinical correctness, source-audit mapping and label verification left to the disease specialist; rest of chapter not re-reviewed (approved at prior hash). Two algorithms are justified (BCG-naive vs post-BCG decision problems). Merged section follows the risk table; coherent.",
+  "checks": [
+   "EP-016",
+   "EP-001",
+   "EP-002",
+   "EP-005",
+   "EP-006",
+   "concision (labels about 8 words)",
+   "terminology consistency with chapter",
+   "trial-label and citation adjacency",
+   "merged Sequencing across lines coherence",
+   "changelog accuracy",
+   "rendered HTML figure (scratch build)",
+   "content hash matched coordinator"
+  ],
+  "preferences_revision": "2026-12-14.1",
+  "preferences_sha256": "ad427e7142994479a7b71690aeb295df1e053671c417507821075b7a1708ca63",
+  "findings": [
+   {
+    "id": "ALG-ED-bladder-nmibc-1",
+    "severity": "minor",
+    "location": "Algorithm 1, node 'Or durvalumab q4wk ×13 + full BCG (on label, ≥30 kg)'",
+    "issue": "11 words, and without the dose '≥30 kg' reads as an eligibility limit; in the chapter it is the flat-dose weight threshold (20 mg/kg below 30 kg).",
+    "fix": "'Or durvalumab 1,500 mg q4wk ×13 + full BCG (on label)', or drop '≥30 kg'.",
+    "status": "open"
+   },
+   {
+    "id": "ALG-ED-bladder-nmibc-2",
+    "severity": "minor",
+    "location": "Algorithm 1, node 'Zusduri 75 mg intravesical weekly ×6'",
+    "issue": "Only brand name in the algorithm; every other agent is named generically.",
+    "fix": "'Mitomycin solution (Zusduri) 75 mg weekly ×6 (on label)'.",
+    "status": "open"
+   },
+   {
+    "id": "ALG-ED-bladder-nmibc-3",
+    "severity": "minor",
+    "location": "Treatment selection, '### Recent evidence and regulatory changes'",
+    "issue": "Pre-existing structure, not introduced by this pass: the core risk/disease-state table has no subheading and sits under the regulatory-changes subheading.",
+    "fix": "Optional, later presentation pass: give the risk table its own subheading or move the regulatory table below it.",
+    "status": "open"
+   }
+  ]
+ },
+ {
+  "role": "journal-editor",
+  "chapter": "gu/bladder/post-ev-pembrolizumab",
+  "content_hash": "2f1ec0270953e9855e4655aa513d69e74b9ca1963c7599ee618756b4621b192c",
+  "status": "approved",
+  "scope": "Read REVIEW_BRIEF.md, ALGORITHM_BRIEF.md, EDITORIAL_PREFERENCES.md (rev 2026-12-14.1) and handbook-feedback SKILL.md. Read git diff origin/main for evidence.md, the full algorithm block(s), the full '## Treatment selection and sequencing' section including the table and the merged 'Sequencing across lines' text, and the 2026-12-14 changelog line. Checked label length (about 8 words), readability for a fellow, terminology against the chapter, restrained emphasis (no bold in blocks), trial-label and [^n] adjacency, heading structure after the merge (no orphaned ### subheadings, no residual '## Therapy sequencing'), and that no dated heading remains outside Upcoming research. Built the site and ran check_chapter_draft.py in a scratch copy of the worktree (no worktree files written): build_wiki.py passed (60 articles; trial labels and citations validated) and the rendered figure was inspected; check_chapter_draft.py results are unchanged from or better than origin/main (remaining messages are pre-existing). Content hash recomputed with validate_reviews.content_hash; matches algo-r1-hashes.json. Clinical correctness, source-audit mapping and label verification left to the disease specialist; rest of chapter not re-reviewed (approved at prior hash). Author flag 'Sternschuss 2026': editorially acceptable because both nodes state 'observational evidence only'. Merged section follows the branch table; coherent.",
+  "checks": [
+   "EP-016",
+   "EP-001",
+   "EP-002",
+   "EP-005",
+   "EP-006",
+   "concision (labels about 8 words)",
+   "terminology consistency with chapter",
+   "trial-label and citation adjacency",
+   "merged Sequencing across lines coherence",
+   "changelog accuracy",
+   "rendered HTML figure (scratch build)",
+   "content hash matched coordinator"
+  ],
+  "preferences_revision": "2026-12-14.1",
+  "preferences_sha256": "ad427e7142994479a7b71690aeb295df1e053671c417507821075b7a1708ca63",
+  "findings": [
+   {
+    "id": "ALG-ED-bladder-post-ev-pembrolizumab-1",
+    "severity": "minor",
+    "location": "Algorithm, '? Avoid' / '- Rechallenge by default'",
+    "issue": "A decision with one branch is used to carry a caution; it renders as a question box labelled 'Avoid'.",
+    "fix": "Replace with one root-level action: 'No default EV or pembrolizumab rechallenge; EV-301, KEYNOTE-045 not rechallenge trials[^1]'.",
+    "status": "open"
+   }
+  ]
+ },
+ {
+  "role": "journal-editor",
+  "chapter": "gu/bladder/relapse-after-perioperative-therapy",
+  "content_hash": "e7d2cd8beb2aa80675a2c2b3208d57d6c06d3d7ccef0aae2156a4d850cd0aaa4",
+  "status": "approved",
+  "scope": "Read REVIEW_BRIEF.md, ALGORITHM_BRIEF.md, EDITORIAL_PREFERENCES.md (rev 2026-12-14.1) and handbook-feedback SKILL.md. Read git diff origin/main for evidence.md, the full algorithm block(s), the full '## Treatment selection and sequencing' section including the table and the merged 'Sequencing across lines' text, and the 2026-12-14 changelog line. Checked label length (about 8 words), readability for a fellow, terminology against the chapter, restrained emphasis (no bold in blocks), trial-label and [^n] adjacency, heading structure after the merge (no orphaned ### subheadings, no residual '## Therapy sequencing'), and that no dated heading remains outside Upcoming research. Built the site and ran check_chapter_draft.py in a scratch copy of the worktree (no worktree files written): build_wiki.py passed (60 articles; trial labels and citations validated) and the rendered figure was inspected; check_chapter_draft.py results are unchanged from or better than origin/main (remaining messages are pre-existing). Content hash recomputed with validate_reviews.content_hash; matches algo-r1-hashes.json. Clinical correctness, source-audit mapping and label verification left to the disease specialist; rest of chapter not re-reviewed (approved at prior hash). Labels concise, qualifiers kept, terminology matches; bullets under Sequencing across lines read coherently after the table.",
+  "checks": [
+   "EP-016",
+   "EP-001",
+   "EP-002",
+   "EP-005",
+   "EP-006",
+   "concision (labels about 8 words)",
+   "terminology consistency with chapter",
+   "trial-label and citation adjacency",
+   "merged Sequencing across lines coherence",
+   "changelog accuracy",
+   "rendered HTML figure (scratch build)",
+   "content hash matched coordinator"
+  ],
+  "preferences_revision": "2026-12-14.1",
+  "preferences_sha256": "ad427e7142994479a7b71690aeb295df1e053671c417507821075b7a1708ca63",
+  "findings": []
+ },
+ {
+  "role": "journal-editor",
+  "chapter": "gu/variant-bladder/perioperative",
+  "content_hash": "eb5dbd3857f1bb67ed2f4afb88b043d7c8ba4d17cf088539b17bc73b850c7701",
+  "status": "approved",
+  "scope": "Read REVIEW_BRIEF.md, ALGORITHM_BRIEF.md, EDITORIAL_PREFERENCES.md (rev 2026-12-14.1) and handbook-feedback SKILL.md. Read git diff origin/main for evidence.md, the full algorithm block(s), the full '## Treatment selection and sequencing' section including the table and the merged 'Sequencing across lines' text, and the 2026-12-14 changelog line. Checked label length (about 8 words), readability for a fellow, terminology against the chapter, restrained emphasis (no bold in blocks), trial-label and [^n] adjacency, heading structure after the merge (no orphaned ### subheadings, no residual '## Therapy sequencing'), and that no dated heading remains outside Upcoming research. Built the site and ran check_chapter_draft.py in a scratch copy of the worktree (no worktree files written): build_wiki.py passed (60 articles; trial labels and citations validated) and the rendered figure was inspected; check_chapter_draft.py results are unchanged from or better than origin/main (remaining messages are pre-existing). Content hash recomputed with validate_reviews.content_hash; matches algo-r1-hashes.json. Clinical correctness, source-audit mapping and label verification left to the disease specialist; rest of chapter not re-reviewed (approved at prior hash). Concise; trial labels and citations adjacent; merged section coherent.",
+  "checks": [
+   "EP-016",
+   "EP-001",
+   "EP-002",
+   "EP-005",
+   "EP-006",
+   "concision (labels about 8 words)",
+   "terminology consistency with chapter",
+   "trial-label and citation adjacency",
+   "merged Sequencing across lines coherence",
+   "changelog accuracy",
+   "rendered HTML figure (scratch build)",
+   "content hash matched coordinator"
+  ],
+  "preferences_revision": "2026-12-14.1",
+  "preferences_sha256": "ad427e7142994479a7b71690aeb295df1e053671c417507821075b7a1708ca63",
+  "findings": []
+ },
+ {
+  "role": "journal-editor",
+  "chapter": "gu/utuc/adjuvant-post-nephroureterectomy",
+  "content_hash": "d0728d25785b48d461918d49cedf6d96c7d51dff735dffd341f6e272b4291046",
+  "status": "approved",
+  "scope": "Read REVIEW_BRIEF.md, ALGORITHM_BRIEF.md, EDITORIAL_PREFERENCES.md (rev 2026-12-14.1) and handbook-feedback SKILL.md. Read git diff origin/main for evidence.md, the full algorithm block(s), the full '## Treatment selection and sequencing' section including the table and the merged 'Sequencing across lines' text, and the 2026-12-14 changelog line. Checked label length (about 8 words), readability for a fellow, terminology against the chapter, restrained emphasis (no bold in blocks), trial-label and [^n] adjacency, heading structure after the merge (no orphaned ### subheadings, no residual '## Therapy sequencing'), and that no dated heading remains outside Upcoming research. Built the site and ran check_chapter_draft.py in a scratch copy of the worktree (no worktree files written): build_wiki.py passed (60 articles; trial labels and citations validated) and the rendered figure was inspected; check_chapter_draft.py results are unchanged from or better than origin/main (remaining messages are pre-existing). Content hash recomputed with validate_reviews.content_hash; matches algo-r1-hashes.json. Clinical correctness, source-audit mapping and label verification left to the disease specialist; rest of chapter not re-reviewed (approved at prior hash). Concise, GFR thresholds and 90-day start retained; merged section coherent.",
+  "checks": [
+   "EP-016",
+   "EP-001",
+   "EP-002",
+   "EP-005",
+   "EP-006",
+   "concision (labels about 8 words)",
+   "terminology consistency with chapter",
+   "trial-label and citation adjacency",
+   "merged Sequencing across lines coherence",
+   "changelog accuracy",
+   "rendered HTML figure (scratch build)",
+   "content hash matched coordinator"
+  ],
+  "preferences_revision": "2026-12-14.1",
+  "preferences_sha256": "ad427e7142994479a7b71690aeb295df1e053671c417507821075b7a1708ca63",
+  "findings": []
+ },
+ {
+  "role": "journal-editor",
+  "chapter": "gu/utuc/localized-risk-adapted",
+  "content_hash": "71c54e09a1348de8afed6a67dca9fdb78bcb7aa4ed2b8a913d5df5b8600a8f33",
+  "status": "approved",
+  "scope": "Read REVIEW_BRIEF.md, ALGORITHM_BRIEF.md, EDITORIAL_PREFERENCES.md (rev 2026-12-14.1) and handbook-feedback SKILL.md. Read git diff origin/main for evidence.md, the full algorithm block(s), the full '## Treatment selection and sequencing' section including the table and the merged 'Sequencing across lines' text, and the 2026-12-14 changelog line. Checked label length (about 8 words), readability for a fellow, terminology against the chapter, restrained emphasis (no bold in blocks), trial-label and [^n] adjacency, heading structure after the merge (no orphaned ### subheadings, no residual '## Therapy sequencing'), and that no dated heading remains outside Upcoming research. Built the site and ran check_chapter_draft.py in a scratch copy of the worktree (no worktree files written): build_wiki.py passed (60 articles; trial labels and citations validated) and the rendered figure was inspected; check_chapter_draft.py results are unchanged from or better than origin/main (remaining messages are pre-existing). Content hash recomputed with validate_reviews.content_hash; matches algo-r1-hashes.json. Clinical correctness, source-audit mapping and label verification left to the disease specialist; rest of chapter not re-reviewed (approved at prior hash). Merged section follows the risk/anatomy table; coherent.",
+  "checks": [
+   "EP-016",
+   "EP-001",
+   "EP-002",
+   "EP-005",
+   "EP-006",
+   "concision (labels about 8 words)",
+   "terminology consistency with chapter",
+   "trial-label and citation adjacency",
+   "merged Sequencing across lines coherence",
+   "changelog accuracy",
+   "rendered HTML figure (scratch build)",
+   "content hash matched coordinator"
+  ],
+  "preferences_revision": "2026-12-14.1",
+  "preferences_sha256": "ad427e7142994479a7b71690aeb295df1e053671c417507821075b7a1708ca63",
+  "findings": [
+   {
+    "id": "ALG-ED-utuc-localized-risk-adapted-1",
+    "severity": "minor",
+    "location": "Algorithm, branch 'Before any upper-tract instillation' under '? After local treatment'",
+    "issue": "A pre-instillation safety check is filed as a post-treatment state, away from the mitomycin gel node it governs.",
+    "fix": "Attach 'Confirm no infection, leakage or obstruction' beneath the mitomycin gel (UGN-101) node, or make it a root-level caution.",
+    "status": "open"
+   }
+  ]
+ },
+ {
+  "role": "journal-editor",
+  "chapter": "gu/utuc/neoadjuvant-node-positive",
+  "content_hash": "005c4d47f44024aa2c2b2da1d881e51900dec9d4a95d5c0b40c81a25fc70ffdd",
+  "status": "approved",
+  "scope": "Read REVIEW_BRIEF.md, ALGORITHM_BRIEF.md, EDITORIAL_PREFERENCES.md (rev 2026-12-14.1) and handbook-feedback SKILL.md. Read git diff origin/main for evidence.md, the full algorithm block(s), the full '## Treatment selection and sequencing' section including the table and the merged 'Sequencing across lines' text, and the 2026-12-14 changelog line. Checked label length (about 8 words), readability for a fellow, terminology against the chapter, restrained emphasis (no bold in blocks), trial-label and [^n] adjacency, heading structure after the merge (no orphaned ### subheadings, no residual '## Therapy sequencing'), and that no dated heading remains outside Upcoming research. Built the site and ran check_chapter_draft.py in a scratch copy of the worktree (no worktree files written): build_wiki.py passed (60 articles; trial labels and citations validated) and the rendered figure was inspected; check_chapter_draft.py results are unchanged from or better than origin/main (remaining messages are pre-existing). Content hash recomputed with validate_reviews.content_hash; matches algo-r1-hashes.json. Clinical correctness, source-audit mapping and label verification left to the disease specialist; rest of chapter not re-reviewed (approved at prior hash). Author flag 'Coleman phase 2' label is acceptable (design in label). Merged section coherent.",
+  "checks": [
+   "EP-016",
+   "EP-001",
+   "EP-002",
+   "EP-005",
+   "EP-006",
+   "concision (labels about 8 words)",
+   "terminology consistency with chapter",
+   "trial-label and citation adjacency",
+   "merged Sequencing across lines coherence",
+   "changelog accuracy",
+   "rendered HTML figure (scratch build)",
+   "content hash matched coordinator"
+  ],
+  "preferences_revision": "2026-12-14.1",
+  "preferences_sha256": "ad427e7142994479a7b71690aeb295df1e053671c417507821075b7a1708ca63",
+  "findings": [
+   {
+    "id": "ALG-ED-utuc-neoadjuvant-node-positive-1",
+    "severity": "minor",
+    "location": "Algorithm, root node and cN+ node",
+    "issue": "Two labels over the length target: 'Before NAC: confirm pathology, stage, renal and organ fitness; book surgery' (11 words) and 'Induction platinum chemo or EV + pembrolizumab may be considered' (10).",
+    "fix": "'Confirm pathology, stage, renal and organ fitness; book RNU' and 'Consider induction platinum chemo or EV + pembrolizumab'.",
+    "status": "open"
+   },
+   {
+    "id": "ALG-ED-utuc-neoadjuvant-node-positive-2",
+    "severity": "minor",
+    "location": "Algorithm, node 'RNU after EV/P unproven'",
+    "issue": "Mixes 'EV/P' with 'EV + pembrolizumab' within the same algorithm.",
+    "fix": "'RNU after EV + pembrolizumab unproven'.",
+    "status": "open"
+   }
+  ]
+ },
+ {
+  "role": "journal-editor",
+  "chapter": "gu/urethra/advanced",
+  "content_hash": "2cf76f112851dce6310694a2e2a08457e9a6a3e1e89b2ca0556cffc5e3e80a2f",
+  "status": "approved",
+  "scope": "Read REVIEW_BRIEF.md, ALGORITHM_BRIEF.md, EDITORIAL_PREFERENCES.md (rev 2026-12-14.1) and handbook-feedback SKILL.md. Read git diff origin/main for evidence.md, the full algorithm block(s), the full '## Treatment selection and sequencing' section including the table and the merged 'Sequencing across lines' text, and the 2026-12-14 changelog line. Checked label length (about 8 words), readability for a fellow, terminology against the chapter, restrained emphasis (no bold in blocks), trial-label and [^n] adjacency, heading structure after the merge (no orphaned ### subheadings, no residual '## Therapy sequencing'), and that no dated heading remains outside Upcoming research. Built the site and ran check_chapter_draft.py in a scratch copy of the worktree (no worktree files written): build_wiki.py passed (60 articles; trial labels and citations validated) and the rendered figure was inspected; check_chapter_draft.py results are unchanged from or better than origin/main (remaining messages are pre-existing). Content hash recomputed with validate_reviews.content_hash; matches algo-r1-hashes.json. Clinical correctness, source-audit mapping and label verification left to the disease specialist; rest of chapter not re-reviewed (approved at prior hash). Merged section coherent.",
+  "checks": [
+   "EP-016",
+   "EP-001",
+   "EP-002",
+   "EP-005",
+   "EP-006",
+   "concision (labels about 8 words)",
+   "terminology consistency with chapter",
+   "trial-label and citation adjacency",
+   "merged Sequencing across lines coherence",
+   "changelog accuracy",
+   "rendered HTML figure (scratch build)",
+   "content hash matched coordinator"
+  ],
+  "preferences_revision": "2026-12-14.1",
+  "preferences_sha256": "ad427e7142994479a7b71690aeb295df1e053671c417507821075b7a1708ca63",
+  "findings": [
+   {
+    "id": "ALG-ED-urethra-advanced-1",
+    "severity": "minor",
+    "location": "Algorithm, node 'TURP + BCG; stromal/ductal invasion or BCG failure: surgery'",
+    "issue": "A conditional is packed into an action label; hard to scan.",
+    "fix": "Make it 'TURP + BCG' with a child '? Stromal/ductal invasion or BCG failure' -> 'Surgery', keeping [^1].",
+    "status": "open"
+   }
+  ]
+ },
+ {
+  "role": "journal-editor",
+  "chapter": "gu/penile/advanced",
+  "content_hash": "fb202f9db4ed4460eab60f4cc10becbcd22171ef953cd164225279ed1c89a49f",
+  "status": "approved",
+  "scope": "Read REVIEW_BRIEF.md, ALGORITHM_BRIEF.md, EDITORIAL_PREFERENCES.md (rev 2026-12-14.1) and handbook-feedback SKILL.md. Read git diff origin/main for evidence.md, the full algorithm block(s), the full '## Treatment selection and sequencing' section including the table and the merged 'Sequencing across lines' text, and the 2026-12-14 changelog line. Checked label length (about 8 words), readability for a fellow, terminology against the chapter, restrained emphasis (no bold in blocks), trial-label and [^n] adjacency, heading structure after the merge (no orphaned ### subheadings, no residual '## Therapy sequencing'), and that no dated heading remains outside Upcoming research. Built the site and ran check_chapter_draft.py in a scratch copy of the worktree (no worktree files written): build_wiki.py passed (60 articles; trial labels and citations validated) and the rendered figure was inspected; check_chapter_draft.py results are unchanged from or better than origin/main (remaining messages are pre-existing). Content hash recomputed with validate_reviews.content_hash; matches algo-r1-hashes.json. Clinical correctness, source-audit mapping and label verification left to the disease specialist; rest of chapter not re-reviewed (approved at prior hash). Merged section coherent.",
+  "checks": [
+   "EP-016",
+   "EP-001",
+   "EP-002",
+   "EP-005",
+   "EP-006",
+   "concision (labels about 8 words)",
+   "terminology consistency with chapter",
+   "trial-label and citation adjacency",
+   "merged Sequencing across lines coherence",
+   "changelog accuracy",
+   "rendered HTML figure (scratch build)",
+   "content hash matched coordinator"
+  ],
+  "preferences_revision": "2026-12-14.1",
+  "preferences_sha256": "ad427e7142994479a7b71690aeb295df1e053671c417507821075b7a1708ca63",
+  "findings": [
+   {
+    "id": "ALG-ED-penile-advanced-1",
+    "severity": "minor",
+    "location": "Algorithm, node 'TIP ×4, every 3–4 weeks -> Restage {Pagliaro TIP}'",
+    "issue": "Author flag: the single-study label does not show design; EP-005 asks that single-arm evidence be distinguished, and other chapters put the design in the label or node.",
+    "fix": "Add the design to the node, e.g. 'TIP ×4 q3–4 wk (phase 2) -> Restage'.",
+    "status": "open"
+   },
+   {
+    "id": "ALG-ED-penile-advanced-2",
+    "severity": "minor",
+    "location": "Algorithm, node '...; no bleomycin'",
+    "issue": "Terse; the reason (pulmonary toxicity), stated in the table, is lost.",
+    "fix": "'avoid bleomycin (pulmonary toxicity)'.",
+    "status": "open"
+   }
+  ]
+ },
+ {
+  "role": "journal-editor",
+  "chapter": "gu/kidney/adjuvant-ccrcc",
+  "content_hash": "e0b512dcdcbbccf8185e5083ab392c7f2082d32bfa7f57e4a04042468e79533a",
+  "status": "approved",
+  "scope": "Read REVIEW_BRIEF.md, ALGORITHM_BRIEF.md, EDITORIAL_PREFERENCES.md (rev 2026-12-14.1) and handbook-feedback SKILL.md. Read git diff origin/main for evidence.md, the full algorithm block(s), the full '## Treatment selection and sequencing' section including the table and the merged 'Sequencing across lines' text, and the 2026-12-14 changelog line. Checked label length (about 8 words), readability for a fellow, terminology against the chapter, restrained emphasis (no bold in blocks), trial-label and [^n] adjacency, heading structure after the merge (no orphaned ### subheadings, no residual '## Therapy sequencing'), and that no dated heading remains outside Upcoming research. Built the site and ran check_chapter_draft.py in a scratch copy of the worktree (no worktree files written): build_wiki.py passed (60 articles; trial labels and citations validated) and the rendered figure was inspected; check_chapter_draft.py results are unchanged from or better than origin/main (remaining messages are pre-existing). Content hash recomputed with validate_reviews.content_hash; matches algo-r1-hashes.json. Clinical correctness, source-audit mapping and label verification left to the disease specialist; rest of chapter not re-reviewed (approved at prior hash). No Therapy sequencing section to merge; KEYNOTE-564 heading retitled and meeting label added inline; body otherwise unchanged. Changelog order (newest first) matches this chapter's convention.",
+  "checks": [
+   "EP-016",
+   "EP-001",
+   "EP-002",
+   "EP-005",
+   "EP-006",
+   "concision (labels about 8 words)",
+   "terminology consistency with chapter",
+   "trial-label and citation adjacency",
+   "merged Sequencing across lines coherence",
+   "changelog accuracy",
+   "rendered HTML figure (scratch build)",
+   "content hash matched coordinator"
+  ],
+  "preferences_revision": "2026-12-14.1",
+  "preferences_sha256": "ad427e7142994479a7b71690aeb295df1e053671c417507821075b7a1708ca63",
+  "findings": [
+   {
+    "id": "ALG-ED-kidney-adjuvant-ccrcc-1",
+    "severity": "minor",
+    "location": "Changelog 2026-12-14 line",
+    "issue": "Truthful but incomplete: the inline 'ESMO 2026 abstract' label added to the KEYNOTE-564 table row is not mentioned.",
+    "fix": "Append 'and added the meeting label inline'.",
+    "status": "open"
+   }
+  ]
+ },
+ {
+  "role": "journal-editor",
+  "chapter": "gu/kidney/mRCC",
+  "content_hash": "967779845100d21bf485ec3545cdcef5d7e2f1f577004b7f585add50c0523370",
+  "status": "approved",
+  "scope": "Read REVIEW_BRIEF.md, ALGORITHM_BRIEF.md, EDITORIAL_PREFERENCES.md (rev 2026-12-14.1) and handbook-feedback SKILL.md. Read git diff origin/main for evidence.md, the full algorithm block(s), the full '## Treatment selection and sequencing' section including the table and the merged 'Sequencing across lines' text, and the 2026-12-14 changelog line. Checked label length (about 8 words), readability for a fellow, terminology against the chapter, restrained emphasis (no bold in blocks), trial-label and [^n] adjacency, heading structure after the merge (no orphaned ### subheadings, no residual '## Therapy sequencing'), and that no dated heading remains outside Upcoming research. Built the site and ran check_chapter_draft.py in a scratch copy of the worktree (no worktree files written): build_wiki.py passed (60 articles; trial labels and citations validated) and the rendered figure was inspected; check_chapter_draft.py results are unchanged from or better than origin/main (remaining messages are pre-existing). Content hash recomputed with validate_reviews.content_hash; matches algo-r1-hashes.json. Clinical correctness, source-audit mapping and label verification left to the disease specialist; rest of chapter not re-reviewed (approved at prior hash). Paragraph move verified: text identical apart from the added 'As of September 2026,' label and capitalisation. Changelog accurately lists the move and retitles.",
+  "checks": [
+   "EP-016",
+   "EP-001",
+   "EP-002",
+   "EP-005",
+   "EP-006",
+   "concision (labels about 8 words)",
+   "terminology consistency with chapter",
+   "trial-label and citation adjacency",
+   "merged Sequencing across lines coherence",
+   "changelog accuracy",
+   "rendered HTML figure (scratch build)",
+   "content hash matched coordinator"
+  ],
+  "preferences_revision": "2026-12-14.1",
+  "preferences_sha256": "ad427e7142994479a7b71690aeb295df1e053671c417507821075b7a1708ca63",
+  "findings": [
+   {
+    "id": "ALG-ED-kidney-mRCC-1",
+    "severity": "minor",
+    "location": "Treatment selection, '### After PD-1 therapy'",
+    "issue": "The moved paragraph sits between the selection table and 'Sequencing across lines' and largely repeats the table's belzutifan + lenvatinib row, interrupting the table-to-sequence flow.",
+    "fix": "Place it at the end of the section (after the Sequencing across lines table) or as a #### under it.",
+    "status": "open"
+   },
+   {
+    "id": "ALG-ED-kidney-mRCC-2",
+    "severity": "minor",
+    "location": "Changelog 2026-12-14 line",
+    "issue": "Does not mention the inline meeting labels added ('As of September 2026', 'ESMO 2026' in the XmAb819 row).",
+    "fix": "Append 'and added meeting labels inline'.",
+    "status": "open"
+   }
+  ]
+ },
+ {
+  "role": "journal-editor",
+  "chapter": "gu/kidney/non-clear-cell",
+  "content_hash": "961c5a11eb42df38f708806a81862b2a703ec31f8064ac98dc39895238bd3bf8",
+  "status": "approved",
+  "scope": "Read REVIEW_BRIEF.md, ALGORITHM_BRIEF.md, EDITORIAL_PREFERENCES.md (rev 2026-12-14.1) and handbook-feedback SKILL.md. Read git diff origin/main for evidence.md, the full algorithm block(s), the full '## Treatment selection and sequencing' section including the table and the merged 'Sequencing across lines' text, and the 2026-12-14 changelog line. Checked label length (about 8 words), readability for a fellow, terminology against the chapter, restrained emphasis (no bold in blocks), trial-label and [^n] adjacency, heading structure after the merge (no orphaned ### subheadings, no residual '## Therapy sequencing'), and that no dated heading remains outside Upcoming research. Built the site and ran check_chapter_draft.py in a scratch copy of the worktree (no worktree files written): build_wiki.py passed (60 articles; trial labels and citations validated) and the rendered figure was inspected; check_chapter_draft.py results are unchanged from or better than origin/main (remaining messages are pre-existing). Content hash recomputed with validate_reviews.content_hash; matches algo-r1-hashes.json. Clinical correctness, source-audit mapping and label verification left to the disease specialist; rest of chapter not re-reviewed (approved at prior hash). Retitled SUNNIFORECAST heading verified accurate (both bullets cite SUNNIFORECAST exploratory analyses, sources 12-13). Merged section coherent.",
+  "checks": [
+   "EP-016",
+   "EP-001",
+   "EP-002",
+   "EP-005",
+   "EP-006",
+   "concision (labels about 8 words)",
+   "terminology consistency with chapter",
+   "trial-label and citation adjacency",
+   "merged Sequencing across lines coherence",
+   "changelog accuracy",
+   "rendered HTML figure (scratch build)",
+   "content hash matched coordinator"
+  ],
+  "preferences_revision": "2026-12-14.1",
+  "preferences_sha256": "ad427e7142994479a7b71690aeb295df1e053671c417507821075b7a1708ca63",
+  "findings": [
+   {
+    "id": "ALG-ED-kidney-non-clear-cell-1",
+    "severity": "minor",
+    "location": "Algorithm, branches 'Broad nccRCC, incl. selected chromophobe' and 'Chromophobe'",
+    "issue": "Overlapping branches; a fellow with a chromophobe tumor sees two different answers.",
+    "fix": "Rename the first '- Broad nccRCC (KEYNOTE-B61 population)' or fold the chromophobe options into one branch.",
+    "status": "open"
+   },
+   {
+    "id": "ALG-ED-kidney-non-clear-cell-2",
+    "severity": "minor",
+    "location": "Algorithm, progression branches 'immune fit' and 'After IO/TKI or dual ICI'",
+    "issue": "Terminology drifts (IO vs ICI; 'immune fit' is not used in the chapter).",
+    "fix": "'After cabozantinib alone, ICI candidate' and 'After ICI + TKI or dual ICI'.",
+    "status": "open"
+   },
+   {
+    "id": "ALG-ED-kidney-non-clear-cell-3",
+    "severity": "minor",
+    "location": "Changelog 2026-12-14 line",
+    "issue": "Does not mention the inline ESMO 2026 labels added to the PAPMET2 and REPRINT rows or '2026' added to the SUNNIFORECAST bullet.",
+    "fix": "Append 'and added meeting labels inline'.",
+    "status": "open"
+   }
+  ]
+ },
+ {
+  "role": "journal-editor",
+  "chapter": "gu/kidney/oligometastatic-locally-advanced",
+  "content_hash": "e2ffff181da6707b655ff50fb1ab2fa06569202743e8ba9c4c60752c5b792d33",
+  "status": "approved",
+  "scope": "Read REVIEW_BRIEF.md, ALGORITHM_BRIEF.md, EDITORIAL_PREFERENCES.md (rev 2026-12-14.1) and handbook-feedback SKILL.md. Read git diff origin/main for evidence.md, the full algorithm block(s), the full '## Treatment selection and sequencing' section including the table and the merged 'Sequencing across lines' text, and the 2026-12-14 changelog line. Checked label length (about 8 words), readability for a fellow, terminology against the chapter, restrained emphasis (no bold in blocks), trial-label and [^n] adjacency, heading structure after the merge (no orphaned ### subheadings, no residual '## Therapy sequencing'), and that no dated heading remains outside Upcoming research. Built the site and ran check_chapter_draft.py in a scratch copy of the worktree (no worktree files written): build_wiki.py passed (60 articles; trial labels and citations validated) and the rendered figure was inspected; check_chapter_draft.py results are unchanged from or better than origin/main (remaining messages are pre-existing). Content hash recomputed with validate_reviews.content_hash; matches algo-r1-hashes.json. Clinical correctness, source-audit mapping and label verification left to the disease specialist; rest of chapter not re-reviewed (approved at prior hash). Merged section coherent.",
+  "checks": [
+   "EP-016",
+   "EP-001",
+   "EP-002",
+   "EP-005",
+   "EP-006",
+   "concision (labels about 8 words)",
+   "terminology consistency with chapter",
+   "trial-label and citation adjacency",
+   "merged Sequencing across lines coherence",
+   "changelog accuracy",
+   "rendered HTML figure (scratch build)",
+   "content hash matched coordinator"
+  ],
+  "preferences_revision": "2026-12-14.1",
+  "preferences_sha256": "ad427e7142994479a7b71690aeb295df1e053671c417507821075b7a1708ca63",
+  "findings": [
+   {
+    "id": "ALG-ED-kidney-oligometastatic-locally-advanced-1",
+    "severity": "minor",
+    "location": "Algorithm, node 'Assess adjuvant eligibility separately; SBRT NED is not trial M1 NED'",
+    "issue": "11 words and dense for a fellow.",
+    "fix": "'Adjuvant eligibility: surgical M1 NED only, not SBRT NED'.",
+    "status": "open"
+   }
+  ]
+ },
+ {
+  "role": "journal-editor",
+  "chapter": "gu/kidney/post-adjuvant-io-relapse",
+  "content_hash": "4d2e2e353fabccdfa5da8e559283d7c9d87e0d1be7e7f7e47bb12469e07c5670",
+  "status": "approved",
+  "scope": "Read REVIEW_BRIEF.md, ALGORITHM_BRIEF.md, EDITORIAL_PREFERENCES.md (rev 2026-12-14.1) and handbook-feedback SKILL.md. Read git diff origin/main for evidence.md, the full algorithm block(s), the full '## Treatment selection and sequencing' section including the table and the merged 'Sequencing across lines' text, and the 2026-12-14 changelog line. Checked label length (about 8 words), readability for a fellow, terminology against the chapter, restrained emphasis (no bold in blocks), trial-label and [^n] adjacency, heading structure after the merge (no orphaned ### subheadings, no residual '## Therapy sequencing'), and that no dated heading remains outside Upcoming research. Built the site and ran check_chapter_draft.py in a scratch copy of the worktree (no worktree files written): build_wiki.py passed (60 articles; trial labels and citations validated) and the rendered figure was inspected; check_chapter_draft.py results are unchanged from or better than origin/main (remaining messages are pre-existing). Content hash recomputed with validate_reviews.content_hash; matches algo-r1-hashes.json. Clinical correctness, source-audit mapping and label verification left to the disease specialist; rest of chapter not re-reviewed (approved at prior hash). Merged section coherent (stray blank line removed only).",
+  "checks": [
+   "EP-016",
+   "EP-001",
+   "EP-002",
+   "EP-005",
+   "EP-006",
+   "concision (labels about 8 words)",
+   "terminology consistency with chapter",
+   "trial-label and citation adjacency",
+   "merged Sequencing across lines coherence",
+   "changelog accuracy",
+   "rendered HTML figure (scratch build)",
+   "content hash matched coordinator"
+  ],
+  "preferences_revision": "2026-12-14.1",
+  "preferences_sha256": "ad427e7142994479a7b71690aeb295df1e053671c417507821075b7a1708ca63",
+  "findings": [
+   {
+    "id": "ALG-ED-kidney-post-adjuvant-io-relapse-1",
+    "severity": "minor",
+    "location": "Algorithm, '? Not supported as routine' / 'Atezolizumab + cabozantinib, nivolumab + tivozanib {CONTACT-03}{TiNivo-2}'",
+    "issue": "The action is a bare regimen list with red trial labels, the same visual form as a recommended regimen; the negative result is not stated (the mRCC chapter does state it).",
+    "fix": "'Adding ICI to TKI: no benefit (atezolizumab + cabozantinib; nivolumab + tivozanib)' keeping the labels and citations.",
+    "status": "open"
+   }
+  ]
+ },
+ {
+  "role": "journal-editor",
+  "chapter": "gu/supportive/biomarker-testing",
+  "content_hash": "b42eac4d285f272713513db9a403ad3b535488eb18418d94bcdd1692d8e060f9",
+  "status": "approved",
+  "scope": "Read REVIEW_BRIEF.md, ALGORITHM_BRIEF.md, EDITORIAL_PREFERENCES.md (rev 2026-12-14.1) and handbook-feedback SKILL.md. Read git diff origin/main for evidence.md, the full algorithm block(s), the full '## Treatment selection and sequencing' section including the table and the merged 'Sequencing across lines' text, and the 2026-12-14 changelog line. Checked label length (about 8 words), readability for a fellow, terminology against the chapter, restrained emphasis (no bold in blocks), trial-label and [^n] adjacency, heading structure after the merge (no orphaned ### subheadings, no residual '## Therapy sequencing'), and that no dated heading remains outside Upcoming research. Built the site and ran check_chapter_draft.py in a scratch copy of the worktree (no worktree files written): build_wiki.py passed (60 articles; trial labels and citations validated) and the rendered figure was inspected; check_chapter_draft.py results are unchanged from or better than origin/main (remaining messages are pre-existing). Content hash recomputed with validate_reviews.content_hash; matches algo-r1-hashes.json. Clinical correctness, source-audit mapping and label verification left to the disease specialist; rest of chapter not re-reviewed (approved at prior hash). Renamed section (no duplicate to merge); testing tree restates the testing rows; who-to-test and result-to-management logic is clear.",
+  "checks": [
+   "EP-016",
+   "EP-001",
+   "EP-002",
+   "EP-005",
+   "EP-006",
+   "concision (labels about 8 words)",
+   "terminology consistency with chapter",
+   "trial-label and citation adjacency",
+   "merged Sequencing across lines coherence",
+   "changelog accuracy",
+   "rendered HTML figure (scratch build)",
+   "content hash matched coordinator",
+   "EP-007"
+  ],
+  "preferences_revision": "2026-12-14.1",
+  "preferences_sha256": "ad427e7142994479a7b71690aeb295df1e053671c417507821075b7a1708ca63",
+  "findings": []
+ },
+ {
+  "role": "journal-editor",
+  "chapter": "gu/supportive/bone-cardiometabolic-health",
+  "content_hash": "f886f65560828cddd847d08cd310160754a9249331bacbba20aa08111f219e4e",
+  "status": "approved",
+  "scope": "Read REVIEW_BRIEF.md, ALGORITHM_BRIEF.md, EDITORIAL_PREFERENCES.md (rev 2026-12-14.1) and handbook-feedback SKILL.md. Read git diff origin/main for evidence.md, the full algorithm block(s), the full '## Treatment selection and sequencing' section including the table and the merged 'Sequencing across lines' text, and the 2026-12-14 changelog line. Checked label length (about 8 words), readability for a fellow, terminology against the chapter, restrained emphasis (no bold in blocks), trial-label and [^n] adjacency, heading structure after the merge (no orphaned ### subheadings, no residual '## Therapy sequencing'), and that no dated heading remains outside Upcoming research. Built the site and ran check_chapter_draft.py in a scratch copy of the worktree (no worktree files written): build_wiki.py passed (60 articles; trial labels and citations validated) and the rendered figure was inspected; check_chapter_draft.py results are unchanged from or better than origin/main (remaining messages are pre-existing). Content hash recomputed with validate_reviews.content_hash; matches algo-r1-hashes.json. Clinical correctness, source-audit mapping and label verification left to the disease specialist; rest of chapter not re-reviewed (approved at prior hash). Renamed section; management tree clear; DEXA and ARPI match chapter usage.",
+  "checks": [
+   "EP-016",
+   "EP-001",
+   "EP-002",
+   "EP-005",
+   "EP-006",
+   "concision (labels about 8 words)",
+   "terminology consistency with chapter",
+   "trial-label and citation adjacency",
+   "merged Sequencing across lines coherence",
+   "changelog accuracy",
+   "rendered HTML figure (scratch build)",
+   "content hash matched coordinator"
+  ],
+  "preferences_revision": "2026-12-14.1",
+  "preferences_sha256": "ad427e7142994479a7b71690aeb295df1e053671c417507821075b7a1708ca63",
+  "findings": []
+ },
+ {
+  "role": "journal-editor",
+  "chapter": "gu/supportive/treatment-toxicity",
+  "content_hash": "1744ebecd87ad802082d300c0105a9618f007dedd834951c6addfb5f1f35b4dc",
+  "status": "approved",
+  "scope": "Read REVIEW_BRIEF.md, ALGORITHM_BRIEF.md, EDITORIAL_PREFERENCES.md (rev 2026-12-14.1) and handbook-feedback SKILL.md. Read git diff origin/main for evidence.md, the full algorithm block(s), the full '## Treatment selection and sequencing' section including the table and the merged 'Sequencing across lines' text, and the 2026-12-14 changelog line. Checked label length (about 8 words), readability for a fellow, terminology against the chapter, restrained emphasis (no bold in blocks), trial-label and [^n] adjacency, heading structure after the merge (no orphaned ### subheadings, no residual '## Therapy sequencing'), and that no dated heading remains outside Upcoming research. Built the site and ran check_chapter_draft.py in a scratch copy of the worktree (no worktree files written): build_wiki.py passed (60 articles; trial labels and citations validated) and the rendered figure was inspected; check_chapter_draft.py results are unchanged from or better than origin/main (remaining messages are pre-existing). Content hash recomputed with validate_reviews.content_hash; matches algo-r1-hashes.json. Clinical correctness, source-audit mapping and label verification left to the disease specialist; rest of chapter not re-reviewed (approved at prior hash). Renamed section; grade-based hold/stop tree renders correctly (branch captions under each agent).",
+  "checks": [
+   "EP-016",
+   "EP-001",
+   "EP-002",
+   "EP-005",
+   "EP-006",
+   "concision (labels about 8 words)",
+   "terminology consistency with chapter",
+   "trial-label and citation adjacency",
+   "merged Sequencing across lines coherence",
+   "changelog accuracy",
+   "rendered HTML figure (scratch build)",
+   "content hash matched coordinator"
+  ],
+  "preferences_revision": "2026-12-14.1",
+  "preferences_sha256": "ad427e7142994479a7b71690aeb295df1e053671c417507821075b7a1708ca63",
+  "findings": [
+   {
+    "id": "ALG-ED-supportive-treatment-toxicity-1",
+    "severity": "minor",
+    "location": "Algorithm, erdafitinib node 'withhold for CSR/RPED'",
+    "issue": "Abbreviations unexpanded in the figure.",
+    "fix": "'withhold for central serous retinopathy / RPE detachment'.",
+    "status": "open"
+   }
+  ]
+ }
+]

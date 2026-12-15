@@ -187,5 +187,119 @@
       "/root/prostate_author"
     ]
   },
-  {"reviews":[{"role":"disease-specialist","reviewer_id":"/root/takeaway_specialist","status":"approved","content_hash":"75d3b5d34121343349aa145222e95e417c5453d688f38faef84867db12436bfb","reviewed_at":"2026-10-26T15:17:43.975351+00:00","preferences_revision":"2026-10-26.3","preferences_sha256":"a19bf8d926bb6f141246c312095afce5af48350d4053b54e5f5005fcddb214e9","scope":"Scoped landmark takeaway reorganization. Reviewed final evidence against pre-edit baseline and verified preservation of paired phrase and noninterpretation table cells. Existing cited outcomes and clinical selection text support the condensed interpretations. No new source extraction or blanket legacy claim recertification. NCCN completeness not certified.","checks":["EP-001, EP-004, EP-005, EP-006, EP-009, EP-012 and EP-013 applied within scope","Population, comparator, numerical endpoints, duration, DOR and source-access boundaries retained","Final presentation mappings match actual changed table rows","Clinical dates unchanged and paired counseling retained"],"findings":[]},{"role":"journal-editor","reviewer_id":"/root/takeaway_editor","status":"approved","content_hash":"75d3b5d34121343349aa145222e95e417c5453d688f38faef84867db12436bfb","reviewed_at":"2026-10-26T15:17:26.220279+00:00","scope":"Scoped editorial review of landmark/key evidence table headings and cited takeaway reorganization against /tmp/handbook-takeaway-baseline. Read changed row interpretations with surrounding clinical context, preserved paired phrases, and corrected exact original-to-final presentation mappings. Does not recertify legacy clinical claims or NCCN reference completeness.","checks":["EP-001 concise specialist utility","EP-002 restrained emphasis","EP-004 adjacent citations and mapped provenance","EP-005 named comparator and applicability boundaries preserved","EP-006 duration and DOR retained","EP-009 noninferiority, phase-II and subgroup limitations retained","EP-012 actionable cited interpretation columns","EP-013 no implied guideline completeness","Final changed rows map exactly to baseline and final text"],"findings":[{"id":"editor-prostate-audit-mappings","severity":"major","status":"resolved","resolution":"Replaced duplicate-first-cell false mappings with actual changed unique landmark rows, verified exact baseline and current text."}],"preferences_revision":"2026-10-26.3","preferences_sha256":"a19bf8d926bb6f141246c312095afce5af48350d4053b54e5f5005fcddb214e9"}],"author_ids":["/root","/root/duration_author_oct26","/root/mcrpc_author_oct26","/root/pet_author_oct26","/root/prostate_author","/root/takeaways_nonprostate"]}
+  {
+    "reviews": [
+      {
+        "role": "disease-specialist",
+        "reviewer_id": "/root/takeaway_specialist",
+        "status": "approved",
+        "content_hash": "75d3b5d34121343349aa145222e95e417c5453d688f38faef84867db12436bfb",
+        "reviewed_at": "2026-10-26T15:17:43.975351+00:00",
+        "preferences_revision": "2026-10-26.3",
+        "preferences_sha256": "a19bf8d926bb6f141246c312095afce5af48350d4053b54e5f5005fcddb214e9",
+        "scope": "Scoped landmark takeaway reorganization. Reviewed final evidence against pre-edit baseline and verified preservation of paired phrase and noninterpretation table cells. Existing cited outcomes and clinical selection text support the condensed interpretations. No new source extraction or blanket legacy claim recertification. NCCN completeness not certified.",
+        "checks": [
+          "EP-001, EP-004, EP-005, EP-006, EP-009, EP-012 and EP-013 applied within scope",
+          "Population, comparator, numerical endpoints, duration, DOR and source-access boundaries retained",
+          "Final presentation mappings match actual changed table rows",
+          "Clinical dates unchanged and paired counseling retained"
+        ],
+        "findings": []
+      },
+      {
+        "role": "journal-editor",
+        "reviewer_id": "/root/takeaway_editor",
+        "status": "approved",
+        "content_hash": "75d3b5d34121343349aa145222e95e417c5453d688f38faef84867db12436bfb",
+        "reviewed_at": "2026-10-26T15:17:26.220279+00:00",
+        "scope": "Scoped editorial review of landmark/key evidence table headings and cited takeaway reorganization against /tmp/handbook-takeaway-baseline. Read changed row interpretations with surrounding clinical context, preserved paired phrases, and corrected exact original-to-final presentation mappings. Does not recertify legacy clinical claims or NCCN reference completeness.",
+        "checks": [
+          "EP-001 concise specialist utility",
+          "EP-002 restrained emphasis",
+          "EP-004 adjacent citations and mapped provenance",
+          "EP-005 named comparator and applicability boundaries preserved",
+          "EP-006 duration and DOR retained",
+          "EP-009 noninferiority, phase-II and subgroup limitations retained",
+          "EP-012 actionable cited interpretation columns",
+          "EP-013 no implied guideline completeness",
+          "Final changed rows map exactly to baseline and final text"
+        ],
+        "findings": [
+          {
+            "id": "editor-prostate-audit-mappings",
+            "severity": "major",
+            "status": "resolved",
+            "resolution": "Replaced duplicate-first-cell false mappings with actual changed unique landmark rows, verified exact baseline and current text."
+          }
+        ],
+        "preferences_revision": "2026-10-26.3",
+        "preferences_sha256": "a19bf8d926bb6f141246c312095afce5af48350d4053b54e5f5005fcddb214e9"
+      }
+    ],
+    "author_ids": [
+      "/root",
+      "/root/duration_author_oct26",
+      "/root/mcrpc_author_oct26",
+      "/root/pet_author_oct26",
+      "/root/prostate_author",
+      "/root/takeaways_nonprostate"
+    ]
+  },
+  {
+    "author_ids": [
+      "/root",
+      "/root/run2355_bcr_ledger_author",
+      "/root/prostate_author",
+      "/root/duration_author_oct26",
+      "/root/pet_author_oct26",
+      "/root/takeaways_nonprostate"
+    ],
+    "reviews": [
+      {
+        "role": "disease-specialist",
+        "reviewer_id": "/root/run2355_final_specialist",
+        "status": "approved",
+        "content_hash": "32de4d54e76901c879e876576d5d61ae0624fa4705ff814fbf4c5bbbd1211421",
+        "reviewed_at": "2026-10-29T04:11:22Z",
+        "scope": "Final BCR evidence, paired counseling, exact claim ledger, disease definitions, EMBARK eligibility/outcomes/duration, salvage boundary, and acknowledged guideline-access limits; primary EMBARK protocol and outcome reports independently checked.",
+        "checks": [
+          "EP-001 through EP-014 applied",
+          "87/87 active claim-ledger entries resolve exactly; nine prior entries retained as superseded history",
+          "Numbered citations and source IDs resolve",
+          "EMBARK population, comparator, dose, one suspension, restart thresholds, MFS/OS and DOR-inapplicability checked against primary text",
+          "EAU definitions and risk groups kept distinct from EMBARK eligibility",
+          "NCCN access limitation remains explicit without completeness or category inference"
+        ],
+        "findings": [],
+        "preferences_revision": "2026-10-27.2",
+        "preferences_sha256": "bf6b06fe4f00cfc502135a6266062a4b23cdf0f2229506beb9c3231a85125970"
+      },
+      {
+        "role": "journal-editor",
+        "reviewer_id": "/root/run2355_final_editor",
+        "status": "approved",
+        "content_hash": "32de4d54e76901c879e876576d5d61ae0624fa4705ff814fbf4c5bbbd1211421",
+        "reviewed_at": "2026-10-29T04:11:50Z",
+        "scope": "Full final BCR evidence, paired phrase and source audit, including EMBARK primary-design boundaries, exact ledger pointers, duration/DOR distinctions and restrained specialist presentation.",
+        "checks": [
+          "EP-001 through EP-014 applied",
+          "87/87 active claim-ledger entries resolve exactly with no missing source IDs",
+          "Numbered source-adjacent citations and paired counseling checked",
+          "Definitions, named comparator, planned duration, suspension/restart and DOR boundaries retained",
+          "Restrained emphasis and concise specialist style",
+          "NCCN access limitation remains honest and does not imply guideline completeness"
+        ],
+        "findings": [
+          {
+            "id": "LEDGER-LOCATION-INTEGRITY",
+            "severity": "major",
+            "status": "resolved",
+            "resolution": "All active BCR ledger claims now point exactly to current chapter or paired-phrase text."
+          }
+        ],
+        "preferences_revision": "2026-10-27.2",
+        "preferences_sha256": "bf6b06fe4f00cfc502135a6266062a4b23cdf0f2229506beb9c3231a85125970"
+      }
+    ]
+  }
 ]

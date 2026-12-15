@@ -1,48 +1,147 @@
 {
-  "reviews": [
+ "author_ids": [
+  "/root",
+  "/root/renal_other_author",
+  "/root/takeaways_nonprostate",
+  "abbc1488a6affef2a",
+  "a5c722c05e62815e7",
+  "a7180b7187f65de7d",
+  "claude-coordinator-gu-algo-20261214"
+ ],
+ "reviews": [
+  {
+   "role": "disease-specialist",
+   "reviewer_id": "a3cc23c7f3d4680d4",
+   "status": "approved",
+   "content_hash": "45ec33cfeaf820dcaa8b1664ee6aaaf55ee1b779133488833e40ecf53e1bd340",
+   "reviewed_at": "2026-12-14T18:50:29-05:00",
+   "reviewed_at_basis": "modification time of docs/gu-reviews/rounds/testis-specialist-r3.json",
+   "rounds": [
+    "docs/gu-reviews/rounds/testis-specialist-r1.json",
+    "docs/gu-reviews/rounds/testis-specialist-r2.json",
+    "docs/gu-reviews/rounds/testis-specialist-r3.json"
+   ],
+   "scope": "Round 3 final confirmation (disease specialist, testicular GCT). Only change since my round-2 approval (hash c36a6429...) is the 'Review scope:' header line. Verified by copying the chapter, restoring the origin/main 'Review scope:' line, and recomputing validate_reviews.content_hash: it reproduces the round-2 hash exactly, so nothing else in the hashed content changed. Current content_hash recomputed and matches algo-r3-hashes.json. New line checked: it begins '2026-12-14: treatment-selection algorithm and merged sequencing section independently reviewed by a disease specialist and a journal editor', keeps the prior scope verbatim after 'Earlier scope:', and drops the stale 'Independent specialist/editor review pending.' The review claim is accurate: specialist round 2 (testis-specialist-r2.json) and editor round 2 (testis-editor-r2.json) both approved the round-2 hash.",
+   "checks": [
+    "EP-010",
+    "EP-016",
+    "header-review-scope-accuracy",
+    "no-other-change-since-r2"
+   ],
+   "preferences_revision": "2026-12-14.1",
+   "preferences_sha256": "ad427e7142994479a7b71690aeb295df1e053671c417507821075b7a1708ca63",
+   "findings": [
     {
-      "role": "disease-specialist",
-      "reviewer_id": "/root/takeaway_specialist",
-      "status": "approved",
-      "content_hash": "68b04dbd49a0ec6e31056241e1bc872c1db01f79459dee0b407c67b2ebf92db9",
-      "reviewed_at": "2026-10-26T15:15:52.956846+00:00",
-      "preferences_revision": "2026-10-26.3",
-      "preferences_sha256": "a19bf8d926bb6f141246c312095afce5af48350d4053b54e5f5005fcddb214e9",
-      "scope": "Scoped landmark takeaway reorganization. Independently compared new summaries with baseline numerical rows, treatment selection and prescribing passages and source-audit mappings. No new source retrieval or blanket legacy claim recertification. NCCN bibliography completeness remains outside this approval.",
-      "checks": [
-        "EP-001, EP-004, EP-005, EP-006, EP-009, EP-012, EP-013 applied within scope",
-        "Summaries preserve comparator, population, endpoint, uncertainty, approved-versus-trial boundaries",
-        "Existing numerical outcomes, duration, DOR and paired counseling retained",
-        "Re-read final editorial refinements and audited provenance; no complete NCCN audit claimed"
-      ],
-      "findings": []
+     "id": "ALG-SP-mgct-1",
+     "severity": "minor",
+     "location": "Algorithm, decision \"Poor-risk NSGCT, marker decline after cycle 1\"",
+     "issue": "Only the unfavorable-decline branch is drawn; the favorable-decline branch (continue BEP to 4 cycles) is implicit. The decision is nested after both the BEP x4 and VIP x4 actions, although GETUG-13 assessed decline after one BEP cycle, and the table's 'consideration of' wording is shortened to an imperative. Qualifiers that decide eligibility (poor-risk NSGCT, unfavorable decline, germ-cell center, OS not significant) are kept, so not decision-changing.",
+     "fix": "Optional: place the decision directly under 'BEP x 4' as 'Poor-risk NSGCT: marker decline after BEP cycle 1', add '- Favorable decline / Complete BEP x 4[^4]', and write 'Consider marker-directed intensification'.",
+     "status": "resolved",
+     "resolution": "Resolved: decision now sits under 'BEP x 4' as 'Poor-risk NSGCT: marker decline after BEP cycle 1' with favorable (complete BEP x 4[^4]) and unfavorable (consider intensification, OS not significant {GETUG-13}[^4]) branches; VIP is a separate bleomycin-contraindicated branch, so it no longer appears to feed the GETUG-13 decision."
     },
     {
-      "role": "journal-editor",
-      "reviewer_id": "/root/takeaway_editor",
-      "status": "approved",
-      "content_hash": "68b04dbd49a0ec6e31056241e1bc872c1db01f79459dee0b407c67b2ebf92db9",
-      "reviewed_at": "2026-10-26T15:15:38.648628+00:00",
-      "scope": "Scoped editorial review of landmark/key evidence table headings and cited takeaway reorganization against /tmp/handbook-takeaway-baseline. Checked current table text, retained outcome/duration/comparator cells, paired phrase preservation and presentation provenance mappings where added. Does not recertify legacy claims or NCCN bibliography completeness.",
-      "checks": [
-        "EP-001 concise specialist utility",
-        "EP-002 restrained emphasis",
-        "EP-004 source-adjacent citation preservation",
-        "EP-005 comparator and applicability limits retained",
-        "EP-006 planned duration and DOR unchanged",
-        "EP-009 interpretation does not imply equivalence or causality",
-        "EP-012 explicit takeaway/interpretation table content",
-        "EP-013 no claim of completed NCCN audit",
-        "Inspected changed row structure and interpretation in context; no new malformed landmark row found"
-      ],
-      "findings": [],
-      "preferences_revision": "2026-10-26.3",
-      "preferences_sha256": "a19bf8d926bb6f141246c312095afce5af48350d4053b54e5f5005fcddb214e9"
+     "id": "ALG-SP-mgct-2",
+     "severity": "minor",
+     "location": "Algorithm, good-risk branch, 'Bleomycin contraindicated: EP x 4'",
+     "issue": "Faithful to the chapter. Gap note only (not a finding against the algorithm): US practice also offers EP x4 as an equal alternative to BEP x3 in good-risk disease regardless of bleomycin contraindication; the chapter restricts EP to contraindication. If wanted, this belongs in a chapter update with a source, not in the algorithm.",
+     "fix": "No algorithm change. Route to docs/RESEARCH_TASKS.md / currency gaps if the owner wants the EP x4 good-risk alternative sourced.",
+     "status": "resolved",
+     "resolution": "Resolved (author reason accepted): this was a gap note; the algorithm matches the chapter and the EP x4 good-risk alternative is logged as a currency gap for a sourced chapter update."
     }
-  ],
-  "author_ids": [
-    "/root",
-    "/root/renal_other_author",
-    "/root/takeaways_nonprostate"
-  ]
+   ]
+  },
+  {
+   "role": "journal-editor",
+   "reviewer_id": "acb8ec5115d097249",
+   "status": "approved",
+   "content_hash": "45ec33cfeaf820dcaa8b1664ee6aaaf55ee1b779133488833e40ecf53e1bd340",
+   "reviewed_at": "2026-12-14T18:49:44-05:00",
+   "reviewed_at_basis": "modification time of docs/gu-reviews/rounds/prostate-testis-editor-r3.json",
+   "rounds": [
+    "docs/gu-reviews/rounds/prostate-testis-editor-r1.json",
+    "docs/gu-reviews/rounds/testis-editor-r2.json",
+    "docs/gu-reviews/rounds/prostate-testis-editor-r3.json"
+   ],
+   "scope": "Journal-editor final confirmation, round 3. The only change since round 2 is the header \"Review scope:\" line. Verified: (1) the current content_hash matches algo-r3-hashes.json. (2) Putting the origin/main Review scope line back into the current evidence.md reproduces the round-2 content hash exactly, so the header line is the only byte change since round-2 approval. (3) The text after \"Earlier scope:\" is the original scope text, unchanged, except that the stale sentence \"Independent specialist/editor review pending.\" was dropped where it existed. (4) The new opening sentence matches what was reviewed (mCRPC also correctly records the pembrolizumab TMB-high ≥13 mut/Mb correction). Open minor findings from round 2 are carried forward unchanged. None blocks approval.",
+   "checks": [
+    "EP-016",
+    "EP-001",
+    "EP-002",
+    "EP-005",
+    "EP-006",
+    "concision",
+    "fellow-readability",
+    "terminology-consistency",
+    "citation-adjacency",
+    "merged-section-coherence",
+    "changelog-accuracy",
+    "header-review-scope-accuracy",
+    "no-other-change-since-r2"
+   ],
+   "preferences_revision": "2026-12-14.1",
+   "preferences_sha256": "ad427e7142994479a7b71690aeb295df1e053671c417507821075b7a1708ca63",
+   "findings": [
+    {
+     "id": "ED-mgct-1",
+     "severity": "minor",
+     "location": "Algorithm, node \"Response assessment -> Residual-mass management\"",
+     "issue": "This node is a sibling of the IGCCCG decision under the root, so it renders as a parallel branch rather than as the step after chemotherapy.",
+     "fix": "Make it a top-level line headed \"After chemotherapy: response assessment -> Residual-mass management\", as in stage IS–II, or append it to each regimen chain.",
+     "status": "resolved",
+     "resolution": "Resolved: \"After chemotherapy: response assessment -> Residual-mass management\" is a top-level line, so it no longer renders as a parallel branch."
+    },
+    {
+     "id": "ED-mgct-2",
+     "severity": "minor",
+     "location": "Algorithm, node \"BEP × 3 (fixed 3 cycles)\"",
+     "issue": "Redundant wording.",
+     "fix": "\"BEP × 3, fixed course\".",
+     "status": "resolved",
+     "resolution": "Resolved: \"BEP × 3, fixed course\"."
+    }
+   ]
+  }
+ ],
+ "prior_reviews": [
+  {
+   "role": "disease-specialist",
+   "reviewer_id": "/root/takeaway_specialist",
+   "status": "approved",
+   "content_hash": "68b04dbd49a0ec6e31056241e1bc872c1db01f79459dee0b407c67b2ebf92db9",
+   "reviewed_at": "2026-10-26T15:15:52.956846+00:00",
+   "preferences_revision": "2026-10-26.3",
+   "preferences_sha256": "a19bf8d926bb6f141246c312095afce5af48350d4053b54e5f5005fcddb214e9",
+   "scope": "Scoped landmark takeaway reorganization. Independently compared new summaries with baseline numerical rows, treatment selection and prescribing passages and source-audit mappings. No new source retrieval or blanket legacy claim recertification. NCCN bibliography completeness remains outside this approval.",
+   "checks": [
+    "EP-001, EP-004, EP-005, EP-006, EP-009, EP-012, EP-013 applied within scope",
+    "Summaries preserve comparator, population, endpoint, uncertainty, approved-versus-trial boundaries",
+    "Existing numerical outcomes, duration, DOR and paired counseling retained",
+    "Re-read final editorial refinements and audited provenance; no complete NCCN audit claimed"
+   ],
+   "findings": []
+  },
+  {
+   "role": "journal-editor",
+   "reviewer_id": "/root/takeaway_editor",
+   "status": "approved",
+   "content_hash": "68b04dbd49a0ec6e31056241e1bc872c1db01f79459dee0b407c67b2ebf92db9",
+   "reviewed_at": "2026-10-26T15:15:38.648628+00:00",
+   "scope": "Scoped editorial review of landmark/key evidence table headings and cited takeaway reorganization against /tmp/handbook-takeaway-baseline. Checked current table text, retained outcome/duration/comparator cells, paired phrase preservation and presentation provenance mappings where added. Does not recertify legacy claims or NCCN bibliography completeness.",
+   "checks": [
+    "EP-001 concise specialist utility",
+    "EP-002 restrained emphasis",
+    "EP-004 source-adjacent citation preservation",
+    "EP-005 comparator and applicability limits retained",
+    "EP-006 planned duration and DOR unchanged",
+    "EP-009 interpretation does not imply equivalence or causality",
+    "EP-012 explicit takeaway/interpretation table content",
+    "EP-013 no claim of completed NCCN audit",
+    "Inspected changed row structure and interpretation in context; no new malformed landmark row found"
+   ],
+   "findings": [],
+   "preferences_revision": "2026-10-26.3",
+   "preferences_sha256": "a19bf8d926bb6f141246c312095afce5af48350d4053b54e5f5005fcddb214e9"
+  }
+ ]
 }

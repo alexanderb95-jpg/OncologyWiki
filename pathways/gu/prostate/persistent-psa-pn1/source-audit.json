@@ -286,7 +286,7 @@
   "schema_version": 1,
   "setting_id": "gu/prostate/persistent-psa-pn1",
   "searched_at": "2026-10-21",
-  "review_scope": "2026-10-21 practical clinical chapter additions; independent review pending. Preserve earlier scoped claims and access limitations.",
+  "review_scope": "2026-10-21 practical clinical chapter additions; independent review pending. Preserve earlier scoped claims and access limitations. 2026-12-14 GU algorithm pass (EP-016): added the treatment-algorithm figure at the top of Treatment selection and sequencing, restating the chapter's sequencing rows with their existing citations, and merged the duplicate sequencing section; no clinical content changed; review dates unchanged; independent review pending. 2026-12-14 round-1 algorithm revision after independent specialist and editor review: reworded the pN1 observe-or-treat decision.",
   "claims": [
     {
       "id": "evidence-line-13",
@@ -1051,6 +1051,20 @@
       "limitations": [
         "Independent review revision; source-specific access boundaries retained."
       ]
+    },
+    {
+      "id": "algo-1",
+      "file": "evidence.md",
+      "section": "Treatment selection and sequencing",
+      "text": "Persistent PSA or pN1 after radical prostatectomy: Postoperative state; PSA never undetectable, no distant metastases; Confirm timed PSA -> Stage if it changes management; Salvage prostate-bed RT + hormonal therapy; pelvic fields individualized (EAU weak); ADT duration; N0/Nx, SPPORT population; 4–6 months ADT (SPPORT); pN1; Optimal duration unknown; document the plan; pN1 after extended dissection, ≤2 nodes, PSA undetectable; Observe or treat (EAU weak); Selected low burden, by adverse features and priorities; Observation; early salvage when PSA rises; Treat, by adverse features and priorities; ADT, or ADT + postoperative RT; pN1 with higher nodal burden or adverse pT, grade or margin; ADT + prostate-bed/pelvic RT or ADT alone (multidisciplinary); duration unknown; Distant metastases; mHSPC pathway; ARPI added to postoperative RT; Node-positive postoperative disease; Trial preferred (NRG-GU008); routine benefit not established Revised 2026-12-14 after round-1 independent review: reworded the pN1 observe-or-treat decision.",
+      "source_ids": [
+        "local-1",
+        "durations-pmid-35569466",
+        "handbook-eau-clinical",
+        "local-5"
+      ],
+      "location": "Algorithm restates sequencing table rows; see cited source locations",
+      "verification": "author-source-checked-review-pending"
     }
   ],
   "revision_history": [

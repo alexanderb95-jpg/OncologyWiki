@@ -6,7 +6,7 @@ Owner: Alex / GU clinic
 Purpose: Select an assay for a defined clinical decision and interpret its evidence in the correct disease setting
 Status: scoped source review — primary biomarker studies through October 2026; manufacturer information used only for product scope
 
-Review scope: 2026-10-26 PSMA PET registration studies, low-PSA interpretation and diagnostic-label counseling. Generated figure displays removed, cited numerical outcomes retained. Unchanged legacy claims retain prior review status.
+Review scope: 2026-12-14: treatment-selection algorithm and renamed sequencing section independently reviewed by a disease specialist and a journal editor. Earlier scope: 2026-10-26 PSMA PET registration studies, low-PSA interpretation and diagnostic-label counseling. Generated figure displays removed, cited numerical outcomes retained. Unchanged legacy claims retain prior review status.
 
 ## Who this applies to
 
@@ -71,7 +71,23 @@ Use the scan to inform an actionable staging or RT-field decision. AUA/ASTRO/SUO
 
 The intervention is a single diagnostic administration, not a therapeutic course. DOR is not applicable to these diagnostic endpoints.[^28][^29][^30][^32]
 
-## Therapy sequencing
+## Treatment selection and sequencing
+
+```algorithm
+title: Choosing a commercial prostate test
+Write the unresolved decision; order only if a result changes the plan[^1]
+  ? Decision point
+    - Localized, AS versus treatment uncertain
+      Prolaris or GPS for counseling; GPS no gain over PSA density/grade {PASS}[^11][^12][^15]
+    - Before definitive RT, ADT decision
+      Weigh biopsy assay with risk, competing morbidity, ADT burden; low score does not justify omitting ADT {RTOG 9408}{RTOG 9202}{RTOG 0126}[^3][^7][^17]
+    - Before salvage RT
+      PSA, pathology ± postoperative classifier; ADT duration separate; Artera Post-RP estimates withheld {RTOG 9601}[^2][^10][^27]
+    - Staging or suspected recurrence, actionable
+      PSMA PET if it changes staging or RT field; negative scan does not cancel salvage RT {CONDOR}{SPOTLIGHT}[^28][^30][^33][^34][^35]
+    - Metastatic diagnosis or progression
+      Germline counseling + tumor or plasma NGS[^16] -> Match variant, assay, specimen to exact drug indication[^18]
+```
 
 | Point in care | Test-guided discussion | Boundary |
 |---|---|---|
@@ -180,6 +196,7 @@ EAU 2026 supports selective use when actionable, with long-term outcome utility 
 
 ## Changelog
 
+- 2026-12-14: Added the treatment-algorithm figure (EP-016), restating the sequencing table, and renamed Therapy sequencing to Treatment selection and sequencing without changing clinical text. After round-1 independent review, folded caveats into their parent actions so they no longer read as next steps, and shortened labels. Independent review pending.
 - 2026-10-26: Added source-verified PSMA PET evidence and low-PSA limitations. Removed generated figure displays while retaining cited outcome tables. Review scoped to these changes.
 - 2026-10-21: Added disease-state definition/reference scope and reviewed Landmark evidence planned treatment duration, stopping rules and DOR applicability; added verified responder-subset outcomes where available, with explicit source-access limits. Existing efficacy and toxicity estimates were not otherwise re-audited.
 

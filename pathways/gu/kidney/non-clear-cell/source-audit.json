@@ -2,7 +2,7 @@
   "schema_version": 1,
   "setting_id": "gu/kidney/non-clear-cell",
   "searched_at": "2026-10-21",
-  "review_scope": "2026-10-21 diagnostic/staging/workup, testing and practical-prescribing additions; prior audited trial readouts retained. Independent specialist/editor review pending.",
+  "review_scope": "2026-10-21 diagnostic/staging/workup, testing and practical-prescribing additions; prior audited trial readouts retained. Independent specialist/editor review pending. | 2026-12-14 algorithm pass (claude-author-gu-kidney-testis-algorithm-20261214): added the EP-016 treatment-algorithm figure at the top of Treatment selection and sequencing, restating the chapter's sequencing rows with their existing citations; merged the duplicate Therapy sequencing section and retitled dated update headings with meeting labels added inline; revised after round-1 specialist and editor review; no clinical content changed; review dates unchanged; independent re-review pending.",
   "queries": [
     {
       "query": "PAPMET",
@@ -1349,6 +1349,24 @@
         "90% confidence intervals",
         "No OS benefit demonstrated"
       ]
+    },
+    {
+      "id": "algo-1",
+      "file": "evidence.md",
+      "section": "Treatment selection and sequencing",
+      "text": "Advanced non-clear-cell RCC: Expert GU pathology review; confirm subtype; First line by confirmed histology; Papillary; Cabozantinib 60 mg daily (randomized PFS vs sunitinib) (PAPMET); Alternatives: pembrolizumab + lenvatinib or nivolumab + cabozantinib (mainly single-arm); Broad nccRCC (KEYNOTE-B61 population); Pembrolizumab ≤18 cycles q6w + lenvatinib (single-arm; response varies by subtype) (KEYNOTE-B61); Broad nccRCC, dual-ICI candidate; Nivolumab + ipilimumab ×4 -> Nivolumab (US label: intermediate/poor risk) (SUNNIFORECAST); Chromophobe; Trial; or lenvatinib/pembrolizumab, nivolumab/ipilimumab or sunitinib; FH-deficient / HLRCC-associated; Germline FH counseling -> Bevacizumab + erlotinib (off label; phase II); SMARCB1-deficient renal medullary carcinoma; Platinum-based chemotherapy and trial evaluation; Collecting-duct, translocation or ALK-rearranged; Molecular assessment; entity-specific trial or therapy; After progression (no randomized nccRCC sequence); After cabozantinib alone, ICI candidate; ICI-containing therapy or subtype-specific trial; After ICI + TKI or dual ICI; Unused VEGFR-directed agent or trial; FH-deficient, medullary or molecularly defined; Re-review pathology/NGS; rare-cancer trial",
+      "source_ids": [
+        "local-1",
+        "local-2",
+        "local-4",
+        "local-5",
+        "local-6",
+        "local-7",
+        "local-8",
+        "handbook-nivo-20"
+      ],
+      "location": "Algorithm restates sequencing table rows; see cited source locations",
+      "verification": "author-source-checked-review-pending"
     }
   ],
   "readouts": [

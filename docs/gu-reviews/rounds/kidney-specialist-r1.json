@@ -1,0 +1,142 @@
+[
+  {
+    "role": "disease-specialist",
+    "chapter": "gu/kidney/adjuvant-ccrcc",
+    "content_hash": "e0b512dcdcbbccf8185e5083ab392c7f2082d32bfa7f57e4a04042468e79533a",
+    "status": "approved",
+    "scope": "Round 1 kidney disease-specialist review of the EP-016 GU pass (git diff origin/main). Reviewed the algorithm node by node against the Treatment selection table, KEYNOTE-564/LITESPARK-022 eligibility sections, Approved drugs table and Sources (read in full); the retitled heading 'Final KEYNOTE-564 follow-up'; the 2026-12-14 changelog line; source-audit claim algo-1 (source_ids match every [^n] in the block). Mechanical line-multiset and character diff against origin/main: the only body-text change outside the algorithm is the inserted label 'ESMO 2026 abstract' before 3589RO; heading order otherwise unchanged. content_hash recomputed with validate_reviews.content_hash and matches algo-r1-hashes.json. check_chapter_draft.py output is identical to origin/main (pre-existing failures only: Disease-state definition/Epic phrase section names, uncited sources 16,25,26,28). Label read: WELIREG DailyMed setid 13e15ee0-d679-4fa9-9430-e2e2170474da (revised 11/2026), Section 1.2 adjuvant ccRCC with pembrolizumab at intermediate-high/high risk after nephrectomy; Section 2 belzutifan up to 54 weeks. Rest of chapter not re-reviewed (approved at prior hash).",
+    "checks": ["EP-016", "EP-001", "EP-004", "EP-005", "EP-006", "EP-014", "fidelity-to-sequencing-table", "qualifier-retention", "label-status", "trial-label-match", "citation-adjacency", "decision-changing-omissions", "moved-text-unchanged"],
+    "preferences_revision": "2026-12-14.1",
+    "preferences_sha256": "ad427e7142994479a7b71690aeb295df1e053671c417507821075b7a1708ca63",
+    "findings": [
+      {
+        "id": "KID-SP-adj-1",
+        "severity": "minor",
+        "location": "Algorithm, combination branch 'US adult, label-defined risk, accepts more toxicity'",
+        "issue": "The combination node sits under the parent branch 'Clear-cell, KEYNOTE-564 intermediate-high/high risk or M1 NED'. LITESPARK-022/label eligibility differs (pT2 grade 4 only, no sarcomatoid-only criterion; M1 NED within 2 years), as the chapter's separate eligibility section states. 'label-defined risk' preserves this, so no wrong patient is selected; noted for clarity only. Label wording verified (WELIREG setid 13e15ee0-d679-4fa9-9430-e2e2170474da, §1.2, §2).",
+        "fix": "Optional: 'US adult, LITESPARK-022 label risk, accepts more toxicity'.",
+        "status": "open"
+      }
+    ]
+  },
+  {
+    "role": "disease-specialist",
+    "chapter": "gu/kidney/mRCC",
+    "content_hash": "967779845100d21bf485ec3545cdcef5d7e2f1f577004b7f585add50c0523370",
+    "status": "approved",
+    "scope": "Round 1 kidney disease-specialist review of the EP-016 GU pass. Reviewed the algorithm node by node against the Treatment selection table and bullets, the merged Sequencing across lines table, Approved drugs table and Sources (read in full); the 2026-12-14 changelog line; source-audit claim algo-1. Moves verified mechanically against origin/main: '## Therapy sequencing' became '### Sequencing across lines' with its table unchanged and remains at the end of Treatment selection; the 'September 2026 post-PD1 update' paragraph moved from Surveillance to Treatment selection as '### After PD-1 therapy', whose only text change is the label 'As of September 2026, ' replacing the leading capital; 'ESMO 2026' inserted before 3588O in the XmAb819 row; the two Landmark evidence headings retitled. No other body text changed. content_hash recomputed and matches. check_chapter_draft.py output identical to origin/main (pre-existing failures, including 'Sources missing from source-audit.json: [1-9]' and empty source_ids on claims handbook-20261021-59..71). Labels: WELIREG DailyMed setid 13e15ee0-d679-4fa9-9430-e2e2170474da §1.2 read: belzutifan + lenvatinib for advanced ccRCC after a PD-(L)1 inhibitor (no prior VEGF-TKI requirement); monotherapy after PD-(L)1 and a VEGF-TKI. IO caps (pembrolizumab 24 months, nivolumab 2 years with cabozantinib, nivolumab/ipilimumab x4 intermediate/poor risk) checked against the chapter's label rows and reviewer knowledge of the pivotal trials. Rest of chapter not re-reviewed.",
+    "checks": ["EP-016", "EP-001", "EP-004", "EP-005", "EP-006", "EP-014", "fidelity-to-sequencing-table", "qualifier-retention", "label-status", "trial-label-match", "citation-adjacency", "decision-changing-omissions", "moved-text-unchanged"],
+    "preferences_revision": "2026-12-14.1",
+    "preferences_sha256": "ad427e7142994479a7b71690aeb295df1e053671c417507821075b7a1708ca63",
+    "findings": [
+      {
+        "id": "KID-SP-mrcc-1",
+        "severity": "minor",
+        "location": "Algorithm, sources and source-audit algo-1 (author flag: mRCC sources 1-9 have no audit entries)",
+        "issue": "Resolution of the author flag: algo-1 source_ids list only 10, 11, 20, 30-33, 35, but the block also cites [^1]-[^7], which have no source-audit entries (a pre-existing ledger gap, same check failure at origin/main). Not blocking, because these citations are copied unchanged from the approved table and the regimen nodes are also supported by ledgered label sources. However, the CheckMate 025, COSMIC-313 and TiNivo-2 nodes rest only on [^6], a generic NCCN link that is license-restricted and unledgered, and the LITESPARK-005 node rests on the 2025 label [^5]. The chapter already holds audited primary sources for these: [^18] CheckMate 025, [^16] COSMIC-313, [^19] TiNivo-2, [^17] LITESPARK-005 and [^34] the current WELIREG PI.",
+        "fix": "Add [^18], [^16], [^19] and [^17][^34] to those nodes, keeping the existing citations. Either add ledger entries for sources 1-7 or record the gap in algo-1 so that its source_ids are accurate.",
+        "status": "open"
+      },
+      {
+        "id": "KID-SP-mrcc-2",
+        "severity": "minor",
+        "location": "Algorithm, branch 'After PD-(L)1 and antiangiogenic therapy'",
+        "issue": "The table row reads 'Belzutifan or other sequence matched to prior exposure'. The node shows belzutifan alone, so later-line VEGFR options in the chapter's drugs table (cabozantinib, lenvatinib/everolimus) disappear from the tree.",
+        "fix": "'Belzutifan, or other agent matched to prior exposure {LITESPARK-005}[^5]'.",
+        "status": "open"
+      },
+      {
+        "id": "KID-SP-mrcc-3",
+        "severity": "minor",
+        "location": "Algorithm, first-line branch 'First line, any IMDC risk, response needed'",
+        "issue": "The table qualifier 'and an acceptable TKI partner' was dropped. Organ function, hypertension and proteinuria decide whether a VEGFR partner is appropriate.",
+        "fix": "'First line, any IMDC risk, response needed, TKI-suitable'.",
+        "status": "open"
+      },
+      {
+        "id": "KID-SP-mrcc-4",
+        "severity": "minor",
+        "location": "Algorithm, node 'Belzutifan + lenvatinib; prior VEGFR not required {LITESPARK-011}'",
+        "issue": "The chapter states that final OS was not statistically significant and that outcome after prior adjuvant belzutifan is not established. The sibling belzutifan node carries its OS caveat but this node does not, which leaves the counseling unbalanced.",
+        "fix": "Add 'PFS gain, OS not significant', or 'no prior HIF-2', if the label length allows (coordinate with the editor).",
+        "status": "open"
+      }
+    ]
+  },
+  {
+    "role": "disease-specialist",
+    "chapter": "gu/kidney/non-clear-cell",
+    "content_hash": "961c5a11eb42df38f708806a81862b2a703ec31f8064ac98dc39895238bd3bf8",
+    "status": "approved",
+    "scope": "Round 1 kidney disease-specialist review of the EP-016 GU pass. Reviewed the algorithm node by node against the histology table, merged Sequencing across lines table, US label versus histology section and Sources (read in full); the 2026-12-14 changelog line; source-audit claim algo-1 (source_ids match all cited [^n]). Moves verified mechanically: '## Therapy sequencing' became '### Sequencing across lines' in place, with its table unchanged. Retitled headings: 'Randomized papillary RCC evidence', 'Rare-histology research', 'SUNNIFORECAST subtype analyses'. The only body changes are inserted labels: 'ESMO 2026' before 3591RO and 3612RO, and '2026' in 'the 2026 SUNNIFORECAST papillary analysis' (matches [^12], EJCA 2026). content_hash recomputed and matches. check_chapter_draft.py output identical to origin/main. Clinical content checked against PAPMET, KEYNOTE-B61 (pembrolizumab 400 mg q6w up to 18 cycles), SUNNIFORECAST (12-month OS primary endpoint; US nivolumab/ipilimumab label restricted to intermediate/poor risk, carried in the node) and the bevacizumab/erlotinib HLRCC cohort (off label, carried). Rest of chapter not re-reviewed.",
+    "checks": ["EP-016", "EP-001", "EP-004", "EP-005", "EP-006", "EP-014", "fidelity-to-sequencing-table", "qualifier-retention", "label-status", "trial-label-match", "citation-adjacency", "decision-changing-omissions", "moved-text-unchanged"],
+    "preferences_revision": "2026-12-14.1",
+    "preferences_sha256": "ad427e7142994479a7b71690aeb295df1e053671c417507821075b7a1708ca63",
+    "findings": [
+      {
+        "id": "KID-SP-ncc-1",
+        "severity": "minor",
+        "location": "SUNNIFORECAST subtype analyses, both bullets (pre-existing text, not introduced by this pass)",
+        "issue": "Spaces are missing between words and numbers, e.g. 'changed56of173local', 'OS was74.77%', 'HR0.46(95%CI0.17–1.20)'. The approved text at origin/main has the same defect. Out of scope for this pass.",
+        "fix": "Presentation-only spacing fix in a later pass; clinical review dates stay unchanged.",
+        "status": "open"
+      }
+    ]
+  },
+  {
+    "role": "disease-specialist",
+    "chapter": "gu/kidney/oligometastatic-locally-advanced",
+    "content_hash": "e2ffff181da6707b655ff50fb1ab2fa06569202743e8ba9c4c60752c5b792d33",
+    "status": "approved",
+    "scope": "Round 1 kidney disease-specialist review of the EP-016 GU pass. Reviewed the algorithm node by node against the setting table, merged Sequencing across lines table, Approved drugs table, Landmark evidence (CARMENA, Tang, Rini surveillance), Upcoming research (PE-PE) and Sources; the 2026-12-14 changelog line; source-audit claim algo-1 (source_ids match all cited [^n]). Move verified mechanically: '## Therapy sequencing' became '### Sequencing across lines' in place, with its table unchanged and no other body change. content_hash recomputed and matches. check_chapter_draft.py output identical to origin/main. PE-PE (randomized phase II) is correctly left out of the algorithm as investigational. Rest of chapter not re-reviewed.",
+    "checks": ["EP-016", "EP-001", "EP-004", "EP-005", "fidelity-to-sequencing-table", "qualifier-retention", "trial-label-match", "citation-adjacency", "decision-changing-omissions", "moved-text-unchanged"],
+    "preferences_revision": "2026-12-14.1",
+    "preferences_sha256": "ad427e7142994479a7b71690aeb295df1e053671c417507821075b7a1708ca63",
+    "findings": [
+      {
+        "id": "KID-SP-oligo-1",
+        "severity": "minor",
+        "location": "Algorithm, branch 'Isolated local recurrence after nephrectomy or ablation'",
+        "issue": "The table qualifier 'integrate systemic options if concomitant distant disease' was dropped. The node is still correct for truly isolated recurrence.",
+        "fix": "Optional: '... experienced team; add systemic therapy if distant disease[^1]'.",
+        "status": "open"
+      },
+      {
+        "id": "KID-SP-oligo-2",
+        "severity": "minor",
+        "location": "Gap note (chapter content, not an algorithm error)",
+        "issue": "The chapter's Landmark evidence includes the Rini active-surveillance phase II for asymptomatic, treatment-naive metastatic RCC, but the sequencing table offers only 'selected observation' for resectable oligometastases. The algorithm correctly does not add an active-surveillance branch.",
+        "fix": "No algorithm change. Route to research tasks if Alex wants an explicit surveillance row.",
+        "status": "open"
+      }
+    ]
+  },
+  {
+    "role": "disease-specialist",
+    "chapter": "gu/kidney/post-adjuvant-io-relapse",
+    "content_hash": "4d2e2e353fabccdfa5da8e559283d7c9d87e0d1be7e7f7e47bb12469e07c5670",
+    "status": "changes-requested",
+    "scope": "Round 1 kidney disease-specialist review of the EP-016 GU pass. Reviewed the algorithm node by node against the clinical-branch table, merged Sequencing across lines table, Approved drugs table and Sources; the 2026-12-14 changelog line; source-audit claim algo-1 (source_ids match all cited [^n]). Move verified mechanically: '## Therapy sequencing' became '### Sequencing across lines' in place, with its table unchanged; only one blank line was removed. content_hash recomputed and matches. check_chapter_draft.py output identical to origin/main. Label read: WELIREG DailyMed setid 13e15ee0-d679-4fa9-9430-e2e2170474da §1.2 (combination with lenvatinib after PD-(L)1; adjuvant combination with pembrolizumab). CONTACT-03 and TiNivo-2 labels and citations correct. Rest of chapter not re-reviewed.",
+    "checks": ["EP-016", "EP-001", "EP-004", "EP-005", "EP-006", "fidelity-to-sequencing-table", "qualifier-retention", "label-status", "trial-label-match", "citation-adjacency", "decision-changing-omissions", "moved-text-unchanged"],
+    "preferences_revision": "2026-12-14.1",
+    "preferences_sha256": "ad427e7142994479a7b71690aeb295df1e053671c417507821075b7a1708ca63",
+    "findings": [
+      {
+        "id": "KID-SP-pair-1",
+        "severity": "major",
+        "location": "Algorithm, decision 'Prior adjuvant regimen and timing', branch 'On pembrolizumab or ≤6 months after stopping'",
+        "issue": "The branch does not limit itself to adjuvant pembrolizumab alone, yet it routes to 'belzutifan + lenvatinib (US-approved post-PD-(L)1)'. A patient who relapses within 6 months of adjuvant pembrolizumab + belzutifan therefore matches both this branch and 'After adjuvant pembrolizumab + belzutifan', and this branch sends them to belzutifan again. The chapter's Sequencing across lines row limits this choice to 'Adjuvant PD1 alone, early recurrence'. The chapter also states that prior adjuvant belzutifan is an evidence gap and that recycling belzutifan is unproven. The dropped 'PD1 alone' qualifier changes who gets a drug.",
+        "fix": "Relabel the branch 'Adjuvant pembrolizumab alone: on it or ≤6 mo after'. Optionally relabel the late branch '>6 months after pembrolizumab alone', or place the 'After adjuvant pembrolizumab + belzutifan' branch first so the branches cannot overlap.",
+        "status": "open"
+      },
+      {
+        "id": "KID-SP-pair-2",
+        "severity": "minor",
+        "location": "Algorithm, node 'Clear-cell component: belzutifan + lenvatinib ... {LITESPARK-011}[^4][^6]'",
+        "issue": "The table's evidence boundary was dropped: LITESPARK-011 allowed relapse within 6 months of adjuvant PD-1, but its overall estimate is not a separately proven adjuvant-relapse subgroup result. The table also cites the EAU guideline [^1], which this node omits.",
+        "fix": "Add 'adjuvant-relapse subgroup not separately proven' if the label length allows; otherwise rely on the adjacent table.",
+        "status": "open"
+      }
+    ]
+  }
+]

@@ -2,7 +2,7 @@
   "schema_version": 1,
   "setting_id": "gu/bladder/nmibc",
   "searched_at": "2026-10-21",
-  "review_scope": "Risk-directed NMIBC and medical-oncology decisions after BCG, including verified 2026 US approvals; New 2025–2026 primary CREST/correction, SunRISe-1 publication and BOND-003 data plus dated sasanlimab filing context; prominent NMIBC labeling and recent-first presentation; 2026-10-21 scoped update: disease-state definition and all landmark planned treatment/response durations; other claims retain prior review scope; 2026-10-21 handbook clinical-front-matter and operational prescribing expansion; independent review pending",
+  "review_scope": "Risk-directed NMIBC and medical-oncology decisions after BCG, including verified 2026 US approvals; New 2025–2026 primary CREST/correction, SunRISe-1 publication and BOND-003 data plus dated sasanlimab filing context; prominent NMIBC labeling and recent-first presentation; 2026-10-21 scoped update: disease-state definition and all landmark planned treatment/response durations; other claims retain prior review scope; 2026-10-21 handbook clinical-front-matter and operational prescribing expansion; independent review pending | 2026-12-14 algorithm pass (claude-author-gu-urothelial-algorithm-20261214): added the EP-016 treatment-algorithm figure at the top of Treatment selection and sequencing, restating the chapter's sequencing rows with their existing citations and merged Therapy sequencing into it as \"Sequencing across lines\" unchanged; no clinical content changed; review dates unchanged; independent review pending. | 2026-12-14 round-1 revision (claude-author-gu-urothelial-algorithm-20261214): algorithm revised to address round-1 specialist and editor findings, restating existing chapter content; algo-src ledger stubs completed where a duplicate full entry exists.",
   "queries": [
     {
       "query": "POTOMAC durvalumab BCG phase 3",
@@ -1875,6 +1875,40 @@
       "limitations": [
         "Conference abstract supports only reported analysis. No new prescribing approval inferred. Unchanged legacy claims not recertified."
       ]
+    },
+    {
+      "id": "algo-1",
+      "file": "evidence.md",
+      "section": "Treatment selection and sequencing",
+      "text": "NMIBC after TURBT: risk-directed first treatment: Risk group after complete TURBT; Low risk; Immediate intravesical chemo dose when safe; Omit if perforation or significant bleeding; Intermediate risk; Intravesical chemo up to 1 year, or 1-year BCG; Recurrent low-grade intermediate risk, ENVISION criteria; Mitomycin solution (Zusduri) 75 mg weekly ×6 (on label) (ENVISION); BCG-naïve high risk; BCG induction + maintenance; discuss cystectomy by risk; Or durvalumab 1,500 mg q4wk ×13 + full BCG (on label) (POTOMAC); Very high risk; Discuss early radical cystectomy; If preserving: document risk, intensive surveillance",
+      "source_ids": [
+        "local-1",
+        "local-3",
+        "local-4",
+        "local-12"
+      ],
+      "location": "Algorithm restates sequencing table rows; see cited source locations",
+      "verification": "author-source-checked-review-pending"
+    },
+    {
+      "id": "algo-2",
+      "file": "evidence.md",
+      "section": "Treatment selection and sequencing",
+      "text": "NMIBC after BCG: BCG exposure and response; Incomplete BCG, or outside unresponsive window; Reclassify; additional BCG may be appropriate; BCG-unresponsive, cystectomy feasible; Radical cystectomy, the preferred oncologic option; BCG-unresponsive CIS ± papillary, cystectomy declined or unfit; Bladder-preserving option; single-arm data, no ranking; Systemic; Pembrolizumab up to 24 months (KEYNOTE-057); Intravesical gene therapy; Nadofaragene every 3 months (Nadofaragene phase 3); Intravesical IL-15 agonist + BCG; Nogapendekin + BCG, maximum 37 months (QUILT-3.032); Intravesical gemcitabine system; Gemcitabine system, maximum 2 years (SunRISe-1); BCG-unresponsive high-grade papillary-only; Discuss cystectomy or trial; Nogapendekin + BCG (on label since October 2026; extrapolated from CIS data); Intravesical gemcitabine/docetaxel, mainly retrospective series; CIS-only indications of other agents do not transfer; Persistent or recurrent high grade on preservation; Still non-muscle-invasive; Restage; cystectomy discussion; stop agent per label; New muscle invasion; Move to the MIBC pathway",
+      "source_ids": [
+        "local-1",
+        "local-5",
+        "local-6",
+        "local-7",
+        "local-8",
+        "local-11",
+        "duration-20261021-22",
+        "duration-20261021-24",
+        "duration-20261021-25",
+        "duration-20261021-26"
+      ],
+      "location": "Algorithm restates sequencing table rows; see cited source locations",
+      "verification": "author-source-checked-review-pending"
     }
   ],
   "readouts": [

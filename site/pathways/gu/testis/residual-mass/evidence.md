@@ -1,7 +1,7 @@
 # Germ-cell tumors → Postchemotherapy residual masses
 
 Last reviewed: 2026-10-21
-Review scope: 2026-10-21 diagnostic/staging/workup, testing and practical-prescribing additions; prior audited trial readouts retained. Independent specialist/editor review pending.
+Review scope: 2026-12-14: treatment-selection algorithm and merged sequencing section independently reviewed by a disease specialist and a journal editor. Earlier scope: 2026-10-21 diagnostic/staging/workup, testing and practical-prescribing additions; prior audited trial readouts retained.
 Next review: 2027-01-19
 Owner: GU clinic
 Purpose: Choose surveillance, PET, resection or salvage by histology and marker trajectory
@@ -35,6 +35,37 @@ This is a response-assessment state, not a new TNM stage. Retain initial histolo
 
 ## Treatment selection and sequencing
 
+```algorithm
+title: Residual mass after chemotherapy for germ cell tumor
+Restaging CT and serial AFP/hCG after chemotherapy[^1]
+  ? Histology and markers
+    - Rising markers after first line
+      Salvage systemic pathway; resectable exceptions by expert team[^1]
+    - Seminoma, normal markers, mass ≤3 cm
+      Imaging and marker surveillance[^1]
+    - Seminoma, normal markers, mass >3 cm
+      FDG-PET ≥2 months after chemotherapy[^1]
+        - PET negative
+          Reassuring; surveillance[^1]
+        - PET positive, no mass growth
+          Repeat PET in about 6 weeks; specialist review[^1][^2]
+    - Seminoma, progression without hCG rise
+      Biopsy if feasible -> Salvage assessment[^1]
+    - NSGCT after first line, markers normal/normalizing, residual >1 cm
+      Resection at experienced center, 6–8 wk after last cycle[^1]
+    - NSGCT after first line, CR or subcentimeter residual
+      Surveillance or selected resection[^1]
+    - NSGCT after salvage or high-dose chemotherapy
+      Resect residuals, including subcentimeter[^1]
+    - Enlarging mass, falling or normal markers
+      Suspect growing teratoma; urgent expert surgery[^1][^3]
+? Resected pathology
+  - Necrosis or mature/postpubertal teratoma, complete
+    Surveillance; no further chemotherapy[^1]
+  - Viable GCT
+    Individualized review; chemotherapy not automatic[^1]
+```
+
 | Histology / marker branch | Next step | Boundary |
 |---|---|---|
 | Seminoma, normal markers, mass ≤3 cm | Imaging and marker surveillance.[^1] | Do not apply NSGCT residual-mass surgery thresholds.[^1] |
@@ -46,7 +77,7 @@ This is a response-assessment state, not a new TNM stage. Retain initial histolo
 | NSGCT after salvage or high-dose chemotherapy | Evaluate resection of residual disease, including subcentimeter masses.[^1] | Higher probability of viable disease; first-line subcentimeter-surveillance data should not be transferred here.[^1] |
 | Enlarging mass with falling/normal markers | Consider growing teratoma; urgent expert surgical/pathology assessment.[^1][^3] | Growth alone with falling markers does not establish platinum-refractory viable GCT.[^3] |
 
-## Therapy sequencing
+### Sequencing across lines
 
 | Finding after surgery | Subsequent management | Limit |
 |---|---|---|
@@ -132,6 +163,7 @@ EAU 2026 disease-management §§6.3.2–6.3.5 and follow-up §7.1 guide this cha
 
 ## Changelog
 
+- 2026-12-14: Added the treatment-algorithm figure (EP-016), restating the sequencing table, and revised it after round-1 review; merged the duplicate Therapy sequencing section under Sequencing across lines without changing clinical text. Independent review pending.
 - 2026-10-26: Presentation update. Made takeaway/interpretation explicit in landmark evidence tables, retaining cited outcomes, applicability limits and clinical review dates.
 - 2026-10-21: Added source-verified staging, workup, commercial-testing boundaries and practical regimen/monitoring sections; reorganized diagnosis/treatment headings and updated paired counseling. Scope is these additions; unchanged legacy outcomes are not re-certified.
 - 2026-10-21: Made intervention-duration and DOR nonapplicability explicit for diagnostic and residual-mass management evidence. Scoped review; unchanged efficacy, safety and guideline content was not recertified.

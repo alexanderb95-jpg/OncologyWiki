@@ -123,5 +123,55 @@
       "/root/renal_other_author",
       "/root/takeaways_nonprostate"
     ]
+  },
+  {
+    "author_ids": [
+      "/root",
+      "/root/esmo_bladder_expansion",
+      "/root/esmo_kidney_expansion",
+      "/root/esmo_prostate_expansion",
+      "/root/renal_other_author",
+      "/root/takeaways_nonprostate"
+    ],
+    "reviews": [
+      {
+        "role": "disease-specialist",
+        "reviewer_id": "/root/esmo_specialist_review",
+        "status": "approved",
+        "content_hash": "53a34401d128a17455df516caf478fb8fb4dea5bf156e41b7b271b11b1383387",
+        "reviewed_at": "2026-10-27T20:49:13.683666+00:00",
+        "scope": "REPRINT and PAPMET2 tables, counseling and ledgers against independently retrieved3612RO and3591RO. RCCU-MP versus collecting-duct histology,9 evaluable patients, PAPMET2 under-accrual and90% confidence intervals verified. Unchanged legacy clinical content excluded.",
+        "checks": [
+          "EP-004 independent retrieval and reading of primary abstract Methods, Results and tables; journal abstract access limits retained",
+          "EP-005 named comparators, population, evaluability denominators and endpoint definitions verified",
+          "EP-006 planned cycles, duration and caps distinguished from observed exposure and response duration; absent data not invented",
+          "EP-009 negative superiority results not treated as equivalence; exploratory signals not treated as established benefit",
+          "EP-010 separate specialist execution independent of authors; paired counseling checked",
+          "EP-012 treatment takeaway and consequential uncertainty preserved",
+          "EP-014 meeting/year, conference versus journal status and selected coverage boundaries verified"
+        ],
+        "findings": [],
+        "preferences_revision": "2026-10-27.2",
+        "preferences_sha256": "bf6b06fe4f00cfc502135a6266062a4b23cdf0f2229506beb9c3231a85125970"
+      },
+      {
+        "role": "journal-editor",
+        "reviewer_id": "/root/conference_ui",
+        "status": "approved",
+        "content_hash": "53a34401d128a17455df516caf478fb8fb4dea5bf156e41b7b271b11b1383387",
+        "reviewed_at": "2026-10-27T20:48:58.422896+00:00",
+        "preferences_revision": "2026-10-27.2",
+        "preferences_sha256": "bf6b06fe4f00cfc502135a6266062a4b23cdf0f2229506beb9c3231a85125970",
+        "scope": "REPRINT and PAPMET2 additions, histology/under-accrual boundaries, paired counseling and source-ledger entries. All unchanged legacy claims excluded from recertification.",
+        "checks": [
+          "Read editorial preference revision 2026-10-27.2 and review workflow.",
+          "Reviewed concise specialist wording, explicit population and comparator, treatment-duration/DOR reporting and consequential uncertainty without unnecessary emphasis.",
+          "Read new clinical rows and paired counseling against their ledger entries and cached original congress abstract Methods/Results/Conclusions for editorial applicability. Independent specialist review remains responsible for full clinical verification.",
+          "Checked new citation numbers resolve, source-adjacent citations and source-access limitations are retained, and no conference result is promoted to a new regulatory indication.",
+          "Checked negative results, subgroup analyses, phase I/II signals and journal companions are clearly distinguished from confirmatory practice evidence."
+        ],
+        "findings": []
+      }
+    ]
   }
 ]

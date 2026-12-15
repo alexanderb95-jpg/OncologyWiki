@@ -6,7 +6,7 @@ Owner: GU clinic
 Purpose: Disease → setting page for metastatic castration-resistant prostate cancer
 Status: expanded clinical reference; prescribing and source-review scope recorded in the audit
 
-Review scope: 2026-10-26 SWITCH, Fenioux and Khalaf sequencing additions; explicit landmark takeaways; NCCN v1.2027 steroid-switch subsection reference check only. Earlier scope retained. 2026-10-21 new diagnosis/staging/workup organization, commercial-test decision context, prescribing and monitoring additions; prior clinical text retained with its existing source-specific limitations. Independent review status is recorded separately; no blanket recertification of legacy outcomes.
+Review scope: 2026-12-14: treatment-selection algorithm and merged sequencing section independently reviewed by a disease specialist and a journal editor; pembrolizumab TMB-high threshold corrected to ≥13 mut/Mb per the current label. Earlier scope: 2026-10-26 SWITCH, Fenioux and Khalaf sequencing additions; explicit landmark takeaways; NCCN v1.2027 steroid-switch subsection reference check only. Earlier scope retained. 2026-10-21 new diagnosis/staging/workup organization, commercial-test decision context, prescribing and monitoring additions; prior clinical text retained with its existing source-specific limitations. Independent review status is recorded separately; no blanket recertification of legacy outcomes.
 
 ## Diagnosis
 
@@ -49,6 +49,52 @@ See [Commercial tests — assay comparison and primary studies](../commercial-te
 
 ## Treatment selection and sequencing
 
+```algorithm
+title: Metastatic castration-resistant prostate cancer
+Continue ADT; confirm castrate testosterone; trial at every point[^19]
+  ? Prior therapy and biomarker
+    - ARPI-naive
+      Abiraterone + prednisone {COU-AA-302}[^7]
+      Enzalutamide {PREVAIL}[^15]
+    - First-line mCRPC with bone metastases
+      Enzalutamide + radium-223 ×6 with bone-protecting agent {PEACE-3}[^4]
+    - ARPI-naive, BRCA or label-listed HRR; not all-comer analyses
+      ? FDA label match
+        - BRCA-mutated
+          Olaparib + abiraterone/prednisone {PROpel}[^16][^37]
+          Niraparib/abiraterone + prednisone {MAGNITUDE}[^17][^45]
+        - HRR gene on talazoparib label
+          Talazoparib + enzalutamide {TALAPRO-2}[^18][^38]
+    - After ARPI, taxane-naive
+      ? PSMA status, disease burden, marrow reserve, fitness
+        - PSMA-positive on approved PSMA PET, taxane deferral appropriate
+          177Lu-PSMA-617 up to 6 doses; compared with ARPI switch {PSMAfore}[^11][^46]
+        - Chemotherapy-fit
+          Docetaxel 75 mg/m² q3w + prednisone, up to 10 cycles {TAX327}[^5][^43]
+    - After ARPI + docetaxel
+      ? PSMA status and CARD criteria
+        - PSMA-positive
+          177Lu-PSMA-617 up to 6 doses {VISION}[^1][^46]
+        - Progression ≤12 months on ARPI (CARD-like)
+          Cabazitaxel rather than ARPI switch {CARD}[^2][^44]
+    - BRCA or label-eligible HRR, after ARPI
+      Olaparib, label-qualifying HRR gene {PROfound}[^3][^37]
+      Rucaparib, BRCA; ATM not interchangeable {TRITON3}[^13][^39]
+    - Symptomatic bone-predominant, no visceral metastases
+      Radium-223 ×6; not with abiraterone {ALSYMPCA}[^9][^47]
+    - MSI-H/dMMR (tumor-agnostic criteria)
+      Pembrolizumab[^19]
+    - After standard options
+      Trial or supportive care[^19]
+? Selected, off label or not a default
+  - Stable PSA progression on abiraterone/prednisone
+    Steroid switch to dexamethasone (phase II, off label) {SWITCH}[^52]
+  - Serial ARPI
+    Abiraterone then enzalutamide; OS advantage not shown {Khalaf}[^53]
+  - Cabozantinib + atezolizumab
+    Not a default: PFS without OS gain[^19]
+```
+
 - Continue ADT in all patients[^19].
 - ARPI-naive: abiraterone/prednisone or enzalutamide. If BRCA (and selected HRR per current FDA label) and ARPI-naive: PARP + ARPI combination — US labels are biomarker-restricted; do not use all-comer PROpel/TALAPRO-2 analyses as the indication[^6][^7][^8][^15][^16][^18].
 - After prior ARPI: if PSMA+, Pluvicto (VISION post-taxane; PSMAfore taxane-naive vs ARPI switch). Fit chemo-naive: docetaxel (TAX327). After ARPI + docetaxel: Pluvicto (PSMA+) or cabazitaxel (CARD preferred over ARPI switch)[^1][^11][^5][^2].
@@ -58,7 +104,7 @@ See [Commercial tests — assay comparison and primary studies](../commercial-te
 - CONTACT-02 (cabozantinib + atezolizumab vs ARPI switch) improved PFS not OS — not a default OS-proven SOC[^19].
 - Clinical trial and best supportive care at every decision point[^19].
 
-## Therapy sequencing
+### Sequencing across lines
 
 | Prior therapy / disease branch | Next treatment order | Evidence boundary |
 |---|---|---|
@@ -70,7 +116,7 @@ See [Commercial tests — assay comparison and primary studies](../commercial-te
 | Symptomatic bone-predominant disease without visceral metastases | Radium-223; consider enzalutamide plus radium-223 only with the PEACE-3 bone-protecting strategy[^9][^4]. | Do not combine radium-223 with abiraterone on the basis of this page's source set[^9][^4]. |
 | MSI-H/dMMR disease or later progression after standard options | Pembrolizumab when tumor-agnostic criteria are met, clinical trial, or supportive care[^19]. | Prostate-specific randomized efficacy data for pembrolizumab are not in this source pack[^19]. |
 
-### Steroid switch and sequential ARPIs
+#### Steroid switch and sequential ARPIs
 
 SWITCH studied continuing abiraterone while replacing prednisone with dexamethasone in 26 clinically stable men with PSA progression after ≥12 weeks of abiraterone/prednisone. Permitted imaging progression was limited to ≤3 new asymptomatic bone lesions, no new soft-tissue lesions and <40% target-lesion enlargement. Its single-arm activity supports a selected off-label discussion, not a proven survival benefit or a substitute for changing therapy in symptomatic or extensive progression. Exploratory plasma AR findings do not establish a validated selection assay.[^52]
 
@@ -93,7 +139,7 @@ Khalaf's randomized phase II trial favored abiraterone/prednisone → enzalutami
 | Lutetium-177 vipivotide tetraxetan | FDA PSMA-positive resistant disease after ARPI; prior taxane or appropriate to delay taxane. Select with approved PSMA PET.[^46] | 7.4 GBq (200 mCi) IV every 6 weeks.[^46] | Up to 6 doses or earlier progression/toxicity; prior HSPC radioligand exposure requires separate reassessment, not automatic repeat six-dose eligibility.[^46] |
 | Radium-223 | FDA CRPC with symptomatic bone metastases and no known visceral disease.[^47] | 55 kBq/kg IV every 4 weeks ×6; continue ADT.[^47] | 6 injections; no established benefit beyond 6. Do not combine with abiraterone/prednisone outside a trial; concurrent chemotherapy is not recommended.[^47] |
 | Sipuleucel-T | FDA asymptomatic/minimally symptomatic mCRPC.[^48] | 3 autologous infusions approximately 2 weeks apart, each over 60 minutes, with preceding leukapheresis; acetaminophen + antihistamine about 30 minutes before.[^48] | 3-dose course; missed/expired product generally requires repeat leukapheresis. Monitor ≥30 minutes after each infusion.[^48] |
-| Pembrolizumab — tissue-agnostic indication | Unresectable/metastatic MSI-H/dMMR or TMB-high ≥10 mut/Mb solid tumors after prior treatment with no satisfactory alternatives; use label-required testing.[^49] | 200 mg IV every 3 weeks or 400 mg IV every 6 weeks.[^49] | Until progression/toxicity or up to 24 months. No dose reduction; immune toxicity requires grade/organ-specific holding or discontinuation.[^49] |
+| Pembrolizumab — tissue-agnostic indication | Unresectable/metastatic MSI-H/dMMR or TMB-high ≥13 mut/Mb solid tumors as determined by an FDA-authorized test, after prior treatment with no satisfactory alternatives; use label-required testing.[^49][^59] | 200 mg IV every 3 weeks or 400 mg IV every 6 weeks.[^49] | Until progression/toxicity or up to 24 months. No dose reduction; immune toxicity requires grade/organ-specific holding or discontinuation.[^49] |
 | Leuprolide depot — injectable ADT | FDA advanced-prostate indication; select the formulation and disease-specific ADT course.[^50][^36] | LUPRON DEPOT 22.5 mg IM every 12 weeks (one specified formulation); other depot strengths have different intervals and are not interchangeable by splitting doses.[^50] | Finite duration with local RT when selected; continuous castration in metastatic/CRPC care. Initial agonist flare can worsen pain, urinary obstruction or spinal disease; consider an antagonist when rapid suppression is needed and monitor closely.[^50][^36] |
 | Degarelix — injectable ADT | FDA advanced-prostate indication; GnRH antagonist option when ADT is indicated.[^51] | 240 mg SC as two 120-mg abdominal injections initially, then 80 mg SC every 28 days, beginning day 28.[^51] | Follow the selected disease-state duration. Injection-site reactions and QT risk need counseling; caution if CrCl <50 mL/min. In hepatic impairment, monitor testosterone monthly until castration, then consider every other month.[^51] |
 
@@ -315,9 +361,11 @@ See [Conference Highlights](../../conference-highlights.html#jnj-6143-esmo-2026)
 57. [FDA approval notice: talazoparib with enzalutamide for HRR gene-mutated metastatic androgen-pathway-modulation-naive/sensitive prostate cancer, October 26, 2026.](https://www.fda.gov/drugs/resources-information-approved-drugs/fda-approves-talazoparib-enzalutamide-metastatic-androgen-pathway-modulation-naive-or-sensitive) Companion-diagnostic paragraph identifies FoundationOne CDx and FoundationOne Liquid CDx; retrieved/read 2026-10-28. The FDA authorized-device table had not yet been reconciled to the new setting in this run.
 
 58. [Garmezy et al. ESMO 2026 presenter slides: updated JNJ-6143 phase I results, NCT06800313.](https://www.jnjmedicalconnect.com/media/attestation/congresses/oncology/2026/esmo/safety-and-efficacy-of-jnj6143-a-firstinclass-oral-artargeted-regulated-ind.pdf) Primary 13-slide congress deck: pp 4–7 and 9–11; data cutoff September 21, 2026. Retrieved/read 2026-10-29. No randomized comparator, peer-reviewed full publication or fixed total treatment cap reported.
+59. [KEYTRUDA US prescribing information, DailyMed setid 9333c79b-d487-4538-a9f0-71b91a02b287](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=9333c79b-d487-4538-a9f0-71b91a02b287). §1.18 Tumor Mutational Burden-High Cancer: unresectable or metastatic TMB-H [≥13 mut/Mb] solid tumors as determined by an FDA-authorized test, progressed following prior treatment with no satisfactory alternative treatment options. Label "Revised: 10/2026"; DailyMed page "Updated October 16, 2026" when viewed. US regulatory prescribing information; §1.18 read 2026-12-14.
 
 ## Changelog
 
+- 2026-12-14: Added the treatment-algorithm figure (EP-016), restating the sequencing table, and merged the duplicate sequencing section without changing clinical text. After round-1 independent review, limited enzalutamide + radium-223 to first-line mCRPC (PEACE-3), split pembrolizumab (MSI-H/dMMR) from post-standard-option care, added the taxane-deferral qualifier and a consistent 177Lu-PSMA-617 dose cap, and reworded the Khalaf OS caveat. Corrected the pembrolizumab TMB-high threshold in Approved drugs and regimens to ≥13 mut/Mb by an FDA-authorized test, per the current KEYTRUDA label §1.18 (new source 59). Independent review pending.
 - 2026-10-29: Updated JNJ-6143 from the directly retrieved ESMO 2026 presenter deck, including the selected 50-mg RP2D, updated denominators, PSA/RECIST activity, DOR, exposure and treatment-duration limits; preserved the March abstract as a distinct earlier readout and updated paired counseling/conference provenance.
 - 2026-10-28: Added source-verified ESMO 2026 JNJ-6143 phase I readout with dose-selected denominators, treatment-duration/DOR limits and no-approval/no-SOC boundary; paired counseling and conference digest updated.
 
@@ -347,4 +395,3 @@ See [Conference Highlights](../../conference-highlights.html#jnj-6143-esmo-2026)
 - 2026-10-21: Independent journal-editor review consolidated repeated prose and paired counseling while retaining setting-specific guidance, source limits and prescribing details.
 
 - 2026-10-26: Reorganized landmark tables with explicit takeaway/interpretation columns. Existing clinical review scope and source-access limits retained.
-

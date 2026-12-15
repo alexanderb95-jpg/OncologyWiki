@@ -1,0 +1,564 @@
+[
+ {
+  "role": "disease-specialist",
+  "chapter": "gu/bladder/adjuvant-urothelial",
+  "content_hash": "d0aa2089a35bea851485d57d3121ae1e53e18656d07c72d2c1a7da8e3dc0d82d",
+  "status": "approved",
+  "scope": "Round 2 disease-specialist re-review (urothelial) after docs/gu-reviews/fixes-urothelial-r1.md. Re-read every revised algorithm block node by node against the chapter's selection, sequencing, regimen and boundary content. Checked each round-1 finding and the author's reasons. Checked the git diff against origin/main: outside the algorithm blocks, the only changes are the 'Sequencing across lines' heading, the changelog line, and, in urethra only, the TMB correction and new source 10. Checked the revised algo-src ledger stubs. Content hash recomputed with validate_reviews.content_hash; it matches algo-r2-hashes-urothelial.json. Labels re-used from the round-1 DailyMed Section 1 reads (setids in the round-1 record). For URO-SP-var-2 and URO-SP-adj-1 I read EAU 2026 MIBC full guideline section 6.5.2 (printed pp28-29) on 2026-12-14. Rest of chapter not re-reviewed.",
+  "checks": [
+   "EP-016",
+   "EP-001",
+   "EP-004",
+   "EP-005",
+   "EP-006",
+   "fidelity-to-sequencing-table",
+   "qualifiers-retained",
+   "label-status",
+   "trial-label-match",
+   "citation-support",
+   "decision-changing-omissions",
+   "moved-text-unchanged",
+   "changelog-accuracy"
+  ],
+  "preferences_revision": "2026-12-14.1",
+  "preferences_sha256": "ad427e7142994479a7b71690aeb295df1e053671c417507821075b7a1708ca63",
+  "findings": [
+   {
+    "id": "URO-SP-adj-1",
+    "severity": "major",
+    "location": "Algorithm, branch 'No perioperative ICI, high-risk disease'",
+    "issue": "Adjuvant cisplatin-based chemotherapy is missing. The chapter lists gemcitabine-cisplatin x4 as guideline-supported for high-risk postoperative UC without prior neoadjuvant platinum (Approved drugs, alternatives table, [^20][^22]). The algorithm offers only nivolumab, pembrolizumab, observation or MRD-directed atezolizumab, so a cisplatin-fit pT3-4/pN+ patient who had no neoadjuvant chemotherapy is never shown a standard option.",
+    "fix": "Under '? Choose after recovery and immune-risk review' add: '- No neoadjuvant platinum, cisplatin-eligible' -> 'Gemcitabine-cisplatin x4, guideline-supported[^20][^22]'. Restates existing chapter content; adds nothing new.",
+    "status": "resolved",
+    "round2": "Branch 'No neoadjuvant platinum, cisplatin-eligible -> Gemcitabine-cisplatin x4, guideline-supported[^20][^22]' added. [^22] is EAU 2026 MIBC; section 6.5.2 (printed pp28-29) recommends adjuvant cisplatin combination for pT3/4 and/or pN+ without NAC, read 2026-12-14."
+   },
+   {
+    "id": "URO-SP-adj-2",
+    "severity": "minor",
+    "location": "Algorithm, node 'Unselected high risk'",
+    "issue": "The CheckMate 274 risk definition (ypT2-T4a or ypN+ after neoadjuvant cisplatin; pT3-T4a or pN+ without it), stated under Clinical boundaries [^1], is not carried into the branch. 'Unselected' could be read as including pT2N0 disease without neoadjuvant chemotherapy.",
+    "fix": "Relabel as 'CheckMate 274 risk: ypT2+/ypN+ after NAC, or pT3+/pN+'.",
+    "status": "resolved",
+    "round2": "Branch now carries the CheckMate 274 risk definition."
+   },
+   {
+    "id": "URO-SP-adj-3",
+    "severity": "minor",
+    "location": "Algorithm, branch 'High-risk residual after either package'",
+    "issue": "This is drawn as a sibling of the two perioperative packages, although it is a later state within each one.",
+    "fix": "Nest it under the two package branches, or relabel it 'After either package: high-risk residual'.",
+    "status": "resolved",
+    "round2": "The residual-disease node now sits under each perioperative package."
+   },
+   {
+    "id": "URO-SP-adj-4",
+    "severity": "minor",
+    "location": "source-audit.json algo-src-1..4",
+    "issue": "Author flag (algo-src stubs): resolved as non-blocking. The stubs expose pre-existing ledger gaps for sources already cited at the approved prior hash; I checked that each stubbed source supports the node it is cited on. [^1]-[^4] are CheckMate 274, AMBASSADOR, NIAGARA and the Padcev label; all support their nodes. The same PMIDs already have full ledger entries as [^13], [^14], [^12] and [^23].",
+    "fix": "Fill location/access by reusing the existing entries: CheckMate 274 PMC full text, Methods; AMBASSADOR PMC, Methods; NIAGARA abstract, Methods; PADCEV sections 1, 2.1 and 14.",
+    "status": "resolved",
+    "round2": "algo-src-1 to 4 reuse locations from full entries for the same publications."
+   }
+  ]
+ },
+ {
+  "role": "disease-specialist",
+  "chapter": "gu/bladder/bladder-preservation",
+  "content_hash": "de5ced4aa0a5652681dc0dbb9a073d2040e335cc22552541222670fb12e3aca0",
+  "status": "approved",
+  "scope": "Round 2 disease-specialist re-review (urothelial) after docs/gu-reviews/fixes-urothelial-r1.md. Re-read every revised algorithm block node by node against the chapter's selection, sequencing, regimen and boundary content. Checked each round-1 finding and the author's reasons. Checked the git diff against origin/main: outside the algorithm blocks, the only changes are the 'Sequencing across lines' heading, the changelog line, and, in urethra only, the TMB correction and new source 10. Checked the revised algo-src ledger stubs. Content hash recomputed with validate_reviews.content_hash; it matches algo-r2-hashes-urothelial.json. Labels re-used from the round-1 DailyMed Section 1 reads (setids in the round-1 record). For URO-SP-var-2 and URO-SP-adj-1 I read EAU 2026 MIBC full guideline section 6.5.2 (printed pp28-29) on 2026-12-14. Rest of chapter not re-reviewed.",
+  "checks": [
+   "EP-016",
+   "EP-001",
+   "EP-004",
+   "EP-005",
+   "EP-006",
+   "fidelity-to-sequencing-table",
+   "qualifiers-retained",
+   "label-status",
+   "trial-label-match",
+   "citation-support",
+   "decision-changing-omissions",
+   "moved-text-unchanged",
+   "changelog-accuracy"
+  ],
+  "preferences_revision": "2026-12-14.1",
+  "preferences_sha256": "ad427e7142994479a7b71690aeb295df1e053671c417507821075b7a1708ca63",
+  "findings": [
+   {
+    "id": "URO-SP-tmt-1",
+    "severity": "major",
+    "location": "Algorithm, branch 'Yes, after multidisciplinary selection'",
+    "issue": "The TMT selection criteria that decide who is offered bladder preservation are dropped: solitary cT2-T3a, no extensive or multifocal CIS, no or unilateral hydronephrosis, good bladder function, and maximal TURBT (Clinical boundaries, [^1]). The node gives no basis for selection.",
+    "fix": "Relabel the branch 'Favorable: solitary cT2-T3a, no extensive CIS, no/unilateral hydronephrosis, good bladder function[^1]', and add '- Unfavorable or not suitable -> Radical cystectomy pathway (neoadjuvant MIBC chapter)[^1]'.",
+    "status": "resolved",
+    "round2": "Favorable selection criteria are in the branch label, from Clinical boundaries [^1], with an unfavorable -> cystectomy-discussion branch. The label exceeds 8 words; that is acceptable because every word is a selection criterion."
+   },
+   {
+    "id": "URO-SP-tmt-2",
+    "severity": "minor",
+    "location": "Algorithm, '? Radiosensitizer'",
+    "issue": "This is faithful to the chapter table. Clinically, though, fluorouracil-mitomycin (BC2001) is used whatever the cisplatin fitness, and placing it only under 'Not a cisplatin candidate' may read as cisplatin being preferred when feasible. The chapter itself notes that cisplatin fitness is not required for every TMT regimen.",
+    "fix": "Optional: add 'cisplatin fitness not required' to the fluorouracil-mitomycin node, keeping [^1][^3].",
+    "status": "resolved",
+    "round2": "Author declined; reason accepted. The node mirrors the chapter row, and the r1 fix was optional."
+   }
+  ]
+ },
+ {
+  "role": "disease-specialist",
+  "chapter": "gu/bladder/mUC",
+  "content_hash": "5f557e7bb8c8145c57a0b9e637651406559155800691b452cdcc477590504baf",
+  "status": "approved",
+  "scope": "Round 2 disease-specialist re-review (urothelial) after docs/gu-reviews/fixes-urothelial-r1.md. Re-read every revised algorithm block node by node against the chapter's selection, sequencing, regimen and boundary content. Checked each round-1 finding and the author's reasons. Checked the git diff against origin/main: outside the algorithm blocks, the only changes are the 'Sequencing across lines' heading, the changelog line, and, in urethra only, the TMB correction and new source 10. Checked the revised algo-src ledger stubs. Content hash recomputed with validate_reviews.content_hash; it matches algo-r2-hashes-urothelial.json. Labels re-used from the round-1 DailyMed Section 1 reads (setids in the round-1 record). For URO-SP-var-2 and URO-SP-adj-1 I read EAU 2026 MIBC full guideline section 6.5.2 (printed pp28-29) on 2026-12-14. Rest of chapter not re-reviewed.",
+  "checks": [
+   "EP-016",
+   "EP-001",
+   "EP-004",
+   "EP-005",
+   "EP-006",
+   "fidelity-to-sequencing-table",
+   "qualifiers-retained",
+   "label-status",
+   "trial-label-match",
+   "citation-support",
+   "decision-changing-omissions",
+   "moved-text-unchanged",
+   "changelog-accuracy"
+  ],
+  "preferences_revision": "2026-12-14.1",
+  "preferences_sha256": "ad427e7142994479a7b71690aeb295df1e053671c417507821075b7a1708ca63",
+  "findings": [
+   {
+    "id": "URO-SP-muc-1",
+    "severity": "major",
+    "location": "Algorithm, first decision '? First line, untreated la/mUC'",
+    "issue": "Platinum induction chemotherapy is missing. The avelumab node assumes prior platinum, but no node offers gemcitabine plus cisplatin or carboplatin. So a patient for whom EV+pembrolizumab is unsuitable and who is not cisplatin-eligible (or not using nivolumab+GC) has no first-line branch. The chapter supports this chain: the sequencing row 'Platinum induction without progression -> avelumab' [^3], GC [^46], and gemcitabine-carboplatin for cisplatin-unfit patients [^47][^48].",
+    "fix": "Replace the avelumab branch with: '- EV + pembrolizumab not used, platinum-eligible' -> 'Gemcitabine + cisplatin or carboplatin 4-6 cycles[^46][^47] -> No progression: avelumab maintenance until progression or toxicity {JAVELIN Bladder 100}[^3]'.",
+    "status": "resolved",
+    "round2": "Platinum induction (gemcitabine + cisplatin or carboplatin, 4-6 cycles) -> avelumab if no progression {JAVELIN Bladder 100} now replaces the stand-alone avelumab branch."
+   },
+   {
+    "id": "URO-SP-muc-2",
+    "severity": "minor",
+    "location": "Algorithm, HER2 branch",
+    "issue": "The branch label 'HER2-expressing' is broader than the indication. The node says IHC 3+ but drops 'prior systemic treatment, no satisfactory alternative', which the chapter states [^45] and ENHERTU Section 1.6 confirms (accelerated approval).",
+    "fix": "Relabel the branch 'HER2 IHC 3+, prior therapy, no satisfactory alternative'; keep 'accelerated tumor-agnostic label'.",
+    "status": "resolved",
+    "round2": "HER2 branch now reads 'IHC 3+, prior therapy, no satisfactory alternative', with the accelerated label status, matching ENHERTU Section 1.6."
+   },
+   {
+    "id": "URO-SP-muc-3",
+    "severity": "minor",
+    "location": "Algorithm, subsequent-therapy decision",
+    "issue": "Not drawn: first-line pembrolizumab monotherapy for patients ineligible for any platinum, a current KEYTRUDA indication listed in the chapter's regimen table [^41]. It is not in the sequencing table, so this is a gap note.",
+    "fix": "Optional: add '- Not eligible for any platinum, EV+P unsuitable -> Pembrolizumab up to 24 months[^41]' under first line.",
+    "status": "resolved",
+    "round2": "Platinum-ineligible pembrolizumab branch added; it matches KEYTRUDA Section 1.7 ('not eligible for any platinum-containing chemotherapy')."
+   },
+   {
+    "id": "URO-SP-muc-4",
+    "severity": "minor",
+    "location": "source-audit.json algo-src-1,2,4,5,11",
+    "issue": "Author flag (algo-src stubs): resolved as non-blocking. The stubs expose pre-existing ledger gaps for sources already cited at the approved prior hash; I checked that each stubbed source supports the node it is cited on. [^11] is a bare EAU link. On the pembrolizumab and HER2 nodes it is co-cited with full sources ([^35][^41], [^45]), so node support does not rest on it.",
+    "fix": "Fill locations: EV-302 NEJM, Results; CheckMate 901 (see [^31]); EV-301 Ann Oncol abstract; THOR NEJM abstract; EAU 2026 MIBC section 9 (see [^48] if it is the same document).",
+    "status": "open",
+    "round2": "algo-src-2 and 5 are fixed. algo-src-1, 4 and 11 carry locations I suggested in round 1, which nobody has read, and they are labelled as unread. All three are co-cited with fully ledgered sources, so this does not block."
+   }
+  ]
+ },
+ {
+  "role": "disease-specialist",
+  "chapter": "gu/bladder/neoadjuvant-mibc",
+  "content_hash": "88f37eec27b5cf3a5fb058db394260fb01dff958ecde234a209cfaa73975e1bf",
+  "status": "approved",
+  "scope": "Round 2 disease-specialist re-review (urothelial) after docs/gu-reviews/fixes-urothelial-r1.md. Re-read every revised algorithm block node by node against the chapter's selection, sequencing, regimen and boundary content. Checked each round-1 finding and the author's reasons. Checked the git diff against origin/main: outside the algorithm blocks, the only changes are the 'Sequencing across lines' heading, the changelog line, and, in urethra only, the TMB correction and new source 10. Checked the revised algo-src ledger stubs. Content hash recomputed with validate_reviews.content_hash; it matches algo-r2-hashes-urothelial.json. Labels re-used from the round-1 DailyMed Section 1 reads (setids in the round-1 record). For URO-SP-var-2 and URO-SP-adj-1 I read EAU 2026 MIBC full guideline section 6.5.2 (printed pp28-29) on 2026-12-14. Rest of chapter not re-reviewed.",
+  "checks": [
+   "EP-016",
+   "EP-001",
+   "EP-004",
+   "EP-005",
+   "EP-006",
+   "fidelity-to-sequencing-table",
+   "qualifiers-retained",
+   "label-status",
+   "trial-label-match",
+   "citation-support",
+   "decision-changing-omissions",
+   "moved-text-unchanged",
+   "changelog-accuracy"
+  ],
+  "preferences_revision": "2026-12-14.1",
+  "preferences_sha256": "ad427e7142994479a7b71690aeb295df1e053671c417507821075b7a1708ca63",
+  "findings": [
+   {
+    "id": "URO-SP-neo-1",
+    "severity": "minor",
+    "location": "Algorithm, '? Cisplatin eligibility, cystectomy planned'",
+    "issue": "Not drawn: cisplatin-based NAC alone (GC x4 or ddMVAC) for a cisplatin-fit patient who cannot receive ICI or EV. Both are in the chapter's guideline-supported regimen table [^16][^17][^18], but not in the sequencing table.",
+    "fix": "Optional: add '- Cisplatin-fit, ICI/EV contraindicated -> GC x4 or ddMVAC -> Cystectomy[^16][^17]'.",
+    "status": "resolved",
+    "round2": "Author declined; reason accepted. NAC alone is not in the sequencing table, and it is logged in currency-gaps-urothelial.md as a gap."
+   },
+   {
+    "id": "URO-SP-neo-2",
+    "severity": "minor",
+    "location": "source-audit.json algo-src-5 (NCCN)",
+    "issue": "Author flag (algo-src stubs): resolved as non-blocking. The stubs expose pre-existing ledger gaps for sources already cited at the approved prior hash; I checked that each stubbed source supports the node it is cited on. [^5] is the NCCN link, which cannot be read for AI review. On both nodes where it is cited it is co-cited with EAU [^6] or AUA [^7], so node support does not depend on it.",
+    "fix": "Record access as 'license-restricted, not read' rather than leaving location blank; do not let NCCN be a node's only citation.",
+    "status": "resolved",
+    "round2": "NCCN algo-src-5 is recorded as license-restricted, not read, and algo-src-1 to 3 reuse full entries. algo-src-6 (EAU) and 7 (AUA) still lack locations; both are co-cited, so not blocking."
+   }
+  ]
+ },
+ {
+  "role": "disease-specialist",
+  "chapter": "gu/bladder/nmibc",
+  "content_hash": "0107c150125f934e862cce3a4ef7b24e12d11bb646c001348bfc1c5cc9428808",
+  "status": "approved",
+  "scope": "Round 2 disease-specialist re-review (urothelial) after docs/gu-reviews/fixes-urothelial-r1.md. Re-read every revised algorithm block node by node against the chapter's selection, sequencing, regimen and boundary content. Checked each round-1 finding and the author's reasons. Checked the git diff against origin/main: outside the algorithm blocks, the only changes are the 'Sequencing across lines' heading, the changelog line, and, in urethra only, the TMB correction and new source 10. Checked the revised algo-src ledger stubs. Content hash recomputed with validate_reviews.content_hash; it matches algo-r2-hashes-urothelial.json. Labels re-used from the round-1 DailyMed Section 1 reads (setids in the round-1 record). For URO-SP-var-2 and URO-SP-adj-1 I read EAU 2026 MIBC full guideline section 6.5.2 (printed pp28-29) on 2026-12-14. Rest of chapter not re-reviewed.",
+  "checks": [
+   "EP-016",
+   "EP-001",
+   "EP-004",
+   "EP-005",
+   "EP-006",
+   "fidelity-to-sequencing-table",
+   "qualifiers-retained",
+   "label-status",
+   "trial-label-match",
+   "citation-support",
+   "decision-changing-omissions",
+   "moved-text-unchanged",
+   "changelog-accuracy"
+  ],
+  "preferences_revision": "2026-12-14.1",
+  "preferences_sha256": "ad427e7142994479a7b71690aeb295df1e053671c417507821075b7a1708ca63",
+  "findings": [
+   {
+    "id": "URO-SP-nmibc-1",
+    "severity": "minor",
+    "location": "Algorithm 1, durvalumab node '(on label, >=30 kg)'",
+    "issue": "'>=30 kg' is a dosing threshold (1500 mg flat dose; 20 mg/kg if under 30 kg), not an eligibility limit. As written it implies patients under 30 kg are excluded.",
+    "fix": "Drop '>=30 kg' or write '1500 mg q4wk x13'.",
+    "status": "resolved",
+    "round2": "'>=30 kg' removed; the node now gives the 1,500 mg q4wk x13 dose."
+   },
+   {
+    "id": "URO-SP-nmibc-2",
+    "severity": "minor",
+    "location": "Algorithm 2, 'Nogapendekin + BCG (on label since October 2026)'",
+    "issue": "Verified: the current ANKTIVA Section 1 (DailyMed, Oct 2026) reads 'BCG-unresponsive NMIBC' with no CIS restriction. The chapter caveat that the expansion was extrapolated from CIS-containing evidence is not carried over.",
+    "fix": "Optional: append 'extrapolated from CIS data[^7]'.",
+    "status": "resolved",
+    "round2": "'Extrapolated from CIS data' added. Matches current ANKTIVA Section 1."
+   }
+  ]
+ },
+ {
+  "role": "disease-specialist",
+  "chapter": "gu/bladder/post-ev-pembrolizumab",
+  "content_hash": "63afbe342ff9938b3e51bebbb80291480ab80f262fc7c82bc4fc49e3ed0024bd",
+  "status": "approved",
+  "scope": "Round 2 disease-specialist re-review (urothelial) after docs/gu-reviews/fixes-urothelial-r1.md. Re-read every revised algorithm block node by node against the chapter's selection, sequencing, regimen and boundary content. Checked each round-1 finding and the author's reasons. Checked the git diff against origin/main: outside the algorithm blocks, the only changes are the 'Sequencing across lines' heading, the changelog line, and, in urethra only, the TMB correction and new source 10. Checked the revised algo-src ledger stubs. Content hash recomputed with validate_reviews.content_hash; it matches algo-r2-hashes-urothelial.json. Labels re-used from the round-1 DailyMed Section 1 reads (setids in the round-1 record). For URO-SP-var-2 and URO-SP-adj-1 I read EAU 2026 MIBC full guideline section 6.5.2 (printed pp28-29) on 2026-12-14. Rest of chapter not re-reviewed.",
+  "checks": [
+   "EP-016",
+   "EP-001",
+   "EP-004",
+   "EP-005",
+   "EP-006",
+   "fidelity-to-sequencing-table",
+   "qualifiers-retained",
+   "label-status",
+   "trial-label-match",
+   "citation-support",
+   "decision-changing-omissions",
+   "moved-text-unchanged",
+   "changelog-accuracy"
+  ],
+  "preferences_revision": "2026-12-14.1",
+  "preferences_sha256": "ad427e7142994479a7b71690aeb295df1e053671c417507821075b7a1708ca63",
+  "findings": [
+   {
+    "id": "URO-SP-pev-1",
+    "severity": "minor",
+    "location": "Algorithm, node 'Reassess; avelumab maintenance unproven in this setting[^1]'",
+    "issue": "Author flag resolved. The chapter's sequencing row cites [^1][^9] for this claim, and the algorithm silently dropped [^9], the EAU UTUC chapter section 7.3.2.b.1. The point (JAVELIN Bladder 100 enrolled ICI-naive patients after first-line platinum) is clinically correct and stated in the EAU guideline, but neither EAU chapter is the primary source.",
+    "fix": "Cite [^1][^9] to match the chapter. Log a research task to add JAVELIN Bladder 100 (Powles 2020 NEJM, PMID 32945632) as the primary source in a later clinical update; do not add it in this pass.",
+    "status": "resolved",
+    "round2": "Node cites [^1][^9] as the chapter does. The task to add JAVELIN Bladder 100 (PMID 32945632) as the primary source is logged in currency-gaps."
+   },
+   {
+    "id": "URO-SP-pev-2",
+    "severity": "minor",
+    "location": "Algorithm, {Sternschuss 2026}",
+    "issue": "Author flag resolved. The label matches the Landmark evidence row, and it sits correctly on observational-only platinum nodes. Note the cohort was mostly carboplatin (34/46).",
+    "fix": "No change needed.",
+    "status": "resolved",
+    "round2": "No change was requested."
+   }
+  ]
+ },
+ {
+  "role": "disease-specialist",
+  "chapter": "gu/bladder/relapse-after-perioperative-therapy",
+  "content_hash": "7c0ab3c58121ef665151f99bcde278cb1072217fdcf0350656d3640e51e5845b",
+  "status": "approved",
+  "scope": "Round 2 disease-specialist re-review (urothelial) after docs/gu-reviews/fixes-urothelial-r1.md. Re-read every revised algorithm block node by node against the chapter's selection, sequencing, regimen and boundary content. Checked each round-1 finding and the author's reasons. Checked the git diff against origin/main: outside the algorithm blocks, the only changes are the 'Sequencing across lines' heading, the changelog line, and, in urethra only, the TMB correction and new source 10. Checked the revised algo-src ledger stubs. Content hash recomputed with validate_reviews.content_hash; it matches algo-r2-hashes-urothelial.json. Labels re-used from the round-1 DailyMed Section 1 reads (setids in the round-1 record). For URO-SP-var-2 and URO-SP-adj-1 I read EAU 2026 MIBC full guideline section 6.5.2 (printed pp28-29) on 2026-12-14. Rest of chapter not re-reviewed.",
+  "checks": [
+   "EP-016",
+   "EP-001",
+   "EP-004",
+   "EP-005",
+   "EP-006",
+   "fidelity-to-sequencing-table",
+   "qualifiers-retained",
+   "label-status",
+   "trial-label-match",
+   "citation-support",
+   "decision-changing-omissions",
+   "moved-text-unchanged",
+   "changelog-accuracy"
+  ],
+  "preferences_revision": "2026-12-14.1",
+  "preferences_sha256": "ad427e7142994479a7b71690aeb295df1e053671c417507821075b7a1708ca63",
+  "findings": [
+   {
+    "id": "URO-SP-rel-1",
+    "severity": "minor",
+    "location": "Algorithm, '? Eligible label-defined options after relapse'",
+    "issue": "The second decision is not linked to the exposure branches above it, so a reader cannot tell which exposure state leads into it.",
+    "fix": "Optional: title it 'Any branch: label-defined options when eligible'.",
+    "status": "resolved",
+    "round2": "Second decision retitled '? Any branch: label-defined options when eligible'."
+   }
+  ]
+ },
+ {
+  "role": "disease-specialist",
+  "chapter": "gu/variant-bladder/perioperative",
+  "content_hash": "e5a9c3a1a6283f9f0533e30f18da0cae93099eba5774bdc5aa1d179885264a92",
+  "status": "changes-requested",
+  "scope": "Round 2 disease-specialist re-review (urothelial) after docs/gu-reviews/fixes-urothelial-r1.md. Re-read every revised algorithm block node by node against the chapter's selection, sequencing, regimen and boundary content. Checked each round-1 finding and the author's reasons. Checked the git diff against origin/main: outside the algorithm blocks, the only changes are the 'Sequencing across lines' heading, the changelog line, and, in urethra only, the TMB correction and new source 10. Checked the revised algo-src ledger stubs. Content hash recomputed with validate_reviews.content_hash; it matches algo-r2-hashes-urothelial.json. Labels re-used from the round-1 DailyMed Section 1 reads (setids in the round-1 record). For URO-SP-var-2 and URO-SP-adj-1 I read EAU 2026 MIBC full guideline section 6.5.2 (printed pp28-29) on 2026-12-14. Rest of chapter not re-reviewed.",
+  "checks": [
+   "EP-016",
+   "EP-001",
+   "EP-004",
+   "EP-005",
+   "EP-006",
+   "fidelity-to-sequencing-table",
+   "qualifiers-retained",
+   "label-status",
+   "trial-label-match",
+   "citation-support",
+   "decision-changing-omissions",
+   "moved-text-unchanged",
+   "changelog-accuracy"
+  ],
+  "preferences_revision": "2026-12-14.1",
+  "preferences_sha256": "ad427e7142994479a7b71690aeb295df1e053671c417507821075b7a1708ca63",
+  "findings": [
+   {
+    "id": "URO-SP-var-1",
+    "severity": "major",
+    "location": "Algorithm, '? High risk after cystectomy, no neoadjuvant therapy'",
+    "issue": "Missing branch that changes who gets nivolumab: eligible residual high-risk UC after neoadjuvant cisplatin (ypT2-ypT4a or ypN+). The chapter states it explicitly in Surveillance ([^19]); it was the 2026-10-21 specialist correction, and it is in the CheckMate 274/OPDIVO population. The algorithm limits nivolumab to the no-NAC, platinum-unsuitable branch.",
+    "fix": "Retitle the decision '? High risk after cystectomy' and add '- ypT2-T4a or ypN+ after neoadjuvant cisplatin -> Adjuvant nivolumab; all-MIUC evidence {CheckMate 274}[^5][^19]'. Keep the existing no-NAC branches under '- No neoadjuvant therapy'.",
+    "status": "resolved",
+    "round2": "Decision is now '? High risk after cystectomy', with the ypT2-T4a/ypN+-after-neoadjuvant-cisplatin -> nivolumab branch {CheckMate 274}[^5][^19]. 'If predominant UC histology' added to both nivolumab nodes."
+   },
+   {
+    "id": "URO-SP-var-2",
+    "severity": "major",
+    "location": "Algorithm, 'Adjuvant cisplatin combination; conventional-UC evidence[^5][^6]'",
+    "issue": "Decision requested by the coordinator: the citation is wrong, so it is a finding to fix, not a gap. The node 'Adjuvant cisplatin combination; conventional-UC evidence[^5][^6]' rests on [^5] (CheckMate 274, an adjuvant nivolumab trial that does not test or support cisplatin chemotherapy) and [^6] (an NCCN link recorded as license-restricted, not read). No readable source supports this regimen node, which breaks EP-004 and the brief's rule that every regimen node needs a supporting citation. I raised it from minor to major because the author kept the citation. A readable supporting source is already in the chapter. Source [^14], EAU 2026 MIBC full guideline (ledger location '§6.5', the perioperative systemic therapy section), contains section 6.5.2.a/c on printed pp28-29. That section gives a strong recommendation to offer adjuvant cisplatin-based combination chemotherapy for pT3/4 and/or pN+ disease without prior neoadjuvant therapy (LE 2a). I read it on 2026-12-14 from the same PDF URL. It is relevant to this chapter: section 6.5.2.a notes that a large NCDB analysis found the OS benefit in UC histology but no benefit in patients with concomitant histological subtypes. The nivolumab nodes are correctly supported by [^5][^19].",
+    "fix": "In the algorithm, change the adjuvant-cisplatin node's citations from [^5][^6] to [^14], optionally keeping [^6]. Label the branch 'No neoadjuvant therapy, pT3/4 and/or pN+, cisplatin-eligible'. Record the location in the ledger as '§6.5.2.a/c, printed pp28-29' and re-read it before marking it verified. Make the same citation correction in the chapter's Treatment selection and Sequencing-across-lines rows, which also cite [^5][^6] for cisplatin. That is a citation-only correction; log it in the changelog. Route the EAU statement on no benefit with concomitant subtypes to research tasks as a candidate clinical addition. Do not add it in this pass.",
+    "status": "open"
+   },
+   {
+    "id": "URO-SP-var-3",
+    "severity": "minor",
+    "location": "source-audit.json algo-src-1,2,3,5,6,9",
+    "issue": "Author flag (algo-src stubs): resolved as non-blocking. The stubs expose pre-existing ledger gaps for sources already cited at the approved prior hash; I checked that each stubbed source supports the node it is cited on. algo-src-6 is NCCN.",
+    "fix": "Fill locations; record NCCN as license-restricted, not read.",
+    "status": "open",
+    "round2": "algo-src-1, 2, 3 and 5 reuse full entries, and NCCN algo-src-6 is recorded as license-restricted. algo-src-9 (EAU-ESMO consensus) still has no location. Not blocking on its own, but see URO-SP-var-2: once the ledger fix for that node lands, the adjuvant-cisplatin node has no readable source until [^14] is cited."
+   }
+  ]
+ },
+ {
+  "role": "disease-specialist",
+  "chapter": "gu/utuc/adjuvant-post-nephroureterectomy",
+  "content_hash": "d6b86e712fa582898170b372118de2cc0d740d4bb9c2019c2b59bc6fd72f0717",
+  "status": "approved",
+  "scope": "Round 2 disease-specialist re-review (urothelial) after docs/gu-reviews/fixes-urothelial-r1.md. Re-read every revised algorithm block node by node against the chapter's selection, sequencing, regimen and boundary content. Checked each round-1 finding and the author's reasons. Checked the git diff against origin/main: outside the algorithm blocks, the only changes are the 'Sequencing across lines' heading, the changelog line, and, in urethra only, the TMB correction and new source 10. Checked the revised algo-src ledger stubs. Content hash recomputed with validate_reviews.content_hash; it matches algo-r2-hashes-urothelial.json. Labels re-used from the round-1 DailyMed Section 1 reads (setids in the round-1 record). For URO-SP-var-2 and URO-SP-adj-1 I read EAU 2026 MIBC full guideline section 6.5.2 (printed pp28-29) on 2026-12-14. Rest of chapter not re-reviewed.",
+  "checks": [
+   "EP-016",
+   "EP-001",
+   "EP-004",
+   "EP-005",
+   "EP-006",
+   "fidelity-to-sequencing-table",
+   "qualifiers-retained",
+   "label-status",
+   "trial-label-match",
+   "citation-support",
+   "decision-changing-omissions",
+   "moved-text-unchanged",
+   "changelog-accuracy"
+  ],
+  "preferences_revision": "2026-12-14.1",
+  "preferences_sha256": "ad427e7142994479a7b71690aeb295df1e053671c417507821075b7a1708ca63",
+  "findings": [
+   {
+    "id": "URO-SP-utad-1",
+    "severity": "minor",
+    "location": "Algorithm, 'High risk, platinum-ineligible or declining' -> nivolumab",
+    "issue": "The node omits the 1-year maximum (EP-006; regimen table [^13]) and the CheckMate 274 risk definition. Without it, pT2N0 UTUC (eligible for POUT, not for CheckMate 274 without NAC) could be read as nivolumab-eligible.",
+    "fix": "Write 'Nivolumab up to 1 year (all-MIUC evidence; CheckMate 274 risk)'.",
+    "status": "resolved",
+    "round2": "Node now gives 'up to 1 year' and the CheckMate 274 risk, with the Opdivo label [^13] added."
+   },
+   {
+    "id": "URO-SP-utad-2",
+    "severity": "minor",
+    "location": "Gap note",
+    "issue": "Nivolumab for residual ypT2+/ypN+ after neoadjuvant cisplatin (CheckMate 274) is not addressed in this chapter's sequencing content, so it is a gap, not an algorithm finding.",
+    "fix": "Route to research tasks or the next clinical update.",
+    "status": "resolved",
+    "round2": "Gap note; logged in currency-gaps-urothelial.md."
+   },
+   {
+    "id": "URO-SP-utad-3",
+    "severity": "minor",
+    "location": "source-audit.json algo-src-1,3,4",
+    "issue": "Author flag (algo-src stubs): resolved as non-blocking. The stubs expose pre-existing ledger gaps for sources already cited at the approved prior hash; I checked that each stubbed source supports the node it is cited on. POUT primary (also [^9]), the AUA/SUO guideline and the EAU UTUC link support their nodes.",
+    "fix": "Fill locations: POUT Lancet, Methods/Procedures (as for [^9]); EAU UTUC section 7.2.",
+    "status": "open",
+    "round2": "algo-src-1 is fixed. algo-src-4 carries my unread round-1 suggestion (EAU UTUC section 7.2), labelled as such, and algo-src-3 (AUA/SUO) has no location. Both are co-cited, so not blocking."
+   }
+  ]
+ },
+ {
+  "role": "disease-specialist",
+  "chapter": "gu/utuc/localized-risk-adapted",
+  "content_hash": "f0c0090082e043207ab3c3e5ebbc8a7aa32001242290b132a7789635230d0e2a",
+  "status": "approved",
+  "scope": "Round 2 disease-specialist re-review (urothelial) after docs/gu-reviews/fixes-urothelial-r1.md. Re-read every revised algorithm block node by node against the chapter's selection, sequencing, regimen and boundary content. Checked each round-1 finding and the author's reasons. Checked the git diff against origin/main: outside the algorithm blocks, the only changes are the 'Sequencing across lines' heading, the changelog line, and, in urethra only, the TMB correction and new source 10. Checked the revised algo-src ledger stubs. Content hash recomputed with validate_reviews.content_hash; it matches algo-r2-hashes-urothelial.json. Labels re-used from the round-1 DailyMed Section 1 reads (setids in the round-1 record). For URO-SP-var-2 and URO-SP-adj-1 I read EAU 2026 MIBC full guideline section 6.5.2 (printed pp28-29) on 2026-12-14. Rest of chapter not re-reviewed.",
+  "checks": [
+   "EP-016",
+   "EP-001",
+   "EP-004",
+   "EP-005",
+   "EP-006",
+   "fidelity-to-sequencing-table",
+   "qualifiers-retained",
+   "label-status",
+   "trial-label-match",
+   "citation-support",
+   "decision-changing-omissions",
+   "moved-text-unchanged",
+   "changelog-accuracy"
+  ],
+  "preferences_revision": "2026-12-14.1",
+  "preferences_sha256": "ad427e7142994479a7b71690aeb295df1e053671c417507821075b7a1708ca63",
+  "findings": [
+   {
+    "id": "URO-SP-utloc-1",
+    "severity": "minor",
+    "location": "Algorithm, UGN-101 node",
+    "issue": "The node omits 'biopsy-proven low grade' and the optional monthly maintenance (up to 11 instillations) after CR at 3 months, which are stated in the chapter [^4][^11] (EP-006 duration).",
+    "fix": "Write 'Mitomycin gel weekly x6 -> CR at 3 months: optional monthly maintenance x<=11 {OLYMPUS}[^4][^11]'.",
+    "status": "resolved",
+    "round2": "'Biopsy-proven low-grade' and the optional monthly maintenance (up to 11 instillations) after CR at 3 months are in the node, with the JELMYTO label [^11]."
+   }
+  ]
+ },
+ {
+  "role": "disease-specialist",
+  "chapter": "gu/utuc/neoadjuvant-node-positive",
+  "content_hash": "d2fd34cf0aef66de6f17d3cdda536b2f07e6a88b4b9a7453babdee37e968fc53",
+  "status": "approved",
+  "scope": "Round 2 disease-specialist re-review (urothelial) after docs/gu-reviews/fixes-urothelial-r1.md. Re-read every revised algorithm block node by node against the chapter's selection, sequencing, regimen and boundary content. Checked each round-1 finding and the author's reasons. Checked the git diff against origin/main: outside the algorithm blocks, the only changes are the 'Sequencing across lines' heading, the changelog line, and, in urethra only, the TMB correction and new source 10. Checked the revised algo-src ledger stubs. Content hash recomputed with validate_reviews.content_hash; it matches algo-r2-hashes-urothelial.json. Labels re-used from the round-1 DailyMed Section 1 reads (setids in the round-1 record). For URO-SP-var-2 and URO-SP-adj-1 I read EAU 2026 MIBC full guideline section 6.5.2 (printed pp28-29) on 2026-12-14. Rest of chapter not re-reviewed.",
+  "checks": [
+   "EP-016",
+   "EP-001",
+   "EP-004",
+   "EP-005",
+   "EP-006",
+   "fidelity-to-sequencing-table",
+   "qualifiers-retained",
+   "label-status",
+   "trial-label-match",
+   "citation-support",
+   "decision-changing-omissions",
+   "moved-text-unchanged",
+   "changelog-accuracy"
+  ],
+  "preferences_revision": "2026-12-14.1",
+  "preferences_sha256": "ad427e7142994479a7b71690aeb295df1e053671c417507821075b7a1708ca63",
+  "findings": [
+   {
+    "id": "URO-SP-utneo-1",
+    "severity": "minor",
+    "location": "Algorithm, 'Cisplatin-fit, high-risk localized'",
+    "issue": "Trial renal thresholds that decide regimen choice are in the chapter but not in the nodes: Coleman eGFR >=55 [^11]; EA8141 CrCl >50 [^3]. The branch also omits cN0.",
+    "fix": "Add '(trial eGFR >=55)' to the GC node and '(CrCl >50)' to the aMVAC node; label the branch 'Cisplatin-fit, high-risk, cN0'.",
+    "status": "resolved",
+    "round2": "cN0 and the trial renal thresholds (eGFR >=55 [^11]; CrCl >50 [^3]) added."
+   }
+  ]
+ },
+ {
+  "role": "disease-specialist",
+  "chapter": "gu/urethra/advanced",
+  "content_hash": "265a44c37b0f8590a6c9b9349ce343a6d31e3b4dbc45963071cd6354c6664601",
+  "status": "approved",
+  "scope": "Round 2 disease-specialist re-review (urothelial) after docs/gu-reviews/fixes-urothelial-r1.md. Re-read every revised algorithm block node by node against the chapter's selection, sequencing, regimen and boundary content. Checked each round-1 finding and the author's reasons. Checked the git diff against origin/main: outside the algorithm blocks, the only changes are the 'Sequencing across lines' heading, the changelog line, and, in urethra only, the TMB correction and new source 10. Checked the revised algo-src ledger stubs. Content hash recomputed with validate_reviews.content_hash; it matches algo-r2-hashes-urothelial.json. Labels re-used from the round-1 DailyMed Section 1 reads (setids in the round-1 record). For URO-SP-var-2 and URO-SP-adj-1 I read EAU 2026 MIBC full guideline section 6.5.2 (printed pp28-29) on 2026-12-14. Rest of chapter not re-reviewed.",
+  "checks": [
+   "EP-016",
+   "EP-001",
+   "EP-004",
+   "EP-005",
+   "EP-006",
+   "fidelity-to-sequencing-table",
+   "qualifiers-retained",
+   "label-status",
+   "trial-label-match",
+   "citation-support",
+   "decision-changing-omissions",
+   "moved-text-unchanged",
+   "changelog-accuracy"
+  ],
+  "preferences_revision": "2026-12-14.1",
+  "preferences_sha256": "ad427e7142994479a7b71690aeb295df1e053671c417507821075b7a1708ca63",
+  "findings": [
+   {
+    "id": "URO-SP-ure-1",
+    "severity": "major",
+    "location": "Algorithm, 'Previously treated MSI-H/dMMR or TMB-H' -> pembrolizumab; and Commercial tests row 'MSI/dMMR or TMB testing' (line 39), which decides this node",
+    "issue": "Two problems. (1) The node drops the biomarker cut-off and the 'no satisfactory alternative treatment' requirement. (2) The chapter's cut-off is outdated. The current KEYTRUDA label (DailyMed setid 9333c79b-d487-4538-a9f0-71b91a02b287, effective 2026-10-16, Indications revised 10/2026, Sections 1.8 and 1.18) defines TMB-H as >=13 mut/Mb by an FDA-authorized test. The chapter's Commercial tests row says >=10 mut/Mb, citing [^6]. Following the chapter would select patients the label no longer covers.",
+    "fix": "Relabel the branch 'MSI-H/dMMR or TMB >=13 mut/Mb (FDA test), prior treatment, no satisfactory alternative'. Correct the Commercial tests row to >=13 mut/Mb after re-reading KEYTRUDA Section 1.18, and update the [^6] retrieval date. This is a source-verified clinical correction, so record its scope and changelog.",
+    "status": "resolved",
+    "round2": "The algorithm branch now reads 'MSI-H/dMMR or TMB >=13 mut/Mb, FDA-authorized test', with 'after prior treatment, no satisfactory alternative' in the node. The Commercial tests row is corrected from >=10 to >=13 mutations/Mb, citing new source 10. Source 10 and its ledger entry keytruda-dailymed-20261214 name setid 9333c79b-d487-4538-a9f0-71b91a02b287, Sections 1.8 and 1.18. This matches my own Section 1 read: effectiveTime 2026-10-16, Indications revised 10/2026; the DailyMed SPL list shows the 2026-11-02 publication of the same setid. The claim handbook-20261021-24 now carries the corrected text and is marked author-source-checked-review-pending. The changelog and review_scope record the correction; the remaining residuals are in URO-SP-ure-3."
+   },
+   {
+    "id": "URO-SP-ure-2",
+    "severity": "minor",
+    "location": "Algorithm, '? Metastatic relapse - Any histology'",
+    "issue": "This branch and 'Distant metastatic urothelial' above it overlap.",
+    "fix": "Optional: merge them, or label the relapse branch 'After prior multimodality therapy'.",
+    "status": "resolved",
+    "round2": "Relapse decision retitled '? Relapse after prior multimodality therapy'."
+   },
+   {
+    "id": "URO-SP-ure-3",
+    "severity": "minor",
+    "location": "source-audit.json claim handbook-20261021-24; Commercial tests row [^6][^10]",
+    "issue": "Three residuals from the TMB correction. (1) The claim lists source_ids for [^6] and [^10], but citation_numbers is still [6]. (2) [^6] is the Merck PDF read 2026-10-21, the read that produced >=10; it remains co-cited on the >=13 statement, although only [^10] is verified for the threshold. (3) The protected header 'Review scope' line does not mention the 2026-12-14 correction; that is Alex's call.",
+    "fix": "Add 10 to citation_numbers. Either cite [^10] alone for the TMB threshold or re-read [^6] and update its date. Alex to decide on the header scope line.",
+    "status": "open"
+   }
+  ]
+ }
+]

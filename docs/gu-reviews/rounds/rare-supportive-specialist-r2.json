@@ -1,0 +1,170 @@
+[
+ {
+  "role": "disease-specialist",
+  "chapter": "gu/penile/advanced",
+  "content_hash": "10cbd686850babd73f951fc7528143b69675dfdd1b4a0f9eaa47797e1135f00b",
+  "status": "approved",
+  "scope": "Round 2 re-review. Read the revised fenced algorithm in full against the chapter's sequencing/options tables and text, and checked each round-1 finding against the author's response. Diffed evidence.md against origin/main: outside the algorithm block the only changes are the section heading change and the 2026-12-14 changelog line, which now accurately says the figure was revised after round-1 review. Every [^n] in the revised block is covered by source-audit claim algo-1. The block parses with build_wiki.parse_algorithm (I ran it without writing output). I recomputed the content hash with validate_reviews.content_hash; it matches the coordinator's round-2 hash file. check_chapter_draft.py failures predate this pass. The rest of the chapter was not re-reviewed (approved at the prior hash). Re-checked the revised pembrolizumab node against KEYTRUDA DailyMed setid 9333c79b-d487-4538-a9f0-71b91a02b287 (Revised 10/2026), Sections 1.8/1.18 and Table 1 (up to 24 months); it matches. The editor's two wording additions, '(phase 2)' and 'no bleomycin (pulmonary toxicity)', match the chapter text. No new errors.",
+  "checks": [
+   "EP-016",
+   "EP-001",
+   "EP-005",
+   "EP-006",
+   "EP-007",
+   "fidelity-to-sequencing-table",
+   "qualifier-retention",
+   "label-status",
+   "trial-label-match",
+   "citation-adjacency",
+   "decision-changing-omissions",
+   "move-unchanged",
+   "changelog-truthful"
+  ],
+  "preferences_revision": "2026-12-14.1",
+  "preferences_sha256": "ad427e7142994479a7b71690aeb295df1e053671c417507821075b7a1708ca63",
+  "findings": [
+   {
+    "id": "ALG-SP-penile-1",
+    "severity": "major",
+    "location": "algorithm, pembrolizumab branch",
+    "issue": "Round-1 finding.",
+    "fix": "Resolved. The branch now reads 'MSI-H/dMMR or TMB ≥13 mut/Mb, FDA-authorized test' and the action reads 'Pembrolizumab ≤24 months if no satisfactory alternative (tissue-agnostic label)[^6][^9]'. Both match the chapter and the label. Placement under 'After platinum' keeps the progression-after-prior-treatment requirement.",
+    "status": "resolved"
+   },
+   {
+    "id": "ALG-SP-penile-2",
+    "severity": "minor",
+    "location": "algorithm, induction node",
+    "issue": "Round-1 finding.",
+    "fix": "Resolved. The node now reads 'Cisplatin/taxane induction, e.g. TIP ×4 q3–4 wk (phase 2)'.",
+    "status": "resolved"
+   },
+   {
+    "id": "ALG-SP-penile-3",
+    "severity": "minor",
+    "location": "algorithm, cN3-unfit branch",
+    "issue": "Round-1 finding.",
+    "fix": "Resolved. 'No debulking-first surgery' added, citing [^1].",
+    "status": "resolved"
+   }
+  ]
+ },
+ {
+  "role": "disease-specialist",
+  "chapter": "gu/supportive/biomarker-testing",
+  "content_hash": "7ec5ae9b250acd0cf28b205cb53153c0f51642cd660d3f4c946e818cafbf1fcf",
+  "status": "approved",
+  "scope": "Round 2 re-review. Read the revised fenced algorithm in full against the chapter's sequencing/options tables and text, and checked each round-1 finding against the author's response. Diffed evidence.md against origin/main: outside the algorithm block the only changes are the section heading change and the 2026-12-14 changelog line, which now accurately says the figure was revised after round-1 review. Every [^n] in the revised block is covered by source-audit claim algo-1. The block parses with build_wiki.parse_algorithm (I ran it without writing output). I recomputed the content hash with validate_reviews.content_hash; it matches the coordinator's round-2 hash file. check_chapter_draft.py failures predate this pass. The rest of the chapter was not re-reviewed (approved at the prior hash). The UTUC branches now match the chapter's Scope definition and Biomarkers rows (EAU [^3]). The other nodes are unchanged from round 1, where they were verified against BALVERSA DailyMed setid 2a8aa5c0-6c92-4566-8c45-e8f4d1fc20ee. No new errors.",
+  "checks": [
+   "EP-016",
+   "EP-001",
+   "EP-007",
+   "EP-009",
+   "fidelity-to-sequencing-table",
+   "qualifier-retention",
+   "label-status",
+   "citation-adjacency",
+   "decision-changing-omissions",
+   "move-unchanged",
+   "changelog-truthful"
+  ],
+  "preferences_revision": "2026-12-14.1",
+  "preferences_sha256": "ad427e7142994479a7b71690aeb295df1e053671c417507821075b7a1708ca63",
+  "findings": [
+   {
+    "id": "ALG-SP-biomarker-1",
+    "severity": "minor",
+    "location": "algorithm, UTUC",
+    "issue": "Round-1 finding.",
+    "fix": "Resolved. Now two branches: suspected Lynch goes to germline testing; with no clinical suspicion, an MMR/MSI screen (EAU weak) and a dMMR/MSI-H result go to the germline pathway.",
+    "status": "resolved"
+   }
+  ]
+ },
+ {
+  "role": "disease-specialist",
+  "chapter": "gu/supportive/bone-cardiometabolic-health",
+  "content_hash": "f49b976d5158399b9233cc390174c0fb560a9eac323c62eeb4ff18e0a2c014b4",
+  "status": "approved",
+  "scope": "Round 2 re-review. Read the revised fenced algorithm in full against the chapter's sequencing/options tables and text, and checked each round-1 finding against the author's response. Diffed evidence.md against origin/main: outside the algorithm block the only changes are the section heading change and the 2026-12-14 changelog line, which now accurately says the figure was revised after round-1 review. Every [^n] in the revised block is covered by source-audit claim algo-1. The block parses with build_wiki.parse_algorithm (I ran it without writing output). I recomputed the content hash with validate_reviews.content_hash; it matches the coordinator's round-2 hash file. check_chapter_draft.py failures predate this pass. The rest of the chapter was not re-reviewed (approved at the prior hash). Checked the revised tree against PROLIA DailyMed setid 49e5afe9-a0c7-40c4-af9f-f287a80c5c88 (Revised 6/2026): Section 1.4 nonmetastatic prostate cancer on ADT; 60 mg q6 months; calcium 1,000 mg + vitamin D ≥400 IU; boxed warning requires CKD-MBD evaluation before initiation in advanced CKD; calcium weekly for the first month then monthly; Ca/P/Mg 10–14 days post-dose if predisposed without advanced CKD; alternative antiresorptive at discontinuation. All of these now match. The author's structural changes (cardiology folded into the root line; stopping denosumab moved to a top-level line) do not change meaning. No new errors. The eGFR <30 chain is long, which is an editor matter and not decision-changing.",
+  "checks": [
+   "EP-016",
+   "EP-001",
+   "EP-006",
+   "fidelity-to-sequencing-table",
+   "qualifier-retention",
+   "label-status",
+   "trial-label-match",
+   "citation-adjacency",
+   "decision-changing-omissions",
+   "move-unchanged",
+   "changelog-truthful"
+  ],
+  "preferences_revision": "2026-12-14.1",
+  "preferences_sha256": "ad427e7142994479a7b71690aeb295df1e053671c417507821075b7a1708ca63",
+  "findings": [
+   {
+    "id": "ALG-SP-bone-1",
+    "severity": "minor",
+    "location": "algorithm, renal decision",
+    "issue": "Round-1 finding.",
+    "fix": "Resolved. '? Renal function before first dose' now comes before denosumab; CKD-MBD assessment and specialist supervision come before dosing.",
+    "status": "resolved"
+   },
+   {
+    "id": "ALG-SP-bone-2",
+    "severity": "minor",
+    "location": "algorithm, fracture-risk branch",
+    "issue": "Round-1 finding.",
+    "fix": "Resolved. 'ADT for nonmetastatic disease' and '(labeled)' added.",
+    "status": "resolved"
+   },
+   {
+    "id": "ALG-SP-bone-3",
+    "severity": "minor",
+    "location": "algorithm, renal decision",
+    "issue": "Round-1 finding.",
+    "fix": "Resolved. 'No advanced CKD' branch with the 10–14 day Ca/P/Mg check if prone to hypocalcemia; calcium and vitamin D added to the pre-dose action.",
+    "status": "resolved"
+   }
+  ]
+ },
+ {
+  "role": "disease-specialist",
+  "chapter": "gu/supportive/treatment-toxicity",
+  "content_hash": "eb56ea69a3cf244648cef75583e6bb0ff97c86c2aa5370daef54deb859d5aceb",
+  "status": "approved",
+  "scope": "Round 2 re-review. Read the revised fenced algorithm in full against the chapter's sequencing/options tables and text, and checked each round-1 finding against the author's response. Diffed evidence.md against origin/main: outside the algorithm block the only changes are the section heading change and the 2026-12-14 changelog line, which now accurately says the figure was revised after round-1 review. Every [^n] in the revised block is covered by source-audit claim algo-1. The block parses with build_wiki.parse_algorithm (I ran it without writing output). I recomputed the content hash with validate_reviews.content_hash; it matches the coordinator's round-2 hash file. check_chapter_draft.py failures predate this pass. The rest of the chapter was not re-reviewed (approved at the prior hash). Re-checked the EV skin node against PADCEV DailyMed setid b5631d3e-4604-4363-8f20-11dfc5a4a8ed (Revised 7/2026) Table 3. The erdafitinib nodes match the chapter's monitoring rows. 'Restart only per organ/agent algorithm' as a top-level line does not change meaning. No new errors. The round-1 gap notes stay open for a later clinical update and are not held against the algorithm: EV grade 2 pneumonitis and persistent grade 2 skin holds; the current Balversa CSR row (eye exam within 2 weeks, 14-day restart rule, CSR listed without a separate RPED row).",
+  "checks": [
+   "EP-016",
+   "EP-001",
+   "fidelity-to-sequencing-table",
+   "qualifier-retention",
+   "label-status",
+   "citation-adjacency",
+   "decision-changing-omissions",
+   "move-unchanged",
+   "changelog-truthful"
+  ],
+  "preferences_revision": "2026-12-14.1",
+  "preferences_sha256": "ad427e7142994479a7b71690aeb295df1e053671c417507821075b7a1708ca63",
+  "findings": [
+   {
+    "id": "ALG-SP-tox-1",
+    "severity": "minor",
+    "location": "algorithm, EV skin node",
+    "issue": "Round-1 finding.",
+    "fix": "Resolved. Now reads 'stop if confirmed SJS/TEN, grade 4 or recurrent grade 3'.",
+    "status": "resolved"
+   },
+   {
+    "id": "ALG-SP-tox-2",
+    "severity": "minor",
+    "location": "algorithm, erdafitinib branch",
+    "issue": "Round-1 finding.",
+    "fix": "Resolved. 'Phosphate days 14–21, then monthly; dose reassessment per label' added, with no invented threshold.",
+    "status": "resolved"
+   }
+  ]
+ }
+]

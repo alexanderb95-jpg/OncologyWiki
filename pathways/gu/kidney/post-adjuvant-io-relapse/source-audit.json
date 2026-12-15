@@ -2,7 +2,7 @@
   "schema_version": 1,
   "setting_id": "gu/kidney/post-adjuvant-io-relapse",
   "searched_at": "2026-10-21",
-  "review_scope": "2026-10-21 diagnostic/staging/workup, testing and practical-prescribing additions; prior audited trial readouts retained. Independent specialist/editor review pending.",
+  "review_scope": "2026-10-21 diagnostic/staging/workup, testing and practical-prescribing additions; prior audited trial readouts retained. Independent specialist/editor review pending. | 2026-12-14 algorithm pass (claude-author-gu-kidney-testis-algorithm-20261214): added the EP-016 treatment-algorithm figure at the top of Treatment selection and sequencing, restating the chapter's sequencing rows with their existing citations, and merged the duplicate Therapy sequencing section; revised after round-1 specialist and editor review; no clinical content changed; review dates unchanged; independent re-review pending.",
   "queries": [
     {
       "query": "PAPMET",
@@ -1064,6 +1064,22 @@
       "limitations": [
         "Independent review revision; source-specific access boundaries retained."
       ]
+    },
+    {
+      "id": "algo-1",
+      "file": "evidence.md",
+      "section": "Treatment selection and sequencing",
+      "text": "RCC relapse after adjuvant immunotherapy: Confirm recurrence; record histology, last dose, prior HIF-2, extent; Extent of recurrence; Completely treatable oligorecurrence; Metastasectomy or SBRT discussion after repeat staging; Systemic therapy needed; Prior adjuvant regimen and timing; After adjuvant pembrolizumab + belzutifan; Trial or unused appropriate regimen; belzutifan recycling unproven; Adjuvant pembrolizumab alone: on it or ≤6 months after; VEGFR-directed therapy, e.g. cabozantinib; Clear-cell: belzutifan + lenvatinib; adjuvant-relapse subgroup not separately proven (LITESPARK-011); >6 months after completing pembrolizumab alone; Specialist review of interval, tempo, prior toxicity; no proven rechallenge strategy; PD-1 stopped for severe immune toxicity; Multidisciplinary review before any immune rechallenge; Not supported as routine; Adding another ICI to a TKI after ICI; No PFS benefit: atezolizumab + cabozantinib; nivolumab + tivozanib (CONTACT-03; TiNivo-2)",
+      "source_ids": [
+        "local-1",
+        "local-2",
+        "local-3",
+        "local-4",
+        "local-5",
+        "local-6"
+      ],
+      "location": "Algorithm restates sequencing table rows; see cited source locations",
+      "verification": "author-source-checked-review-pending"
     }
   ],
   "readouts": [

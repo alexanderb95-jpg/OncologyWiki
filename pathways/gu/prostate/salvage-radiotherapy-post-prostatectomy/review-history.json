@@ -293,5 +293,48 @@
         "findings": []
       }
     ]
+  },
+  {
+    "author_ids": [
+      "/root/dasl_author",
+      "/root"
+    ],
+    "reviews": [
+      {
+        "role": "disease-specialist",
+        "reviewer_id": "/root/access_specialist_oct28",
+        "status": "approved",
+        "content_hash": "831349d29f561305c8901a36f2da32881d34e2e6ac1bd35dacb0fcebda5aaf95",
+        "reviewed_at": "2026-10-28T15:39:52.903223+00:00",
+        "preferences_revision": "2026-10-27.2",
+        "preferences_sha256": "bf6b06fe4f00cfc502135a6266062a4b23cdf0f2229506beb9c3231a85125970",
+        "scope": "2026-10-28 DASL-HiCaP UroToday access-provenance correction only. Independently compared final files with synchronized Site version 21 source and read changed access records plus DASL-HiCaP clinical context and paired counseling. Successful Chrome retrieval is the coordinator’s documented observation, not a claim of independent browser retrieval by this reviewer. No new clinical claims were introduced. Unchanged clinical claims retain prior reviews and are not recertified.",
+        "checks": [
+          "EP-004 and EP-014. Original ESMO LBA4 remains primary verification source. UroToday remains secondary coverage with access method and date distinguished from earlier automated HTTP 403 failures.",
+          "Verified exact diff contains only source-access label/provenance changes on this surface. Clinical outcomes, treatment duration, comparators, conference maturity and salvage-specific uncertainty remain unchanged.",
+          "EP-005 and EP-009. No exploratory UroToday outcome was substituted for primary MFS and no new prescribing indication inferred.",
+          "EP-010. Independent reviewer is not an author. Approval is limited to provenance correction and current hash, relying on preserved prior clinical reviews for unchanged content."
+        ],
+        "findings": []
+      },
+      {
+        "role": "journal-editor",
+        "reviewer_id": "/root/access_editor_oct28",
+        "status": "approved",
+        "content_hash": "831349d29f561305c8901a36f2da32881d34e2e6ac1bd35dacb0fcebda5aaf95",
+        "reviewed_at": "2026-10-28T15:40:19.841559+00:00",
+        "scope": "2026-10-28 UroToday DASL-HiCaP source-access provenance correction only. Read final access wording, relevant DASL-HiCaP newsletter/chapter/paired-counseling context and exact diff against synchronized published source. Successful Chrome retrieval is the coordinator's documented observation, not an independent article retrieval by this editor. Unchanged clinical claims and prior clinical review dates are not recertified.",
+        "checks": [
+          "EP-001 and EP-002. Concise access label with no unnecessary emphasis or clinical filler.",
+          "EP-004 and EP-014. Access date, browser method and secondary coverage status are distinct from the primary ESMO abstract and historical automated HTTP 403 failures.",
+          "EP-005, EP-006 and EP-009. Exact comparison to published source confirms clinical outcomes, named comparators, duration, interpretation, limitations and paired counseling remain unchanged.",
+          "EP-010. Actual independent editorial execution read the changed content and computed final hash. No independent primary-source clinical re-review is claimed.",
+          "Clinical evidence.md and dotphrase.md bytes and clinical review dates unchanged in both affected chapters. Conference item clinical fields and citation targets unchanged."
+        ],
+        "findings": [],
+        "preferences_revision": "2026-10-27.2",
+        "preferences_sha256": "bf6b06fe4f00cfc502135a6266062a4b23cdf0f2229506beb9c3231a85125970"
+      }
+    ]
   }
 ]

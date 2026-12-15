@@ -1,58 +1,183 @@
 {
-  "reviews": [
+ "author_ids": [
+  "/root",
+  "/root/duration_author_oct26",
+  "/root/mcrpc_author_oct26",
+  "/root/pet_author_oct26",
+  "/root/takeaways_nonprostate",
+  "/root/urothelial_author",
+  "abbc1488a6affef2a",
+  "a5c722c05e62815e7",
+  "a7180b7187f65de7d",
+  "claude-coordinator-gu-algo-20261214"
+ ],
+ "reviews": [
+  {
+   "role": "disease-specialist",
+   "reviewer_id": "a2907f4bf490ebd41",
+   "status": "approved",
+   "content_hash": "0d64ec2ac9c5f5f71f20b9ba55d767136c06a09c914aeb7ab651496da35e4410",
+   "reviewed_at": "2026-12-14T18:50:14-05:00",
+   "reviewed_at_basis": "modification time of docs/gu-reviews/rounds/urothelial-specialist-r3.json",
+   "rounds": [
+    "docs/gu-reviews/rounds/urothelial-specialist-r1.json",
+    "docs/gu-reviews/rounds/urothelial-specialist-r2.json",
+    "docs/gu-reviews/rounds/urothelial-specialist-r3.json"
+   ],
+   "scope": "Round 3 final confirmation (urothelial disease specialist). Recomputed content hash with validate_reviews.content_hash; it matches algo-r3-hashes.json. Read the 'Round 2' section of fixes-urothelial-r1.md. Verified the variant [^14] citation and pages against the EAU 2026 MIBC PDF (pdftotext, page footers), read 2026-12-14. Verified the urethra [^10] citation and its ledger claim. Checked the coordinator's rewritten header 'Review scope:' line against git diff origin/main. Round-2 statuses carried forward unchanged except where noted. Rest of chapter not re-reviewed.",
+   "checks": [
+    "EP-016",
+    "EP-001",
+    "EP-004",
+    "EP-005",
+    "EP-006",
+    "fidelity-to-sequencing-table",
+    "qualifiers-retained",
+    "label-status",
+    "trial-label-match",
+    "citation-support",
+    "decision-changing-omissions",
+    "moved-text-unchanged",
+    "changelog-accuracy"
+   ],
+   "preferences_revision": "2026-12-14.1",
+   "preferences_sha256": "ad427e7142994479a7b71690aeb295df1e053671c417507821075b7a1708ca63",
+   "findings": [
     {
-      "role": "disease-specialist",
-      "reviewer_id": "/root/takeaway_specialist",
-      "status": "approved",
-      "content_hash": "59a82d49f2dbf60e033cda00ff19c0dc910d45af216872f428b61d7d3e3899a1",
-      "reviewed_at": "2026-10-26T15:15:52.967861+00:00",
-      "preferences_revision": "2026-10-26.3",
-      "preferences_sha256": "a19bf8d926bb6f141246c312095afce5af48350d4053b54e5f5005fcddb214e9",
-      "scope": "Scoped landmark takeaway reorganization. Independently compared new summaries with baseline numerical rows, treatment selection and prescribing passages and source-audit mappings. No new source retrieval or blanket legacy claim recertification. NCCN bibliography completeness remains outside this approval.",
-      "checks": [
-        "EP-001, EP-004, EP-005, EP-006, EP-009, EP-012, EP-013 applied within scope",
-        "Summaries preserve comparator, population, endpoint, uncertainty, approved-versus-trial boundaries",
-        "Existing numerical outcomes, duration, DOR and paired counseling retained",
-        "Re-read final editorial refinements and audited provenance; no complete NCCN audit claimed"
-      ],
-      "findings": [
-        {
-          "id": "AMBASSADOR-label-boundary",
-          "severity": "minor",
-          "status": "resolved",
-          "resolution": "Takeaway now explicitly states standalone adjuvant use is off-label in retrieved US label, retaining existing prescribing boundary."
-        }
-      ]
+     "id": "URO-SP-adj-1",
+     "severity": "major",
+     "location": "Algorithm, branch 'No perioperative ICI, high-risk disease'",
+     "issue": "Adjuvant cisplatin-based chemotherapy is missing. The chapter lists gemcitabine-cisplatin x4 as guideline-supported for high-risk postoperative UC without prior neoadjuvant platinum (Approved drugs, alternatives table, [^20][^22]). The algorithm offers only nivolumab, pembrolizumab, observation or MRD-directed atezolizumab, so a cisplatin-fit pT3-4/pN+ patient who had no neoadjuvant chemotherapy is never shown a standard option.",
+     "fix": "Under '? Choose after recovery and immune-risk review' add: '- No neoadjuvant platinum, cisplatin-eligible' -> 'Gemcitabine-cisplatin x4, guideline-supported[^20][^22]'. Restates existing chapter content; adds nothing new.",
+     "status": "resolved",
+     "round2": "Branch 'No neoadjuvant platinum, cisplatin-eligible -> Gemcitabine-cisplatin x4, guideline-supported[^20][^22]' added. [^22] is EAU 2026 MIBC; section 6.5.2 (printed pp28-29) recommends adjuvant cisplatin combination for pT3/4 and/or pN+ without NAC, read 2026-12-14."
     },
     {
-      "role": "journal-editor",
-      "reviewer_id": "/root/takeaway_editor",
-      "status": "approved",
-      "content_hash": "59a82d49f2dbf60e033cda00ff19c0dc910d45af216872f428b61d7d3e3899a1",
-      "reviewed_at": "2026-10-26T15:15:38.659884+00:00",
-      "scope": "Scoped editorial review of landmark/key evidence table headings and cited takeaway reorganization against /tmp/handbook-takeaway-baseline. Checked current table text, retained outcome/duration/comparator cells, paired phrase preservation and presentation provenance mappings where added. Does not recertify legacy claims or NCCN bibliography completeness.",
-      "checks": [
-        "EP-001 concise specialist utility",
-        "EP-002 restrained emphasis",
-        "EP-004 source-adjacent citation preservation",
-        "EP-005 comparator and applicability limits retained",
-        "EP-006 planned duration and DOR unchanged",
-        "EP-009 interpretation does not imply equivalence or causality",
-        "EP-012 explicit takeaway/interpretation table content",
-        "EP-013 no claim of completed NCCN audit",
-        "Inspected changed row structure and interpretation in context; no new malformed landmark row found"
-      ],
-      "findings": [],
-      "preferences_revision": "2026-10-26.3",
-      "preferences_sha256": "a19bf8d926bb6f141246c312095afce5af48350d4053b54e5f5005fcddb214e9"
+     "id": "URO-SP-adj-2",
+     "severity": "minor",
+     "location": "Algorithm, node 'Unselected high risk'",
+     "issue": "The CheckMate 274 risk definition (ypT2-T4a or ypN+ after neoadjuvant cisplatin; pT3-T4a or pN+ without it), stated under Clinical boundaries [^1], is not carried into the branch. 'Unselected' could be read as including pT2N0 disease without neoadjuvant chemotherapy.",
+     "fix": "Relabel as 'CheckMate 274 risk: ypT2+/ypN+ after NAC, or pT3+/pN+'.",
+     "status": "resolved",
+     "round2": "Branch now carries the CheckMate 274 risk definition."
+    },
+    {
+     "id": "URO-SP-adj-3",
+     "severity": "minor",
+     "location": "Algorithm, branch 'High-risk residual after either package'",
+     "issue": "This is drawn as a sibling of the two perioperative packages, although it is a later state within each one.",
+     "fix": "Nest it under the two package branches, or relabel it 'After either package: high-risk residual'.",
+     "status": "resolved",
+     "round2": "The residual-disease node now sits under each perioperative package."
+    },
+    {
+     "id": "URO-SP-adj-4",
+     "severity": "minor",
+     "location": "source-audit.json algo-src-1..4",
+     "issue": "Author flag (algo-src stubs): resolved as non-blocking. The stubs expose pre-existing ledger gaps for sources already cited at the approved prior hash; I checked that each stubbed source supports the node it is cited on. [^1]-[^4] are CheckMate 274, AMBASSADOR, NIAGARA and the Padcev label; all support their nodes. The same PMIDs already have full ledger entries as [^13], [^14], [^12] and [^23].",
+     "fix": "Fill location/access by reusing the existing entries: CheckMate 274 PMC full text, Methods; AMBASSADOR PMC, Methods; NIAGARA abstract, Methods; PADCEV sections 1, 2.1 and 14.",
+     "status": "resolved",
+     "round2": "algo-src-1 to 4 reuse locations from full entries for the same publications."
+    },
+    {
+     "id": "URO-SP-hdr-1",
+     "severity": "minor",
+     "location": "Header 'Review scope:' line",
+     "issue": "Header 'Review scope:' line checked against the diff. It is accurate in content: it names the actual 2026-12-14 scope, keeps the earlier scope after 'Earlier scope:', and drops the stale 'review pending' clause where one existed. Two cautions. (a) The phrase 'independently reviewed by a disease specialist and a journal editor' is true only once both final-hash approvals are recorded; the coordinator should not publish if the editor's round-3 approval is missing. (b) For the merged section, the review checked that the moved text is unchanged; it did not re-certify that text clinically. This is a minor wording point (URO-SP-hdr-1).",
+     "fix": "Optional: write 'merged sequencing section (text unchanged)'. Confirm the editor's final-hash approval is recorded before publication.",
+     "status": "open"
     }
-  ],
-  "author_ids": [
-    "/root",
-    "/root/duration_author_oct26",
-    "/root/mcrpc_author_oct26",
-    "/root/pet_author_oct26",
-    "/root/takeaways_nonprostate",
-    "/root/urothelial_author"
-  ]
+   ]
+  },
+  {
+   "role": "journal-editor",
+   "reviewer_id": "a6a3e105c1f5eda63",
+   "status": "approved",
+   "content_hash": "0d64ec2ac9c5f5f71f20b9ba55d767136c06a09c914aeb7ab651496da35e4410",
+   "reviewed_at": "2026-12-14T18:49:34-05:00",
+   "reviewed_at_basis": "modification time of docs/gu-reviews/rounds/uro-kidney-supportive-editor-r3.json",
+   "rounds": [
+    "docs/gu-reviews/rounds/uro-kidney-supportive-editor-r1.json",
+    "docs/gu-reviews/rounds/uro-kidney-supportive-editor-r2.json",
+    "docs/gu-reviews/rounds/uro-kidney-supportive-editor-r3.json"
+   ],
+   "scope": "Round 3 final confirmation. Diffed every file in the chapter directory against a byte copy taken at my round-2 approval. Read 'Round 2' in fixes-urothelial-r1.md. Rebuilt in a scratch copy: build_wiki.py passed; check_chapter_draft.py shows only pre-existing messages. Content hash recomputed; matches algo-r3-hashes.json. Header 'Review scope:' line read: begins with the 2026-12-14 independent-review statement, keeps the old scope after 'Earlier scope:', and no longer says review is pending. Only change since round 2 is the header line; nothing else in the chapter directory changed.",
+   "checks": [
+    "EP-016",
+    "EP-001",
+    "EP-002",
+    "EP-005",
+    "EP-006",
+    "concision (labels about 8 words)",
+    "terminology consistency with chapter",
+    "trial-label and citation adjacency",
+    "merged Sequencing across lines coherence",
+    "changelog accuracy",
+    "rendered HTML figure (scratch build)",
+    "header review-scope line accuracy",
+    "no other changes since round 2",
+    "content hash matched coordinator"
+   ],
+   "preferences_revision": "2026-12-14.1",
+   "preferences_sha256": "ad427e7142994479a7b71690aeb295df1e053671c417507821075b7a1708ca63",
+   "findings": [
+    {
+     "id": "ALG-ED-bladder-adjuvant-urothelial-1",
+     "severity": "minor",
+     "location": "Algorithm, first decision 'Perioperative systemic therapy before surgery'",
+     "issue": "The branch 'High-risk residual after either package' is a postoperative finding, not an answer to a question about pre-surgical therapy, so the decision mixes two axes.",
+     "fix": "Retitle the decision 'Perioperative therapy received' or nest the residual-disease branch under the EV + pembrolizumab and durvalumab + GC branches as '- High-risk residual at surgery'.",
+     "status": "open"
+    }
+   ]
+  }
+ ],
+ "prior_reviews": [
+  {
+   "role": "disease-specialist",
+   "reviewer_id": "/root/takeaway_specialist",
+   "status": "approved",
+   "content_hash": "59a82d49f2dbf60e033cda00ff19c0dc910d45af216872f428b61d7d3e3899a1",
+   "reviewed_at": "2026-10-26T15:15:52.967861+00:00",
+   "preferences_revision": "2026-10-26.3",
+   "preferences_sha256": "a19bf8d926bb6f141246c312095afce5af48350d4053b54e5f5005fcddb214e9",
+   "scope": "Scoped landmark takeaway reorganization. Independently compared new summaries with baseline numerical rows, treatment selection and prescribing passages and source-audit mappings. No new source retrieval or blanket legacy claim recertification. NCCN bibliography completeness remains outside this approval.",
+   "checks": [
+    "EP-001, EP-004, EP-005, EP-006, EP-009, EP-012, EP-013 applied within scope",
+    "Summaries preserve comparator, population, endpoint, uncertainty, approved-versus-trial boundaries",
+    "Existing numerical outcomes, duration, DOR and paired counseling retained",
+    "Re-read final editorial refinements and audited provenance; no complete NCCN audit claimed"
+   ],
+   "findings": [
+    {
+     "id": "AMBASSADOR-label-boundary",
+     "severity": "minor",
+     "status": "resolved",
+     "resolution": "Takeaway now explicitly states standalone adjuvant use is off-label in retrieved US label, retaining existing prescribing boundary."
+    }
+   ]
+  },
+  {
+   "role": "journal-editor",
+   "reviewer_id": "/root/takeaway_editor",
+   "status": "approved",
+   "content_hash": "59a82d49f2dbf60e033cda00ff19c0dc910d45af216872f428b61d7d3e3899a1",
+   "reviewed_at": "2026-10-26T15:15:38.659884+00:00",
+   "scope": "Scoped editorial review of landmark/key evidence table headings and cited takeaway reorganization against /tmp/handbook-takeaway-baseline. Checked current table text, retained outcome/duration/comparator cells, paired phrase preservation and presentation provenance mappings where added. Does not recertify legacy claims or NCCN bibliography completeness.",
+   "checks": [
+    "EP-001 concise specialist utility",
+    "EP-002 restrained emphasis",
+    "EP-004 source-adjacent citation preservation",
+    "EP-005 comparator and applicability limits retained",
+    "EP-006 planned duration and DOR unchanged",
+    "EP-009 interpretation does not imply equivalence or causality",
+    "EP-012 explicit takeaway/interpretation table content",
+    "EP-013 no claim of completed NCCN audit",
+    "Inspected changed row structure and interpretation in context; no new malformed landmark row found"
+   ],
+   "findings": [],
+   "preferences_revision": "2026-10-26.3",
+   "preferences_sha256": "a19bf8d926bb6f141246c312095afce5af48350d4053b54e5f5005fcddb214e9"
+  }
+ ]
 }

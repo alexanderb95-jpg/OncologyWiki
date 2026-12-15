@@ -1,1 +1,185 @@
-{"author_ids":["/root","/root/run2355_bcr_ledger_author","/root/prostate_author","/root/duration_author_oct26","/root/pet_author_oct26","/root/takeaways_nonprostate"],"reviews":[{"role":"disease-specialist","reviewer_id":"/root/run2355_final_specialist","status":"approved","content_hash":"32de4d54e76901c879e876576d5d61ae0624fa4705ff814fbf4c5bbbd1211421","reviewed_at":"2026-10-29T04:11:22Z","scope":"Final BCR evidence, paired counseling, exact claim ledger, disease definitions, EMBARK eligibility/outcomes/duration, salvage boundary, and acknowledged guideline-access limits; primary EMBARK protocol and outcome reports independently checked.","checks":["EP-001 through EP-014 applied","87/87 active claim-ledger entries resolve exactly; nine prior entries retained as superseded history","Numbered citations and source IDs resolve","EMBARK population, comparator, dose, one suspension, restart thresholds, MFS/OS and DOR-inapplicability checked against primary text","EAU definitions and risk groups kept distinct from EMBARK eligibility","NCCN access limitation remains explicit without completeness or category inference"],"findings":[],"preferences_revision":"2026-10-27.2","preferences_sha256":"bf6b06fe4f00cfc502135a6266062a4b23cdf0f2229506beb9c3231a85125970"},{"role":"journal-editor","reviewer_id":"/root/run2355_final_editor","status":"approved","content_hash":"32de4d54e76901c879e876576d5d61ae0624fa4705ff814fbf4c5bbbd1211421","reviewed_at":"2026-10-29T04:11:50Z","scope":"Full final BCR evidence, paired phrase and source audit, including EMBARK primary-design boundaries, exact ledger pointers, duration/DOR distinctions and restrained specialist presentation.","checks":["EP-001 through EP-014 applied","87/87 active claim-ledger entries resolve exactly with no missing source IDs","Numbered source-adjacent citations and paired counseling checked","Definitions, named comparator, planned duration, suspension/restart and DOR boundaries retained","Restrained emphasis and concise specialist style","NCCN access limitation remains honest and does not imply guideline completeness"],"findings":[{"id":"LEDGER-LOCATION-INTEGRITY","severity":"major","status":"resolved","resolution":"All active BCR ledger claims now point exactly to current chapter or paired-phrase text."}],"preferences_revision":"2026-10-27.2","preferences_sha256":"bf6b06fe4f00cfc502135a6266062a4b23cdf0f2229506beb9c3231a85125970"}]}
+{
+ "author_ids": [
+  "/root",
+  "/root/run2355_bcr_ledger_author",
+  "/root/prostate_author",
+  "/root/duration_author_oct26",
+  "/root/pet_author_oct26",
+  "/root/takeaways_nonprostate",
+  "abbc1488a6affef2a",
+  "a5c722c05e62815e7",
+  "a7180b7187f65de7d",
+  "claude-coordinator-gu-algo-20261214"
+ ],
+ "reviews": [
+  {
+   "role": "disease-specialist",
+   "reviewer_id": "a41bfc2550b3c4348",
+   "status": "approved",
+   "content_hash": "8382905c41d22084d4712aad261b0dc6a5c5c5a8eec92fa8162799d599e84246",
+   "reviewed_at": "2026-12-14T18:49:30-05:00",
+   "reviewed_at_basis": "modification time of docs/gu-reviews/rounds/prostate-specialist-r3.json",
+   "rounds": [
+    "docs/gu-reviews/rounds/prostate-specialist-r1.json",
+    "docs/gu-reviews/rounds/prostate-specialist-r2.json",
+    "docs/gu-reviews/rounds/prostate-specialist-r3.json"
+   ],
+   "scope": "Round 3 final confirmation (prostate disease specialist). Recomputed the content hash with validate_reviews.content_hash; it matches algo-r3-hashes.json. To verify that nothing else changed since round 2, I copied the chapter to the scratchpad, replaced only the header 'Review scope:' line with its origin/main text and recomputed the hash. It reproduced the round-2 approved hash exactly, so the coordinator's Review scope rewrite is the only change. The new line is accurate: it starts with the 2026-12-14 algorithm and merged-sequencing review, says that review was independent by a disease specialist and a journal editor (specialist round 2 approved; prostate-editor-r2.json shows all prostate chapters approved), and keeps the prior scope verbatim after 'Earlier scope:'. No stale 'review pending' wording remains in the line. Algorithm content and all round-1 findings unchanged from the round-2 approval (all resolved).",
+   "checks": [
+    "EP-016",
+    "EP-001",
+    "EP-005",
+    "EP-006",
+    "EP-009",
+    "fidelity-to-sequencing-table",
+    "qualifiers-kept",
+    "label-status",
+    "trial-label-match",
+    "citation-adjacency",
+    "decision-changing-omissions",
+    "moved-text-unchanged",
+    "changelog-truthful",
+    "review-scope-line-accuracy",
+    "unchanged-since-prior-approval"
+   ],
+   "preferences_revision": "2026-12-14.1",
+   "preferences_sha256": "ad427e7142994479a7b71690aeb295df1e053671c417507821075b7a1708ca63",
+   "findings": [
+    {
+     "id": "PR-SP-bcr-1",
+     "severity": "minor",
+     "location": "Algorithm, EMBARK node 'Enzalutamide + ADT; suspend if week-36 PSA <0.2'",
+     "issue": "The suspension rule is kept but the restart thresholds (PSA >=2 after RP, >=5 after primary RT), stated in the chapter's prescribing and landmark text, are dropped (EP-006 stopping/restart rules).",
+     "fix": "Append 'restart PSA >=2 post-RP / >=5 post-RT' to the node, citing [^4] as the chapter does.",
+     "status": "resolved",
+     "resolution": "Resolved: EMBARK action now adds 'restart >=2 post-RP / >=5 post-RT', with [^4] among its citations, matching the chapter's prescribing and landmark rows."
+    }
+   ]
+  },
+  {
+   "role": "journal-editor",
+   "reviewer_id": "acb8ec5115d097249",
+   "status": "approved",
+   "content_hash": "8382905c41d22084d4712aad261b0dc6a5c5c5a8eec92fa8162799d599e84246",
+   "reviewed_at": "2026-12-14T18:49:44-05:00",
+   "reviewed_at_basis": "modification time of docs/gu-reviews/rounds/prostate-testis-editor-r3.json",
+   "rounds": [
+    "docs/gu-reviews/rounds/prostate-testis-editor-r1.json",
+    "docs/gu-reviews/rounds/prostate-editor-r2.json",
+    "docs/gu-reviews/rounds/prostate-testis-editor-r3.json"
+   ],
+   "scope": "Journal-editor final confirmation, round 3. The only change since round 2 is the header \"Review scope:\" line. Verified: (1) the current content_hash matches algo-r3-hashes.json. (2) Putting the origin/main Review scope line back into the current evidence.md reproduces the round-2 content hash exactly, so the header line is the only byte change since round-2 approval. (3) The text after \"Earlier scope:\" is the original scope text, unchanged, except that the stale sentence \"Independent specialist/editor review pending.\" was dropped where it existed. (4) The new opening sentence matches what was reviewed (mCRPC also correctly records the pembrolizumab TMB-high ≥13 mut/Mb correction). Open minor findings from round 2 are carried forward unchanged. None blocks approval.",
+   "checks": [
+    "EP-016",
+    "EP-001",
+    "EP-002",
+    "EP-005",
+    "EP-006",
+    "concision",
+    "fellow-readability",
+    "terminology-consistency",
+    "citation-adjacency",
+    "merged-section-coherence",
+    "changelog-accuracy",
+    "header-review-scope-accuracy",
+    "no-other-change-since-r2"
+   ],
+   "preferences_revision": "2026-12-14.1",
+   "preferences_sha256": "ad427e7142994479a7b71690aeb295df1e053671c417507821075b7a1708ca63",
+   "findings": [
+    {
+     "id": "ED-bcr-1",
+     "severity": "minor",
+     "location": "Algorithm, node \"Early prostate-bed salvage RT; ADT and pelvic fields by adverse features; no arbitrary PSA wait\"",
+     "issue": "At 14 words this exceeds the about-8-word label target.",
+     "fix": "\"Early salvage RT; ADT/pelvic RT by risk; no PSA wait[^1][^4]\" (keeps all three qualifiers).",
+     "status": "resolved",
+     "resolution": "Resolved: label shortened with all three qualifiers kept."
+    },
+    {
+     "id": "ED-bcr-2",
+     "severity": "minor",
+     "location": "Algorithm, EMBARK branch and action",
+     "issue": "PSA thresholds have no units (\"PSA ≥1\", \"≥2 above RT nadir\", \"week-36 PSA <0.2\"). The chapter uses ng/mL.",
+     "fix": "Add ng/mL once in the branch and once in the action.",
+     "status": "resolved",
+     "resolution": "Resolved: ng/mL in branch and action."
+    },
+    {
+     "id": "ED-bcr-3",
+     "severity": "minor",
+     "location": "Algorithm, node \"HIFU or cryotherapy only in trial or prospective cohort\"",
+     "issue": "The node is a child of the salvage RP/brachytherapy/SBRT action, so it renders as a following step (\"after salvage RP, do HIFU\").",
+     "fix": "Make it a sibling branch: \"- Considering HIFU or cryotherapy\" -> \"Trial or prospective cohort only[^1]\".",
+     "status": "resolved",
+     "resolution": "Resolved: HIFU/cryotherapy is a sibling branch."
+    },
+    {
+     "id": "ED-bcr-4",
+     "severity": "minor",
+     "location": "Algorithm, \"Expert-centre\"; last decision",
+     "issue": "\"Expert-centre\" conflicts with the chapter's US spelling (\"Expert-center\"). The last branch slot holds an action (\"Restage and measure testosterone\") rather than a condition.",
+     "fix": "Use \"Expert-center\". Restructure as action \"Restage; measure testosterone\" -> \"? Testosterone\" with branches \"Noncastrate M1 -> mHSPC\" and \"Castrate -> CRPC pathway\"[^1][^7].",
+     "status": "resolved",
+     "resolution": "Resolved: Expert-center; progression split by testosterone status."
+    },
+    {
+     "id": "ED-bcr-5",
+     "severity": "minor",
+     "location": "## Changelog, 2026-12-14 line",
+     "issue": "The new entry is appended at the bottom, below older entries, while the log's top entries run newest-first; a reader scanning the top will not see it. The text itself truthfully describes the edits (algorithm added; Therapy sequencing demoted in place to ### Sequencing across lines, text unchanged).",
+     "fix": "Move the 2026-12-14 line to the top of the Changelog, as the testis chapters do.",
+     "status": "resolved",
+     "resolution": "Resolved: 2026-12-14 line is at the top of the Changelog, appears once, and truthfully describes the original pass plus every round-1 change."
+    }
+   ]
+  }
+ ],
+ "prior_reviews": [
+  {
+   "role": "disease-specialist",
+   "reviewer_id": "/root/run2355_final_specialist",
+   "status": "approved",
+   "content_hash": "32de4d54e76901c879e876576d5d61ae0624fa4705ff814fbf4c5bbbd1211421",
+   "reviewed_at": "2026-10-29T04:11:22Z",
+   "scope": "Final BCR evidence, paired counseling, exact claim ledger, disease definitions, EMBARK eligibility/outcomes/duration, salvage boundary, and acknowledged guideline-access limits; primary EMBARK protocol and outcome reports independently checked.",
+   "checks": [
+    "EP-001 through EP-014 applied",
+    "87/87 active claim-ledger entries resolve exactly; nine prior entries retained as superseded history",
+    "Numbered citations and source IDs resolve",
+    "EMBARK population, comparator, dose, one suspension, restart thresholds, MFS/OS and DOR-inapplicability checked against primary text",
+    "EAU definitions and risk groups kept distinct from EMBARK eligibility",
+    "NCCN access limitation remains explicit without completeness or category inference"
+   ],
+   "findings": [],
+   "preferences_revision": "2026-10-27.2",
+   "preferences_sha256": "bf6b06fe4f00cfc502135a6266062a4b23cdf0f2229506beb9c3231a85125970"
+  },
+  {
+   "role": "journal-editor",
+   "reviewer_id": "/root/run2355_final_editor",
+   "status": "approved",
+   "content_hash": "32de4d54e76901c879e876576d5d61ae0624fa4705ff814fbf4c5bbbd1211421",
+   "reviewed_at": "2026-10-29T04:11:50Z",
+   "scope": "Full final BCR evidence, paired phrase and source audit, including EMBARK primary-design boundaries, exact ledger pointers, duration/DOR distinctions and restrained specialist presentation.",
+   "checks": [
+    "EP-001 through EP-014 applied",
+    "87/87 active claim-ledger entries resolve exactly with no missing source IDs",
+    "Numbered source-adjacent citations and paired counseling checked",
+    "Definitions, named comparator, planned duration, suspension/restart and DOR boundaries retained",
+    "Restrained emphasis and concise specialist style",
+    "NCCN access limitation remains honest and does not imply guideline completeness"
+   ],
+   "findings": [
+    {
+     "id": "LEDGER-LOCATION-INTEGRITY",
+     "severity": "major",
+     "status": "resolved",
+     "resolution": "All active BCR ledger claims now point exactly to current chapter or paired-phrase text."
+    }
+   ],
+   "preferences_revision": "2026-10-27.2",
+   "preferences_sha256": "bf6b06fe4f00cfc502135a6266062a4b23cdf0f2229506beb9c3231a85125970"
+  }
+ ]
+}

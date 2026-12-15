@@ -2,7 +2,7 @@
   "schema_version": 1,
   "setting_id": "gu/kidney/oligometastatic-locally-advanced",
   "searched_at": "2026-10-21",
-  "review_scope": "2026-10-21 diagnostic/staging/workup, testing and practical-prescribing additions; prior audited trial readouts retained. Independent specialist/editor review pending.",
+  "review_scope": "2026-10-21 diagnostic/staging/workup, testing and practical-prescribing additions; prior audited trial readouts retained. Independent specialist/editor review pending. | 2026-12-14 algorithm pass (claude-author-gu-kidney-testis-algorithm-20261214): added the EP-016 treatment-algorithm figure at the top of Treatment selection and sequencing, restating the chapter's sequencing rows with their existing citations, and merged the duplicate Therapy sequencing section; revised after round-1 specialist and editor review; no clinical content changed; review dates unchanged; independent re-review pending.",
   "queries": [
     {
       "query": "PAPMET",
@@ -1047,6 +1047,20 @@
         "Small phase II study, short follow-up and two deaths. No established OS advantage.",
         "Abstract does not specify a common SABR fractionation course or surgery schedule. Do not infer a uniform MDT duration."
       ]
+    },
+    {
+      "id": "algo-1",
+      "file": "evidence.md",
+      "section": "Treatment selection and sequencing",
+      "text": "Locally advanced, oligometastatic and recurrent RCC: Disease state at presentation; Resectable locally advanced M0 ± venous thrombus; Multidisciplinary nephrectomy ± thrombus surgery -> Adjuvant discussion by risk and histology; Neoadjuvant systemic therapy only in a trial; Unresectable locally advanced M0; Biopsy -> Systemic therapy -> Reassess resectability after response; Synchronous metastases, primary in place, systemic therapy needed; Systemic therapy first (no routine upfront CN in poor risk) -> Deferred CN in selected responders (CARMENA); Fit, completely resectable oligometastases; Metastasectomy, SBRT or selected observation with restaging; Isolated local recurrence after nephrectomy or ablation; Complete local treatment in an experienced team; add systemic therapy if distant disease; Symptomatic unresectable primary or metastasis; Palliative RT or embolization + systemic/supportive care; After local treatment or during systemic therapy; Complete metastasectomy to M1 NED; Adjuvant eligibility: surgical M1 NED only, not SBRT NED; Oligoprogression on otherwise effective therapy; Multidisciplinary local ablation and continuation discussion",
+      "source_ids": [
+        "local-1",
+        "local-2",
+        "local-3",
+        "local-5"
+      ],
+      "location": "Algorithm restates sequencing table rows; see cited source locations",
+      "verification": "author-source-checked-review-pending"
     }
   ],
   "readouts": [

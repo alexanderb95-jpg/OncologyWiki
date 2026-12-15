@@ -572,7 +572,7 @@
   "schema_version": 1,
   "setting_id": "gu/prostate/biochemical-recurrence",
   "searched_at": "2026-10-26",
-  "review_scope": "2026-10-26 PSMA PET registration studies, low-PSA interpretation and diagnostic-label counseling. Generated figure displays removed, cited numerical outcomes retained. Unchanged legacy claims retain prior review status.",
+  "review_scope": "2026-10-26 PSMA PET registration studies, low-PSA interpretation and diagnostic-label counseling. Generated figure displays removed, cited numerical outcomes retained. Unchanged legacy claims retain prior review status. 2026-12-14 GU algorithm pass (EP-016): added the treatment-algorithm figure at the top of Treatment selection and sequencing, restating the chapter's sequencing rows with their existing citations, and merged the duplicate sequencing section; no clinical content changed; review dates unchanged; independent review pending. 2026-12-14 round-1 algorithm revision after independent specialist and editor review: added EMBARK restart thresholds and PSA units, made HIFU/cryotherapy a separate branch, split progression by testosterone status, and reworded the enzalutamide-monotherapy OS caveat.",
   "claims": [
     {
       "id": "evidence-line-11",
@@ -1923,6 +1923,24 @@
       "limitations": [
         "LIGHTHOUSE remains abstract-only when cited. Diagnostic evidence does not establish survival utility."
       ]
+    },
+    {
+      "id": "algo-1",
+      "file": "evidence.md",
+      "section": "Treatment selection and sequencing",
+      "text": "Biochemical recurrence after local therapy (M0): Prior local treatment and local-salvage option; After RP, suitable for local salvage; Early salvage RT; ADT/pelvic RT by adverse features; no PSA wait; After RT, biopsy-proven local recurrence, highly selected; Expert-center salvage RP, brachytherapy or SBRT; After RT, considering HIFU or cryotherapy; Trial or prospective cohort only; No curative local-salvage option; EAU BCR risk and EMBARK eligibility; Lower-risk M0 recurrence; PSA monitoring; no ADT if PSADT >12 months; PSADT ≤9 mo; PSA ≥1 ng/mL after RP or ≥2 above RT nadir; conventional M0; Enzalutamide + ADT; suspend if week-36 PSA <0.2 ng/mL; restart ≥2 post-RP / ≥5 post-RT (EMBARK); Enzalutamide alone (on label): MFS gain, OS advantage not shown (EMBARK); Systemic ADT chosen, PSA relapse after RT; Intermittent ADT in PR.7 population (PR.7); Progression or new metastases: restage; measure testosterone; Testosterone status; Noncastrate, metastatic; mHSPC pathway; Castrate; CRPC pathway Revised 2026-12-14 after round-1 independent review: added EMBARK restart thresholds and PSA units, made HIFU/cryotherapy a separate branch, split progression by testosterone status, and reworded the enzalutamide-monotherapy OS caveat.",
+      "source_ids": [
+        "local-1",
+        "durations-pmid-34385241",
+        "durations-eau-definitions",
+        "local-2",
+        "local-3",
+        "local-5",
+        "durations-pmid-22931259",
+        "local-7"
+      ],
+      "location": "Algorithm restates sequencing table rows; see cited source locations",
+      "verification": "author-source-checked-review-pending"
     }
   ],
   "revision_history": [

@@ -1,0 +1,29 @@
+[
+ {
+  "role": "disease-specialist",
+  "chapter": "gu/prostate/commercial-tests",
+  "content_hash": "8ec9adbab4d7c66b6aba7d812848b1ca2477b13cb6cb1590275b3d3ad4f7e165",
+  "status": "approved",
+  "scope": "Round 4 final confirmation (prostate disease specialist), commercial-tests only. Recomputed the content hash with validate_reviews.content_hash; it matches algo-r4-hashes.json. To verify that nothing else changed, I copied the chapter to the scratchpad, changed 'renamed' back to 'merged' in the header 'Review scope:' line and recomputed the hash. It reproduced the round-3 approved hash exactly, so that one word is the only change. The new wording is accurate: this chapter's '## Therapy sequencing' was renamed to '## Treatment selection and sequencing' (line 74), with no merged 'Sequencing across lines' subsection, matching its 2026-12-14 changelog line. Algorithm content and round-1/2 review outcome unchanged (approved, no findings).",
+  "checks": [
+   "EP-016",
+   "EP-001",
+   "EP-005",
+   "EP-006",
+   "EP-009",
+   "fidelity-to-sequencing-table",
+   "qualifiers-kept",
+   "label-status",
+   "trial-label-match",
+   "citation-adjacency",
+   "decision-changing-omissions",
+   "moved-text-unchanged",
+   "changelog-truthful",
+   "review-scope-line-accuracy",
+   "unchanged-since-prior-approval"
+  ],
+  "preferences_revision": "2026-12-14.1",
+  "preferences_sha256": "ad427e7142994479a7b71690aeb295df1e053671c417507821075b7a1708ca63",
+  "findings": []
+ }
+]

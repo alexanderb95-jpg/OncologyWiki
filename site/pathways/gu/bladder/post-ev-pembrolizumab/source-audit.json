@@ -2,7 +2,7 @@
   "schema_version": 1,
   "setting_id": "gu/bladder/post-ev-pembrolizumab",
   "searched_at": "2026-10-21",
-  "review_scope": "Evidence-bounded next-line treatment after first-line enfortumab vedotin plus pembrolizumab; 2026-10-21 scoped update: disease-state definition and all landmark planned treatment/response durations; other claims retain prior review scope; 2026-10-21 handbook clinical-front-matter and operational prescribing expansion; independent review pending",
+  "review_scope": "Evidence-bounded next-line treatment after first-line enfortumab vedotin plus pembrolizumab; 2026-10-21 scoped update: disease-state definition and all landmark planned treatment/response durations; other claims retain prior review scope; 2026-10-21 handbook clinical-front-matter and operational prescribing expansion; independent review pending | 2026-12-14 algorithm pass (claude-author-gu-urothelial-algorithm-20261214): added the EP-016 treatment-algorithm figure at the top of Treatment selection and sequencing, restating the chapter's sequencing rows with their existing citations and merged Therapy sequencing into it as \"Sequencing across lines\" unchanged; no clinical content changed; review dates unchanged; independent review pending. | 2026-12-14 round-1 revision (claude-author-gu-urothelial-algorithm-20261214): algorithm revised to address round-1 specialist and editor findings, restating existing chapter content; algo-src ledger stubs completed where a duplicate full entry exists.",
   "queries": [
     {
       "query": "urothelial after enfortumab pembrolizumab subsequent therapy",
@@ -1154,6 +1154,22 @@
       "limitations": [
         "Independent review revision; source-specific access boundaries retained."
       ]
+    },
+    {
+      "id": "algo-1",
+      "file": "evidence.md",
+      "section": "Treatment selection and sequencing",
+      "text": "After enfortumab vedotin + pembrolizumab: Next option after progression on EV + pembrolizumab; Platinum-naïve, cisplatin-fit; Gemcitabine–cisplatin; observational evidence only (Sternschuss 2026); Platinum-naïve, cisplatin-ineligible but platinum-fit; Gemcitabine–carboplatin; observational evidence only (Sternschuss 2026); Susceptible FGFR3 alteration, FDA companion diagnostic; Erdafitinib; not shown superior to platinum here (THOR); HER2 IHC 3+, prior therapy, no satisfactory alternative; T-DXd 5.4 mg/kg q3wk (accelerated tumor-agnostic label); No suitable targeted option, or later lines; Trial, taxane or vinflunine, or symptom-directed care; After platinum response or stability; Planned chemotherapy course completed; Reassess; avelumab maintenance unproven in this setting; No default rechallenge: EV-301, KEYNOTE-045 not rechallenge trials",
+      "source_ids": [
+        "local-1",
+        "local-2",
+        "local-3",
+        "local-4",
+        "local-6",
+        "local-9"
+      ],
+      "location": "Algorithm restates sequencing table rows; see cited source locations",
+      "verification": "author-source-checked-review-pending"
     }
   ],
   "readouts": [

@@ -1,51 +1,158 @@
 {
-  "reviews": [
+ "author_ids": [
+  "/root",
+  "/root/duration_author_oct26",
+  "/root/mcrpc_author_oct26",
+  "/root/pet_author_oct26",
+  "/root/takeaways_nonprostate",
+  "/root/urothelial_author",
+  "abbc1488a6affef2a",
+  "a5c722c05e62815e7",
+  "a7180b7187f65de7d",
+  "claude-coordinator-gu-algo-20261214"
+ ],
+ "reviews": [
+  {
+   "role": "disease-specialist",
+   "reviewer_id": "a2907f4bf490ebd41",
+   "status": "approved",
+   "content_hash": "4bbbf3267f58b9e5216c2d3314e74a23cf1fb659ddb8d84e4a844559451d266f",
+   "reviewed_at": "2026-12-14T18:50:14-05:00",
+   "reviewed_at_basis": "modification time of docs/gu-reviews/rounds/urothelial-specialist-r3.json",
+   "rounds": [
+    "docs/gu-reviews/rounds/urothelial-specialist-r1.json",
+    "docs/gu-reviews/rounds/urothelial-specialist-r2.json",
+    "docs/gu-reviews/rounds/urothelial-specialist-r3.json"
+   ],
+   "scope": "Round 3 final confirmation (urothelial disease specialist). Recomputed content hash with validate_reviews.content_hash; it matches algo-r3-hashes.json. Read the 'Round 2' section of fixes-urothelial-r1.md. Verified the variant [^14] citation and pages against the EAU 2026 MIBC PDF (pdftotext, page footers), read 2026-12-14. Verified the urethra [^10] citation and its ledger claim. Checked the coordinator's rewritten header 'Review scope:' line against git diff origin/main. Round-2 statuses carried forward unchanged except where noted. Rest of chapter not re-reviewed.",
+   "checks": [
+    "EP-016",
+    "EP-001",
+    "EP-004",
+    "EP-005",
+    "EP-006",
+    "fidelity-to-sequencing-table",
+    "qualifiers-retained",
+    "label-status",
+    "trial-label-match",
+    "citation-support",
+    "decision-changing-omissions",
+    "moved-text-unchanged",
+    "changelog-accuracy"
+   ],
+   "preferences_revision": "2026-12-14.1",
+   "preferences_sha256": "ad427e7142994479a7b71690aeb295df1e053671c417507821075b7a1708ca63",
+   "findings": [
     {
-      "role": "disease-specialist",
-      "reviewer_id": "/root/takeaway_specialist",
-      "status": "approved",
-      "content_hash": "c1aa5c3c9c34f158e5fe085d3b937c98dbb6072e145308831ef6688e8cd1ef3f",
-      "reviewed_at": "2026-10-26T15:11:59.469729+00:00",
-      "preferences_revision": "2026-10-26.3",
-      "preferences_sha256": "a19bf8d926bb6f141246c312095afce5af48350d4053b54e5f5005fcddb214e9",
-      "scope": "Presentation-only landmark evidence header relabeling and changelog. Compared final evidence, paired phrase and ledger against pre-edit baseline. Retained clinical content is not newly recertified; NCCN bibliography completeness is not certified.",
-      "checks": [
-        "EP-001, EP-004, EP-005, EP-006, EP-009, EP-012 and EP-013 read and applied within scope",
-        "No numerical outcome, comparator, duration, applicability qualification or source citation changed",
-        "Paired phrase and clinical ledger unchanged",
-        "Clinical review dates retained; source-access limits retained"
-      ],
-      "findings": []
+     "id": "URO-SP-tmt-1",
+     "severity": "major",
+     "location": "Algorithm, branch 'Yes, after multidisciplinary selection'",
+     "issue": "The TMT selection criteria that decide who is offered bladder preservation are dropped: solitary cT2-T3a, no extensive or multifocal CIS, no or unilateral hydronephrosis, good bladder function, and maximal TURBT (Clinical boundaries, [^1]). The node gives no basis for selection.",
+     "fix": "Relabel the branch 'Favorable: solitary cT2-T3a, no extensive CIS, no/unilateral hydronephrosis, good bladder function[^1]', and add '- Unfavorable or not suitable -> Radical cystectomy pathway (neoadjuvant MIBC chapter)[^1]'.",
+     "status": "resolved",
+     "round2": "Favorable selection criteria are in the branch label, from Clinical boundaries [^1], with an unfavorable -> cystectomy-discussion branch. The label exceeds 8 words; that is acceptable because every word is a selection criterion."
     },
     {
-      "role": "journal-editor",
-      "reviewer_id": "/root/takeaway_editor",
-      "status": "approved",
-      "content_hash": "c1aa5c3c9c34f158e5fe085d3b937c98dbb6072e145308831ef6688e8cd1ef3f",
-      "reviewed_at": "2026-10-26T15:15:38.658208+00:00",
-      "scope": "Scoped editorial review of landmark/key evidence table headings and cited takeaway reorganization against /tmp/handbook-takeaway-baseline. Checked current table text, retained outcome/duration/comparator cells, paired phrase preservation and presentation provenance mappings where added. Does not recertify legacy claims or NCCN bibliography completeness.",
-      "checks": [
-        "EP-001 concise specialist utility",
-        "EP-002 restrained emphasis",
-        "EP-004 source-adjacent citation preservation",
-        "EP-005 comparator and applicability limits retained",
-        "EP-006 planned duration and DOR unchanged",
-        "EP-009 interpretation does not imply equivalence or causality",
-        "EP-012 explicit takeaway/interpretation table content",
-        "EP-013 no claim of completed NCCN audit",
-        "Inspected changed row structure and interpretation in context; no new malformed landmark row found"
-      ],
-      "findings": [],
-      "preferences_revision": "2026-10-26.3",
-      "preferences_sha256": "a19bf8d926bb6f141246c312095afce5af48350d4053b54e5f5005fcddb214e9"
+     "id": "URO-SP-tmt-2",
+     "severity": "minor",
+     "location": "Algorithm, '? Radiosensitizer'",
+     "issue": "This is faithful to the chapter table. Clinically, though, fluorouracil-mitomycin (BC2001) is used whatever the cisplatin fitness, and placing it only under 'Not a cisplatin candidate' may read as cisplatin being preferred when feasible. The chapter itself notes that cisplatin fitness is not required for every TMT regimen.",
+     "fix": "Optional: add 'cisplatin fitness not required' to the fluorouracil-mitomycin node, keeping [^1][^3].",
+     "status": "resolved",
+     "round2": "Author declined; reason accepted. The node mirrors the chapter row, and the r1 fix was optional."
+    },
+    {
+     "id": "URO-SP-hdr-1",
+     "severity": "minor",
+     "location": "Header 'Review scope:' line",
+     "issue": "Header 'Review scope:' line checked against the diff. It is accurate in content: it names the actual 2026-12-14 scope, keeps the earlier scope after 'Earlier scope:', and drops the stale 'review pending' clause where one existed. Two cautions. (a) The phrase 'independently reviewed by a disease specialist and a journal editor' is true only once both final-hash approvals are recorded; the coordinator should not publish if the editor's round-3 approval is missing. (b) For the merged section, the review checked that the moved text is unchanged; it did not re-certify that text clinically. This is a minor wording point (URO-SP-hdr-1).",
+     "fix": "Optional: write 'merged sequencing section (text unchanged)'. Confirm the editor's final-hash approval is recorded before publication.",
+     "status": "open"
     }
-  ],
-  "author_ids": [
-    "/root",
-    "/root/duration_author_oct26",
-    "/root/mcrpc_author_oct26",
-    "/root/pet_author_oct26",
-    "/root/takeaways_nonprostate",
-    "/root/urothelial_author"
-  ]
+   ]
+  },
+  {
+   "role": "journal-editor",
+   "reviewer_id": "a6a3e105c1f5eda63",
+   "status": "approved",
+   "content_hash": "4bbbf3267f58b9e5216c2d3314e74a23cf1fb659ddb8d84e4a844559451d266f",
+   "reviewed_at": "2026-12-14T18:49:34-05:00",
+   "reviewed_at_basis": "modification time of docs/gu-reviews/rounds/uro-kidney-supportive-editor-r3.json",
+   "rounds": [
+    "docs/gu-reviews/rounds/uro-kidney-supportive-editor-r1.json",
+    "docs/gu-reviews/rounds/uro-kidney-supportive-editor-r2.json",
+    "docs/gu-reviews/rounds/uro-kidney-supportive-editor-r3.json"
+   ],
+   "scope": "Round 3 final confirmation. Diffed every file in the chapter directory against a byte copy taken at my round-2 approval. Read 'Round 2' in fixes-urothelial-r1.md. Rebuilt in a scratch copy: build_wiki.py passed; check_chapter_draft.py shows only pre-existing messages. Content hash recomputed; matches algo-r3-hashes.json. Header 'Review scope:' line read: begins with the 2026-12-14 independent-review statement, keeps the old scope after 'Earlier scope:', and no longer says review is pending. Only change since round 2 is the header line; nothing else in the chapter directory changed.",
+   "checks": [
+    "EP-016",
+    "EP-001",
+    "EP-002",
+    "EP-005",
+    "EP-006",
+    "concision (labels about 8 words)",
+    "terminology consistency with chapter",
+    "trial-label and citation adjacency",
+    "merged Sequencing across lines coherence",
+    "changelog accuracy",
+    "rendered HTML figure (scratch build)",
+    "header review-scope line accuracy",
+    "no other changes since round 2",
+    "content hash matched coordinator"
+   ],
+   "preferences_revision": "2026-12-14.1",
+   "preferences_sha256": "ad427e7142994479a7b71690aeb295df1e053671c417507821075b7a1708ca63",
+   "findings": [
+    {
+     "id": "ALG-ED-bladder-bladder-preservation-1",
+     "severity": "minor",
+     "location": "Algorithm, decision 'Suitable for bladder preservation'",
+     "issue": "Single 'Yes' branch; a fellow is left without a pointer for patients who are not candidates.",
+     "fix": "Optional: add '- No' -> 'Cystectomy pathway (neoadjuvant MIBC chapter)' using the chapter's existing cross-reference and citation, or convert the decision into a plain entry action.",
+     "status": "open"
+    }
+   ]
+  }
+ ],
+ "prior_reviews": [
+  {
+   "role": "disease-specialist",
+   "reviewer_id": "/root/takeaway_specialist",
+   "status": "approved",
+   "content_hash": "c1aa5c3c9c34f158e5fe085d3b937c98dbb6072e145308831ef6688e8cd1ef3f",
+   "reviewed_at": "2026-10-26T15:11:59.469729+00:00",
+   "preferences_revision": "2026-10-26.3",
+   "preferences_sha256": "a19bf8d926bb6f141246c312095afce5af48350d4053b54e5f5005fcddb214e9",
+   "scope": "Presentation-only landmark evidence header relabeling and changelog. Compared final evidence, paired phrase and ledger against pre-edit baseline. Retained clinical content is not newly recertified; NCCN bibliography completeness is not certified.",
+   "checks": [
+    "EP-001, EP-004, EP-005, EP-006, EP-009, EP-012 and EP-013 read and applied within scope",
+    "No numerical outcome, comparator, duration, applicability qualification or source citation changed",
+    "Paired phrase and clinical ledger unchanged",
+    "Clinical review dates retained; source-access limits retained"
+   ],
+   "findings": []
+  },
+  {
+   "role": "journal-editor",
+   "reviewer_id": "/root/takeaway_editor",
+   "status": "approved",
+   "content_hash": "c1aa5c3c9c34f158e5fe085d3b937c98dbb6072e145308831ef6688e8cd1ef3f",
+   "reviewed_at": "2026-10-26T15:15:38.658208+00:00",
+   "scope": "Scoped editorial review of landmark/key evidence table headings and cited takeaway reorganization against /tmp/handbook-takeaway-baseline. Checked current table text, retained outcome/duration/comparator cells, paired phrase preservation and presentation provenance mappings where added. Does not recertify legacy claims or NCCN bibliography completeness.",
+   "checks": [
+    "EP-001 concise specialist utility",
+    "EP-002 restrained emphasis",
+    "EP-004 source-adjacent citation preservation",
+    "EP-005 comparator and applicability limits retained",
+    "EP-006 planned duration and DOR unchanged",
+    "EP-009 interpretation does not imply equivalence or causality",
+    "EP-012 explicit takeaway/interpretation table content",
+    "EP-013 no claim of completed NCCN audit",
+    "Inspected changed row structure and interpretation in context; no new malformed landmark row found"
+   ],
+   "findings": [],
+   "preferences_revision": "2026-10-26.3",
+   "preferences_sha256": "a19bf8d926bb6f141246c312095afce5af48350d4053b54e5f5005fcddb214e9"
+  }
+ ]
 }

@@ -6,7 +6,7 @@ Owner: GU clinic
 Purpose: Shared decision support for localized high-risk or locally advanced prostate cancer
 Status: current — local therapy is the foundation; systemic intensification evidence applies to a defined very-high-risk/cN1 population
 
-Review scope: 2026-10-27 DASL-HiCaP conference-abstract addition only. 2026-10-26 definitive-RT ADT-duration evidence and Roy strategy comparison added with source-specific access limits.  2026-10-21 new diagnosis/staging/workup organization, commercial-test decision context, prescribing and monitoring additions; prior clinical text retained with its existing source-specific limitations. Independent review status is recorded separately; no blanket recertification of legacy outcomes.
+Review scope: 2026-12-14: treatment-selection algorithm and merged sequencing section independently reviewed by a disease specialist and a journal editor. Earlier scope: 2026-10-27 DASL-HiCaP conference-abstract addition only. 2026-10-26 definitive-RT ADT-duration evidence and Roy strategy comparison added with source-specific access limits.  2026-10-21 new diagnosis/staging/workup organization, commercial-test decision context, prescribing and monitoring additions; prior clinical text retained with its existing source-specific limitations. Independent review status is recorded separately; no blanket recertification of legacy outcomes.
 
 Scoped evidence update: 2026-10-27 PROTEUS answers the surgery-alone question only. Independent review recorded separately.
 
@@ -59,6 +59,29 @@ See [Commercial tests — assay comparison and primary studies](../commercial-te
 
 ## Treatment selection and sequencing
 
+```algorithm
+title: Localized high-risk prostate cancer
+? Local strategy: discuss both multimodality pathways
+  - Surgery selected, surgically fit
+    Radical prostatectomy -> Pathology- and PSA-directed follow-up[^3][^4]
+      ? After surgery
+        - Biochemical persistence or recurrence
+          Early-salvage RT pathway[^4][^6]
+  - Radiation selected, high-risk or locally advanced
+    ? STAMPEDE eligibility and ADT course with RT
+      - STAMPEDE-eligible M0: cN1, or ≥2 of cT3–4, Gleason 8–10, PSA ≥40
+        ADT 3 years + abiraterone/prednisolone 2 years + RT (off label) {STAMPEDE}[^2][^14]
+      - Not STAMPEDE-eligible
+        RT + long-course ADT, at least 2 years (EAU) {EORTC 22961}[^1][^12]
+      - Not STAMPEDE-eligible, treatment burden matters
+        RT + 18 months ADT discussable; not proven equivalent to 36 {PCS IV}{RADAR}[^18][^19]
+? Not supported in high-risk disease
+  - Shortening ADT with RT
+    Do not shorten ADT to 6 months {EORTC 22961}[^1][^18]
+  - Fit, asymptomatic, local-treatment candidate
+    Not recommended: ADT monotherapy instead of local treatment[^12]
+```
+
 | Clinical context | Option | Key inclusion | Typical duration |
 |---|---|---|---|
 | Localized high-risk disease | Radical prostatectomy within planned multimodality care[^3][^4] | Surgical fitness and a plan for pathology-directed postoperative management[^3][^4]. | Procedure plus risk-adapted follow-up[^3]. |
@@ -75,7 +98,7 @@ PCS IV supports discussing 18 months in selected high-risk men, especially when 
 
 Roy's comparison used patients from two randomized trials, but allocation between surgery and RT was not randomized. It compares complete treatment strategies with different systemic exposure and postoperative management. The lower distant-metastasis incidence associated with RT-based care does not establish causal superiority of RT or an overall-survival advantage. Discuss both multimodality pathways and their functional tradeoffs.[^22]
 
-## Therapy sequencing
+### Sequencing across lines
 
 | Starting point | Treatment order | Evidence boundary |
 |---|---|---|
@@ -241,6 +264,7 @@ Field direction: genomic risk–adapted ADT duration and ARPI intensification wi
 
 ## Changelog
 
+- 2026-12-14: Added the treatment-algorithm figure (EP-016), restating the sequencing table, and merged the duplicate sequencing section without changing clinical text. After round-1 independent review, rewrote the 6-month ADT node as an explicit "do not" instruction, nested STAMPEDE intensification under the radiation branch, and worded ADT monotherapy as not recommended. Independent review pending.
 - 2026-10-27: Added ENZARAD publication confirms a negative overall result with conference maturity, endpoint/duration distinctions and paired counseling. This scoped addition does not re-review unchanged claims.
 
 - 2026-10-27: Added PROTEUS answers the surgery-alone question with conference maturity, endpoint/duration distinctions and paired counseling. This scoped addition does not re-review unchanged claims.

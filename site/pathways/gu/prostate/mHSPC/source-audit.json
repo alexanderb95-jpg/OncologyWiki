@@ -1744,6 +1744,38 @@
       "verification": "verified-primary-publication-regulatory-notice-and-current-us-pi",
       "retrieved_at": "2026-10-28",
       "limitations": ["Independent final-hash specialist and editor review pending."]
+    },
+    {
+      "id": "algo-1",
+      "file": "evidence.md",
+      "section": "Treatment selection and sequencing",
+      "text": "Metastatic hormone-sensitive prostate cancer: ADT for all, continued throughout; Intensification at presentation; Fit, most patients; ARPI doublet trials not head-to-head; ADT + enzalutamide (ARCHES; ENZAMET); ADT + apalutamide (TITAN); ADT + darolutamide (ARANOTE); ADT + abiraterone/prednisone, metastatic high-risk CSPC label (LATITUDE; STAMPEDE); De novo high volume (CHAARTED)/high risk (LATITUDE), docetaxel-fit; triplets tested vs ADT + docetaxel; Which triplet partner with docetaxel ×6; Darolutamide (on label); ADT + docetaxel ×6 + darolutamide (ARASENS); Abiraterone (trial/guideline basis); ADT + docetaxel ×6 + abiraterone/prednisone (PEACE-1); PSMA-positive on approved PSMA PET, radioligand candidate; ADT + ARPI + 177Lu-PSMA-617 7.4 GBq q6wk, max 6 doses (PSMAddition); BRCA2-mutated, FDA-approved test; Niraparib/abiraterone + prednisone; not other HRR genes (AMPLITUDE); PTEN-deficient by VENTANA PTEN SP218 IHC; Capivasertib + abiraterone/prednisone; OS not significant (CAPItello-281); HRR gene-mutated, FDA-authorized test; Talazoparib + enzalutamide; OS immature (TALAPRO-3); Selected low-volume or oligometastatic; Add prostate RT or MDT with radiation oncology/urology; Progression with castrate testosterone; Continue ADT; mCRPC pathway; record all prior ARPI, docetaxel, radioligand, PARP/AKT exposure Revised 2026-12-14 after round-1 independent review: restructured the triplet decision by partner with label status for both triplets, and shortened doublet and capivasertib labels.",
+      "source_ids": [
+        "handbook-eau-clinical",
+        "durations-pmid-31329516",
+        "durations-pmid-31157964",
+        "durations-pmid-31150574",
+        "durations-pmid-39279580",
+        "durations-pmid-28578607",
+        "durations-pmid-28578639",
+        "handbook-zytiga",
+        "durations-pmid-35179323",
+        "handbook-nubeqa",
+        "durations-pmid-35405085",
+        "handbook-docetaxel",
+        "legacy-3",
+        "handbook-pluvicto",
+        "durations-pmid-41057655",
+        "handbook-akeega",
+        "legacy-12",
+        "handbook-truqap",
+        "esmo2026-capitello-281-os",
+        "talapro3-2026-fda",
+        "legacy-14",
+        "legacy-13"
+      ],
+      "location": "Algorithm restates sequencing table rows; see cited source locations",
+      "verification": "author-source-checked-review-pending"
     }
   ],
   "readouts": [
@@ -1775,7 +1807,7 @@
   "limitations": [
     "Unchanged legacy content has not been recertified in this scoped update."
   ],
-  "review_scope": "2026-10-21 practical clinical chapter additions; independent review pending. Preserve earlier scoped claims and access limitations.",
+  "review_scope": "2026-10-21 practical clinical chapter additions; independent review pending. Preserve earlier scoped claims and access limitations. 2026-12-14 GU algorithm pass (EP-016): added the treatment-algorithm figure at the top of Treatment selection and sequencing, restating the chapter's sequencing rows with their existing citations, and merged the duplicate sequencing section; no clinical content changed; review dates unchanged; independent review pending. 2026-12-14 round-1 algorithm revision after independent specialist and editor review: restructured the triplet decision by partner with label status for both triplets, and shortened doublet and capivasertib labels.",
   "searched_at": "2026-10-21",
   "regimens": [
     {

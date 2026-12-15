@@ -210,7 +210,7 @@
           "Confirmed shortening retained doses/units/component schedules, planned duration versus DOR, named comparison arms, trial applicability, assay-utility limitations and clinically actionable monitoring.",
           "Confirmed every numbered evidence/phrase citation marker resolves to a numbered Sources entry; source-status/corrigendum and legacy-access limits remain explicit.",
           "Calculated hash of final evidence.md, dotphrase.md and source-audit.json; preserved independent specialist record and review history.",
-          "Reread final pN1 correction in staging and sequencing against the chapter\u2019s already stated sparse RADICALS-RT subgroup; it now distinguishes limited subgroup evidence from exclusion and remains aligned with paired counseling."
+          "Reread final pN1 correction in staging and sequencing against the chapter’s already stated sparse RADICALS-RT subgroup; it now distinguishes limited subgroup evidence from exclusion and remains aligned with paired counseling."
         ],
         "findings": [
           {
@@ -276,6 +276,64 @@
       "/root/mcrpc_author_oct26",
       "/root/pet_author_oct26",
       "/root/prostate_author"
+    ]
+  },
+  {
+    "reviews": [
+      {
+        "role": "disease-specialist",
+        "reviewer_id": "/root/takeaway_specialist",
+        "status": "approved",
+        "content_hash": "3b31f5da27020f73077f8a9f2056a2fcda592add355a642b8c60484339b81384",
+        "reviewed_at": "2026-10-26T15:17:43.972461+00:00",
+        "preferences_revision": "2026-10-26.3",
+        "preferences_sha256": "a19bf8d926bb6f141246c312095afce5af48350d4053b54e5f5005fcddb214e9",
+        "scope": "Scoped landmark takeaway reorganization. Reviewed final evidence against pre-edit baseline and verified preservation of paired phrase and noninterpretation table cells. Existing cited outcomes and clinical selection text support the condensed interpretations. No new source extraction or blanket legacy claim recertification. NCCN completeness not certified.",
+        "checks": [
+          "EP-001, EP-004, EP-005, EP-006, EP-009, EP-012 and EP-013 applied within scope",
+          "Population, comparator, numerical endpoints, duration, DOR and source-access boundaries retained",
+          "Final presentation mappings match actual changed table rows",
+          "Clinical dates unchanged and paired counseling retained"
+        ],
+        "findings": []
+      },
+      {
+        "role": "journal-editor",
+        "reviewer_id": "/root/takeaway_editor",
+        "status": "approved",
+        "content_hash": "3b31f5da27020f73077f8a9f2056a2fcda592add355a642b8c60484339b81384",
+        "reviewed_at": "2026-10-26T15:17:26.216960+00:00",
+        "scope": "Scoped editorial review of landmark/key evidence table headings and cited takeaway reorganization against /tmp/handbook-takeaway-baseline. Read changed row interpretations with surrounding clinical context, preserved paired phrases, and corrected exact original-to-final presentation mappings. Does not recertify legacy clinical claims or NCCN reference completeness.",
+        "checks": [
+          "EP-001 concise specialist utility",
+          "EP-002 restrained emphasis",
+          "EP-004 adjacent citations and mapped provenance",
+          "EP-005 named comparator and applicability boundaries preserved",
+          "EP-006 duration and DOR retained",
+          "EP-009 noninferiority, phase-II and subgroup limitations retained",
+          "EP-012 actionable cited interpretation columns",
+          "EP-013 no implied guideline completeness",
+          "Final changed rows map exactly to baseline and final text"
+        ],
+        "findings": [
+          {
+            "id": "editor-prostate-audit-mappings",
+            "severity": "major",
+            "status": "resolved",
+            "resolution": "Replaced duplicate-first-cell false mappings with actual changed unique landmark rows, verified exact baseline and current text."
+          }
+        ],
+        "preferences_revision": "2026-10-26.3",
+        "preferences_sha256": "a19bf8d926bb6f141246c312095afce5af48350d4053b54e5f5005fcddb214e9"
+      }
+    ],
+    "author_ids": [
+      "/root",
+      "/root/duration_author_oct26",
+      "/root/mcrpc_author_oct26",
+      "/root/pet_author_oct26",
+      "/root/prostate_author",
+      "/root/takeaways_nonprostate"
     ]
   }
 ]

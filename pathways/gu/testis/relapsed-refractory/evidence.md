@@ -1,7 +1,7 @@
 # Germ-cell tumors → Relapsed, refractory and late-relapse disease
 
 Last reviewed: 2026-10-27
-Review scope: 2026-10-27 ESMO 2026 additions and paired counseling only. Earlier scopes remain in the source ledger. Unchanged clinical content is not recertified.
+Review scope: 2026-12-14: treatment-selection algorithm and merged sequencing section independently reviewed by a disease specialist and a journal editor. Earlier scope: 2026-10-27 ESMO 2026 additions and paired counseling only. Earlier scopes remain in the source ledger. Unchanged clinical content is not recertified.
 Next review: 2027-01-25
 Owner: GU clinic
 Purpose: Curative salvage selection, IPFSG risk, high-dose referral and surgical consolidation
@@ -36,6 +36,30 @@ At relapse, retain original histology/TNM/IGCCCG but classify salvage prognosis 
 
 ## Treatment selection and sequencing
 
+```algorithm
+title: Relapsed or refractory germ cell tumor
+Expert pathology review; full prior-treatment history; IPFSG risk[^1][^2]
+  ? Relapse context
+    - First relapse after cisplatin, experienced center
+      ? Salvage strategy (no proven superiority)[^1][^5]
+        - Conventional-dose salvage, 4 cycles q21d + G-CSF
+          TIP {TIP long-term cohort}[^3][^6] -> Resect residual disease, incl. subcentimeter[^1]
+          VIP or selected GIP[^1] -> Resect residual disease, incl. subcentimeter[^1]
+        - High-dose approach
+          Mobilization -> Sequential high-dose carboplatin/etoposide + stem cells {TI-CE}[^1][^4] -> Resect residual disease[^1]
+    - Two conventional-dose courses already used
+      High-dose therapy if eligible and not given[^1]
+    - Late relapse NSGCT (>2 years)
+      - Rapidly rising hCG
+        Induction salvage chemotherapy -> Surgery[^1]
+      - Resectable
+        Complete surgery[^1]
+      - Unresectable
+        Biopsy; treat by current histology[^1]
+    - Platinum-refractory or after high-dose failure
+      Trial; gemcitabine/oxaliplatin-based; resect if completely feasible[^1]
+```
+
 | Branch | Decision | Evidence boundary |
 |---|---|---|
 | First relapse after cisplatin | Curative-intent conventional-dose salvage (TIP or VIP; selected GIP) or sequential high-dose carboplatin/etoposide strategy with autologous support, at an experienced center.[^1][^3][^4] | No mature TIGER randomized comparison was posted in the registry checkedOctober19,2026; avoid claiming universal high-dose superiority.[^5] |
@@ -52,7 +76,7 @@ At relapse, retain original histology/TNM/IGCCCG but classify salvage prognosis 
 | eviQ316 | 175 mg/m² IV day1.[^6] | Ifosfamide1200 mg/m² IV and cisplatin20 mg/m² IV days 1–5.[^6] | Every21 days×4; mesna, hydration, antiemetics and G-CSF; eviQ includes pegfilgrastim6 mg day6.[^6] |
 | EAU-listed alternative | 250 mg/m² over24hours day1.[^1] | Ifosfamide1500 mg/m² and cisplatin25 mg/m² days 2–5.[^1] | Full protocol-specific supportive care; do not mix this schedule with eviQ's day1–5 drug doses.[^1][^6] |
 
-## Therapy sequencing
+### Sequencing across lines
 
 | Prior exposure | Sequence decision | Reason |
 |---|---|---|
@@ -164,6 +188,7 @@ EAU 2026 §§6.3.4–6.3.6, IPFSG primary publication, eviQ316 and the current T
 
 ## Changelog
 
+- 2026-12-14: Added the treatment-algorithm figure (EP-016), restating the sequencing table, and revised it after round-1 review; merged the duplicate Therapy sequencing section under Sequencing across lines without changing clinical text. Independent review pending.
 - 2026-10-27: Added Ixotatug vedotin GCT cohort ESMO 2026 evidence and paired counseling. Scoped primary-source update only.
 
 - 2026-10-26: Presentation update. Made takeaway/interpretation explicit in landmark evidence tables, retaining cited outcomes, applicability limits and clinical review dates.

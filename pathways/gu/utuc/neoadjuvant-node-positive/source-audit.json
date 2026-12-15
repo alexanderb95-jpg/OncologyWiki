@@ -2,7 +2,7 @@
   "schema_version": 1,
   "setting_id": "gu/utuc/neoadjuvant-node-positive",
   "searched_at": "2026-10-21",
-  "review_scope": "Preoperative systemic treatment for high-risk UTUC and induction treatment for regional node-positive disease; 2026-10-21 scoped update: disease-state definition and all landmark planned treatment/response durations; other claims retain prior review scope; 2026-10-21 handbook clinical-front-matter and operational prescribing expansion; independent review pending",
+  "review_scope": "Preoperative systemic treatment for high-risk UTUC and induction treatment for regional node-positive disease; 2026-10-21 scoped update: disease-state definition and all landmark planned treatment/response durations; other claims retain prior review scope; 2026-10-21 handbook clinical-front-matter and operational prescribing expansion; independent review pending | 2026-12-14 algorithm pass (claude-author-gu-urothelial-algorithm-20261214): added the EP-016 treatment-algorithm figure at the top of Treatment selection and sequencing, restating the chapter's sequencing rows with their existing citations and merged Therapy sequencing into it as \"Sequencing across lines\" unchanged; no clinical content changed; review dates unchanged; independent review pending. | 2026-12-14 round-1 revision (claude-author-gu-urothelial-algorithm-20261214): algorithm revised to address round-1 specialist and editor findings, restating existing chapter content; algo-src ledger stubs completed where a duplicate full entry exists.",
   "queries": [
     {
       "query": "Multicenter Phase II Clinical Trial Gemcitabine Cisplatin Neoadjuvant High-Grade Upper Tract Urothelial",
@@ -1011,6 +1011,22 @@
         "Conference abstract supports only reported analysis. No new prescribing approval inferred. Unchanged legacy claims not recertified.",
         "Adjuvant dose/interval, graded toxicity rates, DOR and survival analysis denominator not specified. Did not reproduce exploratory HER2 numerical subgroup claims."
       ]
+    },
+    {
+      "id": "algo-1",
+      "file": "evidence.md",
+      "section": "Treatment selection and sequencing",
+      "text": "Neoadjuvant and node-positive UTUC: Confirm pathology, stage, renal and organ fitness; book RNU; Disease state and cisplatin fitness; Cisplatin-fit, high-risk localized, cN0; Split-dose GC ×4 (trial eGFR ≥55) → Restage → RNU + nodal evaluation (Coleman phase 2); Or accelerated MVAC q14d ×4 (trial CrCl >50) → Restage → RNU (EA8141); Cisplatin-unfit, cN0; Definitive local treatment or trial; carboplatin not established; Regional cN+; Consider induction platinum chemo or EV + pembrolizumab; Response to induction; Responding, resectable; Multidisciplinary consolidation review; RNU after EV + pembrolizumab unproven; Progressing or unresectable; Advanced UC next-line pathway; After RNU; Residual high-risk pathology after NAC; Adjuvant options in the post-nephroureterectomy chapter; Not supported outside a trial; Neoadjuvant ICI or chemo-ICI; Clinical trial (EA8192)",
+      "source_ids": [
+        "local-1",
+        "local-2",
+        "local-3",
+        "local-5",
+        "duration-20261021-8",
+        "handbook-20261021-coleman"
+      ],
+      "location": "Algorithm restates sequencing table rows; see cited source locations",
+      "verification": "author-source-checked-review-pending"
     }
   ],
   "readouts": [

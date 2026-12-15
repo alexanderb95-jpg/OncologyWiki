@@ -1,0 +1,430 @@
+[
+ {
+  "role": "disease-specialist",
+  "chapter": "gu/prostate/adjuvant-radiotherapy-post-prostatectomy",
+  "content_hash": "9e42825c474e321ff3a226bc69394fdc5f06af098450900459eac61343918e94",
+  "status": "approved",
+  "scope": "Round 1 disease-specialist review (prostate). Read the full git diff vs origin/main for evidence.md and source-audit.json; reviewed every node of the fenced algorithm block against the chapter's Treatment selection bullets/table, the moved Sequencing across lines table, and the landmark/eligibility text where it decides a node. Cross-checked every [^n] against claim algo-1 source_ids via citation_number (no missing or extra ids) and every {TRIAL} against Sources/Landmark evidence. Confirmed the moved text is unchanged apart from the heading (only '## Therapy sequencing' and, in mCRPC, one ### -> #### demotion removed), that it sits under Treatment selection and sequencing, and that remaining meeting-labelled headings are under Upcoming research (permitted). Content hash recomputed with validate_reviews.content_hash and matches algo-r1-hashes.json. build_wiki.py not run by this reviewer (it writes generated files outside the reviewer's write scope). Rest of chapter not re-reviewed (approved at prior hash). ",
+  "checks": [
+   "EP-016",
+   "EP-001",
+   "EP-005",
+   "EP-006",
+   "EP-009",
+   "fidelity-to-sequencing-table",
+   "qualifiers-kept",
+   "label-status",
+   "trial-label-match",
+   "citation-adjacency",
+   "decision-changing-omissions",
+   "moved-text-unchanged",
+   "changelog-truthful"
+  ],
+  "preferences_revision": "2026-12-14.1",
+  "preferences_sha256": "ad427e7142994479a7b71690aeb295df1e053671c417507821075b7a1708ca63",
+  "findings": [
+   {
+    "id": "PR-SP-art-1",
+    "severity": "minor",
+    "location": "Algorithm, second root '? Not established for pN0 with undetectable PSA' -> 'Routine adjuvant ADT, ARPI or PARP inhibitor[^14]'",
+    "issue": "The negation sits only in the decision label; the action node itself reads like a regimen to give. A fellow scanning the tree could read it as a recommendation.",
+    "fix": "Reword the action as 'Not recommended: routine adjuvant ADT, ARPI or PARP inhibitor[^14]'.",
+    "status": "open"
+   }
+  ]
+ },
+ {
+  "role": "disease-specialist",
+  "chapter": "gu/prostate/biochemical-recurrence",
+  "content_hash": "ed60111a3def52a5d95059d9204531603038a236e9fc5ea4539fff5268d4adb8",
+  "status": "approved",
+  "scope": "Round 1 disease-specialist review (prostate). Read the full git diff vs origin/main for evidence.md and source-audit.json; reviewed every node of the fenced algorithm block against the chapter's Treatment selection bullets/table, the moved Sequencing across lines table, and the landmark/eligibility text where it decides a node. Cross-checked every [^n] against claim algo-1 source_ids via citation_number (no missing or extra ids) and every {TRIAL} against Sources/Landmark evidence. Confirmed the moved text is unchanged apart from the heading (only '## Therapy sequencing' and, in mCRPC, one ### -> #### demotion removed), that it sits under Treatment selection and sequencing, and that remaining meeting-labelled headings are under Upcoming research (permitted). Content hash recomputed with validate_reviews.content_hash and matches algo-r1-hashes.json. build_wiki.py not run by this reviewer (it writes generated files outside the reviewer's write scope). Rest of chapter not re-reviewed (approved at prior hash). ",
+  "checks": [
+   "EP-016",
+   "EP-001",
+   "EP-005",
+   "EP-006",
+   "EP-009",
+   "fidelity-to-sequencing-table",
+   "qualifiers-kept",
+   "label-status",
+   "trial-label-match",
+   "citation-adjacency",
+   "decision-changing-omissions",
+   "moved-text-unchanged",
+   "changelog-truthful"
+  ],
+  "preferences_revision": "2026-12-14.1",
+  "preferences_sha256": "ad427e7142994479a7b71690aeb295df1e053671c417507821075b7a1708ca63",
+  "findings": [
+   {
+    "id": "PR-SP-bcr-1",
+    "severity": "minor",
+    "location": "Algorithm, EMBARK node 'Enzalutamide + ADT; suspend if week-36 PSA <0.2'",
+    "issue": "The suspension rule is kept but the restart thresholds (PSA >=2 after RP, >=5 after primary RT), stated in the chapter's prescribing and landmark text, are dropped (EP-006 stopping/restart rules).",
+    "fix": "Append 'restart PSA >=2 post-RP / >=5 post-RT' to the node, citing [^4] as the chapter does.",
+    "status": "open"
+   }
+  ]
+ },
+ {
+  "role": "disease-specialist",
+  "chapter": "gu/prostate/commercial-tests",
+  "content_hash": "4c99f81ce5672833b329df92ac6c9ca8a11118bafc6ed9ff661b655ce6b23e92",
+  "status": "approved",
+  "scope": "Round 1 disease-specialist review (prostate). Read the full git diff vs origin/main for evidence.md and source-audit.json; reviewed every node of the fenced algorithm block against the chapter's Treatment selection bullets/table, the moved Sequencing across lines table, and the landmark/eligibility text where it decides a node. Cross-checked every [^n] against claim algo-1 source_ids via citation_number (no missing or extra ids) and every {TRIAL} against Sources/Landmark evidence. Confirmed the moved text is unchanged apart from the heading (only '## Therapy sequencing' and, in mCRPC, one ### -> #### demotion removed), that it sits under Treatment selection and sequencing, and that remaining meeting-labelled headings are under Upcoming research (permitted). Content hash recomputed with validate_reviews.content_hash and matches algo-r1-hashes.json. build_wiki.py not run by this reviewer (it writes generated files outside the reviewer's write scope). Rest of chapter not re-reviewed (approved at prior hash). Testing decision tree; all branches restate the Point-in-care table and assay rows, including the Artera Post-RP corrigendum hold and the negative-PET boundary. ",
+  "checks": [
+   "EP-016",
+   "EP-001",
+   "EP-005",
+   "EP-006",
+   "EP-009",
+   "fidelity-to-sequencing-table",
+   "qualifiers-kept",
+   "label-status",
+   "trial-label-match",
+   "citation-adjacency",
+   "decision-changing-omissions",
+   "moved-text-unchanged",
+   "changelog-truthful"
+  ],
+  "preferences_revision": "2026-12-14.1",
+  "preferences_sha256": "ad427e7142994479a7b71690aeb295df1e053671c417507821075b7a1708ca63",
+  "findings": []
+ },
+ {
+  "role": "disease-specialist",
+  "chapter": "gu/prostate/localized-high-risk",
+  "content_hash": "9cb255f1827d6f021298ab179b38f88570a9362d9a5209817b1c04a0100afc95",
+  "status": "approved",
+  "scope": "Round 1 disease-specialist review (prostate). Read the full git diff vs origin/main for evidence.md and source-audit.json; reviewed every node of the fenced algorithm block against the chapter's Treatment selection bullets/table, the moved Sequencing across lines table, and the landmark/eligibility text where it decides a node. Cross-checked every [^n] against claim algo-1 source_ids via citation_number (no missing or extra ids) and every {TRIAL} against Sources/Landmark evidence. Confirmed the moved text is unchanged apart from the heading (only '## Therapy sequencing' and, in mCRPC, one ### -> #### demotion removed), that it sits under Treatment selection and sequencing, and that remaining meeting-labelled headings are under Upcoming research (permitted). Content hash recomputed with validate_reviews.content_hash and matches algo-r1-hashes.json. build_wiki.py not run by this reviewer (it writes generated files outside the reviewer's write scope). Rest of chapter not re-reviewed (approved at prior hash). STAMPEDE M0 eligibility (cN1, or >=2 of cT3-4, Gleason 8-10, PSA >=40), 3-year ADT/2-year abiraterone and off-label status match the chapter and trial. ",
+  "checks": [
+   "EP-016",
+   "EP-001",
+   "EP-005",
+   "EP-006",
+   "EP-009",
+   "fidelity-to-sequencing-table",
+   "qualifiers-kept",
+   "label-status",
+   "trial-label-match",
+   "citation-adjacency",
+   "decision-changing-omissions",
+   "moved-text-unchanged",
+   "changelog-truthful"
+  ],
+  "preferences_revision": "2026-12-14.1",
+  "preferences_sha256": "ad427e7142994479a7b71690aeb295df1e053671c417507821075b7a1708ca63",
+  "findings": [
+   {
+    "id": "PR-SP-lhr-1",
+    "severity": "minor",
+    "location": "Algorithm, ADT-duration branch label 'Do not shorten to' -> '6 months in high-risk disease'",
+    "issue": "Clinically correct (EORTC 22961), but the branch label is a sentence fragment split across two nodes.",
+    "fix": "Make it one action under the RT branch, e.g. 'Not 6 months in high-risk disease {EORTC 22961}[^1][^18]'.",
+    "status": "open"
+   },
+   {
+    "id": "PR-SP-lhr-2",
+    "severity": "minor",
+    "location": "Algorithm, '? Not standard' -> 'ADT monotherapy instead of local treatment[^12]'",
+    "issue": "As in adjuvant RT, the action reads like a recommendation; the negation is only in the parent label.",
+    "fix": "Reword as 'Not recommended: ADT monotherapy instead of local treatment'.",
+    "status": "open"
+   }
+  ]
+ },
+ {
+  "role": "disease-specialist",
+  "chapter": "gu/prostate/localized-low-intermediate-risk",
+  "content_hash": "9210cd41ce8a247f5f83ddd6267dae7f66028ceb29054f9fb572998346f4f029",
+  "status": "approved",
+  "scope": "Round 1 disease-specialist review (prostate). Read the full git diff vs origin/main for evidence.md and source-audit.json; reviewed every node of the fenced algorithm block against the chapter's Treatment selection bullets/table, the moved Sequencing across lines table, and the landmark/eligibility text where it decides a node. Cross-checked every [^n] against claim algo-1 source_ids via citation_number (no missing or extra ids) and every {TRIAL} against Sources/Landmark evidence. Confirmed the moved text is unchanged apart from the heading (only '## Therapy sequencing' and, in mCRPC, one ### -> #### demotion removed), that it sits under Treatment selection and sequencing, and that remaining meeting-labelled headings are under Upcoming research (permitted). Content hash recomputed with validate_reviews.content_hash and matches algo-r1-hashes.json. build_wiki.py not run by this reviewer (it writes generated files outside the reviewer's write scope). Rest of chapter not re-reviewed (approved at prior hash). ",
+  "checks": [
+   "EP-016",
+   "EP-001",
+   "EP-005",
+   "EP-006",
+   "EP-009",
+   "fidelity-to-sequencing-table",
+   "qualifiers-kept",
+   "label-status",
+   "trial-label-match",
+   "citation-adjacency",
+   "decision-changing-omissions",
+   "moved-text-unchanged",
+   "changelog-truthful"
+  ],
+  "preferences_revision": "2026-12-14.1",
+  "preferences_sha256": "ad427e7142994479a7b71690aeb295df1e053671c417507821075b7a1708ca63",
+  "findings": []
+ },
+ {
+  "role": "disease-specialist",
+  "chapter": "gu/prostate/mCRPC",
+  "content_hash": "21470d2e0fabbe6a49e67063535460ad74661527f12ba23c5effc56769370dbf",
+  "status": "changes-requested",
+  "scope": "Round 1 disease-specialist review (prostate). Read the full git diff vs origin/main for evidence.md and source-audit.json; reviewed every node of the fenced algorithm block against the chapter's Treatment selection bullets/table, the moved Sequencing across lines table, and the landmark/eligibility text where it decides a node. Cross-checked every [^n] against claim algo-1 source_ids via citation_number (no missing or extra ids) and every {TRIAL} against Sources/Landmark evidence. Confirmed the moved text is unchanged apart from the heading (only '## Therapy sequencing' and, in mCRPC, one ### -> #### demotion removed), that it sits under Treatment selection and sequencing, and that remaining meeting-labelled headings are under Upcoming research (permitted). Content hash recomputed with validate_reviews.content_hash and matches algo-r1-hashes.json. build_wiki.py not run by this reviewer (it writes generated files outside the reviewer's write scope). Rest of chapter not re-reviewed (approved at prior hash). Author flag on 39 nodes resolved as acceptable (see PR-SP-mcrpc-4). Rucaparib after ARPI without prior taxane is consistent with the current RUBRACA label. Gap note (not an algorithm finding): the CONTACT-02 and pembrolizumab nodes rest only on [^19], an NCCN link; the chapter has no primary source for them. DailyMed Section 1 read 2026-12-14: RUBRACA setid 0295d202-1cfe-7659-e063-6294a90a476e (rev 12/2025; BRCAm mCRPC after AR-directed therapy, no taxane requirement); TRUQAP setid d698c106-2322-401e-b738-cbd83c843ecf (rev 9/2026; with abiraterone/prednisone, PTEN-deficient mAPMN/S by FDA-authorized test, no de novo restriction); AKEEGA setid 8245a990-3268-4613-b5c5-9537858a1eb9 (rev 12/2025; BRCA2m mCSPC and BRCAm mCRPC, FDA-approved test); PLUVICTO setid 14908037-2892-4d98-a053-253ce35afb1a (rev 7/2026; with ARPI in PSMA-positive mAPMN/S; mAPMR after ARPI and appropriate to delay taxane, or after taxane). PEACE-3 primary abstract (PMID 40450503) read for population/line.",
+  "checks": [
+   "EP-016",
+   "EP-001",
+   "EP-005",
+   "EP-006",
+   "EP-009",
+   "fidelity-to-sequencing-table",
+   "qualifiers-kept",
+   "label-status",
+   "trial-label-match",
+   "citation-adjacency",
+   "decision-changing-omissions",
+   "moved-text-unchanged",
+   "changelog-truthful"
+  ],
+  "preferences_revision": "2026-12-14.1",
+  "preferences_sha256": "ad427e7142994479a7b71690aeb295df1e053671c417507821075b7a1708ca63",
+  "findings": [
+   {
+    "id": "PR-SP-mcrpc-1",
+    "severity": "major",
+    "location": "Algorithm, branch 'Symptomatic bone-predominant, no visceral metastases' -> 'Enzalutamide + radium-223 with bone-protecting agent {PEACE-3}[^4]'",
+    "issue": "Dropped line-of-therapy qualifier that changes who gets the drug. PEACE-3 tested enzalutamide +/- radium-223 as first-line mCRPC therapy (chapter landmark row: '1L mCRPC bone mets'; primary abstract PMID 40450503: 'first-line therapy for mCRPC'). The branch sits beside the post-ARPI branches with no line qualifier, so it reads as applicable after prior ARPI, where enzalutamide is not supported by PEACE-3.",
+    "fix": "Split the node: keep 'Radium-223 x6; not with abiraterone {ALSYMPCA}' under the symptomatic branch, and label the combination 'First-line mCRPC, ARPI-naive for mCRPC: enzalutamide + radium-223 with bone-protecting agent {PEACE-3}[^4]' (or move it under the ARPI-naive branch).",
+    "status": "open"
+   },
+   {
+    "id": "PR-SP-mcrpc-2",
+    "severity": "minor",
+    "location": "Algorithm, 'MSI-H/dMMR, or progression after standard options' -> 'Pembrolizumab (tumor-agnostic criteria), trial or supportive care[^19]'",
+    "issue": "Two populations share one action, so it can read as pembrolizumab after standard options regardless of MMR status.",
+    "fix": "Split: 'MSI-H/dMMR (tumor-agnostic criteria) -> Pembrolizumab' and 'After standard options -> Trial or supportive care'.",
+    "status": "open"
+   },
+   {
+    "id": "PR-SP-mcrpc-3",
+    "severity": "minor",
+    "location": "Algorithm, Khalaf node 'Abiraterone then enzalutamide favored for PSA; no OS gain'",
+    "issue": "Chapter says the trial 'did not demonstrate an OS advantage'. 'No OS gain' reads as evidence of absence (EP-009).",
+    "fix": "Use 'OS advantage not shown'.",
+    "status": "open"
+   },
+   {
+    "id": "PR-SP-mcrpc-4",
+    "severity": "minor",
+    "location": "Algorithm overall (39 nodes; author flag)",
+    "issue": "39 nodes is acceptable for mCRPC: the branches are distinct decision points and none is redundant with another. The second root (SWITCH, Khalaf, CONTACT-02) duplicates the 'Steroid switch and sequential ARPIs' prose directly below, though.",
+    "fix": "Optional: drop the second root to get about 32 nodes, and rely on the prose. Not required for approval once PR-SP-mcrpc-1 is fixed.",
+    "status": "open"
+   },
+   {
+    "id": "PR-SP-mcrpc-5",
+    "severity": "minor",
+    "location": "Algorithm, 'PSMA-positive on approved PSMA PET' -> '177Lu-PSMA-617 up to 6 doses; compared with ARPI switch {PSMAfore}'",
+    "issue": "Consistent with the chapter. The current PLUVICTO Section 1.2 limits the taxane-naive use to patients 'considered appropriate to delay taxane-based chemotherapy'. The parent decision node implies this but does not say it.",
+    "fix": "Optional: add 'taxane deferral appropriate' to the branch label.",
+    "status": "open"
+   }
+  ]
+ },
+ {
+  "role": "disease-specialist",
+  "chapter": "gu/prostate/mHSPC",
+  "content_hash": "9e62c10efc55ea3f6a9cb175e0673d8adb96c16c944e714700928ce754a4f5af",
+  "status": "approved",
+  "scope": "Round 1 disease-specialist review (prostate). Read the full git diff vs origin/main for evidence.md and source-audit.json; reviewed every node of the fenced algorithm block against the chapter's Treatment selection bullets/table, the moved Sequencing across lines table, and the landmark/eligibility text where it decides a node. Cross-checked every [^n] against claim algo-1 source_ids via citation_number (no missing or extra ids) and every {TRIAL} against Sources/Landmark evidence. Confirmed the moved text is unchanged apart from the heading (only '## Therapy sequencing' and, in mCRPC, one ### -> #### demotion removed), that it sits under Treatment selection and sequencing, and that remaining meeting-labelled headings are under Upcoming research (permitted). Content hash recomputed with validate_reviews.content_hash and matches algo-r1-hashes.json. build_wiki.py not run by this reviewer (it writes generated files outside the reviewer's write scope). Rest of chapter not re-reviewed (approved at prior hash). AMPLITUDE (BRCA2 only), CAPItello-281 (PTEN by VENTANA SP218; OS not significant) and PSMAddition nodes match current labels. DailyMed Section 1 read 2026-12-14: RUBRACA setid 0295d202-1cfe-7659-e063-6294a90a476e (rev 12/2025; BRCAm mCRPC after AR-directed therapy, no taxane requirement); TRUQAP setid d698c106-2322-401e-b738-cbd83c843ecf (rev 9/2026; with abiraterone/prednisone, PTEN-deficient mAPMN/S by FDA-authorized test, no de novo restriction); AKEEGA setid 8245a990-3268-4613-b5c5-9537858a1eb9 (rev 12/2025; BRCA2m mCSPC and BRCAm mCRPC, FDA-approved test); PLUVICTO setid 14908037-2892-4d98-a053-253ce35afb1a (rev 7/2026; with ARPI in PSMA-positive mAPMN/S; mAPMR after ARPI and appropriate to delay taxane, or after taxane). PEACE-3 primary abstract (PMID 40450503) read for population/line.",
+  "checks": [
+   "EP-016",
+   "EP-001",
+   "EP-005",
+   "EP-006",
+   "EP-009",
+   "fidelity-to-sequencing-table",
+   "qualifiers-kept",
+   "label-status",
+   "trial-label-match",
+   "citation-adjacency",
+   "decision-changing-omissions",
+   "moved-text-unchanged",
+   "changelog-truthful"
+  ],
+  "preferences_revision": "2026-12-14.1",
+  "preferences_sha256": "ad427e7142994479a7b71690aeb295df1e053671c417507821075b7a1708ca63",
+  "findings": [
+   {
+    "id": "PR-SP-mhspc-1",
+    "severity": "minor",
+    "location": "Algorithm, triplet decision '? Triplet at presentation; tested vs ADT + docetaxel, not doublet' (author flag)",
+    "issue": "Clinically accurate and matches the table row 'De novo high-volume/high-risk and chemotherapy fit'. But the decision label is really an evidence caveat, and the actual choice (which ARPI partner goes with docetaxel) is left unstated.",
+    "fix": "Reword the decision as '? ARPI partner with docetaxel x6' and move the caveat into the parent branch: 'De novo high volume/high risk, docetaxel-fit; triplets beat ADT + docetaxel, not a doublet'.",
+    "status": "open"
+   },
+   {
+    "id": "PR-SP-mhspc-2",
+    "severity": "minor",
+    "location": "Algorithm, 'Selected low-volume or oligometastatic' -> 'Add prostate RT or MDT ...[^2][^14]'",
+    "issue": "Faithful to the chapter bullet and its citations. Gap note: the chapter has no low-volume prostate-RT randomized source (e.g. STAMPEDE arm H), and PEACE-1's abiraterone analysis [^2] supports the RT node only weakly.",
+    "fix": "No algorithm change; route to currency gaps/research tasks.",
+    "status": "open"
+   }
+  ]
+ },
+ {
+  "role": "disease-specialist",
+  "chapter": "gu/prostate/neuroendocrine-small-cell",
+  "content_hash": "38db6d22cb5ffd0238113d56f1dcd2ea6025ad662f1ea1fc1d955a756b0d381e",
+  "status": "approved",
+  "scope": "Round 1 disease-specialist review (prostate). Read the full git diff vs origin/main for evidence.md and source-audit.json; reviewed every node of the fenced algorithm block against the chapter's Treatment selection bullets/table, the moved Sequencing across lines table, and the landmark/eligibility text where it decides a node. Cross-checked every [^n] against claim algo-1 source_ids via citation_number (no missing or extra ids) and every {TRIAL} against Sources/Landmark evidence. Confirmed the moved text is unchanged apart from the heading (only '## Therapy sequencing' and, in mCRPC, one ### -> #### demotion removed), that it sits under Treatment selection and sequencing, and that remaining meeting-labelled headings are under Upcoming research (permitted). Content hash recomputed with validate_reviews.content_hash and matches algo-r1-hashes.json. build_wiki.py not run by this reviewer (it writes generated files outside the reviewer's write scope). Rest of chapter not re-reviewed (approved at prior hash). Tarlatamab correctly kept investigational for prostate. ",
+  "checks": [
+   "EP-016",
+   "EP-001",
+   "EP-005",
+   "EP-006",
+   "EP-009",
+   "fidelity-to-sequencing-table",
+   "qualifiers-kept",
+   "label-status",
+   "trial-label-match",
+   "citation-adjacency",
+   "decision-changing-omissions",
+   "moved-text-unchanged",
+   "changelog-truthful"
+  ],
+  "preferences_revision": "2026-12-14.1",
+  "preferences_sha256": "ad427e7142994479a7b71690aeb295df1e053671c417507821075b7a1708ca63",
+  "findings": [
+   {
+    "id": "PR-SP-nepc-1",
+    "severity": "minor",
+    "location": "Algorithm, 'Predominant pure NEPC / small-cell' -> 'Platinum + etoposide (off label) or trial; no prostate phase III {Aparicio}'",
+    "issue": "In Aparicio, etoposide-cisplatin was the salvage regimen; the frontline regimen was carboplatin-docetaxel. The chapter grounds frontline EP in EAU and small-cell lung protocols, so this trial label overstates Aparicio's support for frontline EP.",
+    "fix": "Drop {Aparicio} from this node and cite [^1] (EAU, SCLC-extrapolated), or qualify it as 'Aparicio salvage schedule'.",
+    "status": "open"
+   }
+  ]
+ },
+ {
+  "role": "disease-specialist",
+  "chapter": "gu/prostate/nmCRPC",
+  "content_hash": "d11dda4c5fe6963ecb7ca065fc78d3113007052e3cc5683b3e1f96e35afa9504",
+  "status": "approved",
+  "scope": "Round 1 disease-specialist review (prostate). Read the full git diff vs origin/main for evidence.md and source-audit.json; reviewed every node of the fenced algorithm block against the chapter's Treatment selection bullets/table, the moved Sequencing across lines table, and the landmark/eligibility text where it decides a node. Cross-checked every [^n] against claim algo-1 source_ids via citation_number (no missing or extra ids) and every {TRIAL} against Sources/Landmark evidence. Confirmed the moved text is unchanged apart from the heading (only '## Therapy sequencing' and, in mCRPC, one ### -> #### demotion removed), that it sits under Treatment selection and sequencing, and that remaining meeting-labelled headings are under Upcoming research (permitted). Content hash recomputed with validate_reviews.content_hash and matches algo-r1-hashes.json. build_wiki.py not run by this reviewer (it writes generated files outside the reviewer's write scope). Rest of chapter not re-reviewed (approved at prior hash). ",
+  "checks": [
+   "EP-016",
+   "EP-001",
+   "EP-005",
+   "EP-006",
+   "EP-009",
+   "fidelity-to-sequencing-table",
+   "qualifiers-kept",
+   "label-status",
+   "trial-label-match",
+   "citation-adjacency",
+   "decision-changing-omissions",
+   "moved-text-unchanged",
+   "changelog-truthful"
+  ],
+  "preferences_revision": "2026-12-14.1",
+  "preferences_sha256": "ad427e7142994479a7b71690aeb295df1e053671c417507821075b7a1708ca63",
+  "findings": [
+   {
+    "id": "PR-SP-nmcrpc-1",
+    "severity": "minor",
+    "location": "Algorithm, '? Pivotal-trial population' branches",
+    "issue": "The branches present trial features as if they distinguished the agents, but only seizure history really does. 'SPARTAN: pelvic N1 <2 cm allowed' omits that ARAMIS also allowed pelvic nodes <2 cm (stated in the chapter's own M0-definition row). 'ARAMIS: PSA >=2, ECOG 0-1' implies the other trials did not require these, but PROSPER and SPARTAN also required PSA >=2 ng/mL (reviewer knowledge; not recorded in the chapter).",
+    "fix": "Keep a seizure-history branch (enzalutamide excluded it; ARAMIS allowed it). Move the shared criteria to the parent label: 'PSADT <=10 mo, conventional M0; pelvic N1 <2 cm allowed (SPARTAN, ARAMIS)'.",
+    "status": "open"
+   },
+   {
+    "id": "PR-SP-nmcrpc-2",
+    "severity": "minor",
+    "location": "Algorithm, 'PSMA-positive, conventional-imaging M0' branch",
+    "issue": "It sits beside the PSADT branches, so it reads as a separate population. It is really a modifier within the PSADT <=10 months group.",
+    "fix": "Nest it under the PSADT <=10 months branch.",
+    "status": "open"
+   }
+  ]
+ },
+ {
+  "role": "disease-specialist",
+  "chapter": "gu/prostate/oligorecurrent",
+  "content_hash": "915c2d0b59f9d12d4768ee9a6862862e8db8d39f09b793827e79d768b2a8faba",
+  "status": "changes-requested",
+  "scope": "Round 1 disease-specialist review (prostate). Read the full git diff vs origin/main for evidence.md and source-audit.json; reviewed every node of the fenced algorithm block against the chapter's Treatment selection bullets/table, the moved Sequencing across lines table, and the landmark/eligibility text where it decides a node. Cross-checked every [^n] against claim algo-1 source_ids via citation_number (no missing or extra ids) and every {TRIAL} against Sources/Landmark evidence. Confirmed the moved text is unchanged apart from the heading (only '## Therapy sequencing' and, in mCRPC, one ### -> #### demotion removed), that it sits under Treatment selection and sequencing, and that remaining meeting-labelled headings are under Upcoming research (permitted). Content hash recomputed with validate_reviews.content_hash and matches algo-r1-hashes.json. build_wiki.py not run by this reviewer (it writes generated files outside the reviewer's write scope). Rest of chapter not re-reviewed (approved at prior hash). ",
+  "checks": [
+   "EP-016",
+   "EP-001",
+   "EP-005",
+   "EP-006",
+   "EP-009",
+   "fidelity-to-sequencing-table",
+   "qualifiers-kept",
+   "label-status",
+   "trial-label-match",
+   "citation-adjacency",
+   "decision-changing-omissions",
+   "moved-text-unchanged",
+   "changelog-truthful"
+  ],
+  "preferences_revision": "2026-12-14.1",
+  "preferences_sha256": "ad427e7142994479a7b71690aeb295df1e053671c417507821075b7a1708ca63",
+  "findings": [
+   {
+    "id": "PR-SP-oligo-1",
+    "severity": "major",
+    "location": "Algorithm, branch 'Asymptomatic, selected, prioritizing ADT deferral' -> 'MDT alone or surveillance, preferably in trial {STOMP}{ORIOLE}'",
+    "issue": "Dropped qualifier that changes who forgoes ADT. The chapter's staging text says 'STOMP/ORIOLE studied <=3 lesions'. Without that limit, the branch extends ADT-free MDT or surveillance to any asymptomatic recurrence pattern.",
+    "fix": "Label the branch 'Asymptomatic, <=3 lesions, prioritizing ADT deferral' (cite [^1][^2][^3] as now).",
+    "status": "open"
+   }
+  ]
+ },
+ {
+  "role": "disease-specialist",
+  "chapter": "gu/prostate/persistent-psa-pn1",
+  "content_hash": "160691880a4e32c8b67b32faf9e4406466018b859c1520a21a64ecbe301b9666",
+  "status": "approved",
+  "scope": "Round 1 disease-specialist review (prostate). Read the full git diff vs origin/main for evidence.md and source-audit.json; reviewed every node of the fenced algorithm block against the chapter's Treatment selection bullets/table, the moved Sequencing across lines table, and the landmark/eligibility text where it decides a node. Cross-checked every [^n] against claim algo-1 source_ids via citation_number (no missing or extra ids) and every {TRIAL} against Sources/Landmark evidence. Confirmed the moved text is unchanged apart from the heading (only '## Therapy sequencing' and, in mCRPC, one ### -> #### demotion removed), that it sits under Treatment selection and sequencing, and that remaining meeting-labelled headings are under Upcoming research (permitted). Content hash recomputed with validate_reviews.content_hash and matches algo-r1-hashes.json. build_wiki.py not run by this reviewer (it writes generated files outside the reviewer's write scope). Rest of chapter not re-reviewed (approved at prior hash). ",
+  "checks": [
+   "EP-016",
+   "EP-001",
+   "EP-005",
+   "EP-006",
+   "EP-009",
+   "fidelity-to-sequencing-table",
+   "qualifiers-kept",
+   "label-status",
+   "trial-label-match",
+   "citation-adjacency",
+   "decision-changing-omissions",
+   "moved-text-unchanged",
+   "changelog-truthful"
+  ],
+  "preferences_revision": "2026-12-14.1",
+  "preferences_sha256": "ad427e7142994479a7b71690aeb295df1e053671c417507821075b7a1708ca63",
+  "findings": []
+ },
+ {
+  "role": "disease-specialist",
+  "chapter": "gu/prostate/salvage-radiotherapy-post-prostatectomy",
+  "content_hash": "8bc4a4e969950641f0994e716d9d6ee09504d3e07e274a6989207dfc122d5a10",
+  "status": "approved",
+  "scope": "Round 1 disease-specialist review (prostate). Read the full git diff vs origin/main for evidence.md and source-audit.json; reviewed every node of the fenced algorithm block against the chapter's Treatment selection bullets/table, the moved Sequencing across lines table, and the landmark/eligibility text where it decides a node. Cross-checked every [^n] against claim algo-1 source_ids via citation_number (no missing or extra ids) and every {TRIAL} against Sources/Landmark evidence. Confirmed the moved text is unchanged apart from the heading (only '## Therapy sequencing' and, in mCRPC, one ### -> #### demotion removed), that it sits under Treatment selection and sequencing, and that remaining meeting-labelled headings are under Upcoming research (permitted). Content hash recomputed with validate_reviews.content_hash and matches algo-r1-hashes.json. build_wiki.py not run by this reviewer (it writes generated files outside the reviewer's write scope). Rest of chapter not re-reviewed (approved at prior hash). GETUG-AFU 16 (goserelin 10.8 mg x2 = 6 months), RTOG 9601 (bicalutamide 150 mg x24 months, off label, benefit depends on entry PSA) and SPPORT (N0/Nx, PSA 0.1-2.0, 4-6 months ADT) nodes match trial designs and chapter. ",
+  "checks": [
+   "EP-016",
+   "EP-001",
+   "EP-005",
+   "EP-006",
+   "EP-009",
+   "fidelity-to-sequencing-table",
+   "qualifiers-kept",
+   "label-status",
+   "trial-label-match",
+   "citation-adjacency",
+   "decision-changing-omissions",
+   "moved-text-unchanged",
+   "changelog-truthful"
+  ],
+  "preferences_revision": "2026-12-14.1",
+  "preferences_sha256": "ad427e7142994479a7b71690aeb295df1e053671c417507821075b7a1708ca63",
+  "findings": []
+ }
+]

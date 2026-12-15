@@ -1,48 +1,147 @@
 {
-  "reviews": [
+ "author_ids": [
+  "/root",
+  "/root/renal_other_author",
+  "/root/takeaways_nonprostate",
+  "abbc1488a6affef2a",
+  "a5c722c05e62815e7",
+  "a7180b7187f65de7d",
+  "claude-coordinator-gu-algo-20261214"
+ ],
+ "reviews": [
+  {
+   "role": "disease-specialist",
+   "reviewer_id": "a3cc23c7f3d4680d4",
+   "status": "approved",
+   "content_hash": "2f30374dcd593da245e702c1f13157259f0f1f804d9e6f9724fd722c24051999",
+   "reviewed_at": "2026-12-14T18:50:29-05:00",
+   "reviewed_at_basis": "modification time of docs/gu-reviews/rounds/testis-specialist-r3.json",
+   "rounds": [
+    "docs/gu-reviews/rounds/testis-specialist-r1.json",
+    "docs/gu-reviews/rounds/testis-specialist-r2.json",
+    "docs/gu-reviews/rounds/testis-specialist-r3.json"
+   ],
+   "scope": "Round 3 final confirmation (disease specialist, testicular GCT). Only change since my round-2 approval (hash f302704e...) is the 'Review scope:' header line. Verified by copying the chapter, restoring the origin/main 'Review scope:' line, and recomputing validate_reviews.content_hash: it reproduces the round-2 hash exactly, so nothing else in the hashed content changed. Current content_hash recomputed and matches algo-r3-hashes.json. New line checked: it begins '2026-12-14: treatment-selection algorithm and merged sequencing section independently reviewed by a disease specialist and a journal editor', keeps the prior scope verbatim after 'Earlier scope:', and drops the stale 'Independent specialist/editor review pending.' The review claim is accurate: specialist round 2 (testis-specialist-r2.json) and editor round 2 (testis-editor-r2.json) both approved the round-2 hash.",
+   "checks": [
+    "EP-010",
+    "EP-016",
+    "header-review-scope-accuracy",
+    "no-other-change-since-r2"
+   ],
+   "preferences_revision": "2026-12-14.1",
+   "preferences_sha256": "ad427e7142994479a7b71690aeb295df1e053671c417507821075b7a1708ca63",
+   "findings": [
     {
-      "role": "disease-specialist",
-      "reviewer_id": "/root/takeaway_specialist",
-      "status": "approved",
-      "content_hash": "673ebaec7bcd867467f762b3a72effd25662dea7ac57cd0cb56551a64aba59b7",
-      "reviewed_at": "2026-10-26T15:11:59.458872+00:00",
-      "preferences_revision": "2026-10-26.3",
-      "preferences_sha256": "a19bf8d926bb6f141246c312095afce5af48350d4053b54e5f5005fcddb214e9",
-      "scope": "Presentation-only landmark evidence header relabeling and changelog. Compared final evidence, paired phrase and ledger against pre-edit baseline. Retained clinical content is not newly recertified; NCCN bibliography completeness is not certified.",
-      "checks": [
-        "EP-001, EP-004, EP-005, EP-006, EP-009, EP-012 and EP-013 read and applied within scope",
-        "No numerical outcome, comparator, duration, applicability qualification or source citation changed",
-        "Paired phrase and clinical ledger unchanged",
-        "Clinical review dates retained; source-access limits retained"
-      ],
-      "findings": []
+     "id": "ALG-SP-rm-1",
+     "severity": "minor",
+     "location": "Algorithm, branches 'Rising markers' and 'Seminoma, rising hCG or convincing progression'",
+     "issue": "Overlapping branches: seminoma with rising hCG is already covered by 'Rising markers'. The distinct decision in the chapter is seminoma progressing without hCG rise -> biopsy before salvage. The 'Rising markers' node also drops the chapter's 'expert consideration of resectable exceptional cases'. Not decision-changing.",
+     "fix": "Reword the seminoma branch as '- Seminoma, progression without hCG rise' / 'Biopsy if feasible, then salvage assessment[^1]'; optionally append 'resectable exceptions by expert team' to the rising-markers node.",
+     "status": "resolved",
+     "resolution": "Resolved: 'Rising markers after first line -> Salvage systemic pathway; resectable exceptions by expert team'; seminoma branch is 'progression without hCG rise -> Biopsy if feasible -> Salvage assessment'. No overlap remains."
     },
     {
-      "role": "journal-editor",
-      "reviewer_id": "/root/takeaway_editor",
-      "status": "approved",
-      "content_hash": "673ebaec7bcd867467f762b3a72effd25662dea7ac57cd0cb56551a64aba59b7",
-      "reviewed_at": "2026-10-26T15:15:38.651061+00:00",
-      "scope": "Scoped editorial review of landmark/key evidence table headings and cited takeaway reorganization against /tmp/handbook-takeaway-baseline. Checked current table text, retained outcome/duration/comparator cells, paired phrase preservation and presentation provenance mappings where added. Does not recertify legacy claims or NCCN bibliography completeness.",
-      "checks": [
-        "EP-001 concise specialist utility",
-        "EP-002 restrained emphasis",
-        "EP-004 source-adjacent citation preservation",
-        "EP-005 comparator and applicability limits retained",
-        "EP-006 planned duration and DOR unchanged",
-        "EP-009 interpretation does not imply equivalence or causality",
-        "EP-012 explicit takeaway/interpretation table content",
-        "EP-013 no claim of completed NCCN audit",
-        "Inspected changed row structure and interpretation in context; no new malformed landmark row found"
-      ],
-      "findings": [],
-      "preferences_revision": "2026-10-26.3",
-      "preferences_sha256": "a19bf8d926bb6f141246c312095afce5af48350d4053b54e5f5005fcddb214e9"
+     "id": "ALG-SP-rm-2",
+     "severity": "minor",
+     "location": "Algorithm, seminoma >3 cm branch",
+     "issue": "PET-negative outcome (surveillance) is implicit; the table says 'Consider FDG-PET'. Thresholds (>3 cm, >=2 months, repeat ~6 weeks if positive without growth) are kept correctly.",
+     "fix": "Optional: add 'PET negative: surveillance[^1]'.",
+     "status": "resolved",
+     "resolution": "Resolved: PET-negative (reassuring; surveillance) and PET-positive without growth (repeat PET ~6 weeks; specialist review [^1][^2]) branches drawn. 27 nodes, slightly above the aim; acceptable because each branch is decision-changing."
     }
-  ],
-  "author_ids": [
-    "/root",
-    "/root/renal_other_author",
-    "/root/takeaways_nonprostate"
-  ]
+   ]
+  },
+  {
+   "role": "journal-editor",
+   "reviewer_id": "acb8ec5115d097249",
+   "status": "approved",
+   "content_hash": "2f30374dcd593da245e702c1f13157259f0f1f804d9e6f9724fd722c24051999",
+   "reviewed_at": "2026-12-14T18:49:44-05:00",
+   "reviewed_at_basis": "modification time of docs/gu-reviews/rounds/prostate-testis-editor-r3.json",
+   "rounds": [
+    "docs/gu-reviews/rounds/prostate-testis-editor-r1.json",
+    "docs/gu-reviews/rounds/testis-editor-r2.json",
+    "docs/gu-reviews/rounds/prostate-testis-editor-r3.json"
+   ],
+   "scope": "Journal-editor final confirmation, round 3. The only change since round 2 is the header \"Review scope:\" line. Verified: (1) the current content_hash matches algo-r3-hashes.json. (2) Putting the origin/main Review scope line back into the current evidence.md reproduces the round-2 content hash exactly, so the header line is the only byte change since round-2 approval. (3) The text after \"Earlier scope:\" is the original scope text, unchanged, except that the stale sentence \"Independent specialist/editor review pending.\" was dropped where it existed. (4) The new opening sentence matches what was reviewed (mCRPC also correctly records the pembrolizumab TMB-high ≥13 mut/Mb correction). Open minor findings from round 2 are carried forward unchanged. None blocks approval.",
+   "checks": [
+    "EP-016",
+    "EP-001",
+    "EP-002",
+    "EP-005",
+    "EP-006",
+    "concision",
+    "fellow-readability",
+    "terminology-consistency",
+    "citation-adjacency",
+    "merged-section-coherence",
+    "changelog-accuracy",
+    "header-review-scope-accuracy",
+    "no-other-change-since-r2"
+   ],
+   "preferences_revision": "2026-12-14.1",
+   "preferences_sha256": "ad427e7142994479a7b71690aeb295df1e053671c417507821075b7a1708ca63",
+   "findings": [
+    {
+     "id": "ED-rm-1",
+     "severity": "minor",
+     "location": "Algorithm, first branch \"Rising markers\"",
+     "issue": "The generic branch overlaps the later \"Seminoma, rising hCG or convincing progression\" branch. The sequencing row it restates is \"Rising markers after first-line treatment\".",
+     "fix": "\"Rising markers after first line\" -> \"Salvage systemic pathway[^1]\".",
+     "status": "resolved",
+     "resolution": "Resolved: \"Rising markers after first line\"."
+    },
+    {
+     "id": "ED-rm-2",
+     "severity": "minor",
+     "location": "Selection table (pre-existing, outside this pass)",
+     "issue": "Missing spaces: \"at least2 months\", \"approximately6 weeks\", \"within6–8 weeks\". This does not block approval.",
+     "fix": "Fix in a presentation-only pass.",
+     "status": "resolved",
+     "resolution": "Resolved (deferred, accepted): leave for a presentation-only pass."
+    }
+   ]
+  }
+ ],
+ "prior_reviews": [
+  {
+   "role": "disease-specialist",
+   "reviewer_id": "/root/takeaway_specialist",
+   "status": "approved",
+   "content_hash": "673ebaec7bcd867467f762b3a72effd25662dea7ac57cd0cb56551a64aba59b7",
+   "reviewed_at": "2026-10-26T15:11:59.458872+00:00",
+   "preferences_revision": "2026-10-26.3",
+   "preferences_sha256": "a19bf8d926bb6f141246c312095afce5af48350d4053b54e5f5005fcddb214e9",
+   "scope": "Presentation-only landmark evidence header relabeling and changelog. Compared final evidence, paired phrase and ledger against pre-edit baseline. Retained clinical content is not newly recertified; NCCN bibliography completeness is not certified.",
+   "checks": [
+    "EP-001, EP-004, EP-005, EP-006, EP-009, EP-012 and EP-013 read and applied within scope",
+    "No numerical outcome, comparator, duration, applicability qualification or source citation changed",
+    "Paired phrase and clinical ledger unchanged",
+    "Clinical review dates retained; source-access limits retained"
+   ],
+   "findings": []
+  },
+  {
+   "role": "journal-editor",
+   "reviewer_id": "/root/takeaway_editor",
+   "status": "approved",
+   "content_hash": "673ebaec7bcd867467f762b3a72effd25662dea7ac57cd0cb56551a64aba59b7",
+   "reviewed_at": "2026-10-26T15:15:38.651061+00:00",
+   "scope": "Scoped editorial review of landmark/key evidence table headings and cited takeaway reorganization against /tmp/handbook-takeaway-baseline. Checked current table text, retained outcome/duration/comparator cells, paired phrase preservation and presentation provenance mappings where added. Does not recertify legacy claims or NCCN bibliography completeness.",
+   "checks": [
+    "EP-001 concise specialist utility",
+    "EP-002 restrained emphasis",
+    "EP-004 source-adjacent citation preservation",
+    "EP-005 comparator and applicability limits retained",
+    "EP-006 planned duration and DOR unchanged",
+    "EP-009 interpretation does not imply equivalence or causality",
+    "EP-012 explicit takeaway/interpretation table content",
+    "EP-013 no claim of completed NCCN audit",
+    "Inspected changed row structure and interpretation in context; no new malformed landmark row found"
+   ],
+   "findings": [],
+   "preferences_revision": "2026-10-26.3",
+   "preferences_sha256": "a19bf8d926bb6f141246c312095afce5af48350d4053b54e5f5005fcddb214e9"
+  }
+ ]
 }

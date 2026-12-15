@@ -1,7 +1,7 @@
 # Testis → Clinical stage I germ-cell tumor
 
 Last reviewed: 2026-10-21
-Review scope: 2026-10-21 diagnostic/staging/workup, testing and practical-prescribing additions; prior audited trial readouts retained. Independent specialist/editor review pending.
+Review scope: 2026-12-14: treatment-selection algorithm and merged sequencing section independently reviewed by a disease specialist and a journal editor. Earlier scope: 2026-10-21 diagnostic/staging/workup, testing and practical-prescribing additions; prior audited trial readouts retained.
 Next review: 2027-01-19
 Owner: GU clinic
 Purpose: Shared decision support after orchiectomy for clinical stage I seminoma or nonseminomatous germ-cell tumor
@@ -43,6 +43,26 @@ Status: current — surveillance is preferred when reliable follow-up is feasibl
 
 ## Treatment selection and sequencing
 
+```algorithm
+title: Clinical stage I testicular germ cell tumor
+Orchiectomy; conventional staging negative[^4][^5]
+  ? Markers after orchiectomy
+    - Persistently elevated or rising AFP/hCG
+      Not stage I; reassess as stage IS[^4][^10]
+    - Normalized after expected decline
+      ? Histology
+        - Pure seminoma, reliable follow-up
+          Surveillance (MRI or CT schedule) {TRISST}[^2][^4]
+        - Pure seminoma, relapse reduction chosen
+          Carboplatin AUC 7 × 1 cycle (vs RT; no OS gain vs surveillance) {TE19}[^1][^14] -> Structured surveillance[^1]
+        - NSGCT, surveillance chosen and feasible
+          Active surveillance[^4]
+        - NSGCT, especially LVI-positive or surveillance unsuitable
+          BEP × 1 cycle, no second cycle {AH 01/94}[^3][^13] -> Structured surveillance[^3]
+        - NSGCT, chemotherapy contraindicated or teratoma with somatic-type malignancy
+          Specialist-center nerve-sparing RPLND -> Surveillance or pathology-directed care[^4][^5]
+```
+
 | Clinical context | Option | Key inclusion | Typical course |
 |---|---|---|---|
 | Stage I seminoma | Surveillance[^2][^4] | Feasible cross-sectional imaging and marker follow-up[^2][^4]. | Guideline-directed surveillance[^4][^6]. |
@@ -50,7 +70,7 @@ Status: current — surveillance is preferred when reliable follow-up is feasibl
 | Stage I NSGCT, especially LVI-positive or surveillance unsuitable | One BEP cycle, followed by surveillance; no maintenance course[^3] | LVI is the best-validated relapse risk factor[^4]. | One cycle[^3]. |
 | Highly selected stage I NSGCT | Primary nerve-sparing RPLND[^3][^4] | Specialist-center surgery; consider contraindication to chemotherapy or teratoma with somatic-type malignancy[^4][^5]. | Procedure plus structured surveillance[^4]. |
 
-## Therapy sequencing
+### Sequencing across lines
 
 | Post-orchiectomy setting | Treatment order | Evidence boundary |
 |---|---|---|
@@ -184,6 +204,7 @@ Field direction: miR-371 assays are the main surveillance research track that co
 
 ## Changelog
 
+- 2026-12-14: Added the treatment-algorithm figure (EP-016), restating the sequencing table, and revised it after round-1 review; merged the duplicate Therapy sequencing section under Sequencing across lines without changing clinical text. Independent review pending.
 - 2026-10-26: Presentation update. Made takeaway/interpretation explicit in landmark evidence tables, retaining cited outcomes, applicability limits and clinical review dates.
 
 - 2026-10-26: Removed generated outcome figures at the owner’s request. Numerical evidence and source citations remain in tables. Presentation-only change, clinical review dates unchanged.

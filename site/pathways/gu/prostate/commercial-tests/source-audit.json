@@ -1,5 +1,5 @@
 {
-  "review_scope": "2026-10-26 PSMA PET registration studies, low-PSA interpretation and diagnostic-label counseling. Generated figure displays removed, cited numerical outcomes retained. Unchanged legacy claims retain prior review status.",
+  "review_scope": "2026-10-26 PSMA PET registration studies, low-PSA interpretation and diagnostic-label counseling. Generated figure displays removed, cited numerical outcomes retained. Unchanged legacy claims retain prior review status. 2026-12-14 GU algorithm pass (EP-016): added the treatment-algorithm figure at the top of Treatment selection and sequencing, restating the chapter's sequencing rows with their existing citations, and renamed Therapy sequencing to Treatment selection and sequencing; no clinical content changed; review dates unchanged; independent review pending. 2026-12-14 round-1 algorithm revision after independent specialist and editor review: folded caveats into their parent actions so they no longer read as next steps, and shortened labels.",
   "searched_at": "2026-10-26",
   "sources": [
     {
@@ -1442,6 +1442,33 @@
       "limitations": [
         "LIGHTHOUSE remains abstract-only when cited. Diagnostic evidence does not establish survival utility."
       ]
+    },
+    {
+      "id": "algo-1",
+      "file": "evidence.md",
+      "section": "Treatment selection and sequencing",
+      "text": "Choosing a commercial prostate test: Write the unresolved decision; order only if a result changes the plan; Decision point; Localized, AS versus treatment uncertain; Prolaris or GPS for counseling; GPS no gain over PSA density/grade (PASS); Before definitive RT, ADT decision; Weigh biopsy assay with risk, competing morbidity, ADT burden; low score does not justify omitting ADT (RTOG 9408; RTOG 9202; RTOG 0126); Before salvage RT; PSA, pathology ± postoperative classifier; ADT duration separate; Artera Post-RP estimates withheld (RTOG 9601); Staging or suspected recurrence, actionable; PSMA PET if it changes staging or RT field; negative scan does not cancel salvage RT (CONDOR; SPOTLIGHT); Metastatic diagnosis or progression; Germline counseling + tumor or plasma NGS -> Match variant, assay, specimen to exact drug indication Revised 2026-12-14 after round-1 independent review: folded caveats into their parent actions so they no longer read as next steps, and shortened labels.",
+      "source_ids": [
+        "eau-tests",
+        "prolaris-product",
+        "durations-pmid-39237680",
+        "durations-pmid-32130059",
+        "durations-pmid-38320143",
+        "artera-duration",
+        "decipher-ir",
+        "durations-pmid-33570548",
+        "artera-postrp",
+        "handbook-artera-correction",
+        "pet-20261026-condor",
+        "pet-20261026-spotlight",
+        "pet-20261026-pylarify-label",
+        "pet-20261026-posluma-label",
+        "pet-20261026-aua-pet",
+        "asco-genomics",
+        "fda-cdx"
+      ],
+      "location": "Algorithm restates sequencing table rows; see cited source locations",
+      "verification": "author-source-checked-review-pending"
     }
   ],
   "readouts": [

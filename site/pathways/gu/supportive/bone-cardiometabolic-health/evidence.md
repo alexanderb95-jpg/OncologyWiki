@@ -1,7 +1,7 @@
 # Supportive care → Bone and cardiometabolic health during ADT
 
 Last reviewed: 2026-10-21
-Review scope: Landmark treatment/response duration and explicit disease-state definition; unchanged sections retain their prior review.
+Review scope: 2026-12-14: treatment-selection algorithm and renamed sequencing section independently reviewed by a disease specialist and a journal editor. Earlier scope: Landmark treatment/response duration and explicit disease-state definition; unchanged sections retain their prior review.
 Next review: 2027-01-19
 Owner: Alex / GU clinic
 Purpose: Practical monitoring during ADT and prevention of treatment-related bone loss
@@ -20,7 +20,29 @@ Status: scoped source review — ADT monitoring, denosumab fracture prevention a
 | High fracture risk during ADT | Denosumab 60 mg subcutaneously every 6 months is a labeled option; correct hypocalcemia first.[^3] | Assess CKD-mineral bone disease when eGFR <30 or dialysis; specialist supervision is required.[^3] |
 | Lifestyle and function | Review exercise, falls, fatigue, mental health and sexual function.[^1] | Document individual priorities and referrals.[^1] |
 
-## Therapy sequencing
+## Treatment selection and sequencing
+
+```algorithm
+title: Bone and cardiometabolic health during ADT
+Before ADT: bone density, glucose/HbA1c, lipids, ECG; cardiology if CV history[^1]
+  ? Fracture risk
+    - High fracture risk, ADT for nonmetastatic disease
+      Correct hypocalcemia; oral exam; calcium 1,000 mg + vitamin D ≥400 IU daily[^3]
+        ? Renal function before first dose
+          - eGFR <30 or dialysis
+            CKD-MBD assessment, specialist supervision -> Denosumab 60 mg SC q6 months (labeled) {Smith 2009}[^2][^3] -> Calcium weekly for 1 month, then monthly[^3]
+          - No advanced CKD
+            Denosumab 60 mg SC q6 months (labeled) {Smith 2009}[^2][^3] -> If hypocalcemia-prone: Ca, P, Mg 10–14 days post-dose[^3]
+    - No bone protection
+      Repeat DEXA at least every 2 years[^1]
+  ? Follow-up cadence
+    - ADT alone
+      Clinical and laboratory review every 3–6 months[^1]
+    - Starting ADT + ARPI
+      Monthly for the first 3 months[^1]
+Stopping denosumab: plan an alternative antiresorptive (rebound vertebral fractures)[^3]
+```
+
 - Before denosumab: calcium/renal assessment and oral examination; plan ongoing dosing and an alternative antiresorptive if it is stopped. Discontinuation can cause rebound vertebral fractures.[^3]
 
 ## Surveillance and treatment de-escalation
@@ -67,6 +89,7 @@ This chapter's review covers monitoring guidance and fracture-prevention evidenc
 
 ## Changelog
 
+- 2026-12-14: Added the management-algorithm figure (EP-016) and renamed Therapy sequencing to Treatment selection and sequencing, restating the chapter's options and monitoring rows; revised after round-1 review, without changing clinical text. Independent review pending.
 - 2026-10-26: Presentation update. Made takeaway/interpretation explicit in landmark evidence tables, retaining cited outcomes, applicability limits and clinical review dates.
 - 2026-10-21: Added bone-protection study duration and distinguished it from a patient-specific discontinuation decision; DOR inapplicable. Scoped review; unchanged efficacy, safety and guideline content was not recertified.
 - 2026-10-19: Added scoped ADT bone/cardiometabolic monitoring, setting-specific fracture results and labeled denosumab monitoring and discontinuation precautions.

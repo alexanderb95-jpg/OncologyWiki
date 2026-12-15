@@ -2,7 +2,7 @@
   "schema_version": 1,
   "setting_id": "gu/testis/survivorship",
   "searched_at": "2026-10-28",
-  "review_scope": "Histology-specific biology, stage/risk prognosis and the decision impact of RPLND; prior surveillance and late-effect content retained. Independent specialist/editor review completed.",
+  "review_scope": "Histology-specific biology, stage/risk prognosis and the decision impact of RPLND; prior surveillance and late-effect content retained. Independent specialist/editor review completed. | 2026-12-14 algorithm pass (claude-author-gu-kidney-testis-algorithm-20261214): added the EP-016 management-algorithm figure at the top of Treatment selection and sequencing, restating the chapter's care-component table and EAU follow-up schedules with their existing citations; revised after round-1 specialist and editor review; no clinical content changed; review dates unchanged; independent re-review pending.",
   "queries": [
     {
       "query": "PAPMET",
@@ -945,6 +945,20 @@
       "chapter_section": "What RPLND changes",
       "verification": "source-verified",
       "limitations": ["Single-arm phase II; OS includes salvage; no equivalence claim against chemotherapy or radiotherapy."]
+    },
+    {
+      "id": "algo-1",
+      "file": "evidence.md",
+      "section": "Treatment selection and sequencing",
+      "text": "Testicular germ cell tumor survivorship: Written treatment summary: histology, stage, IGCCCG, exposures; Oncologic surveillance by population; Stage I seminoma on surveillance; Markers + MRI (experienced center) or CT, EAU schedule (TRISST); Stage I seminoma after carboplatin or RT; Markers + MRI or CT, EAU schedule; Stage I NSGCT on surveillance; Markers + MRI or CT, more intensive if LVI-positive; CR after adjuvant or good/intermediate-risk advanced therapy; Markers + MRI or CT; thoracic imaging if lung metastases; Poor risk, incomplete remission or complex salvage; Individualized specialist follow-up; Resected teratoma; Retain uro-oncology follow-up; Long-term prevention: BP, lipids, testosterone, lifestyle; Fertility and sexual health review before testosterone therapy; Handoff to primary care; end of scans is not discharge",
+      "source_ids": [
+        "local-1",
+        "local-2",
+        "local-3",
+        "local-4"
+      ],
+      "location": "Algorithm restates sequencing table rows; see cited source locations",
+      "verification": "author-source-checked-review-pending"
     }
   ],
   "readouts": [

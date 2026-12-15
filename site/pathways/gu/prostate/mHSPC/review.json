@@ -1,54 +1,191 @@
 {
-  "author_ids": [
-    "/root",
-    "/root/duration_author_oct26",
-    "/root/esmo_bladder_expansion",
-    "/root/esmo_kidney_expansion",
-    "/root/esmo_prostate_expansion",
-    "/root/mcrpc_author_oct26",
-    "/root/pet_author_oct26",
-    "/root/prostate_author",
-    "/root/takeaways_nonprostate"
-  ],
-  "reviews": [
+ "author_ids": [
+  "/root",
+  "/root/duration_author_oct26",
+  "/root/esmo_bladder_expansion",
+  "/root/esmo_kidney_expansion",
+  "/root/esmo_prostate_expansion",
+  "/root/mcrpc_author_oct26",
+  "/root/pet_author_oct26",
+  "/root/prostate_author",
+  "/root/takeaways_nonprostate",
+  "abbc1488a6affef2a",
+  "a5c722c05e62815e7",
+  "a7180b7187f65de7d",
+  "claude-coordinator-gu-algo-20261214"
+ ],
+ "reviews": [
+  {
+   "role": "disease-specialist",
+   "reviewer_id": "a41bfc2550b3c4348",
+   "status": "approved",
+   "content_hash": "bd99e5497c4b763751df4aa79c6fe6a771c68f27d87eea9241363143ea54ce20",
+   "reviewed_at": "2026-12-14T18:49:30-05:00",
+   "reviewed_at_basis": "modification time of docs/gu-reviews/rounds/prostate-specialist-r3.json",
+   "rounds": [
+    "docs/gu-reviews/rounds/prostate-specialist-r1.json",
+    "docs/gu-reviews/rounds/prostate-specialist-r2.json",
+    "docs/gu-reviews/rounds/prostate-specialist-r3.json"
+   ],
+   "scope": "Round 3 final confirmation (prostate disease specialist). Recomputed the content hash with validate_reviews.content_hash; it matches algo-r3-hashes.json. To verify that nothing else changed since round 2, I copied the chapter to the scratchpad, replaced only the header 'Review scope:' line with its origin/main text and recomputed the hash. It reproduced the round-2 approved hash exactly, so the coordinator's Review scope rewrite is the only change. The new line is accurate: it starts with the 2026-12-14 algorithm and merged-sequencing review, says that review was independent by a disease specialist and a journal editor (specialist round 2 approved; prostate-editor-r2.json shows all prostate chapters approved), and keeps the prior scope verbatim after 'Earlier scope:'. No stale 'review pending' wording remains in the line. Algorithm content and all round-1 findings unchanged from the round-2 approval (all resolved).",
+   "checks": [
+    "EP-016",
+    "EP-001",
+    "EP-005",
+    "EP-006",
+    "EP-009",
+    "fidelity-to-sequencing-table",
+    "qualifiers-kept",
+    "label-status",
+    "trial-label-match",
+    "citation-adjacency",
+    "decision-changing-omissions",
+    "moved-text-unchanged",
+    "changelog-truthful",
+    "review-scope-line-accuracy",
+    "unchanged-since-prior-approval"
+   ],
+   "preferences_revision": "2026-12-14.1",
+   "preferences_sha256": "ad427e7142994479a7b71690aeb295df1e053671c417507821075b7a1708ca63",
+   "findings": [
     {
-      "role": "disease-specialist",
-      "reviewer_id": "/root/run176_specialist_review",
-      "status": "approved",
-      "content_hash": "69f88e4de6f33021d0051aeafffa550c8b5b2b49cace1f7e5d26c8dca924679e",
-      "reviewed_at": "2026-10-28T16:05:05Z",
-      "scope": "TALAPRO-3 efficacy, FDA/Pfizer 10/2026 indication and prescribing details, paired counseling, source ledger, and unchanged surrounding chapter boundaries.",
-      "checks": [
-        "EP-001 through EP-014 applied",
-        "Named comparators and setting boundaries",
-        "Planned duration/caps/stopping and DOR/nonreporting",
-        "Paired counseling and numbered citation traceability",
-        "Claim-ledger source locations and portable provenance",
-        "Regulatory, congress, and publication boundaries"
-      ],
-      "findings": [],
-      "preferences_revision": "2026-10-27.2",
-      "preferences_sha256": "bf6b06fe4f00cfc502135a6266062a4b23cdf0f2229506beb9c3231a85125970"
+     "id": "PR-SP-mhspc-1",
+     "severity": "minor",
+     "location": "Algorithm, triplet decision '? Triplet at presentation; tested vs ADT + docetaxel, not doublet' (author flag)",
+     "issue": "Clinically accurate and matches the table row 'De novo high-volume/high-risk and chemotherapy fit'. But the decision label is really an evidence caveat, and the actual choice (which ARPI partner goes with docetaxel) is left unstated.",
+     "fix": "Reword the decision as '? ARPI partner with docetaxel x6' and move the caveat into the parent branch: 'De novo high volume/high risk, docetaxel-fit; triplets beat ADT + docetaxel, not a doublet'.",
+     "status": "resolved",
+     "resolution": "Resolved: the parent branch now carries the comparator caveat, and the decision is '? Which triplet partner with docetaxel x6', with darolutamide (on label) and abiraterone (trial/guideline basis) branches. [^52] matches the chapter's docetaxel-intensification row, which cites [^1][^2][^52][^50] for the same statement."
     },
     {
-      "role": "journal-editor",
-      "reviewer_id": "/root/run176_editor_review",
-      "status": "approved",
-      "content_hash": "69f88e4de6f33021d0051aeafffa550c8b5b2b49cace1f7e5d26c8dca924679e",
-      "reviewed_at": "2026-10-28T16:05:37Z",
-      "scope": "Independent editorial review of TALAPRO-3 efficacy, FDA/Pfizer 10/2026 indication and prescribing details, paired counseling, source ledger, and unchanged surrounding chapter boundaries.",
-      "checks": [
-        "EP-001 through EP-014 applied",
-        "Specialist concision with decision-changing qualifications retained",
-        "Restrained emphasis",
-        "Comparator, design, duration and DOR boundaries retained",
-        "Counseling-ledger consistency",
-        "Numbered citations and portable provenance",
-        "Regulatory/congress/publication distinctions"
-      ],
-      "findings": [],
-      "preferences_revision": "2026-10-27.2",
-      "preferences_sha256": "bf6b06fe4f00cfc502135a6266062a4b23cdf0f2229506beb9c3231a85125970"
+     "id": "PR-SP-mhspc-2",
+     "severity": "minor",
+     "location": "Algorithm, 'Selected low-volume or oligometastatic' -> 'Add prostate RT or MDT ...[^2][^14]'",
+     "issue": "Faithful to the chapter bullet and its citations. Gap note: the chapter has no low-volume prostate-RT randomized source (e.g. STAMPEDE arm H), and PEACE-1's abiraterone analysis [^2] supports the RT node only weakly.",
+     "fix": "No algorithm change; route to currency gaps/research tasks.",
+     "status": "resolved",
+     "resolution": "Resolved: no algorithm change, as advised. The gap is recorded in docs/gu-reviews/currency-gaps-prostate.md (mHSPC row)."
     }
-  ]
+   ]
+  },
+  {
+   "role": "journal-editor",
+   "reviewer_id": "acb8ec5115d097249",
+   "status": "approved",
+   "content_hash": "bd99e5497c4b763751df4aa79c6fe6a771c68f27d87eea9241363143ea54ce20",
+   "reviewed_at": "2026-12-14T18:49:44-05:00",
+   "reviewed_at_basis": "modification time of docs/gu-reviews/rounds/prostate-testis-editor-r3.json",
+   "rounds": [
+    "docs/gu-reviews/rounds/prostate-testis-editor-r1.json",
+    "docs/gu-reviews/rounds/prostate-editor-r2.json",
+    "docs/gu-reviews/rounds/prostate-testis-editor-r3.json"
+   ],
+   "scope": "Journal-editor final confirmation, round 3. The only change since round 2 is the header \"Review scope:\" line. Verified: (1) the current content_hash matches algo-r3-hashes.json. (2) Putting the origin/main Review scope line back into the current evidence.md reproduces the round-2 content hash exactly, so the header line is the only byte change since round-2 approval. (3) The text after \"Earlier scope:\" is the original scope text, unchanged, except that the stale sentence \"Independent specialist/editor review pending.\" was dropped where it existed. (4) The new opening sentence matches what was reviewed (mCRPC also correctly records the pembrolizumab TMB-high ≥13 mut/Mb correction). Open minor findings from round 2 are carried forward unchanged. None blocks approval.",
+   "checks": [
+    "EP-016",
+    "EP-001",
+    "EP-002",
+    "EP-005",
+    "EP-006",
+    "concision",
+    "fellow-readability",
+    "terminology-consistency",
+    "citation-adjacency",
+    "merged-section-coherence",
+    "changelog-accuracy",
+    "header-review-scope-accuracy",
+    "no-other-change-since-r2"
+   ],
+   "preferences_revision": "2026-12-14.1",
+   "preferences_sha256": "ad427e7142994479a7b71690aeb295df1e053671c417507821075b7a1708ca63",
+   "findings": [
+    {
+     "id": "ED-mhspc-1",
+     "severity": "minor",
+     "location": "Algorithm, decision \"Triplet at presentation; tested vs ADT + docetaxel, not doublet\"",
+     "issue": "Author flag. The decision box combines a question with a caveat, so it does not read as a decision. Label status is also asymmetric: the darolutamide triplet is marked \"(on label)\" but the abiraterone triplet has no status.",
+     "fix": "Decision: \"? Which triplet partner\". Move the caveat into the parent branch, e.g. \"De novo high volume/high risk, docetaxel-fit; triplets tested vs ADT + docetaxel\". Mark the abiraterone triplet's label status per the chapter, or drop status from both (specialist to confirm).",
+     "status": "resolved",
+     "resolution": "Resolved: \"? Which triplet partner with docetaxel ×6\"; caveat in parent branch; both triplets carry status (on label; trial/guideline basis)."
+    },
+    {
+     "id": "ED-mhspc-2",
+     "severity": "minor",
+     "location": "Algorithm, capivasertib and doublet branch labels",
+     "issue": "\"Capivasertib + abiraterone/prednisone; OS not significant, shared decision\" (9 words) and \"Fit, most patients: ADT + ARPI doublet; trials not head-to-head\" (10 words) are long, and the doublet branch holds an action.",
+     "fix": "\"Capivasertib + abiraterone; OS not significant\". Branch \"Fit, most patients\" -> decision \"? ARPI doublet (not head-to-head)\".",
+     "status": "resolved",
+     "resolution": "Resolved."
+    },
+    {
+     "id": "ED-mhspc-3",
+     "severity": "minor",
+     "location": "## Upcoming research, \"PEACE-1 long-term survival (ESMO 2026)\" and \"CAPItello-281 updated survival (ESMO 2026)\"",
+     "issue": "The author brief names the PEACE-1 heading as an example to retitle. Both are mature survival updates of current treatments, and the CAPItello-281 update feeds an algorithm node (\"OS not significant\"), so \"Upcoming research\" is arguably a misplacement. The changelog correctly claims no retitling.",
+     "fix": "Either retitle and move both to Landmark evidence (\"PEACE-1 long-term survival\", with \"At ESMO 2026, ...\" in the first sentence), or record in the round response that they were kept under the Upcoming-research exemption on purpose.",
+     "status": "resolved",
+     "resolution": "Resolved (accepted reason): kept under the Upcoming-research exemption on purpose; placement question recorded for Alex in currency-gaps-prostate.md."
+    },
+    {
+     "id": "ED-mhspc-4",
+     "severity": "minor",
+     "location": "Bullet list between algorithm and table",
+     "issue": "The algorithm, bullet list and table restate the same sequence. The bullets carry some dosing detail.",
+     "fix": "No change in this pass. Flag for a later presentation pass.",
+     "status": "resolved",
+     "resolution": "Resolved (deferred, accepted)."
+    },
+    {
+     "id": "ED-mhspc-5",
+     "severity": "minor",
+     "location": "## Changelog, 2026-12-14 line",
+     "issue": "The new entry is appended at the bottom, below older entries, while the log's top entries run newest-first; a reader scanning the top will not see it. The text itself truthfully describes the edits (algorithm added; Therapy sequencing demoted in place to ### Sequencing across lines, text unchanged).",
+     "fix": "Move the 2026-12-14 line to the top of the Changelog, as the testis chapters do.",
+     "status": "resolved",
+     "resolution": "Resolved: 2026-12-14 line is at the top of the Changelog, appears once, and truthfully describes the original pass plus every round-1 change."
+    }
+   ]
+  }
+ ],
+ "prior_reviews": [
+  {
+   "role": "disease-specialist",
+   "reviewer_id": "/root/run176_specialist_review",
+   "status": "approved",
+   "content_hash": "69f88e4de6f33021d0051aeafffa550c8b5b2b49cace1f7e5d26c8dca924679e",
+   "reviewed_at": "2026-10-28T16:05:05Z",
+   "scope": "TALAPRO-3 efficacy, FDA/Pfizer 10/2026 indication and prescribing details, paired counseling, source ledger, and unchanged surrounding chapter boundaries.",
+   "checks": [
+    "EP-001 through EP-014 applied",
+    "Named comparators and setting boundaries",
+    "Planned duration/caps/stopping and DOR/nonreporting",
+    "Paired counseling and numbered citation traceability",
+    "Claim-ledger source locations and portable provenance",
+    "Regulatory, congress, and publication boundaries"
+   ],
+   "findings": [],
+   "preferences_revision": "2026-10-27.2",
+   "preferences_sha256": "bf6b06fe4f00cfc502135a6266062a4b23cdf0f2229506beb9c3231a85125970"
+  },
+  {
+   "role": "journal-editor",
+   "reviewer_id": "/root/run176_editor_review",
+   "status": "approved",
+   "content_hash": "69f88e4de6f33021d0051aeafffa550c8b5b2b49cace1f7e5d26c8dca924679e",
+   "reviewed_at": "2026-10-28T16:05:37Z",
+   "scope": "Independent editorial review of TALAPRO-3 efficacy, FDA/Pfizer 10/2026 indication and prescribing details, paired counseling, source ledger, and unchanged surrounding chapter boundaries.",
+   "checks": [
+    "EP-001 through EP-014 applied",
+    "Specialist concision with decision-changing qualifications retained",
+    "Restrained emphasis",
+    "Comparator, design, duration and DOR boundaries retained",
+    "Counseling-ledger consistency",
+    "Numbered citations and portable provenance",
+    "Regulatory/congress/publication distinctions"
+   ],
+   "findings": [],
+   "preferences_revision": "2026-10-27.2",
+   "preferences_sha256": "bf6b06fe4f00cfc502135a6266062a4b23cdf0f2229506beb9c3231a85125970"
+  }
+ ]
 }

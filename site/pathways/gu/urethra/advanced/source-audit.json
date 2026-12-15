@@ -2,7 +2,7 @@
   "schema_version": 1,
   "setting_id": "gu/urethra/advanced",
   "searched_at": "2026-10-21",
-  "review_scope": "2026-10-21 diagnostic/staging/workup, testing and practical-prescribing additions; prior audited trial readouts retained. Independent specialist/editor review pending.",
+  "review_scope": "2026-10-21 diagnostic/staging/workup, testing and practical-prescribing additions; prior audited trial readouts retained. Independent specialist/editor review pending. | 2026-12-14 algorithm pass (claude-author-gu-urothelial-algorithm-20261214): added the EP-016 treatment-algorithm figure at the top of Treatment selection and sequencing, restating the chapter's sequencing rows with their existing citations and merged Therapy sequencing into it as \"Sequencing across lines\" unchanged; no clinical content changed; review dates unchanged; independent review pending. | 2026-12-14 round-1 revision (claude-author-gu-urothelial-algorithm-20261214): algorithm revised to address round-1 specialist and editor findings, restating existing chapter content; algo-src ledger stubs completed where a duplicate full entry exists. Commercial tests TMB-H threshold corrected to ≥13 mut/Mb against the current KEYTRUDA DailyMed label, Sections 1.8 and 1.18, read 2026-12-14. | 2026-12-14 round-2: the TMB ≥13 statement cites source 10 alone; claim citation_numbers updated.",
   "queries": [
     {
       "query": "urethral squamous chemotherapy radiation 5 fluorouracil mitomycin Cohen",
@@ -129,6 +129,17 @@
       "access": "full-text",
       "retrieved_at": "2026-10-21",
       "location": "§§1,2.1–2.3,5.1–5.2: FGFR3 testing, line eligibility, dose titration and eye/phosphate monitoring"
+    },
+    {
+      "title": "KEYTRUDA US prescribing information, DailyMed setid 9333c79b-d487-4538-a9f0-71b91a02b287, revised 10/2026",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=9333c79b-d487-4538-a9f0-71b91a02b287",
+      "location": "Sections 1.8 and 1.18 (Indications): MSI-H/dMMR and TMB-H ≥13 mut/Mb, each by an FDA-authorized test; unresectable or metastatic solid tumors progressed after prior treatment with no satisfactory alternative. DailyMed page shows Revised 10/2026 (updated 2026-10-16); coordinator reported a 2026-11-02 publication of the same setid.",
+      "access": "full-text (DailyMed label; Indications sections read)",
+      "pmid": null,
+      "doi": null,
+      "retrieved_at": "2026-12-14",
+      "id": "keytruda-dailymed-20261214",
+      "citation_number": 10
     }
   ],
   "claims": [
@@ -715,15 +726,17 @@
     },
     {
       "id": "handbook-20261021-24",
-      "text": "| MSI/dMMR or TMB testing | FDA-authorized testing can identify tissue-agnostic pembrolizumab eligibility after progression and no satisfactory alternative: MSI-H/dMMR or TMB ≥10 mutations/Mb in unresectable/metastatic disease. [^6] | Not proof of urethral-specific efficacy; record assay, specimen and line/alternative-treatment requirements. [^6] |",
+      "text": "| MSI/dMMR or TMB testing | FDA-authorized testing can identify tissue-agnostic pembrolizumab eligibility after progression and no satisfactory alternative: MSI-H/dMMR or TMB ≥13 mutations/Mb in unresectable/metastatic disease. [^10] | Not proof of urethral-specific efficacy; record assay, specimen and line/alternative-treatment requirements. [^6] |",
       "source_ids": [
-        "handbook-pembro-6"
+        "handbook-pembro-6",
+        "keytruda-dailymed-20261214"
       ],
       "citation_numbers": [
-        6
+        6,
+        10
       ],
       "location": "Clinical section; exact supporting source sections in source records",
-      "verification": "source-verified",
+      "verification": "author-source-checked-review-pending",
       "limitations": []
     },
     {
@@ -980,6 +993,22 @@
       "limitations": [
         "Urethral-specific efficacy not established; histology-based application of UC label/guidance."
       ]
+    },
+    {
+      "id": "algo-1",
+      "file": "evidence.md",
+      "section": "Treatment selection and sequencing",
+      "text": "Advanced primary urethral carcinoma: Expert pathology review: histology and location; Histology and extent; Locally advanced urothelial; Cisplatin-based systemic therapy → Definitive surgery; retrospective evidence; Locally advanced squamous; 5-FU + mitomycin with RT 45–55 Gy (off label) (Cohen earlier series); Response after chemoradiation; Persistent or recurrent disease; Specialist salvage review; Prostatic urethral urothelial; Invasion and BCG response; Ta/Tis, no stromal invasion; TURP + BCG; Stromal/ductal involvement, or BCG failure; Surgery discussion; Distant metastatic urothelial; Advanced urothelial options by label, or trial; Adenocarcinoma or other rare histology; Individualized histology-directed multidisciplinary plan; Relapse after prior multimodality therapy; Any histology; Reassess histology, prior therapy, fitness; histology-directed therapy; MSI-H/dMMR or TMB ≥13 mut/Mb, FDA-authorized test; Pembrolizumab ≤24 months after prior treatment, no satisfactory alternative (tissue-agnostic label)",
+      "source_ids": [
+        "local-1",
+        "local-2",
+        "local-3",
+        "handbook-urethra-5",
+        "handbook-pembro-6",
+        "keytruda-dailymed-20261214"
+      ],
+      "location": "Algorithm restates sequencing table rows; see cited source locations",
+      "verification": "author-source-checked-review-pending"
     }
   ],
   "readouts": [

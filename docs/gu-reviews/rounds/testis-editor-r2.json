@@ -1,0 +1,262 @@
+[
+ {
+  "role": "journal-editor",
+  "chapter": "gu/testis/metastatic-gct",
+  "content_hash": "c36a642970493bee13a79486f4341a2ef974bbff848174d43b70f5e4b9e28ac1",
+  "status": "approved",
+  "scope": "Journal-editor review, round 2 (testis). Read docs/gu-reviews/fixes-testis-r1.md, the revised algorithm, the Treatment selection and sequencing section and the Changelog for each chapter. Checked each round-1 editor finding against the revised text or the author's stated reason, the readability of the revised tree as rendered by build_wiki.py, and that the 2026-12-14 changelog line is at the top, appears once, and truthfully describes the edits. Content hash recomputed with validate_reviews.content_hash; it matches algo-r2-hashes-kidney-testis-supportive.json. Clinical correctness (including the specialist's major fixes in stage-I-gct and relapsed-refractory) is left to the disease specialist. The rest of the chapter was not re-reviewed.",
+  "checks": [
+   "EP-016",
+   "EP-001",
+   "EP-002",
+   "EP-005",
+   "EP-006",
+   "concision",
+   "fellow-readability",
+   "terminology-consistency",
+   "citation-adjacency",
+   "merged-section-coherence",
+   "changelog-accuracy"
+  ],
+  "preferences_revision": "2026-12-14.1",
+  "preferences_sha256": "ad427e7142994479a7b71690aeb295df1e053671c417507821075b7a1708ca63",
+  "findings": [
+   {
+    "id": "ED-mgct-1",
+    "severity": "minor",
+    "location": "Algorithm, node \"Response assessment -> Residual-mass management\"",
+    "issue": "This node is a sibling of the IGCCCG decision under the root, so it renders as a parallel branch rather than as the step after chemotherapy.",
+    "fix": "Make it a top-level line headed \"After chemotherapy: response assessment -> Residual-mass management\", as in stage IS–II, or append it to each regimen chain.",
+    "status": "resolved",
+    "resolution": "Resolved: \"After chemotherapy: response assessment -> Residual-mass management\" is a top-level line, so it no longer renders as a parallel branch."
+   },
+   {
+    "id": "ED-mgct-2",
+    "severity": "minor",
+    "location": "Algorithm, node \"BEP × 3 (fixed 3 cycles)\"",
+    "issue": "Redundant wording.",
+    "fix": "\"BEP × 3, fixed course\".",
+    "status": "resolved",
+    "resolution": "Resolved: \"BEP × 3, fixed course\"."
+   }
+  ]
+ },
+ {
+  "role": "journal-editor",
+  "chapter": "gu/testis/relapsed-refractory",
+  "content_hash": "60699a77615cadccba705c9f22f36a9b79d3152e86999add5983fbf550ffd4fd",
+  "status": "approved",
+  "scope": "Journal-editor review, round 2 (testis). Read docs/gu-reviews/fixes-testis-r1.md, the revised algorithm, the Treatment selection and sequencing section and the Changelog for each chapter. Checked each round-1 editor finding against the revised text or the author's stated reason, the readability of the revised tree as rendered by build_wiki.py, and that the 2026-12-14 changelog line is at the top, appears once, and truthfully describes the edits. Content hash recomputed with validate_reviews.content_hash; it matches algo-r2-hashes-kidney-testis-supportive.json. Clinical correctness (including the specialist's major fixes in stage-I-gct and relapsed-refractory) is left to the disease specialist. The rest of the chapter was not re-reviewed.",
+  "checks": [
+   "EP-016",
+   "EP-001",
+   "EP-002",
+   "EP-005",
+   "EP-006",
+   "concision",
+   "fellow-readability",
+   "terminology-consistency",
+   "citation-adjacency",
+   "merged-section-coherence",
+   "changelog-accuracy"
+  ],
+  "preferences_revision": "2026-12-14.1",
+  "preferences_sha256": "ad427e7142994479a7b71690aeb295df1e053671c417507821075b7a1708ca63",
+  "findings": [
+   {
+    "id": "ED-rr-1",
+    "severity": "minor",
+    "location": "Algorithm, red label {TIP} on \"TIP or VIP (selected GIP) × 4\"",
+    "issue": "Author flag. A red label reading \"TIP\" next to the regimen \"TIP\" looks like a regimen name, not a trial. The Landmark row is \"TIP long-term cohort\".",
+    "fix": "Use \"{TIP long-term cohort}\", or an author-year label if the validator accepts it.",
+    "status": "resolved",
+    "resolution": "Resolved: {TIP long-term cohort} on a TIP-only node; VIP/GIP is a separate node."
+   },
+   {
+    "id": "ED-rr-2",
+    "severity": "minor",
+    "location": "Algorithm, node \"Residual resectable disease: surgical consolidation, incl. subcentimeter\"",
+    "issue": "It is a sibling of the salvage-strategy decision, so it renders in parallel rather than after salvage.",
+    "fix": "Chain it after each salvage action, or relabel it \"After salvage: resect residual disease, incl. subcentimeter[^1]\".",
+    "status": "resolved",
+    "resolution": "Resolved: residual resection is chained after each salvage regimen."
+   },
+   {
+    "id": "ED-rr-3",
+    "severity": "minor",
+    "location": "Selection table and TIP dosing table (pre-existing, outside this pass)",
+    "issue": "Missing spaces affect readability: \"Usually4 cycles\", \"every21 days\", \"Ifosfamide1200 mg/m²\", \"checkedOctober19,2026\", \"pegfilgrastim6 mg day6\". This is not caused by this pass and does not block approval.",
+    "fix": "Fix in a presentation-only pass (no clinical review date change).",
+    "status": "resolved",
+    "resolution": "Resolved (deferred, accepted): pre-existing table spacing is outside this pass, as round 1 advised; leave it for a presentation-only pass."
+   }
+  ]
+ },
+ {
+  "role": "journal-editor",
+  "chapter": "gu/testis/residual-mass",
+  "content_hash": "f302704ede77a98dbe1c1b4a1b874b44b3b17e6884776295769026406e76ea13",
+  "status": "approved",
+  "scope": "Journal-editor review, round 2 (testis). Read docs/gu-reviews/fixes-testis-r1.md, the revised algorithm, the Treatment selection and sequencing section and the Changelog for each chapter. Checked each round-1 editor finding against the revised text or the author's stated reason, the readability of the revised tree as rendered by build_wiki.py, and that the 2026-12-14 changelog line is at the top, appears once, and truthfully describes the edits. Content hash recomputed with validate_reviews.content_hash; it matches algo-r2-hashes-kidney-testis-supportive.json. Clinical correctness (including the specialist's major fixes in stage-I-gct and relapsed-refractory) is left to the disease specialist. The rest of the chapter was not re-reviewed.",
+  "checks": [
+   "EP-016",
+   "EP-001",
+   "EP-002",
+   "EP-005",
+   "EP-006",
+   "concision",
+   "fellow-readability",
+   "terminology-consistency",
+   "citation-adjacency",
+   "merged-section-coherence",
+   "changelog-accuracy"
+  ],
+  "preferences_revision": "2026-12-14.1",
+  "preferences_sha256": "ad427e7142994479a7b71690aeb295df1e053671c417507821075b7a1708ca63",
+  "findings": [
+   {
+    "id": "ED-rm-1",
+    "severity": "minor",
+    "location": "Algorithm, first branch \"Rising markers\"",
+    "issue": "The generic branch overlaps the later \"Seminoma, rising hCG or convincing progression\" branch. The sequencing row it restates is \"Rising markers after first-line treatment\".",
+    "fix": "\"Rising markers after first line\" -> \"Salvage systemic pathway[^1]\".",
+    "status": "resolved",
+    "resolution": "Resolved: \"Rising markers after first line\"."
+   },
+   {
+    "id": "ED-rm-2",
+    "severity": "minor",
+    "location": "Selection table (pre-existing, outside this pass)",
+    "issue": "Missing spaces: \"at least2 months\", \"approximately6 weeks\", \"within6–8 weeks\". This does not block approval.",
+    "fix": "Fix in a presentation-only pass.",
+    "status": "resolved",
+    "resolution": "Resolved (deferred, accepted): leave for a presentation-only pass."
+   }
+  ]
+ },
+ {
+  "role": "journal-editor",
+  "chapter": "gu/testis/stage-I-gct",
+  "content_hash": "454aa38d1c27b5163b1904058410c466d891ddd0c83fe466d93ddf9c93a23fac",
+  "status": "approved",
+  "scope": "Journal-editor review, round 2 (testis). Read docs/gu-reviews/fixes-testis-r1.md, the revised algorithm, the Treatment selection and sequencing section and the Changelog for each chapter. Checked each round-1 editor finding against the revised text or the author's stated reason, the readability of the revised tree as rendered by build_wiki.py, and that the 2026-12-14 changelog line is at the top, appears once, and truthfully describes the edits. Content hash recomputed with validate_reviews.content_hash; it matches algo-r2-hashes-kidney-testis-supportive.json. Clinical correctness (including the specialist's major fixes in stage-I-gct and relapsed-refractory) is left to the disease specialist. The rest of the chapter was not re-reviewed.",
+  "checks": [
+   "EP-016",
+   "EP-001",
+   "EP-002",
+   "EP-005",
+   "EP-006",
+   "concision",
+   "fellow-readability",
+   "terminology-consistency",
+   "citation-adjacency",
+   "merged-section-coherence",
+   "changelog-accuracy"
+  ],
+  "preferences_revision": "2026-12-14.1",
+  "preferences_sha256": "ad427e7142994479a7b71690aeb295df1e053671c417507821075b7a1708ca63",
+  "findings": [
+   {
+    "id": "ED-s1-1",
+    "severity": "minor",
+    "location": "Algorithm, root \"Orchiectomy; markers normalized; conventional staging negative\" vs branch \"Persistently elevated or rising AFP/hCG\" under \"? Histology\"",
+    "issue": "The root asserts normalized markers, while a child branch handles non-normalized markers under a decision labelled Histology. These contradict each other.",
+    "fix": "Root: \"Orchiectomy; conventional staging negative\" -> \"? Markers after orchiectomy\" with \"Rising/persistent -> Not stage I; stage IS\" and \"Normalized -> ? Histology ...\".",
+    "status": "resolved",
+    "resolution": "Resolved: root is \"Orchiectomy; conventional staging negative\", then a \"? Markers after orchiectomy\" gate before histology."
+   }
+  ]
+ },
+ {
+  "role": "journal-editor",
+  "chapter": "gu/testis/stage-is-ii",
+  "content_hash": "18a5d272bc8b57771bacb7ee1790cce8471923244ac74cdc21b92a4fed304954",
+  "status": "approved",
+  "scope": "Journal-editor review, round 2 (testis). Read docs/gu-reviews/fixes-testis-r1.md, the revised algorithm, the Treatment selection and sequencing section and the Changelog for each chapter. Checked each round-1 editor finding against the revised text or the author's stated reason, the readability of the revised tree as rendered by build_wiki.py, and that the 2026-12-14 changelog line is at the top, appears once, and truthfully describes the edits. Content hash recomputed with validate_reviews.content_hash; it matches algo-r2-hashes-kidney-testis-supportive.json. Clinical correctness (including the specialist's major fixes in stage-I-gct and relapsed-refractory) is left to the disease specialist. The rest of the chapter was not re-reviewed.",
+  "checks": [
+   "EP-016",
+   "EP-001",
+   "EP-002",
+   "EP-005",
+   "EP-006",
+   "concision",
+   "fellow-readability",
+   "terminology-consistency",
+   "citation-adjacency",
+   "merged-section-coherence",
+   "changelog-accuracy"
+  ],
+  "preferences_revision": "2026-12-14.1",
+  "preferences_sha256": "ad427e7142994479a7b71690aeb295df1e053671c417507821075b7a1708ca63",
+  "findings": [
+   {
+    "id": "ED-s2-1",
+    "severity": "minor",
+    "location": "Algorithm, three separate top-level roots",
+    "issue": "\"Systemic chemotherapy by IGCCCG risk\" in the first tree does not visibly connect to the separate \"IGCCCG chemotherapy gate\" tree. The seminoma alternatives also start with \"Or ...\".",
+    "fix": "Label the gate \"? IGCCCG chemotherapy gate (from chemotherapy branches)\". Drop the leading \"Or\": \"RT after radiation-oncology review: IIA 30 Gy, IIB 36 Gy\".",
+    "status": "resolved",
+    "resolution": "Resolved: now one tree. All chemotherapy entry points lead into the IGCCCG decision, each regimen chains to restaging and the residual-mass pathway, and the leading \"Or\" is gone."
+   },
+   {
+    "id": "ED-s2-2",
+    "severity": "minor",
+    "location": "Selection table (pre-existing, outside this pass)",
+    "issue": "Missing spaces: \"IIA30 Gy, IIB36 Gy\", \"nodes1–3 cm\", \"approximately6 weeks\", \"up to2 cycles\". This does not block approval.",
+    "fix": "Fix in a presentation-only pass.",
+    "status": "resolved",
+    "resolution": "Resolved (deferred, accepted): leave for a presentation-only pass."
+   },
+   {
+    "id": "ED-s2-3",
+    "severity": "minor",
+    "location": "Algorithm, branch \"Chemotherapy: stage IS (contralateral tumor excluded), marker-positive NSGCT (not primary RPLND) or seminoma IIA/B\"",
+    "issue": "The merged entry branch is about 18 words, more than twice the label target. All its qualifiers matter, so this does not block approval.",
+    "fix": "Optional: \"Chemotherapy: stage IS, marker-positive NSGCT, or seminoma IIA/B\", keeping \"contralateral tumor excluded\" in the IGCCCG decision or the repeat-markers branch.",
+    "status": "open"
+   }
+  ]
+ },
+ {
+  "role": "journal-editor",
+  "chapter": "gu/testis/survivorship",
+  "content_hash": "ff634eacaafc09f410195b7e00cafbc2f60a206605e57d84d5fe1c240a85b14b",
+  "status": "approved",
+  "scope": "Journal-editor review, round 2 (testis). Read docs/gu-reviews/fixes-testis-r1.md, the revised algorithm, the Treatment selection and sequencing section and the Changelog for each chapter. Checked each round-1 editor finding against the revised text or the author's stated reason, the readability of the revised tree as rendered by build_wiki.py, and that the 2026-12-14 changelog line is at the top, appears once, and truthfully describes the edits. Content hash recomputed with validate_reviews.content_hash; it matches algo-r2-hashes-kidney-testis-supportive.json. Clinical correctness (including the specialist's major fixes in stage-I-gct and relapsed-refractory) is left to the disease specialist. The rest of the chapter was not re-reviewed.",
+  "checks": [
+   "EP-016",
+   "EP-001",
+   "EP-002",
+   "EP-005",
+   "EP-006",
+   "concision",
+   "fellow-readability",
+   "terminology-consistency",
+   "citation-adjacency",
+   "merged-section-coherence",
+   "changelog-accuracy"
+  ],
+  "preferences_revision": "2026-12-14.1",
+  "preferences_sha256": "ad427e7142994479a7b71690aeb295df1e053671c417507821075b7a1708ca63",
+  "findings": [
+   {
+    "id": "ED-surv-1",
+    "severity": "minor",
+    "location": "## Changelog 2026-12-14 line; source-audit.json",
+    "issue": "The changelog says the figure restates \"the sequencing table\", but the surveillance branches restate the EAU follow-up schedules in Surveillance (as review_scope correctly says). The source-audit diff also reflows every existing claim's JSON arrays (whitespace only, about 100 lines). The changelog does not mention this. It is harmless, but it hides the real change in review.",
+    "fix": "Changelog: \"restating the care-component table and EAU follow-up schedules\". Optional: revert the whitespace-only reflow so the audit diff shows only algo-1 and the review_scope sentence.",
+    "status": "resolved",
+    "resolution": "Resolved: changelog says \"care-component table and the EAU follow-up schedules\"; the source-audit diff now shows only algo-1 and the review_scope sentence (15+/1-)."
+   },
+   {
+    "id": "ED-surv-2",
+    "severity": "minor",
+    "location": "Algorithm, node \"Handoff to primary care; scans ending is not discharge\"",
+    "issue": "Awkward phrasing.",
+    "fix": "\"Handoff to primary care; end of scans is not discharge[^1]\".",
+    "status": "resolved",
+    "resolution": "Resolved: \"end of scans is not discharge\"; prevention, fertility and handoff are top-level lines."
+   }
+  ]
+ }
+]

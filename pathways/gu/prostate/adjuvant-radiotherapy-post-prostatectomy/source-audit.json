@@ -613,6 +613,23 @@
       "limitations": [
         "Independent review revision; source-specific access boundaries retained."
       ]
+    },
+    {
+      "id": "algo-1",
+      "file": "evidence.md",
+      "section": "Treatment selection and sequencing",
+      "text": "Adjuvant radiotherapy after radical prostatectomy: Postoperative PSA and pathology; Adverse pathology, pN0, undetectable PSA; PSA surveillance -> Early salvage RT if recurrence criteria met (ARTISTIC; RADICALS-RT; RAVES; GETUG-AFU 17); Exceptional postoperative risk, after multidisciplinary review; Consider adjuvant RT; weigh durable urinary and sexual toxicity; Persistent PSA, pN1 or imaging-detected recurrence; Go to persistent-PSA/pN1 or salvage RT chapter; Not established for pN0 with undetectable PSA; Systemic therapy; Not established: routine adjuvant ADT, ARPI or PARP inhibitor Revised 2026-12-14 after round-1 independent review: worded the systemic-therapy node as not established, named the destination chapter and ordered citations.",
+      "source_ids": [
+        "durations-pmid-38583574",
+        "durations-pmid-33002437",
+        "durations-pmid-33002438",
+        "durations-pmid-33002431",
+        "legacy-5",
+        "legacy-6",
+        "handbook-eau-clinical"
+      ],
+      "location": "Algorithm restates sequencing table rows; see cited source locations",
+      "verification": "author-source-checked-review-pending"
     }
   ],
   "readouts": [],
@@ -620,7 +637,7 @@
     "Unchanged legacy content has not been recertified in this scoped update.",
     "Post-RP MMAI source PMID41436315 has corrigendum PMID42816308 (2026-09-30); correction text unavailable. Source-adjacent caveat added; no assay-directed omission rule endorsed."
   ],
-  "review_scope": "2026-10-21 practical clinical chapter additions; independent review pending. Preserve earlier scoped claims and access limitations.",
+  "review_scope": "2026-10-21 practical clinical chapter additions; independent review pending. Preserve earlier scoped claims and access limitations. 2026-12-14 GU algorithm pass (EP-016): added the treatment-algorithm figure at the top of Treatment selection and sequencing, restating the chapter's sequencing rows with their existing citations, and merged the duplicate sequencing section; no clinical content changed; review dates unchanged; independent review pending. 2026-12-14 round-1 algorithm revision after independent specialist and editor review: worded the systemic-therapy node as not established, named the destination chapter and ordered citations.",
   "searched_at": "2026-10-21",
   "regimens": [
     {

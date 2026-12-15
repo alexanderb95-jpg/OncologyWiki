@@ -2,7 +2,7 @@
   "schema_version": 1,
   "setting_id": "gu/testis/residual-mass",
   "searched_at": "2026-10-21",
-  "review_scope": "2026-10-21 diagnostic/staging/workup, testing and practical-prescribing additions; prior audited trial readouts retained. Independent specialist/editor review pending.",
+  "review_scope": "2026-10-21 diagnostic/staging/workup, testing and practical-prescribing additions; prior audited trial readouts retained. Independent specialist/editor review pending. | 2026-12-14 algorithm pass (claude-author-gu-kidney-testis-algorithm-20261214): added the EP-016 treatment-algorithm figure at the top of Treatment selection and sequencing, restating the chapter's sequencing rows with their existing citations, and merged the duplicate Therapy sequencing section; revised after round-1 specialist and editor review; no clinical content changed; review dates unchanged; independent re-review pending.",
   "queries": [
     {
       "query": "PAPMET",
@@ -764,6 +764,19 @@
       "location": "Clinical section; exact supporting source sections in source records",
       "verification": "source-verified",
       "limitations": []
+    },
+    {
+      "id": "algo-1",
+      "file": "evidence.md",
+      "section": "Treatment selection and sequencing",
+      "text": "Residual mass after chemotherapy for germ cell tumor: Restaging CT and serial AFP/hCG after chemotherapy; Histology and markers; Rising markers after first line; Salvage systemic pathway; resectable exceptions by expert team; Seminoma, normal markers, mass ≤3 cm; Imaging and marker surveillance; Seminoma, normal markers, mass >3 cm; FDG-PET ≥2 months after chemotherapy; PET negative; Reassuring; surveillance; PET positive, no mass growth; Repeat PET in about 6 weeks; specialist review; Seminoma, progression without hCG rise; Biopsy if feasible -> Salvage assessment; NSGCT after first line, markers normal/normalizing, residual >1 cm; Resection at experienced center, 6–8 wk after last cycle; NSGCT after first line, CR or subcentimeter residual; Surveillance or selected resection; NSGCT after salvage or high-dose chemotherapy; Resect residuals, including subcentimeter; Enlarging mass, falling or normal markers; Suspect growing teratoma; urgent expert surgery; Resected pathology; Necrosis or mature/postpubertal teratoma, complete; Surveillance; no further chemotherapy; Viable GCT; Individualized review; chemotherapy not automatic",
+      "source_ids": [
+        "local-1",
+        "local-2",
+        "local-3"
+      ],
+      "location": "Algorithm restates sequencing table rows; see cited source locations",
+      "verification": "author-source-checked-review-pending"
     }
   ],
   "readouts": [

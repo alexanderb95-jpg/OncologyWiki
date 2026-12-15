@@ -2,7 +2,7 @@
   "schema_version": 1,
   "setting_id": "gu/penile/advanced",
   "searched_at": "2026-10-28",
-  "review_scope": "2026-10-28 FDA TMB-H threshold/approval-status correction and paired counseling; prior audited scopes and trial readouts retained. Unchanged clinical content is not recertified.",
+  "review_scope": "2026-10-28 FDA TMB-H threshold/approval-status correction and paired counseling; prior audited scopes and trial readouts retained. Unchanged clinical content is not recertified. | 2026-12-14 algorithm pass (claude-author-gu-urothelial-algorithm-20261214): added the EP-016 treatment-algorithm figure at the top of Treatment selection and sequencing, restating the chapter's sequencing rows with their existing citations and merged Therapy sequencing into it as \"Sequencing across lines\" unchanged; no clinical content changed; review dates unchanged; independent review pending. | 2026-12-14 round-1 revision (claude-author-gu-urothelial-algorithm-20261214): algorithm revised to address round-1 specialist and editor findings, restating existing chapter content; algo-src ledger stubs completed where a duplicate full entry exists.",
   "queries": [
     {
       "query": "paclitaxel ifosfamide cisplatin penile phase II Pagliaro",
@@ -926,6 +926,21 @@
       "limitations": [
         "Conference abstract supports only reported analysis. No new prescribing approval inferred. Unchanged legacy claims not recertified."
       ]
+    },
+    {
+      "id": "algo-1",
+      "file": "evidence.md",
+      "section": "Treatment selection and sequencing",
+      "text": "Advanced penile squamous cell carcinoma: Disease extent and fitness; Chemo-fit cN3, or selected bulky/bilateral cN2, M0; Cisplatin/taxane induction, e.g. TIP ×4 q3–4 wk (phase 2) → Restage (Pagliaro TIP); Response to induction; Responding or nonprogressing, resectable; Consolidative residual nodal resection; Nonresponse or progression; Reconsider surgery; trial or palliation; cN3, unfit for multiagent chemotherapy; Preoperative chemoradiation/radiation or palliation; no debulking-first surgery; Distant metastatic (M1); Platinum triplet or less intensive doublet by fitness; After platinum; Progression after platinum; Trial; symptom-directed RT, supportive care; no bleomycin (pulmonary toxicity); Recurrence after perioperative platinum; Trial assessment and goals-of-care review; MSI-H/dMMR or TMB ≥13 mut/Mb, FDA-authorized test; Pembrolizumab ≤24 months if no satisfactory alternative (tissue-agnostic label)",
+      "source_ids": [
+        "local-1",
+        "local-2",
+        "handbook-penile-5",
+        "handbook-pembro-6",
+        "fda-pembro-tmbh-20261016"
+      ],
+      "location": "Algorithm restates sequencing table rows; see cited source locations",
+      "verification": "author-source-checked-review-pending"
     }
   ],
   "readouts": [

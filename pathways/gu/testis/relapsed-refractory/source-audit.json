@@ -2,7 +2,7 @@
   "schema_version": 1,
   "setting_id": "gu/testis/relapsed-refractory",
   "searched_at": "2026-10-21",
-  "review_scope": "2026-10-21 diagnostic/staging/workup, testing and practical-prescribing additions; prior audited trial readouts retained. Independent specialist/editor review pending.",
+  "review_scope": "2026-10-21 diagnostic/staging/workup, testing and practical-prescribing additions; prior audited trial readouts retained. Independent specialist/editor review pending. | 2026-12-14 algorithm pass (claude-author-gu-kidney-testis-algorithm-20261214): added the EP-016 treatment-algorithm figure at the top of Treatment selection and sequencing, restating the chapter's sequencing rows with their existing citations, and merged the duplicate Therapy sequencing section; revised after round-1 specialist and editor review; no clinical content changed; review dates unchanged; independent re-review pending.",
   "queries": [
     {
       "query": "PAPMET",
@@ -1023,6 +1023,22 @@
       "limitations": [
         "Conference abstract supports only reported analysis. No new prescribing approval inferred. Unchanged legacy claims not recertified."
       ]
+    },
+    {
+      "id": "algo-1",
+      "file": "evidence.md",
+      "section": "Treatment selection and sequencing",
+      "text": "Relapsed or refractory germ cell tumor: Expert pathology review; full prior-treatment history; IPFSG risk; Relapse context; First relapse after cisplatin, experienced center; Salvage strategy (no proven superiority); Conventional-dose salvage, 4 cycles q21d + G-CSF; TIP -> Resect residual disease, incl. subcentimeter (TIP long-term cohort); VIP or selected GIP -> Resect residual disease, incl. subcentimeter; High-dose approach; Mobilization -> Sequential high-dose carboplatin/etoposide + stem cells -> Resect residual disease (TI-CE); Two conventional-dose courses already used; High-dose therapy if eligible and not given; Late relapse NSGCT (>2 years); Rapidly rising hCG; Induction salvage chemotherapy -> Surgery; Resectable; Complete surgery; Unresectable; Biopsy; treat by current histology; Platinum-refractory or after high-dose failure; Trial; gemcitabine/oxaliplatin-based; resect if completely feasible",
+      "source_ids": [
+        "local-1",
+        "local-2",
+        "local-3",
+        "local-4",
+        "local-5",
+        "local-6"
+      ],
+      "location": "Algorithm restates sequencing table rows; see cited source locations",
+      "verification": "author-source-checked-review-pending"
     }
   ],
   "readouts": [

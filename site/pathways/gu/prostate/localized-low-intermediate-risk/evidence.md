@@ -6,7 +6,7 @@ Owner: Alex / GU clinic
 Purpose: Select surveillance or definitive local treatment and identify when short-course ADT adds value
 Status: source-reviewed core pathway — EAU 2026, ProtecT 15-year outcomes and RTOG 0815; 2026 long-term update explicitly conference-only
 
-Review scope: 2026-10-26 added definitive-RT MARCAP interpretation only.  2026-10-21 new diagnosis/staging/workup organization, commercial-test decision context, prescribing and monitoring additions; prior clinical text retained with its existing source-specific limitations. Independent review status is recorded separately; no blanket recertification of legacy outcomes.
+Review scope: 2026-12-14: treatment-selection algorithm and merged sequencing section independently reviewed by a disease specialist and a journal editor. Earlier scope: 2026-10-26 added definitive-RT MARCAP interpretation only.  2026-10-21 new diagnosis/staging/workup organization, commercial-test decision context, prescribing and monitoring additions; prior clinical text retained with its existing source-specific limitations. Independent review status is recorded separately; no blanket recertification of legacy outcomes.
 
 ## Diagnosis
 
@@ -60,6 +60,33 @@ See [Commercial tests — assay comparison and primary studies](../commercial-te
 
 ## Treatment selection and sequencing
 
+```algorithm
+title: Localized low- and intermediate-risk prostate cancer (EAU risk groups)
+? Risk group and life expectancy
+  - Asymptomatic, life expectancy <10 years
+    Watchful waiting, symptom-directed[^2]
+  - Low risk, life expectancy >10 years
+    Active surveillance with defined biopsy, MRI, PSA plan[^2]
+      ? New PSA or MRI concern on AS
+        - Before changing treatment
+          Repeat MRI or biopsy; PSA/MRI change alone not a trigger[^2]
+  - Selected favorable intermediate, low-volume GG2, no cribriform/intraductal
+    AS or definitive treatment after counseling[^2]
+  - Intermediate risk, fit for definitive therapy
+    ? RP or RT by urinary, sexual, bowel tradeoffs
+      - Radical prostatectomy
+        RP -> Persistent PSA, pN1 or BCR: postoperative pathway[^2][^6]
+      - Favorable intermediate, RT selected
+        RT alone, no automatic ADT; LDR brachytherapy if good urinary function[^2]
+      - Unfavorable intermediate, RT selected
+        RT + 4–6 months ADT; no OS gain in primary report {RTOG 0815}[^2][^4] -> Set ADT stop date; bone/metabolic baseline[^2][^6]
+? Not established equivalent care
+  - Focal or whole-gland ablation
+    Trial or registry; equivalence to RP/RT not established[^2]
+  - ADT monotherapy
+    Not standard curative treatment[^2]
+```
+
 | Group | Preferred discussion | Course / eligibility boundary |
 |---|---|---|
 | Low risk, >10-year life expectancy | AS with a defined biopsy/MRI/PSA plan.[^2] | Treatment can be deferred while curability is retained; do not substitute unstructured PSA checks for surveillance.[^2] |
@@ -72,7 +99,7 @@ See [Commercial tests — assay comparison and primary studies](../commercial-te
 
 ADT monotherapy is not standard curative treatment for asymptomatic low/intermediate-risk localized disease.[^2]
 
-## Therapy sequencing
+### Sequencing across lines
 
 | Branch | Next step |
 |---|---|
@@ -185,6 +212,7 @@ EAU 2026 classification Table 4.3, treatment §§6.2.1 and 6.3.1–2, and follow
 22. [Kishan et al. ADT use and duration with definitive radiotherapy. Lancet Oncology](https://doi.org/10.1016/S1470-2045(21)00705-1). [PMID 35051385](https://pubmed.ncbi.nlm.nih.gov/35051385/). Abstract Methods, Findings and Interpretation. primary PubMed abstract only. No PMCID in PubMed metadata. Publisher DOI full-text attempt inaccessible. Retrieved 2026-10-26.
 
 ## Changelog
+- 2026-12-14: Added the treatment-algorithm figure (EP-016), restating the sequencing table, and merged the duplicate sequencing section without changing clinical text. After round-1 independent review, shortened the ADT stop-date step. Independent review pending.
 - 2026-10-26: Added definitive-RT MARCAP context with risk-specific applicability and paired counseling. Existing intermediate-risk treatment guidance and other evidence were not re-audited.
 - 2026-10-21: Reorganized into diagnostic, staging, workup and commercial-test sections; added setting-specific prescribing, regulatory boundaries, monitoring/holds and paired counseling. Newly added practical material source-checked; independent specialist/editor review required before publication. Unchanged legacy claims retain their previous audit scope.
 - 2026-10-21: Added disease-state definition/reference scope and reviewed Landmark evidence planned treatment duration, stopping rules and DOR applicability; added verified responder-subset outcomes where available, with explicit source-access limits. Existing efficacy and toxicity estimates were not otherwise re-audited.

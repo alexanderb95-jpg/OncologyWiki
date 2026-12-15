@@ -1,7 +1,7 @@
 # Germ-cell tumors → Surveillance and survivorship after cure
 
 Last reviewed: 2026-10-28
-Review scope: Histology-specific biology, stage/risk prognosis and the decision impact of RPLND; prior surveillance and late-effect content retained. Independent specialist/editor review completed.
+Review scope: 2026-12-14: treatment-selection algorithm independently reviewed by a disease specialist and a journal editor. Earlier scope: Histology-specific biology, stage/risk prognosis and the decision impact of RPLND; prior surveillance and late-effect content retained. Independent specialist/editor review completed.
 Next review: 2027-01-26
 Owner: GU clinic
 Purpose: Separate relapse surveillance from lifelong treatment-effect prevention and a written care plan
@@ -45,6 +45,27 @@ These are group-level outcomes at the cited readouts, not individual predictions
 | miR-371a-3p / commercial miRNA testing | Promising detection of viable seminoma and nonseminomatous GCT; use within validation/research pathways rather than to independently omit established imaging, chemotherapy or residual-mass surgery. [^6] | EAU identifies unresolved laboratory standardization, availability and prognostic validation; teratoma does not express this marker. A negative result cannot exclude teratoma. [^6] |
 
 ## Treatment selection and sequencing
+
+```algorithm
+title: Testicular germ cell tumor survivorship
+Written treatment summary: histology, stage, IGCCCG, exposures[^1][^4]
+  ? Oncologic surveillance by population
+    - Stage I seminoma on surveillance
+      Markers + MRI (experienced center) or CT, EAU schedule {TRISST}[^1][^2]
+    - Stage I seminoma after carboplatin or RT
+      Markers + MRI or CT, EAU schedule[^1]
+    - Stage I NSGCT on surveillance
+      Markers + MRI or CT, more intensive if LVI-positive[^1]
+    - CR after adjuvant or good/intermediate-risk advanced therapy
+      Markers + MRI or CT; thoracic imaging if lung metastases[^1]
+    - Poor risk, incomplete remission or complex salvage
+      Individualized specialist follow-up[^1]
+    - Resected teratoma
+      Retain uro-oncology follow-up[^1]
+Long-term prevention: BP, lipids, testosterone, lifestyle[^1][^3]
+Fertility and sexual health review before testosterone therapy[^1][^4]
+Handoff to primary care; end of scans is not discharge[^1]
+```
 
 | Care component | Plan | Boundary |
 |---|---|---|
@@ -155,6 +176,7 @@ EAU 2026 follow-up §7.1/Tables8–10 and §7.2 were read in full. The table abo
 
 ## Changelog
 
+- 2026-12-14: Added the management-algorithm figure (EP-016), restating the care-component table and the EAU follow-up schedules, and revised it after round-1 review, without changing clinical text. Independent review pending.
 - 2026-10-28: Added clinically relevant seminoma-versus-NSGCT biology, stage/IGCCCG outcome estimates, and source-specific RPLND effects and limitations; updated paired counseling and claim ledger.
 - 2026-10-26: Presentation update. Made takeaway/interpretation explicit in landmark evidence tables, retaining cited outcomes, applicability limits and clinical review dates.
 - 2026-10-21: Added source-verified staging, workup, commercial-testing boundaries and practical regimen/monitoring sections; reorganized diagnosis/treatment headings and updated paired counseling. Scope is these additions; unchanged legacy outcomes are not re-certified.

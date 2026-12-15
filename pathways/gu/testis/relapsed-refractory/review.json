@@ -1,57 +1,174 @@
 {
-  "author_ids": [
-    "/root",
-    "/root/esmo_bladder_expansion",
-    "/root/esmo_kidney_expansion",
-    "/root/esmo_prostate_expansion",
-    "/root/renal_other_author",
-    "/root/takeaways_nonprostate"
-  ],
-  "reviews": [
+ "author_ids": [
+  "/root",
+  "/root/esmo_bladder_expansion",
+  "/root/esmo_kidney_expansion",
+  "/root/esmo_prostate_expansion",
+  "/root/renal_other_author",
+  "/root/takeaways_nonprostate",
+  "abbc1488a6affef2a",
+  "a5c722c05e62815e7",
+  "a7180b7187f65de7d",
+  "claude-coordinator-gu-algo-20261214"
+ ],
+ "reviews": [
+  {
+   "role": "disease-specialist",
+   "reviewer_id": "a3cc23c7f3d4680d4",
+   "status": "approved",
+   "content_hash": "3e3b5064f887a54de291f9ed7350f8d8eee5b065193b1d35df44b3a815730e16",
+   "reviewed_at": "2026-12-14T18:50:29-05:00",
+   "reviewed_at_basis": "modification time of docs/gu-reviews/rounds/testis-specialist-r3.json",
+   "rounds": [
+    "docs/gu-reviews/rounds/testis-specialist-r1.json",
+    "docs/gu-reviews/rounds/testis-specialist-r2.json",
+    "docs/gu-reviews/rounds/testis-specialist-r3.json"
+   ],
+   "scope": "Round 3 final confirmation (disease specialist, testicular GCT). Only change since my round-2 approval (hash 60699a77...) is the 'Review scope:' header line. Verified by copying the chapter, restoring the origin/main 'Review scope:' line, and recomputing validate_reviews.content_hash: it reproduces the round-2 hash exactly, so nothing else in the hashed content changed. Current content_hash recomputed and matches algo-r3-hashes.json. New line checked: it begins '2026-12-14: treatment-selection algorithm and merged sequencing section independently reviewed by a disease specialist and a journal editor', keeps the prior scope verbatim after 'Earlier scope:', and drops the stale 'Independent specialist/editor review pending.' The review claim is accurate: specialist round 2 (testis-specialist-r2.json) and editor round 2 (testis-editor-r2.json) both approved the round-2 hash. The earlier scope here did not contain the 'pending' sentence; it is kept verbatim.",
+   "checks": [
+    "EP-010",
+    "EP-016",
+    "header-review-scope-accuracy",
+    "no-other-change-since-r2"
+   ],
+   "preferences_revision": "2026-12-14.1",
+   "preferences_sha256": "ad427e7142994479a7b71690aeb295df1e053671c417507821075b7a1708ca63",
+   "findings": [
     {
-      "role": "disease-specialist",
-      "reviewer_id": "/root/esmo_specialist_review",
-      "status": "approved",
-      "content_hash": "e80aa74ad7297ae4bdc71331d2c48695f0eb850904db97af3b47864e526511d8",
-      "reviewed_at": "2026-10-27T20:49:13.683118+00:00",
-      "scope": "Ixotatug vedotin new table, counseling and ledger against independently retrieved1210RO original abstract. Mixed tumor sites,10 efficacy-evaluable of12 treated, DOR and adverse events verified. Later presentation discrepancies explicitly unresolved and not pooled. Unchanged legacy clinical content excluded.",
-      "checks": [
-        "EP-004 independent retrieval and reading of primary abstract Methods, Results and tables; journal abstract access limits retained",
-        "EP-005 named comparators, population, evaluability denominators and endpoint definitions verified",
-        "EP-006 planned cycles, duration and caps distinguished from observed exposure and response duration; absent data not invented",
-        "EP-009 negative superiority results not treated as equivalence; exploratory signals not treated as established benefit",
-        "EP-010 separate specialist execution independent of authors; paired counseling checked",
-        "EP-012 treatment takeaway and consequential uncertainty preserved",
-        "EP-014 meeting/year, conference versus journal status and selected coverage boundaries verified"
-      ],
-      "findings": [
-        {
-          "id": "IXOTATUG-MIXED-SITES",
-          "severity": "major",
-          "status": "resolved",
-          "resolution": "Table and phrase now identify9 testicular,2 ovarian and1 extragonadal tumor."
-        }
-      ],
-      "preferences_revision": "2026-10-27.2",
-      "preferences_sha256": "bf6b06fe4f00cfc502135a6266062a4b23cdf0f2229506beb9c3231a85125970"
+     "id": "ALG-SP-rr-1",
+     "severity": "major",
+     "location": "Algorithm, branch 'Late relapse NSGCT (>2 years)' -> 'Complete surgery if feasible; biopsy unresectable disease[^1]'",
+     "issue": "Dropped decision-changing qualifier. The chapter's sequencing row states 'rapidly rising hCG may require induction salvage before surgery'[^1] (EAU 2026 6.3.6). As drawn, a fellow would send a resectable late relapse with rapidly rising hCG straight to surgery, whereas the chapter (and standard practice) gives salvage chemotherapy first. This changes who receives chemotherapy before surgery.",
+     "fix": "Add under the late-relapse branch: '- Rapidly rising hCG' / 'Induction salvage chemotherapy, then surgery[^1]' (or append '; rapidly rising hCG: salvage chemotherapy first' to the existing node).",
+     "status": "resolved",
+     "resolution": "Resolved: late-relapse branch now splits into rapidly rising hCG -> induction salvage chemotherapy -> surgery, resectable -> complete surgery, unresectable -> biopsy and treat by current histology, all [^1], matching the chapter row."
     },
     {
-      "role": "journal-editor",
-      "reviewer_id": "/root/conference_ui",
-      "status": "approved",
-      "content_hash": "e80aa74ad7297ae4bdc71331d2c48695f0eb850904db97af3b47864e526511d8",
-      "reviewed_at": "2026-10-27T20:48:58.421111+00:00",
-      "preferences_revision": "2026-10-27.2",
-      "preferences_sha256": "bf6b06fe4f00cfc502135a6266062a4b23cdf0f2229506beb9c3231a85125970",
-      "scope": "Ixotatug vedotin GCT early-phase original-abstract addition, paired counseling and source ledger, including explicit later-readout mismatch limitation. All unchanged legacy claims excluded from recertification.",
-      "checks": [
-        "Read editorial preference revision 2026-10-27.2 and review workflow.",
-        "Reviewed concise specialist wording, explicit population and comparator, treatment-duration/DOR reporting and consequential uncertainty without unnecessary emphasis.",
-        "Read new clinical rows and paired counseling against their ledger entries and cached original congress abstract Methods/Results/Conclusions for editorial applicability. Independent specialist review remains responsible for full clinical verification.",
-        "Checked new citation numbers resolve, source-adjacent citations and source-access limitations are retained, and no conference result is promoted to a new regulatory indication.",
-        "Checked negative results, subgroup analyses, phase I/II signals and journal companions are clearly distinguished from confirmatory practice evidence."
-      ],
-      "findings": []
+     "id": "ALG-SP-rr-2",
+     "severity": "minor",
+     "location": "Algorithm, node 'TIP or VIP (selected GIP) x 4, q21d, with G-CSF {TIP}'",
+     "issue": "The {TIP} label (Gleeson 2024 TIP long-term cohort, [^3]) supports TIP only, not VIP or GIP, and as a red label reading 'TIP' beside 'TIP or VIP' it looks like a regimen name rather than a trial. The cohort was favorable-risk enriched (87/104 MSKCC favorable), a limit the Landmark table keeps.",
+     "fix": "Rename the label to the Landmark row name, e.g. {TIP long-term cohort}, and attach it to TIP only (e.g. 'TIP {TIP long-term cohort}[^3][^6] or VIP / selected GIP[^1]').",
+     "status": "resolved",
+     "resolution": "Resolved: label is {TIP long-term cohort} (Landmark row name) on a TIP-only node [^3][^6]; VIP/selected GIP is a separate node cited [^1]."
+    },
+    {
+     "id": "ALG-SP-rr-3",
+     "severity": "minor",
+     "location": "Algorithm, branch 'Platinum-refractory or after high-dose failure'",
+     "issue": "Merges two sequencing rows faithfully; the chapter's 'complete resection if feasible' and 'avoid repeating an ineffective regimen' qualifiers are condensed to 'selected surgery'. Not decision-changing.",
+     "fix": "Optional: 'Trial; gemcitabine/oxaliplatin-based; resect if completely feasible[^1]'.",
+     "status": "resolved",
+     "resolution": "Resolved: now 'Trial; gemcitabine/oxaliplatin-based; resect if completely feasible[^1]'."
     }
-  ]
+   ]
+  },
+  {
+   "role": "journal-editor",
+   "reviewer_id": "acb8ec5115d097249",
+   "status": "approved",
+   "content_hash": "3e3b5064f887a54de291f9ed7350f8d8eee5b065193b1d35df44b3a815730e16",
+   "reviewed_at": "2026-12-14T18:49:44-05:00",
+   "reviewed_at_basis": "modification time of docs/gu-reviews/rounds/prostate-testis-editor-r3.json",
+   "rounds": [
+    "docs/gu-reviews/rounds/prostate-testis-editor-r1.json",
+    "docs/gu-reviews/rounds/testis-editor-r2.json",
+    "docs/gu-reviews/rounds/prostate-testis-editor-r3.json"
+   ],
+   "scope": "Journal-editor final confirmation, round 3. The only change since round 2 is the header \"Review scope:\" line. Verified: (1) the current content_hash matches algo-r3-hashes.json. (2) Putting the origin/main Review scope line back into the current evidence.md reproduces the round-2 content hash exactly, so the header line is the only byte change since round-2 approval. (3) The text after \"Earlier scope:\" is the original scope text, unchanged, except that the stale sentence \"Independent specialist/editor review pending.\" was dropped where it existed. (4) The new opening sentence matches what was reviewed (mCRPC also correctly records the pembrolizumab TMB-high ≥13 mut/Mb correction). Open minor findings from round 2 are carried forward unchanged. None blocks approval.",
+   "checks": [
+    "EP-016",
+    "EP-001",
+    "EP-002",
+    "EP-005",
+    "EP-006",
+    "concision",
+    "fellow-readability",
+    "terminology-consistency",
+    "citation-adjacency",
+    "merged-section-coherence",
+    "changelog-accuracy",
+    "header-review-scope-accuracy",
+    "no-other-change-since-r2"
+   ],
+   "preferences_revision": "2026-12-14.1",
+   "preferences_sha256": "ad427e7142994479a7b71690aeb295df1e053671c417507821075b7a1708ca63",
+   "findings": [
+    {
+     "id": "ED-rr-1",
+     "severity": "minor",
+     "location": "Algorithm, red label {TIP} on \"TIP or VIP (selected GIP) × 4\"",
+     "issue": "Author flag. A red label reading \"TIP\" next to the regimen \"TIP\" looks like a regimen name, not a trial. The Landmark row is \"TIP long-term cohort\".",
+     "fix": "Use \"{TIP long-term cohort}\", or an author-year label if the validator accepts it.",
+     "status": "resolved",
+     "resolution": "Resolved: {TIP long-term cohort} on a TIP-only node; VIP/GIP is a separate node."
+    },
+    {
+     "id": "ED-rr-2",
+     "severity": "minor",
+     "location": "Algorithm, node \"Residual resectable disease: surgical consolidation, incl. subcentimeter\"",
+     "issue": "It is a sibling of the salvage-strategy decision, so it renders in parallel rather than after salvage.",
+     "fix": "Chain it after each salvage action, or relabel it \"After salvage: resect residual disease, incl. subcentimeter[^1]\".",
+     "status": "resolved",
+     "resolution": "Resolved: residual resection is chained after each salvage regimen."
+    },
+    {
+     "id": "ED-rr-3",
+     "severity": "minor",
+     "location": "Selection table and TIP dosing table (pre-existing, outside this pass)",
+     "issue": "Missing spaces affect readability: \"Usually4 cycles\", \"every21 days\", \"Ifosfamide1200 mg/m²\", \"checkedOctober19,2026\", \"pegfilgrastim6 mg day6\". This is not caused by this pass and does not block approval.",
+     "fix": "Fix in a presentation-only pass (no clinical review date change).",
+     "status": "resolved",
+     "resolution": "Resolved (deferred, accepted): pre-existing table spacing is outside this pass, as round 1 advised; leave it for a presentation-only pass."
+    }
+   ]
+  }
+ ],
+ "prior_reviews": [
+  {
+   "role": "disease-specialist",
+   "reviewer_id": "/root/esmo_specialist_review",
+   "status": "approved",
+   "content_hash": "e80aa74ad7297ae4bdc71331d2c48695f0eb850904db97af3b47864e526511d8",
+   "reviewed_at": "2026-10-27T20:49:13.683118+00:00",
+   "scope": "Ixotatug vedotin new table, counseling and ledger against independently retrieved1210RO original abstract. Mixed tumor sites,10 efficacy-evaluable of12 treated, DOR and adverse events verified. Later presentation discrepancies explicitly unresolved and not pooled. Unchanged legacy clinical content excluded.",
+   "checks": [
+    "EP-004 independent retrieval and reading of primary abstract Methods, Results and tables; journal abstract access limits retained",
+    "EP-005 named comparators, population, evaluability denominators and endpoint definitions verified",
+    "EP-006 planned cycles, duration and caps distinguished from observed exposure and response duration; absent data not invented",
+    "EP-009 negative superiority results not treated as equivalence; exploratory signals not treated as established benefit",
+    "EP-010 separate specialist execution independent of authors; paired counseling checked",
+    "EP-012 treatment takeaway and consequential uncertainty preserved",
+    "EP-014 meeting/year, conference versus journal status and selected coverage boundaries verified"
+   ],
+   "findings": [
+    {
+     "id": "IXOTATUG-MIXED-SITES",
+     "severity": "major",
+     "status": "resolved",
+     "resolution": "Table and phrase now identify9 testicular,2 ovarian and1 extragonadal tumor."
+    }
+   ],
+   "preferences_revision": "2026-10-27.2",
+   "preferences_sha256": "bf6b06fe4f00cfc502135a6266062a4b23cdf0f2229506beb9c3231a85125970"
+  },
+  {
+   "role": "journal-editor",
+   "reviewer_id": "/root/conference_ui",
+   "status": "approved",
+   "content_hash": "e80aa74ad7297ae4bdc71331d2c48695f0eb850904db97af3b47864e526511d8",
+   "reviewed_at": "2026-10-27T20:48:58.421111+00:00",
+   "preferences_revision": "2026-10-27.2",
+   "preferences_sha256": "bf6b06fe4f00cfc502135a6266062a4b23cdf0f2229506beb9c3231a85125970",
+   "scope": "Ixotatug vedotin GCT early-phase original-abstract addition, paired counseling and source ledger, including explicit later-readout mismatch limitation. All unchanged legacy claims excluded from recertification.",
+   "checks": [
+    "Read editorial preference revision 2026-10-27.2 and review workflow.",
+    "Reviewed concise specialist wording, explicit population and comparator, treatment-duration/DOR reporting and consequential uncertainty without unnecessary emphasis.",
+    "Read new clinical rows and paired counseling against their ledger entries and cached original congress abstract Methods/Results/Conclusions for editorial applicability. Independent specialist review remains responsible for full clinical verification.",
+    "Checked new citation numbers resolve, source-adjacent citations and source-access limitations are retained, and no conference result is promoted to a new regulatory indication.",
+    "Checked negative results, subgroup analyses, phase I/II signals and journal companions are clearly distinguished from confirmatory practice evidence."
+   ],
+   "findings": []
+  }
+ ]
 }

@@ -1,48 +1,164 @@
 {
-  "reviews": [
+ "author_ids": [
+  "/root",
+  "/root/renal_other_author",
+  "/root/takeaways_nonprostate",
+  "abbc1488a6affef2a",
+  "a5c722c05e62815e7",
+  "a7180b7187f65de7d",
+  "claude-coordinator-gu-algo-20261214"
+ ],
+ "reviews": [
+  {
+   "role": "disease-specialist",
+   "reviewer_id": "a2907f4bf490ebd41",
+   "status": "approved",
+   "content_hash": "6f5a19c1c872b0fa0e5e9e3d0163f3bd94d2cdfc48149a34544b94db1d51135d",
+   "reviewed_at": "2026-12-14T18:50:14-05:00",
+   "reviewed_at_basis": "modification time of docs/gu-reviews/rounds/urothelial-specialist-r3.json",
+   "rounds": [
+    "docs/gu-reviews/rounds/urothelial-specialist-r1.json",
+    "docs/gu-reviews/rounds/urothelial-specialist-r2.json",
+    "docs/gu-reviews/rounds/urothelial-specialist-r3.json"
+   ],
+   "scope": "Round 3 final confirmation (urothelial disease specialist). Recomputed content hash with validate_reviews.content_hash; it matches algo-r3-hashes.json. Read the 'Round 2' section of fixes-urothelial-r1.md. Verified the variant [^14] citation and pages against the EAU 2026 MIBC PDF (pdftotext, page footers), read 2026-12-14. Verified the urethra [^10] citation and its ledger claim. Checked the coordinator's rewritten header 'Review scope:' line against git diff origin/main. Round-2 statuses carried forward unchanged except where noted. Rest of chapter not re-reviewed.",
+   "checks": [
+    "EP-016",
+    "EP-001",
+    "EP-004",
+    "EP-005",
+    "EP-006",
+    "fidelity-to-sequencing-table",
+    "qualifiers-retained",
+    "label-status",
+    "trial-label-match",
+    "citation-support",
+    "decision-changing-omissions",
+    "moved-text-unchanged",
+    "changelog-accuracy"
+   ],
+   "preferences_revision": "2026-12-14.1",
+   "preferences_sha256": "ad427e7142994479a7b71690aeb295df1e053671c417507821075b7a1708ca63",
+   "findings": [
     {
-      "role": "disease-specialist",
-      "reviewer_id": "/root/takeaway_specialist",
-      "status": "approved",
-      "content_hash": "710c12dde102f0b9e6226257306f7b81b35cf7bd9b535e836b5e0ede6062852f",
-      "reviewed_at": "2026-10-26T15:11:59.467802+00:00",
-      "preferences_revision": "2026-10-26.3",
-      "preferences_sha256": "a19bf8d926bb6f141246c312095afce5af48350d4053b54e5f5005fcddb214e9",
-      "scope": "Presentation-only landmark evidence header relabeling and changelog. Compared final evidence, paired phrase and ledger against pre-edit baseline. Retained clinical content is not newly recertified; NCCN bibliography completeness is not certified.",
-      "checks": [
-        "EP-001, EP-004, EP-005, EP-006, EP-009, EP-012 and EP-013 read and applied within scope",
-        "No numerical outcome, comparator, duration, applicability qualification or source citation changed",
-        "Paired phrase and clinical ledger unchanged",
-        "Clinical review dates retained; source-access limits retained"
-      ],
-      "findings": []
+     "id": "URO-SP-ure-1",
+     "severity": "major",
+     "location": "Algorithm, 'Previously treated MSI-H/dMMR or TMB-H' -> pembrolizumab; and Commercial tests row 'MSI/dMMR or TMB testing' (line 39), which decides this node",
+     "issue": "Two problems. (1) The node drops the biomarker cut-off and the 'no satisfactory alternative treatment' requirement. (2) The chapter's cut-off is outdated. The current KEYTRUDA label (DailyMed setid 9333c79b-d487-4538-a9f0-71b91a02b287, effective 2026-10-16, Indications revised 10/2026, Sections 1.8 and 1.18) defines TMB-H as >=13 mut/Mb by an FDA-authorized test. The chapter's Commercial tests row says >=10 mut/Mb, citing [^6]. Following the chapter would select patients the label no longer covers.",
+     "fix": "Relabel the branch 'MSI-H/dMMR or TMB >=13 mut/Mb (FDA test), prior treatment, no satisfactory alternative'. Correct the Commercial tests row to >=13 mut/Mb after re-reading KEYTRUDA Section 1.18, and update the [^6] retrieval date. This is a source-verified clinical correction, so record its scope and changelog.",
+     "status": "resolved",
+     "round2": "The algorithm branch now reads 'MSI-H/dMMR or TMB >=13 mut/Mb, FDA-authorized test', with 'after prior treatment, no satisfactory alternative' in the node. The Commercial tests row is corrected from >=10 to >=13 mutations/Mb, citing new source 10. Source 10 and its ledger entry keytruda-dailymed-20261214 name setid 9333c79b-d487-4538-a9f0-71b91a02b287, Sections 1.8 and 1.18. This matches my own Section 1 read: effectiveTime 2026-10-16, Indications revised 10/2026; the DailyMed SPL list shows the 2026-11-02 publication of the same setid. The claim handbook-20261021-24 now carries the corrected text and is marked author-source-checked-review-pending. The changelog and review_scope record the correction; the remaining residuals are in URO-SP-ure-3."
     },
     {
-      "role": "journal-editor",
-      "reviewer_id": "/root/takeaway_editor",
-      "status": "approved",
-      "content_hash": "710c12dde102f0b9e6226257306f7b81b35cf7bd9b535e836b5e0ede6062852f",
-      "reviewed_at": "2026-10-26T15:15:38.657000+00:00",
-      "scope": "Scoped editorial review of landmark/key evidence table headings and cited takeaway reorganization against /tmp/handbook-takeaway-baseline. Checked current table text, retained outcome/duration/comparator cells, paired phrase preservation and presentation provenance mappings where added. Does not recertify legacy claims or NCCN bibliography completeness.",
-      "checks": [
-        "EP-001 concise specialist utility",
-        "EP-002 restrained emphasis",
-        "EP-004 source-adjacent citation preservation",
-        "EP-005 comparator and applicability limits retained",
-        "EP-006 planned duration and DOR unchanged",
-        "EP-009 interpretation does not imply equivalence or causality",
-        "EP-012 explicit takeaway/interpretation table content",
-        "EP-013 no claim of completed NCCN audit",
-        "Inspected changed row structure and interpretation in context; no new malformed landmark row found"
-      ],
-      "findings": [],
-      "preferences_revision": "2026-10-26.3",
-      "preferences_sha256": "a19bf8d926bb6f141246c312095afce5af48350d4053b54e5f5005fcddb214e9"
+     "id": "URO-SP-ure-2",
+     "severity": "minor",
+     "location": "Algorithm, '? Metastatic relapse - Any histology'",
+     "issue": "This branch and 'Distant metastatic urothelial' above it overlap.",
+     "fix": "Optional: merge them, or label the relapse branch 'After prior multimodality therapy'.",
+     "status": "resolved",
+     "round2": "Relapse decision retitled '? Relapse after prior multimodality therapy'."
+    },
+    {
+     "id": "URO-SP-ure-3",
+     "severity": "minor",
+     "location": "source-audit.json claim handbook-20261021-24; Commercial tests row [^6][^10]",
+     "issue": "Three residuals from the TMB correction. (1) The claim lists source_ids for [^6] and [^10], but citation_numbers is still [6]. (2) [^6] is the Merck PDF read 2026-10-21, the read that produced >=10; it remains co-cited on the >=13 statement, although only [^10] is verified for the threshold. (3) The protected header 'Review scope' line does not mention the 2026-12-14 correction; that is Alex's call.",
+     "fix": "Add 10 to citation_numbers. Either cite [^10] alone for the TMB threshold or re-read [^6] and update its date. Alex to decide on the header scope line.",
+     "status": "resolved",
+     "round3": "Verified. The >=13 mutations/Mb statement cites [^10] alone, and [^6] remains only on the limitations cell. Claim handbook-20261021-24 has citation_numbers [6, 10] and source_ids including keytruda-dailymed-20261214, its text matches the chapter, and it is marked author-source-checked-review-pending. Source 10 matches DailyMed setid 9333c79b-d487-4538-a9f0-71b91a02b287, Sections 1.8 and 1.18. The header scope line now records the correction."
+    },
+    {
+     "id": "URO-SP-hdr-1",
+     "severity": "minor",
+     "location": "Header 'Review scope:' line",
+     "issue": "Header 'Review scope:' line checked against the diff. It is accurate in content: it names the actual 2026-12-14 scope, keeps the earlier scope after 'Earlier scope:', and drops the stale 'review pending' clause where one existed. Two cautions. (a) The phrase 'independently reviewed by a disease specialist and a journal editor' is true only once both final-hash approvals are recorded; the coordinator should not publish if the editor's round-3 approval is missing. (b) For the merged section, the review checked that the moved text is unchanged; it did not re-certify that text clinically. This is a minor wording point (URO-SP-hdr-1).",
+     "fix": "Optional: write 'merged sequencing section (text unchanged)'. Confirm the editor's final-hash approval is recorded before publication.",
+     "status": "open"
     }
-  ],
-  "author_ids": [
-    "/root",
-    "/root/renal_other_author",
-    "/root/takeaways_nonprostate"
-  ]
+   ]
+  },
+  {
+   "role": "journal-editor",
+   "reviewer_id": "a6a3e105c1f5eda63",
+   "status": "approved",
+   "content_hash": "6f5a19c1c872b0fa0e5e9e3d0163f3bd94d2cdfc48149a34544b94db1d51135d",
+   "reviewed_at": "2026-12-14T18:49:34-05:00",
+   "reviewed_at_basis": "modification time of docs/gu-reviews/rounds/uro-kidney-supportive-editor-r3.json",
+   "rounds": [
+    "docs/gu-reviews/rounds/uro-kidney-supportive-editor-r1.json",
+    "docs/gu-reviews/rounds/uro-kidney-supportive-editor-r2.json",
+    "docs/gu-reviews/rounds/uro-kidney-supportive-editor-r3.json"
+   ],
+   "scope": "Round 3 final confirmation. Diffed every file in the chapter directory against a byte copy taken at my round-2 approval. Read 'Round 2' in fixes-urothelial-r1.md. Rebuilt in a scratch copy: build_wiki.py passed; check_chapter_draft.py shows only pre-existing messages. Content hash recomputed; matches algo-r3-hashes.json. Header 'Review scope:' line read: begins with the 2026-12-14 independent-review statement, keeps the old scope after 'Earlier scope:', and no longer says review is pending. Citation-only fix confirmed: the ≥13 mut/Mb statement in Commercial tests now cites [^10] alone; the limitations cell keeps [^6]; ledger claim text matches and cites 6 and 10; changelog records it. Header adds the TMB correction, which is accurate, and the stale 'review pending' is gone. No other changes.",
+   "checks": [
+    "EP-016",
+    "EP-001",
+    "EP-002",
+    "EP-005",
+    "EP-006",
+    "concision (labels about 8 words)",
+    "terminology consistency with chapter",
+    "trial-label and citation adjacency",
+    "merged Sequencing across lines coherence",
+    "changelog accuracy",
+    "rendered HTML figure (scratch build)",
+    "header review-scope line accuracy",
+    "no other changes since round 2",
+    "content hash matched coordinator"
+   ],
+   "preferences_revision": "2026-12-14.1",
+   "preferences_sha256": "ad427e7142994479a7b71690aeb295df1e053671c417507821075b7a1708ca63",
+   "findings": [
+    {
+     "id": "ALG-ED-urethra-advanced-1",
+     "severity": "minor",
+     "location": "Algorithm, node 'TURP + BCG; stromal/ductal invasion or BCG failure: surgery'",
+     "issue": "A conditional is packed into an action label; hard to scan.",
+     "fix": "Make it 'TURP + BCG' with a child '? Stromal/ductal invasion or BCG failure' -> 'Surgery', keeping [^1].",
+     "status": "open"
+    }
+   ]
+  }
+ ],
+ "prior_reviews": [
+  {
+   "role": "disease-specialist",
+   "reviewer_id": "/root/takeaway_specialist",
+   "status": "approved",
+   "content_hash": "710c12dde102f0b9e6226257306f7b81b35cf7bd9b535e836b5e0ede6062852f",
+   "reviewed_at": "2026-10-26T15:11:59.467802+00:00",
+   "preferences_revision": "2026-10-26.3",
+   "preferences_sha256": "a19bf8d926bb6f141246c312095afce5af48350d4053b54e5f5005fcddb214e9",
+   "scope": "Presentation-only landmark evidence header relabeling and changelog. Compared final evidence, paired phrase and ledger against pre-edit baseline. Retained clinical content is not newly recertified; NCCN bibliography completeness is not certified.",
+   "checks": [
+    "EP-001, EP-004, EP-005, EP-006, EP-009, EP-012 and EP-013 read and applied within scope",
+    "No numerical outcome, comparator, duration, applicability qualification or source citation changed",
+    "Paired phrase and clinical ledger unchanged",
+    "Clinical review dates retained; source-access limits retained"
+   ],
+   "findings": []
+  },
+  {
+   "role": "journal-editor",
+   "reviewer_id": "/root/takeaway_editor",
+   "status": "approved",
+   "content_hash": "710c12dde102f0b9e6226257306f7b81b35cf7bd9b535e836b5e0ede6062852f",
+   "reviewed_at": "2026-10-26T15:15:38.657000+00:00",
+   "scope": "Scoped editorial review of landmark/key evidence table headings and cited takeaway reorganization against /tmp/handbook-takeaway-baseline. Checked current table text, retained outcome/duration/comparator cells, paired phrase preservation and presentation provenance mappings where added. Does not recertify legacy claims or NCCN bibliography completeness.",
+   "checks": [
+    "EP-001 concise specialist utility",
+    "EP-002 restrained emphasis",
+    "EP-004 source-adjacent citation preservation",
+    "EP-005 comparator and applicability limits retained",
+    "EP-006 planned duration and DOR unchanged",
+    "EP-009 interpretation does not imply equivalence or causality",
+    "EP-012 explicit takeaway/interpretation table content",
+    "EP-013 no claim of completed NCCN audit",
+    "Inspected changed row structure and interpretation in context; no new malformed landmark row found"
+   ],
+   "findings": [],
+   "preferences_revision": "2026-10-26.3",
+   "preferences_sha256": "a19bf8d926bb6f141246c312095afce5af48350d4053b54e5f5005fcddb214e9"
+  }
+ ]
 }

@@ -1,1 +1,237 @@
-{"author_ids":["/root","/root/run2355_author","/root/mcrpc_author_oct26","/root/prostate_author","/root/duration_author_oct26","/root/pet_author_oct26","/root/takeaways_nonprostate"],"reviews":[{"role":"disease-specialist","reviewer_id":"/root/run2355_final_specialist","status":"approved","content_hash":"72770b9093870980cb07675a1a8a0f26fe6a4149ad55ce8105adf9b8da744269","reviewed_at":"2026-10-29T04:11:22Z","scope":"Final mCRPC evidence, paired counseling and source audit, including separate historical/current JNJ-6143 readouts, primary presenter-deck dose, duration, DOR, safety and investigational boundaries.","checks":["EP-001 through EP-014 applied","92/92 active claim-ledger entries resolve exactly; numbered citations and source IDs resolve","Official 13-page JNJ-6143 presenter deck independently read","N=105, RP2D 50 mg once daily in 21-day cycles, cohort denominators, PSA50/90, ORR, DCR, DOR and safety footnote verified","No fixed total course, randomized comparator, approval or standard-of-care status inferred","March abstract preserved under a distinct stable readout ID"],"findings":[],"preferences_revision":"2026-10-27.2","preferences_sha256":"bf6b06fe4f00cfc502135a6266062a4b23cdf0f2229506beb9c3231a85125970"},{"role":"journal-editor","reviewer_id":"/root/run2355_final_editor","status":"approved","content_hash":"72770b9093870980cb07675a1a8a0f26fe6a4149ad55ce8105adf9b8da744269","reviewed_at":"2026-10-29T04:11:50Z","scope":"Full final mCRPC evidence, paired phrase and source audit, with primary-deck verification, historical readout boundary, exact claim-ledger pointers, duration/DOR distinctions and specialist concision.","checks":["EP-001 through EP-014 applied","92/92 active claim-ledger entries resolve exactly with no missing source IDs","Numbered source-adjacent citations and paired counseling checked","Primary-deck dose, cycle, denominators, outcomes, DOR, follow-up and safety footnote retained","March abstract remains distinct rather than pooled or silently replaced","No approval or standard-of-care inference; restrained emphasis and concise specialist style"],"findings":[{"id":"JNJ-STALE-SNAPSHOT","severity":"critical","status":"resolved","resolution":"Current estimates now use the official September 21 presenter-deck analysis while preserving the March abstract under a separate stable readout ID."},{"id":"LEDGER-LOCATION-INTEGRITY","severity":"major","status":"resolved","resolution":"All active mCRPC ledger claims now point exactly to current chapter or paired-phrase text."}],"preferences_revision":"2026-10-27.2","preferences_sha256":"bf6b06fe4f00cfc502135a6266062a4b23cdf0f2229506beb9c3231a85125970"}]}
+{
+ "author_ids": [
+  "/root",
+  "/root/run2355_author",
+  "/root/mcrpc_author_oct26",
+  "/root/prostate_author",
+  "/root/duration_author_oct26",
+  "/root/pet_author_oct26",
+  "/root/takeaways_nonprostate",
+  "abbc1488a6affef2a",
+  "a5c722c05e62815e7",
+  "a7180b7187f65de7d",
+  "claude-coordinator-gu-algo-20261214"
+ ],
+ "reviews": [
+  {
+   "role": "disease-specialist",
+   "reviewer_id": "a41bfc2550b3c4348",
+   "status": "approved",
+   "content_hash": "8bba61cf3390fae3a48c864c90128b2f26d92d4df35fb69c1b92599819754265",
+   "reviewed_at": "2026-12-14T18:49:30-05:00",
+   "reviewed_at_basis": "modification time of docs/gu-reviews/rounds/prostate-specialist-r3.json",
+   "rounds": [
+    "docs/gu-reviews/rounds/prostate-specialist-r1.json",
+    "docs/gu-reviews/rounds/prostate-specialist-r2.json",
+    "docs/gu-reviews/rounds/prostate-specialist-r3.json"
+   ],
+   "scope": "Round 3 final confirmation (prostate disease specialist). Recomputed the content hash with validate_reviews.content_hash; it matches algo-r3-hashes.json. To verify that nothing else changed since round 2, I copied the chapter to the scratchpad, replaced only the header 'Review scope:' line with its origin/main text and recomputed the hash. It reproduced the round-2 approved hash exactly, so the coordinator's Review scope rewrite is the only change. The new line is accurate: it starts with the 2026-12-14 algorithm and merged-sequencing review, says that review was independent by a disease specialist and a journal editor (specialist round 2 approved; prostate-editor-r2.json shows all prostate chapters approved), and keeps the prior scope verbatim after 'Earlier scope:'. No stale 'review pending' wording remains in the line. The mCRPC clause 'pembrolizumab TMB-high threshold corrected to >=13 mut/Mb per the current label' matches KEYTRUDA DailyMed setid 9333c79b-d487-4538-a9f0-71b91a02b287, Section 1.18, verified in round 2. Algorithm content and all round-1 findings unchanged from the round-2 approval (all resolved).",
+   "checks": [
+    "EP-016",
+    "EP-001",
+    "EP-005",
+    "EP-006",
+    "EP-009",
+    "fidelity-to-sequencing-table",
+    "qualifiers-kept",
+    "label-status",
+    "trial-label-match",
+    "citation-adjacency",
+    "decision-changing-omissions",
+    "moved-text-unchanged",
+    "changelog-truthful",
+    "label-verification-KEYTRUDA-1.18",
+    "review-scope-line-accuracy",
+    "unchanged-since-prior-approval"
+   ],
+   "preferences_revision": "2026-12-14.1",
+   "preferences_sha256": "ad427e7142994479a7b71690aeb295df1e053671c417507821075b7a1708ca63",
+   "findings": [
+    {
+     "id": "PR-SP-mcrpc-1",
+     "severity": "major",
+     "location": "Algorithm, branch 'Symptomatic bone-predominant, no visceral metastases' -> 'Enzalutamide + radium-223 with bone-protecting agent {PEACE-3}[^4]'",
+     "issue": "Dropped line-of-therapy qualifier that changes who gets the drug. PEACE-3 tested enzalutamide +/- radium-223 as first-line mCRPC therapy (chapter landmark row: '1L mCRPC bone mets'; primary abstract PMID 40450503: 'first-line therapy for mCRPC'). The branch sits beside the post-ARPI branches with no line qualifier, so it reads as applicable after prior ARPI, where enzalutamide is not supported by PEACE-3.",
+     "fix": "Split the node: keep 'Radium-223 x6; not with abiraterone {ALSYMPCA}' under the symptomatic branch, and label the combination 'First-line mCRPC, ARPI-naive for mCRPC: enzalutamide + radium-223 with bone-protecting agent {PEACE-3}[^4]' (or move it under the ARPI-naive branch).",
+     "status": "resolved",
+     "resolution": "Resolved: enzalutamide + radium-223 x6 {PEACE-3} now has its own branch, 'First-line mCRPC with bone metastases', matching the landmark row and PMID 40450503. Radium-223 alone stays under the symptomatic branch."
+    },
+    {
+     "id": "PR-SP-mcrpc-2",
+     "severity": "minor",
+     "location": "Algorithm, 'MSI-H/dMMR, or progression after standard options' -> 'Pembrolizumab (tumor-agnostic criteria), trial or supportive care[^19]'",
+     "issue": "Two populations share one action, so it can read as pembrolizumab after standard options regardless of MMR status.",
+     "fix": "Split: 'MSI-H/dMMR (tumor-agnostic criteria) -> Pembrolizumab' and 'After standard options -> Trial or supportive care'.",
+     "status": "resolved",
+     "resolution": "Resolved: split into 'MSI-H/dMMR (tumor-agnostic criteria)' -> Pembrolizumab and 'After standard options' -> Trial or supportive care."
+    },
+    {
+     "id": "PR-SP-mcrpc-3",
+     "severity": "minor",
+     "location": "Algorithm, Khalaf node 'Abiraterone then enzalutamide favored for PSA; no OS gain'",
+     "issue": "Chapter says the trial 'did not demonstrate an OS advantage'. 'No OS gain' reads as evidence of absence (EP-009).",
+     "fix": "Use 'OS advantage not shown'.",
+     "status": "resolved",
+     "resolution": "Resolved: 'Abiraterone then enzalutamide; OS advantage not shown {Khalaf}'."
+    },
+    {
+     "id": "PR-SP-mcrpc-4",
+     "severity": "minor",
+     "location": "Algorithm overall (39 nodes; author flag)",
+     "issue": "39 nodes is acceptable for mCRPC: the branches are distinct decision points and none is redundant with another. The second root (SWITCH, Khalaf, CONTACT-02) duplicates the 'Steroid switch and sequential ARPIs' prose directly below, though.",
+     "fix": "Optional: drop the second root to get about 32 nodes, and rely on the prose. Not required for approval once PR-SP-mcrpc-1 is fixed.",
+     "status": "resolved",
+     "resolution": "Resolved: the author's reason is accepted. This was optional; the off-label root keeps SWITCH, Khalaf and CONTACT-02 visible. 42 nodes is acceptable for mCRPC because every branch is a distinct decision point."
+    },
+    {
+     "id": "PR-SP-mcrpc-5",
+     "severity": "minor",
+     "location": "Algorithm, 'PSMA-positive on approved PSMA PET' -> '177Lu-PSMA-617 up to 6 doses; compared with ARPI switch {PSMAfore}'",
+     "issue": "Consistent with the chapter. The current PLUVICTO Section 1.2 limits the taxane-naive use to patients 'considered appropriate to delay taxane-based chemotherapy'. The parent decision node implies this but does not say it.",
+     "fix": "Optional: add 'taxane deferral appropriate' to the branch label.",
+     "status": "resolved",
+     "resolution": "Resolved: 'PSMA-positive on approved PSMA PET, taxane deferral appropriate', matching PLUVICTO Section 1.2 (setid 14908037-2892-4d98-a053-253ce35afb1a)."
+    }
+   ]
+  },
+  {
+   "role": "journal-editor",
+   "reviewer_id": "acb8ec5115d097249",
+   "status": "approved",
+   "content_hash": "8bba61cf3390fae3a48c864c90128b2f26d92d4df35fb69c1b92599819754265",
+   "reviewed_at": "2026-12-14T18:49:44-05:00",
+   "reviewed_at_basis": "modification time of docs/gu-reviews/rounds/prostate-testis-editor-r3.json",
+   "rounds": [
+    "docs/gu-reviews/rounds/prostate-testis-editor-r1.json",
+    "docs/gu-reviews/rounds/prostate-editor-r2.json",
+    "docs/gu-reviews/rounds/prostate-testis-editor-r3.json"
+   ],
+   "scope": "Journal-editor final confirmation, round 3. The only change since round 2 is the header \"Review scope:\" line. Verified: (1) the current content_hash matches algo-r3-hashes.json. (2) Putting the origin/main Review scope line back into the current evidence.md reproduces the round-2 content hash exactly, so the header line is the only byte change since round-2 approval. (3) The text after \"Earlier scope:\" is the original scope text, unchanged, except that the stale sentence \"Independent specialist/editor review pending.\" was dropped where it existed. (4) The new opening sentence matches what was reviewed (mCRPC also correctly records the pembrolizumab TMB-high ≥13 mut/Mb correction). Open minor findings from round 2 are carried forward unchanged. None blocks approval.",
+   "checks": [
+    "EP-016",
+    "EP-001",
+    "EP-002",
+    "EP-005",
+    "EP-006",
+    "concision",
+    "fellow-readability",
+    "terminology-consistency",
+    "citation-adjacency",
+    "merged-section-coherence",
+    "changelog-accuracy",
+    "header-review-scope-accuracy",
+    "no-other-change-since-r2"
+   ],
+   "preferences_revision": "2026-12-14.1",
+   "preferences_sha256": "ad427e7142994479a7b71690aeb295df1e053671c417507821075b7a1708ca63",
+   "findings": [
+    {
+     "id": "ED-mcrpc-1",
+     "severity": "minor",
+     "location": "Algorithm, overall (39 nodes)",
+     "issue": "Author flag. This is above the 8–25 target. For mCRPC's breadth it is acceptable as one algorithm, and splitting it would separate the line-of-therapy and biomarker branches that a fellow needs to see together. The least essential part is the \"Selected, off label or not a default\" block (7 nodes).",
+     "fix": "Accept as is, or compress the off-label block to three single-line actions without the trailing outcome clauses. Do not split into two algorithms.",
+     "status": "resolved",
+     "resolution": "Resolved (accepted): kept as one algorithm, off-label labels shortened; 42 nodes after the specialist-requested splits is acceptable for mCRPC."
+    },
+    {
+     "id": "ED-mcrpc-2",
+     "severity": "minor",
+     "location": "Algorithm, branch \"MSI-H/dMMR, or progression after standard options\" -> \"Pembrolizumab (tumor-agnostic criteria), trial or supportive care\"",
+     "issue": "The \"or\" in the branch visually attaches pembrolizumab to biomarker-unselected progression. The qualifier \"(tumor-agnostic criteria)\" is present, so this is not a dropped qualifier.",
+     "fix": "Split it into \"- MSI-H/dMMR (tumor-agnostic criteria)\" -> \"Pembrolizumab[^19]\" and \"- After standard options\" -> \"Trial or supportive care[^19]\".",
+     "status": "resolved",
+     "resolution": "Resolved: pembrolizumab tied only to MSI-H/dMMR."
+    },
+    {
+     "id": "ED-mcrpc-3",
+     "severity": "minor",
+     "location": "Algorithm, 177Lu-PSMA-617 nodes",
+     "issue": "The PSMAfore node states \"up to 6 doses\" but the VISION node gives no cap, which is inconsistent within one figure (EP-006).",
+     "fix": "Give the same course statement in both nodes if the chapter's regimen section supports it (specialist to confirm), or remove it from both.",
+     "status": "resolved",
+     "resolution": "Resolved: both nodes state up to 6 doses [^46]."
+    },
+    {
+     "id": "ED-mcrpc-4",
+     "severity": "minor",
+     "location": "Bullet list between algorithm and table",
+     "issue": "The section now states the same sequence three times: algorithm, legacy bullet list, and table. The bullets add a few details (TRITON3 ATM HR, Pluvicto naming) but mostly repeat.",
+     "fix": "No change in this pass. Flag for a later presentation pass to fold the unique bullet details into the table and drop the list.",
+     "status": "resolved",
+     "resolution": "Resolved (deferred, accepted): presentation pass later."
+    },
+    {
+     "id": "ED-mcrpc-5",
+     "severity": "minor",
+     "location": "## Changelog, 2026-12-14 line",
+     "issue": "The new entry is appended at the bottom, below older entries, while the log's top entries run newest-first; a reader scanning the top will not see it. The text itself truthfully describes the edits (algorithm added; Therapy sequencing demoted in place to ### Sequencing across lines, text unchanged).",
+     "fix": "Move the 2026-12-14 line to the top of the Changelog, as the testis chapters do.",
+     "status": "resolved",
+     "resolution": "Resolved: 2026-12-14 line is at the top of the Changelog, appears once, and truthfully describes the original pass plus every round-1 change."
+    },
+    {
+     "id": "ED-mcrpc-6",
+     "severity": "minor",
+     "location": "Algorithm, branch \"First-line mCRPC with bone metastases\" (PEACE-3)",
+     "issue": "It sits as a sibling of \"ARPI-naive\", though its population is also ARPI-naive first-line mCRPC. A fellow may not see that it is an alternative within the ARPI-naive choice. Not blocking.",
+     "fix": "Optional: nest it under ARPI-naive as a third action, or relabel it \"ARPI-naive first-line, bone metastases\".",
+     "status": "open"
+    }
+   ]
+  }
+ ],
+ "prior_reviews": [
+  {
+   "role": "disease-specialist",
+   "reviewer_id": "/root/run2355_final_specialist",
+   "status": "approved",
+   "content_hash": "72770b9093870980cb07675a1a8a0f26fe6a4149ad55ce8105adf9b8da744269",
+   "reviewed_at": "2026-10-29T04:11:22Z",
+   "scope": "Final mCRPC evidence, paired counseling and source audit, including separate historical/current JNJ-6143 readouts, primary presenter-deck dose, duration, DOR, safety and investigational boundaries.",
+   "checks": [
+    "EP-001 through EP-014 applied",
+    "92/92 active claim-ledger entries resolve exactly; numbered citations and source IDs resolve",
+    "Official 13-page JNJ-6143 presenter deck independently read",
+    "N=105, RP2D 50 mg once daily in 21-day cycles, cohort denominators, PSA50/90, ORR, DCR, DOR and safety footnote verified",
+    "No fixed total course, randomized comparator, approval or standard-of-care status inferred",
+    "March abstract preserved under a distinct stable readout ID"
+   ],
+   "findings": [],
+   "preferences_revision": "2026-10-27.2",
+   "preferences_sha256": "bf6b06fe4f00cfc502135a6266062a4b23cdf0f2229506beb9c3231a85125970"
+  },
+  {
+   "role": "journal-editor",
+   "reviewer_id": "/root/run2355_final_editor",
+   "status": "approved",
+   "content_hash": "72770b9093870980cb07675a1a8a0f26fe6a4149ad55ce8105adf9b8da744269",
+   "reviewed_at": "2026-10-29T04:11:50Z",
+   "scope": "Full final mCRPC evidence, paired phrase and source audit, with primary-deck verification, historical readout boundary, exact claim-ledger pointers, duration/DOR distinctions and specialist concision.",
+   "checks": [
+    "EP-001 through EP-014 applied",
+    "92/92 active claim-ledger entries resolve exactly with no missing source IDs",
+    "Numbered source-adjacent citations and paired counseling checked",
+    "Primary-deck dose, cycle, denominators, outcomes, DOR, follow-up and safety footnote retained",
+    "March abstract remains distinct rather than pooled or silently replaced",
+    "No approval or standard-of-care inference; restrained emphasis and concise specialist style"
+   ],
+   "findings": [
+    {
+     "id": "JNJ-STALE-SNAPSHOT",
+     "severity": "critical",
+     "status": "resolved",
+     "resolution": "Current estimates now use the official September 21 presenter-deck analysis while preserving the March abstract under a separate stable readout ID."
+    },
+    {
+     "id": "LEDGER-LOCATION-INTEGRITY",
+     "severity": "major",
+     "status": "resolved",
+     "resolution": "All active mCRPC ledger claims now point exactly to current chapter or paired-phrase text."
+    }
+   ],
+   "preferences_revision": "2026-10-27.2",
+   "preferences_sha256": "bf6b06fe4f00cfc502135a6266062a4b23cdf0f2229506beb9c3231a85125970"
+  }
+ ]
+}

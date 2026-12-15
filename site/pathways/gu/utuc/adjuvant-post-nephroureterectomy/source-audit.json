@@ -104,6 +104,39 @@
       "retrieved_at": "2026-10-21",
       "location": "§§1.5,2.1–2.4 Tables1–3,5.1–5.3,8.6–8.7; tumor-agnostic IHC3+ indication and ILD actions",
       "local_cache": "/Users/Alex/Documents/ChatGPT/Clinical/work/urothelial-handbook-20261021/enhertu.txt"
+    },
+    {
+      "title": "Birtle et al. (2020). POUT primary analysis. *Lancet*. PMID: 32145825",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7181180/",
+      "location": "Methods—Procedures: four 21-day cycles, begin within 90 days of surgery (location reused from ledger entry duration-20261021-9, same publication)",
+      "access": "PMC BioC full-text",
+      "pmid": "32145825",
+      "doi": "10.1016/S0140-6736(20)30415-3",
+      "retrieved_at": "2026-10-21",
+      "id": "algo-src-1",
+      "citation_number": 1
+    },
+    {
+      "title": "Coleman et al. (2023). AUA/SUO UTUC guideline. *Journal of Urology*. PMID: 37096584",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37096584/",
+      "location": "Ledger entry added 2026-12-14 to link the algorithm claim to an evidence.md source that had no source-audit.json entry; supporting location not recorded in this pass and needs reviewer verification",
+      "access": "not recorded",
+      "pmid": "37096584",
+      "doi": null,
+      "retrieved_at": null,
+      "id": "algo-src-3",
+      "citation_number": 3
+    },
+    {
+      "title": "EAU UTUC guideline",
+      "url": "https://uroweb.org/guidelines/upper-urinary-tract-urothelial-cell-carcinoma/chapter/disease-management",
+      "location": "EAU UTUC guideline, disease management, section 7.2 (location per round-1 specialist review URO-SP-utad-3; not re-read by author)",
+      "access": "not recorded",
+      "pmid": null,
+      "doi": null,
+      "retrieved_at": null,
+      "id": "algo-src-4",
+      "citation_number": 4
     }
   ],
   "claims": [
@@ -374,6 +407,21 @@
       "limitations": [
         "Independent review revision; source-specific access boundaries retained."
       ]
+    },
+    {
+      "id": "algo-1",
+      "file": "evidence.md",
+      "section": "Treatment selection and sequencing",
+      "text": "Adjuvant therapy after nephroureterectomy for UTUC: Bladder-recurrence prevention; No prior bladder cancer; Single postoperative intravesical chemotherapy; Systemic adjuvant therapy; pT2–T4 and/or pN+, no prior neoadjuvant platinum; Post-RNU GFR (POUT protocol rule); GFR ≥50 mL/min; Gemcitabine–cisplatin ×4, start within 90 days (POUT); GFR 30–49 mL/min; Gemcitabine–carboplatin ×4, start within 90 days (POUT); High risk, platinum-ineligible or declining; Nivolumab up to 1 year (all-MIUC; CheckMate 274 risk), trial or surveillance (CheckMate 274)",
+      "source_ids": [
+        "algo-src-1",
+        "algo-src-3",
+        "algo-src-4",
+        "duration-20261021-10",
+        "handbook-20261021-nivo"
+      ],
+      "location": "Algorithm restates sequencing table rows; see cited source locations",
+      "verification": "author-source-checked-review-pending"
     }
   ],
   "readouts": [],
@@ -406,7 +454,7 @@
     }
   ],
   "searched_at": "2026-10-21",
-  "review_scope": "; 2026-10-21 scoped update: disease-state definition and all landmark planned treatment/response durations; other claims retain prior review scope; 2026-10-21 handbook clinical-front-matter and operational prescribing expansion; independent review pending",
+  "review_scope": "; 2026-10-21 scoped update: disease-state definition and all landmark planned treatment/response durations; other claims retain prior review scope; 2026-10-21 handbook clinical-front-matter and operational prescribing expansion; independent review pending | 2026-12-14 algorithm pass (claude-author-gu-urothelial-algorithm-20261214): added the EP-016 treatment-algorithm figure at the top of Treatment selection and sequencing, restating the chapter's sequencing rows with their existing citations and merged Therapy sequencing into it as \"Sequencing across lines\" unchanged; no clinical content changed; review dates unchanged; independent review pending. | 2026-12-14 round-1 revision (claude-author-gu-urothelial-algorithm-20261214): algorithm revised to address round-1 specialist and editor findings, restating existing chapter content; algo-src ledger stubs completed where a duplicate full entry exists.",
   "queries": [
     {
       "query": "Named landmark-trial PubMed/PMC primary reports and updates; treatment duration / stopping criteria / duration of response; NCI bladder TNM or EAU UTUC staging",

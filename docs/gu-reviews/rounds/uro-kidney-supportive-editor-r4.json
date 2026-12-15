@@ -1,0 +1,74 @@
+[
+ {
+  "role": "journal-editor",
+  "chapter": "gu/kidney/adjuvant-ccrcc",
+  "content_hash": "26232912509e26e27a6f16ccc9ccdff7d86b0e5dd2ee2672d3c1a0a53dabaca2",
+  "status": "approved",
+  "scope": "Round 4 final confirmation. Diffed every file in the chapter directory against a byte copy taken at my round-3 approval: the only change is the header 'Review scope:' line. Header now reads 'treatment-selection algorithm independently reviewed by a disease specialist and a journal editor', which is accurate (no sequencing merge occurred). ALG-ED-kidney-adjuvant-ccrcc-r3-1 resolved. Earlier scope retained after 'Earlier scope:'. Content hash recomputed; matches algo-r4-hashes.json.",
+  "checks": [
+   "EP-016",
+   "EP-001",
+   "header review-scope line accuracy",
+   "round-3 finding resolution",
+   "no other changes since round 3",
+   "content hash matched coordinator"
+  ],
+  "preferences_revision": "2026-12-14.1",
+  "preferences_sha256": "ad427e7142994479a7b71690aeb295df1e053671c417507821075b7a1708ca63",
+  "findings": []
+ },
+ {
+  "role": "journal-editor",
+  "chapter": "gu/supportive/biomarker-testing",
+  "content_hash": "bb2726c00d66d34842afff62f7ac0ec31afaaa07383be9295c5290a17460e32c",
+  "status": "approved",
+  "scope": "Round 4 final confirmation. Diffed every file in the chapter directory against a byte copy taken at my round-3 approval: the only change is the header 'Review scope:' line. Header now reads 'treatment-selection algorithm and renamed sequencing section independently reviewed by a disease specialist and a journal editor', which is accurate. ALG-ED-supportive-biomarker-testing-r3-1 resolved. Earlier scope retained after 'Earlier scope:'. Content hash recomputed; matches algo-r4-hashes.json.",
+  "checks": [
+   "EP-016",
+   "EP-001",
+   "header review-scope line accuracy",
+   "round-3 finding resolution",
+   "no other changes since round 3",
+   "content hash matched coordinator"
+  ],
+  "preferences_revision": "2026-12-14.1",
+  "preferences_sha256": "ad427e7142994479a7b71690aeb295df1e053671c417507821075b7a1708ca63",
+  "findings": []
+ },
+ {
+  "role": "journal-editor",
+  "chapter": "gu/supportive/bone-cardiometabolic-health",
+  "content_hash": "dd741286cfb0b80638e5750f4b88b0c1fa010b8d21c09d506eea2f7a2c4e8af8",
+  "status": "approved",
+  "scope": "Round 4 final confirmation. Diffed every file in the chapter directory against a byte copy taken at my round-3 approval: the only change is the header 'Review scope:' line. Header now reads 'treatment-selection algorithm and renamed sequencing section independently reviewed by a disease specialist and a journal editor', which is accurate. ALG-ED-supportive-bone-cardiometabolic-health-r3-1 resolved. Earlier scope retained after 'Earlier scope:'. Content hash recomputed; matches algo-r4-hashes.json.",
+  "checks": [
+   "EP-016",
+   "EP-001",
+   "header review-scope line accuracy",
+   "round-3 finding resolution",
+   "no other changes since round 3",
+   "content hash matched coordinator"
+  ],
+  "preferences_revision": "2026-12-14.1",
+  "preferences_sha256": "ad427e7142994479a7b71690aeb295df1e053671c417507821075b7a1708ca63",
+  "findings": []
+ },
+ {
+  "role": "journal-editor",
+  "chapter": "gu/supportive/treatment-toxicity",
+  "content_hash": "67660b0f85066929932931c11b8b1b3e8b6780a50989ca51c2675fa4ccf5b058",
+  "status": "approved",
+  "scope": "Round 4 final confirmation. Diffed every file in the chapter directory against a byte copy taken at my round-3 approval: the only change is the header 'Review scope:' line. Header now reads 'treatment-selection algorithm and renamed sequencing section independently reviewed by a disease specialist and a journal editor', which is accurate. ALG-ED-supportive-treatment-toxicity-r3-1 resolved. Earlier scope retained after 'Earlier scope:'. Content hash recomputed; matches algo-r4-hashes.json.",
+  "checks": [
+   "EP-016",
+   "EP-001",
+   "header review-scope line accuracy",
+   "round-3 finding resolution",
+   "no other changes since round 3",
+   "content hash matched coordinator"
+  ],
+  "preferences_revision": "2026-12-14.1",
+  "preferences_sha256": "ad427e7142994479a7b71690aeb295df1e053671c417507821075b7a1708ca63",
+  "findings": []
+ }
+]

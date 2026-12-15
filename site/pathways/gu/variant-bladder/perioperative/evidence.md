@@ -2,7 +2,7 @@
 
 Last reviewed: 2026-10-21
 Next review: 2027-01-19
-Review scope: 2026-10-21 diagnosis/staging/workup, commercial tests, practical prescribing and monitoring additions; unchanged legacy efficacy claims retain their prior audit scope.
+Review scope: 2026-12-14: treatment-selection algorithm and merged sequencing section independently reviewed by a disease specialist and a journal editor; adjuvant-cisplatin citation corrected to the EAU guideline. Earlier scope: 2026-10-21 diagnosis/staging/workup, commercial tests, practical prescribing and monitoring additions; unchanged legacy efficacy claims retain their prior audit scope.
 Owner: GU clinic
 Purpose: Decision support for muscle-invasive bladder cancer with variant histology or extensive differentiation
 Status: expanded clinical reference — independent specialist and editorial review required before publication
@@ -57,19 +57,36 @@ Small-cell/neuroendocrine branch: contrast CT chest/abdomen/pelvis and baseline 
 
 ## Treatment selection and sequencing
 
+```algorithm
+title: Perioperative variant-histology bladder cancer
+Expert GU pathology review of subtype and proportion[^9][^3]
+  ? Subtype
+    - Resectable small-cell or neuroendocrine
+      Neuroendocrine-directed platinum chemo -> Cystectomy or local consolidation {Small-cell phase 2}[^1][^2]
+    - Micropapillary, plasmacytoid, nested, sarcomatoid, squamous, glandular
+      Subtype-aware, cystectomy-anchored multidisciplinary plan[^3][^9]
+? High risk after cystectomy
+  - No neoadjuvant therapy, pT3/4 and/or pN+, cisplatin-eligible
+    Adjuvant cisplatin combination; conventional-UC evidence[^14]
+  - No neoadjuvant therapy, platinum declined or unsuitable
+    Adjuvant nivolumab if predominant UC histology {CheckMate 274}[^5][^19]
+  - ypT2–T4a or ypN+ after neoadjuvant cisplatin
+    Adjuvant nivolumab if predominant UC histology {CheckMate 274}[^5][^19]
+```
+
 | Clinical context | Option | Key inclusion | Typical course |
 |---|---|---|---|
 | Resectable small-cell/neuroendocrine urothelial carcinoma | Platinum-based, often neuroendocrine-directed systemic therapy before local consolidation[^1][^2] | Match fitness and pathology to the phase 2/retrospective evidence[^1][^2]. | Multidisciplinary regimen and local-treatment plan[^1][^9]. |
 | Micropapillary, plasmacytoid, nested, sarcomatoid, squamous, or glandular differentiation | Subtype-aware multidisciplinary review of cystectomy-anchored therapy[^3][^4][^9] | General-MIBC treatments are not variant-specific proof[^3][^9]. | Individualized[^9]. |
-| High-risk disease after cystectomy without neoadjuvant therapy | Adjuvant cisplatin combination chemotherapy if eligible; nivolumab when platinum is declined or unsuitable[^5][^6] | Recommendations are primarily conventional-UC evidence[^5][^6]. | Individualized[^6]. |
+| High-risk disease after cystectomy without neoadjuvant therapy | Adjuvant cisplatin combination chemotherapy if eligible[^14]; nivolumab when platinum is declined or unsuitable[^5] | Recommendations are primarily conventional-UC evidence[^5][^6]. | Individualized[^6]. |
 
-## Therapy sequencing
+### Sequencing across lines
 
 | Variant / treatment state | Preferred order | Evidence boundary |
 |---|---|---|
 | Resectable small-cell/neuroendocrine urothelial carcinoma | Neuroendocrine-directed platinum-based systemic therapy → cystectomy or other local consolidation[^1][^2]. | The subtype-specific evidence is phase 2 or retrospective; it does not prove one platinum regimen against GC or ddMVAC[^1][^2]. |
 | Other aggressive variants or extensive differentiation | Expert GU pathology review → subtype-aware, cystectomy-anchored multidisciplinary plan[^9][^3]. | Do not substitute general-MIBC perioperative results for variant-specific proof without a reported subtype analysis[^9][^3]. |
-| High-risk disease after cystectomy without neoadjuvant therapy | Consider adjuvant cisplatin combination if eligible, or nivolumab when platinum is unsuitable[^5][^6]. | The evidence base is primarily conventional urothelial carcinoma; do not serially add adjuvant therapy after untested perioperative combinations[^5][^6]. |
+| High-risk disease after cystectomy without neoadjuvant therapy | Consider adjuvant cisplatin combination if eligible[^14], or nivolumab when platinum is unsuitable[^5]. | The evidence base is primarily conventional urothelial carcinoma; do not serially add adjuvant therapy after untested perioperative combinations[^5][^6]. |
 
 ## Approved drugs and regimens
 
@@ -220,3 +237,5 @@ Field direction: variant histology still lacks dedicated perioperative randomize
 - 2026-10-21: Reconciled the second paired-phrase postoperative statement with nivolumab eligibility after neoadjuvant cisplatin.
 
 - 2026-10-21: Journal-editor review removed an uninformative assay row and repeated research-limit statement.
+
+- 2026-12-14: Added the treatment-algorithm figure (EP-016), restating the sequencing table, and revised it after round-1 independent review; merged the duplicate sequencing section without changing clinical text. Citation-only correction: adjuvant cisplatin now cites EAU 2026 MIBC [^14] (§6.5.2) instead of CheckMate 274/NCCN in the algorithm and both sequencing-table rows; the algorithm branch carries the pT3/4 and/or pN+ qualifier. Independent review pending.

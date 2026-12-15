@@ -1,53 +1,142 @@
 {
-  "author_ids": [
-    "/root/gu_conference_author"
-  ],
-  "reviews": [
+ "author_ids": [
+  "/root/gu_conference_author",
+  "abbc1488a6affef2a",
+  "a5c722c05e62815e7",
+  "a7180b7187f65de7d",
+  "claude-coordinator-gu-algo-20261214"
+ ],
+ "reviews": [
+  {
+   "role": "disease-specialist",
+   "reviewer_id": "afc8089fcd20cd17a",
+   "status": "approved",
+   "content_hash": "c48db2b1794ccb892dbefd841e2ca7704a97179a627826e862fe175a671c45e7",
+   "reviewed_at": "2026-12-14T18:51:21-05:00",
+   "reviewed_at_basis": "modification time of docs/gu-reviews/rounds/kidney-specialist-r3.json",
+   "rounds": [
+    "docs/gu-reviews/rounds/kidney-specialist-r1.json",
+    "docs/gu-reviews/rounds/kidney-specialist-r2.json",
+    "docs/gu-reviews/rounds/kidney-specialist-r3.json"
+   ],
+   "scope": "Round 3 final confirmation. Content hash recomputed with validate_reviews.content_hash; it matches algo-r4-hashes.json. Proof that nothing else changed: dotphrase.md and source-audit.json have not been modified since my round-2 approval. In evidence.md I replaced the current 'Review scope:' line with the previous line (identical to origin/main) and recomputed the hash. It reproduces the round-2 approved hash (911109d67fb2...) byte for byte, so the header line is the only change. New line reads 'treatment-selection algorithm and merged sequencing section independently reviewed'. Accurate. The earlier scope is preserved verbatim, including 'unchanged clinical content is not recertified'. The earlier scope is kept after 'Earlier scope:'. Dropping 'Independent specialist/editor review pending' is accurate: review-history.json shows the 2026-10-21 diagnostic/workup/prescribing additions were independently approved on 2026-10-21, and the 2026-12-14 algorithm pass is now approved by both roles. 'Last reviewed' and 'Next review' dates are unchanged, which is appropriate for a pass that restates existing content. No clinical text re-reviewed.",
+   "checks": [
+    "EP-010",
+    "EP-016",
+    "header-scope-accuracy",
+    "nothing-else-changed",
+    "hash-recomputed"
+   ],
+   "preferences_revision": "2026-12-14.1",
+   "preferences_sha256": "ad427e7142994479a7b71690aeb295df1e053671c417507821075b7a1708ca63",
+   "findings": [
     {
-      "role": "disease-specialist",
-      "reviewer_id": "/root/esmo_specialist_review",
-      "status": "approved",
-      "content_hash": "1df503fea00fda1a1d0d92b0b792b282c288b64de19337281ec5f861062611da",
-      "reviewed_at": "2026-10-27T20:32:41.613986+00:00",
-      "scope": "PE-PE (ESMO 2026) research table, source 15, new dotphrase and matching source-audit claims only. Independently read LBA88 PDF page 1 Methods/Results. Conference-abstract boundary accepted. Unchanged legacy clinical material excluded.",
-      "checks": [
-        "EP-004 primary text retrieved and read independently, source locations and access boundaries checked",
-        "EP-005 named arms, endpoint, population and effect estimate directions verified",
-        "EP-006 planned duration distinguished from exposure; DOR correctly inapplicable",
-        "EP-009 no OS benefit inferred from MFS/RFS and no untested head-to-head equivalence",
-        "EP-010 separate reviewer execution independent of all clinical authors",
-        "EP-012 trial takeaways and applicability limits retained",
-        "EP-014 ESMO meeting/year and conference versus journal maturity explicit",
-        "No new FDA approval claimed; existing prescribing sections not recertified"
-      ],
-      "findings": [],
-      "preferences_revision": "2026-10-27.1",
-      "preferences_sha256": "b8b60fdee2f81ceae0b9c96e84c19d08922d0fb1154538ced376a806321f7658"
+     "id": "KID-SP-oligo-1",
+     "severity": "minor",
+     "location": "Algorithm, isolated local recurrence node",
+     "issue": "Round 1: the systemic-therapy qualifier was dropped. Now restored.",
+     "fix": "Applied.",
+     "status": "resolved"
     },
     {
-      "role": "journal-editor",
-      "reviewer_id": "/root/conference_ui",
-      "status": "approved",
-      "content_hash": "1df503fea00fda1a1d0d92b0b792b282c288b64de19337281ec5f861062611da",
-      "reviewed_at": "2026-10-27T20:32:25.360224+00:00",
-      "preferences_revision": "2026-10-27.1",
-      "preferences_sha256": "b8b60fdee2f81ceae0b9c96e84c19d08922d0fb1154538ced376a806321f7658",
-      "scope": "PE-PE ESMO 2026 new evidence table, reference 15, paired emerging-evidence counseling and corresponding audit additions only. Preserved one-year planned pembrolizumab, MDT-alone comparator, phase II maturity, two deaths/no OS benefit and M1 NED eligibility distinction. All unchanged legacy clinical content excluded from recertification.",
-      "checks": [
-        "Read EP-001/002/004/005/006/009/010/012/014 in preference revision 2026-10-27.1.",
-        "Checked concise specialist framing, named comparator, planned treatment duration, endpoint names, toxicity and uncertainty preservation.",
-        "Checked conference-only versus concurrent journal publication labeling and no unsupported approval or guideline promotion.",
-        "Checked source adjacency, claim-to-source ledger locations/access limitations and mirrored new clinic counseling.",
-        "Reread relevant ESMO primary abstract text for editorial applicability boundaries (DASL LBA4, VOLGA LBA2 and PE-PE LBA88); quantitative clinical verification remains the independent specialist scope."
-      ],
-      "findings": [
-        {
-          "id": "editor-esmo-cell-citations",
-          "severity": "minor",
-          "status": "resolved",
-          "resolution": "Author added adjacent citations to population/intervention/comparator/endpoint cells and mirrored final table text in source-audit claims; reread corrected files."
-        }
-      ]
+     "id": "KID-SP-oligo-2",
+     "severity": "minor",
+     "location": "Gap note",
+     "issue": "Active surveillance is not in the sequencing table. As intended, the author made no algorithm change and noted it for research tasks.",
+     "fix": "No algorithm change. Author's handling is acceptable.",
+     "status": "resolved"
     }
-  ]
+   ]
+  },
+  {
+   "role": "journal-editor",
+   "reviewer_id": "a6a3e105c1f5eda63",
+   "status": "approved",
+   "content_hash": "c48db2b1794ccb892dbefd841e2ca7704a97179a627826e862fe175a671c45e7",
+   "reviewed_at": "2026-12-14T18:49:34-05:00",
+   "reviewed_at_basis": "modification time of docs/gu-reviews/rounds/uro-kidney-supportive-editor-r3.json",
+   "rounds": [
+    "docs/gu-reviews/rounds/uro-kidney-supportive-editor-r1.json",
+    "docs/gu-reviews/rounds/uro-kidney-supportive-editor-r2.json",
+    "docs/gu-reviews/rounds/uro-kidney-supportive-editor-r3.json"
+   ],
+   "scope": "Round 3 final confirmation. Diffed every file in the chapter directory against a byte copy taken at my round-2 approval. Read 'Round 2' in fixes-urothelial-r1.md. Rebuilt in a scratch copy: build_wiki.py passed; check_chapter_draft.py shows only pre-existing messages. Content hash recomputed; matches algo-r3-hashes.json. Header 'Review scope:' line read: begins with the 2026-12-14 independent-review statement, keeps the old scope after 'Earlier scope:', and no longer says review is pending. Only change since round 2 is the header line; nothing else in the chapter directory changed.",
+   "checks": [
+    "EP-016",
+    "EP-001",
+    "EP-002",
+    "EP-005",
+    "EP-006",
+    "concision (labels about 8 words)",
+    "terminology consistency with chapter",
+    "trial-label and citation adjacency",
+    "merged Sequencing across lines coherence",
+    "changelog accuracy",
+    "rendered HTML figure (scratch build)",
+    "header review-scope line accuracy",
+    "no other changes since round 2",
+    "content hash matched coordinator"
+   ],
+   "preferences_revision": "2026-12-14.1",
+   "preferences_sha256": "ad427e7142994479a7b71690aeb295df1e053671c417507821075b7a1708ca63",
+   "findings": [
+    {
+     "id": "ALG-ED-kidney-oligometastatic-locally-advanced-1",
+     "severity": "minor",
+     "location": "Algorithm, node 'Assess adjuvant eligibility separately; SBRT NED is not trial M1 NED'",
+     "issue": "11 words and dense for a fellow.",
+     "fix": "'Adjuvant eligibility: surgical M1 NED only, not SBRT NED'.",
+     "status": "open"
+    }
+   ]
+  }
+ ],
+ "prior_reviews": [
+  {
+   "role": "disease-specialist",
+   "reviewer_id": "/root/esmo_specialist_review",
+   "status": "approved",
+   "content_hash": "1df503fea00fda1a1d0d92b0b792b282c288b64de19337281ec5f861062611da",
+   "reviewed_at": "2026-10-27T20:32:41.613986+00:00",
+   "scope": "PE-PE (ESMO 2026) research table, source 15, new dotphrase and matching source-audit claims only. Independently read LBA88 PDF page 1 Methods/Results. Conference-abstract boundary accepted. Unchanged legacy clinical material excluded.",
+   "checks": [
+    "EP-004 primary text retrieved and read independently, source locations and access boundaries checked",
+    "EP-005 named arms, endpoint, population and effect estimate directions verified",
+    "EP-006 planned duration distinguished from exposure; DOR correctly inapplicable",
+    "EP-009 no OS benefit inferred from MFS/RFS and no untested head-to-head equivalence",
+    "EP-010 separate reviewer execution independent of all clinical authors",
+    "EP-012 trial takeaways and applicability limits retained",
+    "EP-014 ESMO meeting/year and conference versus journal maturity explicit",
+    "No new FDA approval claimed; existing prescribing sections not recertified"
+   ],
+   "findings": [],
+   "preferences_revision": "2026-10-27.1",
+   "preferences_sha256": "b8b60fdee2f81ceae0b9c96e84c19d08922d0fb1154538ced376a806321f7658"
+  },
+  {
+   "role": "journal-editor",
+   "reviewer_id": "/root/conference_ui",
+   "status": "approved",
+   "content_hash": "1df503fea00fda1a1d0d92b0b792b282c288b64de19337281ec5f861062611da",
+   "reviewed_at": "2026-10-27T20:32:25.360224+00:00",
+   "preferences_revision": "2026-10-27.1",
+   "preferences_sha256": "b8b60fdee2f81ceae0b9c96e84c19d08922d0fb1154538ced376a806321f7658",
+   "scope": "PE-PE ESMO 2026 new evidence table, reference 15, paired emerging-evidence counseling and corresponding audit additions only. Preserved one-year planned pembrolizumab, MDT-alone comparator, phase II maturity, two deaths/no OS benefit and M1 NED eligibility distinction. All unchanged legacy clinical content excluded from recertification.",
+   "checks": [
+    "Read EP-001/002/004/005/006/009/010/012/014 in preference revision 2026-10-27.1.",
+    "Checked concise specialist framing, named comparator, planned treatment duration, endpoint names, toxicity and uncertainty preservation.",
+    "Checked conference-only versus concurrent journal publication labeling and no unsupported approval or guideline promotion.",
+    "Checked source adjacency, claim-to-source ledger locations/access limitations and mirrored new clinic counseling.",
+    "Reread relevant ESMO primary abstract text for editorial applicability boundaries (DASL LBA4, VOLGA LBA2 and PE-PE LBA88); quantitative clinical verification remains the independent specialist scope."
+   ],
+   "findings": [
+    {
+     "id": "editor-esmo-cell-citations",
+     "severity": "minor",
+     "status": "resolved",
+     "resolution": "Author added adjacent citations to population/intervention/comparator/endpoint cells and mirrored final table text in source-audit claims; reread corrected files."
+    }
+   ]
+  }
+ ]
 }

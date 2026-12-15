@@ -6,7 +6,7 @@ Owner: GU clinic
 Purpose: Shared decision support for high-risk nonmetastatic castration-resistant prostate cancer
 Status: current — three placebo-controlled phase 3 trials support androgen-receptor pathway inhibition with continued ADT in the conventional-imaging, high-risk population
 
-Review scope: 2026-10-21 new diagnosis/staging/workup organization, commercial-test decision context, prescribing and monitoring additions; prior clinical text retained with its existing source-specific limitations. Independent review status is recorded separately; no blanket recertification of legacy outcomes.
+Review scope: 2026-12-14: treatment-selection algorithm and merged sequencing section independently reviewed by a disease specialist and a journal editor. Earlier scope: 2026-10-21 new diagnosis/staging/workup organization, commercial-test decision context, prescribing and monitoring additions; prior clinical text retained with its existing source-specific limitations. Independent review status is recorded separately; no blanket recertification of legacy outcomes.
 
 ## Diagnosis
 
@@ -53,6 +53,23 @@ See [Commercial tests — assay comparison and primary studies](../commercial-te
 
 ## Treatment selection and sequencing
 
+```algorithm
+title: Nonmetastatic castration-resistant prostate cancer
+Confirm castrate testosterone; conventional-imaging M0; PSMA-only lesions do not bar ARPI[^20]
+  ? PSA doubling time
+    - PSADT ≤10 months; pelvic N1 <2 cm allowed (SPARTAN, ARAMIS)
+      Continue ADT + one ARPI until progression or toxicity; no head-to-head ranking[^1][^3][^5]
+        Enzalutamide 160 mg daily; PROSPER excluded seizure history/predisposition {PROSPER}[^1][^22]
+        Apalutamide 240 mg daily {SPARTAN}[^3][^23]
+        Darolutamide 600 mg twice daily with food; ARAMIS permitted seizure history {ARAMIS}[^5][^24]
+    - PSADT >10 months
+      Individualize surveillance, staging or trial[^20]
+    - Outside pivotal populations or ARPI unsuitable
+      Surveillance, supportive care or trial[^10]
+    - Conventional-imaging metastasis or progression while castrate
+      Continue ADT -> mCRPC pathway; document prior ARPI[^10]
+```
+
 | Clinical group | Option | Evidence boundary | Typical course |
 |---|---|---|---|
 | High-risk nmCRPC within a pivotal-trial population | Enzalutamide plus continued ADT[^1] | PROSPER used conventional-imaging nonmetastatic disease and PSADT ≤10 months[^1]. | Enzalutamide 160 mg orally daily with continued ADT; continue until progression or unacceptable toxicity[^22]. |
@@ -62,7 +79,7 @@ See [Commercial tests — assay comparison and primary studies](../commercial-te
 
 The pivotal trials do not provide a head-to-head comparison or ranking of apalutamide, darolutamide, and enzalutamide[^1][^3][^5].
 
-## Therapy sequencing
+### Sequencing across lines
 
 | Disease state | Treatment order | Evidence boundary |
 |---|---|---|
@@ -203,6 +220,7 @@ No new practice-changing randomized result was identified in the source pack[^10
 26. [FIRMAGON US prescribing information](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=ab11dd8a-0fd9-4013-89ab-e114557c7e4b). §§1–2, 5, 8.6–8.7; 240-mg loading/80-mg maintenance SC, QT and renal/hepatic cautions; retrieved/read 2026-10-21.
 
 ## Changelog
+- 2026-12-14: Added the treatment-algorithm figure (EP-016), restating the sequencing table, and merged the duplicate sequencing section without changing clinical text. After round-1 independent review, moved shared trial criteria and the PSMA-only qualifier to parent nodes, keeping seizure history as the agent-distinguishing qualifier, with PSA units. Independent review pending.
 - 2026-10-21: Reorganized into diagnostic, staging, workup and commercial-test sections; added setting-specific prescribing, regulatory boundaries, monitoring/holds and paired counseling. Newly added practical material source-checked; independent specialist/editor review required before publication. Unchanged legacy claims retain their previous audit scope.
 - 2026-10-21: Added disease-state definition/reference scope and reviewed Landmark evidence planned treatment duration, stopping rules and DOR applicability; added verified responder-subset outcomes where available, with explicit source-access limits. Existing efficacy and toxicity estimates were not otherwise re-audited.
 - 2026-09-22: Explicit Setting×PSA×Imaging surveillance table (PSA q3mo; conventional imaging every 6–12 months; PSADT context); expanded Biomarkers to five-column clinic/emerging format.

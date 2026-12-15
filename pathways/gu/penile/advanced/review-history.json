@@ -157,5 +157,84 @@
         "findings": []
       }
     ]
+  },
+  {
+    "author_ids": [
+      "/root",
+      "/root/esmo_bladder_expansion",
+      "/root/esmo_kidney_expansion",
+      "/root/esmo_prostate_expansion",
+      "/root/renal_other_author",
+      "/root/takeaways_nonprostate"
+    ],
+    "reviews": [
+      {
+        "role": "disease-specialist",
+        "reviewer_id": "/root/run176_specialist_review",
+        "status": "approved",
+        "content_hash": "e4b3db46887de42143026c25638bc561b955d4d15ecc29e45de5518de1852d2d",
+        "reviewed_at": "2026-10-28T17:05:45Z",
+        "scope": "Scoped review of the final FDA TMB-H threshold and regulatory-status correction in penile advanced evidence, paired phrase and source ledger; unchanged legacy clinical content excluded. Current conference package and one supporting primary congress abstract were also checked for stability and source access.",
+        "checks": [
+          "EP-001 and EP-002: concise specialist wording and restrained emphasis",
+          "EP-003 and EP-004: final evidence, paired phrase and source ledger read with adjacent numbered citations and exact FDA source location",
+          "EP-005 and EP-009: tissue-agnostic eligibility kept distinct from penile-specific efficacy and MSI-H/dMMR kept distinct from TMB-H",
+          "EP-006: pembrolizumab schedule and 24-month cap verified against the official FDA notice",
+          "EP-007: FDA-authorized test and >=13 mutations/Mb threshold verified",
+          "EP-010: independent specialist execution; author /root did not review own work",
+          "EP-014: current conference package hashes checked and primary ESMO 2026 abstract 1209RO reread",
+          "Official FDA notice verified unresectable/metastatic, progression-after-prior-treatment and no-satisfactory-alternative boundaries",
+          "Portable provenance check found no account-specific local path in the final chapter ledger"
+        ],
+        "findings": [],
+        "preferences_revision": "2026-10-27.2",
+        "preferences_sha256": "bf6b06fe4f00cfc502135a6266062a4b23cdf0f2229506beb9c3231a85125970",
+        "applicable_ep_ids": [
+          "EP-001",
+          "EP-002",
+          "EP-003",
+          "EP-004",
+          "EP-005",
+          "EP-006",
+          "EP-007",
+          "EP-009",
+          "EP-010",
+          "EP-014"
+        ]
+      },
+      {
+        "role": "journal-editor",
+        "reviewer_id": "/root/run176_editor_review",
+        "status": "approved",
+        "content_hash": "e4b3db46887de42143026c25638bc561b955d4d15ecc29e45de5518de1852d2d",
+        "reviewed_at": "2026-10-28T17:06:24Z",
+        "scope": "Scoped editorial review of the final FDA TMB-H threshold/status correction, paired counseling and source ledger; unchanged legacy claims excluded. Current conference package and ESMO 2026 abstract 2216O were checked for stability and source access.",
+        "checks": [
+          "EP-001 and EP-002: concise specialist utility without scattered bold emphasis",
+          "EP-003 and EP-004: final chapter, paired phrase and audit read; citations 6 and 9 remain source-adjacent",
+          "EP-005 and EP-009: no penile-specific efficacy inference and distinct MSI-H/dMMR criteria preserved",
+          "EP-006: dose, schedule and 24-month cap retained",
+          "EP-007: authorized-test and >=13 mutations/Mb language is operationally clear",
+          "EP-010: independent editor execution distinct from author and specialist",
+          "EP-014: unchanged conference package hashes checked and primary ESMO 2026 abstract 2216O reread",
+          "Portable provenance and public-receipt privacy checked"
+        ],
+        "findings": [],
+        "preferences_revision": "2026-10-27.2",
+        "preferences_sha256": "bf6b06fe4f00cfc502135a6266062a4b23cdf0f2229506beb9c3231a85125970",
+        "applicable_ep_ids": [
+          "EP-001",
+          "EP-002",
+          "EP-003",
+          "EP-004",
+          "EP-005",
+          "EP-006",
+          "EP-007",
+          "EP-009",
+          "EP-010",
+          "EP-014"
+        ]
+      }
+    ]
   }
 ]

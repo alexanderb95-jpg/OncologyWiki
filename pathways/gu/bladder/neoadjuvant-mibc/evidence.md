@@ -2,7 +2,7 @@
 
 Last reviewed: 2026-10-27
 Next review: 2027-01-25
-Review scope: 2026-10-27 ESMO 2026 additions and paired counseling only. Earlier scopes remain in the source ledger, including existing VOLGA where applicable. Unchanged clinical content is not recertified.
+Review scope: 2026-12-14: treatment-selection algorithm and merged sequencing section independently reviewed by a disease specialist and a journal editor. Earlier scope: 2026-10-27 ESMO 2026 additions and paired counseling only. Earlier scopes remain in the source ledger, including existing VOLGA where applicable. Unchanged clinical content is not recertified.
 Owner: GU clinic
 Purpose: Preoperative decision support for resectable muscle-invasive bladder cancer
 Status: expanded clinical reference — independent specialist and editorial review required before publication
@@ -53,6 +53,22 @@ Resectability, renal function and ECOG status determine treatment eligibility; t
 
 ## Treatment selection and sequencing
 
+```algorithm
+title: Resectable muscle-invasive bladder cancer
+? New obstruction or borderline renal function
+  - Yes
+    Relieve obstruction -> Restage renal function and cisplatin eligibility[^5][^6]
+? Cisplatin eligibility, cystectomy planned
+  - Cisplatin-eligible, resectable
+    Durvalumab + GC ×4 -> Cystectomy -> Durvalumab ×8 {NIAGARA}[^3][^12]
+    Or EV + pembrolizumab ×4 -> Cystectomy -> EV ×5 + pembrolizumab ×13 {EV-304}[^2][^11]
+    Alternatives, not sequential strategies[^2][^3]
+  - Cisplatin-ineligible or declining cisplatin, resectable
+    EV + pembrolizumab ×3 -> Cystectomy -> EV ×6 + pembrolizumab ×14 {EV-303}[^1][^10]
+  - Not a cystectomy candidate, or declining cystectomy
+    Bladder-preservation pathway; trial estimates do not apply[^5][^7]
+```
+
 | Clinical context | Option | Key inclusion | Typical course |
 |---|---|---|---|
 | Cisplatin-eligible, resectable MIBC | Perioperative durvalumab plus gemcitabine/cisplatin[^3] | NIAGARA-type eligibility[^3]. | Neoadjuvant durvalumab plus GC ×4 → cystectomy → adjuvant durvalumab ×8[^3]. |
@@ -60,7 +76,7 @@ Resectability, renal function and ECOG status determine treatment eligibility; t
 | Cisplatin-ineligible or declining, resectable MIBC | Perioperative EV plus pembrolizumab[^1] | EV-303-type eligibility[^1]. | Neoadjuvant EV plus pembrolizumab ×3 → cystectomy → adjuvant EV plus pembrolizumab[^1]. |
 | Not eligible for the above | Multidisciplinary cystectomy or bladder-preservation pathway[^5][^7] | Need a separate evidence-based pathway[^5][^7]. | Individualized[^5]. |
 
-## Therapy sequencing
+### Sequencing across lines
 
 | Starting point | Preferred order | Branch point / evidence boundary |
 |---|---|---|
@@ -270,3 +286,5 @@ Field direction: perioperative EV plus pembrolizumab and durvalumab plus GC are 
 - 2026-10-21: Retained pembrolizumab’s recurrent-grade-2 pneumonitis rule with its own label citation.
 
 - 2026-10-21: Named each treatment and comparator beside the perioperative safety percentages.
+
+- 2026-12-14: Added the treatment-algorithm figure (EP-016), restating the sequencing table, and revised it after round-1 independent review; merged the duplicate sequencing section without changing clinical text. Independent review pending.

@@ -1,7 +1,7 @@
 # RCC → Advanced non-clear-cell and molecularly defined RCC
 
 Last reviewed: 2026-10-21
-Review scope: 2026-10-21 diagnostic/staging/workup, testing and practical-prescribing additions; prior audited trial readouts retained. Independent specialist/editor review pending.
+Review scope: 2026-12-14: treatment-selection algorithm and merged sequencing section independently reviewed by a disease specialist and a journal editor. Earlier scope: 2026-10-21 diagnostic/staging/workup, testing and practical-prescribing additions; prior audited trial readouts retained.
 Next review: 2027-01-19
 Owner: GU clinic
 Purpose: Histology-specific systemic selection; papillary, chromophobe, FH-deficient and rare RCC branches
@@ -40,6 +40,34 @@ Status: focused source-verified review; evidence and access limits documented be
 
 ## Treatment selection and sequencing
 
+```algorithm
+title: Advanced non-clear-cell RCC
+Expert GU pathology review; confirm subtype[^1]
+  ? First line by confirmed histology
+    - Papillary
+      Cabozantinib 60 mg daily (randomized PFS vs sunitinib) {PAPMET}[^1][^2]
+      Alternatives: pembrolizumab + lenvatinib or nivolumab + cabozantinib (mainly single-arm)[^1][^4]
+    - Broad nccRCC (KEYNOTE-B61 population)
+      Pembrolizumab ≤18 cycles q6w + lenvatinib (single-arm; response varies by subtype) {KEYNOTE-B61}[^4][^5]
+    - Broad nccRCC, dual-ICI candidate
+      Nivolumab + ipilimumab ×4 -> Nivolumab (US label: intermediate/poor risk) {SUNNIFORECAST}[^6][^20]
+    - Chromophobe
+      Trial; or lenvatinib/pembrolizumab, nivolumab/ipilimumab or sunitinib[^1]
+    - FH-deficient / HLRCC-associated
+      Germline FH counseling -> Bevacizumab + erlotinib (off label; phase II)[^7][^8]
+    - SMARCB1-deficient renal medullary carcinoma
+      Platinum-based chemotherapy and trial evaluation[^1]
+    - Collecting-duct, translocation or ALK-rearranged
+      Molecular assessment; entity-specific trial or therapy[^1]
+  ? After progression (no randomized nccRCC sequence)
+    - After cabozantinib alone, ICI candidate
+      ICI-containing therapy or subtype-specific trial[^1]
+    - After ICI + TKI or dual ICI
+      Unused VEGFR-directed agent or trial[^1]
+    - FH-deficient, medullary or molecularly defined
+      Re-review pathology/NGS; rare-cancer trial[^1][^8]
+```
+
 | Histology / context | Options and practical regimen | Evidence boundary |
 |---|---|---|
 | Papillary RCC | Cabozantinib 60 mg orally daily; reduce to 40 then 20 mg for tolerability. Pembrolizumab/lenvatinib or nivolumab/cabozantinib are alternatives in appropriate patients.[^1][^2][^4] | Cabozantinib has randomized papillary-specific PFS evidence against sunitinib. IO/TKI data are predominantly single-arm; there is no randomized ranking of these three choices.[^1][^2][^4] |
@@ -50,7 +78,7 @@ Status: focused source-verified review; evidence and access limits documented be
 | SMARCB1-deficient renal medullary carcinoma | Urgent rare-tumor expertise; cytotoxic platinum-based combination and trial evaluation.[^1] | Antiangiogenic monotherapy and pembrolizumab monotherapy should not be presumed equivalent to treatment of clear-cell RCC.[^1] |
 | Collecting-duct, translocation or ALK-rearranged RCC | Expert pathology, molecular assessment and subtype-specific trial discussion; chemotherapy, targeted approaches or systemic RCC therapy depend on the confirmed entity.[^1] | Evidence is sparse; no universal preferred regimen is established by the retrieved guideline. Do not use a generic nccRCC row as a chemotherapy order.[^1] |
 
-## Therapy sequencing
+### Sequencing across lines
 
 | Prior exposure | Next decision | Limit |
 |---|---|---|
@@ -114,17 +142,17 @@ Collecting-duct/SMARCB1-deficient medullary and other rare molecular entities re
 
 ## Landmark evidence
 
-### ESMO 2026 randomized papillary RCC evidence
+### Randomized papillary RCC evidence
 
 | Trial / population | Intervention and comparator | Key outcomes | Takeaway / interpretation |
 |---|---|---|---|
-| SWOG S2200/PAPMET2, 3591RO. Randomized phase II in metastatic papillary RCC, ≤1 prior systemic line excluding cabozantinib or checkpoint inhibitors. Thirty-six enrolled and 33 eligible, versus 180 planned. Closed early for poor accrual.[^26] | Cabozantinib 60 mg orally daily + atezolizumab 1,200 mg IV every 3 weeks (n=17) versus cabozantinib 60 mg daily (n=16). Total duration and stopping rules not specified in the retrieved abstract.[^26] | At 24-month median follow-up, PFS HR 0.46 (90% CI 0.22–0.97), one-sided P=.043. OS HR 1.67 (90% CI 0.59–4.7), one-sided P=.79. Grade 3–4 AEs 65% (11/17) vs 75% (12/16). Median PFS, ORR and DOR not reported in this abstract.[^26] | PFS signal at the prespecified nominal threshold, with severe under-accrual and no demonstrated OS benefit. The intervals are 90%, not 95%. This small comparison cannot establish a preferred modern combination or routine atezolizumab/cabozantinib use.[^26] |
+| SWOG S2200/PAPMET2, ESMO 2026 3591RO. Randomized phase II in metastatic papillary RCC, ≤1 prior systemic line excluding cabozantinib or checkpoint inhibitors. Thirty-six enrolled and 33 eligible, versus 180 planned. Closed early for poor accrual.[^26] | Cabozantinib 60 mg orally daily + atezolizumab 1,200 mg IV every 3 weeks (n=17) versus cabozantinib 60 mg daily (n=16). Total duration and stopping rules not specified in the retrieved abstract.[^26] | At 24-month median follow-up, PFS HR 0.46 (90% CI 0.22–0.97), one-sided P=.043. OS HR 1.67 (90% CI 0.59–4.7), one-sided P=.79. Grade 3–4 AEs 65% (11/17) vs 75% (12/16). Median PFS, ORR and DOR not reported in this abstract.[^26] | PFS signal at the prespecified nominal threshold, with severe under-accrual and no demonstrated OS benefit. The intervals are 90%, not 95%. This small comparison cannot establish a preferred modern combination or routine atezolizumab/cabozantinib use.[^26] |
 
-### ESMO 2026 rare-histology research
+### Rare-histology research
 
 | Trial / population | Planned course and comparator | Key outcomes | Takeaway / interpretation |
 |---|---|---|---|
-| REPRINT–MeetURO 4/25, 3612RO. Single-center phase II, first Simon stage. Thirteen enrolled, 9 evaluable after central pathology review, comprising 7 collecting-duct carcinoma (CDC) and 2 SMARCB1-deficient RCC with medullary phenotype without sickle hemoglobinopathy (RCCU-MP).[^25] | Pembrolizumab 200 mg every 3 weeks + enfortumab vedotin 1.25 mg/kg days 1 and 8 every 21 days for 3 cycles, then pembrolizumab maintenance. EV reintroduction permitted at progression. Maintenance cap not specified in abstract. No randomized comparator.[^25] | ORR 2/9 (22%), both responses in the 2 RCCU-MP cases. No objective responses among 7 CDC cases. Median PFS 5.2 months (95% CI 3.4–NR), median follow-up 3.9 months. No grade 3–4 AEs observed. DOR not reported.[^25] | Investigational, histology-specific signal from only 9 evaluable patients. Does not establish activity in CDC, a safe routine regimen, or equivalence to standard approaches. Both responders were NECTIN-4-negative, but two cases cannot validate a treatment-selection biomarker.[^25] |
+| REPRINT–MeetURO 4/25, ESMO 2026 3612RO. Single-center phase II, first Simon stage. Thirteen enrolled, 9 evaluable after central pathology review, comprising 7 collecting-duct carcinoma (CDC) and 2 SMARCB1-deficient RCC with medullary phenotype without sickle hemoglobinopathy (RCCU-MP).[^25] | Pembrolizumab 200 mg every 3 weeks + enfortumab vedotin 1.25 mg/kg days 1 and 8 every 21 days for 3 cycles, then pembrolizumab maintenance. EV reintroduction permitted at progression. Maintenance cap not specified in abstract. No randomized comparator.[^25] | ORR 2/9 (22%), both responses in the 2 RCCU-MP cases. No objective responses among 7 CDC cases. Median PFS 5.2 months (95% CI 3.4–NR), median follow-up 3.9 months. No grade 3–4 AEs observed. DOR not reported.[^25] | Investigational, histology-specific signal from only 9 evaluable patients. Does not establish activity in CDC, a safe routine regimen, or equivalence to standard approaches. Both responders were NECTIN-4-negative, but two cases cannot validate a treatment-selection biomarker.[^25] |
 
 
 <!-- .cross_trial -->
@@ -144,9 +172,9 @@ Collecting-duct/SMARCB1-deficient medullary and other rare molecular entities re
 | MET | Relevant biology in papillary RCC; selected MET-directed trials.[^1] | Savolitinib combinations.[^1] | PAPMET cabozantinib selection did not require a MET alteration.[^2] | A MET alteration is not proof that a MET-selective regimen outperforms current alternatives.[^1] |
 | PD-L1 CPS | Not an established universal selection requirement.[^6] | SUNNIFORECAST CPS ≥1 analysis was exploratory.[^6] | Do not exclude dual ICI solely on this exploratory biomarker.[^6] | No prospectively validated treatment-selection rule established here.[^6] |
 
-### 2026 subtype updates
+### SUNNIFORECAST subtype analyses
 
-- Central pathology review in the SUNNIFORECAST papillary analysis changed56of173local papillary diagnoses. Among127confirmed cases,12-month OS was74.77% with nivolumab/ipilimumab versus63.44% with standard care(P=.085); this is exploratory subgroup evidence, not a separate positive randomized trial.[^12]
+- Central pathology review in the 2026 SUNNIFORECAST papillary analysis changed56of173local papillary diagnoses. Among127confirmed cases,12-month OS was74.77% with nivolumab/ipilimumab versus63.44% with standard care(P=.085); this is exploratory subgroup evidence, not a separate positive randomized trial.[^12]
 - In30FH-deficient cases,12-month OS was85.7% with nivolumab/ipilimumab versus73.3% with standard care; median-OS HR0.46(95%CI0.17–1.20). The small exploratory population and wide interval preclude a definitive treatment ranking against bevacizumab/erlotinib.[^13]
 
 ## Upcoming research
@@ -202,6 +230,7 @@ EAU 2026 RCC disease management §§7.5.4.b–c and hereditary RCC chapter were 
 
 ## Changelog
 
+- 2026-12-14: Added the treatment-algorithm figure (EP-016), restating the sequencing table, and revised it after round-1 review; merged the duplicate Therapy sequencing section under Sequencing across lines; retitled the two ESMO 2026 Landmark evidence headings and the 2026 subtype-update heading, adding the ESMO 2026 labels inline to the PAPMET2 and REPRINT rows and "2026" to the first SUNNIFORECAST bullet, without changing clinical text. Independent review pending.
 - 2026-10-27: Added source-verified ESMO 2026 kidney readouts, analysis-specific treatment duration and response-duration reporting, interpretation and paired counseling. Scope limited to these additions. Independent specialist/editor review pending.
 
 - 2026-10-26: Presentation update. Made takeaway/interpretation explicit in landmark evidence tables, retaining cited outcomes, applicability limits and clinical review dates.

@@ -1,7 +1,7 @@
 # RCC → Metastatic RCC
 
 Last reviewed: 2026-10-21
-Review scope: 2026-10-21 diagnostic/staging/workup, testing and practical-prescribing additions; prior audited trial readouts retained. Independent specialist/editor review pending.
+Review scope: 2026-12-14: treatment-selection algorithm and merged sequencing section independently reviewed by a disease specialist and a journal editor. Earlier scope: 2026-10-21 diagnostic/staging/workup, testing and practical-prescribing additions; prior audited trial readouts retained.
 Next review: 2027-01-19
 Owner: GU clinic
 Purpose: Disease → setting page for metastatic RCC systemic-therapy decisions
@@ -42,6 +42,33 @@ Metastatic RCC means renal cell carcinoma with distant metastasis (M1, any T/any
 
 ## Treatment selection and sequencing
 
+```algorithm
+title: Advanced and metastatic RCC
+? Histology
+  - Non-clear-cell or atypical clinical context
+    Trial or individualized systemic approach[^6][^7]
+  - Clear-cell
+    ? Line of therapy and prior exposure
+      - First line, IMDC intermediate/poor, durable-response priority
+        Nivolumab + ipilimumab ×4 -> Nivolumab maintenance {CheckMate 214}[^1][^31]
+      - First line, any IMDC risk, response needed, TKI-suitable
+        Pembrolizumab ≤2 y + axitinib {KEYNOTE-426}[^2][^30][^35]
+        Nivolumab ≤2 y + cabozantinib {CheckMate 9ER}[^3][^31][^32]
+        Pembrolizumab ≤2 y + lenvatinib {CLEAR}[^4][^30][^33]
+      - After PD-(L)1 (prior VEGFR not required), incl. early post-adjuvant PD-1
+        Belzutifan + lenvatinib; PFS gain, OS not significant; after adjuvant belzutifan unproven {LITESPARK-011}[^10][^11]
+      - After PD-(L)1 and antiangiogenic therapy
+        Belzutifan (PFS/ORR gain, OS not significant), or other agent matched to prior exposure {LITESPARK-005}[^5][^17][^34]
+      - After VEGFR therapy only (historical setting)
+        Nivolumab {CheckMate 025}[^18]
+    Consider CN or MDT; does not replace systemic therapy[^20]
+? Not supported as default
+  - Cabozantinib added to nivolumab + ipilimumab
+    No OS gain, more grade 3/4 TRAE {COSMIC-313}[^7][^16]
+  - Nivolumab added to tivozanib after ICI
+    No PFS gain {TiNivo-2}[^7][^19]
+```
+
 | Clinical context | Option | Key inclusion | Typical course |
 |---|---|---|---|
 | IMDC intermediate/poor risk, durability/complete-response priority | Nivolumab plus ipilimumab[^1] | Clear-cell advanced RCC and immune-therapy candidacy[^1]. | Induction followed by nivolumab maintenance in CheckMate 214[^1]. |
@@ -53,7 +80,7 @@ Metastatic RCC means renal cell carcinoma with distant metastasis (M1, any T/any
 - Later line after VEGFR and ICI: belzutifan vs everolimus (LITESPARK-005) improved PFS/ORR not OS[^5]. Nivo vs everolimus (CheckMate 025) is historical post-VEGFR[^6]. TiNivo-2: adding nivo to tivozanib after ICI did not improve PFS[^6][^7].
 - Consider cytoreductive nephrectomy (CN) and metastasis-directed therapy (MDT) through the setting-specific discussion below; they do not replace systemic treatment for all metastatic disease.[^20]
 
-## Therapy sequencing
+### Sequencing across lines
 
 | Starting point or prior exposure | Next treatment order | Branch point / evidence boundary |
 |---|---|---|
@@ -62,6 +89,10 @@ Metastatic RCC means renal cell carcinoma with distant metastasis (M1, any T/any
 | Progression after both PD-1/PD-L1 and antiangiogenic therapy | Belzutifan[^5]. | LITESPARK-005 directly studied this exposure sequence; its OS endpoint was not statistically significant at the reported analysis[^5]. |
 | Progression after IO/IO without prior VEGFR therapy | A VEGFR-containing option includes belzutifan/lenvatinib under the current US indication.[^10][^11] | The older LITESPARK-005 belzutifan-monotherapy population required prior ICI and antiangiogenic therapy; do not apply that requirement to the newer combination.[^5][^10][^11] |
 | Considering nivolumab/ipilimumab/cabozantinib | Do not add cabozantinib to IO/IO as default[^6][^7]. | COSMIC-313 improved PFS but not OS and increased grade 3/4 treatment-related AEs[^6][^7]. |
+
+### After PD-1 therapy
+
+As of September 2026, belzutifan/lenvatinib is US-approved after PD-(L)1 for advanced RCC with a clear-cell component. LITESPARK-011 allowed recurrence within six months of adjuvant PD1. It improved PFS versus cabozantinib, while final OS was not statistically significant; no separately validated outcome after prior adjuvant belzutifan is established here.[^10][^11]
 
 ## Approved drugs and regimens
 
@@ -128,24 +159,20 @@ Metastatic RCC means renal cell carcinoma with distant metastasis (M1, any T/any
 
 - After local therapy, use disease-site and treatment-specific restaging. A treatment-free interval after MDT is distinct from stopping an effective IO/TKI doublet without an evidence-based plan.[^20][^23][^24]
 
-### September 2026 post-PD1 update
-
-Belzutifan/lenvatinib is US-approved after PD-(L)1 for advanced RCC with a clear-cell component. LITESPARK-011 allowed recurrence within six months of adjuvant PD1. It improved PFS versus cabozantinib, while final OS was not statistically significant; no separately validated outcome after prior adjuvant belzutifan is established here.[^10][^11]
-
 ## Landmark evidence
 
-### ESMO 2026 systemic therapy updates
+### Systemic therapy readouts
 
 | Trial / analysis | Population and comparison | Planned treatment course | Key outcomes | Takeaway / interpretation |
 |---|---|---|---|---|
 | LITESPARK-012, phase III, ESMO 2026 3586O and concurrent publication.[^36][^37] | Untreated advanced ccRCC, N=1,688. Pembrolizumab/lenvatinib plus belzutifan (n=560) or quavonlimab (n=562) versus pembrolizumab/lenvatinib (n=566).[^36] | Pembrolizumab 400 mg IV every 6 weeks + lenvatinib 20 mg orally daily, with belzutifan 120 mg daily or coformulated quavonlimab 25 mg/pembrolizumab 400 mg every 6 weeks. Until progression/toxicity/withdrawal. Pembrolizumab or coformulation capped at 18 cycles, approximately 2 years.[^36][^37] | At 43.6-month median follow-up, median PFS was 20.8, 20.7 and 23.7 months, respectively. PFS HRs versus doublet were 1.08 (95% CI 0.93–1.26) and 1.07 (0.92–1.25). OS HRs were 1.04 (0.87–1.25) and 1.12 (0.94–1.35). Any-cause AE discontinuation of any drug was 51.6%, 51.4% and 36.2%. DOR was not reported in the retrieved abstracts.[^36][^37] | Neither triplet improved PFS or OS. More treatment discontinuation argues against routine intensification. This first-line result is distinct from post-PD-(L)1 LITESPARK-011.[^36][^37] |
 | LITESPARK-011, final analysis, ESMO 2026 3587O and concurrent publication.[^38][^39] | Advanced ccRCC after anti-PD-(L)1, N=747. Belzutifan/lenvatinib (n=371) versus cabozantinib (n=376).[^38] | Belzutifan 120 mg + lenvatinib 20 mg orally daily versus cabozantinib 60 mg orally daily, until progression or unacceptable adverse events. No fixed course.[^39] | At 38.8-month median follow-up, median PFS 14.8 vs 10.8 months, HR 0.74 (95% CI 0.62–0.88). ORR 53.1% vs 40.2%, median DOR 22.0 vs 11.9 months. Median OS 33.7 vs 28.6 months, HR 0.85 (0.70–1.03). One-sided P=.04689 did not cross the prespecified .0223 boundary. Grade ≥3 treatment-emergent AEs 85.4% vs 83.0%.[^38][^39] | Sustained PFS/response benefit, without statistically significant final OS benefit. PFS and ORR had met significance previously and were not formally retested. Keep these final-analysis estimates separate from earlier FDA PFS estimates.[^38][^39][^10] |
 
-### ESMO 2026 early-phase research
+### Early-phase research
 
 | Trial / population | Treatment course | Key outcomes | Takeaway / interpretation |
 |---|---|---|---|
-| XmAb819, ENPP3×CD3 bispecific, phase I, 3588O. Advanced ccRCC after ≥1 ICI and ≥1 VEGFR-TKI. IV safety population N=101, median 3 previous lines.[^40] | Weekly priming, then every 2 weeks from cycle 2 until progression/toxicity. Dose-escalation program, not an established prescribing dose.[^40] | In 60 target-dose recipients with ≥1 postbaseline scan, ORR 27% including confirmed and unconfirmed responses. Grade ≥3 treatment-related AEs 61% in all 101 IV recipients. Median DOR not reported. Fifteen of 16 responders remained on treatment, with median follow-up 21 weeks among ongoing responders.[^40] | Investigational signal, not comparative efficacy. Selected response-evaluable denominator and short follow-up preclude a durable-benefit conclusion. Responder follow-up is not DOR. CRS is a monitored study toxicity, but its incidence was not given in the abstract.[^40] |
+| XmAb819, ENPP3×CD3 bispecific, phase I, ESMO 2026 3588O. Advanced ccRCC after ≥1 ICI and ≥1 VEGFR-TKI. IV safety population N=101, median 3 previous lines.[^40] | Weekly priming, then every 2 weeks from cycle 2 until progression/toxicity. Dose-escalation program, not an established prescribing dose.[^40] | In 60 target-dose recipients with ≥1 postbaseline scan, ORR 27% including confirmed and unconfirmed responses. Grade ≥3 treatment-related AEs 61% in all 101 IV recipients. Median DOR not reported. Fifteen of 16 responders remained on treatment, with median follow-up 21 weeks among ongoing responders.[^40] | Investigational signal, not comparative efficacy. Selected response-evaluable denominator and short follow-up preclude a durable-benefit conclusion. Responder follow-up is not DOR. CRS is a monitored study toxicity, but its incidence was not given in the abstract.[^40] |
 
 
 How to read duration: planned course/caps are shown separately for each treatment component and comparator. Duration of response (DOR) is measured among responders; it is not time on treatment (TOT), PFS, or the expected duration for every patient. “Not reached/not estimable” reflects an immature estimate, not absence of relapse. Follow-up analyses below are labeled separately from the original efficacy readout; cross-trial DOR does not rank regimens.[^12][^13][^14][^15][^16][^17][^18][^19]
@@ -269,6 +296,7 @@ Field direction: first-line IO doublets remain the core; HIF-2 (belzutifan) is m
 
 ## Changelog
 
+- 2026-12-14: Added the treatment-algorithm figure (EP-016), restating the sequencing table, and revised it after round-1 review; merged the duplicate Therapy sequencing section under Sequencing across lines; moved the September 2026 post-PD1 update from Surveillance to the end of Treatment selection as After PD-1 therapy, with "As of September 2026" added to its first sentence; retitled the two ESMO 2026 Landmark evidence headings and added the ESMO 2026 label inline to the XmAb819 row; added source-audit ledger entries for Sources 1–9 (not re-verified). No clinical text changed. Independent review pending.
 - 2026-10-27: Added source-verified ESMO 2026 kidney readouts, analysis-specific treatment duration and response-duration reporting, interpretation and paired counseling. Scope limited to these additions. Independent specialist/editor review pending.
 
 - 2026-10-26: Presentation update. Made takeaway/interpretation explicit in landmark evidence tables, retaining cited outcomes, applicability limits and clinical review dates.

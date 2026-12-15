@@ -2,7 +2,7 @@
   "schema_version": 1,
   "setting_id": "gu/bladder/bladder-preservation",
   "searched_at": "2026-10-21",
-  "review_scope": "Selection, radiosensitization, follow-up and salvage decisions for definitive TMT in MIBC; 2026 pembrolizumab/gemcitabine/RT phaseII abstract and fresh S1806/KEYNOTE-992 registry status; foundational BC2001 retained; 2026-10-21 scoped update: disease-state definition and all landmark planned treatment/response durations; other claims retain prior review scope; 2026-10-21 handbook clinical-front-matter and operational prescribing expansion; independent review pending",
+  "review_scope": "Selection, radiosensitization, follow-up and salvage decisions for definitive TMT in MIBC; 2026 pembrolizumab/gemcitabine/RT phaseII abstract and fresh S1806/KEYNOTE-992 registry status; foundational BC2001 retained; 2026-10-21 scoped update: disease-state definition and all landmark planned treatment/response durations; other claims retain prior review scope; 2026-10-21 handbook clinical-front-matter and operational prescribing expansion; independent review pending | 2026-12-14 algorithm pass (claude-author-gu-urothelial-algorithm-20261214): added the EP-016 treatment-algorithm figure at the top of Treatment selection and sequencing, restating the chapter's sequencing rows with their existing citations and merged Therapy sequencing into it as \"Sequencing across lines\" unchanged; no clinical content changed; review dates unchanged; independent review pending. | 2026-12-14 round-1 revision (claude-author-gu-urothelial-algorithm-20261214): algorithm revised to address round-1 specialist and editor findings, restating existing chapter content; algo-src ledger stubs completed where a duplicate full entry exists.",
   "queries": [
     {
       "query": "BC2001 10 year follow up",
@@ -1014,6 +1014,22 @@
       "limitations": [
         "Independent review revision; source-specific access boundaries retained."
       ]
+    },
+    {
+      "id": "algo-1",
+      "file": "evidence.md",
+      "section": "Treatment selection and sequencing",
+      "text": "Bladder-preserving trimodality therapy for MIBC: Suitable for bladder preservation; Favorable: solitary cT2–T3a, no extensive CIS, no/unilateral hydronephrosis, good bladder function; Maximal TURBT → RT 55 Gy/20 or 64 Gy/32 with radiosensitization; Radiosensitizer; Not a cisplatin candidate; Fluorouracil + mitomycin with RT (BC2001); Or low-dose gemcitabine with RT; Cisplatin candidate; Cisplatin-based radiosensitization, defined protocol; Cannot tolerate concurrent therapy; RT alone in selected patients; worse locoregional control (BC2001); Unfavorable features, or not suitable; Reconsider TMT; discuss the cystectomy pathway; Response after trimodality therapy; Complete local response; Bladder and systemic surveillance, continuing cystoscopy; Persistent or recurrent muscle invasion; Prompt salvage cystectomy evaluation; Non-muscle-invasive recurrence; Restage; local salvage vs cystectomy with urology; Not supported outside a trial; Perioperative EV/ICI or maintenance ICI with TMT; Clinical trial (S1806; KEYNOTE-992)",
+      "source_ids": [
+        "local-1",
+        "local-2",
+        "local-3",
+        "local-4",
+        "local-5",
+        "local-6"
+      ],
+      "location": "Algorithm restates sequencing table rows; see cited source locations",
+      "verification": "author-source-checked-review-pending"
     }
   ],
   "readouts": [

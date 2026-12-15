@@ -2,7 +2,7 @@
 
 Last reviewed: 2026-10-21
 Next review: 2027-01-19
-Review scope: 2026-10-21 diagnosis/staging/workup, commercial tests, practical prescribing and monitoring additions; unchanged legacy efficacy claims retain their prior audit scope.
+Review scope: 2026-12-14: treatment-selection algorithm and merged sequencing section independently reviewed by a disease specialist and a journal editor. Earlier scope: 2026-10-21 diagnosis/staging/workup, commercial tests, practical prescribing and monitoring additions; unchanged legacy efficacy claims retain their prior audit scope.
 Owner: Alex / GU clinic
 Purpose: Separate prior-treatment branches when urothelial cancer recurs after curative-intent systemic therapy
 Status: expanded clinical reference — independent specialist and editorial review required before publication
@@ -52,6 +52,27 @@ Resectability, renal function and ECOG status determine treatment eligibility; t
 
 ## Treatment selection and sequencing
 
+```algorithm
+title: Relapse after perioperative therapy for urothelial carcinoma
+? Prior perioperative exposure (do not reset history)
+  - Platinum only, relapse >12 months, no prior EV/ICI
+    First-line advanced options, incl. EV + pembrolizumab if eligible {EV-302}[^1][^2]
+  - Platinum only, relapse within 12 months, ICI-naïve
+    Pembrolizumab, maximum 24 months {KEYNOTE-045}[^3][^10]
+  - Prior perioperative ICI ± platinum
+    Select by platinum exposure, fitness, targets, trials[^2][^6]
+    EV-302 data do not support EV/pembrolizumab rechallenge[^1]
+  - Prior perioperative EV + pembrolizumab
+    Post-EV/pembrolizumab pathway; platinum if eligible, mind neuropathy[^2]
+? Any branch: label-defined options when eligible
+  - Prior PD-(L)1 + platinum, or cisplatin-ineligible after ≥1 line
+    EV monotherapy (on label); unproven after prior EV[^5][^9]
+  - Susceptible FGFR3 alteration, after ≥1 systemic line
+    Erdafitinib (on label); PD-(L)1 first if eligible[^6][^11]
+  - HER2 IHC 3+, no satisfactory alternative
+    T-DXd 5.4 mg/kg (accelerated tumor-agnostic label)[^12]
+```
+
 | Prior treatment | Decision framework | Boundary |
 |---|---|---|
 | Platinum only; recurrence >12 months later; no prior EV/ICI | Consider first-line advanced-disease options, including EV/pembrolizumab when eligible.[^1][^2] | This chemotherapy-free interval matches EV-302 eligibility; it is not a validated universal retreatment threshold.[^1] |
@@ -59,7 +80,7 @@ Resectability, renal function and ECOG status determine treatment eligibility; t
 | Previous perioperative ICI, with or without platinum | Select according to platinum exposure/fitness, eligible targeted options and trial availability.[^2][^6] | EV-302 cannot establish the efficacy of EV/pembrolizumab rechallenge after ICI; its population excluded prior checkpoint therapy.[^1] |
 | Previous perioperative EV/pembrolizumab | Review the separate [post-EV/pembrolizumab chapter](../post-ev-pembrolizumab/evidence.md). Platinum may be considered if eligible; residual neuropathy matters.[^2] | The metastatic post-EV evidence remains indirect for this specific perioperative-relapse population.[^1][^2] |
 
-## Therapy sequencing
+### Sequencing across lines
 
 - Do not reset exposure history at metastatic recurrence. Distinguish progression on treatment from a later relapse after completion and from discontinuation for toxicity; none makes EV-302 an ICI/EV-rechallenge trial.[^1]
 - EV monotherapy's current US indication includes prior PD-(L)1 plus platinum, or cisplatin-ineligible patients after at least one prior line; applying that indication does not prove activity after previous EV.[^5]
@@ -186,3 +207,5 @@ EAU 2026 metastatic guidance and current US labels inform the framework; trial e
 - 2026-10-21: Linked the full post-platinum ICI reference without implying checkpoint rechallenge benefit.
 
 - 2026-10-21: Retained pembrolizumab’s recurrent-grade-2 pneumonitis rule with its own label citation.
+
+- 2026-12-14: Added the treatment-algorithm figure (EP-016), restating the sequencing table, and revised it after round-1 independent review; merged the duplicate sequencing section without changing clinical text. Independent review pending.

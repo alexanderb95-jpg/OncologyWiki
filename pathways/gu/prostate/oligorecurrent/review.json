@@ -1,65 +1,166 @@
 {
-  "reviews": [
+ "author_ids": [
+  "/root",
+  "/root/duration_author_oct26",
+  "/root/mcrpc_author_oct26",
+  "/root/pet_author_oct26",
+  "/root/prostate_author",
+  "/root/takeaways_nonprostate",
+  "abbc1488a6affef2a",
+  "a5c722c05e62815e7",
+  "a7180b7187f65de7d",
+  "claude-coordinator-gu-algo-20261214"
+ ],
+ "reviews": [
+  {
+   "role": "disease-specialist",
+   "reviewer_id": "a41bfc2550b3c4348",
+   "status": "approved",
+   "content_hash": "15584af9c15c4c6c06f8d6ecf739a012347051c6a2a74f94fa46e75efb7ee64e",
+   "reviewed_at": "2026-12-14T18:49:30-05:00",
+   "reviewed_at_basis": "modification time of docs/gu-reviews/rounds/prostate-specialist-r3.json",
+   "rounds": [
+    "docs/gu-reviews/rounds/prostate-specialist-r1.json",
+    "docs/gu-reviews/rounds/prostate-specialist-r2.json",
+    "docs/gu-reviews/rounds/prostate-specialist-r3.json"
+   ],
+   "scope": "Round 3 final confirmation (prostate disease specialist). Recomputed the content hash with validate_reviews.content_hash; it matches algo-r3-hashes.json. To verify that nothing else changed since round 2, I copied the chapter to the scratchpad, replaced only the header 'Review scope:' line with its origin/main text and recomputed the hash. It reproduced the round-2 approved hash exactly, so the coordinator's Review scope rewrite is the only change. The new line is accurate: it starts with the 2026-12-14 algorithm and merged-sequencing review, says that review was independent by a disease specialist and a journal editor (specialist round 2 approved; prostate-editor-r2.json shows all prostate chapters approved), and keeps the prior scope verbatim after 'Earlier scope:'. No stale 'review pending' wording remains in the line. Algorithm content and all round-1 findings unchanged from the round-2 approval (all resolved).",
+   "checks": [
+    "EP-016",
+    "EP-001",
+    "EP-005",
+    "EP-006",
+    "EP-009",
+    "fidelity-to-sequencing-table",
+    "qualifiers-kept",
+    "label-status",
+    "trial-label-match",
+    "citation-adjacency",
+    "decision-changing-omissions",
+    "moved-text-unchanged",
+    "changelog-truthful",
+    "review-scope-line-accuracy",
+    "unchanged-since-prior-approval"
+   ],
+   "preferences_revision": "2026-12-14.1",
+   "preferences_sha256": "ad427e7142994479a7b71690aeb295df1e053671c417507821075b7a1708ca63",
+   "findings": [
     {
-      "role": "disease-specialist",
-      "reviewer_id": "/root/takeaway_specialist",
-      "status": "approved",
-      "content_hash": "b60fe3f25b58b8344ebe911ef440f160ef92f156abab88f1ae79611971c8d706",
-      "reviewed_at": "2026-10-26T15:17:43.967074+00:00",
-      "preferences_revision": "2026-10-26.3",
-      "preferences_sha256": "a19bf8d926bb6f141246c312095afce5af48350d4053b54e5f5005fcddb214e9",
-      "scope": "Scoped landmark takeaway reorganization. Reviewed final evidence against pre-edit baseline and verified preservation of paired phrase and noninterpretation table cells. Existing cited outcomes and clinical selection text support the condensed interpretations. No new source extraction or blanket legacy claim recertification. NCCN completeness not certified.",
-      "checks": [
-        "EP-001, EP-004, EP-005, EP-006, EP-009, EP-012 and EP-013 applied within scope",
-        "Population, comparator, numerical endpoints, duration, DOR and source-access boundaries retained",
-        "Final presentation mappings match actual changed table rows",
-        "Clinical dates unchanged and paired counseling retained"
-      ],
-      "findings": [
-        {
-          "id": "STOMP-phase-II-precision",
-          "severity": "minor",
-          "status": "resolved",
-          "resolution": "Takeaway now says ADT-delay signal; retains phase-II design, 80% confidence interval and P=.11."
-        }
-      ]
+     "id": "PR-SP-oligo-1",
+     "severity": "major",
+     "location": "Algorithm, branch 'Asymptomatic, selected, prioritizing ADT deferral' -> 'MDT alone or surveillance, preferably in trial {STOMP}{ORIOLE}'",
+     "issue": "Dropped qualifier that changes who forgoes ADT. The chapter's staging text says 'STOMP/ORIOLE studied <=3 lesions'. Without that limit, the branch extends ADT-free MDT or surveillance to any asymptomatic recurrence pattern.",
+     "fix": "Label the branch 'Asymptomatic, <=3 lesions, prioritizing ADT deferral' (cite [^1][^2][^3] as now).",
+     "status": "resolved",
+     "resolution": "Resolved: 'Asymptomatic, <=3 lesions, prioritizing ADT deferral', matching the chapter staging text."
+    }
+   ]
+  },
+  {
+   "role": "journal-editor",
+   "reviewer_id": "acb8ec5115d097249",
+   "status": "approved",
+   "content_hash": "15584af9c15c4c6c06f8d6ecf739a012347051c6a2a74f94fa46e75efb7ee64e",
+   "reviewed_at": "2026-12-14T18:49:44-05:00",
+   "reviewed_at_basis": "modification time of docs/gu-reviews/rounds/prostate-testis-editor-r3.json",
+   "rounds": [
+    "docs/gu-reviews/rounds/prostate-testis-editor-r1.json",
+    "docs/gu-reviews/rounds/prostate-editor-r2.json",
+    "docs/gu-reviews/rounds/prostate-testis-editor-r3.json"
+   ],
+   "scope": "Journal-editor final confirmation, round 3. The only change since round 2 is the header \"Review scope:\" line. Verified: (1) the current content_hash matches algo-r3-hashes.json. (2) Putting the origin/main Review scope line back into the current evidence.md reproduces the round-2 content hash exactly, so the header line is the only byte change since round-2 approval. (3) The text after \"Earlier scope:\" is the original scope text, unchanged, except that the stale sentence \"Independent specialist/editor review pending.\" was dropped where it existed. (4) The new opening sentence matches what was reviewed (mCRPC also correctly records the pembrolizumab TMB-high ≥13 mut/Mb correction). Open minor findings from round 2 are carried forward unchanged. None blocks approval.",
+   "checks": [
+    "EP-016",
+    "EP-001",
+    "EP-002",
+    "EP-005",
+    "EP-006",
+    "concision",
+    "fellow-readability",
+    "terminology-consistency",
+    "citation-adjacency",
+    "merged-section-coherence",
+    "changelog-accuracy",
+    "header-review-scope-accuracy",
+    "no-other-change-since-r2"
+   ],
+   "preferences_revision": "2026-12-14.1",
+   "preferences_sha256": "ad427e7142994479a7b71690aeb295df1e053671c417507821075b7a1708ca63",
+   "findings": [
+    {
+     "id": "ED-oligo-1",
+     "severity": "minor",
+     "location": "Algorithm, decision \"Recurrence after MDT\" -> branch \"Restage all disease\"",
+     "issue": "The branch slot holds an action.",
+     "fix": "Action \"Restage all disease\" -> \"Reassess systemic therapy; repeated MDT has no OS-equivalence rule\".",
+     "status": "resolved",
+     "resolution": "Resolved: action chain."
     },
     {
-      "role": "journal-editor",
-      "reviewer_id": "/root/takeaway_editor",
-      "status": "approved",
-      "content_hash": "b60fe3f25b58b8344ebe911ef440f160ef92f156abab88f1ae79611971c8d706",
-      "reviewed_at": "2026-10-26T15:17:26.210852+00:00",
-      "scope": "Scoped editorial review of landmark/key evidence table headings and cited takeaway reorganization against /tmp/handbook-takeaway-baseline. Read changed row interpretations with surrounding clinical context, preserved paired phrases, and corrected exact original-to-final presentation mappings. Does not recertify legacy clinical claims or NCCN reference completeness.",
-      "checks": [
-        "EP-001 concise specialist utility",
-        "EP-002 restrained emphasis",
-        "EP-004 adjacent citations and mapped provenance",
-        "EP-005 named comparator and applicability boundaries preserved",
-        "EP-006 duration and DOR retained",
-        "EP-009 noninferiority, phase-II and subgroup limitations retained",
-        "EP-012 actionable cited interpretation columns",
-        "EP-013 no implied guideline completeness",
-        "Final changed rows map exactly to baseline and final text"
-      ],
-      "findings": [
-        {
-          "id": "editor-prostate-audit-mappings",
-          "severity": "major",
-          "status": "resolved",
-          "resolution": "Replaced duplicate-first-cell false mappings with actual changed unique landmark rows, verified exact baseline and current text."
-        }
-      ],
-      "preferences_revision": "2026-10-26.3",
-      "preferences_sha256": "a19bf8d926bb6f141246c312095afce5af48350d4053b54e5f5005fcddb214e9"
+     "id": "ED-oligo-2",
+     "severity": "minor",
+     "location": "## Changelog, 2026-12-14 line",
+     "issue": "The new entry is appended at the bottom, below older entries, while the log's top entries run newest-first; a reader scanning the top will not see it. The text itself truthfully describes the edits (algorithm added; Therapy sequencing demoted in place to ### Sequencing across lines, text unchanged).",
+     "fix": "Move the 2026-12-14 line to the top of the Changelog, as the testis chapters do.",
+     "status": "resolved",
+     "resolution": "Resolved: 2026-12-14 line is at the top of the Changelog, appears once, and truthfully describes the original pass plus every round-1 change."
     }
-  ],
-  "author_ids": [
-    "/root",
-    "/root/duration_author_oct26",
-    "/root/mcrpc_author_oct26",
-    "/root/pet_author_oct26",
-    "/root/prostate_author",
-    "/root/takeaways_nonprostate"
-  ]
+   ]
+  }
+ ],
+ "prior_reviews": [
+  {
+   "role": "disease-specialist",
+   "reviewer_id": "/root/takeaway_specialist",
+   "status": "approved",
+   "content_hash": "b60fe3f25b58b8344ebe911ef440f160ef92f156abab88f1ae79611971c8d706",
+   "reviewed_at": "2026-10-26T15:17:43.967074+00:00",
+   "preferences_revision": "2026-10-26.3",
+   "preferences_sha256": "a19bf8d926bb6f141246c312095afce5af48350d4053b54e5f5005fcddb214e9",
+   "scope": "Scoped landmark takeaway reorganization. Reviewed final evidence against pre-edit baseline and verified preservation of paired phrase and noninterpretation table cells. Existing cited outcomes and clinical selection text support the condensed interpretations. No new source extraction or blanket legacy claim recertification. NCCN completeness not certified.",
+   "checks": [
+    "EP-001, EP-004, EP-005, EP-006, EP-009, EP-012 and EP-013 applied within scope",
+    "Population, comparator, numerical endpoints, duration, DOR and source-access boundaries retained",
+    "Final presentation mappings match actual changed table rows",
+    "Clinical dates unchanged and paired counseling retained"
+   ],
+   "findings": [
+    {
+     "id": "STOMP-phase-II-precision",
+     "severity": "minor",
+     "status": "resolved",
+     "resolution": "Takeaway now says ADT-delay signal; retains phase-II design, 80% confidence interval and P=.11."
+    }
+   ]
+  },
+  {
+   "role": "journal-editor",
+   "reviewer_id": "/root/takeaway_editor",
+   "status": "approved",
+   "content_hash": "b60fe3f25b58b8344ebe911ef440f160ef92f156abab88f1ae79611971c8d706",
+   "reviewed_at": "2026-10-26T15:17:26.210852+00:00",
+   "scope": "Scoped editorial review of landmark/key evidence table headings and cited takeaway reorganization against /tmp/handbook-takeaway-baseline. Read changed row interpretations with surrounding clinical context, preserved paired phrases, and corrected exact original-to-final presentation mappings. Does not recertify legacy clinical claims or NCCN reference completeness.",
+   "checks": [
+    "EP-001 concise specialist utility",
+    "EP-002 restrained emphasis",
+    "EP-004 adjacent citations and mapped provenance",
+    "EP-005 named comparator and applicability boundaries preserved",
+    "EP-006 duration and DOR retained",
+    "EP-009 noninferiority, phase-II and subgroup limitations retained",
+    "EP-012 actionable cited interpretation columns",
+    "EP-013 no implied guideline completeness",
+    "Final changed rows map exactly to baseline and final text"
+   ],
+   "findings": [
+    {
+     "id": "editor-prostate-audit-mappings",
+     "severity": "major",
+     "status": "resolved",
+     "resolution": "Replaced duplicate-first-cell false mappings with actual changed unique landmark rows, verified exact baseline and current text."
+    }
+   ],
+   "preferences_revision": "2026-10-26.3",
+   "preferences_sha256": "a19bf8d926bb6f141246c312095afce5af48350d4053b54e5f5005fcddb214e9"
+  }
+ ]
 }

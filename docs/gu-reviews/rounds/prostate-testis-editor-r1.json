@@ -1,0 +1,874 @@
+[
+ {
+  "role": "journal-editor",
+  "chapter": "gu/prostate/adjuvant-radiotherapy-post-prostatectomy",
+  "content_hash": "9e42825c474e321ff3a226bc69394fdc5f06af098450900459eac61343918e94",
+  "status": "approved",
+  "scope": "Journal-editor review, round 1. Read the fenced algorithm, the full Treatment selection and sequencing section (table, interposed text, Sequencing across lines), git diff origin/main for evidence.md, the 2026-12-14 changelog line and source-audit claim algo-1 (citation count cross-checked against the block). Checked concision, fellow readability as rendered by scripts/build_wiki.py (a single-child branch renders as a caption over its action; a child of an action renders as a following step), terminology against the chapter, restrained emphasis, trial-label and citation adjacency, coherence of the merged section, and changelog truthfulness. Content hash recomputed with validate_reviews.content_hash and matches algo-r1-hashes.json. Clinical correctness and label status left to the disease specialist. Rest of chapter not re-reviewed. Note: scripts/check_chapter_draft.py fails for this chapter, but the same failures occur on the origin/main version (pre-existing; not caused by this pass).",
+  "checks": [
+   "EP-016",
+   "EP-001",
+   "EP-002",
+   "EP-005",
+   "EP-006",
+   "concision",
+   "fellow-readability",
+   "terminology-consistency",
+   "citation-adjacency",
+   "merged-section-coherence",
+   "changelog-accuracy"
+  ],
+  "preferences_revision": "2026-12-14.1",
+  "preferences_sha256": "ad427e7142994479a7b71690aeb295df1e053671c417507821075b7a1708ca63",
+  "findings": [
+   {
+    "id": "ED-art-1",
+    "severity": "minor",
+    "location": "Algorithm, last node \"Routine adjuvant ADT, ARPI or PARP inhibitor\"",
+    "issue": "The box text reads as an affirmative option; its negation sits two levels up in the decision box. This matches the lung precedent, but it is easy to misread on a quick scan.",
+    "fix": "Write the negation into the box: \"Not established: routine adjuvant ADT, ARPI or PARP inhibitor[^14]\".",
+    "status": "open"
+   },
+   {
+    "id": "ED-art-2",
+    "severity": "minor",
+    "location": "Algorithm, node \"Persistent-PSA/pN1 or early-salvage pathway, not adjuvant evidence\"; node \"Consider adjuvant RT ...[^5][^6][^1][^2][^3]\"",
+    "issue": "The action does not name a destination a fellow can follow, and the citations are out of order.",
+    "fix": "\"Go to persistent-PSA/pN1 or salvage RT chapter[^1][^4][^6]\"; order citations ascending, e.g. [^1][^2][^3][^5][^6].",
+    "status": "open"
+   },
+   {
+    "id": "ED-art-3",
+    "severity": "minor",
+    "location": "### Sequencing across lines",
+    "issue": "The merged table repeats the three rows of the selection table almost verbatim directly below it. It reads coherently but adds little after the algorithm.",
+    "fix": "No change in this pass (text must stay unchanged). Flag for a later presentation pass to combine the two tables.",
+    "status": "open"
+   },
+   {
+    "id": "ED-art-4",
+    "severity": "minor",
+    "location": "## Changelog, 2026-12-14 line",
+    "issue": "The new entry is appended at the bottom, below older entries, while the log's top entries run newest-first; a reader scanning the top will not see it. The text itself truthfully describes the edits (algorithm added; Therapy sequencing demoted in place to ### Sequencing across lines, text unchanged).",
+    "fix": "Move the 2026-12-14 line to the top of the Changelog, as the testis chapters do.",
+    "status": "open"
+   }
+  ]
+ },
+ {
+  "role": "journal-editor",
+  "chapter": "gu/prostate/biochemical-recurrence",
+  "content_hash": "ed60111a3def52a5d95059d9204531603038a236e9fc5ea4539fff5268d4adb8",
+  "status": "approved",
+  "scope": "Journal-editor review, round 1. Read the fenced algorithm, the full Treatment selection and sequencing section (table, interposed text, Sequencing across lines), git diff origin/main for evidence.md, the 2026-12-14 changelog line and source-audit claim algo-1 (citation count cross-checked against the block). Checked concision, fellow readability as rendered by scripts/build_wiki.py (a single-child branch renders as a caption over its action; a child of an action renders as a following step), terminology against the chapter, restrained emphasis, trial-label and citation adjacency, coherence of the merged section, and changelog truthfulness. Content hash recomputed with validate_reviews.content_hash and matches algo-r1-hashes.json. Clinical correctness and label status left to the disease specialist. Rest of chapter not re-reviewed. Note: scripts/check_chapter_draft.py fails for this chapter, but the same failures occur on the origin/main version (pre-existing; not caused by this pass).",
+  "checks": [
+   "EP-016",
+   "EP-001",
+   "EP-002",
+   "EP-005",
+   "EP-006",
+   "concision",
+   "fellow-readability",
+   "terminology-consistency",
+   "citation-adjacency",
+   "merged-section-coherence",
+   "changelog-accuracy"
+  ],
+  "preferences_revision": "2026-12-14.1",
+  "preferences_sha256": "ad427e7142994479a7b71690aeb295df1e053671c417507821075b7a1708ca63",
+  "findings": [
+   {
+    "id": "ED-bcr-1",
+    "severity": "minor",
+    "location": "Algorithm, node \"Early prostate-bed salvage RT; ADT and pelvic fields by adverse features; no arbitrary PSA wait\"",
+    "issue": "At 14 words this exceeds the about-8-word label target.",
+    "fix": "\"Early salvage RT; ADT/pelvic RT by risk; no PSA wait[^1][^4]\" (keeps all three qualifiers).",
+    "status": "open"
+   },
+   {
+    "id": "ED-bcr-2",
+    "severity": "minor",
+    "location": "Algorithm, EMBARK branch and action",
+    "issue": "PSA thresholds have no units (\"PSA ≥1\", \"≥2 above RT nadir\", \"week-36 PSA <0.2\"). The chapter uses ng/mL.",
+    "fix": "Add ng/mL once in the branch and once in the action.",
+    "status": "open"
+   },
+   {
+    "id": "ED-bcr-3",
+    "severity": "minor",
+    "location": "Algorithm, node \"HIFU or cryotherapy only in trial or prospective cohort\"",
+    "issue": "The node is a child of the salvage RP/brachytherapy/SBRT action, so it renders as a following step (\"after salvage RP, do HIFU\").",
+    "fix": "Make it a sibling branch: \"- Considering HIFU or cryotherapy\" -> \"Trial or prospective cohort only[^1]\".",
+    "status": "open"
+   },
+   {
+    "id": "ED-bcr-4",
+    "severity": "minor",
+    "location": "Algorithm, \"Expert-centre\"; last decision",
+    "issue": "\"Expert-centre\" conflicts with the chapter's US spelling (\"Expert-center\"). The last branch slot holds an action (\"Restage and measure testosterone\") rather than a condition.",
+    "fix": "Use \"Expert-center\". Restructure as action \"Restage; measure testosterone\" -> \"? Testosterone\" with branches \"Noncastrate M1 -> mHSPC\" and \"Castrate -> CRPC pathway\"[^1][^7].",
+    "status": "open"
+   },
+   {
+    "id": "ED-bcr-5",
+    "severity": "minor",
+    "location": "## Changelog, 2026-12-14 line",
+    "issue": "The new entry is appended at the bottom, below older entries, while the log's top entries run newest-first; a reader scanning the top will not see it. The text itself truthfully describes the edits (algorithm added; Therapy sequencing demoted in place to ### Sequencing across lines, text unchanged).",
+    "fix": "Move the 2026-12-14 line to the top of the Changelog, as the testis chapters do.",
+    "status": "open"
+   }
+  ]
+ },
+ {
+  "role": "journal-editor",
+  "chapter": "gu/prostate/commercial-tests",
+  "content_hash": "4c99f81ce5672833b329df92ac6c9ca8a11118bafc6ed9ff661b655ce6b23e92",
+  "status": "approved",
+  "scope": "Journal-editor review, round 1. Read the fenced algorithm, the full Treatment selection and sequencing section (table, interposed text, Sequencing across lines), git diff origin/main for evidence.md, the 2026-12-14 changelog line and source-audit claim algo-1 (citation count cross-checked against the block). Checked concision, fellow readability as rendered by scripts/build_wiki.py (a single-child branch renders as a caption over its action; a child of an action renders as a following step), terminology against the chapter, restrained emphasis, trial-label and citation adjacency, coherence of the merged section, and changelog truthfulness. Content hash recomputed with validate_reviews.content_hash and matches algo-r1-hashes.json. Clinical correctness and label status left to the disease specialist. Rest of chapter not re-reviewed. Note: scripts/check_chapter_draft.py fails for this chapter, but the same failures occur on the origin/main version (pre-existing; not caused by this pass).",
+  "checks": [
+   "EP-016",
+   "EP-001",
+   "EP-002",
+   "EP-005",
+   "EP-006",
+   "concision",
+   "fellow-readability",
+   "terminology-consistency",
+   "citation-adjacency",
+   "merged-section-coherence",
+   "changelog-accuracy"
+  ],
+  "preferences_revision": "2026-12-14.1",
+  "preferences_sha256": "ad427e7142994479a7b71690aeb295df1e053671c417507821075b7a1708ca63",
+  "findings": [
+   {
+    "id": "ED-ct-1",
+    "severity": "minor",
+    "location": "Algorithm, node \"Applicable biopsy-assay output with risk, morbidity, ADT burden\"",
+    "issue": "Opaque to a fellow. The chapter's term is \"competing morbidity\".",
+    "fix": "\"Weigh biopsy assay with risk, competing morbidity, ADT burden\".",
+    "status": "open"
+   },
+   {
+    "id": "ED-ct-2",
+    "severity": "minor",
+    "location": "Algorithm, nodes \"Low Decipher or negative AI does not establish safe ADT omission\", \"Artera Post-RP estimates withheld pending corrigendum\", \"Negative PET: do not withhold salvage RT\"",
+    "issue": "These caveats are children of actions, so they render as following steps in the sequence rather than as limits.",
+    "fix": "Fold each caveat into its parent label where length allows, or start each with \"Limit:\" so it does not read as the next step.",
+    "status": "open"
+   },
+   {
+    "id": "ED-ct-3",
+    "severity": "minor",
+    "location": "Algorithm, node \"Prolaris or GPS for counseling; GPS added no gain beyond PSA density/grade in PASS\"",
+    "issue": "At 14 words this is long. The trial name appears both in the text and in the red label.",
+    "fix": "\"Prolaris or GPS for counseling; GPS no gain over PSA density/grade {PASS}\".",
+    "status": "open"
+   },
+   {
+    "id": "ED-ct-4",
+    "severity": "minor",
+    "location": "## Changelog, 2026-12-14 line",
+    "issue": "The new entry is appended at the bottom, below older entries, while the log's top entries run newest-first; a reader scanning the top will not see it. The text itself truthfully describes the edits (algorithm added; Therapy sequencing demoted in place to ### Sequencing across lines, text unchanged).",
+    "fix": "Move the 2026-12-14 line to the top of the Changelog, as the testis chapters do.",
+    "status": "open"
+   }
+  ]
+ },
+ {
+  "role": "journal-editor",
+  "chapter": "gu/prostate/localized-high-risk",
+  "content_hash": "9cb255f1827d6f021298ab179b38f88570a9362d9a5209817b1c04a0100afc95",
+  "status": "changes-requested",
+  "scope": "Journal-editor review, round 1. Read the fenced algorithm, the full Treatment selection and sequencing section (table, interposed text, Sequencing across lines), git diff origin/main for evidence.md, the 2026-12-14 changelog line and source-audit claim algo-1 (citation count cross-checked against the block). Checked concision, fellow readability as rendered by scripts/build_wiki.py (a single-child branch renders as a caption over its action; a child of an action renders as a following step), terminology against the chapter, restrained emphasis, trial-label and citation adjacency, coherence of the merged section, and changelog truthfulness. Content hash recomputed with validate_reviews.content_hash and matches algo-r1-hashes.json. Clinical correctness and label status left to the disease specialist. Rest of chapter not re-reviewed. Note: scripts/check_chapter_draft.py fails for this chapter, but the same failures occur on the origin/main version (pre-existing; not caused by this pass).",
+  "checks": [
+   "EP-016",
+   "EP-001",
+   "EP-002",
+   "EP-005",
+   "EP-006",
+   "concision",
+   "fellow-readability",
+   "terminology-consistency",
+   "citation-adjacency",
+   "merged-section-coherence",
+   "changelog-accuracy"
+  ],
+  "preferences_revision": "2026-12-14.1",
+  "preferences_sha256": "ad427e7142994479a7b71690aeb295df1e053671c417507821075b7a1708ca63",
+  "findings": [
+   {
+    "id": "ED-lhr-1",
+    "severity": "major",
+    "location": "Algorithm, decision \"ADT duration with RT\", branch \"Do not shorten to\" -> action \"6 months in high-risk disease {EORTC 22961}[^1][^18]\"",
+    "issue": "The negative instruction is split across a branch caption and a box. As rendered, the box reads \"6 months in high-risk disease\" with the red label EORTC 22961. It sits as an alternative next to the real option (18 months) under the same decision. A fellow scanning the boxes could take 6 months as an option supported by EORTC 22961, which is the opposite of what that trial showed and what the chapter states (\"Do not use it to justify 6 months in high-risk disease\").",
+    "fix": "Put the whole negation in the action box, e.g. branch \"- Not in high-risk disease\" -> action \"Do not shorten ADT to 6 months {EORTC 22961}[^1][^18]\". Alternatively, move it under a separate \"? Not supported\" decision, as the chapter's \"Not standard\" block does.",
+    "status": "open"
+   },
+   {
+    "id": "ED-lhr-2",
+    "severity": "minor",
+    "location": "Algorithm, branch \"STAMPEDE-eligible M0: cN1, or ≥2 of cT3–4, Gleason 8–10, PSA ≥40\"",
+    "issue": "It sits as a third local strategy beside surgery and radiation, although it is an RT-based regimen. Its qualifiers are decision-changing and correctly kept.",
+    "fix": "Nest it under \"Radiation selected\" as a branch of the ADT decision, or relabel it \"RT selected, STAMPEDE-eligible M0: ...\". Keep every qualifier.",
+    "status": "open"
+   },
+   {
+    "id": "ED-lhr-3",
+    "severity": "minor",
+    "location": "## Upcoming research, \"### ENZARAD October 2026 journal update\"",
+    "issue": "This is a dated update heading, but the date is a journal date, not a meeting/year label, so the Upcoming-research exemption does not clearly cover it. The pass did not retitle it, and the changelog makes no retitling claim, so the record is consistent.",
+    "fix": "Optional: retitle to \"ENZARAD journal update\" with \"In October 2026, ...\" in the first sentence, and update the changelog line to say so.",
+    "status": "open"
+   },
+   {
+    "id": "ED-lhr-4",
+    "severity": "minor",
+    "location": "## Changelog, 2026-12-14 line",
+    "issue": "The new entry is appended at the bottom, below older entries, while the log's top entries run newest-first; a reader scanning the top will not see it. The text itself truthfully describes the edits (algorithm added; Therapy sequencing demoted in place to ### Sequencing across lines, text unchanged).",
+    "fix": "Move the 2026-12-14 line to the top of the Changelog, as the testis chapters do.",
+    "status": "open"
+   }
+  ]
+ },
+ {
+  "role": "journal-editor",
+  "chapter": "gu/prostate/localized-low-intermediate-risk",
+  "content_hash": "9210cd41ce8a247f5f83ddd6267dae7f66028ceb29054f9fb572998346f4f029",
+  "status": "approved",
+  "scope": "Journal-editor review, round 1. Read the fenced algorithm, the full Treatment selection and sequencing section (table, interposed text, Sequencing across lines), git diff origin/main for evidence.md, the 2026-12-14 changelog line and source-audit claim algo-1 (citation count cross-checked against the block). Checked concision, fellow readability as rendered by scripts/build_wiki.py (a single-child branch renders as a caption over its action; a child of an action renders as a following step), terminology against the chapter, restrained emphasis, trial-label and citation adjacency, coherence of the merged section, and changelog truthfulness. Content hash recomputed with validate_reviews.content_hash and matches algo-r1-hashes.json. Clinical correctness and label status left to the disease specialist. Rest of chapter not re-reviewed. Note: scripts/check_chapter_draft.py fails for this chapter, but the same failures occur on the origin/main version (pre-existing; not caused by this pass).",
+  "checks": [
+   "EP-016",
+   "EP-001",
+   "EP-002",
+   "EP-005",
+   "EP-006",
+   "concision",
+   "fellow-readability",
+   "terminology-consistency",
+   "citation-adjacency",
+   "merged-section-coherence",
+   "changelog-accuracy"
+  ],
+  "preferences_revision": "2026-12-14.1",
+  "preferences_sha256": "ad427e7142994479a7b71690aeb295df1e053671c417507821075b7a1708ca63",
+  "findings": [
+   {
+    "id": "ED-lli-1",
+    "severity": "minor",
+    "location": "Algorithm, unfavorable-intermediate action chain",
+    "issue": "\"RT + 4–6 months ADT; no OS gain in primary report -> Set ADT end date, bone/metabolic baseline\" is about 18 words over two boxes.",
+    "fix": "Second step: \"Set ADT stop date; bone/metabolic baseline\". Keep \"no OS gain in primary report\" with RTOG 0815.",
+    "status": "open"
+   },
+   {
+    "id": "ED-lli-2",
+    "severity": "minor",
+    "location": "## Changelog, 2026-12-14 line",
+    "issue": "The new entry is appended at the bottom, below older entries, while the log's top entries run newest-first; a reader scanning the top will not see it. The text itself truthfully describes the edits (algorithm added; Therapy sequencing demoted in place to ### Sequencing across lines, text unchanged).",
+    "fix": "Move the 2026-12-14 line to the top of the Changelog, as the testis chapters do.",
+    "status": "open"
+   }
+  ]
+ },
+ {
+  "role": "journal-editor",
+  "chapter": "gu/prostate/mCRPC",
+  "content_hash": "21470d2e0fabbe6a49e67063535460ad74661527f12ba23c5effc56769370dbf",
+  "status": "approved",
+  "scope": "Journal-editor review, round 1. Read the fenced algorithm, the full Treatment selection and sequencing section (table, interposed text, Sequencing across lines), git diff origin/main for evidence.md, the 2026-12-14 changelog line and source-audit claim algo-1 (citation count cross-checked against the block). Checked concision, fellow readability as rendered by scripts/build_wiki.py (a single-child branch renders as a caption over its action; a child of an action renders as a following step), terminology against the chapter, restrained emphasis, trial-label and citation adjacency, coherence of the merged section, and changelog truthfulness. Content hash recomputed with validate_reviews.content_hash and matches algo-r1-hashes.json. Clinical correctness and label status left to the disease specialist. Rest of chapter not re-reviewed. Note: scripts/check_chapter_draft.py fails for this chapter, but the same failures occur on the origin/main version (pre-existing; not caused by this pass).",
+  "checks": [
+   "EP-016",
+   "EP-001",
+   "EP-002",
+   "EP-005",
+   "EP-006",
+   "concision",
+   "fellow-readability",
+   "terminology-consistency",
+   "citation-adjacency",
+   "merged-section-coherence",
+   "changelog-accuracy"
+  ],
+  "preferences_revision": "2026-12-14.1",
+  "preferences_sha256": "ad427e7142994479a7b71690aeb295df1e053671c417507821075b7a1708ca63",
+  "findings": [
+   {
+    "id": "ED-mcrpc-1",
+    "severity": "minor",
+    "location": "Algorithm, overall (39 nodes)",
+    "issue": "Author flag. This is above the 8–25 target. For mCRPC's breadth it is acceptable as one algorithm, and splitting it would separate the line-of-therapy and biomarker branches that a fellow needs to see together. The least essential part is the \"Selected, off label or not a default\" block (7 nodes).",
+    "fix": "Accept as is, or compress the off-label block to three single-line actions without the trailing outcome clauses. Do not split into two algorithms.",
+    "status": "open"
+   },
+   {
+    "id": "ED-mcrpc-2",
+    "severity": "minor",
+    "location": "Algorithm, branch \"MSI-H/dMMR, or progression after standard options\" -> \"Pembrolizumab (tumor-agnostic criteria), trial or supportive care\"",
+    "issue": "The \"or\" in the branch visually attaches pembrolizumab to biomarker-unselected progression. The qualifier \"(tumor-agnostic criteria)\" is present, so this is not a dropped qualifier.",
+    "fix": "Split it into \"- MSI-H/dMMR (tumor-agnostic criteria)\" -> \"Pembrolizumab[^19]\" and \"- After standard options\" -> \"Trial or supportive care[^19]\".",
+    "status": "open"
+   },
+   {
+    "id": "ED-mcrpc-3",
+    "severity": "minor",
+    "location": "Algorithm, 177Lu-PSMA-617 nodes",
+    "issue": "The PSMAfore node states \"up to 6 doses\" but the VISION node gives no cap, which is inconsistent within one figure (EP-006).",
+    "fix": "Give the same course statement in both nodes if the chapter's regimen section supports it (specialist to confirm), or remove it from both.",
+    "status": "open"
+   },
+   {
+    "id": "ED-mcrpc-4",
+    "severity": "minor",
+    "location": "Bullet list between algorithm and table",
+    "issue": "The section now states the same sequence three times: algorithm, legacy bullet list, and table. The bullets add a few details (TRITON3 ATM HR, Pluvicto naming) but mostly repeat.",
+    "fix": "No change in this pass. Flag for a later presentation pass to fold the unique bullet details into the table and drop the list.",
+    "status": "open"
+   },
+   {
+    "id": "ED-mcrpc-5",
+    "severity": "minor",
+    "location": "## Changelog, 2026-12-14 line",
+    "issue": "The new entry is appended at the bottom, below older entries, while the log's top entries run newest-first; a reader scanning the top will not see it. The text itself truthfully describes the edits (algorithm added; Therapy sequencing demoted in place to ### Sequencing across lines, text unchanged).",
+    "fix": "Move the 2026-12-14 line to the top of the Changelog, as the testis chapters do.",
+    "status": "open"
+   }
+  ]
+ },
+ {
+  "role": "journal-editor",
+  "chapter": "gu/prostate/mHSPC",
+  "content_hash": "9e62c10efc55ea3f6a9cb175e0673d8adb96c16c944e714700928ce754a4f5af",
+  "status": "approved",
+  "scope": "Journal-editor review, round 1. Read the fenced algorithm, the full Treatment selection and sequencing section (table, interposed text, Sequencing across lines), git diff origin/main for evidence.md, the 2026-12-14 changelog line and source-audit claim algo-1 (citation count cross-checked against the block). Checked concision, fellow readability as rendered by scripts/build_wiki.py (a single-child branch renders as a caption over its action; a child of an action renders as a following step), terminology against the chapter, restrained emphasis, trial-label and citation adjacency, coherence of the merged section, and changelog truthfulness. Content hash recomputed with validate_reviews.content_hash and matches algo-r1-hashes.json. Clinical correctness and label status left to the disease specialist. Rest of chapter not re-reviewed. Note: scripts/check_chapter_draft.py fails for this chapter, but the same failures occur on the origin/main version (pre-existing; not caused by this pass).",
+  "checks": [
+   "EP-016",
+   "EP-001",
+   "EP-002",
+   "EP-005",
+   "EP-006",
+   "concision",
+   "fellow-readability",
+   "terminology-consistency",
+   "citation-adjacency",
+   "merged-section-coherence",
+   "changelog-accuracy"
+  ],
+  "preferences_revision": "2026-12-14.1",
+  "preferences_sha256": "ad427e7142994479a7b71690aeb295df1e053671c417507821075b7a1708ca63",
+  "findings": [
+   {
+    "id": "ED-mhspc-1",
+    "severity": "minor",
+    "location": "Algorithm, decision \"Triplet at presentation; tested vs ADT + docetaxel, not doublet\"",
+    "issue": "Author flag. The decision box combines a question with a caveat, so it does not read as a decision. Label status is also asymmetric: the darolutamide triplet is marked \"(on label)\" but the abiraterone triplet has no status.",
+    "fix": "Decision: \"? Which triplet partner\". Move the caveat into the parent branch, e.g. \"De novo high volume/high risk, docetaxel-fit; triplets tested vs ADT + docetaxel\". Mark the abiraterone triplet's label status per the chapter, or drop status from both (specialist to confirm).",
+    "status": "open"
+   },
+   {
+    "id": "ED-mhspc-2",
+    "severity": "minor",
+    "location": "Algorithm, capivasertib and doublet branch labels",
+    "issue": "\"Capivasertib + abiraterone/prednisone; OS not significant, shared decision\" (9 words) and \"Fit, most patients: ADT + ARPI doublet; trials not head-to-head\" (10 words) are long, and the doublet branch holds an action.",
+    "fix": "\"Capivasertib + abiraterone; OS not significant\". Branch \"Fit, most patients\" -> decision \"? ARPI doublet (not head-to-head)\".",
+    "status": "open"
+   },
+   {
+    "id": "ED-mhspc-3",
+    "severity": "minor",
+    "location": "## Upcoming research, \"PEACE-1 long-term survival (ESMO 2026)\" and \"CAPItello-281 updated survival (ESMO 2026)\"",
+    "issue": "The author brief names the PEACE-1 heading as an example to retitle. Both are mature survival updates of current treatments, and the CAPItello-281 update feeds an algorithm node (\"OS not significant\"), so \"Upcoming research\" is arguably a misplacement. The changelog correctly claims no retitling.",
+    "fix": "Either retitle and move both to Landmark evidence (\"PEACE-1 long-term survival\", with \"At ESMO 2026, ...\" in the first sentence), or record in the round response that they were kept under the Upcoming-research exemption on purpose.",
+    "status": "open"
+   },
+   {
+    "id": "ED-mhspc-4",
+    "severity": "minor",
+    "location": "Bullet list between algorithm and table",
+    "issue": "The algorithm, bullet list and table restate the same sequence. The bullets carry some dosing detail.",
+    "fix": "No change in this pass. Flag for a later presentation pass.",
+    "status": "open"
+   },
+   {
+    "id": "ED-mhspc-5",
+    "severity": "minor",
+    "location": "## Changelog, 2026-12-14 line",
+    "issue": "The new entry is appended at the bottom, below older entries, while the log's top entries run newest-first; a reader scanning the top will not see it. The text itself truthfully describes the edits (algorithm added; Therapy sequencing demoted in place to ### Sequencing across lines, text unchanged).",
+    "fix": "Move the 2026-12-14 line to the top of the Changelog, as the testis chapters do.",
+    "status": "open"
+   }
+  ]
+ },
+ {
+  "role": "journal-editor",
+  "chapter": "gu/prostate/neuroendocrine-small-cell",
+  "content_hash": "38db6d22cb5ffd0238113d56f1dcd2ea6025ad662f1ea1fc1d955a756b0d381e",
+  "status": "approved",
+  "scope": "Journal-editor review, round 1. Read the fenced algorithm, the full Treatment selection and sequencing section (table, interposed text, Sequencing across lines), git diff origin/main for evidence.md, the 2026-12-14 changelog line and source-audit claim algo-1 (citation count cross-checked against the block). Checked concision, fellow readability as rendered by scripts/build_wiki.py (a single-child branch renders as a caption over its action; a child of an action renders as a following step), terminology against the chapter, restrained emphasis, trial-label and citation adjacency, coherence of the merged section, and changelog truthfulness. Content hash recomputed with validate_reviews.content_hash and matches algo-r1-hashes.json. Clinical correctness and label status left to the disease specialist. Rest of chapter not re-reviewed. Note: scripts/check_chapter_draft.py fails for this chapter, but the same failures occur on the origin/main version (pre-existing; not caused by this pass).",
+  "checks": [
+   "EP-016",
+   "EP-001",
+   "EP-002",
+   "EP-005",
+   "EP-006",
+   "concision",
+   "fellow-readability",
+   "terminology-consistency",
+   "citation-adjacency",
+   "merged-section-coherence",
+   "changelog-accuracy"
+  ],
+  "preferences_revision": "2026-12-14.1",
+  "preferences_sha256": "ad427e7142994479a7b71690aeb295df1e053671c417507821075b7a1708ca63",
+  "findings": [
+   {
+    "id": "ED-nepc-1",
+    "severity": "minor",
+    "location": "Algorithm, trial labels {Aparicio} and {Corn et al.}",
+    "issue": "The two single-study labels use different styles (surname vs \"et al.\").",
+    "fix": "Use one style that matches the Landmark evidence row names, e.g. surname only (\"Corn\") or surname plus year for both.",
+    "status": "open"
+   },
+   {
+    "id": "ED-nepc-2",
+    "severity": "minor",
+    "location": "Algorithm, node \"Taxane–platinum by prior taxane (off label); plan for adenocarcinoma component\"",
+    "issue": "\"by prior taxane\" is cryptic.",
+    "fix": "\"Taxane–platinum, taxane chosen by prior exposure (off label)\"; keep the adenocarcinoma-plan clause or move it into the branch.",
+    "status": "open"
+   },
+   {
+    "id": "ED-nepc-3",
+    "severity": "minor",
+    "location": "Algorithm, root chain",
+    "issue": "The three-step root (about 17 words) and the \"Reassess tissue, fitness, taxane exposure, alterations\" text in a branch slot both slow reading.",
+    "fix": "Root: \"Discordant progression -> Biopsy; AR/NE phenotype -> Molecular testing\". Second decision: make the reassessment the action, not the branch.",
+    "status": "open"
+   },
+   {
+    "id": "ED-nepc-4",
+    "severity": "minor",
+    "location": "## Changelog, 2026-12-14 line",
+    "issue": "The new entry is appended at the bottom, below older entries, while the log's top entries run newest-first; a reader scanning the top will not see it. The text itself truthfully describes the edits (algorithm added; Therapy sequencing demoted in place to ### Sequencing across lines, text unchanged).",
+    "fix": "Move the 2026-12-14 line to the top of the Changelog, as the testis chapters do.",
+    "status": "open"
+   }
+  ]
+ },
+ {
+  "role": "journal-editor",
+  "chapter": "gu/prostate/nmCRPC",
+  "content_hash": "d11dda4c5fe6963ecb7ca065fc78d3113007052e3cc5683b3e1f96e35afa9504",
+  "status": "approved",
+  "scope": "Journal-editor review, round 1. Read the fenced algorithm, the full Treatment selection and sequencing section (table, interposed text, Sequencing across lines), git diff origin/main for evidence.md, the 2026-12-14 changelog line and source-audit claim algo-1 (citation count cross-checked against the block). Checked concision, fellow readability as rendered by scripts/build_wiki.py (a single-child branch renders as a caption over its action; a child of an action renders as a following step), terminology against the chapter, restrained emphasis, trial-label and citation adjacency, coherence of the merged section, and changelog truthfulness. Content hash recomputed with validate_reviews.content_hash and matches algo-r1-hashes.json. Clinical correctness and label status left to the disease specialist. Rest of chapter not re-reviewed. Note: scripts/check_chapter_draft.py fails for this chapter, but the same failures occur on the origin/main version (pre-existing; not caused by this pass).",
+  "checks": [
+   "EP-016",
+   "EP-001",
+   "EP-002",
+   "EP-005",
+   "EP-006",
+   "concision",
+   "fellow-readability",
+   "terminology-consistency",
+   "citation-adjacency",
+   "merged-section-coherence",
+   "changelog-accuracy"
+  ],
+  "preferences_revision": "2026-12-14.1",
+  "preferences_sha256": "ad427e7142994479a7b71690aeb295df1e053671c417507821075b7a1708ca63",
+  "findings": [
+   {
+    "id": "ED-nm-1",
+    "severity": "minor",
+    "location": "Algorithm, ARAMIS branch \"PSA ≥2, ECOG 0–1, seizure history allowed\"",
+    "issue": "The PSA threshold has no units.",
+    "fix": "\"PSA ≥2 ng/mL\".",
+    "status": "open"
+   },
+   {
+    "id": "ED-nm-2",
+    "severity": "minor",
+    "location": "Algorithm, branch \"PSMA-positive, conventional-imaging M0\"",
+    "issue": "This is a modifier of the PSADT ≤10 months branch, not a sibling alternative under the PSADT decision, so a reader may think PSMA-positive patients follow a separate path.",
+    "fix": "Nest it under the PSADT ≤10 branch, or rename the decision \"? PSADT, conventional and PSMA imaging\".",
+    "status": "open"
+   },
+   {
+    "id": "ED-nm-3",
+    "severity": "minor",
+    "location": "## Changelog, 2026-12-14 line",
+    "issue": "The new entry is appended at the bottom, below older entries, while the log's top entries run newest-first; a reader scanning the top will not see it. The text itself truthfully describes the edits (algorithm added; Therapy sequencing demoted in place to ### Sequencing across lines, text unchanged).",
+    "fix": "Move the 2026-12-14 line to the top of the Changelog, as the testis chapters do.",
+    "status": "open"
+   }
+  ]
+ },
+ {
+  "role": "journal-editor",
+  "chapter": "gu/prostate/oligorecurrent",
+  "content_hash": "915c2d0b59f9d12d4768ee9a6862862e8db8d39f09b793827e79d768b2a8faba",
+  "status": "approved",
+  "scope": "Journal-editor review, round 1. Read the fenced algorithm, the full Treatment selection and sequencing section (table, interposed text, Sequencing across lines), git diff origin/main for evidence.md, the 2026-12-14 changelog line and source-audit claim algo-1 (citation count cross-checked against the block). Checked concision, fellow readability as rendered by scripts/build_wiki.py (a single-child branch renders as a caption over its action; a child of an action renders as a following step), terminology against the chapter, restrained emphasis, trial-label and citation adjacency, coherence of the merged section, and changelog truthfulness. Content hash recomputed with validate_reviews.content_hash and matches algo-r1-hashes.json. Clinical correctness and label status left to the disease specialist. Rest of chapter not re-reviewed. Note: scripts/check_chapter_draft.py fails for this chapter, but the same failures occur on the origin/main version (pre-existing; not caused by this pass).",
+  "checks": [
+   "EP-016",
+   "EP-001",
+   "EP-002",
+   "EP-005",
+   "EP-006",
+   "concision",
+   "fellow-readability",
+   "terminology-consistency",
+   "citation-adjacency",
+   "merged-section-coherence",
+   "changelog-accuracy"
+  ],
+  "preferences_revision": "2026-12-14.1",
+  "preferences_sha256": "ad427e7142994479a7b71690aeb295df1e053671c417507821075b7a1708ca63",
+  "findings": [
+   {
+    "id": "ED-oligo-1",
+    "severity": "minor",
+    "location": "Algorithm, decision \"Recurrence after MDT\" -> branch \"Restage all disease\"",
+    "issue": "The branch slot holds an action.",
+    "fix": "Action \"Restage all disease\" -> \"Reassess systemic therapy; repeated MDT has no OS-equivalence rule\".",
+    "status": "open"
+   },
+   {
+    "id": "ED-oligo-2",
+    "severity": "minor",
+    "location": "## Changelog, 2026-12-14 line",
+    "issue": "The new entry is appended at the bottom, below older entries, while the log's top entries run newest-first; a reader scanning the top will not see it. The text itself truthfully describes the edits (algorithm added; Therapy sequencing demoted in place to ### Sequencing across lines, text unchanged).",
+    "fix": "Move the 2026-12-14 line to the top of the Changelog, as the testis chapters do.",
+    "status": "open"
+   }
+  ]
+ },
+ {
+  "role": "journal-editor",
+  "chapter": "gu/prostate/persistent-psa-pn1",
+  "content_hash": "160691880a4e32c8b67b32faf9e4406466018b859c1520a21a64ecbe301b9666",
+  "status": "approved",
+  "scope": "Journal-editor review, round 1. Read the fenced algorithm, the full Treatment selection and sequencing section (table, interposed text, Sequencing across lines), git diff origin/main for evidence.md, the 2026-12-14 changelog line and source-audit claim algo-1 (citation count cross-checked against the block). Checked concision, fellow readability as rendered by scripts/build_wiki.py (a single-child branch renders as a caption over its action; a child of an action renders as a following step), terminology against the chapter, restrained emphasis, trial-label and citation adjacency, coherence of the merged section, and changelog truthfulness. Content hash recomputed with validate_reviews.content_hash and matches algo-r1-hashes.json. Clinical correctness and label status left to the disease specialist. Rest of chapter not re-reviewed. Note: scripts/check_chapter_draft.py fails for this chapter, but the same failures occur on the origin/main version (pre-existing; not caused by this pass).",
+  "checks": [
+   "EP-016",
+   "EP-001",
+   "EP-002",
+   "EP-005",
+   "EP-006",
+   "concision",
+   "fellow-readability",
+   "terminology-consistency",
+   "citation-adjacency",
+   "merged-section-coherence",
+   "changelog-accuracy"
+  ],
+  "preferences_revision": "2026-12-14.1",
+  "preferences_sha256": "ad427e7142994479a7b71690aeb295df1e053671c417507821075b7a1708ca63",
+  "findings": [
+   {
+    "id": "ED-pp-1",
+    "severity": "minor",
+    "location": "Algorithm, decision \"By other adverse features and priorities (EAU weak)\"",
+    "issue": "This does not read as a decision.",
+    "fix": "\"? Observe or treat (EAU weak)\"; keep \"by adverse features and priorities\" in the branch labels.",
+    "status": "open"
+   },
+   {
+    "id": "ED-pp-2",
+    "severity": "minor",
+    "location": "## Changelog, 2026-12-14 line",
+    "issue": "The new entry is appended at the bottom, below older entries, while the log's top entries run newest-first; a reader scanning the top will not see it. The text itself truthfully describes the edits (algorithm added; Therapy sequencing demoted in place to ### Sequencing across lines, text unchanged).",
+    "fix": "Move the 2026-12-14 line to the top of the Changelog, as the testis chapters do.",
+    "status": "open"
+   }
+  ]
+ },
+ {
+  "role": "journal-editor",
+  "chapter": "gu/prostate/salvage-radiotherapy-post-prostatectomy",
+  "content_hash": "8bc4a4e969950641f0994e716d9d6ee09504d3e07e274a6989207dfc122d5a10",
+  "status": "approved",
+  "scope": "Journal-editor review, round 1. Read the fenced algorithm, the full Treatment selection and sequencing section (table, interposed text, Sequencing across lines), git diff origin/main for evidence.md, the 2026-12-14 changelog line and source-audit claim algo-1 (citation count cross-checked against the block). Checked concision, fellow readability as rendered by scripts/build_wiki.py (a single-child branch renders as a caption over its action; a child of an action renders as a following step), terminology against the chapter, restrained emphasis, trial-label and citation adjacency, coherence of the merged section, and changelog truthfulness. Content hash recomputed with validate_reviews.content_hash and matches algo-r1-hashes.json. Clinical correctness and label status left to the disease specialist. Rest of chapter not re-reviewed. Note: scripts/check_chapter_draft.py fails for this chapter, but the same failures occur on the origin/main version (pre-existing; not caused by this pass).",
+  "checks": [
+   "EP-016",
+   "EP-001",
+   "EP-002",
+   "EP-005",
+   "EP-006",
+   "concision",
+   "fellow-readability",
+   "terminology-consistency",
+   "citation-adjacency",
+   "merged-section-coherence",
+   "changelog-accuracy"
+  ],
+  "preferences_revision": "2026-12-14.1",
+  "preferences_sha256": "ad427e7142994479a7b71690aeb295df1e053671c417507821075b7a1708ca63",
+  "findings": [
+   {
+    "id": "ED-srt-1",
+    "severity": "minor",
+    "location": "Algorithm, node \"Early salvage prostate-bed RT by PSA ≤0.5; <0.2 if high risk\"",
+    "issue": "The table says guidelines \"allow consideration\" below 0.2 ng/mL for high risk. The node turns this permissive wording into a directive and drops units.",
+    "fix": "\"Early salvage RT by PSA ≤0.5 ng/mL; consider <0.2 if high risk[^4]\".",
+    "status": "open"
+   },
+   {
+    "id": "ED-srt-2",
+    "severity": "minor",
+    "location": "Algorithm, risk branch \"PSA ≥0.7, GG 4–5, PSADT ≤6 mo, persistent PSA or SVI\"; decision \"Trial courses are not interchangeable\"",
+    "issue": "\"SVI\" is not expanded in the chapter's sequencing content (the workup text spells out \"seminal-vesicle invasion\"), and PSA has no units. The second item is a caveat posed as a decision. Four nested decision levels make the tree wide on mobile.",
+    "fix": "\"PSA ≥0.7 ng/mL, GG 4–5, PSADT ≤6 mo, persistent PSA or SV invasion\". Rename the decision \"? Which trial ADT course (not interchangeable)\".",
+    "status": "open"
+   },
+   {
+    "id": "ED-srt-3",
+    "severity": "minor",
+    "location": "## Changelog, 2026-12-14 line",
+    "issue": "The new entry is appended at the bottom, below older entries, while the log's top entries run newest-first; a reader scanning the top will not see it. The text itself truthfully describes the edits (algorithm added; Therapy sequencing demoted in place to ### Sequencing across lines, text unchanged).",
+    "fix": "Move the 2026-12-14 line to the top of the Changelog, as the testis chapters do.",
+    "status": "open"
+   }
+  ]
+ },
+ {
+  "role": "journal-editor",
+  "chapter": "gu/testis/metastatic-gct",
+  "content_hash": "6daa3500f27902b6c3ffde3a9f729c760241957ed540fed49f31c234f10e99e7",
+  "status": "approved",
+  "scope": "Journal-editor review, round 1. Read the fenced algorithm, the full Treatment selection and sequencing section (table, interposed text, Sequencing across lines), git diff origin/main for evidence.md, the 2026-12-14 changelog line and source-audit claim algo-1 (citation count cross-checked against the block). Checked concision, fellow readability as rendered by scripts/build_wiki.py (a single-child branch renders as a caption over its action; a child of an action renders as a following step), terminology against the chapter, restrained emphasis, trial-label and citation adjacency, coherence of the merged section, and changelog truthfulness. Content hash recomputed with validate_reviews.content_hash and matches algo-r1-hashes.json. Clinical correctness and label status left to the disease specialist. Rest of chapter not re-reviewed. Note: scripts/check_chapter_draft.py fails for this chapter, but the same failures occur on the origin/main version (pre-existing; not caused by this pass).",
+  "checks": [
+   "EP-016",
+   "EP-001",
+   "EP-002",
+   "EP-005",
+   "EP-006",
+   "concision",
+   "fellow-readability",
+   "terminology-consistency",
+   "citation-adjacency",
+   "merged-section-coherence",
+   "changelog-accuracy"
+  ],
+  "preferences_revision": "2026-12-14.1",
+  "preferences_sha256": "ad427e7142994479a7b71690aeb295df1e053671c417507821075b7a1708ca63",
+  "findings": [
+   {
+    "id": "ED-mgct-1",
+    "severity": "minor",
+    "location": "Algorithm, node \"Response assessment -> Residual-mass management\"",
+    "issue": "This node is a sibling of the IGCCCG decision under the root, so it renders as a parallel branch rather than as the step after chemotherapy.",
+    "fix": "Make it a top-level line headed \"After chemotherapy: response assessment -> Residual-mass management\", as in stage IS–II, or append it to each regimen chain.",
+    "status": "open"
+   },
+   {
+    "id": "ED-mgct-2",
+    "severity": "minor",
+    "location": "Algorithm, node \"BEP × 3 (fixed 3 cycles)\"",
+    "issue": "Redundant wording.",
+    "fix": "\"BEP × 3, fixed course\".",
+    "status": "open"
+   }
+  ]
+ },
+ {
+  "role": "journal-editor",
+  "chapter": "gu/testis/relapsed-refractory",
+  "content_hash": "a3c286c0c12a2965fc11d450fdf570223718912cbfe79e5490d132e25e95a33d",
+  "status": "approved",
+  "scope": "Journal-editor review, round 1. Read the fenced algorithm, the full Treatment selection and sequencing section (table, interposed text, Sequencing across lines), git diff origin/main for evidence.md, the 2026-12-14 changelog line and source-audit claim algo-1 (citation count cross-checked against the block). Checked concision, fellow readability as rendered by scripts/build_wiki.py (a single-child branch renders as a caption over its action; a child of an action renders as a following step), terminology against the chapter, restrained emphasis, trial-label and citation adjacency, coherence of the merged section, and changelog truthfulness. Content hash recomputed with validate_reviews.content_hash and matches algo-r1-hashes.json. Clinical correctness and label status left to the disease specialist. Rest of chapter not re-reviewed. Note: scripts/check_chapter_draft.py fails for this chapter, but the same failures occur on the origin/main version (pre-existing; not caused by this pass).",
+  "checks": [
+   "EP-016",
+   "EP-001",
+   "EP-002",
+   "EP-005",
+   "EP-006",
+   "concision",
+   "fellow-readability",
+   "terminology-consistency",
+   "citation-adjacency",
+   "merged-section-coherence",
+   "changelog-accuracy"
+  ],
+  "preferences_revision": "2026-12-14.1",
+  "preferences_sha256": "ad427e7142994479a7b71690aeb295df1e053671c417507821075b7a1708ca63",
+  "findings": [
+   {
+    "id": "ED-rr-1",
+    "severity": "minor",
+    "location": "Algorithm, red label {TIP} on \"TIP or VIP (selected GIP) × 4\"",
+    "issue": "Author flag. A red label reading \"TIP\" next to the regimen \"TIP\" looks like a regimen name, not a trial. The Landmark row is \"TIP long-term cohort\".",
+    "fix": "Use \"{TIP long-term cohort}\", or an author-year label if the validator accepts it.",
+    "status": "open"
+   },
+   {
+    "id": "ED-rr-2",
+    "severity": "minor",
+    "location": "Algorithm, node \"Residual resectable disease: surgical consolidation, incl. subcentimeter\"",
+    "issue": "It is a sibling of the salvage-strategy decision, so it renders in parallel rather than after salvage.",
+    "fix": "Chain it after each salvage action, or relabel it \"After salvage: resect residual disease, incl. subcentimeter[^1]\".",
+    "status": "open"
+   },
+   {
+    "id": "ED-rr-3",
+    "severity": "minor",
+    "location": "Selection table and TIP dosing table (pre-existing, outside this pass)",
+    "issue": "Missing spaces affect readability: \"Usually4 cycles\", \"every21 days\", \"Ifosfamide1200 mg/m²\", \"checkedOctober19,2026\", \"pegfilgrastim6 mg day6\". This is not caused by this pass and does not block approval.",
+    "fix": "Fix in a presentation-only pass (no clinical review date change).",
+    "status": "open"
+   }
+  ]
+ },
+ {
+  "role": "journal-editor",
+  "chapter": "gu/testis/residual-mass",
+  "content_hash": "97ff99a0f6700ab337deefa3e9e596cf0b87150697d7c07900459038559fd609",
+  "status": "approved",
+  "scope": "Journal-editor review, round 1. Read the fenced algorithm, the full Treatment selection and sequencing section (table, interposed text, Sequencing across lines), git diff origin/main for evidence.md, the 2026-12-14 changelog line and source-audit claim algo-1 (citation count cross-checked against the block). Checked concision, fellow readability as rendered by scripts/build_wiki.py (a single-child branch renders as a caption over its action; a child of an action renders as a following step), terminology against the chapter, restrained emphasis, trial-label and citation adjacency, coherence of the merged section, and changelog truthfulness. Content hash recomputed with validate_reviews.content_hash and matches algo-r1-hashes.json. Clinical correctness and label status left to the disease specialist. Rest of chapter not re-reviewed. Note: scripts/check_chapter_draft.py fails for this chapter, but the same failures occur on the origin/main version (pre-existing; not caused by this pass).",
+  "checks": [
+   "EP-016",
+   "EP-001",
+   "EP-002",
+   "EP-005",
+   "EP-006",
+   "concision",
+   "fellow-readability",
+   "terminology-consistency",
+   "citation-adjacency",
+   "merged-section-coherence",
+   "changelog-accuracy"
+  ],
+  "preferences_revision": "2026-12-14.1",
+  "preferences_sha256": "ad427e7142994479a7b71690aeb295df1e053671c417507821075b7a1708ca63",
+  "findings": [
+   {
+    "id": "ED-rm-1",
+    "severity": "minor",
+    "location": "Algorithm, first branch \"Rising markers\"",
+    "issue": "The generic branch overlaps the later \"Seminoma, rising hCG or convincing progression\" branch. The sequencing row it restates is \"Rising markers after first-line treatment\".",
+    "fix": "\"Rising markers after first line\" -> \"Salvage systemic pathway[^1]\".",
+    "status": "open"
+   },
+   {
+    "id": "ED-rm-2",
+    "severity": "minor",
+    "location": "Selection table (pre-existing, outside this pass)",
+    "issue": "Missing spaces: \"at least2 months\", \"approximately6 weeks\", \"within6–8 weeks\". This does not block approval.",
+    "fix": "Fix in a presentation-only pass.",
+    "status": "open"
+   }
+  ]
+ },
+ {
+  "role": "journal-editor",
+  "chapter": "gu/testis/stage-I-gct",
+  "content_hash": "1c3ac0eda121b72307ef6eb79081c0ce6641a2fa7fdc94bfe08ec88c4f35709b",
+  "status": "approved",
+  "scope": "Journal-editor review, round 1. Read the fenced algorithm, the full Treatment selection and sequencing section (table, interposed text, Sequencing across lines), git diff origin/main for evidence.md, the 2026-12-14 changelog line and source-audit claim algo-1 (citation count cross-checked against the block). Checked concision, fellow readability as rendered by scripts/build_wiki.py (a single-child branch renders as a caption over its action; a child of an action renders as a following step), terminology against the chapter, restrained emphasis, trial-label and citation adjacency, coherence of the merged section, and changelog truthfulness. Content hash recomputed with validate_reviews.content_hash and matches algo-r1-hashes.json. Clinical correctness and label status left to the disease specialist. Rest of chapter not re-reviewed. Note: scripts/check_chapter_draft.py fails for this chapter, but the same failures occur on the origin/main version (pre-existing; not caused by this pass).",
+  "checks": [
+   "EP-016",
+   "EP-001",
+   "EP-002",
+   "EP-005",
+   "EP-006",
+   "concision",
+   "fellow-readability",
+   "terminology-consistency",
+   "citation-adjacency",
+   "merged-section-coherence",
+   "changelog-accuracy"
+  ],
+  "preferences_revision": "2026-12-14.1",
+  "preferences_sha256": "ad427e7142994479a7b71690aeb295df1e053671c417507821075b7a1708ca63",
+  "findings": [
+   {
+    "id": "ED-s1-1",
+    "severity": "minor",
+    "location": "Algorithm, root \"Orchiectomy; markers normalized; conventional staging negative\" vs branch \"Persistently elevated or rising AFP/hCG\" under \"? Histology\"",
+    "issue": "The root asserts normalized markers, while a child branch handles non-normalized markers under a decision labelled Histology. These contradict each other.",
+    "fix": "Root: \"Orchiectomy; conventional staging negative\" -> \"? Markers after orchiectomy\" with \"Rising/persistent -> Not stage I; stage IS\" and \"Normalized -> ? Histology ...\".",
+    "status": "open"
+   }
+  ]
+ },
+ {
+  "role": "journal-editor",
+  "chapter": "gu/testis/stage-is-ii",
+  "content_hash": "c4cb6c9647bd28c14de44727031b8927b5a52ab89822e7791e822376cd4ba376",
+  "status": "approved",
+  "scope": "Journal-editor review, round 1. Read the fenced algorithm, the full Treatment selection and sequencing section (table, interposed text, Sequencing across lines), git diff origin/main for evidence.md, the 2026-12-14 changelog line and source-audit claim algo-1 (citation count cross-checked against the block). Checked concision, fellow readability as rendered by scripts/build_wiki.py (a single-child branch renders as a caption over its action; a child of an action renders as a following step), terminology against the chapter, restrained emphasis, trial-label and citation adjacency, coherence of the merged section, and changelog truthfulness. Content hash recomputed with validate_reviews.content_hash and matches algo-r1-hashes.json. Clinical correctness and label status left to the disease specialist. Rest of chapter not re-reviewed. Note: scripts/check_chapter_draft.py fails for this chapter, but the same failures occur on the origin/main version (pre-existing; not caused by this pass).",
+  "checks": [
+   "EP-016",
+   "EP-001",
+   "EP-002",
+   "EP-005",
+   "EP-006",
+   "concision",
+   "fellow-readability",
+   "terminology-consistency",
+   "citation-adjacency",
+   "merged-section-coherence",
+   "changelog-accuracy"
+  ],
+  "preferences_revision": "2026-12-14.1",
+  "preferences_sha256": "ad427e7142994479a7b71690aeb295df1e053671c417507821075b7a1708ca63",
+  "findings": [
+   {
+    "id": "ED-s2-1",
+    "severity": "minor",
+    "location": "Algorithm, three separate top-level roots",
+    "issue": "\"Systemic chemotherapy by IGCCCG risk\" in the first tree does not visibly connect to the separate \"IGCCCG chemotherapy gate\" tree. The seminoma alternatives also start with \"Or ...\".",
+    "fix": "Label the gate \"? IGCCCG chemotherapy gate (from chemotherapy branches)\". Drop the leading \"Or\": \"RT after radiation-oncology review: IIA 30 Gy, IIB 36 Gy\".",
+    "status": "open"
+   },
+   {
+    "id": "ED-s2-2",
+    "severity": "minor",
+    "location": "Selection table (pre-existing, outside this pass)",
+    "issue": "Missing spaces: \"IIA30 Gy, IIB36 Gy\", \"nodes1–3 cm\", \"approximately6 weeks\", \"up to2 cycles\". This does not block approval.",
+    "fix": "Fix in a presentation-only pass.",
+    "status": "open"
+   }
+  ]
+ },
+ {
+  "role": "journal-editor",
+  "chapter": "gu/testis/survivorship",
+  "content_hash": "6af27ced5db385fc161598068224693e698287095a929f028588ab2eea0d8b3d",
+  "status": "approved",
+  "scope": "Journal-editor review, round 1. Read the fenced algorithm, the full Treatment selection and sequencing section (table, interposed text, Sequencing across lines), git diff origin/main for evidence.md, the 2026-12-14 changelog line and source-audit claim algo-1 (citation count cross-checked against the block). Checked concision, fellow readability as rendered by scripts/build_wiki.py (a single-child branch renders as a caption over its action; a child of an action renders as a following step), terminology against the chapter, restrained emphasis, trial-label and citation adjacency, coherence of the merged section, and changelog truthfulness. Content hash recomputed with validate_reviews.content_hash and matches algo-r1-hashes.json. Clinical correctness and label status left to the disease specialist. Rest of chapter not re-reviewed. Note: scripts/check_chapter_draft.py fails for this chapter, but the same failures occur on the origin/main version (pre-existing; not caused by this pass).",
+  "checks": [
+   "EP-016",
+   "EP-001",
+   "EP-002",
+   "EP-005",
+   "EP-006",
+   "concision",
+   "fellow-readability",
+   "terminology-consistency",
+   "citation-adjacency",
+   "merged-section-coherence",
+   "changelog-accuracy"
+  ],
+  "preferences_revision": "2026-12-14.1",
+  "preferences_sha256": "ad427e7142994479a7b71690aeb295df1e053671c417507821075b7a1708ca63",
+  "findings": [
+   {
+    "id": "ED-surv-1",
+    "severity": "minor",
+    "location": "## Changelog 2026-12-14 line; source-audit.json",
+    "issue": "The changelog says the figure restates \"the sequencing table\", but the surveillance branches restate the EAU follow-up schedules in Surveillance (as review_scope correctly says). The source-audit diff also reflows every existing claim's JSON arrays (whitespace only, about 100 lines). The changelog does not mention this. It is harmless, but it hides the real change in review.",
+    "fix": "Changelog: \"restating the care-component table and EAU follow-up schedules\". Optional: revert the whitespace-only reflow so the audit diff shows only algo-1 and the review_scope sentence.",
+    "status": "open"
+   },
+   {
+    "id": "ED-surv-2",
+    "severity": "minor",
+    "location": "Algorithm, node \"Handoff to primary care; scans ending is not discharge\"",
+    "issue": "Awkward phrasing.",
+    "fix": "\"Handoff to primary care; end of scans is not discharge[^1]\".",
+    "status": "open"
+   }
+  ]
+ }
+]

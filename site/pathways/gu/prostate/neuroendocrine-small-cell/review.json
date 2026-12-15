@@ -1,51 +1,178 @@
 {
-  "author_ids": [
-    "/root",
-    "/root/esmo_bladder_expansion",
-    "/root/esmo_kidney_expansion",
-    "/root/esmo_prostate_expansion",
-    "/root/prostate_author",
-    "/root/takeaways_nonprostate"
-  ],
-  "reviews": [
+ "author_ids": [
+  "/root",
+  "/root/esmo_bladder_expansion",
+  "/root/esmo_kidney_expansion",
+  "/root/esmo_prostate_expansion",
+  "/root/prostate_author",
+  "/root/takeaways_nonprostate",
+  "abbc1488a6affef2a",
+  "a5c722c05e62815e7",
+  "a7180b7187f65de7d",
+  "claude-coordinator-gu-algo-20261214"
+ ],
+ "reviews": [
+  {
+   "role": "disease-specialist",
+   "reviewer_id": "a41bfc2550b3c4348",
+   "status": "approved",
+   "content_hash": "0357f66236f5f8f7880657095dbee11f9a9d1d5b9e195251243f4f233eed6102",
+   "reviewed_at": "2026-12-14T18:49:30-05:00",
+   "reviewed_at_basis": "modification time of docs/gu-reviews/rounds/prostate-specialist-r3.json",
+   "rounds": [
+    "docs/gu-reviews/rounds/prostate-specialist-r1.json",
+    "docs/gu-reviews/rounds/prostate-specialist-r2.json",
+    "docs/gu-reviews/rounds/prostate-specialist-r3.json"
+   ],
+   "scope": "Round 3 final confirmation (prostate disease specialist). Recomputed the content hash with validate_reviews.content_hash; it matches algo-r3-hashes.json. To verify that nothing else changed since round 2, I copied the chapter to the scratchpad, replaced only the header 'Review scope:' line with its origin/main text and recomputed the hash. It reproduced the round-2 approved hash exactly, so the coordinator's Review scope rewrite is the only change. The new line is accurate: it starts with the 2026-12-14 algorithm and merged-sequencing review, says that review was independent by a disease specialist and a journal editor (specialist round 2 approved; prostate-editor-r2.json shows all prostate chapters approved), and keeps the prior scope verbatim after 'Earlier scope:'. No stale 'review pending' wording remains in the line. Algorithm content and all round-1 findings unchanged from the round-2 approval (all resolved).",
+   "checks": [
+    "EP-016",
+    "EP-001",
+    "EP-005",
+    "EP-006",
+    "EP-009",
+    "fidelity-to-sequencing-table",
+    "qualifiers-kept",
+    "label-status",
+    "trial-label-match",
+    "citation-adjacency",
+    "decision-changing-omissions",
+    "moved-text-unchanged",
+    "changelog-truthful",
+    "review-scope-line-accuracy",
+    "unchanged-since-prior-approval"
+   ],
+   "preferences_revision": "2026-12-14.1",
+   "preferences_sha256": "ad427e7142994479a7b71690aeb295df1e053671c417507821075b7a1708ca63",
+   "findings": [
     {
-      "role": "disease-specialist",
-      "reviewer_id": "/root/run176_specialist_review",
-      "status": "approved",
-      "content_hash": "91ed81bc5ce0bd33dc9f8dc987f430b1c292aef682237d176dc1684b3a2434af",
-      "reviewed_at": "2026-10-28T16:05:05Z",
-      "scope": "Conference stable identifiers and source-ledger provenance; final evidence and paired phrase read for consistency.",
-      "checks": [
-        "EP-001 through EP-014 applied",
-        "Named comparators and setting boundaries",
-        "Planned duration/caps/stopping and DOR/nonreporting",
-        "Paired counseling and numbered citation traceability",
-        "Claim-ledger source locations and portable provenance",
-        "Regulatory, congress, and publication boundaries"
-      ],
-      "findings": [],
-      "preferences_revision": "2026-10-27.2",
-      "preferences_sha256": "bf6b06fe4f00cfc502135a6266062a4b23cdf0f2229506beb9c3231a85125970"
+     "id": "PR-SP-nepc-1",
+     "severity": "minor",
+     "location": "Algorithm, 'Predominant pure NEPC / small-cell' -> 'Platinum + etoposide (off label) or trial; no prostate phase III {Aparicio}'",
+     "issue": "In Aparicio, etoposide-cisplatin was the salvage regimen; the frontline regimen was carboplatin-docetaxel. The chapter grounds frontline EP in EAU and small-cell lung protocols, so this trial label overstates Aparicio's support for frontline EP.",
+     "fix": "Drop {Aparicio} from this node and cite [^1] (EAU, SCLC-extrapolated), or qualify it as 'Aparicio salvage schedule'.",
+     "status": "resolved",
+     "resolution": "Resolved: {Aparicio} removed from frontline platinum-etoposide; the node cites [^1] '(off label; SCLC-extrapolated)'. {Aparicio} remains, correctly, on the taxane-platinum branch."
+    }
+   ]
+  },
+  {
+   "role": "journal-editor",
+   "reviewer_id": "acb8ec5115d097249",
+   "status": "approved",
+   "content_hash": "0357f66236f5f8f7880657095dbee11f9a9d1d5b9e195251243f4f233eed6102",
+   "reviewed_at": "2026-12-14T18:49:44-05:00",
+   "reviewed_at_basis": "modification time of docs/gu-reviews/rounds/prostate-testis-editor-r3.json",
+   "rounds": [
+    "docs/gu-reviews/rounds/prostate-testis-editor-r1.json",
+    "docs/gu-reviews/rounds/prostate-editor-r2.json",
+    "docs/gu-reviews/rounds/prostate-testis-editor-r3.json"
+   ],
+   "scope": "Journal-editor final confirmation, round 3. The only change since round 2 is the header \"Review scope:\" line. Verified: (1) the current content_hash matches algo-r3-hashes.json. (2) Putting the origin/main Review scope line back into the current evidence.md reproduces the round-2 content hash exactly, so the header line is the only byte change since round-2 approval. (3) The text after \"Earlier scope:\" is the original scope text, unchanged, except that the stale sentence \"Independent specialist/editor review pending.\" was dropped where it existed. (4) The new opening sentence matches what was reviewed (mCRPC also correctly records the pembrolizumab TMB-high ≥13 mut/Mb correction). Open minor findings from round 2 are carried forward unchanged. None blocks approval.",
+   "checks": [
+    "EP-016",
+    "EP-001",
+    "EP-002",
+    "EP-005",
+    "EP-006",
+    "concision",
+    "fellow-readability",
+    "terminology-consistency",
+    "citation-adjacency",
+    "merged-section-coherence",
+    "changelog-accuracy",
+    "header-review-scope-accuracy",
+    "no-other-change-since-r2"
+   ],
+   "preferences_revision": "2026-12-14.1",
+   "preferences_sha256": "ad427e7142994479a7b71690aeb295df1e053671c417507821075b7a1708ca63",
+   "findings": [
+    {
+     "id": "ED-nepc-1",
+     "severity": "minor",
+     "location": "Algorithm, trial labels {Aparicio} and {Corn et al.}",
+     "issue": "The two single-study labels use different styles (surname vs \"et al.\").",
+     "fix": "Use one style that matches the Landmark evidence row names, e.g. surname only (\"Corn\") or surname plus year for both.",
+     "status": "resolved",
+     "resolution": "Resolved: {Aparicio}, {Corn}."
     },
     {
-      "role": "journal-editor",
-      "reviewer_id": "/root/run176_editor_review",
-      "status": "approved",
-      "content_hash": "91ed81bc5ce0bd33dc9f8dc987f430b1c292aef682237d176dc1684b3a2434af",
-      "reviewed_at": "2026-10-28T16:05:37Z",
-      "scope": "Independent editorial review of Conference stable identifiers and source-ledger provenance; final evidence and paired phrase read for consistency.",
-      "checks": [
-        "EP-001 through EP-014 applied",
-        "Specialist concision with decision-changing qualifications retained",
-        "Restrained emphasis",
-        "Comparator, design, duration and DOR boundaries retained",
-        "Counseling-ledger consistency",
-        "Numbered citations and portable provenance",
-        "Regulatory/congress/publication distinctions"
-      ],
-      "findings": [],
-      "preferences_revision": "2026-10-27.2",
-      "preferences_sha256": "bf6b06fe4f00cfc502135a6266062a4b23cdf0f2229506beb9c3231a85125970"
+     "id": "ED-nepc-2",
+     "severity": "minor",
+     "location": "Algorithm, node \"Taxane–platinum by prior taxane (off label); plan for adenocarcinoma component\"",
+     "issue": "\"by prior taxane\" is cryptic.",
+     "fix": "\"Taxane–platinum, taxane chosen by prior exposure (off label)\"; keep the adenocarcinoma-plan clause or move it into the branch.",
+     "status": "resolved",
+     "resolution": "Resolved."
+    },
+    {
+     "id": "ED-nepc-3",
+     "severity": "minor",
+     "location": "Algorithm, root chain",
+     "issue": "The three-step root (about 17 words) and the \"Reassess tissue, fitness, taxane exposure, alterations\" text in a branch slot both slow reading.",
+     "fix": "Root: \"Discordant progression -> Biopsy; AR/NE phenotype -> Molecular testing\". Second decision: make the reassessment the action, not the branch.",
+     "status": "resolved",
+     "resolution": "Resolved: root shortened; post-platinum reassessment is an action with a decision."
+    },
+    {
+     "id": "ED-nepc-4",
+     "severity": "minor",
+     "location": "## Changelog, 2026-12-14 line",
+     "issue": "The new entry is appended at the bottom, below older entries, while the log's top entries run newest-first; a reader scanning the top will not see it. The text itself truthfully describes the edits (algorithm added; Therapy sequencing demoted in place to ### Sequencing across lines, text unchanged).",
+     "fix": "Move the 2026-12-14 line to the top of the Changelog, as the testis chapters do.",
+     "status": "resolved",
+     "resolution": "Resolved: 2026-12-14 line is at the top of the Changelog, appears once, and truthfully describes the original pass plus every round-1 change."
+    },
+    {
+     "id": "ED-nepc-5",
+     "severity": "minor",
+     "location": "Algorithm, \"? Next option\" branch \"No DLL3 trial available\" -> \"Consider trial; no preferred second-line regimen\"",
+     "issue": "\"No trial\" leading to \"Consider trial\" reads as a contradiction. Not blocking.",
+     "fix": "\"Other trial if available; no preferred second-line regimen[^2]\".",
+     "status": "open"
     }
-  ]
+   ]
+  }
+ ],
+ "prior_reviews": [
+  {
+   "role": "disease-specialist",
+   "reviewer_id": "/root/run176_specialist_review",
+   "status": "approved",
+   "content_hash": "91ed81bc5ce0bd33dc9f8dc987f430b1c292aef682237d176dc1684b3a2434af",
+   "reviewed_at": "2026-10-28T16:05:05Z",
+   "scope": "Conference stable identifiers and source-ledger provenance; final evidence and paired phrase read for consistency.",
+   "checks": [
+    "EP-001 through EP-014 applied",
+    "Named comparators and setting boundaries",
+    "Planned duration/caps/stopping and DOR/nonreporting",
+    "Paired counseling and numbered citation traceability",
+    "Claim-ledger source locations and portable provenance",
+    "Regulatory, congress, and publication boundaries"
+   ],
+   "findings": [],
+   "preferences_revision": "2026-10-27.2",
+   "preferences_sha256": "bf6b06fe4f00cfc502135a6266062a4b23cdf0f2229506beb9c3231a85125970"
+  },
+  {
+   "role": "journal-editor",
+   "reviewer_id": "/root/run176_editor_review",
+   "status": "approved",
+   "content_hash": "91ed81bc5ce0bd33dc9f8dc987f430b1c292aef682237d176dc1684b3a2434af",
+   "reviewed_at": "2026-10-28T16:05:37Z",
+   "scope": "Independent editorial review of Conference stable identifiers and source-ledger provenance; final evidence and paired phrase read for consistency.",
+   "checks": [
+    "EP-001 through EP-014 applied",
+    "Specialist concision with decision-changing qualifications retained",
+    "Restrained emphasis",
+    "Comparator, design, duration and DOR boundaries retained",
+    "Counseling-ledger consistency",
+    "Numbered citations and portable provenance",
+    "Regulatory/congress/publication distinctions"
+   ],
+   "findings": [],
+   "preferences_revision": "2026-10-27.2",
+   "preferences_sha256": "bf6b06fe4f00cfc502135a6266062a4b23cdf0f2229506beb9c3231a85125970"
+  }
+ ]
 }

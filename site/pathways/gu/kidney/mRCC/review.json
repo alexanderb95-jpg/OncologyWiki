@@ -1,50 +1,163 @@
 {
-  "author_ids": [
-    "/root",
-    "/root/esmo_bladder_expansion",
-    "/root/esmo_kidney_expansion",
-    "/root/esmo_prostate_expansion",
-    "/root/renal_other_author",
-    "/root/takeaways_nonprostate"
-  ],
-  "reviews": [
+ "author_ids": [
+  "/root",
+  "/root/esmo_bladder_expansion",
+  "/root/esmo_kidney_expansion",
+  "/root/esmo_prostate_expansion",
+  "/root/renal_other_author",
+  "/root/takeaways_nonprostate",
+  "abbc1488a6affef2a",
+  "a5c722c05e62815e7",
+  "a7180b7187f65de7d",
+  "claude-coordinator-gu-algo-20261214"
+ ],
+ "reviews": [
+  {
+   "role": "disease-specialist",
+   "reviewer_id": "afc8089fcd20cd17a",
+   "status": "approved",
+   "content_hash": "0e8b23d0e926ff278f86ae726a6f9bb45e1eb340777bda0110286f7fc8045f1d",
+   "reviewed_at": "2026-12-14T18:51:21-05:00",
+   "reviewed_at_basis": "modification time of docs/gu-reviews/rounds/kidney-specialist-r3.json",
+   "rounds": [
+    "docs/gu-reviews/rounds/kidney-specialist-r1.json",
+    "docs/gu-reviews/rounds/kidney-specialist-r2.json",
+    "docs/gu-reviews/rounds/kidney-specialist-r3.json"
+   ],
+   "scope": "Round 3 final confirmation. Content hash recomputed with validate_reviews.content_hash; it matches algo-r4-hashes.json. Proof that nothing else changed: dotphrase.md and source-audit.json have not been modified since my round-2 approval. In evidence.md I replaced the current 'Review scope:' line with the previous line (identical to origin/main) and recomputed the hash. It reproduces the round-2 approved hash (8cc3062cebaa...) byte for byte, so the header line is the only change. New line reads 'treatment-selection algorithm and merged sequencing section independently reviewed'. Accurate: both were reviewed and approved in round 2 by this specialist and by the journal editor (uro-kidney-supportive-editor-r2/r3). The line does not mention the moved 'After PD-1 therapy' paragraph, the retitled headings or the unverified ledger entries 1-9. Those were reviewed, so the omission does not overstate anything; the changelog and source-audit review_scope record them. The earlier scope is kept after 'Earlier scope:'. Dropping 'Independent specialist/editor review pending' is accurate: review-history.json shows the 2026-10-21 diagnostic/workup/prescribing additions were independently approved on 2026-10-21, and the 2026-12-14 algorithm pass is now approved by both roles. 'Last reviewed' and 'Next review' dates are unchanged, which is appropriate for a pass that restates existing content. No clinical text re-reviewed.",
+   "checks": [
+    "EP-010",
+    "EP-016",
+    "header-scope-accuracy",
+    "nothing-else-changed",
+    "hash-recomputed"
+   ],
+   "preferences_revision": "2026-12-14.1",
+   "preferences_sha256": "ad427e7142994479a7b71690aeb295df1e053671c417507821075b7a1708ca63",
+   "findings": [
     {
-      "role": "disease-specialist",
-      "reviewer_id": "/root/esmo_specialist_review",
-      "status": "approved",
-      "content_hash": "c5d6ecd0ab83a3226966e3ed80a9c88ade00b4cef0e681d86114b63dcc005082",
-      "reviewed_at": "2026-10-27T20:49:13.683381+00:00",
-      "scope": "LITESPARK-012, final LITESPARK-011 and XmAb819 tables, counseling and ledgers. Independently verified3586O,3587O,3588O and PMID42927856/42927855 primary abstracts. First-line versus post-ICI settings, OS boundary, DOR and response-evaluable denominator verified. Earlier readouts not silently replaced. Unchanged legacy clinical content excluded.",
-      "checks": [
-        "EP-004 independent retrieval and reading of primary abstract Methods, Results and tables; journal abstract access limits retained",
-        "EP-005 named comparators, population, evaluability denominators and endpoint definitions verified",
-        "EP-006 planned cycles, duration and caps distinguished from observed exposure and response duration; absent data not invented",
-        "EP-009 negative superiority results not treated as equivalence; exploratory signals not treated as established benefit",
-        "EP-010 separate specialist execution independent of authors; paired counseling checked",
-        "EP-012 treatment takeaway and consequential uncertainty preserved",
-        "EP-014 meeting/year, conference versus journal status and selected coverage boundaries verified"
-      ],
-      "findings": [],
-      "preferences_revision": "2026-10-27.2",
-      "preferences_sha256": "bf6b06fe4f00cfc502135a6266062a4b23cdf0f2229506beb9c3231a85125970"
+     "id": "KID-SP-mrcc-1",
+     "severity": "minor",
+     "location": "Algorithm citations; source-audit algo-1",
+     "issue": "Round 1: sources 1-7 were not ledgered, and several trial nodes rested only on the NCCN link [^6]. Now: audited primary sources were added to the CheckMate 025, COSMIC-313, TiNivo-2 and LITESPARK-005 nodes, [^6] remains only on the non-clear-cell node (no audited alternative in this chapter), and ledger entries 1-9 were added, explicitly unverified. The PMIDs spot-checked are correct. Residual: entries 1-9 carry no verified supporting location. This is a pre-existing ledger gap, recorded transparently, and not blocking.",
+     "fix": "Applied. Route a source-location audit of entries 1-9 to the next clinical review of the chapter.",
+     "status": "resolved"
     },
     {
-      "role": "journal-editor",
-      "reviewer_id": "/root/conference_ui",
-      "status": "approved",
-      "content_hash": "c5d6ecd0ab83a3226966e3ed80a9c88ade00b4cef0e681d86114b63dcc005082",
-      "reviewed_at": "2026-10-27T20:48:58.421775+00:00",
-      "preferences_revision": "2026-10-27.2",
-      "preferences_sha256": "bf6b06fe4f00cfc502135a6266062a4b23cdf0f2229506beb9c3231a85125970",
-      "scope": "LITESPARK-012, final LITESPARK-011 and XmAb819 additions, paired counseling and source-ledger entries. All unchanged legacy claims excluded from recertification.",
-      "checks": [
-        "Read editorial preference revision 2026-10-27.2 and review workflow.",
-        "Reviewed concise specialist wording, explicit population and comparator, treatment-duration/DOR reporting and consequential uncertainty without unnecessary emphasis.",
-        "Read new clinical rows and paired counseling against their ledger entries and cached original congress abstract Methods/Results/Conclusions for editorial applicability. Independent specialist review remains responsible for full clinical verification.",
-        "Checked new citation numbers resolve, source-adjacent citations and source-access limitations are retained, and no conference result is promoted to a new regulatory indication.",
-        "Checked negative results, subgroup analyses, phase I/II signals and journal companions are clearly distinguished from confirmatory practice evidence."
-      ],
-      "findings": []
+     "id": "KID-SP-mrcc-2",
+     "severity": "minor",
+     "location": "Algorithm, post-ICI and antiangiogenic branch",
+     "issue": "Round 1: 'or other sequence matched to prior exposure' was dropped. Now restored as 'or other agent matched to prior exposure'.",
+     "fix": "Applied.",
+     "status": "resolved"
+    },
+    {
+     "id": "KID-SP-mrcc-3",
+     "severity": "minor",
+     "location": "Algorithm, first-line IO/TKI branch",
+     "issue": "Round 1: the TKI-partner qualifier was dropped. Now reads 'TKI-suitable'.",
+     "fix": "Applied.",
+     "status": "resolved"
+    },
+    {
+     "id": "KID-SP-mrcc-4",
+     "severity": "minor",
+     "location": "Algorithm, belzutifan + lenvatinib node",
+     "issue": "Round 1: the OS and prior-adjuvant-belzutifan caveats were missing. Both are now present and match the chapter text. The label is long; its length is for the editor to judge.",
+     "fix": "Applied.",
+     "status": "resolved"
     }
-  ]
+   ]
+  },
+  {
+   "role": "journal-editor",
+   "reviewer_id": "a6a3e105c1f5eda63",
+   "status": "approved",
+   "content_hash": "0e8b23d0e926ff278f86ae726a6f9bb45e1eb340777bda0110286f7fc8045f1d",
+   "reviewed_at": "2026-12-14T18:49:34-05:00",
+   "reviewed_at_basis": "modification time of docs/gu-reviews/rounds/uro-kidney-supportive-editor-r3.json",
+   "rounds": [
+    "docs/gu-reviews/rounds/uro-kidney-supportive-editor-r1.json",
+    "docs/gu-reviews/rounds/uro-kidney-supportive-editor-r2.json",
+    "docs/gu-reviews/rounds/uro-kidney-supportive-editor-r3.json"
+   ],
+   "scope": "Round 3 final confirmation. Diffed every file in the chapter directory against a byte copy taken at my round-2 approval. Read 'Round 2' in fixes-urothelial-r1.md. Rebuilt in a scratch copy: build_wiki.py passed; check_chapter_draft.py shows only pre-existing messages. Content hash recomputed; matches algo-r3-hashes.json. Header 'Review scope:' line read: begins with the 2026-12-14 independent-review statement, keeps the old scope after 'Earlier scope:', and no longer says review is pending. Only change since round 2 is the header line; nothing else in the chapter directory changed.",
+   "checks": [
+    "EP-016",
+    "EP-001",
+    "EP-002",
+    "EP-005",
+    "EP-006",
+    "concision (labels about 8 words)",
+    "terminology consistency with chapter",
+    "trial-label and citation adjacency",
+    "merged Sequencing across lines coherence",
+    "changelog accuracy",
+    "rendered HTML figure (scratch build)",
+    "header review-scope line accuracy",
+    "no other changes since round 2",
+    "content hash matched coordinator"
+   ],
+   "preferences_revision": "2026-12-14.1",
+   "preferences_sha256": "ad427e7142994479a7b71690aeb295df1e053671c417507821075b7a1708ca63",
+   "findings": [
+    {
+     "id": "ALG-ED-kidney-mRCC-1",
+     "severity": "minor",
+     "location": "Treatment selection, '### After PD-1 therapy'",
+     "issue": "The moved paragraph sits between the selection table and 'Sequencing across lines' and largely repeats the table's belzutifan + lenvatinib row, interrupting the table-to-sequence flow.",
+     "fix": "Place it at the end of the section (after the Sequencing across lines table) or as a #### under it.",
+     "status": "open"
+    },
+    {
+     "id": "ALG-ED-kidney-mRCC-2",
+     "severity": "minor",
+     "location": "Changelog 2026-12-14 line",
+     "issue": "Does not mention the inline meeting labels added ('As of September 2026', 'ESMO 2026' in the XmAb819 row).",
+     "fix": "Append 'and added meeting labels inline'.",
+     "status": "open"
+    }
+   ]
+  }
+ ],
+ "prior_reviews": [
+  {
+   "role": "disease-specialist",
+   "reviewer_id": "/root/esmo_specialist_review",
+   "status": "approved",
+   "content_hash": "c5d6ecd0ab83a3226966e3ed80a9c88ade00b4cef0e681d86114b63dcc005082",
+   "reviewed_at": "2026-10-27T20:49:13.683381+00:00",
+   "scope": "LITESPARK-012, final LITESPARK-011 and XmAb819 tables, counseling and ledgers. Independently verified3586O,3587O,3588O and PMID42927856/42927855 primary abstracts. First-line versus post-ICI settings, OS boundary, DOR and response-evaluable denominator verified. Earlier readouts not silently replaced. Unchanged legacy clinical content excluded.",
+   "checks": [
+    "EP-004 independent retrieval and reading of primary abstract Methods, Results and tables; journal abstract access limits retained",
+    "EP-005 named comparators, population, evaluability denominators and endpoint definitions verified",
+    "EP-006 planned cycles, duration and caps distinguished from observed exposure and response duration; absent data not invented",
+    "EP-009 negative superiority results not treated as equivalence; exploratory signals not treated as established benefit",
+    "EP-010 separate specialist execution independent of authors; paired counseling checked",
+    "EP-012 treatment takeaway and consequential uncertainty preserved",
+    "EP-014 meeting/year, conference versus journal status and selected coverage boundaries verified"
+   ],
+   "findings": [],
+   "preferences_revision": "2026-10-27.2",
+   "preferences_sha256": "bf6b06fe4f00cfc502135a6266062a4b23cdf0f2229506beb9c3231a85125970"
+  },
+  {
+   "role": "journal-editor",
+   "reviewer_id": "/root/conference_ui",
+   "status": "approved",
+   "content_hash": "c5d6ecd0ab83a3226966e3ed80a9c88ade00b4cef0e681d86114b63dcc005082",
+   "reviewed_at": "2026-10-27T20:48:58.421775+00:00",
+   "preferences_revision": "2026-10-27.2",
+   "preferences_sha256": "bf6b06fe4f00cfc502135a6266062a4b23cdf0f2229506beb9c3231a85125970",
+   "scope": "LITESPARK-012, final LITESPARK-011 and XmAb819 additions, paired counseling and source-ledger entries. All unchanged legacy claims excluded from recertification.",
+   "checks": [
+    "Read editorial preference revision 2026-10-27.2 and review workflow.",
+    "Reviewed concise specialist wording, explicit population and comparator, treatment-duration/DOR reporting and consequential uncertainty without unnecessary emphasis.",
+    "Read new clinical rows and paired counseling against their ledger entries and cached original congress abstract Methods/Results/Conclusions for editorial applicability. Independent specialist review remains responsible for full clinical verification.",
+    "Checked new citation numbers resolve, source-adjacent citations and source-access limitations are retained, and no conference result is promoted to a new regulatory indication.",
+    "Checked negative results, subgroup analyses, phase I/II signals and journal companions are clearly distinguished from confirmatory practice evidence."
+   ],
+   "findings": []
+  }
+ ]
 }

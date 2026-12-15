@@ -574,6 +574,15 @@
       "retrieved_at": "2026-10-29",
       "location": "Official 13-page deck: pp 4–7 and 9–11; data cutoff 2026-09-21",
       "access_limitation": "Uncontrolled phase I; no randomized comparator, peer-reviewed full publication or fixed total treatment cap reported."
+    },
+    {
+      "id": "keytruda-dailymed-2026-tmb",
+      "title": "KEYTRUDA US prescribing information (DailyMed setid 9333c79b-d487-4538-a9f0-71b91a02b287)",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=9333c79b-d487-4538-a9f0-71b91a02b287",
+      "location": "§1.18 Tumor Mutational Burden-High Cancer: TMB-H ≥13 mut/Mb as determined by an FDA-authorized test; progressed following prior treatment; no satisfactory alternative treatment options",
+      "access": "US regulatory prescribing information, full text page; §1.18 read. Label Revised 10/2026; DailyMed page Updated October 16, 2026 at viewing (coordinator reported a 2026-11-02 publication date)",
+      "retrieved_at": "2026-12-14",
+      "citation_number": 59
     }
   ],
   "claims": [
@@ -1204,11 +1213,12 @@
     },
     {
       "id": "handbook-final-22",
-      "text": "| Pembrolizumab — tissue-agnostic indication | Unresectable/metastatic MSI-H/dMMR or TMB-high ≥10 mut/Mb solid tumors after prior treatment with no satisfactory alternatives; use label-required testing.[^49] | 200 mg IV every 3 weeks or 400 mg IV every 6 weeks.[^49] | Until progression/toxicity or up to 24 months. No dose reduction; immune toxicity requires grade/organ-specific holding or discontinuation.[^49] |",
+      "text": "| Pembrolizumab — tissue-agnostic indication | Unresectable/metastatic MSI-H/dMMR or TMB-high ≥13 mut/Mb solid tumors as determined by an FDA-authorized test, after prior treatment with no satisfactory alternatives; use label-required testing.[^49][^59] | 200 mg IV every 3 weeks or 400 mg IV every 6 weeks.[^49] | Until progression/toxicity or up to 24 months. No dose reduction; immune toxicity requires grade/organ-specific holding or discontinuation.[^49] |",
       "source_ids": [
-        "handbook-keytruda"
+        "handbook-keytruda",
+        "keytruda-dailymed-2026-tmb"
       ],
-      "location": "§§1 MSI-H/dMMR and TMB-H solid tumors, 2 dosage/modifications, 5 immune-mediated adverse reactions; tissue-agnostic use",
+      "location": "§§1 MSI-H/dMMR and TMB-H solid tumors, 2 dosage/modifications, 5 immune-mediated adverse reactions; tissue-agnostic use; keytruda-dailymed-2026-tmb: §1.18 TMB-H threshold ≥13 mut/Mb by FDA-authorized test (corrected 2026-12-14)",
       "chapter_location": "evidence.md:96",
       "section": "Approved drugs and regimens",
       "verification": "verified",
@@ -1933,6 +1943,40 @@
       "limitations": [
         "Uncontrolled phase I; counseling is clinical-trial-only."
       ]
+    },
+    {
+      "id": "algo-1",
+      "file": "evidence.md",
+      "section": "Treatment selection and sequencing",
+      "text": "Metastatic castration-resistant prostate cancer: Continue ADT; confirm castrate testosterone; trial at every point; Prior therapy and biomarker; ARPI-naive; Abiraterone + prednisone (COU-AA-302); Enzalutamide (PREVAIL); First-line mCRPC with bone metastases; Enzalutamide + radium-223 ×6 with bone-protecting agent (PEACE-3); ARPI-naive, BRCA or label-listed HRR; not all-comer analyses; FDA label match; BRCA-mutated; Olaparib + abiraterone/prednisone (PROpel); Niraparib/abiraterone + prednisone (MAGNITUDE); HRR gene on talazoparib label; Talazoparib + enzalutamide (TALAPRO-2); After ARPI, taxane-naive; PSMA status, disease burden, marrow reserve, fitness; PSMA-positive on approved PSMA PET, taxane deferral appropriate; 177Lu-PSMA-617 up to 6 doses; compared with ARPI switch (PSMAfore); Chemotherapy-fit; Docetaxel 75 mg/m² q3w + prednisone, up to 10 cycles (TAX327); After ARPI + docetaxel; PSMA status and CARD criteria; PSMA-positive; 177Lu-PSMA-617 up to 6 doses (VISION); Progression ≤12 months on ARPI (CARD-like); Cabazitaxel rather than ARPI switch (CARD); BRCA or label-eligible HRR, after ARPI; Olaparib, label-qualifying HRR gene (PROfound); Rucaparib, BRCA; ATM not interchangeable (TRITON3); Symptomatic bone-predominant, no visceral metastases; Radium-223 ×6; not with abiraterone (ALSYMPCA); MSI-H/dMMR (tumor-agnostic criteria); Pembrolizumab; After standard options; Trial or supportive care; Selected, off label or not a default; Stable PSA progression on abiraterone/prednisone; Steroid switch to dexamethasone (phase II, off label; SWITCH); Serial ARPI; Abiraterone then enzalutamide; OS advantage not shown (Khalaf); Cabozantinib + atezolizumab; Not a default: PFS without OS gain Revised 2026-12-14 after round-1 independent review: limited enzalutamide + radium-223 to first-line mCRPC (PEACE-3), split pembrolizumab (MSI-H/dMMR) from post-standard-option care, added the taxane-deferral qualifier and a consistent 177Lu-PSMA-617 dose cap, and reworded the Khalaf OS caveat.",
+      "source_ids": [
+        "legacy-19",
+        "durations-pmid-23228172",
+        "durations-pmid-24881730",
+        "durations-pmid-40450503",
+        "durations-pmid-38319800",
+        "handbook-lynparza",
+        "durations-pmid-36952634",
+        "handbook-akeega",
+        "durations-pmid-37285865",
+        "handbook-talzenna",
+        "legacy-11",
+        "handbook-pluvicto",
+        "durations-pmid-15470213",
+        "handbook-docetaxel",
+        "durations-pmid-34161051",
+        "durations-pmid-31566937",
+        "handbook-jevtana",
+        "durations-pmid-32343890",
+        "durations-pmid-36795891",
+        "handbook-rubraca",
+        "durations-pmid-23863050",
+        "handbook-xofigo",
+        "switch-2018",
+        "khalaf-sequencing-2019"
+      ],
+      "location": "Algorithm restates sequencing table rows; see cited source locations",
+      "verification": "author-source-checked-review-pending"
     }
   ],
   "readouts": [
@@ -2022,7 +2066,7 @@
     "SWITCH PSA50 body text reports 34.6% with n=8 in a cohort of26, an internal inconsistency. Omitted this endpoint rather than reconcile by assumption.",
     "Khalaf accepted manuscript and published abstract were accessible; publisher version/supplement not retrieved. Objective DOR absent from retrieved main manuscript."
   ],
-  "review_scope": "2026-10-26 SWITCH and Khalaf sequencing, duration/exposure and paired counseling. Earlier practical prescribing/legacy scopes retained; independent review required. NCCN v1.2027 MS-64 steroid-switch references593–594 reconciled on2026-10-26; this is not a complete mCRPC guideline-reference audit.",
+  "review_scope": "2026-10-26 SWITCH and Khalaf sequencing, duration/exposure and paired counseling. Earlier practical prescribing/legacy scopes retained; independent review required. NCCN v1.2027 MS-64 steroid-switch references593–594 reconciled on2026-10-26; this is not a complete mCRPC guideline-reference audit. 2026-12-14 GU algorithm pass (EP-016): added the treatment-algorithm figure at the top of Treatment selection and sequencing, restating the chapter's sequencing rows with their existing citations, and merged the duplicate sequencing section; no clinical content changed; review dates unchanged; independent review pending. 2026-12-14 round-1 algorithm revision after independent specialist and editor review: limited enzalutamide + radium-223 to first-line mCRPC (PEACE-3), split pembrolizumab (MSI-H/dMMR) from post-standard-option care, added the taxane-deferral qualifier and a consistent 177Lu-PSMA-617 dose cap, and reworded the Khalaf OS caveat. 2026-12-14 clinical correction: pembrolizumab TMB-high threshold corrected to ≥13 mut/Mb by FDA-authorized test from KEYTRUDA label §1.18 (source 59); only that clause was reviewed.",
   "searched_at": "2026-10-26",
   "regimens": [
     {
@@ -2187,12 +2231,13 @@
     {
       "id": "handbook-regimen-17",
       "name": "Pembrolizumab — tissue-agnostic indication",
-      "population": "Unresectable/metastatic MSI-H/dMMR or TMB-high ≥10 mut/Mb solid tumors after prior treatment with no satisfactory alternatives; use label-required testing.[^49]",
+      "population": "Unresectable/metastatic MSI-H/dMMR or TMB-high ≥13 mut/Mb solid tumors as determined by an FDA-authorized test, after prior treatment with no satisfactory alternatives; use label-required testing.[^49][^59]",
       "dose": "200 mg IV every 3 weeks or 400 mg IV every 6 weeks.[^49]",
       "duration": "Until progression/toxicity or up to 24 months. No dose reduction; immune toxicity requires grade/organ-specific holding or discontinuation.[^49]",
       "monitoring": "See chapter Counseling, toxicity, and monitoring",
       "source_ids": [
-        "handbook-keytruda"
+        "handbook-keytruda",
+        "keytruda-dailymed-2026-tmb"
       ],
       "location": "Exact label/trial/guideline sections in linked source records"
     },

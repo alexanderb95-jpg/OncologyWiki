@@ -1,7 +1,7 @@
 # Testis → Metastatic germ-cell tumor
 
 Last reviewed: 2026-10-21
-Review scope: 2026-10-21 diagnostic/staging/workup, testing and practical-prescribing additions; prior audited trial readouts retained. Independent specialist/editor review pending.
+Review scope: 2026-12-14: treatment-selection algorithm and merged sequencing section independently reviewed by a disease specialist and a journal editor. Earlier scope: 2026-10-21 diagnostic/staging/workup, testing and practical-prescribing additions; prior audited trial readouts retained.
 Next review: 2027-01-19
 Owner: GU clinic
 Purpose: Decision support for stage IIC/III or systemic germ-cell tumor requiring first-line chemotherapy
@@ -48,6 +48,28 @@ Assign the highest-risk feature; intermediate risk requires that no poor-risk cr
 
 ## Treatment selection and sequencing
 
+```algorithm
+title: Metastatic testicular germ cell tumor, first line
+IGCCCG risk from prechemotherapy AFP, hCG, LDH and sites[^1][^2]
+  ? IGCCCG group
+    - Good-risk seminoma or NSGCT
+      - Bleomycin usable
+        BEP × 3, fixed course {EORTC/MRC}[^3][^5]
+      - Bleomycin contraindicated
+        EP × 4[^5]
+    - Intermediate-risk seminoma or intermediate/poor-risk NSGCT
+      - Bleomycin usable
+        BEP × 4[^1][^5]
+          ? Poor-risk NSGCT: marker decline after BEP cycle 1
+            - Favorable decline
+              Complete BEP × 4[^4]
+            - Unfavorable decline
+              Germ-cell center; consider marker-directed intensification (OS not significant) {GETUG-13}[^4]
+      - Bleomycin contraindicated
+        VIP × 4 + primary G-CSF, expert center[^5]
+After chemotherapy: response assessment -> Residual-mass management[^3][^5]
+```
+
 | Clinical context | Option | Key inclusion | Typical course |
 |---|---|---|---|
 | Good-risk seminoma or NSGCT | BEP ×3, a fixed three-cycle course (standard 21-day cycles; approximately 9 weeks including recovery)[^3][^5] | Cisplatin-based first-line treatment[^3][^5]. | Three cycles[^3]. |
@@ -56,7 +78,7 @@ Assign the highest-risk feature; intermediate risk requires that no poor-risk cr
 | Bleomycin contraindication in intermediate-/poor-risk disease | VIP ×4 with primary G-CSF[^5] | Expert-center management[^5]. | Four cycles[^5]. |
 | Poor-risk NSGCT with unfavorable marker decline after cycle 1 | Germ-cell center referral and consideration of marker-directed intensification[^4] | GETUG-13 selected population[^4]. | Protocol-driven[^4]. |
 
-## Therapy sequencing
+### Sequencing across lines
 
 | IGCCCG setting or response branch | Treatment order | Evidence boundary |
 |---|---|---|
@@ -185,6 +207,7 @@ Field direction: intensification of first-line BEP and randomized first-salvage 
 
 ## Changelog
 
+- 2026-12-14: Added the treatment-algorithm figure (EP-016), restating the sequencing table, and revised it after round-1 review; merged the duplicate Therapy sequencing section under Sequencing across lines without changing clinical text. Independent review pending.
 - 2026-10-26: Presentation update. Made takeaway/interpretation explicit in landmark evidence tables, retaining cited outcomes, applicability limits and clinical review dates.
 - 2026-10-21: Added source-verified staging, workup, commercial-testing boundaries and practical regimen/monitoring sections; reorganized diagnosis/treatment headings and updated paired counseling. Scope is these additions; unchanged legacy outcomes are not re-certified.
 - 2026-10-21: Added total chemotherapy courses, clarified DOR applicability, and corrected the de Wit four-cycle comparator to bleomycin only in the first three cycles. Scoped review; unchanged efficacy, safety and guideline content was not recertified.

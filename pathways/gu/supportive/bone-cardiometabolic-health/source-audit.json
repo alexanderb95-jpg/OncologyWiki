@@ -2,7 +2,7 @@
   "schema_version": 1,
   "setting_id": "gu/supportive/bone-cardiometabolic-health",
   "searched_at": "2026-10-21",
-  "review_scope": "scoped source review — ADT monitoring, denosumab fracture prevention and current Prolia precautions; metastatic skeletal-event prevention is a separate indication Scoped 2026-10-21 update: landmark planned duration/DOR and explicit disease-state or reference scope; other content retains its prior review.",
+  "review_scope": "scoped source review — ADT monitoring, denosumab fracture prevention and current Prolia precautions; metastatic skeletal-event prevention is a separate indication Scoped 2026-10-21 update: landmark planned duration/DOR and explicit disease-state or reference scope; other content retains its prior review. | 2026-12-14 algorithm pass (claude-author-gu-kidney-testis-algorithm-20261214): renamed Therapy sequencing to Treatment selection and sequencing and added the EP-016 management-algorithm figure at its top, restating the chapter's options and monitoring rows with their existing citations; revised after round-1 specialist and editor review; no clinical content changed; review dates unchanged; independent re-review pending.",
   "queries": [
     {
       "query": "ASCO/EAU current GU supportive guidance; targeted primary paper/label retrieval",
@@ -289,6 +289,19 @@
       "limitations": [
         "Scoped verification: new duration/DOR wording only; unchanged row outcomes retain prior review."
       ]
+    },
+    {
+      "id": "algo-1",
+      "file": "evidence.md",
+      "section": "Treatment selection and sequencing",
+      "text": "Bone and cardiometabolic health during ADT: Before ADT: bone density, glucose/HbA1c, lipids, ECG; cardiology if CV history; Fracture risk; High fracture risk, ADT for nonmetastatic disease; Correct hypocalcemia; oral exam; calcium 1,000 mg + vitamin D ≥400 IU daily; Renal function before first dose; eGFR <30 or dialysis; CKD-MBD assessment, specialist supervision -> Denosumab 60 mg SC q6 months (labeled) -> Calcium weekly for 1 month, then monthly (Smith 2009); No advanced CKD; Denosumab 60 mg SC q6 months (labeled) -> If hypocalcemia-prone: Ca, P, Mg 10–14 days post-dose (Smith 2009); No bone protection; Repeat DEXA at least every 2 years; Follow-up cadence; ADT alone; Clinical and laboratory review every 3–6 months; Starting ADT + ARPI; Monthly for the first 3 months; Stopping denosumab: plan an alternative antiresorptive (rebound vertebral fractures)",
+      "source_ids": [
+        "local-1",
+        "local-2",
+        "local-3"
+      ],
+      "location": "Algorithm restates sequencing table rows; see cited source locations",
+      "verification": "author-source-checked-review-pending"
     }
   ],
   "readouts": [

@@ -582,6 +582,24 @@
       "limitations": [
         "Independent review revision; source-specific access boundaries retained."
       ]
+    },
+    {
+      "id": "algo-1",
+      "file": "evidence.md",
+      "section": "Treatment selection and sequencing",
+      "text": "Clinical stage I testicular germ cell tumor: Orchiectomy; conventional staging negative; Markers after orchiectomy; Persistently elevated or rising AFP/hCG; Not stage I; reassess as stage IS; Normalized after expected decline; Histology; Pure seminoma, reliable follow-up; Surveillance (MRI or CT schedule) (TRISST); Pure seminoma, relapse reduction chosen; Carboplatin AUC 7 × 1 cycle (vs RT; no OS gain vs surveillance) -> Structured surveillance (TE19); NSGCT, surveillance chosen and feasible; Active surveillance; NSGCT, especially LVI-positive or surveillance unsuitable; BEP × 1 cycle, no second cycle -> Structured surveillance (AH 01/94); NSGCT, chemotherapy contraindicated or teratoma with somatic-type malignancy; Specialist-center nerve-sparing RPLND -> Surveillance or pathology-directed care",
+      "source_ids": [
+        "local-1",
+        "local-2",
+        "local-3",
+        "local-4",
+        "local-5",
+        "handbook-gctstage-10",
+        "handbook-abep-13",
+        "handbook-carbo-14"
+      ],
+      "location": "Algorithm restates sequencing table rows; see cited source locations",
+      "verification": "author-source-checked-review-pending"
     }
   ],
   "limitations": [],
@@ -683,7 +701,7 @@
       }
     }
   ],
-  "review_scope": "2026-10-21 diagnostic/staging/workup, testing and practical-prescribing additions; prior audited trial readouts retained. Independent specialist/editor review pending.",
+  "review_scope": "2026-10-21 diagnostic/staging/workup, testing and practical-prescribing additions; prior audited trial readouts retained. Independent specialist/editor review pending. | 2026-12-14 algorithm pass (claude-author-gu-kidney-testis-algorithm-20261214): added the EP-016 treatment-algorithm figure at the top of Treatment selection and sequencing, restating the chapter's sequencing rows with their existing citations, and merged the duplicate Therapy sequencing section; revised after round-1 specialist and editor review; no clinical content changed; review dates unchanged; independent re-review pending.",
   "searched_at": "2026-10-21",
   "prior_review_scopes": [
     "Review scope: Landmark treatment/response duration and explicit disease-state definition; unchanged sections retain their prior review."

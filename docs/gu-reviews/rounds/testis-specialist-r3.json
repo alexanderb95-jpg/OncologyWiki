@@ -1,0 +1,108 @@
+[
+ {
+  "role": "disease-specialist",
+  "chapter": "gu/testis/metastatic-gct",
+  "content_hash": "45ec33cfeaf820dcaa8b1664ee6aaaf55ee1b779133488833e40ecf53e1bd340",
+  "status": "approved",
+  "scope": "Round 3 final confirmation (disease specialist, testicular GCT). Only change since my round-2 approval (hash c36a6429...) is the 'Review scope:' header line. Verified by copying the chapter, restoring the origin/main 'Review scope:' line, and recomputing validate_reviews.content_hash: it reproduces the round-2 hash exactly, so nothing else in the hashed content changed. Current content_hash recomputed and matches algo-r3-hashes.json. New line checked: it begins '2026-12-14: treatment-selection algorithm and merged sequencing section independently reviewed by a disease specialist and a journal editor', keeps the prior scope verbatim after 'Earlier scope:', and drops the stale 'Independent specialist/editor review pending.' The review claim is accurate: specialist round 2 (testis-specialist-r2.json) and editor round 2 (testis-editor-r2.json) both approved the round-2 hash.",
+  "checks": [
+   "EP-010",
+   "EP-016",
+   "header-review-scope-accuracy",
+   "no-other-change-since-r2"
+  ],
+  "preferences_revision": "2026-12-14.1",
+  "preferences_sha256": "ad427e7142994479a7b71690aeb295df1e053671c417507821075b7a1708ca63",
+  "findings": []
+ },
+ {
+  "role": "disease-specialist",
+  "chapter": "gu/testis/relapsed-refractory",
+  "content_hash": "3e3b5064f887a54de291f9ed7350f8d8eee5b065193b1d35df44b3a815730e16",
+  "status": "approved",
+  "scope": "Round 3 final confirmation (disease specialist, testicular GCT). Only change since my round-2 approval (hash 60699a77...) is the 'Review scope:' header line. Verified by copying the chapter, restoring the origin/main 'Review scope:' line, and recomputing validate_reviews.content_hash: it reproduces the round-2 hash exactly, so nothing else in the hashed content changed. Current content_hash recomputed and matches algo-r3-hashes.json. New line checked: it begins '2026-12-14: treatment-selection algorithm and merged sequencing section independently reviewed by a disease specialist and a journal editor', keeps the prior scope verbatim after 'Earlier scope:', and drops the stale 'Independent specialist/editor review pending.' The review claim is accurate: specialist round 2 (testis-specialist-r2.json) and editor round 2 (testis-editor-r2.json) both approved the round-2 hash. The earlier scope here did not contain the 'pending' sentence; it is kept verbatim.",
+  "checks": [
+   "EP-010",
+   "EP-016",
+   "header-review-scope-accuracy",
+   "no-other-change-since-r2"
+  ],
+  "preferences_revision": "2026-12-14.1",
+  "preferences_sha256": "ad427e7142994479a7b71690aeb295df1e053671c417507821075b7a1708ca63",
+  "findings": []
+ },
+ {
+  "role": "disease-specialist",
+  "chapter": "gu/testis/residual-mass",
+  "content_hash": "2f30374dcd593da245e702c1f13157259f0f1f804d9e6f9724fd722c24051999",
+  "status": "approved",
+  "scope": "Round 3 final confirmation (disease specialist, testicular GCT). Only change since my round-2 approval (hash f302704e...) is the 'Review scope:' header line. Verified by copying the chapter, restoring the origin/main 'Review scope:' line, and recomputing validate_reviews.content_hash: it reproduces the round-2 hash exactly, so nothing else in the hashed content changed. Current content_hash recomputed and matches algo-r3-hashes.json. New line checked: it begins '2026-12-14: treatment-selection algorithm and merged sequencing section independently reviewed by a disease specialist and a journal editor', keeps the prior scope verbatim after 'Earlier scope:', and drops the stale 'Independent specialist/editor review pending.' The review claim is accurate: specialist round 2 (testis-specialist-r2.json) and editor round 2 (testis-editor-r2.json) both approved the round-2 hash.",
+  "checks": [
+   "EP-010",
+   "EP-016",
+   "header-review-scope-accuracy",
+   "no-other-change-since-r2"
+  ],
+  "preferences_revision": "2026-12-14.1",
+  "preferences_sha256": "ad427e7142994479a7b71690aeb295df1e053671c417507821075b7a1708ca63",
+  "findings": []
+ },
+ {
+  "role": "disease-specialist",
+  "chapter": "gu/testis/stage-I-gct",
+  "content_hash": "95a95f2e634f1b18c47a318a0dac1ed23920881af5316fd4c2c9f26ec274430a",
+  "status": "approved",
+  "scope": "Round 3 final confirmation (disease specialist, testicular GCT). Only change since my round-2 approval (hash 454aa38d...) is the 'Review scope:' header line. Verified by copying the chapter, restoring the origin/main 'Review scope:' line, and recomputing validate_reviews.content_hash: it reproduces the round-2 hash exactly, so nothing else in the hashed content changed. Current content_hash recomputed and matches algo-r3-hashes.json. New line checked: it begins '2026-12-14: treatment-selection algorithm and merged sequencing section independently reviewed by a disease specialist and a journal editor', keeps the prior scope verbatim after 'Earlier scope:', and drops the stale 'Independent specialist/editor review pending.' The review claim is accurate: specialist round 2 (testis-specialist-r2.json) and editor round 2 (testis-editor-r2.json) both approved the round-2 hash.",
+  "checks": [
+   "EP-010",
+   "EP-016",
+   "header-review-scope-accuracy",
+   "no-other-change-since-r2"
+  ],
+  "preferences_revision": "2026-12-14.1",
+  "preferences_sha256": "ad427e7142994479a7b71690aeb295df1e053671c417507821075b7a1708ca63",
+  "findings": []
+ },
+ {
+  "role": "disease-specialist",
+  "chapter": "gu/testis/stage-is-ii",
+  "content_hash": "4fd99d77c2ab9d688143675a6350c45a1de3a5c43c4600bb4b8ac880a1c2fcd9",
+  "status": "approved",
+  "scope": "Round 3 final confirmation (disease specialist, testicular GCT). Only change since my round-2 approval (hash 18a5d272...) is the 'Review scope:' header line. Verified by copying the chapter, restoring the origin/main 'Review scope:' line, and recomputing validate_reviews.content_hash: it reproduces the round-2 hash exactly, so nothing else in the hashed content changed. Current content_hash recomputed and matches algo-r3-hashes.json. New line checked: it begins '2026-12-14: treatment-selection algorithm and merged sequencing section independently reviewed by a disease specialist and a journal editor', keeps the prior scope verbatim after 'Earlier scope:', and drops the stale 'Independent specialist/editor review pending.' The review claim is accurate: specialist round 2 (testis-specialist-r2.json) and editor round 2 (testis-editor-r2.json) both approved the round-2 hash.",
+  "checks": [
+   "EP-010",
+   "EP-016",
+   "header-review-scope-accuracy",
+   "no-other-change-since-r2"
+  ],
+  "preferences_revision": "2026-12-14.1",
+  "preferences_sha256": "ad427e7142994479a7b71690aeb295df1e053671c417507821075b7a1708ca63",
+  "findings": []
+ },
+ {
+  "role": "disease-specialist",
+  "chapter": "gu/testis/survivorship",
+  "content_hash": "80f8f39c3ad2e788209a6d47f16ee271cb4fa7c0b29409eb36e0be51e93bd314",
+  "status": "approved",
+  "scope": "Round 3 final confirmation (disease specialist, testicular GCT). Only change since my round-2 approval (hash ff634eac...) is the 'Review scope:' header line. Verified by copying the chapter, restoring the origin/main 'Review scope:' line, and recomputing validate_reviews.content_hash: it reproduces the round-2 hash exactly, so nothing else in the hashed content changed. Current content_hash recomputed and matches algo-r4-hashes.json (survivorship header corrected after r3). New line checked: it begins '2026-12-14: treatment-selection algorithm independently reviewed by a disease specialist and a journal editor' (no merge claimed, correct because survivorship had no sequencing section), keeps the prior scope verbatim after 'Earlier scope:', and drops the stale 'Independent specialist/editor review pending.' The review claim is accurate: specialist round 2 (testis-specialist-r2.json) and editor round 2 (testis-editor-r2.json) both approved the round-2 hash. Retained earlier-scope sentence 'Independent specialist/editor review completed.' correctly refers to the 2026-10-28 review.",
+  "checks": [
+   "EP-010",
+   "EP-016",
+   "header-review-scope-accuracy",
+   "no-other-change-since-r2"
+  ],
+  "preferences_revision": "2026-12-14.1",
+  "preferences_sha256": "ad427e7142994479a7b71690aeb295df1e053671c417507821075b7a1708ca63",
+  "findings": [
+   {
+    "id": "ALG-SP-surv-r3-1",
+    "severity": "minor",
+    "location": "Header 'Review scope:' line",
+    "issue": "Says 'merged sequencing section' was reviewed, but survivorship had no Therapy sequencing section and nothing was merged (the changelog correctly omits a merge). Wording only; the algorithm review claim is accurate.",
+    "fix": "Optional: 'treatment-selection algorithm independently reviewed by a disease specialist and a journal editor' for this chapter.",
+    "status": "resolved",
+    "resolution": "Header corrected to 'treatment-selection algorithm independently reviewed'; merge wording removed."
+   }
+  ]
+ }
+]
